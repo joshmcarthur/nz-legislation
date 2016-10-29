@@ -2,16 +2,16 @@
 title: "Private Schools Conditional Integration Act 1975"
 work: "act/public/1975/129"
 number: "1975 No 129"
-assent: "1975-10-10"
+assent: "1975-10-09"
 ---
 
 <a id="DLM437346"></a>
 
 # Private Schools Conditional Integration Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/129/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/129/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 29 October 2016
 
 **Assent:** 10 October 1975
 
@@ -115,7 +115,7 @@ This Act shall bind the Crown.
 - (a) continue to have the responsibility to supervise the maintenance and preservation of the education with a special character provided by the school:
 - (b) continue to have the right to determine from time to time what is necessary to preserve and safeguard the special character of the education provided by the school and described in the integration agreement.
 
-(4) If in the opinion of a proprietor the special character of the school as defined and described in the integration agreement has been or is likely to be jeopardised, or the education with a special character provided by the school as defined and described in the integration agreement is no longer preserved and safeguarded, he may invoke the powers conferred upon him by this Act.
+(4) If, in the opinion of a proprietor, the special character of the school as defined and described in the integration agreement has been or is likely to be jeopardised, or the education with a special character provided by the school as defined and described in the integration agreement is no longer preserved and safeguarded, he may invoke the powers conferred upon him by this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -231,6 +231,8 @@ If a person who proposes to establish a school with the intention that it become
 
 (9) If the Minister and the proprietors so agree, the terms of an integration agreement may from time to time be varied by a supplementary agreement.
 
+(9A) Despite subsection (1), the Minister’s power under subsection (9) to enter into a supplementary agreement may be delegated under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
 (10) An integration agreement shall for all purposes be a binding agreement between the proprietors and Her Majesty the Queen.
 
 <details><summary>Amendment history</summary>
@@ -241,6 +243,7 @@ If a person who proposes to establish a school with the intention that it become
 - Section 7(6)(b): amended, on 19 December 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/119-private-schools-conditional-integration-amendment-act-1998.md) of the Private Schools Conditional Integration Amendment Act 1998 (1998 No 119).
 - Section 7(6)(d): repealed, on 1 October 1989, by [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Section 7(6)(e): repealed, on 1 October 1989, by [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 7(9A): inserted, on 29 October 2016, by [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 7(10): inserted, on 29 July 1977, by section 4(3) of the Private Schools Conditional Integration Amendment Act 1977 (1977 No 10).
 
 </details>
@@ -777,7 +780,7 @@ The school office of an integrated school may be used for the purpose of communi
 
 #### 40 Powers and responsibilities of proprietors
 
-(1) The proprietors of an integrated school shall subject to [section 3](#DLM437380), exercise such powers and accept such responsibilities as may be specified in any integration agreement to which they are a party.
+(1) The proprietors of an integrated school shall, subject to [section 3](#DLM437380), exercise such powers and accept such responsibilities as may be specified in any integration agreement to which they are a party.
 
 (2) Subject to the provisions of subsection (1), the proprietors of an integrated school—
 
@@ -867,7 +870,7 @@ The controlling authority of an integrated school may, on the same conditions as
 
 (2) When the Minister acts in accordance with paragraph (a) or paragraph (b) of subsection (1), the provisions of this Act relating to the cancellation of an integration agreement or to the closure of an integrated school, as the case may be, shall apply accordingly.
 
-(3) In any case where in accordance with paragraph (c) of subsection (1) the land, buildings, and chattels relating to an integrated school that is a primary school have been acquired by the Crown, the education board of the education district in which that school is situated shall, on the direction of the Minister, establish that school as a State school.
+(3) In any case where, in accordance with paragraph (c) of subsection (1), the land, buildings, and chattels relating to an integrated school that is a primary school have been acquired by the Crown, the education board of the education district in which that school is situated shall, on the direction of the Minister, establish that school as a State school.
 
 <details><summary>Amendment history</summary>
 
@@ -1288,7 +1291,7 @@ provided that in such a case the salary to be paid in respect of the other posit
 
 #### 71 Appointment of teachers on integration
 
-(1) Where, in accordance with [sections 7](#DLM437391) and [8](#DLM437502), an integration agreement is executed in respect of any private school:
+(1) Where, in accordance with [sections 7](#DLM437391) and [8](#DLM437502), an integration agreement is executed in respect of any private school,—
 
 - (a) the contract of service as a teacher at that school of every teacher at that school shall be deemed to have been determined from the effective date of integration; and
 - (b) every such teacher as aforesaid shall, if he so wishes, be deemed to be in the employment of the controlling authority of the integrated school until he has been formally appointed to a teaching position in accordance with subsection (4), and the provisions of subsection (6) shall apply accordingly from the effective date of integration:
@@ -1533,6 +1536,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education Legislation Act 2016 (2016 No 72): Part 2 [subpart 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
