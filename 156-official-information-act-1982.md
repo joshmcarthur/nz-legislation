@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2016-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2016
+**Version as at:** 29 October 2016
 
 **Assent:** 17 December 1982
 
@@ -110,7 +110,7 @@ An Act to make official information more freely available, to provide for proper
 
 **organisation** means—
 
-- (a) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975 (other than the Parliamentary Service, mortality review committees, or sponsors (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) when performing functions under the Education Act 1989 or a partnership school contract (within the meaning of section 2(1) of the Education Act 1989)):
+- (a) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975 (other than the Parliamentary Service, mortality review committees, or sponsors (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) when performing functions as a sponsor under the Education Act 1989 or a partnership school contract (within the meaning of section 2(1) of the Education Act 1989)):
 - (b) an organisation named in [Schedule 1](#DLM65921) of this Act
 
 **permanent resident of New Zealand** means a person who—
@@ -199,6 +199,7 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **official information** paragraph (k): amended, on 6 December 2014, by [section 31(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942803) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 2(1) **official information** paragraph (l): inserted, on 1 August 2005, by [section 35(1)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
 - Section 2(1) **official information** paragraph (l)(i): amended, on 23 March 2010, by [section 16(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216636) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
+- Section 2(1) **organisation** paragraph (a): amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 2(1) **organisation** paragraph (a): amended, on 13 June 2013, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 2(1) **organisation** paragraph (a): amended, on 1 July 2000, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) of the Parliamentary Service Act 2000 (2000 No 17).
 - Section 2(1) **permanent resident of New Zealand**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
@@ -1895,6 +1896,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education Legislation Act 2016 (2016 No 72): [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
 [Official Information (Parliamentary Under-Secretaries) Amendment Act 2016](../2016/34-official-information-parliamentary-under-secretaries-amendment-act-2016.md#DLM6545600) (2016 No 34)
 
