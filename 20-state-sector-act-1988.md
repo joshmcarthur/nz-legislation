@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2016
+**Version as at:** 29 October 2016
 
 **Assent:** 30 March 1988
 
@@ -109,7 +109,7 @@ In this Act, unless the context otherwise requires,—
 - (a) service in the employment of—
   - (i) any State school; or
   - (ii) any integrated school within the meaning of the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md); or
-  - (iii) any tertiary education institution; or
+  - (iii) any tertiary institution (unless the institution is a sponsor within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and the employment relates to its functions as a sponsor under that Act or to a partnership school contract (as defined in [Part 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act)); or
   - (iv) any other educational institution for which a separate employer for the purposes of this Act is designated by any enactment or by the Minister:
 - (b) service as a registered teacher in the employment of any free kindergarten association that controls a free kindergarten within the meaning of [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
 - (c) service as a teacher in the employment of the Secretary under [section 91N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
@@ -214,7 +214,7 @@ An event that could terminate the staff's events-based agreement is Minister Abl
 - Section 2 **department**: replaced, on 18 July 2013, by [section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **departmental agency**: inserted, on 18 July 2013, by [section 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **education service**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 **education service** paragraph (a)(iii): amended, on 25 January 2005, pursuant to [section 17(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 **education service** paragraph (a)(iii): replaced, on 29 October 2016, by section 107 of the Education Legislation Act 2016 (2016 No 72).
 - Section 2 **education service** paragraph (b): amended, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 2 **education service** paragraph (c): added, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 2 **employee** paragraph (b): amended, on 18 July 2013, by [section 6(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
@@ -2580,19 +2580,28 @@ for negotiating under the [Employment Relations Act 2000](../2000/24-employment-
 
 #### 75 Actual conditions of employment
 
-(1) The Commissioner may declare that all or any part of the conditions of employment fixed under a collective agreement for persons employed in the education service (other than at any tertiary education institution) are to be the actual conditions of employment.
+(1) The Commissioner may declare that all or any part of the conditions of employment fixed under a collective agreement for persons employed in the education service are to be the actual conditions of employment.
 
-(2) The conditions of employment of employees in the education service (other than employees at any tertiary education institution) who are not bound by any collective agreement shall be determined in each case by agreement between the employer and the individual employee, but the employer shall obtain the written concurrence of the Commissioner to the conditions of employment with that individual employee.
+(1A) The Commissioner may, in addition to the actual conditions declared under subsection (1), approve further conditions of employment for an individual employee who is employed in the education service under a collective agreement if the conditions are—
+
+- (a) mutually agreed by the employee and his or her employer; and
+- (b) not inconsistent with the conditions of the collective agreement.
+
+(2) The conditions of employment of employees in the education service  who are not bound by any collective agreement shall be determined in each case by agreement between the employer and the individual employee, but the employer shall obtain the written concurrence of the Commissioner to the conditions of employment with that individual employee.
 
 (3) The Commissioner, in carrying out the function under subsection (2), may promulgate in writing to employers, either generally or specifically, the conditions of employment for persons who are to have their conditions of employment determined in accordance with that subsection. Where the conditions of employment agreed between the employer and the person to be appointed comply with the conditions of employment promulgated by the Commissioner, the employer shall, without any further action, be deemed to have obtained the written concurrence of the Commissioner to those conditions of employment.
+
+(4) In this section, **education service** excludes service in the employment of a tertiary education institution.
 
 <details><summary>Amendment history</summary>
 
 - Section 75: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
-- Section 75(1): amended, on 25 January 2005, pursuant to [section 17(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 75(1): amended, on 29 October 2016, by [section 108(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 75(1): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 75(2): amended, on 25 January 2005, pursuant to [section 17(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 75(1A): inserted, on 29 October 2016, by [section 108(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 75(2): amended, on 29 October 2016, by [section 108(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 75(2): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 75(4): inserted, on 29 October 2016, by [section 108(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -4402,6 +4411,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education Legislation Act 2016 (2016 No 72): Part 2 [subpart 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
 Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 152(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579365)
 
