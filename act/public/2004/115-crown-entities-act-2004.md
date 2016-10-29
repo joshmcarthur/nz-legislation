@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 29 October 2016
 
 **Assent:** 21 December 2004
 
@@ -3279,9 +3279,9 @@ The statement of responsibility must—
 
 <a id="DLM330559"></a>
 
-#### 157 Multi-parent subsidiaries part-owned by school board of trustees or tertiary education institution
+#### 157 Multi-parent subsidiaries part-owned by school board of trustees
 
-(1) This section applies to a multi-parent subsidiary if any of its parent Crown entities is a school board of trustees or tertiary education institution.
+(1) This section applies to a multi-parent subsidiary if any of its parent Crown entities is a school board of trustees.
 
 (2) The Minister of Finance may, by notice in writing, exempt the multi-parent subsidiary from the requirement to prepare a statement or report (as defined in [section 156A(4)](#DLM6178683)) if the Minister is satisfied that—
 
@@ -3303,6 +3303,8 @@ The statement of responsibility must—
 <details><summary>Amendment history</summary>
 
 - Section 157: replaced, on 1 July 2014, by [section 68](../2013/51-crown-entities-amendment-act-2013.md#DLM5327154) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 157 heading: amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 157(1): amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -4221,9 +4223,11 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 136](#DLM330506) | Interpretation for [Part 4](#DLM330504) |
 | [Section 137](#DLM330537) | Application of [subpart 2](#DLM330536) of Part 4 |
 | [Section 154](#DLM330556), as amended by the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) [section 220(2)–(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), in [Schedule 6](#DLM1928304) | Financial statements |
-| [Section 155](#DLM330557) | Statement of responsibility for financial statements |
-| [Section 156](#DLM330558) | Audit report |
-| [Section 157](#DLM330559) | Allows for variation of reporting requirements of multi-parent subsidiaries |
+| [Section 155](#DLM330557), as modified by the Education Act 1989, [section 220(2AA)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | Statement of responsibility for financial statements |
+| [Section 156](#DLM330558), as modified by the Education Act 1989, [section 220(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | Audit report |
+| [Section 156A](#DLM6178683), as modified by the Education Act 1989, [section 220(2AA)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) | Application of [subpart 2](#DLM330536) of Part 4 to Crown entity groups |
+| [Section 156B](#DLM6178691) | Minister of Finance may require additional reporting |
+| [Section 157A](#DLM6178906) | Other multi-parent subsidiaries |
 | [Section 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 | Inclusion of financial statements in annual report |
 | [Section 220](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 | Laying before House of Representatives of financial statements |
 | [Section 167](#DLM330573) | Gifts |
@@ -4232,6 +4236,12 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 176](#DLM330583) | Application of provisions of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) |
 | [Section 178](#DLM330587) | Application of Archives Act 1957 |
 | [Sections 181](#DLM330590), [188](#DLM330598), [191](#DLM331101), [193](#DLM331103), [194](#DLM331104), [198](#DLM331108), [199](#DLM331109), [200](#DLM331111) | Transitional and savings provisions and associated consequential amendments |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
 
 <a id="DLM1992925"></a>
 
@@ -4897,6 +4907,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education Legislation Act 2016 (2016 No 72): [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
