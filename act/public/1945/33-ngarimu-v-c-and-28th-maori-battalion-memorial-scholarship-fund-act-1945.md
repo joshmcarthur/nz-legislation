@@ -1,17 +1,17 @@
 ---
-title: "Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945"
+title: "Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945"
 work: "act/public/1945/33"
 number: "1945 No 33"
-assent: "1945-12-07"
+assent: "1945-12-06"
 ---
 
 <a id="DLM238748"></a>
 
-# Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945
+# Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/33/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/33-ngarimu-v-c-and-28th-maori-battalion-memorial-scholarship-fund-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/33/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 29 October 2016
 
 **Assent:** 7 December 1945
 
@@ -23,23 +23,36 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by the Ministry of Education.
 
-An Act to establish a fund to be known as the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund, to commemorate the service of the Maoris and, in particular, of the 28th (Maori) Battalion, in the war against Germany, and the award of the Victoria Cross to Second Lieutenant Te Moananui a Kiwa Ngarimu, and to make provision for the control and administration of the Fund
+An Act to establish a fund to be known as the Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund, to commemorate the service of Māori and, in particular, of the 28th (Māori) Battalion, in the war against Germany, and the award of the Victoria Cross to Second Lieutenant Te Moana-nui-a-Kiwa Ngarimu, and to make provision for the control and administration of the Fund
+
+<details><summary>Amendment history</summary>
+
+- Title: amended, on 29 October 2016, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
 
 <a id="DLM238752"></a>
 
 ## Preamble
 
-Whereas it is considered desirable to commemorate in a practical manner the service of the Maoris and, in particular, the service of the 28th (Maori) Battalion in the war against Germany, and the award of the Victoria Cross to Second Lieutenant Te Moananui a Kiwa Ngarimu, the first Maori to win this distinction:
+Whereas it is considered desirable to commemorate in a practical manner the service of Māori and, in particular, the service of the 28th (Māori) Battalion in the war against Germany, and the award of the Victoria Cross to Second Lieutenant Te Moana-nui-a-Kiwa Ngarimu, the first Māori to win this distinction:
 
-And whereas for these purposes there has been established a scholarship fund to assist Maori education in New Zealand, and certain moneys have been subscribed to the fund:
+And whereas for these purposes there has been established a scholarship fund to assist Māori education, and certain moneys have been subscribed to the fund:
 
 And whereas it is necessary to make provision for future contributions to the fund and for the control and administration of the fund.
+
+<details><summary>Amendment history</summary>
+
+- Preamble: amended, on 29 October 2016, by [section 63(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Preamble: amended, on 29 October 2016, by [section 63(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
 
 <a id="DLM238755"></a>
 
 #### 1 Short Title
 
-This Act may be cited as the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945.
+This Act may be cited as the Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945.
 
 <a id="DLM238756"></a>
 
@@ -47,42 +60,49 @@ This Act may be cited as the Ngarimu VC and 28th (Maori) Battalion Memorial Scho
 
 In this Act, unless the context otherwise requires,—
 
-**Board** means the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Board established by this Act
+**Board** means the Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Board established by this Act
 
-**financial year** means a year ending on 31 December
+**fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest
 
-**Fund** means the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund established by this Act
+**financial year** means a year ending on 30 June
+
+**Fund** means the Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund established by this Act
 
 **local authority** means a local authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**Maori** means a person belonging to the aboriginal race of New Zealand, and includes a person descended from a Maori
+**Māori** means a person of the Māori race of New Zealand; and includes a descendant of any such person
 
 **Minister** means the Minister of Education.
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **financial year**: amended, on 12 September 1974, by [section 2](../1974/52-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1974.md#DLM415528) of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1974 (1974 No 52).
+- Section 2 **fees framework**: inserted, on 29 October 2016, by [section 64(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 2 **financial year**: amended, on 29 October 2016, by [section 64(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 2 **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2 **Māori**: replaced, on 29 October 2016, by [section 64(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
 <a id="DLM238771"></a>
 
-#### 3 Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund established
+#### 3 Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund established
 
-(1) There is hereby established a fund to be called the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund which shall consist of—
+(1) There is hereby established a fund to be called the Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund which shall consist of—
 
 - (a) all the moneys mentioned in the preamble of this Act, together with all interest thereon earned before the passing of this Act:
 - (b) all moneys that may be contributed to the Fund, or that may otherwise be lawfully payable into the Fund:
 - (c) all accumulations of moneys belonging to the Fund.
 
-(2) All moneys belonging to the Fund shall be paid to the Māori Trustee, who shall hold them in a separate account to be called the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Account.
+(2) The Board must, as soon as practicable after it receives money belonging to the Fund, pay the money into an account of the Board (the **Fund account**) at a bank appointed by the Board.
 
 (3) No moneys shall be paid out of the Fund Account except pursuant to a resolution of the Board established by this Act.
 
+(4) The Board may appoint a fund manager to administer the Fund on its behalf.
+
 <details><summary>Amendment history</summary>
 
-- Section 3(2): amended, on 27 November 1947, pursuant to [section 2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 3(2): replaced, on 29 October 2016, by [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 3(4): inserted, on 29 October 2016, by [section 65(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -90,33 +110,48 @@ In this Act, unless the context otherwise requires,—
 
 #### 4 Establishment of Board to administer Fund
 
-(1) For the purpose of administering the Fund there is hereby established a Board to be called the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Board.
+(1) The Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Board is established for the purpose of administering the Fund.
 
-(2) The Board shall consist of—
+(2) The Board consists of—
 
-- (a) the Minister, who shall be the Chairman of the Board:
-- (aa) the Minister of Maori Affairs:
-- (b) the Secretary of Education, who shall be the Deputy Chairman of the Board:
-- (c) those members of Parliament who represent the Maori electoral districts:
-- (d) 4 Maori, each of whom has been (but is no longer) a member of the Armed Forces, who are to be appointed by the Governor-General:
-- (e) 1 Maori to be nominated by the descendants of Hamuera Ngarimu and Maraea Ngarimu and to be appointed by the Governor-General on the recommendation of the Judge of the Maori Land Court for the Tairawhiti District:
-- (ea) 1 Maori who, having received assistance from the Fund to undertake a course of study at a university, has successfully completed that course of study, to be appointed by the Governor-General on the recommendation of the Minister:
-- (f) not more than 2 persons, other than Maoris, to be appointed by the Governor-General.
+- (a) the Minister, who is the chairperson of the Board:
+- (b) the Minister for Māori Development:
+- (c) the Secretary for Education:
+- (d) the members of Parliament representing the Māori electoral districts:
+- (e) up to 4 people (preferably people who have served in the Armed Forces) to be appointed by the Governor-General to represent each of the companies that make up the 28th (Māori) Battalion:
+- (f) 1 Māori to be nominated by the descendants of Hamuera Ngarimu and Maraea Ngarimu and appointed by the Governor-General:
+- (g) 1 Māori who has received assistance from the Fund to undertake tertiary education, and who has successfully completed that education, to be appointed by the Governor-General.
 
-(3) The Board shall be a body corporate, with perpetual succession and a common seal, and shall be capable of holding real and personal property and of doing and suffering all that bodies corporate may do and suffer.
+(3) The Board—
 
-(4) *\[Repealed\]*
+- (a) is a body corporate, with perpetual succession and a common seal; and
+- (b) is capable of holding real and personal property and of doing and suffering all that bodies corporate may do and suffer.
+
+(4) Despite subsection (2), the Board consisting of those people specified in subsection (2) before the commencement of [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of Part 2 of the Education Legislation Act 2016 may continue to perform the functions and exercise the powers of the Board under this Act until the Board described in subsection (2) is assembled.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(2)(aa): inserted, on 19 December 1998, by [section 2(1)](../1998/120-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1998.md#DLM19315) of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1998 (1998 No 120).
-- Section 4(2)(b): amended, on 1 October 1989, pursuant to [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
-- Section 4(2)(c): replaced, on 19 December 1998, by [section 2(2)](../1998/120-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1998.md#DLM19315) of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1998 (1998 No 120).
-- Section 4(2)(d): replaced, on 19 December 1998, by [section 2(2)](../1998/120-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1998.md#DLM19315) of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1998 (1998 No 120).
-- Section 4(2)(e): replaced, on 8 March 1985, by section 2(1) of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1985 (1985 No 33).
-- Section 4(2)(ea): inserted, on 8 March 1985, by section 2(1) of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1985 (1985 No 33).
-- Section 4(2)(ee): repealed, on 8 March 1985, by section 2(1) of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1985 (1985 No 33).
-- Section 4(4): repealed, on 29 September 1954, by section 7(1) of the Local Authorities (Members' Contracts) Act 1954 (1954 No 49).
+- Section 4: replaced, on 29 October 2016, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
+
+<a id="DLM7023213"></a>
+
+#### 4A People disqualified from Board membership
+
+The following people are disqualified from being members of the Board:
+
+- (a) a person who is an undischarged bankrupt:
+- (b) a person who is prohibited under any enactment from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body:
+- (c) a person who is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
+- (d) a person in respect of whom a personal order has been made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) that reflects adversely on the person’s—
+  - (i) competence to manage the person’s own affairs in relation to the person’s property; or
+  - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of the person’s personal care and welfare:
+- (e) a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more, or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon, served the sentence, or otherwise suffered the penalty imposed on the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 29 October 2016, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -124,43 +159,77 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Term of office of members of Board
 
-(1) The members of the Board to be appointed by the Governor-General shall be appointed for a term not exceeding 3 years, and any such member may from time to time be reappointed, or may at any time resign his office by writing addressed to the Minister.
+(1) The members of the Board to be appointed by the Governor-General must be appointed for a term not exceeding 3 years, and any such member may from time to time be reappointed.
 
-(2) Every such member, unless he sooner vacates his office, and notwithstanding anything to the contrary in this section, shall continue to hold office until his successor comes into office.
+(2) Despite subsection (1), a member continues in office until the member’s successor comes into office, even if this means that the member’s term exceeds 3 years.
+
+(2A) Subsection (2) applies unless the member vacates the office earlier due to the member’s resignation, removal from office, or disqualification.
+
+(2B) A member may at any time resign from the Board by notice in writing to the Minister.
 
 (3) The powers of the Board shall not be affected by any vacancy in the membership thereof.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): replaced, on 29 October 2016, by [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 5(2): replaced, on 29 October 2016, by [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 5(2A): inserted, on 29 October 2016, by [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 5(2B): inserted, on 29 October 2016, by [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
 
 <a id="DLM238780"></a>
 
 #### 6 Meetings of Board
 
-(1) Meetings of the Board shall be held at such times and places as the Chairman appoints for that purpose.
+(1) A meeting of the Board may be held—
 
-(2) The Chairman shall preside at all meetings of the Board at which he is present. In the absence of the Chairman from any meeting, the Deputy Chairman, if present, shall preside. In the absence from any meeting of both the Chairman and the Deputy Chairman, the members present shall appoint one of their number to be the Chairman of that meeting.
+- (a) by a quorum of members, being assembled together at the time and place appointed for the meeting; or
+- (b) by means of audio, audio and visual, or electronic communications, provided that—
+  - (i) all of the members who wish to participate in the meeting have access to the technology needed to participate in the meeting; and
+  - (ii) a quorum of members can simultaneously communicate with each other throughout the meeting.
 
-(3) At any meeting of the Board 5 members shall form a quorum.
+(2) The chairperson must preside over every meeting at which the chairperson is present.
+
+(2A) If the chairperson is absent from any meeting, the members present must appoint a present member to be the chairperson for that meeting.
+
+(3) The quorum necessary for any meeting is 5 members, of whom 3 must be members appointed by the Governor-General under [section 4(2)(e) to (g)](#DLM238773).
 
 (4) All questions before the Board shall be decided by a majority of the valid votes recorded thereon.
 
-(5) At any meeting of the Board the Chairman shall have a deliberative vote, and in the case of an equality of votes shall also have a casting vote.
+(5) At any meeting of the Board the chairperson shall have a deliberative vote, and in the case of an equality of votes shall also have a casting vote.
 
 (6) Subject to the provisions of this Act, the Board shall regulate its own procedure.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1): replaced, on 29 October 2016, by [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6(2): replaced, on 29 October 2016, by [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6(2A): inserted, on 29 October 2016, by [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6(3): replaced, on 29 October 2016, by [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6(5): amended, on 29 October 2016, by [section 68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
 
 <a id="DLM238781"></a>
 
 #### 6A Standing Committee
 
-(1) The Board may establish a Standing Committee consisting of the Chairman of the Board and any 2 other members of the Board.
+(1) The Board may establish a Standing Committee consisting of the chairperson of the Board and any 2 other members of the Board.
 
 (2) The Board may delegate such of its functions and powers as it sees fit to the Standing Committee, except this power of delegation.
 
-(3) The Deputy Chairman of the Board may act in the place of the Chairman of the Board at any meeting of the Standing Committee from which the Chairman of the Board is absent.
+(3) The chairperson must preside over every meeting of the Standing Committee at which the chairperson is present.
 
-(4) Any member of the Board may, at the request of the Chairman or the Deputy Chairman, act in the place of any member of the Committee (other than the Chairman) at any meeting of the Committee from which the member of the Committee is absent.
+(3A) If the chairperson is absent from any meeting of the Standing Committee, the members present must appoint a present member to be the chairperson for that meeting.
 
-(5) The Chairman of the Board, or in his absence the Deputy Chairman of the Board, shall be the Chairman of the Committee.
+(4) Any member of the Board may, at the request of the chairperson, act in the place of any member of the Committee (other than the chairperson) at any meeting of the Committee from which the member of the Committee is absent.
 
-(6) While the Deputy Chairman acts in the place of the Chairman, or any member of the Board acts in the place of any member of the Committee (other than the Chairman), under this section the Deputy Chairman or the member, as the case may require, shall be deemed for all purposes to be a member of the Standing Committee; and the fact that the Deputy Chairman or any member of the Board attends any meeting shall be sufficient evidence of his authority to do so.
+(5) *\[Repealed\]*
+
+(6) While a member of the Board acts in the place of the chairperson or any other member of the Standing Committee, the member of the Board is for all purposes a member of the Committee.
+
+(6A) The fact that a member of the Board attends any meeting of the Standing Committee is sufficient evidence of the member’s authority to do so.
 
 (7) Subject to the provisions of this section and to any general or special conditions attached by the Board, the Standing Committee may exercise and perform any functions and powers delegated to it by the Board in the same manner and with the same effect as if those functions and powers had been directly conferred on the Committee by this Act and not by delegation.
 
@@ -175,6 +244,14 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 12 September 1974, by [section 3](../1974/52-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1974.md#DLM415529) of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1974 (1974 No 52).
+- Section 6A(1): amended, on 29 October 2016, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(3): replaced, on 29 October 2016, by [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(3A): inserted, on 29 October 2016, by [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(4): amended, on 29 October 2016, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(4): amended, on 29 October 2016, by [section 69(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(5): repealed, on 29 October 2016, by [section 69(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(6): replaced, on 29 October 2016, by [section 69(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 6A(6A): inserted, on 29 October 2016, by [section 69(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -182,16 +259,24 @@ In this Act, unless the context otherwise requires,—
 
 #### 7 Functions of Board
 
-(1) The general function of the Board shall be to administer the Fund in accordance with the provisions of this Act for the purpose of granting assistance by way of scholarship, subsidy, special grant, or bursary for the education of any Maori, or for the purpose of promoting the study and encouraging the maintenance of the Maori language and of Maori history, tradition, and culture.
+(1) The general function of the Board shall be to administer the Fund in accordance with the provisions of this Act for the purpose of granting assistance for the education of any Māori, or for the purpose of promoting the study and encouraging the maintenance of the Māori language and of Māori history, tradition, and culture.
 
-(2) Without limiting the general provisions hereinbefore contained, the Board may from time to time apply moneys towards all or any of the following purposes:
+(2) Without limiting subsection (1), the Board may apply money towards all or any of the following purposes:
 
-- (a) the provision for Maori children or older Maoris of scholarships of such value and upon such conditions of tenure as the Board in its discretion may determine:
-- (b) the provision of books and other equipment for the holders of such scholarships, and the making of grants generally for the purpose of assisting the parents or guardians of the infant holders of any such scholarships to provide for their children's education:
-- (c) the provision of prizes for essays relating to the overseas war service of the Maoris or to any other subject connected with the Maori people:
-- (d) the preparation or production of textbooks relating to the Maori language and to Maori history, tradition, and culture.
+- (a) the provision of tertiary education scholarships for Māori:
+- (b) the provision of prizes for competitions relating to the overseas war service of Māori or to any other subject connected with Māori people:
+- (c) the provision of grants for the education of primary and secondary school students:
+- (d) the granting of leadership awards:
+- (e) the promotion of Māori leaders who demonstrate the qualities of Second Lieutenant Te Moana-nui-a-Kiwa Ngarimu and the 28th (Māori) Battalion.
 
 (3) In making any grant for any of the purposes specified herein the Board may in its discretion impose such conditions as it thinks fit for the purpose of ensuring that the grant is expended only for the purposes for which it is made and to the best advantage; but the Board shall not be obliged to see to the application of any grant or of any other moneys expended under this Act otherwise than by the Board itself.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 29 October 2016, by [section 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 7(2): replaced, on 29 October 2016, by [section 70(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
 
 <a id="DLM238784"></a>
 
@@ -207,7 +292,13 @@ provided that any accumulations of income in respect of the moneys mentioned in 
 
 #### 9 Annual grant to Board
 
-For the general purposes of the Fund the Minister of Finance shall in each financial year pay to the Board out of moneys appropriated by Parliament for the purpose such sum as he may approve, and any such sum, whether paid by way of subsidy or otherwise, may be treated either as capital or as income, or partly as capital and partly as income as the Board, at the time of receipt, may determine.
+For the general purposes of the Fund the Minister of Finance shall in each financial year pay to the Board out of moneys appropriated by Parliament for the purpose such sum as the Minister of Finance may approve, and any such sum, whether paid by way of subsidy or otherwise, may be treated either as capital or as income, or partly as capital and partly as income as the Board, at the time of receipt, may determine.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: amended, on 29 October 2016, by [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
 
 <a id="DLM238786"></a>
 
@@ -223,13 +314,66 @@ Any local authority or other public body, any corporation sole, any company or o
 
 <a id="DLM238788"></a>
 
-#### 12 Travelling expenses of Board
+#### 12 Remuneration of members of Board
 
-The Board shall pay out of the Fund to its members (other than the Minister and the Maori Members of Parliament) travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly.
+(1) A member of the Board is entitled to receive from the Fund remuneration for services as a member at a rate and of a kind determined by the Minister in accordance with the fees framework.
+
+(2) The following office-holders are not entitled to any remuneration for services as a member of the Board:
+
+- (a) a Judge:
+- (b) a member of Parliament:
+- (c) an employee of the State services who is acting in the employee’s official capacity.
 
 <details><summary>Amendment history</summary>
 
-- Section 12: replaced, on 1 April 1952, by [section 10(1)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264982) of the Fees and Travelling Allowances Act 1951 (1951 No 79).
+- Section 12: replaced, on 29 October 2016, by [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
+
+<a id="DLM7023239"></a>
+
+#### 12A Expenses of members of Board
+
+In addition to any remuneration received under [section 12](#DLM238788), a member of the Board is entitled, in accordance with the fees framework, to be reimbursed out of the Fund for actual and reasonable travelling and other expenses incurred in carrying out the member’s service as a member.
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 29 October 2016, by [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
+
+<a id="DLM7023240"></a>
+
+#### 12B Conflicts of interest
+
+(1) A person is **interested in a matter** if the person—
+
+- (a) may derive a financial benefit from the matter; or
+- (b) is the spouse, civil union partner, de facto partner, child, or parent of a person who may derive a financial benefit from the matter; or
+- (c) may have a financial interest in a person to whom the matter relates; or
+- (d) is a partner, director, officer, board member, or trustee of a person who may have a financial interest in a person to whom the matter relates; or
+- (e) is otherwise directly or indirectly interested in the matter.
+
+(2) A member who is interested in a matter relating to the Board must disclose to the Board details of the interest as soon as practicable after the member becomes aware that the member is interested.
+
+(3) The details that must be disclosed are—
+
+- (a) the nature of the interest and the monetary value of the interest (if the monetary value can be quantified); or
+- (b) the nature and extent of the interest (if the monetary value cannot be quantified).
+
+(4) A member who is interested in a matter—
+
+- (a) must not vote or take part in any discussion or decision of the Board or Standing Committee relating to the matter, or otherwise participate in any activity of the Board or Standing Committee that relates to the matter; and
+- (b) must not sign any document relating to the entry into a transaction or the initiation of the matter.
+
+(5) In this section, **matter** means—
+
+- (a) the Board’s, or the Standing Committee’s, performance of its functions or exercise of its powers; or
+- (b) an arrangement, agreement, or contract made or entered into, or proposed to be entered into, by the Board or the Standing Committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 12B: inserted, on 29 October 2016, by [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -237,7 +381,37 @@ The Board shall pay out of the Fund to its members (other than the Minister and 
 
 #### 13 Members of Board not personally liable
 
-No member of the Board shall be personally liable for any act or default done or made by the Board or by any member thereof in good faith in the course of the operations of the Board.
+No member of the Board is personally liable for—
+
+- (a) an act done or omitted to be done by the Board or the Standing Committee; or
+- (b) any loss to the Fund arising out of any act done or omitted to be done by the member, if the act or omission was (so far as the member’s involvement is concerned) in good faith and in pursuance or intended pursuance of the functions of the Board or the Standing Committee.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 29 October 2016, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
+
+<a id="DLM7023247"></a>
+
+#### 13A Removal of Board members
+
+(1) The Governor-General may, at any time for just cause, on the advice of the Minister given after consultation with the Attorney-General, remove a member of the Board appointed under [section 4(2)(e), (f), or (g)](#DLM238773).
+
+(2) The removal must be made by written notice to the member (with a copy to the Board).
+
+(3) The notice must—
+
+- (a) state the date on which the removal takes effect, which must not be earlier than the date on which the notice is received; and
+- (b) state the reasons for the removal.
+
+(4) The Minister must notify the removal in the *Gazette* as soon as practicable after the notice is given.
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 29 October 2016, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
 
 <a id="DLM238791"></a>
 
@@ -289,7 +463,7 @@ The Board must ensure that, within 5 months after the end of the financial year,
 
 ### 1 General
 
-This is a reprint of the Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Act 1945 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Ngarimu VC and 28th (Māori) Battalion Memorial Scholarship Fund Act 1945 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -301,20 +475,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education Legislation Act 2016 (2016 No 72): [sections 61–74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
-[Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1998](../1998/120-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1998.md#DLM19309) (1998 No 120)
-
-Education Act 1989 (1989 No 80): [section 144(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
-
-Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1985 (1985 No 33)
-
 [Ngarimu VC and 28th (Maori) Battalion Memorial Scholarship Fund Amendment Act 1974](../1974/52-ngarimu-vc-and-28th-maori-battalion-memorial-scholarship-fund-amendment-act-1974.md#DLM415522) (1974 No 52)
-
-Local Authorities (Members' Contracts) Act 1954 (1954 No 49): section 7(1)
-
-Fees and Travelling Allowances Act 1951 (1951 No 79): [section 10(1)](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264982)
-
-Maori Purposes Act 1947 (1947 No 59): [section 2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843)
