@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2016-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 31 October 2016
 
 Silvia Cartwright, Governor-General
 
@@ -420,9 +420,11 @@ For the purposes of a means assessment as to assets conducted under [section 146
     - (C) a historic employee:
 - (m) any amount of income derived by the person from a payment of a kind referred to in paragraph (l):
 - (n) any payment made by or on behalf of the Crown to the person because the person is a victim:
-- (o) any amount of income derived by the person from a payment of the kind referred to in paragraph (n).
+- (o) any amount of income derived by the person from a payment of the kind referred to in paragraph (n):
+- (p) for the first 12 months after the payment concerned is made, any lump sum payment of arrears of accommodation supplement made to the person, on or after 1 November 2016, and as a result of the department correcting a specified processing error (as defined in subclause (1F)):
+- (q) any amount of income derived by the person from a payment of a kind referred to in paragraph (p).
 
-(1A) The exemptions in subclause (1)(f), (h), and (j) to (o) (other than paragraphs (la), (lab), and (lb)) apply only in respect of the first 12 months after the payment concerned is made.
+(1A) The exemptions in subclause (1)(f), (h), and (j) to (q) (other than paragraphs (la), (lab), and (lb)) apply only in respect of the first 12 months after the payment concerned is made.
 
 (1B) In subclause (1)(f), **Crown**, **New Zealand blood supply**, and **personal injury** have the meanings given to them by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md) of the Social Security (Income and Cash Assets Exemptions: Personal Injury from Hepatitis C Infection Contracted Through New Zealand Blood Supply) Regulations 2006.
 
@@ -496,6 +498,12 @@ For the purposes of a means assessment as to assets conducted under [section 146
 
 (1E) In subclause (1)(n), **victim** has the meaning given to it by [regulation 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) of the Social Security (Income and Cash Assets Exemptions) Regulations 2011.
 
+(1F) For the purposes of subclause (1)(p) and (q) of this regulation and [regulation 11(d)](#DLM336079), a **specified processing error**, for a person, means incorrect data relating to either or both of the type of the person’s premises and the person’s accommodation costs (within the meaning of [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act) being entered—
+
+- (a) into a computer system operated by or on behalf of the department; and
+- (b) as a result of a system error; and
+- (c) at any time in the years 1993 to 2014 (inclusive).
+
 (2) For the purpose of paragraph (f) of the definition of exempt assets in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 2 of Schedule 27 of the Act, exempt assets include an amount of assets that represents the total increase in value of the non-exempt assets since the date of the last means assessment.
 
 (3) For the purpose of subclause (2), **non-exempt assets** means the non-exempt assets that have earlier been determined, by a means assessment as to assets, to be equal to or less than the applicable asset threshold.
@@ -524,7 +532,10 @@ For the purposes of a means assessment as to assets conducted under [section 146
 - Regulation 10(1)(m): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
 - Regulation 10(1)(n): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
 - Regulation 10(1)(o): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
+- Regulation 10(1)(p): inserted, on 31 October 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/234-social-security-long-term-residential-care-amendment-regulations-no-2-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2016 (LI 2016/234).
+- Regulation 10(1)(q): inserted, on 31 October 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/234-social-security-long-term-residential-care-amendment-regulations-no-2-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2016 (LI 2016/234).
 - Regulation 10(1A): substituted, on 1 January 2010, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
+- Regulation 10(1A): amended, on 31 October 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/234-social-security-long-term-residential-care-amendment-regulations-no-2-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2016 (LI 2016/234).
 - Regulation 10(1A): amended, on 30 March 2012, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/44-social-security-long-term-residential-care-amendment-regulations-no-3-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2012 (SR 2012/44).
 - Regulation 10(1B): inserted, on 15 December 2006, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/378-social-security-long-term-residential-care-amendment-regulations-no-3-2006.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2006 (SR 2006/378).
 - Regulation 10(1C): inserted, on 27 April 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/97-social-security-long-term-residential-care-amendment-regulations-no-2-2007.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2007 (SR 2007/97).
@@ -540,6 +551,7 @@ For the purposes of a means assessment as to assets conducted under [section 146
 - Regulation 10(1DD): inserted, on 30 March 2012, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/44-social-security-long-term-residential-care-amendment-regulations-no-3-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2012 (SR 2012/44).
 - Regulation 10(1E): inserted, on 1 January 2010, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
 - Regulation 10(1E): amended, on 17 February 2012, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2012 (SR 2012/5).
+- Regulation 10(1F): inserted, on 31 October 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/234-social-security-long-term-residential-care-amendment-regulations-no-2-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2016 (LI 2016/234).
 
 </details>
 
@@ -553,12 +565,14 @@ For the purpose of paragraph (k) of the definition of income in [clause 5](https
   - (i) was a prisoner of war, civilian internee, or victim of persecution of any country during the Second World War; or
   - (ii) was a dependant child of a person who was a prisoner of war, civilian internee, or victim of persecution of any country during the Second World War:
 - (b) any interest derived from compensation or an *ex gratia* payment referred to in paragraph (a):
-- (c) any interest derived from any pre-paid funeral of the person or of the person's spouse or partner that is referred to in paragraph (d) of the definition of exempt assets in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 2 of Schedule 27 of the Act.
+- (c) any interest derived from any pre-paid funeral of the person or of the person's spouse or partner that is referred to in paragraph (d) of the definition of exempt assets in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 2 of Schedule 27 of the Act:
+- (d) for the first 12 months after the payment concerned is made, any interest derived by a person from any lump sump payment of arrears of accommodation supplement made to the person, on or after 1 November 2016, and as a result of the department correcting a specified processing error (as defined in [regulation 10(1F)](#DLM336069)).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 11(a): substituted, on 24 November 2006, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/349-social-security-long-term-residential-care-amendment-regulations-no-2-2006.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2006 (SR 2006/349).
 - Regulation 11(b): amended, on 24 November 2006, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/349-social-security-long-term-residential-care-amendment-regulations-no-2-2006.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2006 (SR 2006/349).
+- Regulation 11(d): inserted, on 31 October 2016, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/234-social-security-long-term-residential-care-amendment-regulations-no-2-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2016 (LI 2016/234).
 
 </details>
 
@@ -640,6 +654,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/234-social-security-long-term-residential-care-amendment-regulations-no-2-2016.md) (LI 2016/234)
 
 [Social Security (Long-term Residential Care) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/32-social-security-long-term-residential-care-amendment-regulations-2015.md) (LI 2015/32)
 
