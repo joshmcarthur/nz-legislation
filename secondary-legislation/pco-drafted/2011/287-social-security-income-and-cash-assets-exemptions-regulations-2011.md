@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Social Security (Income and Cash Assets Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2016-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 31 October 2016
 
 Anand Satyanand, Governor-General
 
@@ -50,7 +50,7 @@ These regulations come into force on the 28th day after the date of their notifi
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the[Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**Act** means the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 **Crown** means all or any of the following:
 
@@ -64,6 +64,74 @@ In these regulations, unless the context otherwise requires,—
 **ex gratia payment** means a payment made without an acknowledgment of legal liability
 
 **predecessor in title**, in relation to a DHB, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993.
+
+<a id="DLM7024743"></a>
+
+## Part 1AA Accommodation supplement arrears payments
+
+<details><summary>Amendment history</summary>
+
+- Part 1AA: inserted, on 31 October 2016, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/232-social-security-income-and-cash-assets-exemptions-amendment-regulations-2016.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2016 (LI 2016/232).
+
+</details>
+
+<a id="DLM7024702"></a>
+
+#### 3A Interpretation
+
+In this Part, a **specified processing error**, for a person, means incorrect data relating to either or both of the type of the person’s premises and the person’s accommodation costs (within the meaning of [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act) being entered—
+
+- (a) into a computer system operated by or on behalf of the department; and
+- (b) as a result of a system error; and
+- (c) at any time in the years 1993 to 2014 (inclusive).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 31 October 2016, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/232-social-security-income-and-cash-assets-exemptions-amendment-regulations-2016.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2016 (LI 2016/232).
+
+</details>
+
+<a id="DLM7024726"></a>
+
+#### 3B Application
+
+The exemptions in [regulations 3C](#DLM7024728) and [3D](#DLM7024730)—
+
+- (a) apply to any lump sum payment of arrears of accommodation supplement made—
+  - (i) on or after 1 November 2016; and
+  - (ii) as a result of the department correcting a specified processing error; and
+- (b) have effect, in respect of the income or cash assets specified in [regulations 3C](#DLM7024728) and [3D](#DLM7024730), on and after 1 November 2016; but
+- (c) apply only for the first 12 months after the payment concerned is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3B: inserted, on 31 October 2016, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/232-social-security-income-and-cash-assets-exemptions-amendment-regulations-2016.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2016 (LI 2016/232).
+
+</details>
+
+<a id="DLM7024728"></a>
+
+#### 3C Items declared not to be income
+
+Any income derived by the person from a payment specified in [regulation 3B(a)](#DLM7024726) is not income for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3C: inserted, on 31 October 2016, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/232-social-security-income-and-cash-assets-exemptions-amendment-regulations-2016.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2016 (LI 2016/232).
+
+</details>
+
+<a id="DLM7024730"></a>
+
+#### 3D Payments declared not to be cash assets
+
+A payment specified in [regulation 3B(a)](#DLM7024726) is not cash assets for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3D: inserted, on 31 October 2016, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/232-social-security-income-and-cash-assets-exemptions-amendment-regulations-2016.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2016 (LI 2016/232).
+
+</details>
 
 <a id="DLM3923669"></a>
 
@@ -611,7 +679,7 @@ SR 2006/377 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 In this Part, unless the context otherwise requires,—
 
-**contribution** means any contribution to a scheme (for example,––
+**contribution** means any contribution to a scheme (for example,—
 
 - (a) an employer contribution (for example, a compulsory employer contribution); or
 - (b) any Crown contribution)
@@ -630,7 +698,7 @@ In this Part, unless the context otherwise requires,—
 
 **KiwiSaver scheme** and **KiwiSaver scheme rules** have the same meanings as in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006
 
-**member's interest**, in relation to a member of a specified non-KiwiSaver scheme, means the total of––
+**member's interest**, in relation to a member of a specified non-KiwiSaver scheme, means the total of—
 
 - (a) the member’s contributions; and
 - (b) any employer contributions (vested or unvested) in respect of the member; and
@@ -650,7 +718,7 @@ In this Part, unless the context otherwise requires,—
 - (a) the deed that established the relevant trust or (as the case may be) the Act of the Parliament of New Zealand that constituted the relevant arrangement:
 - (b) any rules of the scheme
 
-**qualifying lock-in clause**, in relation to a KiwiSaver scheme, means the provision of the scheme implied in its trust deed under section 126 and clause 4 (lock-in of funds to KiwiSaver end payment date) of [Schedule 1](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379487) of the KiwiSaver Act 2006 and, in relation to a non-KiwiSaver scheme, means a provision of the scheme that––
+**qualifying lock-in clause**, in relation to a KiwiSaver scheme, means the provision of the scheme implied in its trust deed under section 126 and clause 4 (lock-in of funds to KiwiSaver end payment date) of [Schedule 1](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379487) of the KiwiSaver Act 2006 and, in relation to a non-KiwiSaver scheme, means a provision of the scheme that—
 
 - (a) prevents a member of the scheme from making or receiving a withdrawal from the scheme until all or any of the following apply to the member:
   - (i) he or she reaches the expected time of retirement:
@@ -1052,6 +1120,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/232-social-security-income-and-cash-assets-exemptions-amendment-regulations-2016.md) (LI 2016/232)
 
 [Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/31-social-security-income-and-cash-assets-exemptions-amendment-regulations-2015.md) (LI 2015/31)
 
