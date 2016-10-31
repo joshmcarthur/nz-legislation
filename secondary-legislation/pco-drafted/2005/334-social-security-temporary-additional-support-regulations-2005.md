@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2016-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 31 October 2016
 
 Silvia Cartwright, Governor-General
 
@@ -238,6 +238,7 @@ In these regulations, unless the context otherwise requires,—
   - (i) in which the net equity is less than $2,000; or
   - (ii) used by the person or a member of his or her family for day-to-day accommodation; or
 - (d) the personal effects of the person; or
+- (da) for the first 12 months after the payment concerned is made, any lump sum payment of arrears of accommodation supplement made to the person, on or after 1 November 2016, and as a result of the department correcting a specified processing error (as defined in [regulation 8(4A)](#DLM363239)); or
 - (e) any *ex gratia* payment—
   - (i) made to the person, on or after 27 April 2007, by the Crown; and
   - (ii) made in accordance with the MoU on measures related to veterans; or
@@ -271,6 +272,12 @@ In these regulations, unless the context otherwise requires,—
 
 (4) Subclause (2) does not limit the generality of subclause (1); but subclauses (3) and (3B) override subclauses (1) and (2).
 
+(4A) For the purposes of subclause (3)(da), a **specified processing error**, for a person, means incorrect data relating to either or both of the type of the person’s premises and the person’s accommodation costs (within the meaning of [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act) being entered—
+
+- (a) into a computer system operated by or on behalf of the department; and
+- (b) as a result of a system error; and
+- (c) at any time in the years 1993 to 2014 (inclusive).
+
 (5) For the purposes of subclauses (3)(ka) and (3B), **specified period** means—
 
 - (a) 48 months if the chief executive is satisfied that the person intends to use the payment to repair or rebuild any existing residential premises or to purchase any replacement residential premises; or
@@ -281,6 +288,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 8(3)(d): amended, on 27 April 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/96-social-security-temporary-additional-support-amendment-regulations-no-2-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2007 (SR 2007/96).
+- Regulation 8(3)(da): inserted, on 31 October 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/233-social-security-temporary-additional-support-amendment-regulations-2016.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2016 (LI 2016/233).
 - Regulation 8(3)(e): added, on 27 April 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/96-social-security-temporary-additional-support-amendment-regulations-no-2-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2007 (SR 2007/96).
 - Regulation 8(3)(e)(ii): amended, on 29 June 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
 - Regulation 8(3)(f): added, on 29 June 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
@@ -307,6 +315,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 8(3B): amended, on 30 March 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012 (SR 2012/45).
 - Regulation 8(3C): revoked, on 11 March 2011, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/41-social-security-temporary-additional-support-amendment-regulations-no-3-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2011 (SR 2011/41).
 - Regulation 8(4): substituted, on 11 February 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2011 (SR 2011/5).
+- Regulation 8(4A): inserted, on 31 October 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/233-social-security-temporary-additional-support-amendment-regulations-2016.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2016 (LI 2016/233).
 - Regulation 8(5): inserted, on 30 March 2012, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012 (SR 2012/45).
 - Regulation 8(5)(a): amended, on 9 December 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/385-social-security-temporary-additional-support-amendment-regulations-no-2-2014.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2014 (LI 2014/385).
 - Regulation 8(6): inserted, on 30 March 2012, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012 (SR 2012/45).
@@ -372,7 +381,7 @@ In these regulations, unless the context otherwise requires,—
 
 (5) In this regulation, unless the context otherwise requires,—
 
-**contribution** means any contribution to a scheme (for example––
+**contribution** means any contribution to a scheme (for example—
 
 - (a) an employer contribution (for example, a compulsory employer contribution); or
 - (b) any Crown contribution)
@@ -391,7 +400,7 @@ In these regulations, unless the context otherwise requires,—
 
 **KiwiSaver scheme** and **KiwiSaver scheme rules** have the same meanings as in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006
 
-**member’s interest**, in relation to a member of a scheme, means the total of––
+**member’s interest**, in relation to a member of a scheme, means the total of—
 
 - (a) the member’s contributions; and
 - (b) any employer contributions (vested or unvested) in respect of the member; and
@@ -411,7 +420,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) the deed that established the relevant trust or (as the case may be) Act of the Parliament of New Zealand that constituted the relevant arrangement:
 - (b) any rules of the scheme
 
-**qualifying lock-in clause**, in relation to a KiwiSaver scheme means the provision of the scheme implied in its trust deed under [section 126](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379138) and [clause 4](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379491) (lock-in of funds to KiwiSaver end payment date) of Schedule 1 of the KiwiSaver Act 2006 and, in relation to a non-KiwiSaver scheme, means a provision of the scheme that––
+**qualifying lock-in clause**, in relation to a KiwiSaver scheme means the provision of the scheme implied in its trust deed under [section 126](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379138) and [clause 4](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379491) (lock-in of funds to KiwiSaver end payment date) of Schedule 1 of the KiwiSaver Act 2006 and, in relation to a non-KiwiSaver scheme, means a provision of the scheme that—
 
 - (a) prevents a member of the scheme from making or receiving a withdrawal from the scheme until either or both of the following apply to the member:
   - (i) he or she reaches an expected time of retirement:
@@ -821,6 +830,21 @@ The programmes referred to in [clause 4(b)](#DLM363282) are—
 
 </details>
 
+<a id="DLM7024816"></a>
+
+#### 5AA
+
+For the first 12 months after the payment concerned is made, the items referred to in [clause 1](#DLM1794700) do not include—
+
+- (a) any lump sum payment of arrears of accommodation supplement made to the person, on or after 1 November 2016, and as a result of the department correcting a specified processing error (as defined in [regulation 8(4A)](#DLM363239)):
+- (b) any income derived by the person from a payment referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5AA: inserted, on 31 October 2016, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/233-social-security-temporary-additional-support-amendment-regulations-2016.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2016 (LI 2016/233).
+
+</details>
+
 <a id="DLM3244502"></a>
 
 #### 5A
@@ -1089,6 +1113,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Temporary Additional Support) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/233-social-security-temporary-additional-support-amendment-regulations-2016.md) (LI 2016/233)
 
 [Social Security (Temporary Additional Support) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/34-social-security-temporary-additional-support-amendment-regulations-2015.md) (LI 2015/34)
 
