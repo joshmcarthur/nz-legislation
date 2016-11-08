@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2016-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2016-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2016
+**Version as at:** 8 November 2016
 
 **Assent:** 23 October 1981
 
@@ -1013,7 +1013,7 @@ In this section, and in [sections 23B](#DLM55085) and [23C](#DLM55087), unless t
 **confidential information** includes—
 
 - (a) trade secrets; and
-- (b) information that has commercial value that would be, or would be likely to be, diminished by disclosure
+- (b) information with a commercial value that would, or would be likely to, be diminished by disclosure of the information
 
 **confidential supporting information** means confidential information given—
 
@@ -1055,6 +1055,7 @@ In this section, and in [sections 23B](#DLM55085) and [23C](#DLM55087), unless t
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 1 January 1995, by section 2 of the Medicines Amendment Act 1994 (1994 No 128).
+- Section 23A **confidential information**: replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
 
@@ -4297,6 +4298,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464)
 
 Medicines (Deferral of Expiry of Part 7A) Order 2016 (LI 2016/186): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/186-medicines-deferral-of-expiry-of-part-7a-order-2016.md)
 
