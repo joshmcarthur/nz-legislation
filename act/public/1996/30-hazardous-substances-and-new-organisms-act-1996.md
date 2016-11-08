@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2016-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 8 November 2016
 
 **Assent:** 10 June 1996
 
@@ -235,6 +235,13 @@ and **explosion** has a corresponding meaning
 - (b) imported in or on the goods with the intention of concealing the presence of the new organism:
 - (c) a genetically modified organism
 
+**innovative medicine application** has the meaning given to it in [section 23A](../1981/118-medicines-act-1981.md#DLM55065) of the Medicines Act 1981
+
+**innovative TNP application**—
+
+- (a) has the meaning given to it in [section 72(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415153) of the Agricultural Compounds and Veterinary Medicines Act 1997; and
+- (b) includes an innovative agricultural compound application (as defined in [section 72](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415153) of that Act as in force immediately before the commencement of the [Agricultural Compounds and Veterinary Medicines Amendment Act 2016](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554402))
+
 **inseparable organism** means any organism which is unable to be separated from any other organism
 
 **intrinsic values**, in relation to ecosystems, means those aspects of ecosystems and their constituent parts which have value in their own right, including—
@@ -405,6 +412,8 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **human cells**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) **importation**: amended, on 1 October 1996, pursuant to [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **incidentally imported new organism**: inserted, on 9 April 2008, by [section 4(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 2(1) **innovative medicine application**: inserted, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 2(1) **innovative TNP application**: inserted, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 2(1) **laboratory**: inserted, on 31 December 2000, by [section 3(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79506) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 2(1) **light rail vehicle**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **local authority**: inserted, on 22 December 2005, by [section 3(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
@@ -1131,15 +1140,11 @@ otherwise than in accordance with an approval issued under this Act or in accord
 
 (5) The restriction on the importation of a new organism does not apply to biological material of the organism that cannot, without human intervention, be used to reproduce the organism.
 
-(6) No person may do any of the things specified in subsection (1)(a) or (b) in relation to any hazardous substance or new organism that is the subject of an innovative agricultural compound application or an innovative medicine application unless the person has applied for and been granted an approval to do that thing.
+(6) No person may do any of the things specified in subsection (1)(a) or (b) in relation to any hazardous substance or new organism that is or has been the subject of an innovative TNP application or an innovative medicine application unless the person has applied for and been granted an approval to do that thing.
 
-(7) Subsection (6) ceases to apply in respect of a hazardous substance or new organism on the date that [section 55(3) to (4B)](#DLM384069) ceases to apply either to the Authority or to any information held by the Authority in relation to the hazardous substance or new organism concerned.
+(7) Subsection (6) ceases to apply in respect of a hazardous substance or new organism on the date that [section 55(3) or (4)](#DLM384069) ceases to apply to the Authority.
 
-(8) In this section,—
-
-**innovative agricultural compound application** has the same meaning as in [section 72](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415153) of the Agricultural Compounds and Veterinary Medicines Act 1997
-
-**innovative medicine application** has the same meaning as in [section 23A](../1981/118-medicines-act-1981.md#DLM55065) of the Medicines Act 1981.
+(8) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -1152,8 +1157,9 @@ otherwise than in accordance with an approval issued under this Act or in accord
 - Section 25(5): added, on 30 October 2003, by [section 12(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215407) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 25(5): amended, on 9 April 2008, by [section 6(3)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229916) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 25(6): added, on 30 October 2003, by [section 12(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215407) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 25(7): added, on 30 October 2003, by [section 12(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215407) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 25(8): added, on 30 October 2003, by [section 12(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215407) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 25(6): amended, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 25(7): replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 25(8): repealed, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
 
@@ -2778,55 +2784,39 @@ the information shall be held by the Authority on behalf of that person; and the
 
 (2) Where any information supplied under subsection (1) is held by the Authority on behalf of any person, that information shall be returned upon request.
 
-(3) Where—
+(3) [Sections 23A to 23C](../1981/118-medicines-act-1981.md#DLM55065) of the Medicines Act 1981 apply (with the necessary modifications) to the Authority (as if it were the Minister of Health) in relation to confidential information received in respect of an application made under this Act if—
 
-- (a) any information is held by the Authority relating to any application made under this Act in respect of a hazardous substance or new organism; and
-- (b) the substance or organism that is the subject of the application is also the subject of an innovative medicine application as defined in [section 23A](../1981/118-medicines-act-1981.md#DLM55065) of the Medicines Act 1981; and
-- (c) that information includes trade secrets or information that has commercial value that would be, or would be likely to be, diminished by disclosure,—
+- (a) the hazardous substance or new organism to which the application relates is or has been the subject of an innovative medicine application; and
+- (b) the confidential information is about that substance or organism; and
+- (c) the Minister of Health is, at the time the Authority wants to disclose or use the information, required under [section 23B](../1981/118-medicines-act-1981.md#DLM55085) of the Medicines Act 1981 to protect information provided in, or in relation to, the innovative medicine application.
 
-the provisions of [sections 23A to 23C](../1981/118-medicines-act-1981.md#DLM55065) of the Medicines Act 1981, with the necessary modifications, shall apply to that information as if the information were confidential supporting information as defined in section 23A of that Act.
+(4) [Part 6](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415152) of the Agricultural Compounds and Veterinary Medicines Act 1997 applies (with the necessary modifications) to the Authority (as if it were the Director-General) in relation to confidential information received in respect of an application made under this Act if—
 
-(4) The provisions of [sections 23A to 23C](../1981/118-medicines-act-1981.md#DLM55065) of the Medicines Act 1981, with the necessary modifications, shall also apply to the Authority in respect of the information referred to in subsection (3) as if the Authority were the Minister of Health, and as if references in those sections to applications were references to applications in respect of hazardous substances or new organisms; but—
+- (a) the hazardous substance or new organism to which the application relates is or has been the subject of an innovative TNP application; and
+- (b) the confidential information is about that substance or organism; and
+- (c) the Director-General is, at the time the Authority wants to disclose or use the information, required under [Part 6](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415152) of the Agricultural Compounds and Veterinary Medicines Act 1997 to protect information provided in support of the innovative TNP application.
 
-- (a) the protected period (as defined in [section 23A](../1981/118-medicines-act-1981.md#DLM55065) of the Medicines Act 1981) shall be the same period for which the information is protected under the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); and
-- (b) the Authority may disclose the information to any prescribed person or organisation or prescribed class of persons or organisations; and
-- (c) the Authority shall provide a summary of the effects of any substance or organism in respect of which subsection (3) of this section applies where an application for approval is required to be publicly notified in accordance with [section 53](#DLM384054).
+(5) Despite subsections (3) and (4),—
 
-(4A) Where—
+- (a) the Authority must make available a summary of the effects of a hazardous substance or new organism for the purposes of [section 53(3)(c)](#DLM384054) if the Authority is required to publicly notify the application that relates to that substance or organism under section 53:
+- (b) the Authority may disclose confidential information to prescribed persons or organisations or persons or organisations within prescribed classes of persons or organisations.
 
-- (a) any information is held by the Authority relating to any application made under this Act in respect of a hazardous substance or new organism; and
-- (b) the substance or organism that is the subject of the application is also the subject of an innovative agricultural compound application as defined in [Part 6](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415152) of the Agricultural Compounds and Veterinary Medicines Act 1997; and
-- (c) that information includes trade secrets or information that has commercial value that would be, or would be likely to be, diminished by disclosure,—
+(6) For the purposes of subsection (5)(b), the Governor-General may, by Order in Council, make regulations prescribing persons, organisations, or classes of persons or organisations.
 
-the provisions of [Part 6](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415152) of the Agricultural Compounds and Veterinary Medicines Act 1997, with the necessary modifications, apply to that information as if the information were confidential supporting information as defined in that Part of that Act.
+(7) In this section, **confidential information** means information that includes either or both of the following:
 
-(4B) The provisions of [Part 6](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415152) of the Agricultural Compounds and Veterinary Medicines Act 1997, with the necessary modifications, apply to the Authority in respect of the information referred to in subsection (4A) as if the Authority were the Director-General, and as if references in those sections to applications were references to applications in respect of hazardous substances or new organisms; but—
-
-- (a) the protected period (as defined in [Part 6](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415152) of the Agricultural Compounds and Veterinary Medicines Act 1997) is the same period for which the information is protected under the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576); and
-- (b) the Authority may disclose the information to any prescribed person or organisation or prescribed class of persons or organisations; and
-- (c) the Authority must provide a summary of the effects of any substance or organism in respect of which subsection (4A) applies where an application for approval is required to be publicly notified in accordance with [section 53](#DLM384054).
-
-(5) *\[Repealed\]*
-
-(6) *\[Repealed\]*
-
-(7) The Governor-General may, from time to time, by Order in Council, make regulations prescribing persons or organisations or classes of persons or organisations for the purposes of subsections (4)(b) and (4B)(b).
+- (a) trade secrets:
+- (b) information with a commercial value that would, or would be likely to, be diminished by disclosure of the information.
 
 <details><summary>Amendment history</summary>
 
-- Section 55(3)(a): substituted, on 30 October 2003, by [section 33(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215478) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(3)(b): amended, on 30 October 2003, by [section 33(2)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215478) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4): amended, on 30 October 2003, by [section 33(3)(a)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215478) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4)(c): amended, on 30 October 2003, by [section 33(3)(b)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215478) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4A): inserted, on 2 July 2001, by [section 85](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415183) of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 55(4A)(a): substituted, on 30 October 2003, by [section 33(4)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215478) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4A)(b): amended, on 30 October 2003, by [section 33(5)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215478) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4B): inserted, on 2 July 2001, by [section 85](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415183) of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 55(4B): amended, on 30 October 2003, by [section 33(6)(a)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215478) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(4B)(c): amended, on 30 October 2003, by [section 33(6)(b)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215478) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 55(5): repealed, on 2 July 2001, by [section 85](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415183) of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 55(6): repealed, on 2 July 2001, by [section 85](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415183) of the Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87).
-- Section 55(7): amended, on 30 October 2003, by [section 33(7)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215478) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 55(3): replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(4): replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(4A): repealed, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(4B): repealed, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(5): replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(6): replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 55(7): replaced, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
 
@@ -5838,7 +5828,7 @@ The Governor-General may, by Order in Council,—
 
 #### 141 Procedure for making Orders in Council
 
-(1) Before making any recommendation for the purpose of making any Order in Council under this Act (other than any Order in Council or part of an Order in Council made under [section 9(1)](#DLM382998), [55(7)](#DLM384069), [140(1)(i), (j), or (m)](#DLM385106), or [140B](#DLM385117)), the Minister shall—
+(1) Before making any recommendation for the purpose of making any Order in Council under this Act (other than any Order in Council or part of an Order in Council made under [section 9(1)](#DLM382998), [55(6)](#DLM384069), [140(1)(i), (j), or (m)](#DLM385106), or [140B](#DLM385117)), the Minister shall—
 
 - (a) request the Authority to—
   - (i) do everything reasonably practicable on its part to advise all persons, who or which in its opinion may be affected by any Order in Council made in accordance with the recommendation, of the proposed terms of the Order in Council; and
@@ -5856,6 +5846,7 @@ and the Minister shall have regard to those submissions and comments received in
 
 <details><summary>Amendment history</summary>
 
+- Section 141(1): amended, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 141(1): amended, on 5 September 2015, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 141(1): amended, on 1 July 2011, by [section 12](../2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md#DLM3719025) of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 141(2A): inserted, on 5 September 2015, by [section 49](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565013) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -9567,6 +9558,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464)
+
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Hazardous Substances and New Organisms Amendment Act 2015](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564902) (2015 No 72)
@@ -9640,8 +9633,6 @@ Explosives Amendment Act 2000 (2000 No 63): section 4
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
-
-Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87): [section 85](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415183)
 
 Hazardous Substances and New Organisms Act 1996 (1996 No 30): [sections 142A(6)](#DLM385136), [152(1)](#DLM385166)
 
