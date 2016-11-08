@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2016-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 8 November 2016
 
 **Assent:** 21 November 1997
 
@@ -228,6 +228,18 @@ for the purposes of this Act.
 
 </details>
 
+<a id="DLM7028517"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM415458) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 8 November 2016, by [section 4](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554420) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
 <a id="DLM415059"></a>
 
 #### 3 Act to bind the Crown
@@ -262,12 +274,12 @@ The purpose of this Act is to—
 
 (2) The 2 main mechanisms for authorising use of an agricultural compound are—
 
-- (a) an assessment of the compound, and its registration for use subject to specifically imposed conditions:
+- (a) an assessment of the compound, and its registration (as a trade name product) for use subject to specifically imposed conditions:
 - (b) an exemption from the requirement to register the compound, so long as any specified conditions for exemption are met.
 
 (3) A range of conditions may be imposed to manage the risks associated with agricultural compounds. These conditions may relate to substances, products, systems, or people’s behaviour, and may be imposed—
 
-- (a) directly by the Director-General when an agricultural compound is registered or exempted from the requirement to be registered; or
+- (a) directly by the Director-General when an agricultural compound is registered (as a trade name product) or exempted from the requirement to be registered; or
 - (b) generally, by regulations.
 
 (4) The Director-General may also issue notices that set out the technical detail of how compliance with conditions imposed by regulations can be achieved.
@@ -280,6 +292,8 @@ The purpose of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 18 October 2007, by [section 6](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970093) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 4A(2)(a): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 4A(3)(a): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 4A(5): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4A(5)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
@@ -544,7 +558,13 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 
 </details>
 
-### Registration of agricultural compounds
+### Registration of agricultural compounds as trade name products
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
 
 <a id="DLM415071"></a>
 
@@ -580,7 +600,13 @@ The importer of any goods may, for the purposes of [section 6(3)(a)(i)](#DLM4150
 - (a) request the applicant to provide such additional information as the Director-General may specify in writing; and
 - (b) with the permission of the applicant, request any other person to supply such additional information as the Director-General may specify in writing.
 
-(2) The Director-General may request any person to provide additional information other than information protected by [sections 73](#DLM415168), [109](#DLM415443), and [121](#DLM415456) for the purpose of verifying any information supplied to the Director-General, by any person for the purpose of assessing the application.
+(2) The Director-General may request any person to provide additional information other than information protected by [section 74A](#DLM7027986) for the purpose of verifying any information supplied to the Director-General, by any person for the purpose of assessing the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
 
 <a id="DLM415074"></a>
 
@@ -621,11 +647,12 @@ the Director-General must make all reasonable efforts to contact and notify imme
 - (b) the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011; and
 - (c) those departments listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 that have notified the Director-General that they have an interest in applications made under this Act.
 
-(2) The Director-General must supply further information to any person notified under this section, if requested to do so by that person, unless that information is protected in accordance with [sections 73](#DLM415168), [109](#DLM415443), or [121](#DLM415456).
+(2) The Director-General must supply further information to any person notified under this section, if requested to do so by that person, unless that information is protected in accordance with [section 74A](#DLM7027986).
 
 <details><summary>Amendment history</summary>
 
 - Section 13(1)(b): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 13(2): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
 
@@ -642,7 +669,13 @@ the Director-General must make all reasonable efforts to contact and notify imme
 - (c) information on the proposed use of the trade name product or the variation proposed to a condition on a registered trade name product; and
 - (d) a statement that any person may make a written submission; and
 - (e) a closing date for receipt of the submissions by the Director-General, being no later than 30 working days after the date of public notification; and
-- (f) the place where the application and the accompanying information, other than information protected in accordance with [sections 73](#DLM415168), [109](#DLM415443), or [121](#DLM415456), may be viewed and the address for service of the Director-General and the applicant.
+- (f) the place where the application and the accompanying information, other than information protected in accordance with [section 74A](#DLM7027986), may be viewed and the address for service of the Director-General and the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2)(f): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
 
 <a id="DLM415079"></a>
 
@@ -686,7 +719,7 @@ the Director-General must make all reasonable efforts to contact and notify imme
   - (i) where [sections 15](#DLM415079) and [26(2)](#DLM415093) apply to the application, not more than 25 working days after the receipt of the application; or
   - (ii) where the application is publicly notified, not more than 25 working days after the closing date for submissions.
 
-(2) The Director-General must, unless the agricultural compound is also a hazardous substance or new organism, publicly notify his or her decision not later than 15 working days after the consideration of the application.
+(2) The Director-General must, unless the trade name product contains an agricultural compound that is also a hazardous substance or new organism, publicly notify his or her decision not later than 15 working days after the consideration of the application.
 
 (3) If the trade name product contains an agricultural compound that is also a hazardous substance or new organism and the time limits under subsections (1) and (2) have expired, the Director-General must publicly notify his or her decision not later than 5 working days after the decision under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
 
@@ -710,6 +743,12 @@ the Director-General must make all reasonable efforts to contact and notify imme
 - (b) any of those parties who have not so consented will not be unduly prejudiced,—
 
 but in all cases must ensure the matter is carried out as promptly as is reasonable in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
 
 <a id="DLM415083"></a>
 
@@ -755,9 +794,15 @@ The only risks and benefits relevant to a decision under [section 21](#DLM415087
 
 The Director-General must, when evaluating the risks and benefits under [section 21](#DLM415087), have regard to—
 
-- (a) all relevant scientific and technical information held by the Director-General other than information protected in accordance with [section 73](#DLM415168), [section 109](#DLM415443), or [section 121](#DLM415456); and
+- (a) all relevant scientific and technical information held by the Director-General other than information protected in accordance with [section 74A](#DLM7027986); and
 - (b) New Zealand’s international obligations, assurances, and reputation; and
 - (c) any submissions received under [section 17](#DLM415083).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(a): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
 
 <a id="DLM415087"></a>
 
@@ -767,23 +812,36 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 - (a) identify the risks and benefits likely to result from the manufacture and use of the trade name product, and any known practicable alternative methods of managing those risks; and
 - (b) evaluate the likely risks and benefits of each alternative method identified in accordance with paragraph (a); and
-- (c) decline the application if, in the opinion of the Director-General,—
+- (c) refuse to grant the application if, in the opinion of the Director-General,—
   - (i) the risks likely to result from the use of that product cannot be sufficiently reduced by imposing conditions on the registration of the trade name product; or
   - (ii) insufficient information is available to assess the risks likely to result from the use of the trade name product; or
-- (d) in every other case, register the trade name product without conditions, or with the conditions imposed in accordance with [section 23](#DLM415089) that the Director-General, after taking into account the costs of those conditions, considers will—
+- (d) in every other case, grant the application and register the trade name product without conditions, or with the conditions imposed in accordance with [section 23](#DLM415089) that the Director-General, after taking into account the costs of those conditions, considers will—
   - (i) manage the risks from the use of the product; and
   - (ii) impose the least cost on the public.
 
-(2) The decision to register a trade name product may provide—
+(2) The decision to grant an application may provide—
 
 - (a) that the registration expires upon a fixed date; or
 - (b) that the registration expires when the purpose of the registration has been achieved.
 
 (3) Subject to the provisions of [Part 6](#DLM415152), the Director-General must give the decision in writing, with reasons, to the applicant and to every person who made a submission.
 
-(4) The Director-General must not register a trade name product under this section without the consent of the Director-General of Health if that product is a prescription medicine within the meaning of [section 3](../1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981.
+(4) The Director-General must not grant an application without the consent of the Director-General of Health if the trade name product to which it relates is a prescription medicine within the meaning of [section 3](../1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981.
 
-(5) Where a trade name product contains an agricultural compound that is also a hazardous substance or new organism, the Director-General must not register that product under this section, unless an approval for that substance or organism has been issued under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+(5) The Director-General must not grant an application if—
+
+- (a) the trade name product to which it relates contains an agricultural compound that is also a hazardous substance or new organism; and
+- (b) an approval for that substance or organism has not been issued under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(c): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 21(1)(d): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 21(2): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 21(4): replaced, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+- Section 21(5): replaced, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
 
 <a id="DLM415088"></a>
 
@@ -866,7 +924,7 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 <a id="DLM415090"></a>
 
-#### 24 Register of agricultural compounds
+#### 24 Register of trade name products
 
 (1) The Director-General must keep a register of all registered trade name products registered under [section 21](#DLM415087).
 
@@ -876,7 +934,7 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 - (a) 1 trade name for the trade name product; and
 - (b) the name and principal business address of each registrant and his or her New Zealand agent; and
-- (c) those particulars of the registered trade name product that are consistent with [section 73](#DLM415168); and
+- (c) those particulars of the registered trade name product that are consistent with [section 74A](#DLM7027986); and
 - (d) the application number and the date on which the application was granted; and
 - (e) *\[Repealed\]*
 - (f) the conditions placed on the registration under [section 23](#DLM415089); and
@@ -897,8 +955,10 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 <details><summary>Amendment history</summary>
 
+- Section 24 heading: amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 24(1): amended, on 18 October 2007, by [section 17(1)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970110) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(1A): inserted, on 18 October 2007, by [section 17(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970110) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 24(2)(c): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 24(2)(c): amended, on 18 October 2007, by [section 17(3)(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970110) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(2)(e): repealed, on 18 October 2007, by [section 17(3)(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970110) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 24(2)(f): amended, on 18 October 2007, by [section 17(3)(c)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970110) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
@@ -934,7 +994,7 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 #### 26 Application for provisional registration
 
-(1) Any person may apply to the Director-General to provisionally register a trade name product of an agricultural compound.
+(1) Any person may apply to the Director-General to provisionally register a trade name product.
 
 (2) An application made under subsection (1) must be notified in accordance with [section 13](#DLM415077) but is not notified in accordance with [section 14](#DLM415078).
 
@@ -942,6 +1002,7 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 <details><summary>Amendment history</summary>
 
+- Section 26(1): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 26(3): amended, on 18 October 2007, by [section 19](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970112) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 </details>
@@ -952,7 +1013,7 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 (1) The Director-General must consider any application made under [section 26](#DLM415093) and must identify, in accordance with [section 19(a), (ab), (b), (c), and (d)](#DLM415085), the risks likely to be caused by provisionally registering the trade name product.
 
-(2) The Director-General must provisionally register the trade name product if—
+(2) The Director-General must grant the application and provisionally register the trade name product if—
 
 - (a) the provisional registration will enable the product’s use—
   - (i) for the purpose of obtaining further information on it in order to determine whether it should be registered under [section 21](#DLM415087); or
@@ -969,13 +1030,18 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 (6) The Director-General may cancel the provisional registration if, in the Director-General’s opinion, the risks are not being adequately managed by the conditions imposed.
 
-(7) Where a trade name product contains an agricultural compound that is also a hazardous substance or new organism, the Director-General must not provisionally register that trade name product under this section unless an approval for that substance or organism has been issued under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
+(7) The Director-General must not grant an application if—
+
+- (a) the trade name product to which it relates contains an agricultural compound that is also a hazardous substance or new organism; and
+- (b) an approval for that substance or organism has not been issued under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221).
 
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 18 October 2007, by [section 20](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970113) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 27(2): replaced, on 15 November 2000, by [section 4(1)](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75704) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 27(2): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 27(5): amended, on 15 November 2000, by [section 4(2)](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75704) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 27(7): replaced, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
 
@@ -1013,12 +1079,16 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 (2) A decision under subsection (1) must be notified to the registrant or registrants and notified in accordance with [sections 13](#DLM415077) and [14](#DLM415078), and those sections apply with any necessary modifications.
 
-(3) A decision under subsection (1) is deemed to be a new application for the trade name product and the provisions of [sections 11](#DLM415073), [12](#DLM415074), and [17 to 25](#DLM415083) apply to the application with any necessary modifications.
+(3) A decision under subsection (1) is deemed to be a new application for the trade name product, and—
+
+- (a) [sections 11](#DLM415073), [12](#DLM415074), and [17 to 25](#DLM415083) apply to the application with any necessary modifications; and
+- (b) [Part 6](#DLM415152) applies to the application as if it were a non-innovative TNP application, and with any other necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 29(1)(a): amended, on 7 July 2010, by [section 5(1)](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567563) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
 - Section 29(2): amended, on 7 July 2010, by [section 5(2)](../2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md#DLM2567563) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2010 (2010 No 46).
+- Section 29(3): replaced, on 8 November 2016, by [section 5](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6872302) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
 
@@ -1030,7 +1100,16 @@ The Director-General must, when evaluating the risks and benefits under [section
 
 (2) A decision under subsection (1) must be notified to the registrant.
 
-(3) A decision under subsection (1) is deemed to be a new application for provisional registration for the trade name product and the provisions of [sections 26](#DLM415093) and [27](#DLM415094) apply to the application with any necessary modifications.
+(3) A decision under subsection (1) is deemed to be a new application for provisional registration for the trade name product, and—
+
+- (a) [sections 26](#DLM415093) and [27](#DLM415094) apply to the application with any necessary modifications; and
+- (b) [Part 6](#DLM415152) applies to the application as if it were a non-innovative TNP application, and with any other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(3): replaced, on 8 November 2016, by [section 6](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6872303) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
 
 <a id="DLM1101343"></a>
 
@@ -2671,9 +2750,9 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 - (a) in the case of a natural person, to a fine not exceeding $15,000:
 - (b) in the case of a corporation, to a fine not exceeding $75,000.
 
-(3) Subject to subsection (4), every person who commits an offence against subsection (4) of [section 55](#DLM415129) is liable on conviction to a fine not exceeding $5,000.
+(3) Every person who commits an offence against subsection (4) of [section 55](#DLM415129) is liable on conviction to a fine not exceeding $5,000.
 
-(4) Where a fine is prescribed by any regulations continued in force by [section 110](#DLM415444) or [section 122](#DLM415457) as the penalty that may be imposed for any offence, the fine so prescribed and not the fine prescribed by subsection (3) is the penalty that may be imposed for the offence.
+(4) *\[Repealed\]*
 
 (5) Where any person is convicted of an offence against this Act, the court may, instead of or in addition to any fine, order the forfeiture of any trade name product, any agricultural compound, or any substance, mixture of substances, or biological compound used or intended for use as an agricultural compound, in the possession of that person.
 
@@ -2684,7 +2763,9 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 - Section 56(1A): inserted, on 18 October 2007, by [section 31(2)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970138) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 56(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 56(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(3): amended, on 8 November 2016, by [section 7(1)](../../../secondary-legislation/pco-drafted/2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808686) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 56(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(4): repealed, on 8 November 2016, by [section 7(2)](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554422) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
 
@@ -2990,87 +3071,283 @@ may issue a search warrant.
 
 <a id="DLM415152"></a>
 
-## Part 6 Protection of certain confidential information about innovative agricultural compounds
+## Part 6 Protection of confidential information about trade name products
+
+<details><summary>Amendment history</summary>
+
+- Part 6: replaced, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
 
 <a id="DLM415153"></a>
 
 #### 72 Interpretation
 
-In this Part, unless the context otherwise requires,—
+(1) In this Part, unless the context otherwise requires,—
 
-**application** means an application for registration of an agricultural compound under [section 9](#DLM415071) or for provisional registration of an agricultural compound under [section 26](#DLM415093)
+**application to authorise a new use or method of use** means an application under [section 9(2)](#DLM415071) to vary 1 or more conditions on a registered trade name product that relate to—
 
-**confidential information** includes—
+- (a) a purpose of use described in paragraph (a) or (b)(i) or (ii) of the definition of agricultural compound in [section 2(1)](#DLM414583); or
+- (b) 1 or more of the following:
+  - (i) the rate at which the product must be applied:
+  - (ii) when the product must or must not be applied:
+  - (iii) how the product must be applied:
+  - (iv) the withholding period for the product
 
-- (a) trade secrets; and
-- (b) information that has commercial value that would be, or would be likely to be, diminished by disclosure
+**confidential information** has the meaning given to it in [section 73](#DLM415168)
 
-**confidential supporting information** means confidential information given—
+**innovative TNP application** means an application under [section 9(1)](#DLM415071) or [26](#DLM415093) to register or provisionally register a trade name product that includes an active ingredient to which the following apply:
 
-- (a) in, or in relation to, an innovative agricultural compound application; and
-- (b) about the agricultural compound that is or was, as the case may be, the subject of that application
+- (a) the ingredient is referred to in the application as an active ingredient of the trade name product; and
+- (b) at the time the Director-General receives the application, the ingredient has not previously been an active ingredient of—
+  - (i) a trade name product registered under [section 21](#DLM415087); or
+  - (ii) a pesticide that was registered under the Pesticides Act 1979; or
+  - (iii) an animal remedy the manufacture or importation of which was licensed under the Animal Remedies Act 1967 (otherwise than by a provisional licence)
 
-**ingredient** includes a chemical or biological entity
+**innovative trade name product** means a trade name product registered on the granting of an innovative TNP application
 
-**innovative agricultural compound application** means an application that refers to an active ingredient—
+**non-innovative TNP application** means an application under [section 9(1)](#DLM415071) or [26](#DLM415093) to register or provisionally register a trade name product (other than an innovative TNP application)
 
-- (a) that is an active ingredient of the trade name product to which the application relates; and
-- (b) that has not, before that application is received by the Director-General, been referred to in any other application (except an application by the applicant for provisional registration under [section 26](#DLM415093) or an application by the applicant for an experimental use permit under the Pesticides Act 1979) as an active ingredient of—
-  - (i) a trade name product; or
-  - (ii) a pesticide under the Pesticides Act 1979; or
-  - (iii) an animal remedy under the Animal Remedies Act 1967
+**non-innovative trade name product** means a trade name product registered on the granting of a non-innovative TNP application
 
-**protected period** means, in relation to confidential supporting information relating to an innovative agricultural compound application, a period commencing on the date that information is received by the Director-General and ending,—
+**protected period** has the meaning given to it in [section 74](#DLM415169).
 
-- (a) where—
-  - (i) the Director-General has either registered the agricultural compound under [section 21](#DLM415087), or refused to grant such registration, in relation to the agricultural compound that is the subject of the innovative agricultural compound application; and
-  - (ii) the date of that issue or refusal is not more than 5 years after the Director-General received an application in relation to that agricultural compound,—
+(2) The grant of an experimental use permit for a pesticide under section 25 of the Pesticides Act 1979 does not constitute the registration of that pesticide for the purposes of paragraph (b)(ii) of the definition of innovative TNP application.
 
-  on the date 5 years after the date of that registration or refusal; or
+<details><summary>Amendment history</summary>
 
-- (b) in any other case, on the date 5 years after the innovative agricultural compound application to which that information relates is or was, as the case may be, received by the Director-General
+- Section 72: replaced, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
-**WTO country** means a country that is a party to the Agreement establishing the World Trade Organisation adopted at Marrakesh on the 15th day of April 1994.
+</details>
 
 <a id="DLM415168"></a>
 
-#### 73 Protection of confidential supporting information about innovative agricultural compounds
+#### 73 Meaning of confidential information
 
-Where the Director-General receives an innovative agricultural compound application and confidential supporting information, the Director-General, during the protected period in relation to that confidential supporting information,—
+(1) In this Part, **confidential information** means information received by the Director-General that—
 
-- (a) must take reasonable steps to ensure that that confidential supporting information is kept confidential to the Director-General; and
-- (b) must not use that confidential supporting information for the purposes of determining whether to grant any other application.
+- (a) is provided in support of an innovative TNP application, a non-innovative TNP application, or an application to authorise a new use or method of use; and
+- (b) is confidential information about the trade name product that is the subject of that application.
+
+(2) For the purposes of subsection (1)(b), confidential information includes—
+
+- (a) trade secrets; and
+- (b) information with a commercial value that would, or would be likely to, be diminished by disclosure of the information.
+
+<details><summary>Amendment history</summary>
+
+- Section 73: replaced, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
 
 <a id="DLM415169"></a>
 
-#### 74 Circumstances where protection under section 73 does not apply
+#### 74 Meaning of protected period
 
-(1) Notwithstanding [section 73](#DLM415168), the Director-General may, during the protected period in relation to confidential supporting information,—
+In this Part, **protected period** means,—
 
-- (a) disclose that confidential supporting information, or use that confidential supporting information for the purposes of determining whether to grant any application other than the application to which it relates or related, as the case may be,—
-  - (i) with the consent of the applicant who made the application to which the confidential supporting information relates or related; or
-  - (ii) if that disclosure or use is, in the opinion of the Director-General, necessary to protect the health or safety of members of the public; or
-- (b) disclose that confidential supporting information to—
-  - (i) a government department or statutory body for the purposes of that government department or statutory body; or
-  - (ii) an advisor for the purposes of obtaining advice about the agricultural compound to which the information relates,—
+- (a) for confidential information supporting an innovative TNP application made under [section 9(1)](#DLM415071), the period specified in [section 74B](#DLM7027952):
+- (b) for confidential information supporting an innovative TNP application made under [section 26](#DLM415093), the period specified in [section 74C](#DLM7027961):
+- (c) for confidential information supporting an application to authorise a new use or method of use for an innovative trade name product, the period specified in [section 74D](#DLM7027964):
+- (d) for confidential information supporting a non-innovative TNP application made under [section 9(1)](#DLM415071), the period specified in [section 74E](#DLM7027969):
+- (e) for confidential information supporting a non-innovative TNP application made under [section 26](#DLM415093), the period specified in [section 74F](#DLM7027977):
+- (f) for confidential information supporting an application to authorise a new use or method of use for a non-innovative trade name product, the period specified in [section 74G](#DLM7027982).
 
-  if, in the opinion of the Director-General, the government department, statutory body, or advisor, as the case may be, will take reasonable steps to ensure that information is kept confidential; or
+<details><summary>Amendment history</summary>
 
-- (c) disclose that confidential supporting information to—
-  - (i) the World Health Organisation:
-  - (ii) the Office International des Epizooties:
-  - (iii) the Food and Agriculture Organisation:
-  - (iv) a regulatory agency of a WTO country:
-  - (v) a person or organisation, or a person or organisation within a class or classes of persons or organisations specified in regulations,—
+- Section 74: replaced, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
-  if in the opinion of the Director-General, those persons, agencies, or organisations, as the case may be, will take reasonable steps to ensure that information is kept confidential.
+</details>
 
-(2) The power to grant consent under subparagraph (i) of subsection (1)(a) may be exercised by a person other than the applicant referred to in that subparagraph if—
+### Director-General must protect confidential information during protected period
 
-- (a) that applicant—
-  - (i) has notified the Director-General in writing that that other person may grant that consent; and
-  - (ii) has not notified the Director-General in writing that that person’s authority to grant that consent has been withdrawn; or
-- (b) that applicant’s rights in respect of the relevant confidential supporting information have been transferred to that person and the applicant or that person has notified the Director-General in writing of the transfer.
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+<a id="DLM7027986"></a>
+
+#### 74A Director-General must protect confidential information during protected period
+
+(1) The Director-General must, during the protected period that applies to confidential information,—
+
+- (a) take reasonable steps to ensure that the confidential information is kept confidential to the Director-General; and
+- (b) not use the confidential information in determining whether to grant any other innovative TNP application, non-innovative TNP application, or application to authorise a new use or method of use.
+
+(2) This section is subject to [section 74H](#DLM7027984).
+
+<details><summary>Amendment history</summary>
+
+- Section 74A: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+### Protected periods for information about innovative trade name products
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+<a id="DLM7027952"></a>
+
+#### 74B Innovative TNP application for full registration
+
+(1) The protected period for confidential information supporting an innovative TNP application under [section 9(1)](#DLM415071) starts when the Director-General receives the application.
+
+(2) The protected period ends on the date that is 10 years after the date on which the Director-General grants or refuses to grant the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 74B: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+<a id="DLM7027961"></a>
+
+#### 74C Innovative TNP application for provisional registration
+
+(1) The protected period for confidential information supporting an innovative TNP application under [section 26](#DLM415093) starts when the Director-General receives the application.
+
+(2) The protected period ends on the date that is 5 years after the date on which the Director-General grants or refuses to grant the application, unless subsection (3) applies.
+
+(3) The protected period continues until the end of the protected period for confidential information supporting an innovative TNP application subsequently made under [section 9(1)](#DLM415071) if—
+
+- (a) the application under [section 9(1)](#DLM415071) is for the same trade name product; and
+- (b) the confidential information given in support of the application under [section 26](#DLM415093) is also given in support of the application under [section 9(1)](#DLM415071); and
+- (c) the confidential information supporting the application under [section 9(1)](#DLM415071) is received by the Director-General before the period specified in subsection (2) expires.
+
+<details><summary>Amendment history</summary>
+
+- Section 74C: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+<a id="DLM7027964"></a>
+
+#### 74D Application to authorise new use or method of use
+
+(1) The protected period for confidential information supporting an application to authorise a new use or method of use for an innovative trade name product starts when the Director-General receives the application.
+
+(2) The protected period ends on the later of—
+
+- (a) the end date of the protected period for confidential information supporting the innovative TNP application that resulted in the registration of the product; and
+- (b) the date that is 5 years after the date on which the Director-General grants or refuses to grant the application to authorise a new use or method of use.
+
+<details><summary>Amendment history</summary>
+
+- Section 74D: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+### Protected periods for information about non-innovative trade name products
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+<a id="DLM7027969"></a>
+
+#### 74E Non-innovative TNP application for full registration
+
+(1) The protected period for confidential information supporting a non-innovative TNP application under [section 9(1)](#DLM415071) starts when the Director-General receives the application.
+
+(2) The protected period ends on the date that is 5 years after the date on which the Director-General grants or refuses to grant the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 74E: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+<a id="DLM7027977"></a>
+
+#### 74F Non-innovative TNP application for provisional registration
+
+(1) The protected period for confidential information supporting a non-innovative TNP application under [section 26](#DLM415093) starts when the Director-General receives the application.
+
+(2) The protected period ends on the date that is 5 years after the date on which the Director-General grants or refuses to grant the application, unless subsection (3) applies.
+
+(3) The protected period continues until the end of the protected period for confidential information supporting a non-innovative TNP application subsequently made under [section 9(1)](#DLM415071) if—
+
+- (a) the application under [section 9(1)](#DLM415071) is for the same trade name product; and
+- (b) the confidential information given in support of the application under section 26 is also given in support of the application under [section 9(1)](#DLM415071); and
+- (c) the confidential information supporting the application under [section 9(1)](#DLM415071) is received by the Director-General before the period specified in subsection (2) expires.
+
+<details><summary>Amendment history</summary>
+
+- Section 74F: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+<a id="DLM7027982"></a>
+
+#### 74G Application to authorise new use or method of use
+
+(1) The protected period for confidential information supporting an application to authorise a new use or method of use for a non-innovative trade name product starts when the Director-General receives the application.
+
+(2) The protected period ends on the date that is 5 years after the date on which the Director-General grants or refuses to grant the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 74G: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+### Director-General may disclose or use confidential information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
+
+<a id="DLM7027984"></a>
+
+#### 74H Director-General may disclose or use confidential information
+
+(1) In this section, **application** means an innovative TNP application, a non-innovative TNP application, or an application to authorise a new use or method of use.
+
+(2) Despite [section 74A](#DLM7027986), the Director-General may, during a protected period, disclose or use confidential information in accordance with this section.
+
+(3) The Director-General may disclose the information, or use it in determining whether to grant an application other than the application to which the information relates or related, if—
+
+- (a) the applicant who made the application to which the information relates or related has consented in writing to the disclosure or use of the information; or
+- (b) the Director-General forms the opinion that the disclosure or use is necessary to protect the health or safety of members of the public.
+
+(4) The Director-General may disclose the confidential information to 1 or more of the following persons or organisations if the Director-General is of the opinion that they will take reasonable steps to ensure that they will not disclose the information to any other person:
+
+- (a) a government department or statutory body for the purposes of that government department or statutory body:
+- (b) an adviser for the purposes of obtaining advice about the agricultural compound to which the information relates:
+- (c) the World Health Organization:
+- (d) the Office International des Epizooties:
+- (e) the Food and Agriculture Organization:
+- (f) a regulatory agency of a country that is a party to the Agreement Establishing the World Trade Organization adopted at Marrakesh on 15 April 1994 (commonly known as a WTO country):
+- (g) a prescribed person or organisation or a person or an organisation within a prescribed class or prescribed classes of persons or organisations.
+
+(5) For the purposes of subsection (3)(a), a person other than the applicant may grant consent to the disclosure or use of the confidential information if—
+
+- (a) the applicant has notified the Director-General in writing that the person may grant consent (and the applicant has not withdrawn that permission); or
+- (b) the applicant’s rights in respect of the information have been transferred to the person and the applicant or the person has notified the Director-General in writing of the transfer.
+
+<details><summary>Amendment history</summary>
+
+- Section 74H: inserted, on 8 November 2016, by [section 8](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554423) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
+
+</details>
 
 <a id="DLM415170"></a>
 
@@ -3111,7 +3388,7 @@ Where the Director-General receives an innovative agricultural compound applicat
 - (he) prescribing fees, charges, or levies for the purposes of this Act in accordance with the requirements for regulations made under [section 81D](#DLM1102999) or [81E](#DLM1103801), including—
   - (i) fees or charges for applications, renewals, or related matters under this Act (for example, for applications for registration or certificates of compliance under [Part 2](#DLM415061) or for applications for recognition under [Part 3A](#DLM4724142)):
   - (ii) fees, charges, or levies that are payable on an ongoing basis by a person given a particular status under this Act (for example, for ongoing recognition under [Part 3A](#DLM4724142)):
-- (i) prescribing persons, organisations, or classes of persons or organisations for the purposes of [section 74(1)(c)](#DLM415169):
+- (i) prescribing persons, organisations, or classes of persons or organisations for the purposes of [section 74H(4)(g)](#DLM7027984):
 - (j) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 (1A) Regulations made under this section—
@@ -3144,6 +3421,7 @@ Where the Director-General receives an innovative agricultural compound applicat
 - Section 75(1)(hc): inserted, on 31 August 2012, by [section 16(2)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453115) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 75(1)(hd): inserted, on 31 August 2012, by [section 16(2)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453115) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 75(1)(he): inserted, on 31 August 2012, by [section 16(2)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453115) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 75(1)(i): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 75(1A): inserted, on 18 October 2007, by [section 44(3)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970155) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 75(3A): inserted, on 18 October 2007, by [section 44(4)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970155) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
@@ -3321,7 +3599,7 @@ Where any mistake exists in the register or in any other document made or issued
 
 #### 81 Principles of cost recovery
 
-(1) The Minister and the Director-General must take all reasonable steps to ensure that the direct and indirect costs of administering this Act that are not provided for by money appropriated by Parliament for the purpose are recovered under this section and [sections 81A to 83](#DLM1102993) (referred to in this section and those sections as the **cost recovery sections**), whether by way of fees, levies, or otherwise.
+(1) The Minister and the Director-General must take all reasonable steps to ensure that the direct and indirect costs of administering this Act that are not provided for by money appropriated by Parliament for the purpose are recovered under this section and [sections 81A to 81L](#DLM1102993) (referred to in this section and those sections as the **cost recovery sections**), whether by way of fees, levies, or otherwise.
 
 (2) In determining the most appropriate method of cost recovery under [section 81A](#DLM1102993), and its level, in any particular case or class of cases of agricultural compound, business, person, or other matter, the Minister and Director-General must have regard, as far as is reasonably practicable, to the following criteria:
 
@@ -3342,6 +3620,7 @@ Where any mistake exists in the register or in any other document made or issued
 <details><summary>Amendment history</summary>
 
 - Section 81: replaced, on 18 October 2007, by [section 51](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970164) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 81(1): amended, on 8 November 2016, by [section 9](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554461) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
 
@@ -4113,15 +4392,66 @@ The enactments specified in [Schedule 2](#DLM415460) are amended in the manner i
 
 <a id="DLM415458"></a>
 
-## Schedule 1 Search warrant
+## Schedule 1 Transitional, savings, and related provisions
 
-[s 69](#DLM415149)
+[s 2A](#DLM7028517)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: repealed, on 1 October 2012, by [section 188](../2012/24-search-and-surveillance-act-2012.md#DLM4355901) of the Search and Surveillance Act 2012 (2012 No 24).
+- Schedule 1: replaced, on 8 November 2016, by [section 12](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6872316) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
+
+<a id="DLM7028520"></a>
+
+## Part 1 Provisions relating to Agricultural Compounds and Veterinary Medicines Amendment Act 2016
+
+<a id="DLM7028521"></a>
+
+#### 1 Interpretation
+
+(1) In this Part,—
+
+**commencement** means the commencement of the [Agricultural Compounds and Veterinary Medicines Amendment Act 2016](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554402)
+
+**innovative agricultural compound application** has the meaning given to it in [section 72](#DLM415153) as in force immediately before commencement.
+
+(2) A term or expression used and not defined in this Part, but defined in [section 72](#DLM415153) as in force on commencement, has the meaning given to it in that section.
+
+<a id="DLM7028526"></a>
+
+#### 2 Application of amendments
+
+(1) The amendments made by the [Agricultural Compounds and Veterinary Medicines Amendment Act 2016](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554402) apply to the following applications or decisions only if they are made on or after commencement:
+
+- (a) an innovative TNP application:
+- (b) a non-innovative TNP application:
+- (c) an application to authorise a new use or method of use:
+- (d) a decision under [section 29](#DLM415098) or [30](#DLM415099) to reassess a registered trade name product.
+
+(2) [Part 6](#DLM415152) as in force immediately before commencement continues to apply to an innovative agricultural compound application made before commencement.
+
+<a id="DLM7028527"></a>
+
+#### 3 Certain applications to authorise new uses or methods of use
+
+**Innovative trade name products**
+
+(1) Subclause (2) applies to an application to authorise a new use or method of use made—
+
+- (a) on or after commencement; but
+- (b) in respect of a trade name product registered on the granting of an innovative agricultural compound application made before commencement.
+
+(2) [Part 6](#DLM415152) as in force on commencement applies to the application as if it were made in respect of an innovative trade name product.
+
+**Non-innovative trade name products**
+
+(3) Subclause (4) applies to an application to authorise a new use or method of use made—
+
+- (a) on or after commencement; but
+- (b) in respect of a trade name product registered on the granting of an application (other than an innovative agricultural compound application) made under [section 9(1)](#DLM415071) before commencement.
+
+(4) [Part 6](#DLM415152) as in force on commencement applies to the application as if it were made in respect of a non-innovative trade name product.
 
 <a id="DLM415460"></a>
 
@@ -4465,6 +4795,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Agricultural Compounds and Veterinary Medicines Amendment Act 2016](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554402) (2016 No 82)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
