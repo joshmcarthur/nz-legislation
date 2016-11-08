@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2016-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 8 November 2016
 
 **Assent:** 16 September 2008
 
@@ -1395,6 +1395,148 @@ If in the Governor-General’s opinion special circumstances require that no con
 
 1958 No 109 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
 
+<a id="DLM7027800"></a>
+
+## Part 4A Cost recovery
+
+<details><summary>Amendment history</summary>
+
+- Part 4A: inserted, on 8 November 2016, by [section 4](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117716) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+
+</details>
+
+<a id="DLM7027801"></a>
+
+#### 79A Purpose of this Part
+
+The purpose of this Part is to enable the Police to recover its costs in respect of the provision of certain policing services.
+
+<details><summary>Amendment history</summary>
+
+- Section 79A: inserted, on 8 November 2016, by [section 4](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117716) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+
+</details>
+
+<a id="DLM7027802"></a>
+
+#### 79B Policing services that may be subject to cost recovery
+
+(1) The Minister may recommend a regulation under [section 102A](#DLM7027809) only if the Minister is satisfied that the policing service in question is a demand service.
+
+(2) For the purposes of this section, **demand service**—
+
+- (a) means a service that—
+  - (i) constitutes policing; and
+  - (ii) is provided only on the request of an individual or organisation; and
+  - (iii) is provided to the individual or organisation requesting it and is of direct benefit to that individual or organisation (even though provision of the service may also be of indirect benefit to the public as a whole); but
+- (b) does not include—
+  - (i) the response of the Police to calls for service relating to potential offending:
+  - (ii) the conduct of criminal investigations:
+  - (iii) the prosecution of criminal offences.
+
+(3) Without limiting the generality of subsection (2), an example of a demand service is the provision of vetting services by the Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 79B: inserted, on 8 November 2016, by [section 4](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117716) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+
+</details>
+
+<a id="DLM7027804"></a>
+
+#### 79C Criteria for cost recovery
+
+The Minister may recommend a regulation under [section 102A(a)](#DLM7027809) only if the Minister is satisfied that the fee or charge in question is consistent with the following criteria:
+
+- (a) subject to the provisions of [section 79E](#DLM7027806), the fee or charge recovers no more than the actual and reasonable costs (including both direct and indirect costs) of the service to which the fee or charge relates; and
+- (b) the fee or charge for the service or class of services to which the fee or charge relates is generally obtained from the users or beneficiaries of the service or class of services at a level commensurate, as far as practicable, with their use of the service; and
+- (c) the costs of the service to which the fee or charge relates are efficiently incurred; that is, the service delivers the maximum benefit at the minimum cost; and
+- (d) the relationship between the costs of the service to which the fee or charge relates and the nature and duration of the service is clear.
+
+<details><summary>Amendment history</summary>
+
+- Section 79C: inserted, on 8 November 2016, by [section 4](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117716) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+
+</details>
+
+<a id="DLM7027805"></a>
+
+#### 79D Consultation
+
+(1) The Minister may recommend a regulation under [section 102A(a)](#DLM7027809) only if the Minister is satisfied that the Commissioner has done everything reasonable on his or her part to consult the persons or organisations (or representatives of those organisations) that appear to the Commissioner to be affected or likely to be affected by the fee or charge.
+
+(2) The process for consultation must, to the extent practicable in the circumstances, include—
+
+- (a) the giving of appropriate notice of the intention to make the regulation and of the contents of the proposed regulation; and
+- (b) a reasonable opportunity for interested persons to make submissions; and
+- (c) the adequate and appropriate consideration of those submissions.
+
+(3) A failure to comply with this section does not affect the validity of any regulations made under [section 102A](#DLM7027809).
+
+<details><summary>Amendment history</summary>
+
+- Section 79D: inserted, on 8 November 2016, by [section 4](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117716) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+
+</details>
+
+<a id="DLM7027806"></a>
+
+#### 79E Methods of cost recovery
+
+(1) Regulations for the recovery of costs may provide for the following:
+
+- (a) fixed fees or charges:
+- (b) fees or charges based on a scale or formula or at a rate determined on an hourly or other unit basis:
+- (c) the recovery by way of a fee or charge of estimated actual and reasonable costs expended in or associated with the performance of a policing service:
+- (d) fees or charges based on costs incurred from charges by third parties:
+- (e) any combination of the above.
+
+(2) Without limiting the way in which a fee or charge may be set, a fee or charge may be set at a level or in a way that—
+
+- (a) is determined by calculations that involve an averaging of costs or potential costs:
+- (b) takes into account costs or potential costs of services that are not to be provided directly to the person who pays the fee or charge but that are an indirect or potential cost arising from the delivery of the service in question to a class of persons or all persons who use the service:
+- (c) takes into account indirect costs, which include the costs and potential costs of support, maintenance, and development associated with provision of the service.
+
+2009 No 51 [s 393(6)](../2009/51-immigration-act-2009.md#DLM1441224)
+
+<details><summary>Amendment history</summary>
+
+- Section 79E: inserted, on 8 November 2016, by [section 4](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117716) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+
+</details>
+
+<a id="DLM7027807"></a>
+
+#### 79F Payment of fee or charge
+
+(1) A fee or charge prescribed by regulations made under this Act is payable at the time prescribed in respect of a particular service, whether that time is before, during, or after completion of the relevant service.
+
+(2) All fees and charges prescribed by regulations made under this Act and received by the Police or any other government agency must be paid into a Departmental Bank Account.
+
+2009 No 51 [s 393(7), (10)](../2009/51-immigration-act-2009.md#DLM1441224)
+
+<details><summary>Amendment history</summary>
+
+- Section 79F: inserted, on 8 November 2016, by [section 4](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117716) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+
+</details>
+
+<a id="DLM7027808"></a>
+
+#### 79G Exemptions, waivers, and refunds
+
+(1) Regulations made under this Act may provide for exemptions from, or waivers or refunds of, any fee or charge prescribed by regulations made under this Act, in whole or in part, in any class of case.
+
+(2) Regulations made under this Act may authorise the Commissioner, as he or she thinks fit in the circumstances specified in those regulations, to exempt, waive, or refund the whole or any part of a fee or charge prescribed by regulations made under this Act.
+
+2009 No 51 [s 395](../2009/51-immigration-act-2009.md#DLM1441226)
+
+<details><summary>Amendment history</summary>
+
+- Section 79G: inserted, on 8 November 2016, by [section 4](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117716) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+
+</details>
+
 <a id="DLM1102298"></a>
 
 ## Part 5 Biometric information, international policing, and other miscellaneous provisions
@@ -1916,6 +2058,23 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (e) providing for matters relating to the governance and conduct of Police employees outside New Zealand, whether as part of an overseas operation within the meaning of [section 86](#DLM1102314) or as an employee within the meaning of [section 91](#DLM1102322):
 - (f) providing for such other matters as are contemplated by or necessary for giving effect to the provisions of this Act and for its due administration.
 
+<a id="DLM7027809"></a>
+
+#### 102A Regulations relating to cost recovery
+
+The Governor-General may, by Order in Council,—
+
+- (a) on the recommendation of the Minister made after due consultation in accordance with [section 79D](#DLM7027805), make regulations prescribing fees or charges for specified demand services in accordance with the provisions of [Part 4A](#DLM7027800):
+- (b) make regulations prescribing the time when a fee or charge prescribed under this Act becomes payable:
+- (c) make regulations providing for exemptions from, or waivers or refunds of, any fee or charge prescribed under this Act, in whole or in part, in any class of case:
+- (d) make regulations authorising the Commissioner, as he or she thinks fit in the circumstances specified in those regulations, to exempt, waive, or refund the whole or any part of a fee or charge prescribed by regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 102A: inserted, on 8 November 2016, by [section 5](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117727) of the Policing (Cost Recovery) Amendment Act 2016 (2016 No 81).
+
+</details>
+
 ### Transitional and savings provisions
 
 <a id="DLM1102342"></a>
@@ -2287,11 +2446,11 @@ The Schedule 1C set out in [Schedule 3](#DLM1102407) of this Act is inserted aft
 
 #### 130 Consequential amendments and repeals
 
-(1) The Acts specified in [Schedule 4](#DLM1102438) are amended in the manner set out in that Schedule.
+(1) The Acts specified in [Schedule 4](#DLM1102438) are amended in the manner set out in that schedule.
 
 (2) [Section 46F(2)(b)(i)](../1964/75-burial-and-cremation-act-1964.md#DLM355078) of the Burial and Cremation Act 1964 is amended by omitting “member of the police” and substituting “constable”.
 
-(3) The regulations specified in [Schedule 5](#DLM1102486) are amended in the manner set out in that Schedule.
+(3) The regulations specified in [Schedule 5](#DLM1102486) are amended in the manner set out in that schedule.
 
 (4) The enactments specified in [Part 1](#DLM1102496) of Schedule 6 are repealed.
 
@@ -2867,7 +3026,7 @@ Section 19(3)(c): omit “member of the police” and substitute “Police emplo
 
 <a id="DLM1102448"></a>
 
-#### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 64)
+#### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
 
 Definition of **constable** in section 2: repeal and substitute:
 
@@ -3252,7 +3411,7 @@ Form D in Schedule 1: omit “Rank” and substitute “Level of position”.
 
 <a id="DLM1102490"></a>
 
-#### [Evidence Regulation 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) (SR 2007/204)
+#### [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) (SR 2007/204)
 
 Form in the Schedule: omit “Designation/rank” and substitute “Designation/level of position”.
 
@@ -3341,6 +3500,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Policing (Cost Recovery) Amendment Act 2016](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117702) (2016 No 81)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
