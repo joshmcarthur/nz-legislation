@@ -2,16 +2,16 @@
 title: "Auckland Agricultural Pastoral and Industrial Shows Board Act 1972"
 work: "act/private/1972/4"
 number: "1972 No 4"
-assent: "1972-10-20"
+assent: "1972-10-19"
 ---
 
 <a id="DLM107086"></a>
 
 # Auckland Agricultural Pastoral and Industrial Shows Board Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/private/1972/4/en/2014-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/private/1972/4/en/2016-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2014
+**Version as at:** 11 November 2016
 
 **Assent:** 20 October 1972
 
@@ -234,18 +234,18 @@ All those the assets of whatsoever kind of the joint venture between the 2 const
 
 ### Part 1 Constitution of Board
 
-- (1) The Board shall consist of 14 members as follows:
+- (1) The Board shall consist of 12 members as follows:
   - (a) The President from time to time of the Auckland Agricultural and Pastoral Association.
   - (b) The President from time to time of the Auckland Manufacturers Association Incorporated.
-  - (c) 6 persons appointed by the Council of the Auckland Agricultural and Pastoral Association.
-  - (d) 6 persons appointed by the Council of the Auckland Manufacturers Association Incorporated.
+  - (c) Five persons appointed by the Council of the Auckland Agricultural and Pastoral Association.
+  - (d) Five persons appointed by the Council of the Auckland Manufacturers Association Incorporated.
   - (e) The said appointors shall have power at any time and from time to time to cancel any appointment and make a fresh appointment.
 
   At the expiration of 2 years computed as from the date of the passing of this Act and annually thereafter, 3 members from each of the groups (c) and (d) shall retire but shall be eligible for reappointment. The order of retirement in each group shall be governed by the length of service, but in cases where this presents difficulty of application, ballot shall be resorted to, it being the intention of this Act that each nominee shall hold office continuously for at least 2 years before being required to retire.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1 clause 1: replaced, on 21 March 2014, by notification in the *Gazette* 2014, p 919.
+- Schedule 2 Part 1 clause 1: replaced, on 11 November 2016, by notice published in the *Gazette* on 10 November 2016, 2016-go6283.
 
 </details>
 
@@ -439,6 +439,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Amendment to the Second Schedule to the Auckland Agricultural Pastoral and Industrial Shows Board Act 1972 (Notice No. MPI 673) (*Gazette* 2016-go6283)
 
 *Gazette* 2014, p 919
 
