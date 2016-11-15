@@ -9,7 +9,7 @@ assent: "2016-11-15"
 
 # Civil Defence Emergency Management Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/88/en/2016-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/88/en/2016-11-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 15 November 2016
 
@@ -515,7 +515,7 @@ After [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 >
 > (9) If a local transition period is extended a third or further time,—
 >
-> - (a) the person (other than the Minister) who extends the period must give the Minister a copy of the notice at the same time as notifying the public of that extension under section 94F(4)(ab); and
+> - (a) the person (other than the Minister) who extends the period must give the Minister a copy of the notice at the same time as notifying the public of that extension under section 94F(4); and
 > - (b) the Minister must advise the House of Representatives as soon as practicable.
 >
 > #### 94E Termination of transition periods
