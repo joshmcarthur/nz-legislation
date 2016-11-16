@@ -9,17 +9,17 @@ assent: "1943-08-26"
 
 # Papawai and Kaikokirikiri Trusts Act 1943
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1943/3-papawai-and-kaikokirikiri-trusts-act-1943.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1943/3-papawai-and-kaikokirikiri-trusts-act-1943.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1943/3-papawai-and-kaikokirikiri-trusts-act-1943.md) · [Official version](https://www.legislation.govt.nz/act/private/1943/3/en/1992-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1943/3-papawai-and-kaikokirikiri-trusts-act-1943.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1943/3-papawai-and-kaikokirikiri-trusts-act-1943.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1943/3-papawai-and-kaikokirikiri-trusts-act-1943.md) · [Official version](https://www.legislation.govt.nz/act/private/1943/3/en/2016-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 1992
+**Version as at:** 16 November 2016
 
 **Assent:** 26 August 1943
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 An Act to incorporate a new Board to hold the property now held by the Papawai and Kaikokirikiri Trusts Board, and to vary the trusts upon which that property is held
 
@@ -45,11 +45,14 @@ This Act may be cited as the Papawai and Kaikokirikiri Trusts Act 1943 and shall
 
 In this Act, unless the context otherwise requires,—
 
+**Bishop of Te Upoko o Te Ika**—
+
+- (a) means the Bishop appointed under that title by the Anglican Church in Aotearoa, New Zealand and Polynesia, commonly known as the Church of England, or the Bishop of any replacement diocese; and
+- (b) includes any person acting as the Bishop when the Bishop is, for any reason, unavailable
+
 **Board** means the Papawai and Kaikokirikiri Trusts Board established under this Act
 
-**Church of England** means the Church of the Province of New Zealand, commonly called the Church of England
-
-**financial year** means a period of 12 months ending on 31 March in any year
+**financial year** means a period of 12 months ending on the day in any year that the Board determines
 
 **Minister** means the Minister of Education
 
@@ -57,9 +60,14 @@ In this Act, unless the context otherwise requires,—
 
 **scholarship** means a scholarship granted under this Act, and includes a bursary.
 
+**tangata whenua of Wairarapa** means an individual who has a whakapapa to the tīpuna rangatira who established historical kinship groups in Wairarapa
+
 <details><summary>Amendment history</summary>
 
-- Section 2 **financial year**: amended, on 1 November 1946, by section 2 of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
+- Section 2 **Bishop of Te Upoko o Te Ika**: inserted, on 16 November 2016, by [section 4(2)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674212) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 2 **Church of England**: repealed, on 16 November 2016, by [section 4(1)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674212) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 2 **financial year**: replaced, on 16 November 2016, by [section 4(2)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674212) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 2 **tangata whenua of Wairarapa**: inserted, on 16 November 2016, by [section 4(2)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674212) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
 
 </details>
 
@@ -77,56 +85,77 @@ In this Act, unless the context otherwise requires,—
 
 #### 4 Members of Board
 
-(1) The Board shall consist of 10 members to be appointed by the Governor-General, of whom—
+(1) The Board must have 8 members, consisting of—
 
-- (a) 5 members, one of whom shall be a Maori, shall be appointed on the recommendation of the Diocesan Trusts Board of the Diocese of Wellington established under Canon of the General Synod of the Church of England:
-- (b) 4 members, being Maoris or the descendants of Maoris, shall be appointed on the recommendation of the Maori Land Court:
-- (c) 1 member shall be appointed on the recommendation of the Minister.
+- (a) 4 members appointed by the Bishop of Te Upoko o Te Ika; and
+- (b) 4 members, being tangata whenua of Wairarapa, appointed or elected by tangata whenua of Wairarapa in accordance with a process adopted and publicly notified by the Board.
 
-(2) Before making any recommendation under paragraph (b) of subsection (1), the Maori Land Court shall ascertain as far as it deems practicable the wishes of the members of the Ngatikahungunu Tribe residing in the Wairarapa district south of a straight line passing through Akitio and Pahiatua.
+(2) The chairperson of the Board—
 
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) The members of the Board shall come into office on the date on which their appointments take effect, and, unless their offices are sooner vacated, shall continue in office until their successors come into office. Retiring members of the Board shall be eligible for reappointment.
+- (a) must be a member of the Board; and
+- (b) must be appointed annually at the first meeting of the Board following its annual general meeting; and
+- (c) may hold office until the end of the next annual general meeting.
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1): amended, on 1 November 1946, by section 3(a) of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
-- Section 4(1)(a): amended, on 1 November 1946, by section 3(b) of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
-- Section 4(1)(b): amended, on 27 November 1947, pursuant to [section 9(2)(a)](../../public/1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 4(1)(b): amended, on 1 November 1946, by section 3(c) of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
-- Section 4(2): amended, on 27 November 1947, pursuant to [section 9(2)(a)](../../public/1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 4(3): repealed, on 1 November 1946, by section 3(d) of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
-- Section 4(4): repealed, on 1 November 1946, by section 3(d) of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
+- Section 4: replaced, on 16 November 2016, by [section 5](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674224) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+
+</details>
+
+<a id="DLM7035901"></a>
+
+#### 4A Term of office
+
+(1) Despite anything in [section 4](#DLM98253),—
+
+- (a) the members of the Board holding office on the commencement of this section continue to hold office until the end of the annual general meeting of the Board held in 2017; and
+- (b) the Bishop of Te Upoko o Te Ika must, in relation to members of the Board to be appointed in 2017 under [section 4(1)(a)](#DLM98253), appoint—
+  - (i) 1 person to hold office for a term of 4 years; and
+  - (ii) 1 person to hold office for a term of 3 years; and
+  - (iii) 1 person to hold office for a term of 2 years; and
+  - (iv) 1 person to hold office for a term of 1 year; and
+- (c) the tangata whenua of Wairarapa must, in relation to members of the Board to be appointed or elected in 2017 under [section 4(1)(b)](#DLM98253), appoint or elect—
+  - (i) 1 person to hold office for a term of 4 years; and
+  - (ii) 1 person to hold office for a term of 3 years; and
+  - (iii) 1 person to hold office for a term of 2 years; and
+  - (iv) 1 person to hold office for a term of 1 year.
+
+(2) A member of the Board whose term has expired ceases to be a member of the Board but is, if still qualified, eligible to hold office again.
+
+(3) When the term of office of any member of the Board expires, the office must be filled in the manner in which the office was originally filled under [section 4](#DLM98253).
+
+(4) A person who takes office as a member of the Board under [section 4](#DLM98253) after 2017 may hold office for a term of 4 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 16 November 2016, by [section 5](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674224) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
 
 </details>
 
 <a id="DLM98259"></a>
 
-#### 5 Vacancies in membership of Board
+#### 5 Vacancies
 
-(1) The office of any member of the Board shall be vacated if the member—
+(1) The office of a member of the Board becomes vacant if the member—
 
 - (a) dies; or
-- (b) resigns his office by notice in writing to the Board; or
-- (c) is absent without leave from 4 consecutive meetings of the Board; or
-- (d) becomes a bankrupt; or
-- (e) is received or detained as a mentally disordered person in any hospital under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
-- (f) becomes a person subject to a property order under the [Protection of Personal and Property Rights Act 1988](../../public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
-- (g) is convicted of any crime punishable by imprisonment for a term of 1 year or upwards.
+- (b) resigns his or her office by written notice to the Board; or
+- (c) is declared bankrupt; or
+- (d) is convicted of any offence punishable by a term of imprisonment of 1 year or more; or
+- (e) becomes a person in respect of whom an order is made under [section 31](../../public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988; or
+- (f) is absent from 4 consecutive meetings of the Board without the leave of the Board.
 
-(2) On the occurrence from any cause of a vacancy in the office of a member of the Board, another person shall be appointed in the same manner as the vacating member to be a member of the Board in his place. Every such appointment shall be made for the unexpired portion of the term for which the vacating member was appointed.
+(2) A member of the Board is to be treated as absent with the leave of the Board while the member is subject to a temporary order under [section 30](../../public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988.
 
-(3) The powers of the Board shall not be affected by any vacancy in the membership of the Board.
+(3) When the office of any member of the Board becomes vacant, the vacancy must be filled in the manner in which that office was originally filled.
+
+(4) A person who takes office as a member of the Board under subsection (3) may hold office for the residue of the term for which his or her predecessor would have held office if the vacancy had not occurred.
+
+(5) A vacancy does not affect the powers of the Board, provided that the Board has a quorum.
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1)(e): amended, on 1 November 1992, pursuant to [section 137(1)](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
-- Section 5(1)(e): amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
-- Section 5(1)(e): amended, on 1 April 1970, pursuant to section 129(5) of the Mental Health Act 1969 (1969 No 16).
-- Section 5(1)(f): amended, on 1 October 1988, pursuant to [section 117(3)](../../public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 5: replaced, on 16 November 2016, by [section 5](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674224) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
 
 </details>
 
@@ -146,30 +175,44 @@ In this Act, unless the context otherwise requires,—
 
 #### 7 Meetings of Board
 
-(1) Meetings of the Board shall be held at such times and places as the Board or the Chairman from time to time determines.
+(1) Meetings of the Board shall be held at such times and places as the Board or the Chairperson from time to time determines.
 
-(1A) Any 3 members of the Board may at any time by notice given in writing to the Chairman of the Board require the Chairman to call a special meeting of the Board, and thereupon the Chairman shall call a special meeting of the Board to be held not later than 1 month after the day on which he received the notice.
+(1A) Any 3 members of the Board may at any time by notice given in writing to the Chairperson of the Board require the Chairperson to call a special meeting of the Board, and thereupon the Chairperson shall call a special meeting of the Board to be held not later than 1 month after the day on which he received the notice.
 
-(2) At any meeting of the Board 6 members shall form a quorum.
+(2) At any meeting of the Board 5 members shall form a quorum.
 
 (3) All questions before the Board shall be decided by a majority of the valid votes recorded thereon.
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1): amended, on 16 November 2016, by [section 6(1)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674225) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
 - Section 7(1A): inserted, on 1 November 1946, by section 5(a) of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
-- Section 7(2): amended, on 1 November 1946, by section 5(b) of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
+- Section 7(1A): amended, on 16 November 2016, by [section 6(2)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674225)of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 7(2): amended, on 16 November 2016, by [section 6(3)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674225)of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
 
 </details>
 
 <a id="DLM98268"></a>
 
-#### 8 Chairman and Deputy Chairman
+#### 8 Chairperson and Deputy Chairperson
 
-(1) The Board shall from time to time appoint from among such of its members as have been appointed on the recommendation of the Diocesan Trusts Board a Chairman and a Deputy Chairman of the Board. During any vacancy in the office of Chairman or whenever the Chairman is unable to act, whether by reason of absence or otherwise, the Deputy Chairman may exercise and perform all the powers and duties of the Chairman.
+(1) The Board must appoint from its members a Chairperson and a Deputy Chairperson of the Board.
 
-(2) The Chairman shall preside at every meeting of the Board at which he is present. In the absence of the Chairman and the Deputy Chairman from any meeting of the Board, the members present shall select one of their number to be the Chairman for the purposes of that meeting, and the person so selected may exercise and perform all the powers and duties of the Chairman accordingly.
+(1A) During any vacancy in the office of Chairperson, or whenever the Chairperson is unable to act, whether by reason of absence or otherwise, the Deputy Chairperson may exercise and perform all the powers and duties of the Chairperson.
 
-(3) At any meeting of the Board the Chairman shall have a deliberative vote, and in the case of an equality of votes shall also have a casting vote.
+(2) The Chairperson shall preside at every meeting of the Board at which he is present. In the absence of the Chairperson and the Deputy Chairperson from any meeting of the Board, the members present shall select one of their number to be the Chairperson for the purposes of that meeting, and the person so selected may exercise and perform all the powers and duties of the Chairperson accordingly.
+
+(3) At any meeting of the Board the Chairperson shall have a deliberative vote, and in the case of an equality of votes shall also have a casting vote.
+
+<details><summary>Amendment history</summary>
+
+- Section 8 heading: amended, on 16 November 2016, by [section 7(1)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674226) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 8(1): replaced, on 16 November 2016, by [section 7(2)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674226) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 8(1A): inserted, on 16 November 2016, by [section 7(2)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674226) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 8(2): amended, on 16 November 2016, by [section 7(3)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674226) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 8(3): amended, on 16 November 2016, by [section 7(4)](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674226) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+
+</details>
 
 <a id="DLM98269"></a>
 
@@ -185,9 +228,15 @@ Subject to the provisions of this Act, the Board may regulate its procedure in s
 
 (2) Any contract which if made between private persons must be in writing signed by the parties to be charged therewith shall, if made by the Board, be either in writing under the seal of the Board or in writing signed by 2 members of the Board on behalf of and by direction of the Board.
 
-(3) Any contract which if made between private persons may be made orally may be similarly made by or on behalf of the Board by any member acting by direction of the Board, but no oral contract shall be made involving the payment by the Board of a sum exceeding $20.
+(3) No oral contract may be made by or on behalf of the Board.
 
 (4) Notwithstanding anything in the foregoing provisions of this section, no contract made by or on behalf of the Board shall be invalid by reason only that it is not made in the manner prescribed by this section if it is made pursuant to a resolution of the Board or to give effect to a resolution of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3): replaced, on 16 November 2016, by [section 8](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674227) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+
+</details>
 
 <a id="DLM98272"></a>
 
@@ -213,24 +262,25 @@ Subject to the provisions of this Act, the Board may regulate its procedure in s
 
 (2) For the purposes of this section the net income of the Board for any financial year shall be deemed to be the income of the Board for that year after allowing for all expenses for that year and for the setting aside of such reasonable reserves as the Board may consider necessary, and shall be deemed to include any amount by which the income for that year is augmented under subsection (1).
 
-(3) The Board shall appropriate two-thirds of its net income for each financial year to a fund to be called the Church of England Schools Scholarship Fund, which fund shall be available only for the purposes specified in paragraphs (a) and (b) of subsection (4). The remaining one-third of the net income of the Board for each financial year shall be available for all the purposes specified in the said subsection (4).
+(3) The Board must appropriate income for each financial year to a fund to be called the Papawai and Kaikokirikiri Scholarship Fund, which may be available only for the following purposes:
 
-(4) Subject to the foregoing provisions of this section, the Board may from time to time apply its net income towards all or any of the following purposes:
+- (a) the provision of scholarships for the post-primary education of children who have whakapapa in relation to the tangata whenua of Wairarapa:
+- (b) the provision of books, clothing, and other equipment for the holders of scholarships, and the making of grants for those purposes and generally for the purpose of assisting the parents or guardians of any holders of scholarships to provide for their education:
+- (c) the making of grants to the governing bodies of any schools at which any such scholarships are tenable or at which any such children are educated:
+- (d) the establishment, furnishing, maintenance, and management of a school or schools in the Wairarapa district for children, including provision for residential accommodation.
 
-- (a) the provision of scholarships for the post-primary education of children of British subjects of all races, and for children of other persons being inhabitants of islands in the Pacific Ocean, but so that preference is given to boys and girls of the Ngatikahungunu Tribe residing in the Wairarapa district south of a straight line passing through Akitio and Pahiatua, and then to other Maoris or descendants of Maoris residing on the east coast of the North Island of New Zealand, and, failing such, to Maoris or descendants of Maoris of any part of New Zealand:
-- (b) the provision of books, clothing, and other equipment for the holders of such scholarships; and the making of grants for any such purpose and generally for the purpose of assisting the parents or guardians of any holders of such scholarships to provide for their education:
-- (c) the provision of books, clothing, and other equipment for any other such children; and the making of grants for any such purpose and generally for the purpose of assisting the parents or guardians of any such children to provide for their education:
-- (d) the provision, furnishing, maintenance, and management of residential accommodation for any such children in relation to their education:
-- (e) the making of grants, with the consent of the Minister, to the governing bodies of any schools at which any such scholarships are tenable or at which any such children are educated.
+(4) *\[Repealed\]*
 
-(5) The Minister shall not consent to the making of any grant under paragraph (e) of subsection (4) unless the Maori Land Court has first consented thereto. Before granting any such consent the Maori Land Court shall ascertain as far as it deems practicable the wishes of the members of the Ngatikahungunu Tribe residing in the Wairarapa district south of a straight line passing through Akitio and Pahiatua. The fact that the Minister grants any consent as aforesaid shall be conclusive evidence that the provisions of this subsection have been duly complied with.
+(5) *\[Repealed\]*
 
-(6) With the consent of the Minister, the Board may from time to time apply any moneys belonging to it in or towards the establishment, furnishing, maintenance, and management of a school or schools in the Wairarapa district for such children as aforesaid, including provision for residential accommodation, so that in the admission of pupils preference is given as provided in paragraph (a) of subsection (4).
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 12(4)(a): amended, on 1 November 1946, by section 6 of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
-- Section 12(5): amended, on 27 November 1947, pursuant to [section 9(2)(a)](../../public/1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 12(3): replaced, on 16 November 2016, by [section 9](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674228) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 12(4): repealed, on 16 November 2016, by [section 9](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674228) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 12(5): repealed, on 16 November 2016, by [section 9](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674228) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 12(6): repealed, on 16 November 2016, by [section 9](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674228) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
 
 </details>
 
@@ -242,17 +292,17 @@ Subject to the provisions of this Act, the Board may regulate its procedure in s
 
 (2) Every scholarship shall be of such value as the Board in its discretion determines, and may in such discretion be renewed from year to year with or without modification in value or conditions of tenure.
 
-(3) Scholarships awarded out of the Church of England Schools Scholarship Fund shall be held only at schools conducted by the Church of England; and, unless there is in any case reason to the contrary, preference shall be given in the case of other scholarships to schools conducted by the Church of England.
+(3) *\[Repealed\]*
 
-(4) In selecting the school at which any scholarship may be held in accordance with the last preceding subsection the Board shall give consideration to the wishes of the parents or guardians of the recipient.
+(4) *\[Repealed\]*
 
-(5) Where any parent or guardian of a selected recipient of a scholarship requests the Board to select a particular school and the Board refuses or fails to select that school, the parent or guardian may apply to the Maori Land Court for an order determining the school at which the scholarship may be held, and (subject to subsection (3)) the Court may make an order accordingly. Every such order shall be final, without any right of appeal or review. The costs of all parties of and incidental to any such application and order (as between solicitor and client) shall be paid by the Board out of its income.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 13(5): amended, on 27 November 1947, pursuant to [section 9(2)(a)](../../public/1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
-- Section 13(5): amended, on 1 November 1946, by section 7(b) of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
-- Section 13(5): amended, on 1 November 1946, by section 7(c) of the Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P)).
+- Section 13(3): repealed, on 16 November 2016, by [section 10](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674229) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 13(4): repealed, on 16 November 2016, by [section 10](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674229) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 13(5): repealed, on 16 November 2016, by [section 10](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674229) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
 
 </details>
 
@@ -260,17 +310,17 @@ Subject to the provisions of this Act, the Board may regulate its procedure in s
 
 #### 14 Powers of Board to sell or lease lands
 
-(1) The Board may from time to time—
+(1) This section applies to the lands described in the Schedule, namely, the Clareville land, the Papawai land, and the Kaikokirikiri land.
 
-- (a) with the consent of the Minister, sell the lands vested in the Board or any part thereof, either by public auction or by private contract, and upon such terms and conditions as the Board thinks fit, with power to buy in or rescind or vary any contract of sale:
-- (b) lease any lands vested in the Board, for which purpose the Board shall be deemed to be a leasing authority within the meaning of the [Public Bodies Leases Act 1969](../../public/1969/141-public-bodies-leases-act-1969.md#DLM394841), and shall be subject to the provisions of that Act.
+(2) The Board may sell the Clareville land, but not the Papawai land or the Kaikokirikiri land, by public auction or by private contract, and on the terms and conditions that the Board thinks fit, with power to buy in or rescind or vary any contract of sale.
 
-(2) The Minister shall not consent to the sale by the Board of any land that was originally acquired from any Maori tribe or hapu unless the Maori Land Court has first consented thereto. Before granting any such consent the Maori Land Court shall ascertain as far as it deems practicable the wishes of the members of the tribe or hapu concerned. The fact that the Minister grants any consent as aforesaid shall be conclusive evidence that the provisions of this subsection have been duly complied with.
+(3) To avoid doubt, the Board may not consent to the sale of or otherwise permanently alienate the Papawai land or the Kaikokirikiri land.
+
+(4) The Board may lease the Clareville land, the Papawai land, and the Kaikokirikiri land, in whole or in part, and on the terms and conditions that the Board thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1)(b): amended, on 1 January 1970, pursuant to [section 28(1)(a)](../../public/1969/141-public-bodies-leases-act-1969.md#DLM395424) of the Public Bodies Leases Act 1969 (1969 No 141).
-- Section 14(2): amended, on 27 November 1947, pursuant to [section 9(2)(a)](../../public/1947/59-maori-purposes-act-1947.md#DLM245856) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 14: replaced, on 16 November 2016, by [section 11](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674230) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
 
 </details>
 
@@ -278,15 +328,17 @@ Subject to the provisions of this Act, the Board may regulate its procedure in s
 
 #### 14A Leasing of certain Kaikokirikiri lands
 
-(1) In addition to its powers under paragraph (b) of subsection (1) of [section 14](#DLM98281), the Board may from time to time lease any farm land that forms part of its Kaikokirikiri land (as defined in the [Schedule](#DLM98293)) for a term not exceeding 7 years, with, if the Board thinks fit, a right of renewal for 1 term of the same or any shorter period at a rent to be determined by valuation in accordance with [Schedule 1](../../public/1969/141-public-bodies-leases-act-1969.md#DLM395425) of the Public Leases Act 1969, so far as it is applicable.
+(1) *\[Repealed\]*
 
 (2) If in the opinion of the Board any part of any farm land to be leased pursuant to this section may during the term of the proposed lease or of any such renewal become usable for industrial or residential purposes, the lease and any renewal lease of that land shall contain a condition to the effect that the lessee, on the expiry of 6 months' notice in writing given to him by the Board, shall surrender the lease with respect to such part of the land as may be specified in the notice, and that the rent for the balance of the land comprised in the lease after the date of the surrender shall be determined by valuation to be made in accordance with provisions in that behalf in the lease.
 
-(3) Subject to the provisions of this section, any lease granted under this section shall be deemed for the purposes of the [Public Bodies Leases Act 1969](../../public/1969/141-public-bodies-leases-act-1969.md#DLM394841) to be a tenancy granted under paragraph (a) of [section 11](../../public/1969/141-public-bodies-leases-act-1969.md#DLM394887) of that Act, and that Act shall apply accordingly.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 20 October 1972, by section 2 of the Papawai and Kaikokirikiri Trusts Amendment Act 1972 (1972 No 5 (P)).
+- Section 14A(1): repealed, on 16 November 2016, by [section 12](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674232) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 14A(3): repealed, on 16 November 2016, by [section 12](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674232) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
 
 </details>
 
@@ -294,15 +346,37 @@ Subject to the provisions of this Act, the Board may regulate its procedure in s
 
 #### 15 Investment of trust funds, etc
 
-(1) Any moneys belonging to the Board and available for investment may be invested in any investments for the time being authorised by law for the investment of trust funds, or, with the consent of the Minister, in the purchase of lands. Subject to the last preceding section, any such investments may be varied from time to time.
+(1) Any moneys belonging to the Board and available for investment may be invested in any investments for the time being authorised by law for the investment of trust funds.
+
+(1A) Subject to [section 14A](#DLM98284), any investment made under subsection (1) may be varied from time to time.
 
 (2) The farming operations heretofore carried on by the old Board are hereby validated, and the Board established under this Act may carry on upon any land vested in it the business of farming in all or any of its branches until the Board can in its discretion conveniently lease the land and dispose of the stock. The Board may use such portion of its income as it considers necessary for the carrying on of any such farming operations.
 
+<details><summary>Amendment history</summary>
+
+- Section 15(1): replaced, on 16 November 2016, by [section 13](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674233) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+- Section 15(1A): inserted, on 16 November 2016, by [section 13](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674233) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+
+</details>
+
 <a id="DLM98287"></a>
 
-#### 16 Travelling expenses
+#### 16 Payments for attending business meetings of Board and its subcommittees
 
-The members of the Board shall be entitled to receive from the funds of the Board a refund of all moneys reasonably expended by them in respect of their attendance at meetings of the Board or otherwise in transacting the business of the Board.
+(1) The members of the Board are entitled to receive payment from the funds of the Board for any reasonable travelling, accommodation, and other expenses that they incur to attend—
+
+- (a) business meetings of the Board; and
+- (b) business meetings of any subcommittees of the Board.
+
+(2) The members of the Board may also be paid a meeting fee or honoraria that the Board has approved at its annual general meeting.
+
+(3) However, no meeting fee or honoraria may be payable to a member of the Board if that member has determined or materially influenced the amount of the meeting fee or honoraria.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: replaced, on 16 November 2016, by [section 14](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674234) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+
+</details>
 
 <a id="DLM98288"></a>
 
@@ -318,7 +392,13 @@ The Board shall cause proper books of account to be kept for all matters relatin
 
 (2) The report shall contain a statement of the total assets and liabilities as at the end of the year, together with an account of receipts and payments and of income and expenditure showing the financial transactions for the year.
 
-(3) Copies of the report shall be furnished to the Minister, to the Synod of the Diocese of Wellington, and to the General Synod of the Church of England.
+(3) Copies of the report must be provided to the Bishop of Te Upoko o Te Ika.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(3): replaced, on 16 November 2016, by [section 15](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674236) of the Papawai and Kaikokirikiri Trusts Amendment Act 2016 (2016 No 3 (P)).
+
+</details>
 
 <a id="DLM98290"></a>
 
@@ -362,63 +442,26 @@ All those parcels of land containing together 177 acres 2 roods and 25.4 perches
 
 All that piece of land situated in the Taratahi Plain, Wairarapa District, containing 150 acres, more or less, which said piece of land comprises Section 85 and part of Section 86 on the public map of the said Taratahi Plain deposited in the office of the Commissioner of Crown Lands at Wellington, being the whole of the land comprised in certificate of title, Vol 9, folio 40, Wellington Registry.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Papawai and Kaikokirikiri Trusts Act 1943. The reprint incorporates all the amendments to the Act as at 1 November 1992, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Papawai and Kaikokirikiri Trusts Act 1943 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): [section 137(1)](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250)
-
-Protection of Personal and Property Rights Act 1988 (1988 No 4): [section 117(3)](../../public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108)
+[Papawai and Kaikokirikiri Trusts Amendment Act 2016](../2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md#DLM6674200) (2016 No 3 (P))
 
 Papawai and Kaikokirikiri Trusts Amendment Act 1972 (1972 No 5 (P))
 
-Public Bodies Leases Act 1969 (1969 No 141): [section 28(1)(a)](../../public/1969/141-public-bodies-leases-act-1969.md#DLM395424)
-
-Mental Health Act 1969 (1969 No 16): section 129(4), (5)
-
 Local Authorities (Members' Contracts) Act 1954 (1954 No 49): section 7(1)
-
-Maori Purposes Act 1947 (1947 No 59): [section 9(2)(a)](../../public/1947/59-maori-purposes-act-1947.md#DLM245856)
 
 Papawai and Kaikokirikiri Trusts Amendment Act 1946 (1946 No 3 (P))
