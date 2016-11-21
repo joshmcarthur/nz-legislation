@@ -10,7 +10,7 @@ gazetted: "2016-11-24"
 
 # Resource Management (National Environmental Standards for Telecommunication Facilities) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/281/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/281/en/2016-11-21B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -613,7 +613,7 @@ A regulated activity is a prohibited activity if—
 
 (5) The **pole height rules** are that the height of the final pole and all antennas must not be more than the greater of—
 
-- (a) the height of the baseline pole on the baseline date plus 3.5 m; or
+- (a) the height of the baseline pole on the baseline date plus 3.5 m; and
 - (b) the height of the baseline pole and all antennas on the baseline date.
 
 (6) The **pole width rules** are that the width of the final pole must not be more than the width of the baseline pole on the baseline date multiplied by,—
