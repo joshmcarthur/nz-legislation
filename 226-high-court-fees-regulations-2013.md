@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # High Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 21 November 2016
 
 Jerry Mateparae, Governor-General
 
@@ -73,7 +73,14 @@ ON the coming into force of section 33 of the District Courts Amendment Act 2011
 (2) Nothing in these regulations applies to—
 
 - (a) applications under the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
+- (aa) appeals under the [Harmful Digital Communications Act 2015](../../../act/public/2015/63-harmful-digital-communications-act-2015.md#DLM5711800); or
 - (b) matters under [Part 6](../2012/415-criminal-procedure-rules-2012.md#DLM4914133) of the Criminal Procedure Rules 2012 (access to court documents).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(2)(aa): inserted, on 21 November 2016, by [regulation 4](../2016/229-high-court-fees-amendment-regulations-2016.md#DLM6978413) of the High Court Fees Amendment Regulations 2016 (LI 2016/229).
+
+</details>
 
 <a id="DLM5196107"></a>
 
@@ -667,6 +674,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[High Court Fees Amendment Regulations 2016](../2016/229-high-court-fees-amendment-regulations-2016.md#DLM6978406) (LI 2016/229)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
