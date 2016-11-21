@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # District Courts Fees Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/318/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2015
+**Version as at:** 21 November 2016
 
 Anand Satyanand, Governor-General
 
@@ -59,7 +59,8 @@ These regulations come into force on 20 November 2009.
   - (iiia) the [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md#DLM1102100):
   - (iv) the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300):
   - (v) the [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136500):
-  - (vi) the [Victims’ Orders Against Violent Offenders Act 2014](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047); or
+  - (vi) the [Victims’ Orders Against Violent Offenders Act 2014](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047):
+  - (vii) the [Harmful Digital Communications Act 2015](../../../act/public/2015/63-harmful-digital-communications-act-2015.md#DLM5711800); or
 - (b) matters under [Part 6](../2012/415-criminal-procedure-rules-2012.md#DLM4914133) of the Criminal Procedure Rules 2012 (access to court documents).
 
 <details><summary>Amendment history</summary>
@@ -67,7 +68,8 @@ These regulations come into force on 20 November 2009.
 - Regulation 3: replaced, on 1 July 2013, by [regulation 4](../2013/213-district-courts-fees-amendment-regulations-2013.md#DLM5201047) of the District Courts Fees Amendment Regulations 2013 (SR 2013/213).
 - Regulation 3(2)(a)(iiia): inserted, on 1 July 2014, by [regulation 4](../2014/178-district-courts-fees-amendment-regulations-2014.md#DLM6113740) of the District Courts Fees Amendment Regulations 2014 (LI 2014/178).
 - Regulation 3(2)(a)(v): amended, on 1 January 2015, by [regulation 4(1)](../2014/346-district-courts-fees-amendment-regulations-no-3-2014.md#DLM6310208) of the District Courts Fees Amendment Regulations (No 3) 2014 (LI 2014/346).
-- Regulation 3(2)(a)(vi): inserted, on 1 January 2015, by [regulation 4(2)](../2014/346-district-courts-fees-amendment-regulations-no-3-2014.md#DLM6310208) of the District Courts Fees Amendment Regulations (No 3) 2014 (LI 2014/346).
+- Regulation 3(2)(a)(vi): replaced, on 21 November 2016, by [regulation 4](../2016/228-district-courts-fees-amendment-regulations-2016.md#DLM6978313) of the District Courts Fees Amendment Regulations 2016 (LI 2016/228).
+- Regulation 3(2)(a)(vii): inserted, on 21 November 2016, by [regulation 4](../2016/228-district-courts-fees-amendment-regulations-2016.md#DLM6978313) of the District Courts Fees Amendment Regulations 2016 (LI 2016/228).
 
 </details>
 
@@ -592,6 +594,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Courts Fees Amendment Regulations 2016](../2016/228-district-courts-fees-amendment-regulations-2016.md#DLM6978306) (LI 2016/228)
 
 [District Courts Fees Amendment Regulations (No 3) 2014](../2014/346-district-courts-fees-amendment-regulations-no-3-2014.md#DLM6310200) (LI 2014/346)
 
