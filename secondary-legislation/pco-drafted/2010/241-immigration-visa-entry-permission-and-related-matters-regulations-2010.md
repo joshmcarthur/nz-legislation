@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2015
+**Version as at:** 21 November 2016
 
 Anand Satyanand, Governor-General
 
@@ -1485,7 +1485,7 @@ Each member of a visiting force (including a member of the civilian component of
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 paragraph 4: substituted, at 2 am on 29 November 2010, by [regulation 33(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Schedule 2 clause 4: substituted, at 2 am on 29 November 2010, by [regulation 33(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 
 </details>
 
@@ -1572,6 +1572,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 - (30) Luxembourg:
 - (31) Malaysia:
 - (32) Malta:
+- (32A) Mauritius, Republic of:
 - (33) Mexico:
 - (34) Monaco:
 - (35) Netherlands:
@@ -1583,10 +1584,11 @@ Citizens of the following countries, but only if the person concerned is seeking
 - (41) Romania:
 - (42) San Marino, Republic of:
 - (43) Saudi Arabia:
+- (43A) Seychelles, Republic of:
 - (44) Singapore:
 - (45) Slovak Republic:
 - (46) Slovenia:
-- (47) South Africa, Republic of:
+- (47) *\[Revoked\]*
 - (48) Spain:
 - (49) Sweden:
 - (50) Switzerland:
@@ -1597,7 +1599,10 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 paragraph 8(10A): inserted, on 1 July 2013, by [regulation 4](../2013/229-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5207517) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2013 (SR 2013/229).
+- Schedule 2 clause 8(10A): inserted, on 1 July 2013, by [regulation 4](../2013/229-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5207517) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2013 (SR 2013/229).
+- Schedule 2 clause 8(32A): inserted, on 21 November 2016, by [regulation 4(1)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+- Schedule 2 clause 8(43A): inserted, on 21 November 2016, by [regulation 4(2)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+- Schedule 2 clause 8(47): revoked, on 21 November 2016, by [regulation 4(3)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970521) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
 
 </details>
 
@@ -1683,19 +1688,19 @@ Citizens of the following countries, but only if the person concerned is seeking
 |  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (first year of notification) | 75 | 75 | 75 |
 |  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (subsequent year of notification) | 30 | 30 | 30 |
 | *Temporary visa—visitor visa* |  |  |  |  |
-| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—visitor visa (hard copy) | 151 | 116 | 151 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—visitor visa (hard copy) | 170 | 135 | 170 |
 | [10(1)(a), 23A(1)(c) and (4)(i)](#DLM3148131) | Temporary visa application—visitor visa (online) | 151 | 116 | 151 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Retirement Category visitor visa | 3,340 | 3,340 | 3,340 |
-|  | Temporary visa application—group visitor visa per person (made offshore only): approved destination status (China) | - | - | 40 |
-|  | Temporary visa application—group visitor visa per person: other | 70 | 70 | 70 |
+|  | Temporary visa application—group visitor visa per person (made offshore only): approved destination status (China) | - | - | 50 |
+|  | Temporary visa application—group visitor visa per person: other | 85 | 85 | 85 |
 | *Temporary visa—student visa* |  |  |  |  |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa (hard copy) | 260 | 205 | 280 |
 | [10(1)(a), 23A(1)(c) and 4(i)](#DLM3148131) | Temporary visa application—student visa (online) | 233 | 178 | 253 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa (submitted by education provider) | 100 | - | - |
 | *Temporary visa—work visa* |  |  |  |  |
 | [10(1)(a), 23AA(1) and (5)(e)](#DLM3148131) | Temporary visa application—work visa under Silver Fern Job Search immigration instructions | 260 | 260 | 260 |
-| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)) (hard copy) | 375 | 375 | 375 |
-| [10(1)(a), 23A(1)(c) and (4)(i)](#DLM3148131) | Temporary visa application—work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)) (online) | 355 | 355 | 355 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—work visa under Work Partnership/Work to Residence (hard copy) | 375 | 375 | 375 |
+| [10(1)(a), 23A(1)(c) and (4)(i)](#DLM3148131) | Temporary visa application—work visa under Work Partnership/Work to Residence (online) | 355 | 355 | 355 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Entrepreneur Work Visa | 3,340 | 2,820 | 3,340 |
 | [10(1)(a), 23AA(1) and (5)(e)](#DLM3148131) | Temporary visa application—work visa under working holiday scheme (online) | 170 | - | 170 |
 | [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—work visa under working holiday scheme (hard copy) | 170 | - | 170 |
@@ -1736,6 +1741,17 @@ Citizens of the following countries, but only if the person concerned is seeking
 | [32(1)(b) and (3)(d)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 110 | 110 | 110 |
 | [33(1AA) and (1)(e)(ia)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport | 135 | 135 | 135 |
 | [33(1AA) and (2)(e)(ia)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport | 85 | 85 | 85 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: amended, on 21 November 2016, by [regulation 5(1)(a)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970522) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+- Schedule 4: amended, on 21 November 2016, by [regulation 5(1)(b)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970522) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+- Schedule 4: amended, on 21 November 2016, by [regulation 5(2)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970522) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+- Schedule 4: amended, on 21 November 2016, by [regulation 5(3)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970522) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+- Schedule 4: amended, on 21 November 2016, by [regulation 5(4)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970522) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+- Schedule 4: amended, on 21 November 2016, by [regulation 5(5)](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970522) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016 (LI 2016/237).
+
+</details>
 
 <a id="DLM3463820"></a>
 
@@ -1851,6 +1867,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2016](../2016/237-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2016.md#DLM6970513) (LI 2016/237)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651125) (LI 2015/274)
 
