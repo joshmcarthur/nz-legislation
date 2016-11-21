@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Patents Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2016
+**Version as at:** 21 November 2016
 
 **Assent:** 13 September 2013
 
@@ -133,7 +133,7 @@ The purposes of this Act are to—
 
 **exclusive licence** means a licence from a patentee that gives the licensee (or the licensee and persons authorised by the licensee) any of the patentee’s exclusive rights under [section 18](#DLM1419235) to the exclusion of the patentee and all other persons
 
-**exploit** has the meaning set out in section 18
+**exploit** has the meaning set out in [section 18](#DLM1419235)
 
 **file** means file with the Commissioner
 
@@ -324,7 +324,7 @@ Patents Act 1977 s 2(2) (UK)
 
 #### 9 Disclosure to be disregarded in certain circumstances
 
-(1) For the purposes of section 8, the disclosure of matter constituting an invention must be disregarded if 1 or more of the following applies:
+(1) For the purposes of [section 8](#DLM1419210), the disclosure of matter constituting an invention must be disregarded if 1 or more of the following applies:
 
 - (a) that disclosure occurred during the 1-year period immediately preceding the filing date of the patent application and the disclosure was due to, or made in consequence of, the matter having been obtained unlawfully or in breach of confidence by a person from—
   - (i) the inventor; or
@@ -544,7 +544,7 @@ Patents Act 1990 s 13 (Aust)
 
 (1) The term of every patent is 20 years from the patent date.
 
-(2) However, a patent ceases to have effect on the expiry of the period prescribed for the payment of any renewal fee if that fee is not paid within that period or within that period as extended under section 21.
+(2) However, a patent ceases to have effect on the expiry of the period prescribed for the payment of any renewal fee if that fee is not paid within that period or within that period as extended under [section 21](#DLM1419239).
 
 (3) Subsection (2) applies despite anything in the patent or any other provision in this Act.
 
@@ -1070,12 +1070,12 @@ A Treaty application must be treated as having been filed in New Zealand on its 
 - (d) all prescribed documents have been filed; and
 - (e) all fees required to be paid under this Act and the regulations have been paid.
 
-(2) However, the Commissioner may exercise the Commissioner’s powers under subpart 6 at any time before all of the requirements in subsection (1) are satisfied if—
+(2) However, the Commissioner may exercise the Commissioner’s powers under [subpart 6](#DLM1419293) at any time before all of the requirements in subsection (1) are satisfied if—
 
 - (a) the applicant makes a request under [section 64](#DLM2843015); and
 - (b) the Commissioner considers that it is desirable to exercise those powers despite the fact that 1 or more of those requirements have not been satisfied.
 
-(3) Section 65 is subject to this section.
+(3) [Section 65](#DLM1419294) is subject to this section.
 
 1953 No 64 [s 26G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
@@ -1239,7 +1239,7 @@ The priority date of a claim is the filing date of the patent application if—
 - (b) 1 or more of the following applies:
   - (i) the Commissioner has refused to grant a patent in relation to application B on the ground specified in [section 92(1)(b)](#DLM2843019) (whether in a re-examination or an opposition proceeding under [subpart 9](#DLM1419332)):
   - (ii) the patent granted in relation to application B has been revoked by the court or the Commissioner on the ground specified in [section 114(1)(b)](#DLM1419360):
-  - (iii) the complete specification filed in relation to application B has, in a re-examination or an opposition proceeding under [subpart 9](#DLM1419332) or a proceeding under subpart 11, been amended by the exclusion of the claim relating to the invention as a result of a finding by the Commissioner that the nominated person or the patentee is not entitled to the patent.
+  - (iii) the complete specification filed in relation to application B has, in a re-examination or an opposition proceeding under [subpart 9](#DLM1419332) or a proceeding under [subpart 11](#DLM1419357), been amended by the exclusion of the claim relating to the invention as a result of a finding by the Commissioner that the nominated person or the patentee is not entitled to the patent.
 
 (2) The Commissioner may direct that application A and any specification filed in relation to it must, for the purposes of this subpart, be treated as having been filed on the date on which the corresponding document was filed, or is treated as having been filed, in relation to application B.
 
@@ -1259,7 +1259,7 @@ The priority date of a claim is the filing date of the patent application if—
 
 (3) If the patent application and the complete specification relating to the application are open to public inspection, any person may, in the prescribed manner, require the Commissioner to give a direction under subsection (2).
 
-(4) However, a person may not act under subsection (3) if the application is a Treaty application and the requirements in section 52(1) have not been satisfied.
+(4) However, a person may not act under subsection (3) if the application is a Treaty application and the requirements in [section 52(1)](#DLM1419278) have not been satisfied.
 
 (5) If required under subsection (3), the Commissioner must give a direction accordingly, unless the applicant has already asked, or been directed to ask, for an examination of the patent application and the complete specification relating to the application.
 
@@ -1290,7 +1290,7 @@ Patents Act 1990 s 45 (Aust)
 
 #### 66 Commissioner may refuse to proceed with application or require application or specification to be amended
 
-(1) This section applies if, after examining under [section 65](#DLM1419294) a patent application and the complete specification relating to the application, the Commissioner reports that he or she is not satisfied as to any of the matters specified in section 65(1)(a).
+(1) This section applies if, after examining under [section 65](#DLM1419294) a patent application and the complete specification relating to the application, the Commissioner reports that he or she is not satisfied as to any of the matters specified in [section 65(1)(a)](#DLM1419294).
 
 (2) The Commissioner—
 
@@ -1396,7 +1396,7 @@ Patents Act 1990 s 45(3) (Aust)
   - (i) in the case of a first extension, on an application for an extension made within the time referred to in subsection (1)(b); or
   - (ii) in the case of a subsequent extension, on an application for an extension made before the expiry of the last previous extension.
 
-(3) If no appeal referred to in subsection (1)(a) is pending or is so brought, the period that applies under section 71 continues—
+(3) If no appeal referred to in subsection (1)(a) is pending or is so brought, the period that applies under [section 71](#DLM1419305) continues—
 
 - (a) until the end of the time referred to in subsection (1)(b); or
 - (b) if any extension of the time for bringing an appeal is allowed by the court as referred to in subsection (2)(c), until the expiry of the extension or last extension that is allowed.
@@ -1625,7 +1625,7 @@ If, after the date of the publication of the accepted complete specification, an
 - (b) give full particulars of the reasons for the request; and
 - (c) be made in the prescribed manner (if any).
 
-(4) This section is subject to section 83 (which contains general rules about amendments of specifications).
+(4) This section is subject to [section 83](#DLM1419325) (which contains general rules about amendments of specifications).
 
 1953 No 64 [s 38(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
@@ -1703,7 +1703,7 @@ Patents Act 1990 s 27(1), (4) (Aust)
 
 #### 91 Commissioner must consider and deal with notice in prescribed manner
 
-(1) The Commissioner must inform the applicant in writing of any matter of which the Commissioner is notified under section 90 and send the applicant a copy of any document accompanying the notice.
+(1) The Commissioner must inform the applicant in writing of any matter of which the Commissioner is notified under [section 90](#DLM1419334) and send the applicant a copy of any document accompanying the notice.
 
 (2) The Commissioner must otherwise consider and deal with a notice under [section 90](#DLM1419334) in the prescribed manner.
 
@@ -1717,9 +1717,9 @@ Patents Act 1990 s 27(2), (3) (Aust)
 
 (1) Any person may, in the prescribed manner, oppose the grant of a patent on 1 or more of the following grounds:
 
-- (a) that the invention, so far as claimed in a claim, is not a patentable invention under section 14:
+- (a) that the invention, so far as claimed in a claim, is not a patentable invention under [section 14](#DLM1419225):
 - (b) that the nominated person is not entitled to the patent:
-- (c) that the complete specification does not comply with [subpart 2](#DLM1419261) (which relates to specification requirements):
+- (c) that the complete specification does not comply with any provision of [subpart 2](#DLM1419261) (which relates to specification requirements) other than [section 39(2)(a)](#DLM1419265) (which requires claims to relate to 1 invention only):
 - (d) that the applicant is attempting, or has attempted, to obtain the grant of a patent by fraud, false suggestion, or a misrepresentation:
 - (e) that the invention, so far as claimed in a claim, was secretly used in New Zealand before the priority date of that claim:
 - (f) that granting the patent would be contrary to law.
@@ -1731,6 +1731,12 @@ Patents Act 1990 s 27(2), (3) (Aust)
 - (a) for the purpose of reasonable trial or experiment only if the trial or experiment is conducted by, on behalf of, or with the consent of the nominated person or any person from whom the nominated person derives title; or
 - (b) by a government department or any person authorised by a government department, in consequence of the nominated person, or any person from whom the nominated person derives title, communicating or disclosing the invention directly or indirectly to that department or person; or
 - (c) by any other person, in consequence of the nominated person, or any person from whom the nominated person derives title, communicating or disclosing the invention to that person in confidence if the use of the invention is without the consent of the nominated person or of any person from whom the nominated person derives title.
+
+<details><summary>Amendment history</summary>
+
+- Section 92(1)(c): amended (with effect on 13 September 2014), on 21 November 2016, by [section 4](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636445) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+
+</details>
 
 <a id="DLM2843020"></a>
 
@@ -1812,7 +1818,7 @@ Patents Act 1990 s 97 (Aust)
 - (d) in the case of a re-examination under [section 95](#DLM1419338) that is commenced by the Commissioner, the grounds set out in [section 114](#DLM1419360) that the Commissioner has decided to consider:
 - (e) in the case of a re-examination that was directed under [section 95(3)](#DLM1419338), the grounds set out in [section 114](#DLM1419360) that the court has asked the Commissioner to consider.
 
-(3) A copy of a report under this section must, if the re-examination was directed under section 95(3), be given by the Commissioner to the court that gave the direction.
+(3) A copy of a report under this section must, if the re-examination was directed under [section 95(3)](#DLM1419338), be given by the Commissioner to the court that gave the direction.
 
 Patents Act 1990 ss 98, 100 (Aust)
 
@@ -2037,10 +2043,10 @@ Patents Act 1990 s 20(1) (Aust)
 
 #### 113 Provisions concerning applications for revocation made to Commissioner
 
-(1) The Commissioner may refuse any application to the Commissioner under section 112 if the Commissioner considers that—
+(1) The Commissioner may refuse any application to the Commissioner under [section 112](#DLM1419358) if the Commissioner considers that—
 
 - (a) the application is frivolous or vexatious; or
-- (b) all of the issues raised by the application are the same, or substantially the same, as the issues raised in a previous opposition or re-examination proceeding under subpart 9 or in a previous proceeding before the Commissioner or the court under this subpart.
+- (b) all of the issues raised by the application are the same, or substantially the same, as the issues raised in a previous opposition or re-examination proceeding under [subpart 9](#DLM1419332) or in a previous proceeding before the Commissioner or the court under this subpart.
 
 (2) The Commissioner may, in considering an application under [section 112](#DLM1419358), refuse to consider any issue that the Commissioner considers is the same, or substantially the same, as an issue raised in a previous opposition or re-examination proceeding under [subpart 9](#DLM1419332) or in a previous proceeding before the Commissioner or the court under this subpart.
 
@@ -2051,7 +2057,7 @@ Patents Act 1990 s 20(1) (Aust)
 - (a) notify the patentee; and
 - (b) give to the person who made the application and the patentee a reasonable opportunity to be heard before deciding the case (unless the application has been refused under subsection (1)).
 
-(5) The Commissioner may, at any stage of a proceeding relating to an application made to the Commissioner under section 112, refer the application to the court.
+(5) The Commissioner may, at any stage of a proceeding relating to an application made to the Commissioner under [section 112](#DLM1419358), refer the application to the court.
 
 (6) If, on an application made to the Commissioner under [section 112](#DLM1419358), the Commissioner is satisfied, on the balance of probabilities, that any of the grounds set out in [section 114](#DLM1419360) are established, the Commissioner may by order direct that the patent is either—
 
@@ -2180,7 +2186,7 @@ The Commissioner must publish a request made in accordance with [sections 117 to
 
 #### 123 Notice of opposition and reasonable opportunity to be heard
 
-(1) Any person may, within the prescribed period and in the prescribed manner (if any), give notice to the Commissioner of opposition to an order being made under section 117 on either or both of the following grounds:
+(1) Any person may, within the prescribed period and in the prescribed manner (if any), give notice to the Commissioner of opposition to an order being made under [section 117](#DLM1419368) on either or both of the following grounds:
 
 - (a) that the failure to pay the renewal fee was not unintentional:
 - (b) if the period within which a request for an order under [section 117](#DLM1419368) may be made is extended under [section 120](#DLM1419371), that the delay in making the request was undue.
@@ -2206,7 +2212,7 @@ The Commissioner must publish a request made in accordance with [sections 117 to
 (2) An order for the restoration of a patent—
 
 - (a) may be made subject to a condition requiring the registration of any matter if the provisions of this Act concerning entries in the patents register have not been complied with; and
-- (b) must contain, or be subject to, the provisions that are prescribed for the protection or compensation of persons who availed themselves, or took definite steps by way of contract or otherwise to avail themselves, of the invention between the date when the patent ceased to have effect and the date on which the request is published under section 122; and
+- (b) must contain, or be subject to, the provisions that are prescribed for the protection or compensation of persons who availed themselves, or took definite steps by way of contract or otherwise to avail themselves, of the invention between the date when the patent ceased to have effect and the date on which the request is published under [section 122](#DLM1419373); and
 - (c) may be made subject to any other conditions that the Commissioner thinks fit.
 
 (3) If any condition of an order under this section is not complied with by the patentee, the Commissioner may revoke the order and give any directions that are consequential on the revocation that the Commissioner thinks fit.
@@ -2250,10 +2256,10 @@ The Commissioner must publish a request made in accordance with [sections 117 to
 
 #### 127 Notice of opposition
 
-(1) Any person may, within the prescribed period and in the prescribed manner (if any), give notice to the Commissioner of opposition to an order being made under section 128 on either or both of the following grounds:
+(1) Any person may, within the prescribed period and in the prescribed manner (if any), give notice to the Commissioner of opposition to an order being made under [section 128](#DLM1419380) on either or both of the following grounds:
 
 - (a) that any failure of the applicant to comply with the requirements imposed on the applicant by or under this Act or the Patent Cooperation Treaty (as the case may be) within the time allowed by or under this Act was not unintentional:
-- (b) if the period within which a request under [section 125](#DLM1419377) may be made is extended under section 126, that the delay in making the request was undue.
+- (b) if the period within which a request under [section 125](#DLM1419377) may be made is extended under [section 126](#DLM1419378), that the delay in making the request was undue.
 
 (2) The Commissioner must notify the applicant if a person has given notice under subsection (1) and provide the applicant with a copy of that notice.
 
@@ -2265,14 +2271,14 @@ The Commissioner must publish a request made in accordance with [sections 117 to
 
 #### 128 Commissioner to determine matter
 
-(1) The Commissioner must, after the expiry of the prescribed period for giving notice of opposition under section 127,—
+(1) The Commissioner must, after the expiry of the prescribed period for giving notice of opposition under [section 127](#DLM1419379),—
 
 - (a) by order restore the patent application and extend the period for complying with the requirements imposed on the applicant by or under this Act or the Patent Cooperation Treaty (as the case may be) to a period that is specified in the order if the Commissioner is satisfied that—
   - (i) every failure of the applicant to comply with the requirements imposed on the applicant by or under this Act or the Patent Cooperation Treaty (as the case may be) within the time allowed by or under this Act was unintentional; and
   - (ii) if the period within which the request for an order under this section may be made was extended under [section 126](#DLM1419378), there was no undue delay in making the request; or
 - (b) dismiss the request.
 
-(2) An order under this section must contain, or be subject to, the provisions that are prescribed for the protection or compensation of persons who availed themselves, or took definite steps by way of contract or otherwise to avail themselves, of the invention that is the subject of the patent application between the date on which the patent application became void or was abandoned and the date on which the request is published under section 125.
+(2) An order under this section must contain, or be subject to, the provisions that are prescribed for the protection or compensation of persons who availed themselves, or took definite steps by way of contract or otherwise to avail themselves, of the invention that is the subject of the patent application between the date on which the patent application became void or was abandoned and the date on which the request is published under [section 125](#DLM1419377).
 
 (3) The Commissioner must publish in the journal the making of an order under subsection (1) after that order is made.
 
@@ -2553,7 +2559,7 @@ It is not an infringement of a patent for a person to make, use, import, sell, h
 
 (5) This section applies in respect of a patent only if—
 
-- (a) the relevant patent application was made under this Act on or after the commencement of Part 3 (and section 258 did not apply); or
+- (a) the relevant patent application was made under this Act on or after the commencement of [Part 3](#DLM1419255) (and [section 258](#DLM5516613) did not apply); or
 - (b) this Act applies to the relevant patent application under [section 256](#DLM1419631), [257](#DLM1419632), or [259(4)](#DLM1419634).
 
 Patents Act 1990 s 119 (Aust)
@@ -2564,7 +2570,7 @@ Patents Act 1990 s 119 (Aust)
 
 #### 147 Defendant may counterclaim for revocation of patent
 
-(1) A defendant may apply by way of counterclaim in an infringement proceeding for revocation of the patent on any of the grounds stated in section 114.
+(1) A defendant may apply by way of counterclaim in an infringement proceeding for revocation of the patent on any of the grounds stated in [section 114](#DLM1419360).
 
 (2) If the defendant is a government department, it may apply by way of counterclaim in an infringement proceeding for revocation of the patent on the ground stated in [section 115](#DLM1419364) (whether or not it also applies by way of counterclaim for revocation of the patent on any of the grounds stated in [section 114](#DLM1419360)).
 
@@ -2595,7 +2601,7 @@ Patents Act 1990 s 119 (Aust)
 
 #### 150 Right to bring infringement proceeding if registrable assignment or licence has occurred
 
-(1) If a person has the right to bring an infringement proceeding under [section 148(1)](#DLM2193488) by virtue of a transaction that must be registered under section 165, that person must not bring the proceeding unless—
+(1) If a person has the right to bring an infringement proceeding under [section 148(1)](#DLM2193488) by virtue of a transaction that must be registered under [section 165](#DLM2193516), that person must not bring the proceeding unless—
 
 - (a) the person's title or interest was registered at least 1 month before the commencement of the proceeding; or
 - (b) the person has—
@@ -2687,7 +2693,7 @@ Nothing in [sections 153 to 155](#DLM2193493) affects the court’s power to gra
 
 (3) It is at the court’s discretion whether or not to grant costs and as to the date from which damages or the account of profits should be counted.
 
-(4) The court may, as a condition of the relief, direct that the specification be amended by an application under section 89 (which relates to the amendment of a specification with the leave of the court), and the application may be made even if the other issues in the infringement proceeding have not yet been determined.
+(4) The court may, as a condition of the relief, direct that the specification be amended by an application under [section 89](#DLM1419331) (which relates to the amendment of a specification with the leave of the court), and the application may be made even if the other issues in the infringement proceeding have not yet been determined.
 
 1953 No 64 [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
@@ -3042,7 +3048,7 @@ A licence must not be granted under this subpart unless the person applying for 
 
 (1) The powers of the court on an application under [section 169](#DLM2193524), [171](#DLM2843030), or [175](#DLM2193526) must be exercised with a view to ensuring that the inventor or other person beneficially entitled to a patent receives adequate remuneration having regard to the nature of the invention.
 
-(2) For the purposes of subsection (1), the court must, in the case of a licence under section 171, have regard to the economic value of the products made under the licence to the country to which the products will be exported under the licence.
+(2) For the purposes of subsection (1), the court must, in the case of a licence under [section 171](#DLM2843030), have regard to the economic value of the products made under the licence to the country to which the products will be exported under the licence.
 
 1953 No 64 [s 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
@@ -3130,7 +3136,7 @@ The buyer of any products sold in the exercise of powers conferred by [section 1
 
 (1) The following disputes may be referred to the court by either party to the dispute in the manner that is prescribed by rules of the court:
 
-- (a) any dispute concerning the exercise by a government department or a person authorised by a government department of the powers conferred by section 179:
+- (a) any dispute concerning the exercise by a government department or a person authorised by a government department of the powers conferred by [section 179](#DLM2193531):
 - (b) any dispute concerning the terms for the use of an invention for the services of the Crown under that section.
 
 (2) In any proceeding under this section, the government department may,—
@@ -3260,7 +3266,7 @@ No request or claim under [section 190](#DLM2193543) may be considered by the Co
 
 (1) If a claim is made under [section 190](#DLM2193543), the Commissioner must give notice of the claim to every applicant for the patent (not being the claimant) and to any other person that the Commissioner considers is interested.
 
-(2) The Commissioner must, before deciding on any request or claim made under section 190, give a reasonable opportunity to be heard to any of the following persons:
+(2) The Commissioner must, before deciding on any request or claim made under [section 190](#DLM2193543), give a reasonable opportunity to be heard to any of the following persons:
 
 - (a) the person in respect of whom, or by whom, the request or claim is made:
 - (b) any person to whom notice of the claim has been given under this section.
@@ -3354,7 +3360,7 @@ A person may search the patents register in accordance with this Act or the regu
 
 The Commissioner must, if a person requests it in the prescribed manner, give the person—
 
-- (a) a copy of, or extract from, a patent or any registered document that is certified by the Commissioner as a true copy or extract of the original for the purposes of section 204:
+- (a) a copy of, or extract from, a patent or any registered document that is certified by the Commissioner as a true copy or extract of the original for the purposes of [section 204](#DLM1419562):
 - (b) a certificate as to any of the matters stated in [section 205](#DLM1419563):
 - (c) any prescribed information concerning a patent or patent application.
 
@@ -3835,7 +3841,7 @@ The Māori advisory committee may regulate its own procedure, subject to any dir
 
 (1) The Commissioner may, on application by any person under [section 232](#DLM1419603) or at the Commissioner’s own discretion, extend—
 
-- (a) the time limit under [section 37(2)(a) or (b)](#DLM1419263) (which relates to the time limit for the filing of a complete specification) or section 53 (which relates to the filing of a convention application); or
+- (a) the time limit under [section 37(2)(a) or (b)](#DLM1419263) (which relates to the time limit for the filing of a complete specification) or [section 53](#DLM1419280) (which relates to the filing of a convention application); or
 - (b) the time within which anything must be done under this Act or the regulations if that thing is not or will not be done in time because of a failure or delay of the delivery method.
 
 (2) The Commissioner may grant the extension even if the time has expired for doing the thing.
@@ -4078,7 +4084,7 @@ Nothing in [sections 17(2)](#DLM1419234), [23](#DLM1419244), [150](#DLM2843025),
 **General**
 
 - (r) providing for the filing, serving, or giving of notices or other documents, or classes of notices or other documents, by an electronic method or any other method (including by making those notices or documents available to a person on an Internet site and for the person to be directly alerted to them by means of a notice to the person's last known electronic address or any other specified means), when notices or documents are treated as received under that method, and any other related matters:
-- (s) providing that specified references to this Act (or to specified terms or matters) must be read as including references to the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (or to corresponding specified terms or matters under the Patents Act 1953) for the purposes of section 264:
+- (s) providing that specified references to this Act (or to specified terms or matters) must be read as including references to the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (or to corresponding specified terms or matters under the Patents Act 1953) for the purposes of [section 264](#DLM5516616):
 - (t) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 (2) The structure of the fee system under this Act prescribed by regulations under subsection (1) may be such that the renewal and maintenance fees—
@@ -4122,7 +4128,7 @@ Nothing in [sections 17(2)](#DLM1419234), [23](#DLM1419244), [150](#DLM2843025),
   - (ii) specified provisions repealed, amended, or revoked by this Act continue to apply (or apply with modifications or additions or both):
 - (c) providing for any other matters necessary for facilitating or ensuring an orderly implementation of this Act.
 
-(2) On the close of the day that is 3 years after the commencement of Part 3, this section is repealed and any regulations made under it that are still in force are revoked (except that those regulations continue to apply, as if not revoked, for the purposes of—
+(2) On the close of the day that is 3 years after the commencement of [Part 3](#DLM1419255), this section is repealed and any regulations made under it that are still in force are revoked (except that those regulations continue to apply, as if not revoked, for the purposes of—
 
 - (a) a patent application to which the regulations applied immediately before that revocation; and
 - (b) the bringing and completion of any application, request, notice, or other proceeding relating to the patent application, whether commenced before or after that revocation).
@@ -4167,7 +4173,7 @@ The following provisions of the [Patents Act 1953](https://github.com/joshmcarth
 
 - (a) the enacting words and Long Title:
 - (b) [sections 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (Title and commencement and interpretation):
-- (c) section 2A (as inserted by the Schedule):
+- (c) [section 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (as inserted by the [Schedule](#DLM1419679)):
 - (d) [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (evidence of entries, documents, etc):
 - (e) [sections 100 to 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) and [108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (patent attorneys and related offence provisions):
 - (f) [sections 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), and [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (serving of notices, regulations, and fees).
@@ -4195,7 +4201,7 @@ Section 2(3): comes into force on the first anniversary of the date on which thi
 
 (2) The [Patents (United States of America) Regulations 1956](../../../secondary-legislation/pco-drafted/1956/159-patents-united-states-of-america-regulations-1956.md#DLM10283) (SR 1956/159)—
 
-- (a) continue in force, despite [section 247](#DLM1419623), as if made under this Act (but with the amendments made by section 249):
+- (a) continue in force, despite [section 247](#DLM1419623), as if made under this Act (but with the amendments made by [section 249](#DLM1419624)):
 - (b) apply despite any inconsistency with the provisions of this Act:
 - (c) may be amended or revoked as if [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 were still in force.
 
@@ -4245,7 +4251,7 @@ Section 2(3): comes into force on the first anniversary of the date on which thi
 - (a) the patent retains its original date of filing of the patent application, patent date (that is the date of filing of the complete specification), priority date or dates, date of the publication of the accepted complete specification, date that the patent was granted, and date that the next renewal fee was due under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md); and
 - (b) the patent retains its existing term; and
 - (c) the next renewal fee (after this section comes into force) must be paid when due in accordance with the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) but, after that due date, renewal fees become due in accordance with this Act; and
-- (d) on a re-examination of the patent application and the complete specification under section 95, the grounds that a person may specify in a request for re-examination, and that the Commissioner may consider and report on, are the grounds in [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 (rather than the grounds in [section 114](#DLM1419360) of this Act); and
+- (d) on a re-examination of the patent application and the complete specification under [section 95](#DLM1419338), the grounds that a person may specify in a request for re-examination, and that the Commissioner may consider and report on, are the grounds in [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 (rather than the grounds in [section 114](#DLM1419360) of this Act); and
 - (e) the Commissioner or the court may revoke the patent under this Act only on the grounds set out in [section 41(1) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953, and those grounds are available as grounds of defence in a proceeding for the infringement of the patent (rather than the grounds in [section 114](#DLM1419360) of this Act); and
 - (f) [section 146](#DLM2843024) of this Act does not apply; and
 - (g) in relation to any existing endorsement of the patent under [section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953,—
@@ -4271,7 +4277,7 @@ Section 2(3): comes into force on the first anniversary of the date on which thi
 
 #### 256 Patents Act 1953 ceases to apply to patent application if complete specification later filed
 
-(1) Despite section 255,—
+(1) Despite [section 255](#DLM1419630),—
 
 - (a) a complete specification may not be filed under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) on or after the commencement of [Part 3](#DLM1419255) of this Act (unless [section 258](#DLM5516613) applies to the complete specification); and
 - (b) the complete specification must instead comply with, and be filed under, this Act; and
@@ -4296,7 +4302,7 @@ If a patent application made under the [Patents Act 1953](https://github.com/jos
 
 (1) This section applies to a fresh patent application that is made on or after the commencement of [Part 3](#DLM1419255) of this Act (and any complete specification that is filed at the same time) if—
 
-- (a) the fresh patent application is made for any part of the subject matter of a patent application to which the [Patents Act 195](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)3 applies under [section 255](#DLM1419630) or [259](#DLM1419634); and
+- (a) the fresh patent application is made for any part of the subject matter of a patent application to which the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) applies under [section 255](#DLM1419630) or [259](#DLM1419634); and
 - (b) the fresh patent application is given a date before that commencement.
 
 (2) The fresh patent application must be treated as a patent application made under the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (and [section 255](#DLM1419630) applies to it) and the complete specification must be treated as having been filed on the date given to the fresh patent application.
@@ -4305,10 +4311,10 @@ If a patent application made under the [Patents Act 1953](https://github.com/jos
 
 #### 259 Which Act applies to Treaty applications
 
-(1) The [Patents Act 195](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)3 (and the regulations, orders, directions, and other matters made under it) continues to apply, as if [sections 247 to 249](#DLM1419623) were not in force, for the purposes of—
+(1) The [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (and the regulations, orders, directions, and other matters made under it) continues to apply, as if [sections 247 to 249](#DLM1419623) were not in force, for the purposes of—
 
 - (a) a Treaty application if the applicant fulfilled the applicant's obligations under Article 22(1) or 39(1)(a) of the Patent Cooperation Treaty before the commencement of [Part 3](#DLM1419255) of this Act:
-- (b) the bringing and completion of any application, request, notice, or other proceeding relating to that application (whether commenced before or after the commencement of Part 3 of this Act).
+- (b) the bringing and completion of any application, request, notice, or other proceeding relating to that application (whether commenced before or after the commencement of [Part 3](#DLM1419255) of this Act).
 
 (2) Any reference in any other enactment to a repealed provision of the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (or a revoked provision of any regulations made under it) continues to apply for the purposes of subsection (1) as if the reference had not been repealed or amended by this Act.
 
@@ -4813,5 +4819,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636432) (2016 No 89)
 
 New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
