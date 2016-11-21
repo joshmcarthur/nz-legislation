@@ -10,9 +10,9 @@ gazetted: "2001-10-11"
 
 # Court of Appeal Fees Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 21 November 2016
 
 Silvia Cartwright, Governor-General
 
@@ -294,11 +294,14 @@ These regulations do not apply to—
 
 - (a) criminal appeals; or
 - (b) civil proceedings under the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
-- (c) matters under the [Court of Appeal (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) that relate to criminal appeals.
+- (c) matters under the [Court of Appeal (Access to Court Documents) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) that relate to criminal appeals; or
+- (d) appeals under the [Harmful Digital Communications Act 2015](../../../act/public/2015/63-harmful-digital-communications-act-2015.md#DLM5711800).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10: replaced, on 1 July 2013, by [regulation 7](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200207) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
+- Regulation 10(c): replaced, on 21 November 2016, by [regulation 4](../2016/230-court-of-appeal-fees-amendment-regulations-2016.md#DLM6978329) of the Court of Appeal Fees Amendment Regulations 2016 (LI 2016/230).
+- Regulation 10(d): inserted, on 21 November 2016, by [regulation 4](../2016/230-court-of-appeal-fees-amendment-regulations-2016.md#DLM6978329) of the Court of Appeal Fees Amendment Regulations 2016 (LI 2016/230).
 
 </details>
 
@@ -386,7 +389,9 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 5 List of amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
+
+[Court of Appeal Fees Amendment Regulations 2016](../2016/230-court-of-appeal-fees-amendment-regulations-2016.md#DLM6978322) (LI 2016/230)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
