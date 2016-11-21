@@ -9,9 +9,9 @@ assent: "2015-07-02"
 
 # Harmful Digital Communications Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2016-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2016
+**Version as at:** 21 November 2016
 
 **Assent:** 2 July 2015
 
@@ -46,6 +46,7 @@ This Act is the Harmful Digital Communications Act 2015.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(2): sections 8 to 21 and 26 to 28 brought into force, on 21 November 2016, by the [Harmful Digital Communications Act Commencement Order (No 2) 2016](../../../secondary-legislation/pco-drafted/2016/226-harmful-digital-communications-act-commencement-order-no-2-2016.md#DLM6978423) (LI 2016/226).
 - Section 2(2): sections 3, 4, 5, and 6 brought into force, on 27 November 2015, by the [Harmful Digital Communications Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/248-harmful-digital-communications-act-commencement-order-2015.md#DLM6626512) (LI 2015/248).
 - Section 2(2): section 7 brought into force, on 20 May 2016, by the [Harmful Digital Communications Act Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/90-harmful-digital-communications-act-commencement-order-2016.md#DLM6800204) (LI 2016/90).
 
@@ -796,6 +797,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Harmful Digital Communications Act Commencement Order (No 2) 2016](../../../secondary-legislation/pco-drafted/2016/226-harmful-digital-communications-act-commencement-order-no-2-2016.md#DLM6978423) (LI 2016/226)
 
 [Harmful Digital Communications Act Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/90-harmful-digital-communications-act-commencement-order-2016.md#DLM6800204) (LI 2016/90)
 
