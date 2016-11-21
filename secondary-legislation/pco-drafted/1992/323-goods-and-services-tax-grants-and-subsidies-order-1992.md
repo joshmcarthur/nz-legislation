@@ -10,9 +10,9 @@ gazetted: "1992-11-19"
 
 # Goods and Services Tax (Grants and Subsidies) Order 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/323/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/323/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 21 November 2016
 
 Catherine A Tizard, Governor-General
 
@@ -103,6 +103,14 @@ The Goods and Services Tax (Non-Taxable Grants or Subsidies) Order 1991 (SR 1991
 
 </details>
 
+- (9) Any earthquake support subsidy payment made on or before 28 February 2017 on behalf of the Crown in relation to the earthquakes that occurred on 14 November 2016 in Hurunui and Kaikoura or any of their aftershocks.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 9: inserted, on 21 November 2016, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/269-goods-and-services-tax-grants-and-subsidies-amendment-order-2016.md) of the Goods and Services Tax (Grants and Subsidies) Amendment Order 2016 (LI 2016/269).
+
+</details>
+
 Bob MacFarlane,<br>Acting for Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -124,6 +132,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Goods and Services Tax (Grants and Subsidies) Amendment Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/269-goods-and-services-tax-grants-and-subsidies-amendment-order-2016.md) (LI 2016/269)
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [section 302](../../../act/public/2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392036)
 
