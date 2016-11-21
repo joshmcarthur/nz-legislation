@@ -10,9 +10,9 @@ gazetted: "2003-12-11"
 
 # Supreme Court Fees Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/359/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/359/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 21 November 2016
 
 Silvia Cartwright, Governor-General
 
@@ -163,11 +163,14 @@ These regulations do not apply to—
 
 - (a) criminal appeals; or
 - (b) civil appeals under the [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
-- (c) appeals under the [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md#DLM68379).
+- (c) appeals under the [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md#DLM68379); or
+- (d) appeals under the [Harmful Digital Communications Act 2015](../../../act/public/2015/63-harmful-digital-communications-act-2015.md#DLM5711800).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10: replaced, on 1 July 2013, by [regulation 5](../2013/223-supreme-court-fees-amendment-regulations-2013.md#DLM5199512) of the Supreme Court Fees Amendment Regulations 2013 (SR 2013/223).
+- Regulation 10(c): replaced, on 21 November 2016, by [regulation 4](../2016/231-supreme-court-fees-amendment-regulations-2016.md#DLM6978346) of the Supreme Court Fees Amendment Regulations 2016 (LI 2016/231).
+- Regulation 10(d): inserted, on 21 November 2016, by [regulation 4](../2016/231-supreme-court-fees-amendment-regulations-2016.md#DLM6978346) of the Supreme Court Fees Amendment Regulations 2016 (LI 2016/231).
 
 </details>
 
@@ -241,6 +244,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Supreme Court Fees Amendment Regulations 2016](../2016/231-supreme-court-fees-amendment-regulations-2016.md#DLM6978339) (LI 2016/231)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
