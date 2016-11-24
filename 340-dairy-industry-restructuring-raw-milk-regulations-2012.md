@@ -10,7 +10,9 @@ gazetted: "2012-11-15"
 
 # Dairy Industry Restructuring (Raw Milk) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/340/en/2012-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/340/en/2016-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 November 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 12th day of November 2012
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 115](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109519) and [116](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109520) of the Dairy Industry Restructuring Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Primary Industries, makes the following regulations.
 
@@ -97,6 +105,18 @@ These regulations come into force on 1 June 2013.
 
 SR 2001/326 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md)
 
+<a id="DLM7041912"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM7041907) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 24 November 2016, by [regulation 4](../2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md#DLM6978508) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016 (LI 2016/248).
+
+</details>
+
 <a id="DLM4872282"></a>
 
 ## Part 1 Requirement to supply raw milk
@@ -121,11 +141,17 @@ SR 2001/326 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 5 Maximum limit on supply of raw milk to all independent processors
 
-(1) The maximum quantity of raw milk that new co-op must supply to all independent processors is limited to 795 million litres per season.
+(1) The maximum quantity of raw milk that new co-op must supply to all independent processors is limited to 600 million litres per season.
 
 (2) For the purposes of [section 115(2)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109519) of the Act, the Minister may from time to time, and must at intervals of not more than 3 consecutive seasons, review the limit specified in subclause (1).
 
 SR 2001/326 [r 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 24 November 2016, by [regulation 5](../2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md#DLM6978510) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016 (LI 2016/248).
+
+</details>
 
 ### Individual limits
 
@@ -470,11 +496,17 @@ SR 2001/326 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 25 Statutory declarations
 
-(1) Forecasts and information supplied to the Commission under [section 117(1) or (2)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109521) of the Act must be verified by statutory declaration in the form specified in the [Schedule](#DLM4872323).
+(1) Forecasts and information supplied to the Commission under [section 117(1) or (2)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109521) of the Act must be verified by statutory declaration in the form specified in [Schedule 2](#DLM4872323).
 
 (2) The statutory declaration referred to in subclause (1) must be made by a director or officer of new co-op.
 
 SR 2001/326 [r 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1): amended, on 24 November 2016, by [regulation 6](../2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md#DLM6978511) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016 (LI 2016/248).
+
+</details>
 
 <a id="DLM4872321"></a>
 
@@ -494,11 +526,39 @@ When revoking, include prov 27 of this regulation as a skeleton — GM
 
 Despite [regulation 26](#DLM4872321), an estimate provided by an independent processor to new co-op under [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) or [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) of the Dairy Industry Restructuring (Raw Milk) Regulations 2001 remains in force and must be treated as if it were an estimate provided under [regulation 10(2)](#DLM4872294) or [11(2)](#DLM4872295) of these regulations.
 
+<a id="DLM7041907"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#DLM7041912)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 24 November 2016, by [regulation 7](../2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md#DLM6978512) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016 (LI 2016/248).
+
+</details>
+
+<a id="DLM7041908"></a>
+
+## Part 1 Provisions relating to Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016
+
+<a id="DLM7041909"></a>
+
+#### 1 Reduction applies from current season onwards
+
+The maximum quantity of raw milk specified in [regulation 5(1)](#DLM4872286) of these regulations, as reduced by the [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016](../2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md#DLM6978500), applies to the season starting on 1 June 2016 and ending on 31 May 2017 and to the seasons that follow it.
+
 <a id="DLM4872323"></a>
 
-## Schedule Form
+## Schedule 2 Form
 
 [r 25(1)](#DLM4872320)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 schedule number: inserted, on 24 November 2016, by [regulation 8](../2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md#DLM6978513) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016 (LI 2016/248).
+
+</details>
 
 <a id="DLM4872324"></a>
 
@@ -542,58 +602,24 @@ Before me: \[*name, signature*\]
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM4872326"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 June 2013, re-enact the [Dairy Industry Restructuring (Raw Milk) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) (the **former regulations**) with some changes.
-
-### Overview of regulations
-
-The effect of *[Part 1](#DLM4872282)* is to require new co-op (Fonterra Co-operative Group Limited) to supply raw milk to independent processors in each season (being a period of 12 months beginning on 1 June in a year). An independent processor is defined in [section 5(1)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Dairy Industry Restructuring Act 2001 (the **Act**) as a processor of milk or milksolids or dairy products who is not an associated person of new co-op and includes Goodman Fielder New Zealand Limited (being the company that succeeded to the right of New Zealand Dairy Foods Limited to be supplied with raw milk under the regulations following amalgamation with that company in 2006).
-
-*[Subpart 1](#DLM4872284) of Part 1* places maximum limits on the total quantity of raw milk that new co-op must supply to independent processors in each season. These limits include an overall limit for all independent processors and individual limits for each independent processor, including a separate individual limit for Goodman Fielder New Zealand Limited.
-
-*[Subpart 2](#DLM4872291) of Part 1* contains a regime for managing demand for raw milk by independent processors within the overall limit on supply by new co-op. In particular, it enables the chief executive of the Ministry for Primary Industries (the **chief executive**) to ration the supply of raw milk to independent processors if, in any season, demand for raw milk is likely to exceed the overall limit on supply to all independent processors in any season.
-
-*[Subpart 3](#DLM4872306) of Part 1* specifies terms of supply in relation to the supply of raw milk by new co-op to independent processors. In particular, it enables certain independent processors to require new co-op to offer to supply raw milk at a fixed quarterly price and permits independent processors to require new co-op to supply raw milk at a default price if the parties cannot agree on a price for the supply of the raw milk.
-
-*[Part 2](#DLM4872318)* contains miscellaneous provisions, including a requirement for new co-op to publish certain information relating to its supply of raw milk under the regulations on its Internet site. It also revokes the former regulations and includes a savings provision relating to advance estimates of raw milk requirements provided by independent processors under the former regulations. The main changes from the former regulations follow.
-
-### Maximum limits on supply of raw milk
-
-*[Regulations 5 to 8](#DLM4872286)* re-enact the maximum limits on supply of raw milk by new co-op to independent processors ([regulation 11](#DLM4872295) of the former regulations) with the following changes:
-
-- *[regulation 5(1)](#DLM4872286)* replaces the obligation for new co-op to supply all independent processors in a season with a maximum of 600 million litres of raw milk ([regulation 11(2)](#DLM4872295) of the former regulations) with a requirement for new co-op to supply independent processors with a maximum of 795 million litres. For the purposes of [section 115(2)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109519) of the Act (which provides that the specified limit must not, in the Minister for Primary Industries' opinion, exceed 5% of the good or services produced by, or supplied to, new co-op), *[regulation 5(2)](#DLM4872286)* provides that the Minister may from time to time, and must at intervals of not more than 3 consecutive seasons, review the limit specified in *regulation 5(1)*:
-- *[regulation 6](#DLM4872288)* re-enacts the obligation for new co-op to supply each independent processor (except Goodman Fielder New Zealand Limited) with a maximum of 50 million litres of raw milk per season. This limit includes winter milk (defined in *[regulation 3(1)](#DLM4872251)* as raw milk supplied in June and July). However, the cap on supply to each individual independent processor is subject to 2 new requirements. These are the monthly limits specified in *regulation 6(2)* (which exclude winter milk) and the own supply rule set out in *regulation 6(3)*. The effect of the own supply rule is to disentitle an independent processor, in relation to a season beginning on and after 1 June 2016, from being supplied with raw milk by new co-op if the independent processor's own supply of raw milk in each of the 3 consecutive seasons immediately before the current season was 30 million litres or more per season as specified in returns provided to new co-op under *[regulation 18(2)](#DLM4872305)*. Own supply is defined in *regulation 3(1)* as raw milk collected from dairy farmers by or on behalf of an independent processor (excluding milk supplied to an independent processor under [section 108](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109502) of the Act).
-
-### Estimates, forecasts, and returns
-
-To assist in managing the demand for raw milk in each season within the maximum limits on supply, *[regulations 9 to 18](#DLM4872293)*—
-
-- expand on existing requirements for independent processors to provide advance estimates of their raw milk requirements in each season by also requiring independent processors to provide an estimate of their total raw milk requirements for the whole of a current season and for each of the months of the current season specified in *[regulation 6(2)(a) to (j)](#DLM4872288)* (*see [regulation 12](#DLM4872296)*):
-- re-enact existing requirements for new co-op to provide preliminary and final forecasts of the estimated total raw milk requirements of independent processors in each season based on the estimates provided by independent processors (*see [regulations 13 to 14](#DLM4872298)*):
-- contain a new obligation requiring new co-op to submit returns to the chief executive relating to its actual supply of raw milk by shareholding farmers and its actual supply of raw milk to independent processors in a previous season (*see [regulations 16](#DLM4872303) and [17](#DLM4872304)*):
-- contain a new obligation requiring independent processors (except Goodman Fielder New Zealand Limited) to submit a return to the chief executive stating the quantity of raw milk sourced from its own supply in a previous season (*see [regulation 18](#DLM4872305)*).
-
-### Obligation on new co-op to offer to supply raw milk to certain independent processors at fixed quarterly price
-
-*[Regulation 19](#DLM4872308)* is a new provision that requires new co-op to offer to supply certain independent processors (excluding Goodman Fielder New Zealand Limited) with all of their raw milk requirements for the whole of a current season at a fixed quarterly price. The independent processors eligible for fixed quarterly pricing are those—
-
-- who did not source any raw milk in the previous season from own supply; or
-- who sourced raw milk in the previous season from own supply at a quantity of less than 30 million litres.
-
-### Obligation on new co-op to publish information on its Internet site
-
-*[Regulation 24](#DLM4872319)* requires new co-op to continuously publish certain information on its Internet site. It largely re-enacts [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) of the former regulations. However, *[regulation 24(1)(a) and (4)(a)](#DLM4872319)* are new provisions that require new co-op, in each season, to publish—
-
-- a forecast of the total quantity of raw milk to be supplied to new co-op by shareholding farmers in the season; and
-- the total quantity of raw milk actually supplied to new co-op by shareholding farmers in the season.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 15 November 2012.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Dairy Industry Restructuring (Raw Milk) Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016](../2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md#DLM6978500) (LI 2016/248)
