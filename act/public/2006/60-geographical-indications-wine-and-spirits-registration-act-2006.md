@@ -9,9 +9,9 @@ assent: "2006-11-21"
 
 # Geographical Indications (Wine and Spirits) Registration Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2016-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 26 November 2016
 
 **Assent:** 21 November 2006
 
@@ -35,15 +35,20 @@ This Act is the Geographical Indications (Wine and Spirits) Registration Act 200
 
 (1) This Act comes into force on a date to be appointed by the Governor-General by Order in Council.
 
-OIC
-
-[Geographical Indications (Wine and Spirits) Registration Act 2006](#DLM390755)apart from s 62
-
 (2) One or more Orders in Council may be made appointing different dates for the commencement of different provisions.
+
+(3) Any provision of this Act that is not already in force on 1 July 2018 comes into force on that date.
+
+OIC LI 2017/145 2017-07-27
+
+[Geographical Indications (Wine and Spirits) Registration Act 2006](#DLM390755)
+
+Commences the remaining provisions of this Act that have not earlier been brought into force.
 
 <details><summary>Amendment history</summary>
 
 - Section 2(1): section 62 brought into force, on 14 April 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/64-geographical-indications-act-1994-repeal-order-2008.md#DLM1169136) of the Geographical Indications Act 1994 Repeal Order 2008 (SR 2008/64).
+- Section 2(3): inserted, on 26 November 2016, by [section 4](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641920) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 
 </details>
 
@@ -59,7 +64,15 @@ The purposes of this Act are to—
 
 - (a) contribute to the development and continual growth of, and innovation in, the wine and spirits industries in New Zealand by providing a suitable legal framework for the registration of geographical indications; and
 - (b) provide a sound trading and marketing environment that facilitates, rather than creates barriers to, the trade in wine and spirits; and
-- (c) facilitate the purposes set out in paragraphs (a) and (b) in a manner consistent with New Zealand's rights and obligations under the TRIPS Agreement.
+- (c) protect the interests of consumers of wine and spirits in New Zealand by providing assurance that a wine or spirit using a registered geographical indication originates in the territory, region, or locality to which the registered geographical indication relates; and
+- (d) facilitate the purposes set out in paragraphs (a), (b), and (c) in a manner consistent with New Zealand’s rights and obligations under the TRIPS Agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(c): replaced, on 26 November 2016, by [section 5](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641921) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 3(d): inserted, on 26 November 2016, by [section 5](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641921) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390763"></a>
 
@@ -75,17 +88,21 @@ In this Act, unless the context requires otherwise,—
 
 **court** means the High Court
 
+**enduring New Zealand geographical indication** has the meaning given to it in [section 6A](#DLM7050118)
+
 **foreign geographical indication** has the meaning given to it in [section 6(3)](#DLM390815)
 
 **foreign registered geographical indication** has the meaning given to it in [section 7(3)](#DLM390819)
 
 **geographical indication** has the meaning given to it in [section 6(1)](#DLM390815)
 
+**homonymous geographical indication** has the meaning given to it in [section 19(2)](#DLM390837)
+
 **international agreement** means any bilateral or multilateral treaty, convention, or agreement to which New Zealand is a party, and any arrangement between New Zealand and any other country, concerning the protection of geographical indications
 
 **ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**New Zealand Geographic Board** means the New Zealand Geographic Board established under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) of the New Zealand Geographic Board Act 1946
+**New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa** means the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa continued under [section 7(1)](../2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md#DLM1065473) of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008
 
 **New Zealand geographical indication** has the meaning given to it in [section 6(2)](#DLM390815)
 
@@ -99,7 +116,9 @@ In this Act, unless the context requires otherwise,—
 
 **registered geographical indication** has the meaning given to it in [section 7(1)](#DLM390819)
 
-**Registrar** means the Registrar of Registered Geographical Indications appointed under [section 34](#DLM390859)
+**registrant**, in relation to a registered geographical indication, means the person upon whose application a geographical indication was registered, renewed, or re-registered (as the case may be)
+
+**Registrar** means the Registrar of Geographical Indications appointed under [section 34](#DLM390859)
 
 **spirit** means a potable alcoholic distillate, including whisky, brandy, rum, gin, and vodka, produced by distillation of fermented liquor derived from food sources, so as to have the taste, aroma, and other characteristics generally attributable to that particular spirit
 
@@ -124,6 +143,12 @@ In this Act, unless the context requires otherwise,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **enduring New Zealand geographical indication**: inserted, on 26 November 2016, by [section 6(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641922) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 4 **homonymous geographical indication**: inserted, on 26 November 2016, by [section 6(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641922) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 4 **New Zealand Geographic Board**: repealed, on 26 November 2016, by [section 6(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641922) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 4 **New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa**: inserted, on 26 November 2016, by [section 6(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641922) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 4 **registrant**: inserted, on 26 November 2016, by [section 6(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641922) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 4 **Registrar**: amended, on 26 November 2016, by [section 6(3)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641922) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
 - Section 4 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -150,6 +175,33 @@ This Act binds the Crown.
 
 (3) A **foreign geographical indication** means a geographical indication that identifies a wine or spirit as originating in a country other than New Zealand.
 
+<a id="DLM7050118"></a>
+
+#### 6A What is enduring New Zealand geographical indication?
+
+(1) An **enduring New Zealand geographical indication**—
+
+- (a) is one of the following New Zealand geographical indications:
+  - (i) New Zealand:
+  - (ii) North Island:
+  - (iii) South Island; and
+- (b) must be treated as—
+  - (i) a registered geographical indication under [section 8](#DLM390824); and
+  - (ii) being registered on and from the date of commencement of this section; and
+- (c) is to be recorded in Part 1 of the register.
+
+(2) An enduring New Zealand geographical indication is not subject to the following provisions:
+
+- (a) [section 9A](#DLM7050126) (duration of registration):
+- (b) [section 45](#DLM390872) (removal from register):
+- (c) [section 46](#DLM390873) (alteration of register).
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 26 November 2016, by [section 7](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641933) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
 <a id="DLM390819"></a>
 
 #### 7 What is registered geographical indication?
@@ -168,7 +220,13 @@ This Act binds the Crown.
 
 (1) The Registrar registers a geographical indication by entering it in the register.
 
-(2) The Registrar may register a geographical indication except in the cases set out in [sections 10 to 15](#DLM390827).
+(2) The Registrar may register a geographical indication except in the cases set out in [sections 10 to 17](#DLM390827).
+
+<details><summary>Amendment history</summary>
+
+- Section 8(2): amended, on 26 November 2016, by [section 8](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641936) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390825"></a>
 
@@ -179,6 +237,32 @@ This Act binds the Crown.
 (2) The Registrar must not register a geographical indication until 6 months after the date of the application for registration.
 
 (3) The date of the application for registration is the date when the Registrar receives the application.
+
+### Duration of registration
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2016, by [section 9](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641937) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7050126"></a>
+
+#### 9A Duration of registration
+
+(1) The registration of a geographical indication is effective for a period of 5 years commencing on the deemed date of registration.
+
+(2) The registration of a geographical indication may be renewed under [section 47A](#DLM7051601).
+
+(3) This section does not affect a geographical indication that ceases to be registered before the expiry of the 5-year period referred to in subsection (1).
+
+2002 No 49 [s 57](../2002/49-trade-marks-act-2002.md#DLM164627)
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 26 November 2016, by [section 9](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641937) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 ### Restrictions on registration
 
@@ -211,6 +295,20 @@ The Registrar must not register—
 #### 13 Foreign geographical indication
 
 The Registrar must not register a foreign geographical indication that is not, or has ceased to be, protected in its country of origin or that has fallen into disuse in that country.
+
+<a id="DLM7050128"></a>
+
+#### 13A No registration of geographical indication if use or registration likely to be offensive
+
+The Registrar must not register a geographical indication if its use in relation to wine or spirits or its registration would, in the opinion of the Registrar, be likely to offend a significant section of the community, including Māori.
+
+2002 No 49 [s 17(1)(c)](../2002/49-trade-marks-act-2002.md#DLM164459)
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 26 November 2016, by [section 10](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641940) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390831"></a>
 
@@ -347,8 +445,16 @@ The Registrar must not register a foreign geographical indication that is not, o
 
 A person may use a New Zealand registered geographical indication or indications in trade in New Zealand in relation to a wine only if—
 
-- (a) at least 85% of the wine is obtained from grapes harvested in the geographical origin or origins to which the New Zealand registered geographical indication or indications relate; and
+- (a) at least 85% of the wine is obtained from grapes harvested in the place or places of geographical origin or origins to which the New Zealand registered geographical indication or indications relate; and
+- (ab) all of the constituent remainder of the wine referred to in paragraph (a) (if any) is obtained from grapes harvested in New Zealand; and
 - (b) the New Zealand registered geographical indication or indications are used in accordance with their registration in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(a): amended, on 26 November 2016, by [section 11(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641942) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 21(ab): inserted, on 26 November 2016, by [section 11(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641942) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390841"></a>
 
@@ -356,8 +462,17 @@ A person may use a New Zealand registered geographical indication or indications
 
 A person may use a foreign registered geographical indication or indications in trade in New Zealand in relation to a wine only if—
 
-- (a) that wine originated in the geographical origin or origins to which the foreign registered geographical indication or indications relate; and
-- (b) the foreign registered geographical indication or indications are used in accordance with the scope of their protection in their country of origin, including any conditions as to the use of the foreign registered geographical indication or indications.
+- (a) that wine originated in the place or places of geographical origin or origins to which the foreign registered geographical indication or indications relate; and
+- (b) the foreign registered geographical indication or indications are used in accordance with—
+  - (i) the scope of their protection in their country of origin (including any conditions as to their use imposed by their country of origin); and
+  - (ii) their registration in New Zealand (including any conditions imposed by the Registrar).
+
+<details><summary>Amendment history</summary>
+
+- Section 22(a): amended, on 26 November 2016, by [section 12(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641943) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 22(b): replaced, on 26 November 2016, by [section 12(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641943) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390842"></a>
 
@@ -365,8 +480,14 @@ A person may use a foreign registered geographical indication or indications in 
 
 A person may use a New Zealand registered geographical indication or indications in trade in New Zealand in relation to a spirit only if—
 
-- (a) that spirit originated in the geographical origin to which the registered geographical indication or indications relate; and
+- (a) that spirit originated in the place of geographical origin to which the registered geographical indication or indications relate; and
 - (b) the New Zealand registered geographical indication or indications are used in accordance with their registration in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(a): amended, on 26 November 2016, by [section 13](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641944) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390843"></a>
 
@@ -374,8 +495,17 @@ A person may use a New Zealand registered geographical indication or indications
 
 A person may use a foreign registered geographical indication or indications in trade in New Zealand in relation to a spirit only if—
 
-- (a) that spirit originated in the geographical origin or origins to which the foreign registered geographical indication or indications relate; and
-- (b) the foreign registered geographical indication or indications are used in accordance with the scope of their protection in their country of origin, including any conditions as to the use of the foreign registered geographical indication or indications.
+- (a) that spirit originated in the place or places of geographical origin or origins to which the foreign registered geographical indication or indications relate; and
+- (b) the foreign registered geographical indication or indications are used in accordance with—
+  - (i) the scope of their protection in their country of origin (including any conditions as to their use imposed by their country of origin); and
+  - (ii) their registration in New Zealand (including any conditions imposed by the Registrar).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(a): amended, on 26 November 2016, by [section 14(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641945) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 24(b): replaced, on 26 November 2016, by [section 14(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641945) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390844"></a>
 
@@ -383,9 +513,15 @@ A person may use a foreign registered geographical indication or indications in 
 
 The restrictions in [sections 21 to 24](#DLM390840) on the use of a registered geographical indication apply whether or not—
 
-- (a) the true origin of the wine or spirit is indicated; or
+- (a) the true place of origin of the wine or spirit is indicated; or
 - (b) the registered geographical indication is used in translation; or
 - (c) the use of the registered geographical indication is accompanied by any of the words “kind”, “type”, “style”, “imitation”, or any similar word or expression.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(a): amended, on 26 November 2016, by [section 15](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641946) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390845"></a>
 
@@ -417,12 +553,21 @@ The restrictions on the use of a registered geographical indication in [sections
 
 #### 29 Continuous use
 
-(1) The restrictions on the use of a registered geographical indication in [sections 21 to 24](#DLM390840) do not apply in respect of the continued and similar use by any New Zealand person or entity (**N**) of a term that is a registered geographical indication if N has used the term in a continuous manner in trade in relation to a wine or spirit in New Zealand—
+(1) The restrictions in [sections 21 to 24](#DLM390840) on the use of a registered geographical indication do not apply in respect of the continued and similar use by any New Zealand person or entity of a term that is a registered geographical indication (a **term**), in relation to a wine or spirit in New Zealand, if—
 
-- (a) in good faith since before 15 April 1994; or
-- (b) for at least 10 years before 15 April 1994.
+- (a) that person or entity—
+  - (i) is using the term in trade; and
+  - (ii) has used the term in trade in a continuous manner at least from 15 April 1984; or
+- (b) that person or entity—
+  - (i) is using the term in trade; and
+  - (ii) has used the term in trade in a continuous manner in good faith since before 15 April 1994.
 
-(2) In subsection (1), **New Zealand person or entity** includes—
+(1A) The restrictions in [sections 21 to 24](#DLM390840) on the use of a registered geographical indication do not apply in respect of the continued and similar use by any New Zealand person or entity of a term, in relation to a wine or spirit in New Zealand, if that person or entity—
+
+- (a) is using the term in trade; and
+- (b) has used the term in trade in a continuous manner since acquiring the right to trade in a wine or spirit to which the exemption in subsection (1) applies.
+
+(2) In subsections (1) and (1A), **New Zealand person or entity** includes—
 
 - (a) the Government of New Zealand:
 - (b) a New Zealand citizen:
@@ -430,6 +575,17 @@ The restrictions on the use of a registered geographical indication in [sections
 - (d) a body corporate established by or under New Zealand law:
 - (e) an unincorporated association established in New Zealand:
 - (f) an association of any of the persons or entities in paragraphs (a) to (e).
+
+TRIPS Agreement art 24(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): replaced, on 26 November 2016, by [section 16(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641947) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 29(1A): inserted, on 26 November 2016, by [section 16(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641947) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 29(2): amended, on 26 November 2016, by [section 16(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641947) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 29 compare note: inserted, on 26 November 2016, by [section 16(3)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641947) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390851"></a>
 
@@ -457,7 +613,28 @@ The restrictions on the use of a registered geographical indication in [sections
 
 (1) This section applies when a registered geographical indication and an unregistered geographical indication are homonymous.
 
-(2) The restrictions on the use of a registered geographical indication in [sections 21 to 24](#DLM390840) do not apply to the use of an unregistered geographical indication for a wine or spirit that originates in the geographical origin to which the unregistered geographical indication relates.
+(2) The restrictions on the use of a registered geographical indication in [sections 21 to 24](#DLM390840) do not apply to the use of an unregistered geographical indication for a wine or spirit that originates in the place of geographical origin to which the unregistered geographical indication relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): amended, on 26 November 2016, by [section 17](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641949) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7050149"></a>
+
+#### 32A Use of words “New Zealand” to denote origin
+
+Despite [sections 21](#DLM390840) and [23](#DLM390842), the use of the words “New Zealand” in relation to wine or spirits is not to be treated as use of the enduring New Zealand geographical indication “New Zealand” if the words are used—
+
+- (a) to comply with other laws or regulations to denote the country of origin; and
+- (b) in the course of trade and not in such a manner as to mislead the public.
+
+<details><summary>Amendment history</summary>
+
+- Section 32A: inserted, on 26 November 2016, by [section 18](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641950) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 ### Effect of breach of restriction
 
@@ -473,20 +650,57 @@ A person who contravenes any of [sections 21 to 24](#DLM390840) contravenes [sec
 
 #### 34 Registrar
 
-(1) There must be a Registrar of Registered Geographical Indications appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) The chief executive of the ministry must, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), appoint a Registrar of Geographical Indications.
 
 (2) The Registrar must be an officer or employee of the ministry, and his or her appointment may be held either separately or in conjunction with any other office in the ministry.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): replaced, on 26 November 2016, by [section 19](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641952) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390860"></a>
 
 #### 35 Registrar's seal
 
-(1) The Registrar must have and use a seal of office bearing the impression of the New Zealand Coat of Arms and having inscribed in the margin the words “Registrar of Registered Geographical Indications, New Zealand”.
+(1) The Registrar must have and use a seal of office bearing the impression of the New Zealand Coat of Arms and having inscribed in the margin the words “Registrar of Geographical Indications, New Zealand”.
 
 (2) Every document bearing the imprint of the Registrar's seal of office, and purporting to be signed or issued by the Registrar, or by a person employed to assist the Registrar in the exercise of the Registrar's functions under this Act,—
 
 - (a) must be received in evidence; and
 - (b) in the absence of proof to the contrary, must be treated as having been signed or issued by or under the direction of the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 26 November 2016, by [section 20](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641953) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7050155"></a>
+
+#### 35A Power of Registrar to delegate
+
+(1) The Registrar may delegate to any person any of the Registrar’s functions, duties, and powers, except this power of delegation.
+
+(2) The delegation—
+
+- (a) must be in writing; and
+- (b) may be made subject to any restrictions and conditions that the Registrar thinks fit; and
+- (c) is revocable, at any time, in writing; and
+- (d) does not prevent the performance or exercise of a function, duty, or power by the Registrar.
+
+(3) A person to whom any functions, duties, or powers are delegated may perform those functions and duties and exercise those powers in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(4) A person who appears to act under a delegation must, in the absence of evidence to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+
+(5) Any reference to the Registrar in this Act (or in regulations made under this Act) includes a reference to a person to whom the Registrar has delegated his or her power in respect of a thing delegated to that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: inserted, on 26 November 2016, by [section 21](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641954) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 ### Process of registration
 
@@ -495,6 +709,58 @@ A person who contravenes any of [sections 21 to 24](#DLM390840) contravenes [sec
 #### 36 Interested person may apply for registration of geographical indication
 
 An interested person may apply in the prescribed form and on payment of the prescribed fee for the registration of a geographical indication.
+
+<a id="DLM7050158"></a>
+
+#### 36A Registrar may amend application to substitute applicant
+
+(1) The Registrar may, on the application of an interested person (**A**), amend a specified application made by another interested person (**B**) for registration of a geographical indication—
+
+- (a) by removing B’s name and address; and
+- (b) by entering A’s name and address as the substitute applicant.
+
+(2) The Registrar may exercise the powers under subsection (1) only—
+
+- (a) if—
+  - (i) B consents to A being the substitute applicant; or
+  - (ii) B has died or ceased to exist; and
+- (b) if the application is made in accordance with regulations made under [section 57(1)(ea)](#DLM390887).
+
+<details><summary>Amendment history</summary>
+
+- Section 36A: inserted, on 26 November 2016, by [section 22](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6959101) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7050161"></a>
+
+#### 36B Registrar must give public notice of accepted application
+
+(1) The Registrar must give public notice of an application for registration of a geographical indication that the Registrar has accepted.
+
+(2) The public notice must be given in the format, manner, and frequency that the Registrar thinks appropriate.
+
+2002 No 49 [s 46](../2002/49-trade-marks-act-2002.md#DLM164611); SR 2003/187 [r 161](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md#DLM202839)
+
+<details><summary>Amendment history</summary>
+
+- Section 36B: inserted, on 26 November 2016, by [section 22](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6959101) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7050162"></a>
+
+#### 36C Interested person may oppose accepted application
+
+An interested person may, in accordance with any prescribed requirements, oppose an application for registration of a geographical indication that the Registrar has accepted.
+
+2002 No 49 [s 47](../2002/49-trade-marks-act-2002.md#DLM164613); 2013 No 68 [s 92](../2013/68-patents-act-2013.md#DLM2843019)
+
+<details><summary>Amendment history</summary>
+
+- Section 36C: inserted, on 26 November 2016, by [section 22](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6959101) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390863"></a>
 
@@ -531,6 +797,20 @@ If the Registrar thinks it necessary, the Registrar may obtain advice on, and ma
 - (c) alterations to a registered geographical indication; or
 - (d) the removal of a registered geographical indication from the register.
 
+<a id="DLM7050168"></a>
+
+#### 39A Function of advisory committee appointed under Trade Marks Act 2002
+
+It is a function of an advisory committee appointed under [section 177(1)](../2002/49-trade-marks-act-2002.md#DLM165215) of the Trade Marks Act 2002 to advise the Registrar whether the use of a geographical indication in relation to wine or spirits, or the registration of the geographical indication, is, or is likely to be, offensive to Māori.
+
+2002 No 49 [s 178](../2002/49-trade-marks-act-2002.md#DLM165216)
+
+<details><summary>Amendment history</summary>
+
+- Section 39A: inserted, on 26 November 2016, by [section 23](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6959107) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
 <a id="DLM390866"></a>
 
 #### 40 Hearing before exercise of Registrar's discretion
@@ -556,17 +836,19 @@ The Registrar may register a geographical indication with conditions as the Regi
 
 (1) The Registrar must establish and maintain a register of registered geographical indications.
 
-(2) The register must contain 2 parts, as follows:
+(2) The register must contain 3 parts, as follows:
 
-- (a) Part 1, for all registered geographical indications except those to which paragraph (b) refers:
-- (b) Part 2, for geographical indications that have been registered in accordance with regulations made under [section 57(j)](#DLM390887).
+- (a) Part 1, for enduring New Zealand geographical indications:
+- (b) Part 2, for all registered geographical indications except those to which paragraphs (a) and (c) refer:
+- (c) Part 3, for geographical indications that have been registered in accordance with regulations made under [section 57(1)(j)](#DLM390887).
 
 (3) The register must specify, in respect of each registered geographical indication,—
 
 - (a) whether it relates to a wine or a spirit or to both; and
-- (b) its boundaries, unless it is a foreign registered geographical indication (including a foreign registered geographical indication in Part 2 of the register); and
+- (b) its boundaries, unless it is a foreign registered geographical indication (including a foreign registered geographical indication in Part 3 of the register); and
 - (c) any conditions that relate to it; and
-- (d) the date of registration.
+- (ca) the name and address of the registrant; and
+- (d) the date of registration (except in the case of an enduring New Zealand geographical indication).
 
 (4) The register may be kept in any manner that the Registrar thinks fit, including, either wholly or partly, by means of a device or facility—
 
@@ -575,15 +857,30 @@ The Registrar may register a geographical indication with conditions as the Regi
 
 (5) The register is prima facie evidence of any matters required or authorised by or under this Act to be entered in it.
 
+<details><summary>Amendment history</summary>
+
+- Section 42(2): replaced, on 26 November 2016, by [section 24(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641956) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 42(3)(b): amended, on 26 November 2016, by [section 24(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641956) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 42(3)(ca): inserted, on 26 November 2016, by [section 24(3)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641956) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 42(3)(d): replaced, on 26 November 2016, by [section 24(4)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641956) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
 <a id="DLM390870"></a>
 
 #### 43 Public access to register
 
-(1) The Registrar must allow access to the register during each working day, at the times determined by Registrar for inspection, by any person who pays the prescribed fee (if any).
+(1) The Registrar must allow access to the register during each working day, at the times determined by the Registrar for inspection, by any person who pays the prescribed fee (if any).
 
 (2) The Registrar must provide a copy, or a certified copy, of any particulars on the register to any person who applies for it and pays the prescribed fee (if any).
 
 (3) A certified copy of particulars on the register signed by the Registrar and sealed with the Registrar's seal is conclusive evidence for all purposes that the particulars on the certified copy have been duly registered.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1): amended, on 26 November 2016, by [section 25](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641957) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390871"></a>
 
@@ -600,20 +897,144 @@ If satisfied that there is an obvious error in, or omission from, the register, 
 - (a) in the case of a foreign geographical indication, it is not, or has ceased to be, protected in its country of origin:
 - (b) it has fallen into disuse in its country of origin:
 - (c) it should not have been registered because it did not meet the requirements of the definition of a geographical indication in [section 6(1)](#DLM390815):
-- (d) it should not have been registered because it fell under 1 or more of the restrictions in [sections 10 to 15](#DLM390827):
+- (d) it should not have been registered because it fell under 1 or more of the restrictions in [sections 10 to 17](#DLM390827):
 - (e) it has become a term customary in common language as the common name for a wine or spirit in New Zealand.
 
 (2) The Registrar may remove a registered geographical indication under subsection (1) on his or her own initiative, or on the application of any interested person.
 
 (3) The Registrar may refuse an application for removal that in the Registrar's opinion is vexatious or frivolous.
 
+(4) The Registrar must remove a registered geographical indication from the register on its expiry.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1)(d): amended, on 26 November 2016, by [section 26(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641958) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 45(4): inserted, on 26 November 2016, by [section 26(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641958) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7050179"></a>
+
+#### 45A Notice of proposed removal
+
+(1) If the Registrar proposes on his or her own initiative to remove a registered geographical indication from the register, the Registrar must—
+
+- (a) notify the registrant of the grounds of the proposed removal; and
+- (b) give public notice of the proposed removal.
+
+(2) If the Registrar receives an application to remove a registered geographical indication from the register, the Registrar must,—
+
+- (a) if the applicant is not the registrant, send a copy of the application to the registrant; and
+- (b) give public notice of the proposed removal.
+
+(3) The public notice must be given in the format, manner, and frequency that the Registrar thinks appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 26 November 2016, by [section 27](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6959109) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7050180"></a>
+
+#### 45B Interested person may oppose proposed removal
+
+If the Registrar gives notice of the proposed removal of a registered geographical indication under [section 45A](#DLM7050179), an interested person may, in accordance with any prescribed requirements, oppose the proposed removal.
+
+<details><summary>Amendment history</summary>
+
+- Section 45B: inserted, on 26 November 2016, by [section 27](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6959109) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
 <a id="DLM390873"></a>
 
 #### 46 Alteration of register
 
-(1) If satisfied that the alteration is necessary, the Registrar may, on his or her own initiative or on the application of an interested person, alter a registered geographical indication, or the conditions or boundaries relating to it.
+(1) The Registrar may, on his or her own initiative or on the application of an interested person, alter a registered geographical indication, or the conditions or boundaries relating to a registered geographical indication, if the Registrar is satisfied that—
+
+- (a) the alteration is necessary; and
+- (b) the alteration will not substantially alter the character of the geographical indication; and
+- (c) the alteration is not likely to mislead the public.
+
+(1A) The Registrar may, on the application of a registrant, alter the registrant’s name or address on the register in relation to a specified registered geographical indication.
+
+(1B) The Registrar may, on the application of an interested person (other than the registrant), alter the register in relation to a specified registered geographical indication—
+
+- (a) by removing the registrant’s name and address; and
+- (b) by entering the applicant’s name and address as the substitute registrant.
+
+(1C) The Registrar may exercise the powers under subsection (1B) only—
+
+- (a) if—
+  - (i) the registrant consents to the interested person being the substitute registrant; or
+  - (ii) the registrant has died or ceased to exist; and
+- (b) if the application is made in accordance with regulations made under [section 57(1)(ea)](#DLM390887).
 
 (2) The Registrar may refuse an application for alteration that in the Registrar's opinion is vexatious or frivolous.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(1): replaced, on 26 November 2016, by [section 28(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641959) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 46(1A): inserted, on 26 November 2016, by [section 28(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641959) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 46(1B): inserted, on 26 November 2016, by [section 28(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641959) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 46(1C): inserted, on 26 November 2016, by [section 28(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641959) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7050189"></a>
+
+#### 46A Notice of proposed alteration
+
+(1) If the Registrar proposes on his or her own initiative to alter a registered geographical indication, or the conditions or boundaries relating to a registered geographical indication, the Registrar must—
+
+- (a) notify the registrant of the grounds of the proposed alteration; and
+- (b) give public notice of the proposed alteration.
+
+(2) If the Registrar receives an application to alter a registered geographical indication, or the conditions or boundaries relating to a registered geographical indication, the Registrar must,—
+
+- (a) if the applicant is not the registrant, send a copy of the application to the registrant; and
+- (b) give public notice of the proposed alteration.
+
+(3) The public notice must be given in the format, manner, and frequency that the Registrar thinks appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 46A: inserted, on 26 November 2016, by [section 29](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6959111) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7050190"></a>
+
+#### 46B Interested person may oppose proposed alteration
+
+If the Registrar gives notice of the proposed alteration of a registered geographical indication or the conditions or boundaries relating to a registered geographical indication under [section 46A](#DLM7050189), an interested person may, in accordance with any prescribed requirements, oppose the proposed alteration.
+
+2013 No 68 [s 87](../2013/68-patents-act-2013.md#DLM1419329)
+
+<details><summary>Amendment history</summary>
+
+- Section 46B: inserted, on 26 November 2016, by [section 29](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6959111) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7050191"></a>
+
+#### 46C Alteration of register concerning certain inconsistent information
+
+(1) This section applies if information in the register relating to a person is inconsistent with the primary business data of that person in the New Zealand Business Number Register.
+
+(2) If this section applies, the Registrar may, in the prescribed manner (if any), alter the information in the register so that it is consistent with the primary business data in the New Zealand Business Number Register.
+
+(3) In this section, **primary business data** has the same meaning as in [section 20(2)](../2016/16-new-zealand-business-number-act-2016.md#DLM6431573) of the New Zealand Business Number Act 2016.
+
+2002 No 49 [s 78A](../2002/49-trade-marks-act-2002.md#DLM6842007)
+
+<details><summary>Amendment history</summary>
+
+- Section 46C: inserted, on 26 November 2016, by [section 29](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6959111) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390874"></a>
 
@@ -623,9 +1044,116 @@ If satisfied that there is an obvious error in, or omission from, the register, 
 
 (2) Those regulations may include regulations for—
 
-- (a) advertising the removal or alteration:
+- (a) *\[Repealed\]*
 - (b) opposition, and determination of opposition, to the removal or alteration:
 - (c) any other steps to be taken in effecting the removal or alteration.
+
+(3) This section does not affect the power of the Registrar to remove a registered geographical indication from the register in accordance with [section 45(4)](#DLM390872).
+
+<details><summary>Amendment history</summary>
+
+- Section 47(2)(a): repealed, on 26 November 2016, by [section 30(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641960) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 47(3): inserted, on 26 November 2016, by [section 30(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641960) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+### Renewal of registration
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7051601"></a>
+
+#### 47A Renewal of registration
+
+(1) The Registrar must renew the registration of a geographical indication on an application by an interested person that is made in accordance with any prescribed requirements.
+
+(2) The registration of a geographical indication may be renewed for a further period of 10 years.
+
+2002 No 49 [s 58](../2002/49-trade-marks-act-2002.md#DLM164629)
+
+<details><summary>Amendment history</summary>
+
+- Section 47A: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7051603"></a>
+
+#### 47B Notice of pending expiration of registration of geographical indication
+
+(1) If no interested person has made an application under [section 47A](#DLM7051601) within a prescribed period before the registration of a geographical indication expires, the Registrar must—
+
+- (a) give notice in writing of the pending expiration of the geographical indication—
+  - (i) to the registrant; and
+  - (ii) to other persons and organisations that the Registrar considers are representative of the producers of the wine or spirits to which the geographical indication relates; and
+- (b) give public notice of the pending expiration of the geographical indication.
+
+(2) A notice under subsection (1) must—
+
+- (a) be in the prescribed form (if any); and
+- (b) at a minimum, state—
+  - (i) the date on which the registration of the geographical indication will expire; and
+  - (ii) any conditions as to the payment of fees on which a renewal of registration may be obtained; and
+  - (iii) that, if the conditions referred to in subparagraph (ii) have not been complied with, the geographical indication will be removed from the register.
+
+2002 No 49 [s 59](../2002/49-trade-marks-act-2002.md#DLM164630)
+
+<details><summary>Amendment history</summary>
+
+- Section 47B: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7051604"></a>
+
+#### 47C Status of geographical indication or trade mark removed from respective register for non-payment of renewal fee
+
+(1) A geographical indication or trade mark that has been removed from its respective register for non-payment of the renewal fee must be taken into account for a period of 1 year after the date of expiry of the registered geographical indication or registered trade mark when determining the registrability of a later geographical indication application.
+
+(2) Subsection (1) does not apply if the Registrar is satisfied that,—
+
+- (a) in the case of a trade mark that has been removed from its register,—
+  - (i) there has been no genuine use of the trade mark during the 2 years immediately before its removal; or
+  - (ii) no deception or confusion would be likely to arise from the use of the geographical indication that is the subject of the application by reason of any previous use of the trade mark:
+- (b) in the case of a geographical indication that has been removed from its register,—
+  - (i) in the case of a foreign geographical indication, it is not, or has ceased to be, protected in its country of origin; or
+  - (ii) the geographical indication has fallen into disuse in its country of origin.
+
+2002 No 49 [s 60](../2002/49-trade-marks-act-2002.md#DLM164631)
+
+<details><summary>Amendment history</summary>
+
+- Section 47C: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+### Restoration to register
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7051606"></a>
+
+#### 47D Registrar may restore expired geographical indication to register
+
+(1) This section applies if a geographical indication has expired and been removed from the register in accordance with [section 45(4)](#DLM390872) within the previous 12 months.
+
+(2) The Registrar may restore an expired geographical indication to the register in accordance with any prescribed requirements.
+
+(3) A geographical indication that is restored to the register is taken to have continued in existence as if it had not been removed from the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 47D: inserted, on 26 November 2016, by [section 31](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641961) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 ### Appeals
 
@@ -691,7 +1219,16 @@ The decision to which an appeal under this Act relates remains in full force pen
 - (f) the history and the current use of the geographical indication in New Zealand and the country of origin:
 - (g) any other factors that the Registrar considers relevant.
 
-(3) The function of the committee is to advise the Registrar on issues relating to the boundaries and the use of a place name as a geographical indication.
+(3) The function of the committee is to advise the Registrar on issues relating to the matters specified in subsection (1), including—
+
+- (a) the boundaries of a geographical indication; and
+- (b) the use of a place name as a geographical indication.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(3): replaced, on 26 November 2016, by [section 32](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641968) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390883"></a>
 
@@ -702,7 +1239,7 @@ The decision to which an appeal under this Act relates remains in full force pen
 (2) Each committee must include the following members:
 
 - (a) the Surveyor-General (or the Surveyor-General's representative) acting in his or her capacity as Surveyor-General:
-- (b) a member of the New Zealand Geographic Board, who is not the Surveyor-General, acting in his or her capacity as a member of that board:
+- (b) a member of the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa, who is not the Surveyor-General, acting in his or her capacity as a member of that board:
 - (c) 1 or more persons who, in the Registrar's opinion, have appropriate knowledge of the wine or spirits industry, as the case may be.
 
 (3) Subsection (2)(a) or (b) does not apply if the matter on which the Registrar requires advice does not relate to boundaries or place names respectively.
@@ -712,6 +1249,12 @@ The decision to which an appeal under this Act relates remains in full force pen
 (5) The Registrar may appoint as members of the committee any other persons who, in the opinion of the Registrar, have appropriate knowledge or expertise in relation to the matter to be considered by the committee.
 
 (6) A member of the committee may resign office by notice in writing to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(2)(b): amended, on 26 November 2016, by [section 33](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641969) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390884"></a>
 
@@ -741,19 +1284,128 @@ The decision to which an appeal under this Act relates remains in full force pen
 
 #### 57 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing the form of, and the requirements relating to, applications under this Act:
 - (b) prescribing the procedure for dealing with an application for registration of a geographical indication:
 - (c) prescribing any transitional arrangements for making or dealing with an application for registration of a geographical indication:
 - (d) prescribing the procedure relating to the removal of a registered geographical indication from the register:
 - (e) prescribing the procedure relating to the alteration of a geographical indication on the register:
+- (ea) prescribing the procedure relating to the alteration of the name and address of an applicant or a registrant (including the substitution of information relating to an applicant or a registrant):
+- (eb) prescribing the manner in which the Registrar may alter the register under [section 46C](#DLM7050191), including prescribing procedures, requirements, and other matters in respect of an alteration:
 - (f) prescribing the procedure for any hearing under this Act:
 - (g) prescribing time and extensions of time in respect of any matters under this Act:
 - (h) specifying conditions relating to 1 or more registered geographical indications:
 - (i) prescribing the matters in respect of which fees are payable under this Act, the amounts of the fees or the methods by which they are to be assessed, and the person to whom the fees are to be paid:
 - (j) giving effect, for the purposes of this Act, to the terms of any international agreement:
 - (k) providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
+
+(2) The Governor-General may prescribe any renewal fees under subsection (1)(i) that—
+
+- (a) recover some or all of the costs incurred by the Registrar in performing his or her functions under this Act:
+- (b) recover those costs at a level that provides an incentive to allow registrations of geographical indications to expire if persons interested in the registration no longer find registration beneficial.
+
+2013 No 68 [s 243(2)(b)](../2013/68-patents-act-2013.md#DLM1419619)
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1)(ea): inserted, on 26 November 2016, by [section 34(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641971) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 57(1)(eb): inserted, on 26 November 2016, by [section 34(1)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641971) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 57(2): inserted, on 26 November 2016, by [section 34(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641971) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 57 compare note: inserted, on 26 November 2016, by [section 34(2)](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641971) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7051616"></a>
+
+#### 57A Recognition of agents
+
+(1) Anything that must be done by or to a person under this Act in relation to a geographical indication may be done by or to the person’s expressly authorised agent.
+
+(2) Subsection (1) applies only if the agent is not a person whom the Registrar refused to recognise as an agent in accordance with [section 57B](#DLM7051617).
+
+2002 No 49 [s 190](../2002/49-trade-marks-act-2002.md#DLM165237)
+
+<details><summary>Amendment history</summary>
+
+- Section 57A: inserted, on 26 November 2016, by [section 35](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641972) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7051617"></a>
+
+#### 57B Registrar may refuse to recognise person as agent
+
+(1) The Registrar may refuse to recognise a person as an agent if that person—
+
+- (a) is suspended from practice before the Intellectual Property Office of New Zealand; or
+- (b) has his or her registration as a patent attorney suspended or cancelled; or
+- (c) has been removed from or struck off the roll of barristers and solicitors under the provisions of the [Lawyers and Conveyancers Act 2006](1-lawyers-and-conveyancers-act-2006.md#DLM364938), and has not been restored to the roll; or
+- (d) is suspended from practice as a barrister or solicitor; or
+- (e) has been convicted in New Zealand of an offence specified in [Part 10](../1961/43-crimes-act-1961.md#DLM329883) (except [section 298A](../1961/43-crimes-act-1961.md#DLM330766)) of the Crimes Act 1961 or has been convicted of an equivalent offence in another country.
+
+(2) If the Registrar refuses to recognise a person as an agent, the Registrar must, as soon as practicable, notify that person and the person’s principal in writing.
+
+SR 2003/187 [rr 23](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md#DLM201939), [24](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md#DLM201940)
+
+<details><summary>Amendment history</summary>
+
+- Section 57B: inserted, on 26 November 2016, by [section 35](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641972) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7051618"></a>
+
+#### 57C Registrar may award costs
+
+(1) The Registrar may, in any proceedings before him or her under this Act,—
+
+- (a) by order, award to a party costs of an amount that the Registrar thinks appropriate (which, without limitation, may be on an indemnity basis); and
+- (b) direct how and by what parties the costs are to be paid.
+
+(2) The order may be entered as a judgment of the court and may be enforced accordingly.
+
+2013 No 68 [s 212](../2013/68-patents-act-2013.md#DLM1419573)
+
+<details><summary>Amendment history</summary>
+
+- Section 57C: inserted, on 26 November 2016, by [section 35](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641972) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7051619"></a>
+
+#### 57D Registrar may require security for costs
+
+(1) The Registrar may require a party to proceedings to give security for the costs of the proceedings if the Registrar is satisfied that—
+
+- (a) the party does not reside, and does not carry on business, in New Zealand; or
+- (b) there is reason to believe that the party will be unable to pay the costs of the other party if unsuccessful in the proceedings.
+
+(2) If the party does not give the security required, the Registrar may treat the proceedings as having been abandoned by that party and determine the matter accordingly.
+
+2013 No 68 [s 213](../2013/68-patents-act-2013.md#DLM1419574)
+
+<details><summary>Amendment history</summary>
+
+- Section 57D: inserted, on 26 November 2016, by [section 35](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641972) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7051620"></a>
+
+#### 57E Meaning of proceedings for purposes of sections 57C and 57D
+
+For the purposes of [sections 57C](#DLM7051618) and [57D](#DLM7051619), **proceedings** means any procedure prescribed by regulations made under [section 57](#DLM390887)—
+
+- (a) for opposition, and determination of opposition, to an accepted application for registration of a geographical indication as referred to in [section 37(2)(b)](#DLM390863):
+- (b) for opposition, and determination of opposition, to the removal or alteration of a registered geographical indication as referred to in [section 47(2)(b)](#DLM390874).
+
+<details><summary>Amendment history</summary>
+
+- Section 57E: inserted, on 26 November 2016, by [section 35](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641972) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
 
 <a id="DLM390888"></a>
 
@@ -798,69 +1450,13 @@ SR 2008/64 (PCO 12921) 2008-04-14
 
 <a id="DLM390893"></a>
 
-#### 63 Trade Marks Act 2002 amended
+#### 63 Consequential amendments to Trade Marks Act 2002
 
-(1) [Section 5(1)](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002 is amended by repealing the definitions of **geographical indication**, **protected geographical indication**, and **specified goods**.
+Amend the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) as set out in the [Schedule](#DLM7053006).
 
-(2) [Section 5(1)](../2002/49-trade-marks-act-2002.md#DLM164249) of the Trade Marks Act 2002 is amended by inserting the following definition after the definition of **register**:
+OIC LI 2017/145 2017-07-27
 
-> **registered geographical indication** has the same meaning as in section 7(1) of the Geographical Indications (Wine and Spirits) Registration Act 2006
-
-OIC
-
-[Section 5(1) defs](../2002/49-trade-marks-act-2002.md#DLM164249) Trade Marks Act 2002
-
-(3) [Section 11](../2002/49-trade-marks-act-2002.md#DLM164450) of the Trade Marks Act 2002 is amended by inserting the following paragraph after paragraph (a):
-
-> - (ab) are subject to any rights arising out of a registered geographical indication; and
-
-OIC
-
-[Section 11(ab)](../2002/49-trade-marks-act-2002.md#DLM164450) Trade Marks Act 2002
-
-(4) The Trade Marks Act 2002 is amended by repealing [section 20](../2002/49-trade-marks-act-2002.md#DLM164465) and substituting the following section:
-
-> #### 20 Trade mark that contains registered geographical indication must not be registered
->
-> (1) The Commissioner must not register a trade mark that—
->
-> - (a) contains—
->   - (i) a registered geographical indication for a wine; or
->   - (ii) a geographical indication in respect of which registration has been applied for in good faith under the Geographical Indications (Wine and Spirits) Registration Act 2006; and
-> - (b) relates to a wine that does not originate from the geographical origin to which the registered geographical indication relates.
->
-> (2) The Commissioner must not register a trade mark that—
->
-> - (a) contains a registered geographical indication for a spirit; and
-> - (b) relates to a spirit that does not originate from the geographical origin to which the registered geographical indication relates.
->
-> (3) In this section,—
->
-> **spirit** has the same meaning as in section 4 of the Geographical Indications (Wine and Spirits) Registration Act 2006
->
-> **wine** has the same meaning as in section 4 of the Geographical Indications (Wine and Spirits) Registration Act 2006.
-
-OIC
-
-[Section 20](../2002/49-trade-marks-act-2002.md#DLM164465) Trade Marks Act 2002
-
-(5) [Section 88](../2002/49-trade-marks-act-2002.md#DLM164677) of the Trade Marks Act 2002 is amended by repealing paragraph (c) and substituting the following paragraph:
-
-> - (c) rights under the Geographical Indications (Wine and Spirits) Registration Act 2006.
-
-OIC
-
-[Section 88(c)](../2002/49-trade-marks-act-2002.md#DLM164677) Trade Marks Act 2002
-
-(6) The Trade Marks Act 2002 is amended by inserting the following section after [section 98](../2002/49-trade-marks-act-2002.md#DLM164694):
-
-> #### 98A No infringement through use of registered geographical indication
->
-> A registered trade mark is not infringed by the use of a registered geographical indication registered under the Geographical Indications (Wine and Spirits) Registration Act 2006.
-
-OIC
-
-[Section 98A](../2002/49-trade-marks-act-2002.md#DLM164239) Trade Marks Act 2002
+[Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239)
 
 <a id="DLM391102"></a>
 
@@ -870,7 +1466,7 @@ OIC
 
 > (1A) The Board also has the functions given to it by the Geographical Indications (Wine and Spirits) Registration Act 2006.
 
-OIC
+OIC LI 2017/145 2017-07-27
 
 [Section 8(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1946/3-new-zealand-geographic-board-act-1946.md) New Zealand Geographic Board Act 1946
 
@@ -878,15 +1474,102 @@ OIC
 
 > Geographical indications committees established under the Geographical Indications (Wine and Spirits) Registration Act 2006
 
-OIC
+OIC LI 2017/145 2017-07-27
 
 [Schedule 1 Part 2](../1975/9-ombudsmen-act-1975.md#DLM431204) Ombudsmen Act 1975
 
 (3) [Schedule 1](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411384) of the Trans-Tasman Mutual Recognition Act 1997 is amended by omitting the item “Geographical Indications Act 1994” and substituting the item “Geographical Indications (Wine and Spirits) Registration Act 2006”.
 
-OIC Geographical
+OIC LI 2017/145 2017-07-27
 
 [Schedule 1](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411384) Trans-Tasman Mutual Recognition Act 1997
+
+<a id="DLM7053006"></a>
+
+## Schedule Consequential amendments to Trade Marks Act 2002
+
+[s 63](#DLM390893)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 26 November 2016, by [section 37](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641980) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+
+</details>
+
+<a id="DLM7051628"></a>
+
+#### Section 5
+
+In [section 5(1)](../2002/49-trade-marks-act-2002.md#DLM164249), repeal the definitions of **geographical indication**, **protected geographical indication**, and **specified goods**.
+
+In [section 5(1)](../2002/49-trade-marks-act-2002.md#DLM164249), insert in its appropriate alphabetical order:
+
+> **registered geographical indication** has the same meaning as in section 7(1) of the Geographical Indications (Wine and Spirits) Registration Act 2006
+
+<a id="DLM7051634"></a>
+
+#### Section 11
+
+After [section 11(a)](../2002/49-trade-marks-act-2002.md#DLM164450), insert:
+
+> - (ab) are subject to any lawful use of a registered geographical indication; and
+
+<a id="DLM7051635"></a>
+
+#### Section 20
+
+Replace [section 20](../2002/49-trade-marks-act-2002.md#DLM164465) with:
+
+> #### 20 Trade mark that contains geographical indication must not be registered in certain circumstances
+>
+> (1) The Commissioner must not register a trade mark if—
+>
+> - (a) a registered geographical indication for a wine or spirit exists under the Geographical Indications (Wine and Spirits) Registration Act 2006 and—
+>   - (i) the trade mark contains the registered geographical indication for a wine or spirit; and
+>   - (ii) the trade mark relates to a wine or spirit that does not originate in the place of geographical origin to which the registered geographical indication relates; and
+>   - (iii) the use of the trade mark is likely to deceive or confuse; or
+> - (b) an application for registration of a geographical indication for a wine or spirit has been made in good faith under the Geographical Indications (Wine and Spirits) Registration Act 2006 and—
+>   - (i) the trade mark contains the geographical indication that is the subject of the application for registration; and
+>   - (ii) the trade mark relates to a wine or spirit that does not originate in the place of geographical origin to which the geographical indication relates; and
+>   - (iii) the use of the trade mark is likely to deceive or confuse; and
+>   - (iv) if registered, the deemed date of registration of the geographical indication is earlier than the deemed date of registration of the trade mark (if registered).
+>
+> (2) This section does not apply if the Commissioner or the court, as the case may be, considers that a case of honest concurrent use exists that, in the opinion of the Commissioner or the court, makes it proper for the trade mark to be registered, subject to any conditions that the Commissioner or the court may impose.
+>
+> 2006 No 60 ss 14–17
+
+<a id="DLM7051637"></a>
+
+#### New section 60A
+
+After [section 60](../2002/49-trade-marks-act-2002.md#DLM164631), insert:
+
+> #### 60A Status of geographical indication removed from register for non-payment of renewal fee
+>
+> (1) A geographical indication that has been removed from the register for non-payment of the renewal fee must be taken into account for a period of 1 year after the date of expiry of the registered geographical indication when determining the registrability of a later trade mark application.
+>
+> (2) Subsection (1) does not apply if the Commissioner is satisfied that, in the case of a foreign geographical indication,—
+>
+> - (a) the geographical indication is not, or has ceased to be, protected in its country of origin; or
+> - (b) the geographical indication has fallen into disuse in its country of origin.
+>
+> 2006 No 60 s 47C
+
+<a id="DLM7051639"></a>
+
+#### Section 88
+
+In [section 88(c)](../2002/49-trade-marks-act-2002.md#DLM164677), replace “Geographical Indications Act 1994” with “Geographical Indications (Wine and Spirits) Registration Act 2006”.
+
+<a id="DLM7051640"></a>
+
+#### New section 98A
+
+After [section 98](../2002/49-trade-marks-act-2002.md#DLM164694), insert:
+
+> #### 98A No infringement through use of registered geographical indication
+>
+> A registered trade mark is not infringed by the lawful use of a registered geographical indication registered under the Geographical Indications (Wine and Spirits) Registration Act 2006.
 
 **Reprints notes**
 
@@ -903,6 +1586,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Geographical Indications (Wine and Spirits) Registration Amendment Act 2016](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641908) (2016 No 91)
 
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
