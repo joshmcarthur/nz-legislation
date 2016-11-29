@@ -10,7 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2015-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 2nd day of June 2015
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Civil Defence and Emergency Management.
 
 Pursuant to [sections 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002, His Excellency the Governor-General makes the following order, acting—
 
@@ -135,10 +143,6 @@ This plan—
 
 **GNS Science** means the Institute of Geological and Nuclear Sciences Limited
 
-**group area** means the geographical area for which a CDEM Group is responsible
-
-**health and disability services** means the disability support services, public health services, and personal health services as those terms are defined in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
-
 **lead agency** means the agency with the primary mandate for managing the response to an emergency, as specified in Appendix 1
 
 **Local Controller** means a Local Controller appointed under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act
@@ -177,7 +181,15 @@ This plan—
 
 **UNOCHA** means United Nations Office for the Coordination of Humanitarian Affairs.
 
-(2) The following terms have the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act: **civil defence emergency management**, **Director**, **emergency**, **emergency services**, **Group Controller**, **hazard**, **lifeline utility**, **local authority**, **Minister**, **National Controller**, **national significance**, **Recovery Co-ordinator**, **risk**, **state of emergency**, **state of local emergency**, **state of national emergency**, **territorial authority**, **unitary authority**.
+(2) The following terms have the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act: **area**, **civil defence emergency management**, **constable**, **Director**, **emergency**, **emergency services**, **Group Controller**, **Group Recovery Manager**, **hazard**, **health and disability services**, **lifeline utility**, **local authority**, **Local Recovery Manager**, **local transition period**, **Minister**, **National Controller**, **National Recovery Manager**, **national significance**, **national transition period**, **recovery activity**, **Recovery Manager**, **risk**, **state of emergency**, **state of local emergency**, **state of national emergency**, **territorial authority**, **transition period**, **unitary authority**.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2(1) **group area**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 2(1) **health and disability services**: revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 2(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486652"></a>
 
@@ -209,7 +221,14 @@ The purpose of this plan is to state the guiding principles and roles and respon
 This plan is for agencies and CDEM Groups with roles and responsibilities in CDEM across the 4 Rs before, during, or after—
 
 - (a) a state of national emergency; or
+- (ab) a national transition period; or
 - (b) an emergency requiring co-ordination and support at the national level.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(ab): inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486656"></a>
 
@@ -222,12 +241,20 @@ This plan—
   - (ii) apply across agencies and CDEM Groups; and
   - (iii) take account of existing statutory responsibilities of agencies and CDEM Groups across the 4 Rs to manage hazards and risks; and
 - (b) applies to any emergency requiring CDEM at a national level, including—
-  - (i) a state of national emergency; or
+  - (i) a state of national emergency; and
+  - (ia) a national transition period; and
   - (ii) an emergency requiring co-ordination and support at the national level; and
 - (c) is supported by *The Guide*, which—
   - (i) augments this plan; and
   - (ii) includes additional material that enables this plan; and
 - (d) may be amended in accordance with [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(b)(i): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 6(b)(ia): inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486657"></a>
 
@@ -449,8 +476,8 @@ For any emergency, other than a state of national emergency, the arrangements in
 (1) The functions and powers of the Director are set out in [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act and, in relation to this plan, include responsibility for—
 
 - (a) co-ordinating, for the purposes of CDEM, the use of resources made available under this plan; and
-- (b) directing and controlling the resources available for CDEM during a state of national emergency; and
-- (c) controlling the exercise of powers and the performance of functions and duties of CDEM Groups and Group Controllers during a state of national emergency; and
+- (b) directing and controlling the resources available for CDEM during a state of national emergency or a national transition period; and
+- (c) controlling the exercise of powers and the performance of functions and duties of CDEM Groups, Group Controllers or Group Recovery Managers during a state of national emergency or a national transition period; and
 - (d) ensuring that the Minister and the ODESC are adequately briefed on the situation during an emergency; and
 - (e) informing the Minister and the ODESC of assistance likely to be required for response and recovery operations; and
 - (f) establishing processes under this plan that will allow the response to, and recovery from, an emergency to be given effect; and
@@ -459,17 +486,24 @@ For any emergency, other than a state of national emergency, the arrangements in
 
 (2) The Director is a member of the ODESC.
 
+<details><summary>Amendment history</summary>
+
+- Clause 16(1)(b): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 16(1)(c): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
+
 <a id="DLM6486669"></a>
 
 #### 17 National Controller
 
 (1) The National Controller may—
 
-- (a) be appointed by the Director under [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act:
+- (a) *\[Revoked\]*
 - (b) be delegated the Director's functions and powers specified in [sections 8(2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act for the purposes of dealing with a state of national emergency:
 - (c) if no delegation has been made under [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, be the Director, who has all of the power conferred on the National Controller under the Act.
 
-(2) If appointed, and delegated the powers and functions of the Director, a National Controller,—
+(2) If delegated the powers and functions of the Director, a National Controller,—
 
 - (a) during a state of national emergency, directs, controls, and co-ordinates, for the purposes of CDEM, the use of resources made available under this plan; and
 - (b) during an emergency of national significance, co-ordinates national resources to support the local response; and
@@ -484,6 +518,13 @@ For any emergency, other than a state of national emergency, the arrangements in
 
 (5) If the National Controller or representatives are deployed forward, there must be clear delineation of functions and responsibilities between the forward elements and those retained in the NCMC.
 
+<details><summary>Amendment history</summary>
+
+- Clause 17(1)(a): revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 17(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
+
 <a id="DLM6486670"></a>
 
 #### 18 Group Controllers and Local Controllers
@@ -493,7 +534,51 @@ Each CDEM Group—
 - (a) must, under [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, appoint by name or reference—
   - (i) a suitably qualified and experienced person as Group Controller for its group area to carry out the functions under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act; and
   - (ii) at least 1 suitably qualified and experienced person to perform the functions and duties and exercise the powers of the Group Controller on the occurrence of a vacancy in the office of Group Controller or in the absence from duty of the Group Controller; and
-- (b) may, under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, appoint by name or reference 1 or more suitably qualified and experienced persons as Local Controllers.
+- (b) may, under [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, appoint by name or reference 1 or more suitably qualified and experienced persons as Local Controllers; and
+- (c) must, under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, appoint at least 1 person as a person authorised to declare a state of local emergency for its area.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18(b): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 18(c): inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
+
+<a id="DLM7052225"></a>
+
+#### 18A National Recovery Manager
+
+(1) The National Recovery Manager may—
+
+- (a) be delegated functions and powers of the Director under [section 11A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act:
+- (b) be delegated functions and powers of the Director specified in [sections 8(2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and [9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act for the purposes of dealing with a national transition period:
+- (c) if no delegation has been made under [section 11A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, be the Director, who has all of the powers conferred on the National Recovery Manager under the Act.
+
+(2) If delegated the functions and powers of the Director, a National Recovery Manager performs the functions and exercises the powers of National Recovery Manager under [Part 9](#DLM6485852) of this plan.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18A: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
+
+<a id="DLM7052226"></a>
+
+#### 18B Group Recovery Managers and Local Recovery Managers
+
+Each CDEM Group—
+
+- (a) must, under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, appoint by name or reference—
+  - (i) a suitably qualified and experienced person as Group Recovery Manager for its area to carry out the functions of a Group Recovery Manager under [section 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act; and
+  - (ii) at least 1 suitably qualified and experienced person to perform the functions and duties and exercise the powers of the Group Recovery Manager on the occurrence of a vacancy in the office of Group Recovery Manager or in the absence from duty of the Group Recovery Manager; and
+- (b) may, under [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, appoint by name or reference 1 or more suitably qualified and experienced persons as Local Recovery Managers; and
+- (c) must, under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, appoint at least 1 person as a person authorised to give notice of a local transition period for its area.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18B: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486671"></a>
 
@@ -587,7 +672,13 @@ The principles underlying the role of the MCDEM are to—
 - (g) monitor and evaluate preparedness and performance; and
 - (h) manage, develop, and maintain appropriate national response and recovery capability; and
 - (i) support agencies and CDEM Groups in undertaking their roles and responsibilities under the Act; and
-- (j) appoint, develop, and maintain key operational positions, including a National Controller, a National Recovery Manager, a National Public Information Manager, a National Welfare Manager, a National Lifeline Utility Co-ordinator, and operations, intelligence, planning, and logistics staff.
+- (j) appoint, develop, maintain, and delegate functions and powers to key operational positions, including a National Controller, a National Recovery Manager, a National Public Information Manager, a National Welfare Manager, a National Lifeline Utility Co-ordinator, and operations, intelligence, planning, and logistics staff.
+
+<details><summary>Amendment history</summary>
+
+- Clause 24(2)(j): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486679"></a>
 
@@ -595,13 +686,19 @@ The principles underlying the role of the MCDEM are to—
 
 (1) The functions under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act include carrying out response and recovery activities.
 
-(2) The MCDEM supports the Director and the National Controller in carrying out those activities and will—
+(2) The MCDEM supports the Director, the National Controller, and the National Recovery Manager in carrying out those activities and will—
 
 - (a) activate and co-ordinate national-level response and recovery activities from the NCMC or its recovery office; and
 - (b) support and co-ordinate CDEM Group response and recovery activities; and
 - (c) report to the ODESC and the Minister; and
 - (d) issue emergency management information, including national warnings and advisories, national situation reports, and national response and recovery action plans; and
 - (e) issue public information.
+
+<details><summary>Amendment history</summary>
+
+- Clause 25(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486680"></a>
 
@@ -616,7 +713,13 @@ Each CDEM Group—
 - (a) is, in the case of 2 or more local authorities, a joint standing committee of those local authorities established under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act; and
 - (b) is, in the case of a unitary authority, a committee of the unitary authority established under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act; and
 - (c) is responsible for overseeing the delivery of CDEM in its group area in accordance with [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act; and
-- (d) is supported by each member of the CDEM Group, the Co-ordinating Executive Group appointed under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, and any partner agencies that have CDEM duties, roles, and responsibilities within the group area.
+- (d) is supported by each member of the CDEM Group, the Co-ordinating Executive Group established under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, and any partner agencies that have CDEM duties, roles, and responsibilities within the group area.
+
+<details><summary>Amendment history</summary>
+
+- Clause 26(d): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486682"></a>
 
@@ -650,7 +753,7 @@ The principles underlying the role of CDEM Groups are to—
 - (b) undertake, where practicable, any actions to reduce hazards and risks in its group area that may require national-level support and co-ordination in an emergency; and
 - (c) establish the means within its group area, in line with national guidelines and in collaboration with its supporting agencies, to provide timely warning of hazards, and public information about them; and
 - (d) develop, maintain, and regularly review its capability for reduction, readiness, response, and recovery within its group area, and take part in relevant exercises under the National CDEM Exercise Programme; and
-- (e) appoint, develop, and maintain key operational positions, including Local Controllers and CDEM Group Controllers, Recovery Managers, Public Information Managers, Welfare Managers, Lifeline Utility Co-ordinators, and operations, intelligence, planning, and logistics staff.
+- (e) appoint, develop, maintain, and delegate functions to key operational positions, including Local Controllers and CDEM Group Controllers, Recovery Managers, Public Information Managers, Welfare Managers, Lifeline Utility Co-ordinators, and operations, intelligence, planning, and logistics staff.
 
 (4) A CDEM Group may be requested or directed by the National Controller to activate its CDEM arrangements to the appropriate level, whether or not a state of emergency has been declared, in support of a response that is—
 
@@ -658,7 +761,17 @@ The principles underlying the role of CDEM Groups are to—
 - (b) within the group area of another CDEM Group; or
 - (c) being managed by a lead agency other than MCDEM.
 
-(5) During a state of national emergency, each CDEM Group is to give effect to the directions of the National Controller.
+(5) Each CDEM Group is to give effect to the directions of—
+
+- (a) the National Controller during a state of national emergency; and
+- (b) the National Recovery Manager during a national transition period.
+
+<details><summary>Amendment history</summary>
+
+- Clause 29(3)(e): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 29(5): replaced, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486685"></a>
 
@@ -1709,7 +1822,7 @@ The principles underlying building management are to—
 (1) As the building consenting authority for the affected area in its district, each territorial authority is, as necessary,—
 
 - (a) to lead rapid building assessments (further information is contained in *The Guide*); and
-- (b) to take steps to manage the safety of people in and near a building, either in accordance with directions of the National Controller, Group Controller, or Local Controller during a state of emergency or in line with its functions under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) in any other emergency, including, as applicable,—
+- (b) to take steps to manage the safety of people in and near a building, either in accordance with directions of the National Controller, Group Controller, or Local Controller during a state of emergency or a Recovery Manager during a transition period or in line with its functions under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) in any other emergency, including, as applicable,—
   - (i) cordoning; and
   - (ii) carrying out stabilisation work and barricading; and
   - (iii) carrying out demolitions and setting up partial demolition cordoning; and
@@ -1743,6 +1856,12 @@ The principles underlying building management are to—
 - (a) is to assist, as first loss insurer, with the repair or replacement of residential buildings; and
 - (b) may provide information and support to assist other agencies and CDEM Groups in assessing damage to residential buildings, and the consequential welfare and temporary accommodation needs of the resident populations; and
 - (c) is to provide advice to Government on matters relevant to its functions.
+
+<details><summary>Amendment history</summary>
+
+- Clause 80(1)(b): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486745"></a>
 
@@ -2812,7 +2931,13 @@ International assistance may be initiated by a request—
 
 #### 152 Introduction
 
-Recovery involves the co-ordinated efforts and processes used to bring about the short-, medium-, and long-term holistic regeneration and enhancement of a community after an emergency.
+Recovery involves the co-ordinated efforts and processes used to bring about the immediate, medium-term, and long-term holistic regeneration and enhancement of a community following an emergency.
+
+<details><summary>Amendment history</summary>
+
+- Clause 152: amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486830"></a>
 
@@ -2832,7 +2957,7 @@ Recovery objectives include—
 
 #### 154 Principles
 
-(1) Recovery consists of co-ordinated efforts and processes to effect the short-, medium-, and long-term holistic regeneration and enhancement of a community after an emergency and requires that agencies work together in establishing shared goals, priorities, strategies, and information needs.
+(1) Recovery consists of co-ordinated efforts and processes to effect the immediate, medium-term, and long-term holistic regeneration and enhancement of a community following an emergency and requires that agencies and CDEM Groups work together in establishing shared goals, priorities, strategies, and information needs.
 
 (2) Recovery involves the community and activities across the following 4 environments:
 
@@ -2851,6 +2976,12 @@ Recovery objectives include—
 
 (7) Depending on the nature, scale, and complexity of the emergency, recovery may take a short time or many years, possibly decades.
 
+<details><summary>Amendment history</summary>
+
+- Clause 154(1): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
+
 <a id="DLM6486415"></a>
 
 #### 155 Transition from response to recovery
@@ -2865,25 +2996,60 @@ Recovery objectives include—
 
 (5) The principal aspects of this transition are to be outlined in the recovery action plan and, if needed, the recovery strategy.
 
+<a id="DLM7052256"></a>
+
+#### 155A National transition period
+
+(1) [Section 94A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act authorises the Minister, under certain conditions specified in that section, to give notice of a national transition period over the whole of New Zealand or any areas or districts.
+
+(2) In the event that notice is given of a national transition period,—
+
+- (a) any other transition period then in force in any area or district to which the national transition period applies ceases to have effect; and
+- (b) the Director, or the National Recovery Manager in accordance with a delegation under [section 11A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act, will co-ordinate, direct, and control the resources made available for CDEM.
+
+<details><summary>Amendment history</summary>
+
+- Clause 155A: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
+
+<a id="DLM7052257"></a>
+
+#### 155B Transition period functions
+
+(1) The functions of a Group Recovery Manager and a Local Recovery Manager are set out in [section 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act and the specific powers of all Recovery Managers during a transition period are set out in [Part 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
+
+(2) Without limiting subclause (1), a Recovery Manager has responsibility under this plan for the following:
+
+- (a) co-ordinating the use of resources made available under this plan; and
+- (b) directing and controlling the use of resources made available under this plan; and
+- (c) ensuring that any relevant CDEM Group and the Director (and, in turn, the Minister and ODESC) are adequately briefed on the situation during the transition period.
+
+<details><summary>Amendment history</summary>
+
+- Clause 155B: inserted, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
+
 <a id="DLM6486832"></a>
 
 #### 156 National recovery activities
 
-(1) In smaller-scale recoveries, where the scale of co-ordination is beyond the resources of the CDEM Group or the consequences of the emergency are nationally significant, the Director co-ordinates national recovery activities through a National Recovery Manager and, where necessary, the establishment of a National Recovery Office.
+(1) In smaller-scale recoveries, where the scale of co-ordination is beyond the resources of the CDEM Group or the consequences of the emergency are nationally significant, the Director may co-ordinate national recovery activities through a National Recovery Manager and, where necessary, the establishment of a National Recovery Office.
 
 (2) In large-scale recovery, the Government may establish an agency to manage and co-ordinate the Government’s interest in the recovery.
 
 (3) The agency will act in partnership with the affected local authorities and CDEM Groups and may be given specific roles, responsibilities, and powers.
 
-(4) The National Recovery Manager—
+(4) The National Recovery Manager, in addition to performing functions and exercising powers conferred by the Act,—
 
-- (a) co-ordinates the establishment of, and planning for, recovery activity in the short, medium, and long term; and
+- (a) co-ordinates the establishment of, and planning for, recovery activity in the immediate, medium, and long term; and
 - (b) implements appropriate reporting and tracking mechanisms; and
 - (c) activates and co-ordinates the agencies involved in recovery; and
 - (d) chairs and co-ordinates meetings of representatives from recovery task groups; and
 - (e) assists with the provision of advice to the Minister and to Cabinet on recovery activity, as required; and
-- (f) works with the National Controller and the Public Information Manager to ensure a smooth transition between response and recovery; and
-- (g) co-ordinates the recovery activity of the relevant CDEM Groups, lifeline utilities, agencies, and international assistance following the transition from response to recovery and during the short, medium, and long term; and
+- (f) *\[Revoked\]*
+- (g) co-ordinates the recovery activity of the relevant CDEM Groups, lifeline utilities, agencies, and international assistance following the transition from response to recovery and during the immediate, medium, and long term; and
 - (h) if necessary, establishes a National Recovery Office to ensure that recovery activity is co-ordinated and the recovery function is implemented; and
 - (i) liaises with CDEM Group Recovery Managers; and
 - (j) determines and prioritises major areas of recovery; and
@@ -2892,7 +3058,18 @@ Recovery objectives include—
 - (m) co-ordinates advice on government assistance; and
 - (n) provides national-level co-ordination of public information related to recovery.
 
-(5) If necessary, the Minister is able to appoint a Recovery Co-ordinator under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Act.
+(5) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Clause 156(1): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 156(4): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 156(4)(a): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 156(4)(f): revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 156(4)(g): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Clause 156(5): revoked, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486833"></a>
 
@@ -2900,7 +3077,7 @@ Recovery objectives include—
 
 (1) Smaller-scale recoveries that require co-ordination at the CDEM Group level will be co-ordinated through the person responsible for recovery management for the CDEM Group (the **CDEM Group Recovery Manager**) and, where necessary, the establishment of a CDEM Group Recovery Office.
 
-(2) The CDEM Group Recovery Manager—
+(2) The CDEM Group Recovery Manager, in addition to performing functions and exercising powers conferred by the Act,—
 
 - (a) liaises with the National Recovery Manager and, at the local level, a local recovery manager or managers where these are appointed by the relevant territorial authority or authorities; and
 - (b) undertakes planning and manages, directs, and co-ordinates activities for the recovery throughout its duration and, if necessary, establishes a CDEM Group Recovery Office to manage the recovery function; and
@@ -2911,6 +3088,12 @@ Recovery objectives include—
 - (g) develops the group recovery action plan, to establish time-frames for the implementation of recovery activities; and
 - (h) co-ordinates advice on regional assistance; and
 - (i) provides regional-level co-ordination of public information related to recovery.
+
+<details><summary>Amendment history</summary>
+
+- Clause 157(2): amended, at 9.59 pm on 29 November 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM6486835"></a>
 
@@ -3058,16 +3241,24 @@ The NCMC operates under the following modes in response
 
 Michael Webster, <br>Clerk of the Executive Council.
 
-<a id="DLM6486848"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 December 2015, makes the national civil defence emergency management plan set out in the *[Schedule](#DLM6485804)*. This plan replaces the plan set out in the Schedule of the [National Civil Defence Emergency Management Plan Order 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/295-national-civil-defence-emergency-management-plan-order-2005.md) (which this order revokes).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 June 2015.
 
-This order is administered by the Ministry of Civil Defence and Emergency Management.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the National Civil Defence Emergency Management Plan Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
