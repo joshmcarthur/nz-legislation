@@ -9,11 +9,19 @@ assent: "2016-11-15"
 
 # Civil Defence Emergency Management Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/88/en/2016-11-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/88/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2016
 
 **Assent:** 15 November 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Civil Defence and Emergency Management.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,9 +35,15 @@ This Act is the Civil Defence Emergency Management Amendment Act 2016.
 
 #### 2 Commencement
 
-(1) [Section 19(2)](#DLM6648879) and (5) come into force on the day that is 18 months after the date on which this Act receives the Royal assent.
+(1) [Section 19(2) and (5)](#DLM6648879) come into force on 1 June 2018.
 
-(2) The rest of this Act comes into force 180 days after the date on which it receives the Royal assent.
+(2) The rest of this Act comes into force on the day and at the time that the [Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: replaced, at 9.59 pm on 29 November 2016, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+
+</details>
 
 <a id="DLM6648814"></a>
 
@@ -41,17 +55,17 @@ This Act is the Civil Defence Emergency Management Amendment Act 2016.
 
 This Act amends the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) (the **principal Act**).
 
-2018-05-15
+2018-06-01
 
 [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
-re s2(1): section 19(2) and (5) come into force on the day that is 18 months after date of Royal assent.
+re s2(1): section 19(2) and (5) come into force on 1 June 2018.
 
-2017-05-14
+2016-11-29
 
 [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
-re s2(2): rest of this Act comes into force on the day that is 180 days after date of Royal assent.
+re s2(2): the rest of this Act came into force 29 November 2016 at 9.59 pm.
 
 <a id="DLM6648817"></a>
 
@@ -98,6 +112,8 @@ re s2(2): rest of this Act comes into force on the day that is 180 days after da
 >
 > **national transition period** means a national transition period notified under section 94A
 >
+> **owner**, in relation to a structure, includes (but is not limited to) a person who owns part of the structure
+>
 > **provider of health and disability services** means provider within the meaning of the New Zealand Public Health and Disability Act 2000
 >
 > **recovery** means the co-ordinated efforts and processes used to bring about the immediate, medium-term, and long-term holistic regeneration and enhancement of a community following an emergency
@@ -124,6 +140,12 @@ re s2(2): rest of this Act comes into force on the day that is 180 days after da
 >   - (ii) to build resilience
 
 (8) In [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), repeal the definition of **Recovery Co-ordinator**.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(5) **owner**: inserted, at 9.59 pm on 29 November 2016, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+
+</details>
 
 <a id="DLM6648855"></a>
 
@@ -396,13 +418,86 @@ Replace [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 > #### 83 Restriction on disclosure of information
 >
-> A person who receives information following a requirement to give information imposed under section 60 or 76, or in the execution of a warrant issued under section 78, may use or disclose that information only for the purposes of this Act.
+> A person who receives information following a requirement to give information imposed under section 60, 76, 91(2), or 94N(2), or in the execution of a warrant issued under section 78, may use or disclose that information only for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: amended, at 9.59 pm on 29 November 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+
+</details>
 
 <a id="DLM6648890"></a>
 
 #### 26 Section 86 amended (Evacuation of premises and places)
 
 In [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), replace “require” with “direct”.
+
+<a id="DLM7050908"></a>
+
+#### 26A Section 91 amended (Power to give directions)
+
+In [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), insert as subsections (2) to (8):
+
+> (2) While a state of emergency is in force, a Controller or a constable, or any person acting under the authority of a Controller or constable, may direct—
+>
+> - (a) the owner of a structure (or the owner’s agent) to obtain an assessment of the effect of the emergency (and any related subsequent events) on the structure:
+> - (b) the owners of structures of a particular type (or the owners’ agents) to obtain assessments of the effect of the emergency (and any related subsequent events) on the structures of that type that they own.
+>
+> (3) A person may not give a direction under subsection (2) unless the person has had regard to whether the structure or type of structure may, in the circumstances, pose a risk of injury or a risk to the safety of life or the safety of other property.
+>
+> (4) A direction given under subsection (2) must—
+>
+> - (a) state the purpose of the assessment and specify the assessment that is required; and
+> - (b) specify a reasonable time within which the assessment must be concluded; and
+> - (c) require the owner (or the owner’s agent) to give a copy of the assessment to the person who gave the direction.
+>
+> (5) An owner (or owner’s agent) who is given a direction under subsection (2) must—
+>
+> - (a) obtain the assessment, which must be conducted in accordance with the direction and at the owner’s expense; and
+> - (b) give a copy of the assessment to the person who gave the direction.
+>
+> (6) The owner (or the owner’s agent) may appeal to the District Court on the grounds that the direction is unreasonable.
+>
+> (7) Section 77(2) and (3) applies in relation to an appeal under subsection (6) with any necessary modifications, and section 77(4) does not apply.
+>
+> (8) Any relief that may be granted under subsection (6) is limited to the reasonable costs associated with obtaining the assessment.
+
+<details><summary>Amendment history</summary>
+
+- Section 26A: inserted, at 9.59 pm on 29 November 2016, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+
+</details>
+
+<a id="DLM7050911"></a>
+
+#### 26B New section 91A inserted (Notice requirements)
+
+After [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), insert:
+
+> #### 91A Notice requirements
+>
+> (1) A person who gives a direction under section 91(2)(a) or (b)—
+>
+> - (a) must use reasonable endeavours, in accordance with section 114, to notify—
+>   - (i) each owner (or each owner’s agent) and each occupier of the structure of the direction; and
+>   - (ii) each owner (or each owner’s agent) and each occupier of any adjacent structure or adjoining land of the direction; and
+> - (b) must attach a copy of the notice to a prominent place on, or adjacent to, the structure.
+>
+> (2) A person who gives a direction under section 91(2)(b) must also give public notice of the direction that is reasonable in the circumstances.
+>
+> (3) A notice given under this section must—
+>
+> - (a) state the reasons for giving the direction; and
+> - (b) describe the matter to which the direction applies; and
+> - (c) state when the assessments are to be carried out; and
+> - (d) state where any further information may be viewed; and
+> - (e) be published in the *Gazette* as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 26B: inserted, at 9.59 pm on 29 November 2016, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+
+</details>
 
 <a id="DLM6648891"></a>
 
@@ -638,12 +733,55 @@ After [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 >
 > #### 94N Power to give directions
 >
-> A Recovery Manager or a constable may—
+> (1) A Recovery Manager or a constable may—
 >
 > - (a) direct any person to stop any activity that—
 >   - (i) may cause, or substantially contribute to the consequences of, an emergency; or
 >   - (ii) may prevent or substantially hinder recovery from an emergency:
 > - (b) request any person, either verbally or in writing, to take any action to prevent or limit or reduce the consequences of the emergency.
+>
+> (2) A Recovery Manager or a constable may direct—
+>
+> - (a) the owner of a structure (or the owner’s agent) to obtain an assessment of the effect of the emergency (and any related subsequent events) on the structure:
+> - (b) the owners of structures of a particular type (or the owners’ agents) to obtain assessments of the effect of the emergency (and any related subsequent events) on the structures of that type that they own.
+>
+> (3) A person may not give a direction under subsection (2) unless the person has had regard to whether the structure or type of structure may, in the circumstances, pose a risk of injury or a risk to the safety of life or the safety of other property.
+>
+> (4) A direction given under subsection (2) must—
+>
+> - (a) state the purpose of the assessment and specify the assessment that is required; and
+> - (b) specify a reasonable time within which the assessment must be concluded; and
+> - (c) require the owner (or the owner’s agent) to give a copy of the assessment to the person who gave the direction.
+>
+> (5) An owner (or owner’s agent) who is given a direction under subsection (2) must—
+>
+> - (a) obtain the assessment, which must be conducted in accordance with the direction and at the owner’s expense; and
+> - (b) give a copy of the assessment to the person who gave the direction.
+>
+> (6) The owner (or the owner’s agent) may appeal to the District Court on the grounds that the direction is unreasonable.
+>
+> (7) Section 77(2) and (3) applies in relation to an appeal under subsection (6) with any necessary modifications, and section 77(4) does not apply.
+>
+> (8) Any relief that may be granted under subsection (6) is limited to the reasonable costs associated with obtaining the assessment.
+>
+> #### 94NA Notice requirements
+>
+> (1) A person who gives a direction under section 94N(2)(a) or (b)—
+>
+> - (a) must use reasonable endeavours, in accordance with section 114, to notify—
+>   - (i) each owner (or each owner’s agent) and each occupier of the structure of the direction; and
+>   - (ii) each owner (or each owner’s agent) and each occupier of any adjacent structure or adjoining land of the direction; and
+> - (b) must attach a copy of the notice to a prominent place on, or adjacent to, the structure.
+>
+> (2) A person giving a direction under section 94N(2)(b) also must give public notice of the direction that is reasonable in the circumstances.
+>
+> (3) A notice given under this section must—
+>
+> - (a) state the reasons for giving the direction; and
+> - (b) describe the matter to which the direction applies; and
+> - (c) state when the assessments are to be carried out; and
+> - (d) state where any further information may be viewed; and
+> - (e) be published in the *Gazette* as soon as practicable.
 >
 > #### 94O Person exercising emergency powers to provide proof of identity
 >
@@ -683,13 +821,26 @@ After [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 >
 > (10) In this section, **Recovery Manager** means a person appointed under section 29 or 30, but does not include any person authorised by the Recovery Manager.
 
+<details><summary>Amendment history</summary>
+
+- Section 27: amended, at 9.59 pm on 29 November 2016, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+- Section 27: amended, at 9.59 pm on 29 November 2016, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+
+</details>
+
 <a id="DLM6648911"></a>
 
 #### 28 Section 96 amended (Withholding information or giving false or misleading information)
 
-(1) In [section 96(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), after “section 76”, insert “or 94I(1)”.
+(1) In [section 96(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), replace “76” with “76, 91, 94I(1), or 94N”.
 
 (2) In [section 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), after “section 77”, insert “(including as applied and modified by section 94I(2))”.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): replaced, at 9.59 pm on 29 November 2016, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+
+</details>
 
 <a id="DLM6648912"></a>
 
@@ -721,7 +872,13 @@ In [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 #### 33 Section 102 amended (Failure to comply with direction)
 
-In [section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), after “section 91(a)”, insert “or 94N(a)”.
+In [section 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), replace “91(a)” with “91 or 94N”.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: replaced, at 9.59 pm on 29 November 2016, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+
+</details>
 
 <a id="DLM6648917"></a>
 
@@ -801,7 +958,7 @@ Before [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 Amend the enactments specified in [Schedule 2](#DLM6648933) as set out in that schedule.
 
-2017-05-14
+2016-11-29
 
 [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) [Local Authorities (Members’ Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002) [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098) [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
@@ -811,7 +968,7 @@ Amend the enactments specified in [Schedule 2](#DLM6648933) as set out in that s
 
 Amend the [Schedule](../../../secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md#DLM6485804) of the National Civil Defence Emergency Management Plan Order 2015 as set out in [Schedule 3](#DLM6928007).
 
-2017-05-14
+2016-11-29
 
 [National Civil Defence Emergency Management Plan Order 2015](../../../secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md#DLM6486452)
 
@@ -824,6 +981,8 @@ Amend the [Schedule](../../../secondary-legislation/pco-drafted/2015/140-nationa
 > ## Schedule 1AA Transitional, savings, and related provisions
 >
 > s 4A
+>
+> ## Part 1 Provisions relating to this Act as enacted
 >
 > #### 1 Interpretation
 >
@@ -838,6 +997,44 @@ Amend the [Schedule](../../../secondary-legislation/pco-drafted/2015/140-nationa
 > (1) Any Recovery Co-ordinator who was appointed and in office under section 29 of this Act (as it read immediately before the commencement of the Civil Defence Emergency Management Amendment Act 2016) may remain in office until his or her term of appointment expires.
 >
 > (2) A Recovery Co-ordinator who remains in office under subclause (1) may continue to exercise powers under section 30 (as it read immediately before the commencement of the Civil Defence Emergency Management Amendment Act 2016) and section 30 remains in force for the purposes of this clause.
+>
+> #### 4 Appointment of persons to give notice of local transition period
+>
+> (1) Despite section 25(1)(b) (as inserted by section 13 of the Civil Defence Emergency Management Amendment Act 2016), a Civil Defence Emergency Management Group may (but is not required to) appoint a person to give notice of a local transition period for its area during the period—
+>
+> - (a) beginning with the date on which this clause commences; and
+> - (b) ending with the close of 31 May 2017.
+>
+> (2) During the period specified in subclause (1), “must” must be read as “may” in clause 18B(c) of the national civil defence emergency management plan as set out in the Schedule of the National Civil Defence Emergency Management Plan Order 2015 (as inserted by section 43 and Schedule 3 of the Civil Defence Emergency Management Amendment Act 2016).
+>
+> #### 5 Appointment of Group Recovery Managers
+>
+> (1) Despite section 29(1) (as inserted by section 17 of the Civil Defence Emergency Management Amendment Act 2016), a Civil Defence Emergency Management Group may (but is not required to) appoint a Group Recovery Manager for its area during the period—
+>
+> - (a) beginning with the date on which this clause commences; and
+> - (b) ending with the close of 31 May 2017.
+>
+> (2) During the period specified in subclause (1), “must” must be read as “may” in clause 18B(a) of the national civil defence emergency management plan as set out in the Schedule of the National Civil Defence Emergency Management Plan Order 2015 (as inserted by section 43 and Schedule 3 of the Civil Defence Emergency Management Amendment Act 2016).
+>
+> #### 6 Form of certain notices
+>
+> Despite sections 94E(5)(c) and 94F(1)(c) and (2)(c) (as inserted by section 27 of the Civil Defence Emergency Management Amendment Act 2016), a notice referred to in either of those sections may be in a form that the person giving the notice considers appropriate if the notice is given during the period—
+>
+> - (a) beginning with the date on which this clause commences; and
+> - (b) ending with the close of 31 May 2017.
+>
+> #### 7 Repeals
+>
+> (1) Clauses 4, 5, and 6 are repealed on 1 June 2017.
+>
+> (2) This clause is repealed on 2 June 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, at 9.59 pm on 29 November 2016, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+- Schedule 1: amended, at 9.59 pm on 29 November 2016, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016 (2016 No 92).
+
+</details>
 
 <a id="DLM6648933"></a>
 
@@ -1092,20 +1289,20 @@ Revoke [clause 156(5)](../../../secondary-legislation/pco-drafted/2015/140-natio
 
 In [clause 157(2)](../../../secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md#DLM6486833), after “Group Recovery Manager”, insert “, in addition to performing functions and exercising powers conferred by the Act,”.
 
-**Legislative history**
+**Reprints notes**
 
-2015-11-11 Introduction (Bill 88–1)
+### 1 General
 
-2016-02-09 First reading and referral to Government Administration Committee
+This is a reprint of the Civil Defence Emergency Management Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-08-26 Reported from Government Administration Committee (Bill 88–2)
+### 2 Legal status
 
-2016-10-18 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-11-02 Committee of the whole House (Bill 88–3)
+### 3 Editorial and format changes
 
-2016-11-10 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-11-15 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Civil Defence and Emergency Management.
+[Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) (2016 No 92)
