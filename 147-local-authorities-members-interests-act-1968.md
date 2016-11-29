@@ -2,16 +2,16 @@
 title: "Local Authorities (Members' Interests) Act 1968"
 work: "act/public/1968/147"
 number: "1968 No 147"
-assent: "1968-12-18"
+assent: "1968-12-17"
 ---
 
 <a id="DLM390002"></a>
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 29 November 2016
 
 **Assent:** 18 December 1968
 
@@ -105,7 +105,7 @@ provided that nothing in this subsection shall apply with respect to the spouse 
   - (iv) any payment received by way of compensation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for any loss, damage, or injury suffered by reason of the exercise of any power under that Act; or
   - (v) any advance made by the local authority under the Rural Housing Act 1939; or
   - (vi) any advance made or guarantee given by the local authority under [Part 32](../1974/66-local-government-act-1974.md#DLM421958) of the Local Government Act 1974; or
-  - (vii) any contract for the supply of goods or services made during a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), if that contract does not continue for more than 1 month after the cessation of that state of emergency, and if the goods or services are supplied at charges not in excess of those normally applying in the district of the local authority or in the area under its jurisdiction at the time immediately preceding the state of emergency,—
+  - (vii) any contract for the supply of goods or services made during a state of emergency declared, or a transition period for which notice is given, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), if that contract does not continue for more than 1 month after the end of that state of emergency or transition period, and if the goods or services are supplied at charges not in excess of those normally applying in the district of the local authority or in the area under its jurisdiction at the time immediately preceding the state of emergency or transition period,—
 
   shall not constitute a disqualification under this section:
 
@@ -159,7 +159,7 @@ provided that nothing in this subsection shall apply with respect to the spouse 
 - Section 3(3)(ab): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 - Section 3(3)(d)(iv): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 3(3)(d)(vi): amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 3(3)(d)(vii): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 3(3)(d)(vii): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 3(3)(e): repealed, on 5 November 1982, by section 4(1) of the Local Authorities (Members' Interests) Amendment Act 1982 (1982 No 37).
 - Section 3(3)(h): amended, on 1 October 1988, pursuant to [section 117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
 - Section 3(3)(i): amended, on 1 April 1979, pursuant to section 119(1) of the Noxious Plants Act 1978 (1978 No 15).
@@ -859,6 +859,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
+
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315)
 
 Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1):[section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
@@ -880,8 +882,6 @@ National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 
 Masterton Trust Lands Act 2003 (2003 No 1 (L)): [section 36](../../local/2003/1-masterton-trust-lands-act-2003.md#DLM87708)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
-
-Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
 Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md)
 
