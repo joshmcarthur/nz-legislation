@@ -9,9 +9,9 @@ assent: "2004-04-05"
 
 # Maritime Security Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 29 November 2016
 
 **Assent:** 5 April 2004
 
@@ -1791,14 +1791,14 @@ For the purposes of any inspection or audit carried out in respect of any person
 
 #### 80 Instructions of chief executive under certain provisions that conflict with other instructions
 
-(1) If a harbourmaster or any other person gives instructions under Part 3A of the Maritime Transport Act 1994 (**harbourmaster's instructions**) that conflict with instructions given by the chief executive under [section 30(4)](#DLM241823), [section 31(1)](#DLM241824), or [section 34(1)](#DLM241827) (**chief executive's instructions**), the chief executive's instructions prevail.
+(1) If a harbourmaster or any other person gives instructions under [Part 3A](../1994/104-maritime-transport-act-1994.md#DLM5689750) of the Maritime Transport Act 1994 (**harbourmaster's instructions**) that conflict with instructions given by the chief executive under [section 30(4)](#DLM241823), [section 31(1)](#DLM241824), or [section 34(1)](#DLM241827) (**chief executive's instructions**), the chief executive's instructions prevail.
 
 (2) If the chief executive becomes aware of any conflict between any chief executive's instructions and any harbourmaster's instructions, the chief executive must, as soon as practicable, advise the person who has made the harbourmaster's instructions of the conflict, and that person must immediately upon being so advised withdraw those instructions or alter them so as to remove the conflict.
 
 (3) The chief executive must not issue chief executive's instructions that conflict with the exercise of a power by—
 
 - (a) a person under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
-- (b) a Recovery Co-ordinator appointed under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 and acting under that Act; or
+- (b) the person who is serving as the National Recovery Manager under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
 - (c) any constable under [section 10](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124852) of the International Terrorism (Emergency Powers) Act 1987; or
 - (d) a person under [Part 4](../1956/65-health-act-1956.md#DLM307455) of the Health Act 1956.
 
@@ -1807,6 +1807,7 @@ For the purposes of any inspection or audit carried out in respect of any person
 <details><summary>Amendment history</summary>
 
 - Section 80(1): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 80(3)(b): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 80(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1882,6 +1883,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
