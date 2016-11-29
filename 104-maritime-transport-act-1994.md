@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 29 November 2016
 
 **Assent:** 17 November 1994
 
@@ -4244,7 +4244,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a harbourmaster (as defined in [section 222(1)](#DLM336955)); or
 - (b) an on-scene commander (as defined in [section 281](#DLM337618)); or
 - (c) a person under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
-- (d) a Recovery Co-ordinator appointed under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and acting under that Act; or
+- (d) the person who is serving as the National Recovery Manager under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
 - (e) *\[Repealed\]*
 - (f) any constable under [section 10](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124852) of the International Terrorism (Emergency Powers) Act 1987; or
 - (g) a person under the [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710); or
@@ -4265,7 +4265,7 @@ In this Part, unless the context otherwise requires,—
 - Section 100(4)(a): amended, on 23 October 2013, by [section 32](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698844) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 100(4)(b): amended, on 23 October 2013, by [section 32](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698844) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 100(5)(c): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
-- Section 100(5)(d): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 100(5)(d): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 100(5)(e): repealed, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
 - Section 100(5)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 100(5)(h): substituted, on 9 June 1999, by [section 14(3)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30565) of the Maritime Transport Amendment Act 1999 (1999 No 68).
@@ -7256,7 +7256,7 @@ Every person shall comply with the instructions given by the Director under [sec
 (3) The Director must not issue Director’s instructions that conflict with the exercise of a power by—
 
 - (a) a person under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
-- (b) a Recovery Co-ordinator appointed under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and acting under that Act; or
+- (b) the person who is serving as the National Recovery Manager under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
 - (c) any constable under [section 10](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124852) of the International Terrorism (Emergency Powers) Act 1987.
 
 <details><summary>Amendment history</summary>
@@ -7265,6 +7265,7 @@ Every person shall comply with the instructions given by the Director under [sec
 - Section 254(1): amended, on 23 October 2013, by [section 50](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698878) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 254(2): amended, on 9 June 1999, by [section 26(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30579) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 254(3): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 254(3)(b): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 254(3)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -8477,7 +8478,7 @@ If a regional on-scene commander or the National On-Scene Commander decides that
 (1) No power conferred by [section 305](#DLM337689) or [section 311](#DLM337696) may be exercised so as to conflict with the exercise of a power by—
 
 - (a) a person under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; or
-- (b) a Recovery Co-ordinator appointed under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) and acting under that Act; or
+- (b) the person who is serving as the National Recovery Manager under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
 - (c) any constable under [section 10](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124852) of the International Terrorism (Emergency Powers) Act 1987.
 
 (2) No power conferred by [section 305](#DLM337689) or [section 311](#DLM337696) shall be exercised so as to be inconsistent with any power exercised by the Director or the Minister under [Part 20](#DLM337315).
@@ -8485,6 +8486,7 @@ If a regional on-scene commander or the National On-Scene Commander decides that
 <details><summary>Amendment history</summary>
 
 - Section 312(1): substituted, on 1 December 2002, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 (2002 No 33).
+- Section 312(1)(b): replaced, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 312(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -14676,6 +14678,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
