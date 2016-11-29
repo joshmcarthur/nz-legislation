@@ -9,11 +9,19 @@ assent: "2014-05-19"
 
 # Heritage New Zealand Pouhere Taonga Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2014-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 November 2016
 
 **Assent:** 19 May 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry for Culture and Heritage.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -67,11 +75,17 @@ All persons performing functions and exercising powers under this Act must recog
 - (c) continues the Māori Heritage Council; and
 - (d) continues to provide for heritage covenants; and
 - (e) continues to prohibit the modification or destruction of an archaeological site unless an authority for the modification or destruction is obtained from Heritage New Zealand Pouhere Taonga under this Act; and
-- (f) provides for an appropriate response about heritage matters in the event of a national or local emergency being declared; and
+- (f) provides for an appropriate response about heritage matters in the event of a national or local emergency being declared, or notice of a national or local transition period being given, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); and
 - (g) continues the system for a list (formerly the Register), to be known as the New Zealand Heritage List/Rārangi Kōrero, comprising historic places, historic areas, wāhi tapu, and wāhi tapu areas, and also to include wāhi tūpuna, as a means for recognising heritage values; and
 - (h) provides for the establishment and maintenance of a list to be known as the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu; and
 - (i) includes sanctions for breaches of this Act; and
 - (j) sets out certain administrative and transitional matters, including the dissolution of branch committees.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2)(f): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM4005423"></a>
 
@@ -319,7 +333,7 @@ This Act binds the Crown.
 - (d) to foster public interest and involvement in historic places and historic areas and in identifying, recording, investigating, assessing, protecting, and conserving them, maintaining the New Zealand Heritage List/Rārangi Kōrero, and entering such places on that list:
 - (e) to issue authorities in accordance with this Act:
 - (f) to manage, administer, and control historic places, buildings, and other property owned or controlled by Heritage New Zealand Pouhere Taonga or vested in it to ensure their protection, preservation, and conservation:
-- (g) in the event of a national or local emergency, to provide advice on heritage matters:
+- (g) in the event of a national or local emergency or a national or local transition period (under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)), to provide advice on heritage matters:
 - (h) to establish and maintain a list of places of outstanding national heritage value, to be called the National Historic Landmarks/Ngā Manawhenua o Aotearoa me ōna Kōrero Tūturu:
 - (i) to act as a heritage protection authority under [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991 for the purposes of protecting—
   - (i) the whole or part of a historic place, historic area, wāhi tūpuna, wāhi tapu, or wāhi tapu area; and
@@ -330,6 +344,12 @@ This Act binds the Crown.
 (3) The Minister must not give directions to Heritage New Zealand Pouhere Taonga that concern heritage matters relating to particular historic places, historic areas, wāhi tūpuna, wāhi tapu, or wāhi tapu areas.
 
 (4) However, subsection (3) does not apply to the powers of the Minister under [subpart 2](#DLM5034933) of Part 4 (which provides for the creation and maintenance of the Landmarks list).
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(g): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM4005512"></a>
 
@@ -1227,15 +1247,22 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 #### 60 Purpose and application of subpart
 
-(1) This subpart provides a process for obtaining an emergency authority to undertake an activity that will or may modify or destroy an archaeological site or sites located in an area or a district over which a national or local emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+(1) This subpart provides a process for obtaining an emergency authority to undertake an activity that will or may modify or destroy an archaeological site or sites located in an area or a district over which a state of emergency is declared, or a transition period is notified, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
 
-(2) Unless otherwise expressly provided for, this subpart applies instead of subpart 2 if an emergency authority is sought and granted within 12 months after a declaration is made under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002 to terminate the emergency, or such further time as is reasonably necessary in the circumstances.
+(2) Unless otherwise expressly provided for, this subpart applies instead of subpart 2 if an emergency authority is sought and granted within 12 months after the state of emergency is terminated under [section 72](#DLM5034923), or the transition period is terminated under [section 94E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), of the Civil Defence Emergency Management Act 2002, or such further time as is reasonably necessary in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 60(2): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM4005587"></a>
 
 #### 61 Application for emergency authority
 
-(1) Any person may apply to Heritage New Zealand Pouhere Taonga for an emergency authority to undertake an activity that will or may modify or destroy an archaeological site or sites if, after a national or local emergency has been declared, it appears that it may be necessary to undertake an activity that will or may modify or destroy a site or sites.
+(1) Any person may apply to Heritage New Zealand Pouhere Taonga for an emergency authority to undertake an activity that will or may modify or destroy an archaeological site or sites if, after a state of emergency has been declared or a transition period has been notified, it appears that it may be necessary to undertake an activity that will or may modify or destroy a site or sites.
 
 (2) An application for an emergency authority must—
 
@@ -1247,6 +1274,12 @@ The following applications may be made by any person to Heritage New Zealand Pou
 (3) Before Heritage New Zealand Pouhere Taonga grants an emergency authority, it must be satisfied that any person who is to carry out an activity under the emergency authority, if granted, meets the requirements of [section 45(2)](#DLM5283430).
 
 (4) After having regard to all the circumstances, Heritage New Zealand Pouhere Taonga, if it thinks that it is not necessary to use its emergency powers under this subpart, may decline to consider an application under this subpart, giving reasons for doing so, but determine it under [subpart 2](#DLM4005557).
+
+<details><summary>Amendment history</summary>
+
+- Section 61(1): amended, at 9.59 pm on 29 November 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+
+</details>
 
 <a id="DLM4005588"></a>
 
@@ -2187,8 +2220,6 @@ Definition of **Historic Places Trust** in [section 10](../2008/98-affiliate-te-
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 28(1)(a)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375756): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 31](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375759): repeal and substitute:
@@ -2208,13 +2239,9 @@ Definition of **Historic Places Trust** in [section 10](../2008/98-affiliate-te-
 
 > - (c) Heritage New Zealand Pouhere Taonga:
 
-.
-
 [Section 135(1)(a)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375946): repeal and substitute:
 
 > - (a) is entered at any time on the New Zealand Heritage List/Rārangi Kōrero; and
-
-.
 
 [Section 135(2)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375946): omit “**registered place**” and substitute “**New Zealand Heritage List/Rārangi Kōrero**”.
 
@@ -2298,7 +2325,7 @@ Item relating to the New Zealand Historic Places Trust (Pouhere Taonga) in [Part
 > | --- | --- | --- | --- | --- | --- |
 > | **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules** |  |  |  | **Exemption from section 165 (net surplus payable to Crown)** |
 > |  | s 161 | s 162 | s 163 | s 164 |  |
-> | Heritage New Zealand Pouhere Taonga |  |  |  |  | ![Image](26-heritage-new-zealand-pouhere-taonga-act-2014/crownsch1tick.jpg) |
+> | Heritage New Zealand Pouhere Taonga |  |  |  |  | ![tick](26-heritage-new-zealand-pouhere-taonga-act-2014/crownsch1tick.jpg) |
 
 <a id="DLM4005663"></a>
 
@@ -2330,8 +2357,6 @@ Section 73(2)(a): repeal and substitute:
 
 > - (a) any gift to Heritage New Zealand Pouhere Taonga for the purposes of the Heritage New Zealand Pouhere Taonga Act 2014:
 
-.
-
 <a id="DLM5283438"></a>
 
 #### [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) (2012 No 72)
@@ -2362,8 +2387,6 @@ Item relating to the [Historic Places Act 1993](https://github.com/joshmcarthur/
 
 > - (a) Heritage New Zealand Pouhere Taonga:
 
-.
-
 <a id="DLM5283440"></a>
 
 #### [Maraeroa A and B Blocks Claims Settlement Act 2012](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4328900) (2012 No 52)
@@ -2373,8 +2396,6 @@ Definition of **Historic Places Trust** in [section 10](../2012/52-maraeroa-a-an
 [Section 10](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4328935): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 24(1)(a)](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329079): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2441,8 +2462,6 @@ Definition of **Historic Places Trust** in section 11: repeal.
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 39(a)](12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5323119): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 42](12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5323122): repeal and substitute:
@@ -2460,14 +2479,10 @@ Definition of **Historic Places Trust** in section 11: repeal.
 
 > - (c) Heritage New Zealand Pouhere Taonga; or
 
-.
-
 Paragraphs (a) and (b) of the definition of **protected site** in [section 108](12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5323261): repeal and substitute:
 
 > - (a) is a wāhi tapu or wāhi tapu area within the meaning of section 6 of the Heritage New Zealand Pouhere Taonga Act 2014; and
 > - (b) is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero as defined in section 6 of that Act
-
-.
 
 <a id="DLM6098417"></a>
 
@@ -2501,8 +2516,6 @@ Definition of **Historic Places Trust** in [section 12](../2005/84-ngaa-rauru-ki
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 41(1)(a)](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359632): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 44](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359635): repeal and substitute:
@@ -2520,8 +2533,6 @@ Definition of **Historic Places Trust** in [section 12](../2005/84-ngaa-rauru-ki
 
 > - (c) Heritage New Zealand Pouhere Taonga:
 
-.
-
 <a id="DLM4005685"></a>
 
 #### [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) (1998 No 97)
@@ -2529,8 +2540,6 @@ Definition of **Historic Places Trust** in [section 12](../2005/84-ngaa-rauru-ki
 [Section 8](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429208): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 151(2)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429922): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2563,8 +2572,6 @@ Definition of **Historic Places Trust** in section 10: repeal.
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 29(1)(a)](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947221): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 32](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947224): repeal and substitute:
@@ -2596,8 +2603,6 @@ Definition of **Historic Places Trust** in section 18(1): repeal.
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 39(a)](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214646): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 42](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214649): repeal and substitute:
@@ -2616,8 +2621,6 @@ Definition of **Historic Places Trust** in section 18(1): repeal.
 [Section 45(2)(d)](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214653): repeal and substitute:
 
 > - (d) Heritage New Zealand Pouhere Taonga:
-
-.
 
 [Section 46(2) and (3)](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214654): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2642,8 +2645,6 @@ Definition of **Historic Places Trust** in section 10: repeal.
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 28(1)(a)](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274903): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 31](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274906): repeal and substitute:
@@ -2663,15 +2664,11 @@ Definition of **Historic Places Trust** in section 10: repeal.
 
 > - (d) Heritage New Zealand Pouhere Taonga:
 
-.
-
 [Section 35(2)](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM3421509): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 83(a)](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274994): repeal and substitute:
 
 > - (a) is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero (as defined in section 6 of the Heritage New Zealand Pouhere Taonga Act 2014); and
-
-.
 
 [Section 83(b)](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274994): omit “section 2” and substitute “section 6”.
 
@@ -2686,8 +2683,6 @@ Definition of **Historic Places Trust** in section 12: repeal.
 [Section 12](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338908): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 41(1)(a)](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339714): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2706,13 +2701,9 @@ Definition of **Historic Places Trust** in section 12: repeal.
 
 > - (c) Heritage New Zealand Pouhere Taonga:
 
-.
-
 Paragraph (b)(i) of the definition of **protected site** in section 139: repeal and substitute:
 
 > - (i) is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero (as defined in section 6 of the Heritage New Zealand Pouhere Taonga Act 2014); and
-
-.
 
 Paragraph (a) under the heading “Purposes of statutory acknowledgement” in Schedules 4 to 14: omit “the New Zealand Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2725,8 +2716,6 @@ Definition of **Historic Places Trust** in section 21(1): repeal.
 [Section 21(1)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954635): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 42(a)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954883): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2746,8 +2735,6 @@ Definition of **Historic Places Trust** in section 21(1): repeal.
 [Section 48(2)(d)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954890): repeal and substitute:
 
 > - (d) Heritage New Zealand Pouhere Taonga:
-
-.
 
 [Section 49(2) and (3)](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954891): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2770,8 +2757,6 @@ Definition of **Historic Places Trust** in [section 8](../2012/53-ngati-makino-c
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 24(1)(a)](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062813): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 27](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062816): repeal and substitute:
@@ -2791,8 +2776,6 @@ Definition of **Historic Places Trust** in [section 8](../2012/53-ngati-makino-c
 
 > - (d) Heritage New Zealand Pouhere Taonga:
 
-.
-
 [Section 31(2) and (3)](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062821): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 91(a)](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062947): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
@@ -2808,8 +2791,6 @@ Definition of **Historic Places Trust** in [section 8](../2012/53-ngati-makino-c
 [Section 10](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276821): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 42(1)(a)](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3277000): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2830,8 +2811,6 @@ Definition of **Historic Places Trust** in [section 8](../2012/53-ngati-makino-c
 
 > - (d) Heritage New Zealand Pouhere Taonga:
 
-.
-
 <a id="DLM5283446"></a>
 
 #### [Ngāti Manuhiri Claims Settlement Act 2012](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326600) (2012 No 90)
@@ -2841,8 +2820,6 @@ Definition of **Historic Places Trust** in [section 11](../2012/90-ngati-manuhir
 Section 11: insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 28(a)](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326800): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2862,8 +2839,6 @@ Section 11: insert in its appropriate alphabetical order:
 [Section 34(2)(d)](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326807): repeal and substitute:
 
 > - (d) Heritage New Zealand Pouhere Taonga:
-
-.
 
 [Section 100(e)](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326924): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -2888,8 +2863,6 @@ Definition of **Historic Places Trust** in [section 12](../2006/61-ngati-mutunga
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 49(1)(a)](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391754): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 52](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391757): repeal and substitute:
@@ -2907,8 +2880,6 @@ Definition of **Historic Places Trust** in [section 12](../2006/61-ngati-mutunga
 
 > - (d) Heritage New Zealand Pouhere Taonga:
 
-.
-
 [Section 24(5)](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391717) of the Reserves Act 1977 set out in Schedule 5: omit “the New Zealand Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM5283449"></a>
@@ -2920,8 +2891,6 @@ Definition of **Historic Places Trust** in [section 11](../2012/30-ngati-pahauwe
 [Section 11](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562535): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 68(1)(a)](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562771): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2942,8 +2911,6 @@ Definition of **Historic Places Trust** in [section 11](../2012/30-ngati-pahauwe
 
 > - (d) Heritage New Zealand Pouhere Taonga:
 
-.
-
 [Section 75(2)](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562779): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 91(a)](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562811): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
@@ -2961,8 +2928,6 @@ Definition of **Historic Places Trust** in section 10: repeal.
 [Section 10](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548740): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 46(1)(a](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548985)): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2995,8 +2960,6 @@ Definition of **Historic Places Trust** in [section 13](13-ngati-rangiteaorere-c
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 32(a)](13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324297): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 35](13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324300): repeal and substitute:
@@ -3014,8 +2977,6 @@ Definition of **Historic Places Trust** in [section 13](13-ngati-rangiteaorere-c
 
 > - (c) Heritage New Zealand Pouhere Taonga; or
 
-.
-
 <a id="DLM6098429"></a>
 
 #### [Ngāti Rangiwewehi Claims Settlement Act 2014](14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992402) (2014 No 14)
@@ -3025,8 +2986,6 @@ Definition of **Historic Places Trust** in [section 13](14-ngati-rangiwewehi-cla
 [Section 13](14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992420): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 35(a)](14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992589): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3045,14 +3004,10 @@ Definition of **Historic Places Trust** in [section 13](14-ngati-rangiwewehi-cla
 
 > - (c) Heritage New Zealand Pouhere Taonga; or
 
-.
-
 Paragraphs (a) and (b) of the definition of **protected site** in [section 92](14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992693): repeal and substitute:
 
 > - (a) is a wāhi tapu or wāhi tapu area within the meaning of section 6 of the Heritage New Zealand Pouhere Taonga Act 2014; and
 > - (b) is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero as defined in section 6 of that Act
-
-.
 
 <a id="DLM4005709"></a>
 
@@ -3063,8 +3018,6 @@ Definition of **archaeological site** in [section 12](../2003/20-ngati-ruanui-cl
 [Section 12](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192711): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 89(1)(a)](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193364): omit “the New Zealand Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3083,8 +3036,6 @@ Definition of **archaeological site** in [section 12](../2003/20-ngati-ruanui-cl
 
 > - (c) Heritage New Zealand Pouhere Taonga:
 
-.
-
 Paragraph (a) under the heading “*Purposes of statutory acknowledgement*” in Schedules 5 to 9: omit “the New Zealand Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM4005714"></a>
@@ -3098,8 +3049,6 @@ Definition of **Historic Places Trust** in [section 9](../2003/126-ngati-tama-cl
 [Section 9](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233730): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 54(1)(a)](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM234264): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3118,8 +3067,6 @@ Definition of **Historic Places Trust** in [section 9](../2003/126-ngati-tama-cl
 
 > - (c) Heritage New Zealand Pouhere Taonga:
 
-.
-
 Paragraph (a) under the heading “*Purposes of statutory acknowledgement*” in Schedules 3 to 14: omit “the Historic Places Trust” and substitute in each case “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM6098432"></a>
@@ -3131,8 +3078,6 @@ Definition of **Historic Places Trust** in [section 12(1)](17-ngati-toa-rangatir
 [Section 12](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953618): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 26(a)](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953814): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3170,8 +3115,6 @@ Definition of **Historic Places Trust** in [section 12](https://github.com/joshm
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 38(1)(a)](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350219): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 41](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350222): repeal and substitute:
@@ -3188,8 +3131,6 @@ Definition of **Historic Places Trust** in [section 12](https://github.com/joshm
 [Section 44(2)(c)](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350225): repeal and substitute:
 
 > - (c) Heritage New Zealand Pouhere Taonga:
-
-.
 
 [Section 125(3)(a)](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350552): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -3211,8 +3152,6 @@ Definition of **Historic Places Trust** in [section 10](../2012/28-ngati-whare-c
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 50(1)(a)](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340112): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 53](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340115): repeal and substitute:
@@ -3232,8 +3171,6 @@ Definition of **Historic Places Trust** in [section 10](../2012/28-ngati-whare-c
 
 > - (d) Heritage New Zealand Pouhere Taonga:
 
-.
-
 <a id="DLM6098435"></a>
 
 #### [Ngāti Whātua o Kaipara Claims Settlement Act 2013](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653000) (2013 No 37)
@@ -3243,8 +3180,6 @@ Definition of **Historic Places Trust** in [section 11](../2013/37-ngati-whatua-
 [Section 11](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653032): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 61(a)](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653258): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3263,15 +3198,11 @@ Definition of **Historic Places Trust** in [section 11](../2013/37-ngati-whatua-
 
 > - (c) Heritage New Zealand Pouhere Taonga; or
 
-.
-
 Paragraph (a) of the definition of **protected site** in [section 91](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653360): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
 Paragraph (b) of the definition of **protected site** in [section 91](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653360): repeal and substitute:
 
 > - (b) is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero, as defined in section 6 of that Act
-
-.
 
 <a id="DLM5283453"></a>
 
@@ -3282,8 +3213,6 @@ Definition of **Historic Places Trust** in [section 10](../2012/91-ngati-whatua-
 [Section 10](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4324835): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 30(1)(a)](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326144): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3303,8 +3232,6 @@ Definition of **Historic Places Trust** in [section 10](../2012/91-ngati-whatua-
 [Section 36(2)(d)](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326152): repeal and substitute:
 
 > - (d) Heritage New Zealand Pouhere Taonga:
-
-.
 
 <a id="DLM4005726"></a>
 
@@ -3350,8 +3277,6 @@ Definition of **Historic Places Trust** in [section 7](../2009/26-port-nicholson
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 24(1)(a)](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525888): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 27](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525891): repeal and substitute:
@@ -3371,8 +3296,6 @@ Definition of **Historic Places Trust** in [section 7](../2009/26-port-nicholson
 
 > - (c) Heritage New Zealand Pouhere Taonga:
 
-.
-
 <a id="DLM4005734"></a>
 
 #### [Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573) (2000 No 90)
@@ -3380,8 +3303,6 @@ Definition of **Historic Places Trust** in [section 7](../2009/26-port-nicholson
 [Section 9](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79589): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** has the meaning given in section 6 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 36(b)](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80001): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3401,8 +3322,6 @@ Definition of **Historic Places Trust** in [section 7](../2009/26-port-nicholson
 [Section 41(2)(c)](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80010): repeal and substitute:
 
 > - (c) Heritage New Zealand Pouhere Taonga; and
-
-.
 
 Paragraph (b) under the heading “Purposes of statutory acknowledgement” in [Schedule 3](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80042): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3438,8 +3357,6 @@ Definition of **Historic Places Trust** in [section 12](7-raukawa-claims-settlem
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 23(a)](7-raukawa-claims-settlement-act-2014.md#DLM5323560): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 26](7-raukawa-claims-settlement-act-2014.md#DLM5323563): repeal and substitute:
@@ -3457,15 +3374,11 @@ Definition of **Historic Places Trust** in [section 12](7-raukawa-claims-settlem
 
 > - (c) Heritage New Zealand Pouhere Taonga; or
 
-.
-
 Paragraph (a) of the definition of **protected site** in [section 86](7-raukawa-claims-settlement-act-2014.md#DLM5323673): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
 Paragraph (b) of the definition of **protected site** in [section 86](7-raukawa-claims-settlement-act-2014.md#DLM5323673): repeal and substitute:
 
 > - (b) is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero, as defined in section 6 of that Act
-
-.
 
 <a id="DLM4005741"></a>
 
@@ -3476,8 +3389,6 @@ Definition of **New Zealand Historic Places Trust** in [section 2(1)](../1977/66
 [Section 2(1)](../1977/66-reserves-act-1977.md#DLM444310): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 4(1)](../1977/66-reserves-act-1977.md#DLM444453): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -3525,8 +3436,6 @@ Paragraph (c) of the definition of **heritage protection authority** in [section
 
 > - (c) Heritage New Zealand Pouhere Taonga, in so far as it carries out its functions under section 13(1)(i) of the Heritage New Zealand Pouhere Taonga Act 2014:
 
-.
-
 <a id="DLM6098444"></a>
 
 #### [Riccarton Bush Act 1914](../../local/1914/15-riccarton-bush-act-1914.md#DLM39529) (1914 No 15 (L))
@@ -3544,8 +3453,6 @@ Definition of **Historic Places Trust** in [section 12](../2012/54-rongowhakaata
 [Section 12](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321633): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 32(1)(a)](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321833): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3572,8 +3479,6 @@ Definition of **Historic Places Trust** in [section 12](15-tapuika-claims-settle
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
 
-.
-
 [Section 34(a)](15-tapuika-claims-settlement-act-2014.md#DLM5992958): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 [Section 37](15-tapuika-claims-settlement-act-2014.md#DLM5992961): repeal and substitute:
@@ -3591,14 +3496,10 @@ Definition of **Historic Places Trust** in [section 12](15-tapuika-claims-settle
 
 > - (c) Heritage New Zealand Pouhere Taonga; or
 
-.
-
 Paragraphs (a) and (b) of the definition of **protected site** in [section 133](15-tapuika-claims-settlement-act-2014.md#DLM5993153): repeal and substitute:
 
 > - (a) is a wāhi tapu or wāhi tapu area within the meaning of section 6 of the Heritage New Zealand Pouhere Taonga Act 2014; and
 > - (b) is, at any time, entered on the New Zealand Heritage List/Rārangi Kōrero as defined in section 6 of that Act
-
-.
 
 <a id="DLM4005747"></a>
 
@@ -3609,8 +3510,6 @@ Definition of **Historic Places Trust** in [section 11](../2006/43-te-arawa-lake
 [Section 11](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381617): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 18(2)](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381870): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -3633,8 +3532,6 @@ Definition of **Historic Places Trust** in [section 11](../2006/43-te-arawa-lake
 
 > - (c) Heritage New Zealand Pouhere Taonga:
 
-.
-
 <a id="DLM4005753"></a>
 
 #### [Te Roroa Claims Settlement Act 2008](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132300) (2008 No 100)
@@ -3644,8 +3541,6 @@ Definition of **Historic Places Trust** in [section 10](../2008/100-te-roroa-cla
 [Section 10](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132324): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 69(1)(a)](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132548): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3666,8 +3561,6 @@ Definition of **Historic Places Trust** in [section 10](../2008/100-te-roroa-cla
 
 > - (c) Heritage New Zealand Pouhere Taonga:
 
-.
-
 <a id="DLM4005759"></a>
 
 #### [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882) (2002 No 36)
@@ -3677,8 +3570,6 @@ Definition of **archaeological site** in [section 57(1)](../2002/36-te-uri-o-hau
 [Section 57(1)](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155814): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** has the meaning given in section 6 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 58(1)(b)](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155832): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3697,8 +3588,6 @@ Definition of **archaeological site** in [section 57(1)](../2002/36-te-uri-o-hau
 
 > - (c) Heritage New Zealand Pouhere Taonga:
 
-.
-
 Paragraph (b) under the heading “*Purposes of statutory acknowledgement*” in [Schedules 5 to 10](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM156185): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM4005764"></a>
@@ -3709,8 +3598,6 @@ Paragraph (b) under the heading “*Purposes of statutory acknowledgement*” in
 
 > - (e) Heritage New Zealand Pouhere Taonga Act 2014:
 
-.
-
 <a id="DLM6098448"></a>
 
 #### [Waitaha Claims Settlement Act 2013](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732300) (2013 No 38)
@@ -3720,8 +3607,6 @@ Definition of **Historic Places Trust** in [section 9](../2013/38-waitaha-claims
 [Section 9](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732325): insert in its appropriate alphabetical order:
 
 > **Heritage New Zealand Pouhere Taonga** means the Crown entity established by section 9 of the Heritage New Zealand Pouhere Taonga Act 2014
-
-.
 
 [Section 27(a)](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732506): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3742,8 +3627,6 @@ Definition of **Historic Places Trust** in [section 9](../2013/38-waitaha-claims
 
 > - (d) Heritage New Zealand Pouhere Taonga:
 
-.
-
 [Section 34(2) and (3)](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732514): omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM5283456"></a>
@@ -3760,8 +3643,6 @@ Definition of **Historic Places Trust** in [section 9](../2013/38-waitaha-claims
 
 > - (d) the Heritage New Zealand Pouhere Taonga Act 2014:
 
-.
-
 <a id="DLM5283458"></a>
 
 ### Part 2 Amendments to regulations
@@ -3773,8 +3654,6 @@ Definition of **Historic Places Trust** in [section 9](../2013/38-waitaha-claims
 [Clause 8(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md): revoke and substitute:
 
 > - (c) Heritage New Zealand Pouhere Taonga; and
-
-.
 
 <a id="DLM6098450"></a>
 
@@ -3798,20 +3677,20 @@ Item 23(g) in [Part 12](../../../secondary-legislation/pco-drafted/2013/219-maor
 
 [Regulation 33(8)](../../../secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md#DLM2626024): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
-**Legislative history**
+**Reprints notes**
 
-2011-10-04 Introduction (Bill 327–1)
+### 1 General
 
-2012-05-08 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Heritage New Zealand Pouhere Taonga Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-06-20 Reported by Local Government and Environment Committee (Bill 327–2)
+### 2 Legal status
 
-2013-12-05 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-05-08 Committee of the whole House
+### 3 Editorial and format changes
 
-2014-05-13 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2014-05-19 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry for Culture and Heritage.
+Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
