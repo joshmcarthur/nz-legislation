@@ -10,9 +10,9 @@ gazetted: "2011-03-24"
 
 # Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/50/en/2016-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/50/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2016
+**Version as at:** 1 December 2016
 
 Anand Satyanand, Governor-General
 
@@ -73,7 +73,7 @@ These regulations come into force on 1 April 2011.
 
 **PIE call fund unit** means a specified unit in respect of which—
 
-- (a) the unit holder has a right to withdraw the unit price or value of the units in full at any time, subject only to the following rights and requirements to the extent that they are described in the investment statement or terms of issue for the PIE call fund units:
+- (a) the unit holder has a right to withdraw the unit price or value of the units in full at any time, subject only to the following rights and requirements to the extent that they are described in the terms of issue for the PIE call fund units:
   - (i) the right of the specified issuer to suspend withdrawals if the withdrawal would prejudice the interests of unit holders in the PIE call fund as a whole or would threaten the relevant specified PIE's eligibility as a multi-rate PIE as defined in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
   - (ii) the right of the specified issuer to use some or all of the unit price or value to meet any amounts that are owing by the unit holder to the specified bank:
   - (iii) the right of the specified issuer, on a demand for withdrawal of the unit price or value, to pay less than the unit price or value in full because of any default or impairment of debt securities of the specified bank in which the specified PIE invests:
@@ -122,6 +122,7 @@ These regulations come into force on 1 April 2011.
 <details><summary>Amendment history</summary>
 
 - Regulation 4(2): amended, on 30 June 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/116-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2016 (LI 2016/116).
+- Regulation 4(2) **PIE call fund unit** paragraph (a): amended, on 1 December 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/116-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2016 (LI 2016/116).
 - Regulation 4(2) **PIE call fund unit** paragraph (a): amended, on 1 April 2014, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/109-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2014 (LI 2014/109).
 - Regulation 4(2) **registered bank**: inserted, on 30 June 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/116-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2016 (LI 2016/116).
 - Regulation 4(2) **registered bank parent**: replaced, on 30 June 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/116-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2016 (LI 2016/116).
@@ -263,7 +264,7 @@ For the purposes of paragraph (k) of the definition of category 2 product in [se
 - (c) *\[Revoked\]*
 - (d) no fee or other amount is payable as a result of the amount demanded not having been held by the issuer for a particular period of time.
 
-(3) Paragraphs (a) to (d) of subclause (2) may, in the case of a specified unit, be subject to the rights and requirements set out in paragraph (a)(i) to (viii) of the definition of PIE call fund unit in [regulation 4(2)](#DLM3598411) to the extent that they are described in the investment statement or terms of issue for the specified units.
+(3) Paragraphs (a) to (d) of subclause (2) may, in the case of a specified unit, be subject to the rights and requirements set out in paragraph (a)(i) to (viii) of the definition of PIE call fund unit in [regulation 4(2)](#DLM3598411) to the extent that they are described in the terms of issue for the specified units.
 
 (4) *\[Revoked\]*
 
@@ -271,6 +272,7 @@ For the purposes of paragraph (k) of the definition of category 2 product in [se
 
 - Regulation 7B: inserted, on 1 July 2011, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011 (SR 2011/212).
 - Regulation 7B(2)(c): revoked, on 1 April 2014, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/109-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2014 (LI 2014/109).
+- Regulation 7B(3): amended, on 1 December 2016, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/116-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2016 (LI 2016/116).
 - Regulation 7B(3): amended, on 1 December 2014, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/330-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations (No 2) 2014 (LI 2014/330).
 - Regulation 7B(4): revoked, on 30 June 2016, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/116-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2016 (LI 2016/116).
 
