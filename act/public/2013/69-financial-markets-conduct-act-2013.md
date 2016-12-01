@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2015
+**Version as at:** 1 December 2016
 
 **Assent:** 13 September 2013
 
@@ -12662,83 +12662,37 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 
 #### 27 Conversion of governing documents to separate governing documents
 
-(1) This clause applies—
-
-- (a) to a governing document (**existing governing document**) that, immediately before the commencement of this clause, constitutes or governs 2 or more schemes, sections of schemes, or funds; and
-- (b) despite anything to the contrary in the governing document or in any enactment, rule of law, or agreement, including anything relating to the consent of any person to the making of amendments to the governing document.
-
-(2) The parties to an existing governing document may rescind the existing governing document, provided that the existing governing document is immediately replaced with a new governing document in respect of each scheme, section, or fund constituted or governed by the existing governing document.
-
-(3) However,—
-
-- (a) an existing governing document must not be rescinded, and new governing documents must not be executed, under this clause without the prior written consent of the FMA; and
-- (b) the parties to, and provisions of, a new governing document must differ from the parties to, and provisions of, the existing governing document only to the extent that—
-  - (i) it is necessary or desirable to ensure, or in connection with ensuring, that the new governing document complies with this Act; or
-  - (ii) (for any differences to which subparagraph (i) does not apply) the procedures of the existing governing document for amendments have been complied with in relation to those differences.
-
-(4) On the replacement of an existing governing document with new governing documents under this clause,—
-
-- (a) the 2 or more schemes, sections, or funds are governed by separate governing documents rather than by the existing governing document; and
-- (b) a scheme, section, or fund must be treated as the same scheme, section, or fund as it was immediately before the replacement of the existing governing document; and
-- (c) the persons who were members of a scheme, section, or fund immediately before the replacement of the existing governing document continue to be members of the same scheme, section, or fund; and
-- (d) no assets or liabilities are removed from any of the schemes, sections, or funds; and
-- (e) the 2 or more schemes must be treated as separate persons for the purposes of the Inland Revenue Acts; and
-- (f) no new settlement (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) occurs.
-
-(5) This clause expires, and is repealed, 2 years after the commencement of this clause.
-
-(6) To avoid doubt, this clause does not limit the ways in which a scheme, section, or fund may be divided into separate schemes in accordance with the terms of the governing document or any enactment or rule of law.
-
-(7) The FMA's discretion to set preconditions for requests to it includes (without limitation) a discretion to set preconditions that satisfy the FMA that it is appropriate for the division of the scheme, section, or fund to be done under this section rather than by means of another power or process.
-
-2011 No 8 [s 64](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638474)
-
 OIC LI 2014/325 2016-12-01
 
 [Financial Markets Conduct Act 2013](#DLM4090503)
 
 clause 27 bought into force on 1 December 2014 by OIC 2014/325 therefore expiry and repeal date has been changed (see cl 27(5) above)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 27: repealed, on 1 December 2016, by clause 27(5).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM4702409"></a>
 
 #### 28 Amalgamation of schemes
-
-(1) This clause applies—
-
-- (a) to 2 or more governing documents (**existing governing documents**) that, immediately before the commencement of this clause, constitute or govern 2 or more schemes or funds (**existing separate schemes**); and
-- (b) despite anything to the contrary in the existing governing documents or in any enactment, rule of law, or agreement, including anything relating to the consent of any person to the making of amendments to the existing governing documents.
-
-(2) The parties to the existing governing documents may rescind the existing governing documents, provided that the existing governing documents are immediately replaced with 1 new governing document and 1 scheme or fund (**amalgamated scheme**) in respect of all of the existing separate schemes constituted or governed by the existing governing documents.
-
-(3) However,—
-
-- (a) existing governing documents must not be rescinded, and a new governing document must not be executed, under this clause without the prior written consent of the FMA; and
-- (b) the parties to, and provisions of, a new governing document must differ from the parties to, and provisions of, the existing governing documents only to the extent that—
-  - (i) it is necessary or desirable to ensure, or in connection with ensuring, that the new governing document complies with this Act; or
-  - (ii) (for any differences to which subparagraph (i) does not apply) the procedures of the existing governing documents for amendments have been complied with in relation to those differences.
-
-(4) On the replacement of the existing governing documents with 1 new governing document and the amalgamated scheme under this clause,—
-
-- (a) the amalgamated scheme is governed by 1 governing document rather than each existing separate scheme being governed by separate governing documents; and
-- (b) the amalgamated scheme must be treated as the same scheme as the existing separate schemes combined for all purposes (other than as specified in paragraphs (d) to (f)); and
-- (c) the persons who were members of each existing separate scheme immediately before the replacement of the existing governing documents are members of the amalgamated scheme; and
-- (d) the amalgamated scheme must be treated as the same person as the existing separate schemes combined for the purposes of the Inland Revenue Acts other than—
-  - (i) for the purposes of the PIE rules (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); and
-  - (ii) as specified in paragraph (f)); and
-- (e) the assets or liabilities of the existing separate schemes must be treated as if they vested in the amalgamated scheme immediately after the replacement of the existing governing documents, but for the purposes of the Inland Revenue Acts this must be treated as if it is not a transfer (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007); and
-- (f) [subparts IA](../2007/97-income-tax-act-2007.md#DLM1517684) and [IQ](../2007/97-income-tax-act-2007.md#DLM1517800) of Part I of the Income Tax Act 2007 (which relate to the treatment of tax losses) do not apply to any carry forward of a loss balance of an existing separate scheme to the amalgamated scheme for the income year in which an existing governing document is replaced or for any later income year.
-
-(5) This clause expires, and is repealed, 2 years after the commencement of this clause.
-
-(6) To avoid doubt, this clause does not limit the ways in which schemes or funds may be amalgamated in accordance with the terms of their governing documents or any enactment or rule of law.
-
-(7) The FMA's discretion to set preconditions for requests to it includes (without limitation) a discretion to set preconditions that satisfy the FMA that it is appropriate for the schemes or funds to be amalgamated under this section rather than by means of another power or process.
 
 OIC LI 2014/325 2016-12-01
 
 [Financial Markets Conduct Act 2013](#DLM4090503)
 
 clause 28 bought into force on 1 December 2014 by OIC 2014/325 therefore expiry and repeal date has been changed (see above cl 28(5))
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 28: repealed, on 1 December 2016, by clause 28(5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM4702410"></a>
 
@@ -13242,4 +13196,6 @@ Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51): [c
 
 Non-bank Deposit Takers Act 2013 (2013 No 104): [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521)
 
-Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 46 to 61](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295)
+Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 46–61](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295)
+
+Financial Markets Conduct Act 2013 (2013 No 69): Schedule 4 [clauses 27(5)](#DLM4702408), [28(5)](#DLM4702409)
