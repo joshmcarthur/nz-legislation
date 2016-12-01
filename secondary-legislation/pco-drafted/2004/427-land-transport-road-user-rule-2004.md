@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2014-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2014
+**Version as at:** 1 December 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -170,8 +170,9 @@ In this rule, unless the context otherwise requires,—
 **defence force emergency vehicle** means a vehicle that is—
 
 - (a) operated by the Royal New Zealand Navy Naval Police, the New Zealand Army Military Police, or the Force Protection Branch of the Royal New Zealand Air Force; or
-- (b) an improvised explosive device disposal (**IEDD**) response vehicle; or
-- (c) a medical response vehicle operated by the New Zealand Defence Force
+- (b) an improvised explosive device disposal (**IEDD**) response vehicle operated by the New Zealand Defence Force; or
+- (c) a medical response vehicle operated by the New Zealand Defence Force; or
+- (d) a counter-terrorism response vehicle operated by the New Zealand Defence Force
 
 **delineator** means a traffic control device, including a guide post, chevron board, bollard, barrel, or barrier, that is placed on or beside a roadway to guide road users
 
@@ -558,6 +559,9 @@ In this rule, unless the context otherwise requires,—
 - Clause 1.6 **child safety lock**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **daytime running lamp**: inserted, on 1 November 2009, by [clause 6(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255745) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 - Clause 1.6 **defence force emergency vehicle**: replaced, on 1 November 2012, by [clause 6(1)](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773739) of the Land Transport (Road User) Amendment Rule 2012 (SR 2012/303).
+- Clause 1.6 **defence force emergency vehicle** paragraph (b): amended, on 1 December 2016, by [clause 6(a)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986988) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+- Clause 1.6 **defence force emergency vehicle** paragraph (c): amended, on 1 December 2016, by [clause 6(b)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986988) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+- Clause 1.6 **defence force emergency vehicle** paragraph (d): inserted, on 1 December 2016, by [clause 6(c)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986988) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 - Clause 1.6 **Director**: revoked, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 1.6 **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Clause 1.6 **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -819,9 +823,17 @@ A driver must not pass or attempt to pass on the right of another vehicle moving
 - (b) approaching or passing a flush median, unless the driver—
   - (i) intends to turn right from the road marked with the flush median into another road or vehicle entrance; or
   - (ii) has turned right onto the road marked with the flush median; or
-  - (iii) can make the entire movement without encroaching on the flush median.
+  - (iii) can make the entire movement without encroaching on the flush median; or
+  - (iv) is passing a cyclist and encroaches on the flush median for the minimum distance necessary to complete the manoeuvre safely.
 
 SR 1976/227 [r 8(2), (2A)](../1976/227-traffic-regulations-1976.md#DLM50840)
+
+<details><summary>Amendment history</summary>
+
+- Clause 2.7(b)(iii): amended, on 1 December 2016, by [clause 7(1)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986990) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+- Clause 2.7(b)(iv): inserted, on 1 December 2016, by [clause 7(2)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986990) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+
+</details>
 
 <a id="DLM303050"></a>
 
@@ -1179,12 +1191,12 @@ A driver must make way, by stopping if necessary, as soon as practicable with sa
 
 #### 4.1 Giving way where vehicles are controlled by stop sign or give-way sign
 
-(1) A driver approaching or entering an intersection on a roadway where the vehicles that are moving in the direction in which that driver is travelling are controlled by a stop sign at or near the intersection must—
+(1) A driver approaching or entering a place where the vehicles moving in the direction in which the driver is travelling are controlled by a stop sign must—
 
 - (a) stop his or her vehicle before entering the path of any possible vehicle flow at such a position as to be able to ascertain whether the way is clear for the driver to proceed; and
-- (b) give way to any vehicles approaching or crossing the intersection from a roadway not controlled by a stop sign.
+- (b) give way to any vehicles that are approaching or crossing the place and that are not controlled by a stop sign.
 
-(2) A driver approaching or entering an intersection on a roadway where the vehicles moving in the direction in which the driver is travelling are controlled by a give-way sign at or near the intersection must give way to any vehicles approaching or crossing the intersection from a roadway not controlled by either a stop sign or a give-way sign.
+(2) A driver approaching or entering a place where the vehicles moving in the direction in which the driver is travelling are controlled by a give-way sign must give way to any vehicles that are approaching or crossing the place and that are not controlled by either a stop sign or a give-way sign.
 
 (3) A driver approaching a section of road suitable for travel in only 1 direction and controlled by a one-way give-way sign at or near the section must give way to vehicles on or approaching the section.
 
@@ -1192,7 +1204,8 @@ SR 1976/227 [r 9(1), (2)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
 <details><summary>Amendment history</summary>
 
-- Clause 4.1(2): amended, on 1 November 2009, by [clause 13(1)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255775) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 4.1(1): replaced, on 1 December 2016, by [clause 8](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986991) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+- Clause 4.1(2): replaced, on 1 December 2016, by [clause 8](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986991) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 - Clause 4.1(3): added, on 1 November 2009, by [clause 13(2)](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2255775) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
 
 </details>
@@ -1204,8 +1217,8 @@ SR 1976/227 [r 9(1), (2)](../1976/227-traffic-regulations-1976.md#DLM50848)
 (1) This clause applies if both the vehicles moving in the direction in which a driver is travelling and the vehicles approaching from another direction—
 
 - (a) are not controlled by a stop sign or a give-way sign; or
-- (b) are controlled by a stop sign at or near an intersection; or
-- (c) are controlled by a give-way sign at or near an intersection.
+- (b) are controlled by a stop sign; or
+- (c) are controlled by a give-way sign.
 
 (2) A driver changing lanes or about to change lanes, or turning or about to turn, must give way to any vehicle not changing lanes, or not making a turn.
 
@@ -1234,6 +1247,8 @@ SR 1976/227 [r 9(3), (4)](../1976/227-traffic-regulations-1976.md#DLM50848)
 <details><summary>Amendment history</summary>
 
 - Clause 4.2(1): replaced, at 5 am on 25 March 2012, by [clause 10(1)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
+- Clause 4.2(1)(b): amended, on 1 December 2016, by [clause 9](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986992) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+- Clause 4.2(1)(c): amended, on 1 December 2016, by [clause 9](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986992) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 - Clause 4.2(2): substituted, on 1 October 2007, by [clause 7(8)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 4.2(2A): inserted, on 1 October 2007, by [clause 7(8)](../2007/240-land-transport-road-user-amendment-rule-2007.md#DLM971937) of the Land Transport (Road User) Amendment Rule 2007 (SR 2007/240).
 - Clause 4.2(2A): amended, at 5 am on 25 March 2012, by [clause 10(2)(a)](../2011/307-land-transport-road-user-amendment-rule-2011.md#DLM3972705) of the Land Transport (Road User) Amendment Rule 2011 (SR 2011/307).
@@ -1282,7 +1297,15 @@ SR 1976/227 [r 9(6)](../1976/227-traffic-regulations-1976.md#DLM50848)
 
 (2) Despite anything in [Part 3](#DLM303059), a driver approaching an intersection or an area controlled by traffic signals must not enter the intersection or controlled area if the driver's intended passage or exit is blocked by stationary traffic.
 
+(3) Despite [clause 2.3(4)](#DLM303043) and anything in [Part 3](#DLM303059), a driver (other than a cyclist) approaching an intersection or an area controlled by traffic signals must not enter a cycle lane if the driver’s intended passage or exit from that cycle lane is blocked by stationary traffic.
+
 SR 1976/227 [r 10](../1976/227-traffic-regulations-1976.md#DLM50851)
+
+<details><summary>Amendment history</summary>
+
+- Clause 4.5(3): inserted, on 1 December 2016, by [clause 10](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986993) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+
+</details>
 
 <a id="DLM303080"></a>
 
@@ -1444,11 +1467,18 @@ SR 1976/227 [r 21(15)–(17)](../1976/227-traffic-regulations-1976.md#DLM50898)
 
 <a id="DLM303091"></a>
 
-#### 5.8 Speed limit where warning sign advises of accident, breakdown, or emergency
+#### 5.8 Speed limit where warning sign advises of accident, breakdown, crash, emergency, or fire
 
-A driver must not exceed 20 km per hour after passing a warning sign advising of an accident, breakdown, or emergency and before arriving at a point clear of the accident, breakdown, or emergency for which the sign was installed.
+A driver must not exceed 20 km per hour after passing a warning sign advising of an accident, breakdown, crash, emergency, or fire and before arriving at a point clear of the accident, breakdown, crash, emergency, or fire for which the sign was installed.
 
 SR 1976/227 [r 24(2)](../1976/227-traffic-regulations-1976.md#DLM51019)
+
+<details><summary>Amendment history</summary>
+
+- Clause 5.8 heading: amended, on 1 December 2016, by [clause 11(1)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986994) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+- Clause 5.8: amended, on 1 December 2016, by [clause 11(2)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986994) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+
+</details>
 
 <a id="DLM303092"></a>
 
@@ -1576,11 +1606,14 @@ SR 1976/227 [r 35(2)(b), (ba)](../1976/227-traffic-regulations-1976.md#DLM51084)
 A driver or person in charge of a vehicle must not stop, stand, or park the vehicle in any special vehicle lane unless—
 
 - (a) the vehicle belongs to a class of vehicle for which use of the lane is reserved, and stopping, standing, or parking of the vehicle is permitted at that place by signs or markings; or
-- (b) the vehicle is an emergency vehicle that is being used in an emergency and is operating a red beacon or red and blue beacons.
+- (b) the vehicle is an emergency vehicle that is being used in an emergency and is operating a red beacon or red and blue beacons; or
+- (c) the vehicle is a bus and the special vehicle lane is a cycle lane and the bus stops at a bus stop to allow passengers to board or alight.
 
 <details><summary>Amendment history</summary>
 
 - Clause 6.6: substituted, on 17 January 2008, by [clause 9](../2008/2-land-transport-road-user-amendment-rule-no-2-2007.md#DLM1063616) of the Land Transport (Road User) Amendment Rule (No 2) 2007 (SR 2008/2).
+- Clause 6.6(b): amended, on 1 December 2016, by [clause 12(1)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986995) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+- Clause 6.6(c): inserted, on 1 December 2016, by [clause 12(2)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986995) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
 
 </details>
 
@@ -2864,14 +2897,24 @@ SR 1976/227 [r 41](../1976/227-traffic-regulations-1976.md#DLM51121)
 
 #### 11.12 Lighting and reflector requirements for cyclists
 
-(1) A person must not ride a cycle on a road during the hours of darkness without using a headlamp, reflector, and rearward-facing position lamp.
+(1) A person riding a cycle on a road must use a headlamp, reflector, and rearward-facing position lamp—
 
-(2) A person must not ride a cycle on a road, during the hours of darkness, unless—
+- (a) in the time between sunset and the following sunrise; and
+- (b) at any other time when there is not sufficient daylight to render clearly visible a person or vehicle at a distance of 100 m.
+
+(2) A person must not ride a cycle on a road, during a time referred to in subclause (1)(a) or (b), unless—
 
 - (a) the cycle has pedal reflectors; or
 - (b) the person is wearing reflective material.
 
 SR 1976/227 [r 43](../1976/227-traffic-regulations-1976.md#DLM51129)
+
+<details><summary>Amendment history</summary>
+
+- Clause 11.12(1): replaced, on 1 December 2016, by [clause 13(1)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986996) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+- Clause 11.12(2): amended, on 1 December 2016, by [clause 13(2)](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986996) of the Land Transport (Road User) Amendment Rule 2016 (LI 2016/251).
+
+</details>
 
 <a id="DLM303680"></a>
 
@@ -3056,6 +3099,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Road User) Amendment Rule 2016](../2016/251-land-transport-road-user-amendment-rule-2016.md#DLM6986978) (LI 2016/251)
 
 [Land Transport (Road User) Amendment Rule 2014](../2014/285-land-transport-road-user-amendment-rule-2014.md#DLM6232121) (LI 2014/285)
 
