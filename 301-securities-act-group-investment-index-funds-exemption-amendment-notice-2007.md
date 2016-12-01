@@ -10,9 +10,19 @@ gazetted: "2007-09-27"
 
 # Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/301/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/301-securities-act-group-investment-index-funds-exemption-amendment-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/301/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered by the Securities Commission.
+**Version as at:** 1 December 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2007: revoked, on 1 December 2016, pursuant to [Schedule 1 clause 26](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293880) of the Financial Markets Conduct Regulations 2014 (LI 2014/326).
+
+</details>
 
 Pursuant to the Securities Act 1978, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -110,16 +120,30 @@ Member.
 
 This notice, which comes into force on the day after the date of its notification in the *Gazette*, amends the Securities Act (Group Investment Index Funds) Exemption Notice 2002 (the **principal notice**) by—
 
-- • extending its term by 5 years; and
-- • amending the definition of fund to require group investment funds to which the principal notice applies to be specified in a Schedule to the principal notice (rather than being the subject of a ruling from the Inland Revenue Department); and
-- • revoking a spent transitional provision.
+- extending its term by 5 years; and
+- amending the definition of fund to require group investment funds to which the principal notice applies to be specified in a Schedule to the principal notice (rather than being the subject of a ruling from the Inland Revenue Department); and
+- revoking a spent transitional provision.
 
 The Securities Commission considers that it is appropriate to renew and amend the principal notice because—
 
-- • the principal notice recognises that passive funds, by their nature, do not involve active investment strategies. As such, where these funds are established by a trustee company further supervision is not needed:
-- • recent changes to tax law make it likely that in future passive funds may elect to be “portfolio investment entities”, and may not seek a ruling from the Inland Revenue Department. This necessitates a change to the criteria used to define fund for the principal notice:
-- • the use of a schedule of funds allows funds that currently have an Inland Revenue Department ruling to continue to rely on the principal notice, so long as they remain passive funds, and will allow future applications to be considered on a case by case basis.
+- the principal notice recognises that passive funds, by their nature, do not involve active investment strategies. As such, where these funds are established by a trustee company further supervision is not needed:
+- recent changes to tax law make it likely that in future passive funds may elect to be “portfolio investment entities”, and may not seek a ruling from the Inland Revenue Department. This necessitates a change to the criteria used to define fund for the principal notice:
+- the use of a schedule of funds allows funds that currently have an Inland Revenue Department ruling to continue to rely on the principal notice, so long as they remain passive funds, and will allow future applications to be considered on a case by case basis.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 September 2007.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Group Investment Index Funds) Exemption Amendment Notice 2007 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Financial Markets Conduct Regulations 2014 (LI 2014/326): [Schedule 1 clause 26](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293880)
