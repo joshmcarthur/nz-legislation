@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2016-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2016
+**Version as at:** 1 December 2016
 
 Jerry Mateparae, Governor-General
 
@@ -3075,6 +3075,55 @@ The following provisions are implied into the trust deed of a [Schedule 3](#DLM6
 <a id="DLM6293319"></a>
 
 ## Part 5 Dealing in financial products on markets
+
+<a id="DLM7060406"></a>
+
+### Subpart 1AA Insider trading
+
+<details><summary>Amendment history</summary>
+
+- Part 5 subpart 1AA: inserted, on 1 December 2016, by [regulation 11](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984846) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
+
+<a id="DLM7060407"></a>
+
+#### 114A Exemption involving acquiring certain products by way of issue
+
+(1) Conduct by a person, to the extent that it is conduct falling within [section 241(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091310) of the Act, is exempt from being insider conduct if—
+
+- (a) the conduct is a trade in a quoted debt security, equity security, or managed investment product; and
+- (b) the trade is an acquisition of the debt security, equity security, or managed investment product by way of issue.
+
+(2) Conduct by a person (**A**), to the extent that it is conduct falling within [section 242(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091312) of the Act, is exempt from being insider conduct if—
+
+- (a) the conduct is directly or indirectly disclosing inside information to another person (**B**) where A knows or ought reasonably to know or believes that B will, or is likely to,—
+  - (i) trade in a quoted debt security, equity security, or managed investment product; or
+  - (ii) advise or encourage another person (**C**) to trade in a quoted debt security, equity security, or managed investment product; and
+- (b) the trade would be an acquisition of the debt security, equity security, or managed investment product by way of issue.
+
+(3) Conduct by a person (**A**), to the extent that it is conduct falling within [section 243(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091319) of the Act, is exempt from being insider conduct if—
+
+- (a) the conduct is—
+  - (i) advising or encouraging another person (**B**) to trade a quoted debt security, equity security, or managed investment product; or
+  - (ii) advising or encouraging B to advise or encourage another person (**C**) to trade a quoted debt security, equity security, or managed investment product; and
+- (b) the trade would be an acquisition of the debt security, equity security, or managed investment product by way of issue.
+
+(4) Despite subclauses (1) to (3), this regulation does not apply if the trade referred to in any of those subclauses is an acquisition of a debt security, equity security, or managed investment product under an offer made in reliance on [clause 19](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of the Act.
+
+(5) This regulation is revoked on the close of 30 November 2017.
+
+2017-12-01
+
+[Financial Markets Conduct Regulations 2014](#DLM6292900)
+
+r 114A to be revoked (see r 114A(5)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 114A: inserted, on 1 December 2016, by [regulation 11](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984846) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6293320"></a>
 
@@ -6715,7 +6764,20 @@ During the transitional period, in [section 474(1)(a)](../../../act/public/2013/
 
 (4) In this clause, **convertible security** and **specified equity securities** have the same meanings as in the [Securities Act (Banks’ Regulatory Capital) Exemption Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md).
 
-(5) In this clause, **2-year date** and **former enactments** have the same meanings as in [clause 4(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702351) of Schedule 4 of the Act.
+(5) In this clause,—
+
+**2-year date** has the same meaning as in [clause 4(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702351) of Schedule 4 of the Act
+
+**former enactments**—
+
+- (a) has the same meaning as in [clause 4(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702351) of Schedule 4 of the Act; and
+- (b) includes the [Securities Act (Banks’ Regulatory Capital) Exemption Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) and the Securities Act (Heartland Bank Regulatory Capital) Exemption Notice (No 3) 2016 as in force on 30 November 2016 (whether or not those notices have been revoked and as if those notices continued in force after that revocation).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 29(5): replaced, on 1 December 2016, by [regulation 13](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984848) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6293883"></a>
 
@@ -13806,13 +13868,19 @@ In this Part,—
 
 **Warning**
 
-The law normally requires people who offer financial products to give information to investors before they invest. This requires those offering financial products to have disclosed information that is important for investors to make an informed decision.
+New Zealand law normally requires people who offer financial products to give information to investors before they invest. This requires those offering financial products to have disclosed information that is important for investors to make an informed decision.
 
 The usual rules do not apply to this offer because there is an exclusion for offers where the amount invested upfront by the investor (plus any other investments the investor has already made in the financial products) is $750,000 or more. As a result of this exclusion, you may not receive a complete and balanced set of information. You will also have fewer other legal protections for this investment.
 
 Investments of this kind are not suitable for retail investors.
 
 Ask questions, read all documents carefully, and seek independent financial advice before committing yourself.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 4(3): amended, on 1 December 2016, by [regulation 9(1)](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848049) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+
+</details>
 
 <a id="DLM6294585"></a>
 
@@ -14633,7 +14701,7 @@ For the purposes of [clauses 31(1)(c)(ii) and (2)(d)(ii)](../../../act/public/20
 
 **Warning**
 
-The law normally requires people who offer financial products to give information to investors before they invest. This information is designed to help investors make an informed decision.
+New Zealand law normally requires people who offer financial products to give information to investors before they invest. This information is designed to help investors make an informed decision.
 
 If you give this certificate, the usual rules do not apply to offers of financial products made to you. As a result, you may not receive a complete and balanced set of information. You will also have fewer other legal protections for these investments.
 
@@ -14659,6 +14727,12 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 It is an offence to give a certificate knowing that it is false or misleading in a material particular. The offence has a penalty of a fine not exceeding $50,000.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 47(2): amended, on 1 December 2016, by [regulation 9(5)](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848049) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+
+</details>
+
 <a id="DLM6294690"></a>
 
 #### 48 Safe harbour certificate
@@ -14669,7 +14743,7 @@ It is an offence to give a certificate knowing that it is false or misleading in
 
 **Warning**
 
-The law normally requires people who offer financial products to give information to investors before they invest. This information is designed to help investors make an informed decision.
+New Zealand law normally requires people who offer financial products to give information to investors before they invest. This information is designed to help investors make an informed decision.
 
 If you are a wholesale investor, the usual rules do not apply to offers of financial products made to you. As a result, you may not receive a complete and balanced set of information. You will also have fewer other legal protections for these investments.
 
@@ -14688,6 +14762,12 @@ Ask questions, read all documents carefully, and seek independent financial advi
 **Offence**
 
 It is an offence to give a certificate knowing that it is false or misleading in a material particular. The offence has a penalty of a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 48(2): amended, on 1 December 2016, by [regulation 9(6)](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848049) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+
+</details>
 
 <a id="DLM6294691"></a>
 
