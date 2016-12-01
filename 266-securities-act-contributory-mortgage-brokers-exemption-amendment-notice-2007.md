@@ -10,9 +10,19 @@ gazetted: "2007-09-06"
 
 # Securities Act (Contributory Mortgage Brokers) Exemption Amendment Notice 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/266-securities-act-contributory-mortgage-brokers-exemption-amendment-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/266-securities-act-contributory-mortgage-brokers-exemption-amendment-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/266-securities-act-contributory-mortgage-brokers-exemption-amendment-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/266/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/266-securities-act-contributory-mortgage-brokers-exemption-amendment-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/266-securities-act-contributory-mortgage-brokers-exemption-amendment-notice-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/266-securities-act-contributory-mortgage-brokers-exemption-amendment-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/266/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered by the Securities Commission.
+**Version as at:** 1 December 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Contributory Mortgage Brokers) Exemption Amendment Notice 2007: revoked, on 1 December 2016, pursuant to [Schedule 1 clause 26](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293880) of the Financial Markets Conduct Regulations 2014 (LI 2014/326).
+
+</details>
 
 Pursuant to the Securities Act 1978, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -102,6 +112,20 @@ The Securities Commission considers that the amendments are appropriate because�
 - • the amendments clarify ambiguities in the principal notice as to the nature of the guarantee provided by a guarantor. Without the amendment, it is unclear whether statements may be made about the assets of a guarantor of the obligations of the contributory mortgage broker or another person in relation to the interests in a contributory mortgage, as compared solely to statements about the assets of a guarantor of the obligations of the mortgagor to repay the loan for which a mortgage of land was granted. The amendment clarifies and extends the definition of guarantor in the principal notice so that it will apply in both situations:
 - • the amendments resolve an apparent conflict between the principal notice and the Contributory Mortgage Regulations. Consistent with regulation 12(1)(a) of the Securities Regulations 1983, the principal notice provides, among other things, that no advertisement may state the amount of the assets or net assets of any person or persons, other than the total assets or net assets of the mortgagor or the guarantor. However, the Contributory Mortgage Regulations require the value of certain assets to be stated in valuation reports provided to contributors. The amendment clarifies that those values may be stated in an advertisement in respect of an interest in a contributory mortgage, as well as any other statement about assets required by the Contributory Mortgage Regulations.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 September 2007.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Contributory Mortgage Brokers) Exemption Amendment Notice 2007 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Financial Markets Conduct Regulations 2014 (LI 2014/326): [Schedule 1 clause 26](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293880)
