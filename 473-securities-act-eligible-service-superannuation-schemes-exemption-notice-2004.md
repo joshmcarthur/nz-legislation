@@ -10,15 +10,21 @@ gazetted: "2004-12-23"
 
 # Securities Act (Eligible Service Superannuation Schemes) Exemption Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/473/en/2014-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/473-securities-act-eligible-service-superannuation-schemes-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/473/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2014
+**Version as at:** 1 December 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Eligible Service Superannuation Schemes) Exemption Notice 2004: revoked, on the close of 30 November 2016, by [clause 3](#DLM310113).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -213,3 +219,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Securities Act (Extension of Term) Exemption Notice 2014 (LI 2014/241): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/241-securities-act-extension-of-term-exemption-notice-2014.md)
+
+Securities Act (Eligible Service Superannuation Schemes) Exemption Notice 2004 (SR 2004/473): [clause 3](#DLM310113)
