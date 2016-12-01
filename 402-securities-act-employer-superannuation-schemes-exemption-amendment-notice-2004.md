@@ -10,7 +10,19 @@ gazetted: "2004-11-18"
 
 # Securities Act (Employer Superannuation Schemes) Exemption Amendment Notice 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/402-securities-act-employer-superannuation-schemes-exemption-amendment-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/402-securities-act-employer-superannuation-schemes-exemption-amendment-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/402-securities-act-employer-superannuation-schemes-exemption-amendment-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/402/en/2004-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/402-securities-act-employer-superannuation-schemes-exemption-amendment-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/402-securities-act-employer-superannuation-schemes-exemption-amendment-notice-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/402-securities-act-employer-superannuation-schemes-exemption-amendment-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/402/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Employer Superannuation Schemes) Exemption Amendment Notice 2004: revoked, on the close of 30 November 2016, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/215-securities-act-employer-superannuation-schemes-exemption-notice-2004.md) of the Securities Act (Employer Superannuation Schemes) Exemption Notice 2004 (SR 2004/215).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -43,8 +55,6 @@ This notice comes into force on the day after the date of its notification in th
 >   - (i) an associated person of that employer:
 >   - (ii) a successor in business of that employer or of any associated person of that employer
 
-.
-
 (2) [Clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/215-securities-act-employer-superannuation-schemes-exemption-notice-2004.md) of the principal notice is amended by adding, after the definition of **spouse**, the following definition:
 
 > **successor in business** means,—
@@ -61,8 +71,6 @@ This notice comes into force on the day after the date of its notification in th
 > - (ba) employees of any successor in business who either—
 >   - (i) were employed by a promoting person or an associated person immediately before the disposal of the business; or
 >   - (ii) are employed in the business that was disposed of; or
-
-.
 
 <a id="DLM300234"></a>
 
@@ -106,8 +114,20 @@ The Securities Commission considers that it is appropriate to grant the exemptio
 - by limiting the extension to employers that operate businesses that were formerly operated by the employer disposing of the business or an associated person of the disposing employer, the exemptions in the principal notice will not apply to superannuation schemes offered by financial institutions under which any number of unrelated employers may provide superannuation benefits for their employees:
 - limiting the application of the extension to a transitional period of 12 months will allow for continuity of membership in employer superannuation schemes while encouraging new employers to develop and offer their own schemes rather than seeking to rely on continued provision of a scheme promoted by a previous employer.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 November 2004.
 
-This notice is administered by the Securities Commission.
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Employer Superannuation Schemes) Exemption Amendment Notice 2004 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Securities Act (Employer Superannuation Schemes) Exemption Notice 2004 (SR 2004/2015): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/215-securities-act-employer-superannuation-schemes-exemption-notice-2004.md)
