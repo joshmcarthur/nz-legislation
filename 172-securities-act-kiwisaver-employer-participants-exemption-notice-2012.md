@@ -10,7 +10,21 @@ gazetted: "2012-07-12"
 
 # Securities Act (KiwiSaver Employer Participants) Exemption Notice 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/172/en/2012-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/172/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (KiwiSaver Employer Participants) Exemption Notice 2012: expired, on the close of 30 November 2016, by [clause 3](#DLM4589039).
+
+</details>
 
 Pursuant to [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, the Financial Markets Authority gives the following notice (to which is appended a statement of reasons of the Financial Markets Authority).
 
@@ -177,8 +191,24 @@ The Financial Markets Authority, after satisfying itself of the matters set out 
 - the exemptions recognise that KiwiSaver schemes are subject to a high degree of legislative prescription. There is limited scope for employers to modify the benefits or requirements of a particular scheme. There is, accordingly, limited information about the employer, or the agreement under which the employer has signed up for the scheme, that is relevant to subscribers. The notice provides for the limited information that remains relevant specifically about a particular participating employer to instead be included in a supplement to the investment statement. This provides for each investor to receive information that is relevant to their investment decision without having to review information relating to other participants in the scheme, which might be confusing:
 - in light of the prescriptive nature of disclosure for KiwiSaver schemes, and the conditions of the notice requiring alternative disclosures in a supplementary investment statement, the Financial Markets Authority considers that the exemptions will not cause significant detriment to subscribers, and that the exemptions are not broader than reasonably necessary to address the matters that gave rise to the exemptions.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 July 2012.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (KiwiSaver Employer Participants) Exemption Notice 2012 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Securities Act (KiwiSaver Employer Participants) Exemption Notice 2012 (SR 2012/172): [clause 3](#DLM4589039)
