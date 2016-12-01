@@ -10,9 +10,19 @@ gazetted: "2003-03-27"
 
 # Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 2) 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/65-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/65-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/65-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/65/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/65-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/65-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/65-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/65/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered in the Securities Commission.
+**Version as at:** 1 December 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 2) 2003: revoked, on 1 December 2016, pursuant to [Schedule 1 clause 26](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293880) of the Financial Markets Conduct Regulations 2014 (LI 2014/326).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice.
 
@@ -97,6 +107,20 @@ Third, this amendment amends the condition of the exemption for savings scheme s
 
 Fourth, PA Holdings Limited is named as an exempt overseas issuer for the purposes of the principal notice.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 March 2003.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 2) 2003 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Financial Markets Conduct Regulations 2014 (LI 2014/326): [Schedule 1 clause 26](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293880)
