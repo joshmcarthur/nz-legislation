@@ -10,15 +10,21 @@ gazetted: "2014-03-13"
 
 # Securities Act (Banks' Regulatory Capital) Exemption Notice 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/72/en/2014-12-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/72/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 December 2014
+**Version as at:** 1 December 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Banks' Regulatory Capital) Exemption Notice 2014: revoked, on the close of 30 November 2016, by [clause 3](#DLM5991931).
+
+</details>
 
 Pursuant to [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, the Financial Markets Authority, being satisfied of the matters set out in section 70B(2) of that Act, gives the following notice.
 
@@ -272,7 +278,7 @@ Further information about key risks of this investment can be found on page(s) \
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Higher ranking/**<br>**earlier priority/**<br>**first to be repaid** |  |  |  | **Examples** |  | **Examples of existing \[ABC Bank\] securities** |
-| ![Image](72-securities-act-banks-regulatory-capital-exemption-notice-2014/drawing1.jpg) |  | **Higher-ranking obligations** |  | Secured debt and creditors preferred by law |  | Secured creditors such as money held with clearing systems and covered bond programmes. Liabilities given preference by law including employee entitlements and taxes. |
+| ![Example of table higher ranking, equal ranking and lower ranking obligation of banks](72-securities-act-banks-regulatory-capital-exemption-notice-2014/drawing1.jpg) |  | **Higher-ranking obligations** |  | Secured debt and creditors preferred by law |  | Secured creditors such as money held with clearing systems and covered bond programmes. Liabilities given preference by law including employee entitlements and taxes. |
 |  |  |  |  |  |  |  |
 |  |  |  | Unsubordinated unsecured debt |  | Deposit accounts, senior bonds, and trade and general creditors. |  |
 |  |  |  | Term subordinated debt |  | \[*ABC Bank*\] subordinated notes issued in 2005. |  |
@@ -339,3 +345,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Securities Act (Banks' Regulatory Capital) Exemption Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/400-securities-act-banks-regulatory-capital-exemption-amendment-notice-2014.md) (LI 2014/400)
+
+Securities Act (Banks' Regulatory Capital) Exemption Notice 2014 (LI 2014/72): [clause 3](#DLM5991931)
