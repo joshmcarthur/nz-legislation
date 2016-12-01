@@ -10,15 +10,21 @@ gazetted: "2009-09-24"
 
 # Securities Act (New Zealand Greyhound Racing Association Incorporated) Exemption Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/266/en/2014-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/266-securities-act-new-zealand-greyhound-racing-association-incorporated-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/266/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2014
+**Version as at:** 1 December 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (New Zealand Greyhound Racing Association Incorporated) Exemption Notice 2009: revoked, on the close of 30 November 2016, by [clause 3](#DLM2374206).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -183,3 +189,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Securities Act (Extension of Term) Exemption Notice 2014 (LI 2014/241): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/241-securities-act-extension-of-term-exemption-notice-2014.md)
+
+Securities Act (New Zealand Greyhound Racing Association Incorporated) Exemption Notice 2009 (SR 2009/266): [clause 3](#DLM2374206)
