@@ -10,15 +10,21 @@ gazetted: "2014-02-27"
 
 # Deposit Takers (Charities) Exemption Notice 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/64-deposit-takers-charities-exemption-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/64-deposit-takers-charities-exemption-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/64-deposit-takers-charities-exemption-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/64/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/64-deposit-takers-charities-exemption-notice-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/64-deposit-takers-charities-exemption-notice-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/64-deposit-takers-charities-exemption-notice-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/64/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 1 December 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Reserve Bank of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Deposit Takers (Charities) Exemption Notice 2014: revoked, on the close of 30 November 2016, by [clause 3](#DLM5949807).
+
+</details>
 
 Pursuant to [section 157G](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the Reserve Bank of New Zealand Act 1989, the Reserve Bank of New Zealand gives the following notice (to which is appended a statement of reasons of the Bank).
 
@@ -246,3 +252,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Non-bank Deposit Takers (Revocations and Amendments of Exemptions) Notice 2015 (LI 2015/47): [clause 3](../2015/47-non-bank-deposit-takers-revocations-and-amendments-of-exemptions-notice-2015.md#DLM6399139)
+
+Deposit Takers (Charities) Exemption Notice 2014 (LI 2014/64): [clause 3](#DLM5949807)
