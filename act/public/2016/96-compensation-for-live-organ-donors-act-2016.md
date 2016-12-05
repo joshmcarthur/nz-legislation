@@ -9,7 +9,7 @@ assent: "2016-12-05"
 
 # Compensation for Live Organ Donors Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2016-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/96-compensation-for-live-organ-donors-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/96/en/2016-12-05B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 5 December 2016
 
@@ -1003,7 +1003,7 @@ As soon as practicable after receiving an application under [clause 4](#DLM69651
 - (a) dismiss the application; or
 - (b) modify the Director-General’s decision; or
 - (c) quash the Director-General’s decision; or
-- (d) if the reviewer decides that there has been an unreasonable delay as contemplated by [section 20(b)](#DLM6965061),—
+- (d) if the reviewer decides that there has been an unreasonable delay as contemplated by [section 21(b)](#DLM6965063),—
   - (i) direct the Director-General to make a decision within a time frame specified by the reviewer; or
   - (ii) make the decision for the Director-General.
 
