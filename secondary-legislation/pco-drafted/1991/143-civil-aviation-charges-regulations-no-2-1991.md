@@ -10,9 +10,9 @@ gazetted: "1991-08-01"
 
 # Civil Aviation Charges Regulations (No 2) 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/143/en/2016-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 6 December 2016
 
 Catherine A Tizard, Governor-General
 
@@ -393,7 +393,8 @@ Every international operator shall pay any charges for which the operator is lia
 | **Date of departure** | **International passenger security charge** |
 | --- | --- |
 | On or after 1 April 2014 but before 1 April 2016 | $11.98 |
-| On or after 1 April 2016 | $10.58 |
+| On or after 1 April 2016 but before 6 December 2016 | $10.58 |
+| On or after 6 December 2016 | $10.01 |
 
 (2) The charge imposed by subclause (1) shall not be payable in respect of the following:
 
@@ -411,8 +412,8 @@ Every international operator shall pay any charges for which the operator is lia
 <details><summary>Amendment history</summary>
 
 - Regulation 20(1): replaced, on 1 April 2014, by [regulation 5](../2014/25-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2014.md#DLM5935810) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2014 (LI 2014/25).
+- Regulation 20(1) table: amended, on 6 December 2016, by [regulation 4](../2016/290-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-no-2-2016.md#DLM6977914) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations (No 2) 2016 (LI 2016/290).
 - Regulation 20(1) table: amended, on 1 April 2016, by [regulation 4(1)](../2016/26-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2016.md#DLM6729908) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2016 (LI 2016/26).
-- Regulation 20(1) table: amended, on 1 April 2016, by [regulation 4(2)](../2016/26-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2016.md#DLM6729908) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2016 (LI 2016/26).
 - Regulation 20(2)(fa): inserted, on 15 February 2014, by [section 21(2)](../../../act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
 
 </details>
@@ -427,7 +428,8 @@ Every international operator shall pay any charges for which the operator is lia
 | --- | --- |
 | On or after 1 April 2014 but before 1 April 2015 | $3.82 |
 | On or after 1 April 2015 but before 1 April 2016 | $3.71 |
-| On or after 1 April 2016 | $3.65 |
+| On or after 1 April 2016 but before 6 December 2016 | $3.65 |
+| On or after 6 December 2016 | $5.81 |
 
 (1A) The persons are—
 
@@ -447,6 +449,7 @@ Every international operator shall pay any charges for which the operator is lia
 
 - Regulation 20A: inserted, on 1 April 2002, by [regulation 4](../2002/43-civil-aviation-charges-amendment-regulations-2002.md#DLM113135) of the Civil Aviation Charges Amendment Regulations 2002 (SR 2002/43).
 - Regulation 20A(1): replaced, on 1 April 2014, by [regulation 6](../2014/25-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2014.md#DLM5935812) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2014 (LI 2014/25).
+- Regulation 20A(1) table: amended, on 6 December 2016, by [regulation 5](../2016/290-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-no-2-2016.md#DLM6977916) of the Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations (No 2) 2016 (LI 2016/290).
 - Regulation 20A(1A): inserted, on 10 June 2009, by [regulation 4(2)](../2009/132-civil-aviation-charges-amendment-regulations-2009.md#DLM2003407) of the Civil Aviation Charges Amendment Regulations 2009 (SR 2009/132).
 
 </details>
@@ -926,6 +929,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations (No 2) 2016](../2016/290-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-no-2-2016.md#DLM6977906) (LI 2016/290)
 
 [Civil Aviation Charges Regulations (No 2) 1991 Amendment Regulations 2016](../2016/26-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2016.md#DLM6729900) (LI 2016/26)
 
