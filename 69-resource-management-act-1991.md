@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2016-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2016
+**Version as at:** 6 December 2016
 
 **Assent:** 22 July 1991
 
@@ -24348,6 +24348,8 @@ Ngāi Tahu Claims Settlement Act 1998
 
 Ngai Tāmanuhiri Claims Settlement Act 2012
 
+Ngāruahine Claims Settlement Act 2016
+
 Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014
 
 Ngāti Apa (North Island) Claims Settlement Act 2010
@@ -24402,7 +24404,11 @@ Rongowhakaata Claims Settlement Act 2012
 
 Tapuika Claims Settlement Act 2014
 
+Taranaki Iwi Claims Settlement Act 2016
+
 Te Arawa Lakes Settlement Act 2006
+
+Te Atiawa Claims Settlement Act 2016
 
 Te Aupouri Claims Settlement Act 2015
 
@@ -24425,6 +24431,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngaa Rauru Kiitahi Claims Settlement Act 2005: inserted, on 28 June 2005, by [section 57](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359653) of the Ngaa Rauru Kiitahi Claims Settlement Act 2005 (2005 No 84).
 - Schedule 11 NgāiTakoto Claims Settlement Act 2015: inserted, on 23 September 2015, by [section 119(2)](../2015/78-ngaitakoto-claims-settlement-act-2015.md#DLM6578729) of the NgāiTakoto Claims Settlement Act 2015 (2015 No 78).
 - Schedule 11 Ngai Tāmanuhiri Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 40](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947234) of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
+- Schedule 11 Ngāruahine Claims Settlement Act 2016: inserted, on 6 December 2016, by [section 42(2)](../2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6536907) of the Ngāruahine Claims Settlement Act 2016 (2016 No 93).
 - Schedule 11 Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 52](../2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214663) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 (2014 No 19).
 - Schedule 11 Ngāti Apa (North Island) Claims Settlement Act 2010: inserted, on 16 December 2010, by [section 41](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 - Schedule 11 Ngāti Awa Claims Settlement Act 2005: inserted, on 25 March 2005, by [section 58](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM339735) of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
@@ -24452,7 +24459,9 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Raukawa Claims Settlement Act 2014: inserted, on 20 March 2014, by [section 41](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323587) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Schedule 11 Rongowhakaata Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 43](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321847) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
 - Schedule 11 Tapuika Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 45](../2014/15-tapuika-claims-settlement-act-2014.md#DLM5992974) of the Tapuika Claims Settlement Act 2014 (2014 No 15).
+- Schedule 11 Taranaki Iwi Claims Settlement Act 2016: inserted, on 6 December 2016, by [section 42(2)](../2016/95-taranaki-iwi-claims-settlement-act-2016.md#DLM6685013) of the Taranaki Iwi Claims Settlement Act 2016 (2016 No 95).
 - Schedule 11 Te Arawa Lakes Settlement Act 2006: inserted, on 26 September 2006, by [section 70](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381993) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
+- Schedule 11 Te Atiawa Claims Settlement Act 2016: inserted, on 6 December 2016, by [section 42(2)](../2016/94-te-atiawa-claims-settlement-act-2016.md#DLM6460190) of the Te Atiawa Claims Settlement Act 2016 (2016 No 94).
 - Schedule 11 Te Aupouri Claims Settlement Act 2015: inserted, on 23 September 2015, by [section 123(2)](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576725) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
 - Schedule 11 Te Kawerau ā Maki Claims Settlement Act 2015: inserted, on 15 September 2015, by [section 40(2)](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055390) of the Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75).
 - Schedule 11 Te Rarawa Claims Settlement Act 2015: inserted, on 23 September 2015, by [section 135(2)](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577847) of the Te Rarawa Claims Settlement Act 2015 (2015 No 79).
@@ -25043,6 +25052,12 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taranaki Iwi Claims Settlement Act 2016 (2016 No 95): [section 42](../2016/95-taranaki-iwi-claims-settlement-act-2016.md#DLM6685013)
+
+Te Atiawa Claims Settlement Act 2016 (2016 No 94): [section 42](../2016/94-te-atiawa-claims-settlement-act-2016.md#DLM6460190)
+
+Ngāruahine Claims Settlement Act 2016 (2016 No 93): [section 42](../2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6536907)
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
 
