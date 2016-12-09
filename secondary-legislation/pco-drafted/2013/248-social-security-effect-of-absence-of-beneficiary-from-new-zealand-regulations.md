@@ -10,9 +10,9 @@ gazetted: "2013-06-13"
 
 # Social Security (Effect of Absence of Beneficiary from New Zealand) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/248/en/2016-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/248/en/2016-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2016
+**Version as at:** 9 December 2016
 
 Jerry Mateparae, Governor-General
 
@@ -157,7 +157,7 @@ The obligations that the beneficiary must continue to meet for the purposes of [
 
 #### 7 Qualifying circumstances for discretionary payment of certain benefits in respect of absences of longer than 4 weeks in 52-week period
 
-(1) For the purposes of [section 77(3AA)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, **relevant qualifying circumstances**, in respect of an absence from New Zealand, are the circumstances in any of subclauses (2), (3), and (4).
+(1) For the purposes of [section 77(3AA)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, **relevant qualifying circumstances**, in respect of an absence from New Zealand, are the circumstances in any of subclauses (2), (3), (4), and (5).
 
 (2) The first circumstances are as follows:
 
@@ -187,6 +187,24 @@ The obligations that the beneficiary must continue to meet for the purposes of [
 - (c) the chief executive must be satisfied that the absence does not prevent the beneficiary from meeting all his or her obligations in [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act because the absence is during a time when the beneficiary is not required to attend the work-based learning or education or training referred to in those sections (for example, during a period of leave or a semester break or during the period between the end of one academic year and the start of the next, as the case may require); and
 - (d) in the case of a young person receiving a youth support payment under the Act, the total period of absence from New Zealand in respect of which a benefit is paid under [section 77(3) and (3AA)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act on the grounds that the absence does not prevent the beneficiary from meeting all of his or her obligations in [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act must not exceed 4 weeks in any 52-week period; and
 - (e) in the case of a young person referred to in [section 171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act, the absence in any 52-week period must not exceed by longer than 4 weeks the total period of absence from New Zealand that was solely for 1 or more reasons permitted by [regulation 5](#DLM5258615).
+
+(5) The fourth circumstances are as follows:
+
+**Absence to attend approved disability forum**
+
+- (a) the beneficiary has a long-term physical, mental, intellectual, or sensory impairment that, in interaction with various barriers, may hinder the beneficiary’s full and effective participation in society on an equal basis with others; and
+- (b) the absence from New Zealand must be for the purpose of attending a disability forum approved by the chief executive; and
+- (c) the chief executive must, before approving a disability forum, be satisfied that the forum is—
+  - (i) a disability programme or event associated with the United Nations or an international disability organisation; or
+  - (ii) another type of programme or event that the beneficiary is attending to contribute a disability perspective; and
+- (d) the total period of absence from New Zealand in respect of which a benefit is paid on the grounds that the beneficiary is attending an approved disability forum must not exceed 12 weeks in any 52-week period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(1): amended, on 9 December 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/294-social-security-effect-of-absence-of-beneficiary-from-new-zealand-amendment.md) of the Social Security (Effect of Absence of Beneficiary from New Zealand) Amendment Regulations (No 2) 2016 (LI 2016/294).
+- Regulation 7(5): inserted, on 9 December 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/294-social-security-effect-of-absence-of-beneficiary-from-new-zealand-amendment.md) of the Social Security (Effect of Absence of Beneficiary from New Zealand) Amendment Regulations (No 2) 2016 (LI 2016/294).
+
+</details>
 
 ### Absences in respect of which payment of benefit can commence on or after departure but before notification of absence
 
@@ -221,6 +239,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Effect of Absence of Beneficiary from New Zealand) Amendment Regulations (No 2) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/294-social-security-effect-of-absence-of-beneficiary-from-new-zealand-amendment.md) (LI 2016/294)
 
 Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36): [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md)
 
