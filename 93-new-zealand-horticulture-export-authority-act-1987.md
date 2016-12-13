@@ -9,9 +9,9 @@ assent: "1987-06-18"
 
 # New Zealand Horticulture Export Authority Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2016-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 13 December 2016
 
 **Assent:** 18 June 1987
 
@@ -39,13 +39,15 @@ An Act to establish the New Zealand Horticulture Export Authority and to provide
 
 In this Act, unless the context otherwise requires,—
 
+**alternate chairperson** means the person specified in [section 13A(2)](#DLM7069729)
+
 **Authority** means the New Zealand Horticulture Export Authority established under [section 5](#DLM117723)
 
 **current export marketing strategy**, in relation to a prescribed product, means the latest export marketing strategy for that product approved by the Authority under [section 28](#DLM117791) and in force in accordance with [section 29](#DLM117794); and includes any approved amendments to any such strategy that are in force in accordance with section 29
 
 **export** means the export of any product for the purpose of sale; but does not include the export of—
 
-- (a) product samples:
+- (a) product samples exported only for marketing purposes and not for sale:
 - (b) gifts of product:
 - (c) product which forms part of the personal baggage of a passenger
 
@@ -55,7 +57,10 @@ In this Act, unless the context otherwise requires,—
 
 **grade** means an indication of the degree of refinement of a product
 
-**licence**, or **export licence**, in relation to a product, means an export licence granted in respect of that product under [section 36](#DLM118118); and includes a provisional licence granted under that section
+**licence**, or **export licence**, in relation to a product,—
+
+- (a) means a licence or provisional licence granted in respect of that product under [section 36](#DLM118118); and
+- (b) includes any applicable tier of licence (as specified in the export marketing strategy for the product)
 
 **licensed exporter**, in relation to a product, means a person who holds an export licence for that product
 
@@ -67,16 +72,16 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means an applied change to the natural state of the product by—
   - (i) an alteration to the chemical structure of the product, whether by blanching, cooking, the addition of preservatives, or by other means; or
-  - (ii) a physical change to the product by the addition or removal or extraction of any material part, whether the chemical structure of the product is altered or not; but
+  - (ii) a physical change to the product by the addition of anything material, or the removal or extraction of any material part, whether the chemical structure of the product is altered or not; but
 - (b) excludes—
-  - (i) the rendering into a chilled frozen, concentrated, or pureed state of the genus *Frugari* (strawberries), the genus *Rubus* (raspberries, boysenberries, and other brambles), the genus *Vaccinium* (which term includes blueberries), or the genus *Ribes* (currants and gooseberries); and
-  - (ii) the rendering of sphagnum moss into a dried state
+  - (i) the adding of sugar or another sweetener to the product; and
+  - (ii) the rendering into a chilled, frozen, concentrated, or pureed state of the genus *Fragaria* (strawberries), the genus *Rubus* (raspberries, boysenberries, and other brambles), the genus *Vaccinium* (which includes blueberries), or the genus *Ribes* (currants and gooseberries)
 
 **product** means—
 
 - (a) plants of any cultivar, species, or variety; or
 - (b) the unprocessed bulbs, corms, flowers, fruit, leaves, roots, seeds, stems, or tubers, of plants of any cultivar, species, or variety; or
-- (ba) any moss, algae, fungi, or related organisms:
+- (ba) any moss, algae, fungi, or related organisms; or
 - (c) any growing material used in horticultural production composed (wholly or substantially) of bark, ponga, or a mixture of both; or
 - (d) kiwifruit for export to Australia for consumption in Australia
 
@@ -89,19 +94,39 @@ In this Act, unless the context otherwise requires,—
 
 and, in relation to a prescribed product, means the product group recognised for or declared in relation to that product
 
+**register** means the register of export licences and exemptions set up under [section 42](#DLM118141)
+
 **sale** includes every method of disposition for valuable consideration including barter; and includes the disposition to an agent for sale on consignment; and also includes offering or attempting to sell, or receiving or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or permitting to be sold, offered, or exposed for sale; and **sell** and **sold** have corresponding meanings.
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **alternate chairperson**: inserted, on 13 December 2016, by [section 4(1)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675617) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 2 **export** paragraph (a): amended, on 13 December 2016, by [section 4(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675617) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 2 **financial statements**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2 **licence**, or **export licence**: replaced, on 13 December 2016, by [section 4(3)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675617) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 2 **Minister**: substituted, on 19 December 2002, by [section 3(1)](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169059) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 2 **processed** paragraph (b)(i): amended, on 29 June 1990, by section 2 of the New Zealand Horticulture Export Authority Amendment Act (No 2) 1990 (1990 No 47).
+- Section 2 **processed** paragraph (a)(ii): amended, on 13 December 2016, by [section 4(4)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675617) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 2 **processed** paragraph (b): replaced, on 13 December 2016, by [section 4(5)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675617) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 2 **product**: substituted, on 27 October 1992, by [section 2](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280620) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 2 **product** paragraph (ba): inserted, on 19 December 2002, by [section 3(2)](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169059) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 2 **product** paragraph (ba): amended, on 13 December 2016, by [section 4(6)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675617) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 2 **product** paragraph (c): amended, on 31 October 2003, by [section 3](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226215) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
 - Section 2 **product** paragraph (d): added, on 31 October 2003, by [section 3](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226215) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+- Section 2 **register**: inserted, on 13 December 2016, by [section 4(1)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675617) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 2 **recognised product group**: substituted, on 27 October 1992, by [section 5(3)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280624) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+
+</details>
+
+<a id="DLM7069718"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions (if any) set out in [Schedule 1](#DLM7071511) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 13 December 2016, by [section 5](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675629) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -141,6 +166,14 @@ This Act shall be administered by the Ministry of Agriculture and Forestry.
 
 (2) The Authority shall be a body corporate with perpetual succession and a common seal and shall be capable of acquiring, holding, and disposing of real and personal property, of suing and being sued, and of doing and suffering all such other acts and things as bodies corporate may do and suffer.
 
+### Functions and powers of Authority
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 December 2016, by [section 6](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675631) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
 <a id="DLM117724"></a>
 
 #### 6 Functions of Authority
@@ -175,8 +208,14 @@ The Authority shall, in addition to its functions under [section 6](#DLM117724),
 - (a) to assist in the formulation of, and approve, an export marketing strategy for any prescribed product that is subject to export licensing:
 - (b) where appropriate, to administer the export licensing of prescribed products in accordance with [Part 3](#DLM118113):
 - (c) to promote compliance with such grade standards relating to prescribed products as may be prescribed by regulations made under this or any other Act:
-- (d) to institute and carry out such matters relating to the imposition and collection of a levy on any prescribed product as may be prescribed by regulations made under this Act:
+- (d) *\[Repealed\]*
 - (e) such other functions as may be conferred on the Authority in relation to prescribed products by or under this or any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(d): repealed, on 13 December 2016, by [section 34](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675707) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
 
 <a id="DLM117727"></a>
 
@@ -190,6 +229,18 @@ The Authority shall, in addition to its functions under [section 6](#DLM117724),
 - (b) purchase, take on lease, hire, or otherwise acquire any real or personal property, and improve, manage, and develop such property:
 - (c) sell, lease, hire, or otherwise dispose of any real or personal property or any interest in any real or personal property vested in the Authority:
 - (d) solicit and accept for the purposes of the Authority any money, land, or other property from any person or body by way of grant, subsidy, donation, gift, subscription, charge for the provision of services or information, or otherwise.
+
+<a id="DLM7069722"></a>
+
+#### 8A Public Bodies Contracts Act 1959 applies to Authority
+
+The Authority is a public body for the purposes of the [Public Bodies Contracts Act 1959](../1959/98-public-bodies-contracts-act-1959.md#DLM324218).
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 13 December 2016, by [section 7](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675633) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
 
 <a id="DLM117728"></a>
 
@@ -208,30 +259,32 @@ The Authority shall, in addition to its functions under [section 6](#DLM117724),
 
 </details>
 
+### Members, meetings, officers, and employees
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 December 2016, by [section 8](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675635) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
 <a id="DLM117731"></a>
 
 #### 10 Membership
 
-(1) Subject to subsection (2), the Authority shall comprise the following members, appointed by the Minister:
+(1) The Authority consists of the following members, who are each appointed by the Minister:
 
-- (a) a Chairman, who shall not be a member or office-holder of—
-  - (i) the body specified in paragraph (c); or
-  - (ii) either of the bodies specified in subsection (3):
-- (b) 2 members, each of whom has been nominated by 1 or more of the bodies specified in subsection (3):
-- (c) 1 member nominated by the body that, on the commencement of the [New Zealand Horticulture Export Authority Amendment Act 1992](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280613), was known as the Horticulture Exporters Council Incorporated:
+- (a) a chairperson, who must not be a member or an office holder of—
+  - (i) Horticulture New Zealand Incorporated; or
+  - (ii) The Horticultural Exporters Council Incorporated:
+- (b) 2 members nominated by Horticulture New Zealand Incorporated:
+- (c) 1 member nominated by The Horticultural Exporters Council Incorporated:
 - (d) 1 other member.
 
-(2) The Minister shall not appoint any person a member of the Authority unless satisfied that the person has a knowledge of and experience in marketing.
-
-(3) The bodies referred to in subsection (1)(a)(ii) and (b) are the bodies that, on the commencement of the [New Zealand Horticulture Export Authority Amendment Act 2008](../2008/15-new-zealand-horticulture-export-authority-amendment-act-2008.md#DLM1209240), were known, respectively, as Horticulture New Zealand Incorporated and The Nursery and Garden Industry Association of New Zealand Incorporated.
+(2) The Minister may appoint a person as a member of the Authority only if the Minister is satisfied that the person has a knowledge of, or experience in, marketing or international trade.
 
 <details><summary>Amendment history</summary>
 
-- Section 10: substituted, on 27 October 1992, by [section 3(1)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280622) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
-- Section 10(1): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 10(1)(a)(ii): amended, on 27 March 2008, by [section 4(1)](../2008/15-new-zealand-horticulture-export-authority-amendment-act-2008.md#DLM1209247) of the New Zealand Horticulture Export Authority Amendment Act 2008 (2008 No 15).
-- Section 10(2): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 10(3): substituted, on 27 March 2008, by [section 4(2)](../2008/15-new-zealand-horticulture-export-authority-amendment-act-2008.md#DLM1209247) of the New Zealand Horticulture Export Authority Amendment Act 2008 (2008 No 15).
+- Section 10: replaced, on 13 December 2016, by [section 8](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675635) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -264,7 +317,7 @@ The Authority shall, in addition to its functions under [section 6](#DLM117724),
 
 (1) Any member may at any time be removed from office by the Minister for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
 
-(2) If the person holding office as Chairman of the Authority becomes an office-holder or member of one of the nominating bodies specified in [section 10(1)(b)](#DLM117731), the office of Chairman shall thereupon become vacant.
+(2) The office of the chairperson of the Authority becomes vacant if the person appointed to that office becomes an office holder or a member of Horticulture New Zealand Incorporated or The Horticultural Exporters Council Incorporated.
 
 (3) Any member may at any time resign the office of member by notice in writing addressed to the Minister.
 
@@ -276,6 +329,7 @@ The Authority shall, in addition to its functions under [section 6](#DLM117724),
 
 - Section 12(1): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 12(1): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 12(2): replaced, on 13 December 2016, by [section 34](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675707) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 12(3): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 
 </details>
@@ -290,10 +344,41 @@ The Authority shall, in addition to its functions under [section 6](#DLM117724),
 
 (3) Any person appointed as a deputy under this section shall, while so acting, be deemed to be a member of the Authority appointed under the same conditions as the member for whom that person is deputising.
 
+(4) Subsection (1) is subject to [section 13A](#DLM7069729).
+
 <details><summary>Amendment history</summary>
 
 - Section 13(1): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 13(2): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 13(4): inserted, on 13 December 2016, by [section 9](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675638) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7069729"></a>
+
+#### 13A Alternate chairperson
+
+(1) The alternate chairperson may perform the duties and exercise the powers of the chairperson in relation to a matter.
+
+(2) The alternate chairperson is—
+
+- (a) the chairperson’s deputy appointed under [sections 13](#DLM117739) and [10](#DLM117731) if the chairperson is unavailable or interested in the matter; or
+- (b) the member appointed under [section 10(1)(d)](#DLM117731) if the chairperson and chairperson’s deputy are unavailable or interested in the matter; or
+- (c) a member appointed by the remaining members of the Authority if the chairperson, the chairperson’s deputy, and the member appointed under [section 10(1)(d)](#DLM117731) are unavailable or interested in the matter.
+
+(3) In this section,—
+
+**interested** has the meaning given in [section 23AA](#DLM7069759)
+
+**matter** has the meaning given in [section 23](#DLM117754)
+
+**remaining members of the Authority** means the members of the Authority other than the chairperson, the chairperson’s deputy, and the member appointed under [section 10(1)(d)](#DLM117731)
+
+**unavailable** has the meaning given in [section 23](#DLM117754).
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 13 December 2016, by [section 10](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675639) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -303,11 +388,11 @@ The Authority shall, in addition to its functions under [section 6](#DLM117724),
 
 (1) The first meeting of the Authority shall be held at a time and place to be appointed by the Minister.
 
-(2) Subsequent meetings of the Authority shall be held at such times and places as the Authority, or the Chairman with the general or specific authorisation of the Authority, from time to time appoints.
+(2) Subsequent meetings of the Authority shall be held at such times and places as the Authority, or the chairperson with the general or specific authorisation of the Authority, from time to time appoints.
 
 (3) The quorum at any meeting of the Authority shall be 3 members.
 
-(4) The Chairman shall preside at all meetings of the Authority at which the Chairman is present. In the absence of the Chairman, or of the Chairman's deputy appointed under [section 10](#DLM117731), from any meeting, the members present shall appoint one of their number to preside for the purposes of that meeting.
+(4) The chairperson must preside at all meetings of the Authority at which the chairperson is present. If the chairperson is absent, the alternate chairperson must preside (for the purpose of identifying the alternate chairperson, the term unavailable in [section 13A(3)](#DLM7069729) includes absence from the meeting).
 
 (5) All questions arising at any meeting of the Authority shall be decided by a majority of votes of the members present and voting. The presiding member shall have a deliberative vote and, in the event of an equality of votes, shall also have a casting vote.
 
@@ -318,7 +403,9 @@ The Authority shall, in addition to its functions under [section 6](#DLM117724),
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 14(2): amended, on 13 December 2016, by [section 34](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675707) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 14(3): amended, on 27 October 1992, by [section 3(2)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280622) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 14(4): replaced, on 13 December 2016, by [section 11](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675647) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -328,9 +415,15 @@ The Authority shall, in addition to its functions under [section 6](#DLM117724),
 
 (1) The Authority may from time to time appoint, and also alter, discharge, and reconstitute, committees consisting of such number of persons as it thinks fit to investigate and advise the Authority on such matters relating to its functions and powers as are referred to them by the Authority.
 
-(2) A person may be appointed to be a member of any committee under this section whether or not that person is a member of the Authority, but where a person who is not a member is appointed chairman of a committee, the Authority shall either confirm or reject that appointment.
+(2) A person may be appointed to be a member of any committee under this section whether or not that person is a member of the Authority, but where a person who is not a member is appointed chairperson of a committee, the Authority shall either confirm or reject that appointment.
 
 (3) Subject to the provisions of this Act and to any directions given by the Authority, every such committee may regulate its own procedure.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 13 December 2016, by [section 34](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675707) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
 
 <a id="DLM117745"></a>
 
@@ -379,11 +472,20 @@ The Authority may, for the purpose of providing superannuation or retiring allow
 
 <a id="DLM117750"></a>
 
-#### 20 Remuneration and travelling allowances
+#### 20 Remuneration and allowances
 
-(1) The Authority shall pay to its members, and to the members of any committee appointed by the Authority, such remuneration by way of fees, salary, or allowances, and such travelling allowances and expenses, as may be determined by the Authority by resolution from time to time.
+(1) Members of the Authority (and persons appointed to committees established by the Authority) are entitled, in accordance with the fees framework,—
 
-(2) Notwithstanding anything in subsection (1), when in any financial year the Authority receives money appropriated by Parliament for the purposes of the Authority or advanced to the Authority under [section 54(2)(a)](#DLM118160), any remuneration or travelling allowances or expenses paid under subsection (1) in that year shall be paid at such rate as the Minister of Finance from time to time approves in that behalf.
+- (a) to receive remuneration from the funds of the Authority for their services at a rate and of a kind determined by the Minister; and
+- (b) to be reimbursed from the funds of the Authority for actual and reasonable travelling and other expenses incurred in providing their services.
+
+(2) In this section, **fees framework** has the meaning given in [section 10(1)](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 20: replaced, on 13 December 2016, by [section 12](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675648) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
 
 <a id="DLM117751"></a>
 
@@ -401,8 +503,8 @@ The Authority may, for the purpose of providing superannuation or retiring allow
 
 - (a) that is supplied to the Authority by—
   - (i) an applicant for a licence or an exemption under [Part 3](#DLM118113), for the purposes of the application or any hearing on the application; or
-  - (ii) a licensed exporter, pursuant to any condition attached to that exporter's licence or for the purposes of any hearing under [section 37](#DLM118128) or [section 38](#DLM118130) or [section 39](#DLM118133); or
-  - (iii) any person liable to pay a levy in accordance with regulations made under this Act, pursuant to any provision of those regulations; and
+  - (ii) a licensed exporter, pursuant to any condition attached to that exporter's licence or for the purposes of any hearing under [section 37](#DLM118128) or [section 38](#DLM118130) or [section 39](#DLM118133); and
+  - (iii) *\[Repealed\]*
 - (b) the disclosure of which would reveal a trade secret, or would be likely unreasonably to prejudice the commercial position of the person who supplied the information.
 
 (2) Every member of the Authority or of any committee of the Authority and every officer or employee of the Authority who—
@@ -414,33 +516,151 @@ commits an offence and shall be liable on conviction to a fine not exceeding $10
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1)(a)(ii): amended, on 13 December 2016, by [section 34](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675707) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 22(1)(a)(ii): amended, on 31 October 2003, by [section 4](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226217) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+- Section 22(1)(a)(iii): repealed, on 13 December 2016, by [section 34](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675707) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 22(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+### Conflicts of interest
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 December 2016, by [section 13](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675651) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
 <a id="DLM117754"></a>
 
-#### 23 Contracts of Authority and members
+#### 23 Meaning of terms used in sections 23AA to 23AC
 
-(1) The Authority is hereby declared to be a public body for the purposes of the [Public Bodies Contracts Act 1959](../1959/98-public-bodies-contracts-act-1959.md#DLM324218) and to be a local authority for the purposes of the [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002).
+In [sections 23AA to 23AC](#DLM7069759), unless the context otherwise requires,—
 
-(2) Where—
+**matter** means—
 
-- (a) a person who is—
-  - (i) a member of the Authority appointed under paragraph (b) or paragraph (c) of section 10(1); or
-  - (ii) a member of the Authority appointed under [section 12(4)](#DLM117736) to fill a vacancy in respect of a member of the Authority so appointed; or
-  - (iii) a person appointed under [section 13](#DLM117739) as a deputy for such a member of the Authority,—
+- (a) the Authority’s performance of its functions or exercise of its powers:
+- (b) an arrangement, agreement, or contract made or entered into, or proposed to be entered into, by the Authority
 
-  has, directly or indirectly, a pecuniary interest in a matter before the Authority or a committee of the Authority; but
+**member** includes a member of a committee appointed under [section 15(1)](#DLM117744) who is not a member of the Authority
 
-- (b) the interest is not different in kind from the interests of other people in the body (or one of the bodies) by which the person was nominated for appointment,—
-
-[section 6](../1968/147-local-authorities-members-interests-act-1968.md#DLM390047) of the Local Authorities (Members' Interests) Act 1968 does not prohibit the person from voting on or taking part in the discussion of the matter.
+**unavailable**, in relation to an office holder, includes a situation where that office is vacant.
 
 <details><summary>Amendment history</summary>
 
-- Section 23(2): substituted, on 27 October 1992, by [section 3(3)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280622) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 23: replaced, on 13 December 2016, by [section 13](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675651) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7069759"></a>
+
+#### 23AA Interests that must be disclosed
+
+(1) A member is **interested** in a matter (for the purposes of this section and [sections 23AB](#DLM7069761) and [23AC](#DLM7069763)) if he or she—
+
+- (a) may derive a financial benefit from the matter; or
+- (b) is the spouse, civil union partner, de facto partner, child, or parent of a person who may derive a financial benefit from the matter; or
+- (c) may have a financial interest in a person to whom the matter relates; or
+- (d) is a partner, director, officer, board member, or trustee of a person who may have a financial interest in a person to whom the matter relates; or
+- (e) is otherwise directly or indirectly interested in the matter.
+
+(2) However, a member is not interested in a matter—
+
+- (a) if he or she has been appointed under [section 10(1)(b) or (c)](#DLM117731) and all of the persons belonging to the organisation that nominated the member are interested in the matter in the same way as that member; or
+- (b) only because he or she receives remuneration or other benefits authorised under this Act; or
+- (c) if his or her interest is so remote or insignificant that it cannot reasonably be regarded as likely to influence him or her in carrying out his or her responsibilities under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 23AA: inserted, on 13 December 2016, by [section 13](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675651) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7069761"></a>
+
+#### 23AB How and when interests must be disclosed
+
+(1) A member who is interested in a matter must disclose details of the nature and extent of the interest (including any monetary value of the interest)—
+
+- (a) in a register of interests kept by the Authority; and
+- (b) to the chairperson of the Authority or, if the chairperson is unavailable or interested, to the alternate chairperson.
+
+(2) The member must disclose his or her interest as soon as practicable after he or she becomes aware of it.
+
+(3) The details of the interest disclosed in accordance with subsection (1) must be recorded in the minutes of the first meeting of the Authority held after the disclosure.
+
+(4) A general notice of an interest in a matter relating to the Authority, or in a matter that may in future relate to the Authority, that is disclosed in accordance with this section is a **standing disclosure** of that interest.
+
+(5) A standing disclosure ceases to have effect if the nature of the interest materially alters or the extent of the interest materially increases.
+
+<details><summary>Amendment history</summary>
+
+- Section 23AB: inserted, on 13 December 2016, by [section 13](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675651) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7069763"></a>
+
+#### 23AC Consequences of being interested in matter
+
+(1) A member who is interested in a matter must not—
+
+- (a) vote or take part in making any decision of the Authority (or any committee appointed by the Authority) relating to the matter, or otherwise participate in any activity of the Authority (or committee) that relates to the matter:
+- (b) sign any document relating to—
+  - (i) the entry into a transaction in respect of the matter; or
+  - (ii) the initiation of the matter:
+- (c) be counted for the purpose of forming a quorum for the part of a meeting of the Authority (or committee) during which a decision about the matter is made.
+
+(2) However, the member may—
+
+- (a) participate in discussions of the Authority (or any committee appointed by the Authority) relating to the matter; and
+- (b) do, or be counted for the purposes of, the things described in subsection (1) with the chairperson’s permission.
+
+(3) The permission may be given by—
+
+- (a) the alternate chairperson, if the chairperson is unavailable or interested; or
+- (b) the Minister, if the chairperson and alternate chairperson are unavailable or interested.
+
+(4) The permission may be—
+
+- (a) given subject to conditions:
+- (b) amended or revoked in the same way as it is given.
+
+(5) The Authority must, in its minutes, record—
+
+- (a) each interest to which a permission relates; and
+- (b) any conditions on, amendments to, or revocation of the permission.
+
+<details><summary>Amendment history</summary>
+
+- Section 23AC: inserted, on 13 December 2016, by [section 13](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675651) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7069764"></a>
+
+#### 23AD Consequences of failing to comply with section 23AB or 23AC
+
+(1) The Authority must notify the Minister of a failure to comply with [section 23AB](#DLM7069761) or [23AC](#DLM7069763), and of the acts or matters affected, as soon as practicable after becoming aware of the failure.
+
+(2) A failure to comply with [section 23AB](#DLM7069761) or [23AC](#DLM7069763) does not affect the validity of an act or a matter.
+
+(3) However,—
+
+- (a) the chairperson may reverse any decision made by the Authority under any of [sections 28](#DLM117791) and [36 to 41A](#DLM118118) if the decision was an act affected by a failure to comply with [section 23AB](#DLM7069761) or [23AC](#DLM7069763); and
+- (b) a person may still apply, in accordance with law, for judicial review.
+
+<details><summary>Amendment history</summary>
+
+- Section 23AD: inserted, on 13 December 2016, by [section 13](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675651) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+### Performance reviews
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 December 2016, by [section 13](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675651) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -518,7 +738,7 @@ but the fact that any other matter is agreed or specified under subsection (5) i
 
 #### 24 Order in Council may declare product to be prescribed product
 
-(1) Subject to [section 25](#DLM117770), the Governor-General may from time to time, by Order in Council,—
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister,—
 
 - (a) declare any product to be a prescribed product; and
 - (b) recognise for the product any product group that is a body corporate.
@@ -531,52 +751,114 @@ but the fact that any other matter is agreed or specified under subsection (5) i
 
 (3) An Order in Council made under this section may be amended or revoked only in accordance with [section 31(2)](#DLM117798) or [section 32](#DLM118100) or [section 33](#DLM118108).
 
+(4) Subsection (1) is subject to [sections 25](#DLM117770) and [25A](#DLM7069788).
+
 <details><summary>Amendment history</summary>
 
 - Section 24(1): substituted, on 27 October 1992, by [section 5(1)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280624) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 24(1): amended, on 13 December 2016, by [section 14(1)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675665) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 24(2)(b): repealed, on 27 October 1992, by [section 5(2)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280624) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 24(4): inserted, on 13 December 2016, by [section 14(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675665) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
 <a id="DLM117770"></a>
 
-#### 25 Requirements to be met before product may become a prescribed product
+#### 25 Requirements to be met before prescribed product declared
 
-(1) The Minister shall not recommend the making of an Order in Council under [section 24](#DLM117767) in respect of any product unless—
+(1) The Minister must not recommend the making of an Order in Council under [section 24](#DLM117767) unless—
 
-- (a) a product group has requested the Minister to make such a recommendation; and
-- (b) the Minister is satisfied that, having regard to the matters specified in subsection (3), the product group would be suitable to carry out the functions of a recognised product group under this Act; and
-- (c) after consultation with the Authority, and after making such further enquiries as they think fit, the Minister is satisfied that, following the making of the request by the product group,—
-  - (i) reasonable efforts have been made to inform producers and exporters of the product, and other persons affected, of the fact and nature of the request; and
-  - (ii) such reasonable period of time as would allow for the making of representations to the Minister concerning the request has elapsed; and
-- (d) having regard to any representations made concerning the request, and to the extent and nature of any opposition to the proposed Order in Council, the Minister is satisfied that it would be in the interests of the export marketing of the product that the order be made.
+- (a) the product group has asked the Minister to make the recommendation; and
+- (b) the Minister is satisfied, in accordance with [section 25A](#DLM7069788), that the producers and exporters of the product support the making of the recommendation; and
+- (c) the Minister is satisfied that the group would be suitable to carry out the functions of a recognised product group under this Act; and
+- (d) the Minister has decided whether 1 or more varieties or cultivars should be excluded from the product.
 
-(2) Before recommending the making of an Order in Council in respect of a product which includes a number of varieties or cultivars, the Minister shall, for the purpose of determining whether any variety or cultivar of that product should be excluded from the proposed order, have regard to—
+(2) For the purposes of subsection (1)(c), the Minister must have regard to—
+
+- (a) the size and nature of the product group’s membership; and
+- (b) the extent to which the membership of the group fairly represents the full range of producer interests in the product concerned; and
+- (c) the extent to which exporters of the product concerned are represented on the group; and
+- (d) the existence, size, and nature of other product groups for the product, and the relationship between any such groups and the product group; and
+- (e) the views of the Authority on the suitability of the group to be a recognised product group for the purposes of this Act; and
+- (f) any other matters that appear relevant to the Minister.
+
+(3) For the purposes of subsection (1)(d), the Minister must have regard to—
 
 - (a) whether there is opposition that is real and of substance from producers or exporters of the variety or cultivar to its inclusion within the proposed order; and
 - (b) the extent to which exclusion of the variety or cultivar would prejudice the export marketing, as a prescribed product, of the product in question.
 
-(3) The Minister shall, in determining whether a product group is suitable to carry out the functions of a recognised product group, have regard to the following matters:
+<details><summary>Amendment history</summary>
 
-- (a) the size and nature of the membership of the group:
-- (b) the extent to which the membership of the group fairly represents the full range of producer interests in the product concerned:
-- (c) the extent to which exporters of the product concerned are represented on the group:
-- (d) the existence, size, and nature of other product groups for the product, and the relationship between any such groups and the product group:
-- (e) the views of the Authority on the suitability of the group to be a recognised product group for the purposes of this Act:
-- (f) such other matters as appear relevant to the Minister.
+- Section 25: replaced, on 13 December 2016, by [section 15](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675666) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7069788"></a>
+
+#### 25A Product group must demonstrate support for proposal
+
+(1) The condition described in [section 25(1)(b)](#DLM117770) is met if the Minister is satisfied that—
+
+- (a) the product group has properly and fairly conducted the process decided on by the Minister under this section (*see* subsection (5)); and
+- (b) that process has demonstrated that the producers and exporters of the product support the proposal (*see* subsection (6)).
+
+**Minister must determine process for demonstrating support**
+
+(2) The Minister must, after a product group asks the Minister to recommend the making of an Order in Council under [section 24](#DLM117767), decide whether it is more appropriate for the group to demonstrate support for the proposal through—
+
+- (a) a vote by postal ballot of the producers and exporters of the product; or
+- (b) a vote at a meeting of the product group—
+  - (i) at which every producer or exporter of the product is entitled to speak and to vote (whether or not the producer or exporter is a member of the group); but
+  - (ii) that is otherwise an annual general meeting or special meeting held in accordance with the group’s rules.
+
+(3) In deciding on the more appropriate process, the Minister must have regard to—
+
+- (a) the number of producers and exporters of the product; and
+- (b) the extent (if any) to which the ability of producers to attend a meeting may be adversely affected by the geographic distribution of producers’—
+  - (i) principal places of business (in the case of producers that are bodies corporate); or
+  - (ii) principal places of residence (in the case of producers who are natural persons).
+
+**Product group must demonstrate support by conducting process**
+
+(4) After the Minister has decided on the process, the product group must conduct that process and then give to the Minister—
+
+- (a) the results of the votes cast; and
+- (b) any information requested by the Minister that he or she reasonably needs to be satisfied that the process—
+  - (i) was properly and fairly conducted; and
+  - (ii) has demonstrated that the producers and exporters of the product support the proposal.
+
+(5) A process is properly and fairly conducted if—
+
+- (a) the proposal and its implications are clearly and accurately communicated to the producers and exporters of the product; and
+- (b) the producers and exporters are given a reasonable and equal opportunity to vote and, if the vote is held at a meeting of the product group, also to speak at that meeting.
+
+(6) A process demonstrates that the producers and exporters of the product support the proposal if the following persons vote in support of the proposal:
+
+- (a) 60% or more of the producers of the product; and
+- (b) 60% or more of the exporters of the product; and
+- (c) producers of 60% or more of the product; and
+- (d) exporters of 60% or more of the product.
+
+(7) For the purposes of subsection (6),—
+
+- (a) the percentage specified in subsection (6)(a) must be calculated as a percentage of the total number of voters who produced the product for export at any time during the 2 years immediately before the date of the vote:
+- (b) the percentage specified in subsection (6)(b) must be calculated as a percentage of the total number of voters who exported the product at any time during the 2 years immediately before the date of the vote:
+- (c) the percentage specified in subsection (6)(c) must be calculated as a percentage of the total value of product that was—
+  - (i) produced by the producers who voted; and
+  - (ii) produced for export in the 2 years immediately before the date of the vote:
+- (d) the percentage specified in subsection (6)(d) must be calculated as a percentage of the total value of product that was—
+  - (i) exported by the exporters who voted; and
+  - (ii) exported in the 2 years immediately before the date of the vote.
+
+(8) In this section,—
+
+**proposal** means the proposal that the Minister recommend the making of an Order in Council under [section 24](#DLM117767)
+
+**value** means the free on board value of the product as specified in the declaration attached to, or forming part of, the customs entry for the product.
 
 <details><summary>Amendment history</summary>
 
-- Section 25(1): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 25(1)(a): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 25(1)(b): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 25(1)(c): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 25(1)(c)(ii): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 25(1)(d): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 25(2): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 25(3): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
-- Section 25(3): amended, on 27 October 1992, by [section 5(4)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280624) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
-- Section 25(3)(f): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 25A: inserted, on 13 December 2016, by [section 15](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675666) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -588,11 +870,24 @@ but the fact that any other matter is agreed or specified under subsection (5) i
 
 (1) The recognised product group for a product that is specified by Order in Council to be subject to export licensing shall, as soon as practicable after the making of that order, formulate an export marketing strategy for the product.
 
-(2) The export marketing strategy shall set out the general marketing objectives for the export of the product and the means by which it is proposed to attain those objectives, and may include matters relating to—
+(2) The export marketing strategy must set out—
 
-- (a) the distribution, transport, form, production, promotion, market development, selling, and export pricing of the product; and
-- (b) the provision of export market information, and product and market research; and
-- (c) the auditing of compliance with, and the effectiveness of, the strategy.
+- (a) the general marketing objectives for the export of the product and the means by which those objectives are to be achieved; and
+- (b) the anticipated costs of giving effect to the strategy and how those costs are to be funded.
+
+(2AA) The export marketing strategy may also do 1 or both of the following:
+
+- (a) specify up to 5 tiers of licence that are distinguished on the basis of—
+  - (i) the markets to which a licensed exporter may export the product; and
+  - (ii) the requirements that apply to licensed exporters exporting to those markets:
+- (b) include matters relating to—
+  - (i) the distribution, transport, form (including grade standards), production, promotion, market development, selling, and export price reporting of the product; and
+  - (ii) the provision of export market information, and product and market research; and
+  - (iii) the auditing of compliance with, and the effectiveness of, the strategy.
+
+(2AB) Requirements of the kind referred to in subsection (2AA)(a)(ii) may relate only to the matters specified in subsection (2AA)(b)(i) to (iii).
+
+(2AC) An export marketing strategy that specifies more than 1 tier of licence must rank the tiers of licence from the lowest to the highest tier.
 
 (2A) The export marketing strategy must not include—
 
@@ -611,7 +906,10 @@ but the fact that any other matter is agreed or specified under subsection (5) i
 
 <details><summary>Amendment history</summary>
 
-- Section 26(2)(a): amended, on 31 October 2003, by [section 5(1)](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226218) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+- Section 26(2): replaced, on 13 December 2016, by [section 16](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675673) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 26(2AA): inserted, on 13 December 2016, by [section 16](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675673) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 26(2AB): inserted, on 13 December 2016, by [section 16](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675673) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 26(2AC): inserted, on 13 December 2016, by [section 16](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675673) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 26(2A): inserted, on 27 October 1992, by [section 6](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280625) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 26(2A): amended, on 31 October 2003, by [section 5(2)](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226218) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
 - Section 26(2B): repealed, on 31 October 2003, by [section 5(3)](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226218) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
@@ -640,6 +938,40 @@ but the fact that any other matter is agreed or specified under subsection (5) i
 - Section 27(2): amended, on 27 October 1992, by [section 7(1)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280626) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 27(4): repealed, on 31 October 2003, by [section 6](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226219) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
 - Section 27(5): repealed, on 31 October 2003, by [section 6](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226219) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+
+</details>
+
+<a id="DLM7070824"></a>
+
+#### 27A Changes to tiers of licence
+
+**How tiers of licence may be changed**
+
+(1) The recognised product group for a prescribed product may propose 1 or both of the following when submitting a proposal to replace or amend an export marketing strategy under [section 27](#DLM117787):
+
+- (a) that new tiers of licence be added:
+- (b) that existing tiers of licence be removed or amended (including by amending matters of the kind specified in [section 26(2AA)(a)(i) and (ii)](#DLM117781)).
+
+(2) The recognised product group must not submit the proposal until at least 1 year after the later of the following dates:
+
+- (a) the date on which the Authority first approved the export marketing strategy:
+- (b) the date on which the Authority most recently approved a proposal to amend or replace the export marketing strategy in a way that included adding, removing, or amending tiers of licence.
+
+**Effect of change on existing licences**
+
+(3) On and from the date that the proposal comes into force, the holder of an existing licence for the prescribed product must be treated as if the person holds—
+
+- (a) the lowest tier or tiers of licence needed to export the product to the market or markets covered by the existing licence immediately before the proposal came into force; or
+- (b) any lower tier or tiers of licence notified in writing to the Authority by the holder of the existing licence.
+
+(4) As soon as practicable after a proposal comes into force or notice is given in accordance with subsection (3)(b),—
+
+- (a) the Authority must provide the holder of an existing licence with written confirmation of the new tier or tiers of licence; and
+- (b) the Registrar appointed under [section 17](#DLM117746) must amend the register so that it records the new tier or tiers of licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 13 December 2016, by [section 17](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675674) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -694,7 +1026,7 @@ refer the strategy or proposal, together with any recommendation of the Authorit
 - (a) by notice published in the *Gazette*, specify—
   - (i) the date on which it approved the strategy; and
   - (ii) the date fixed under [section 29](#DLM117794) for the coming into force of the strategy; and
-  - (iii) that, from the date fixed for the coming into force of the strategy, any person who wishes to export the prescribed product will be required to hold an export licence; and
+  - (iii) that, from the date fixed for the coming into force of the strategy, any person who wishes to export the prescribed product will be required to hold an export licence that allows the licence holder to export the product to the intended market; and
   - (iv) the method by which application may be made for an export licence; and
 - (b) supply a copy of the written notice to the Minister, the recognised product group, and those associations, persons, and bodies notified to the Authority under [section 26(4)](#DLM117781) as having taken part in consultations on the formulation of the strategy; and
 - (c) cause the notice to be published in such trade journals or other publications as the Authority thinks fit; and
@@ -716,6 +1048,7 @@ refer the strategy or proposal, together with any recommendation of the Authorit
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1)(a)(iii): amended, on 13 December 2016, by [section 18](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675676) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 30(1)(b): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 
 </details>
@@ -756,12 +1089,12 @@ refer the strategy or proposal, together with any recommendation of the Authorit
 (3) The Minister shall not recommend any amendment of an Order in Council made under [section 24](#DLM117767) that would substitute a different recognised product group for that named in the order unless—
 
 - (a) the product group named in the order so requests; or
-- (b) the Minister, having regard to the matters specified in [section 25(3)](#DLM117770), considers that another product group would be more suitable to carry out the functions of a recognised product group in respect of the product, and that other product group is willing to be named as the recognised product group.
+- (b) the Minister, having regard to the matters specified in [section 25(2)](#DLM117770), considers that another product group would be more suitable to carry out the functions of a recognised product group in respect of the product, and that other product group is willing to be named as the recognised product group.
 
 (4) Before recommending any amendment of an Order in Council made under [section 24](#DLM117767) that would exclude any specified variety or cultivar from the order, the Minister shall—
 
 - (a) consult with the Authority and the recognised product group; and
-- (b) have regard to the matters specified in [section 25(2)](#DLM117770).
+- (b) have regard to the matters specified in [section 25(3)](#DLM117770).
 
 <details><summary>Amendment history</summary>
 
@@ -770,8 +1103,10 @@ refer the strategy or proposal, together with any recommendation of the Authorit
 - Section 32(2): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 32(2)(b): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 32(3): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 32(3)(b): amended, on 13 December 2016, by [section 34](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675707) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 32(3)(b): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 32(4): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 32(4)(b): amended, on 13 December 2016, by [section 34](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675707) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -781,7 +1116,7 @@ refer the strategy or proposal, together with any recommendation of the Authorit
 
 The Minister shall not recommend the revocation of an Order in Council made under [section 24](#DLM117767) unless—
 
-- (a) the recognised product group so requests; or
+- (a) the recognised product group so requests and the Minister is satisfied, in accordance with [section 25A](#DLM7069788) (which applies with any necessary modifications), that the producers and exporters of the product support the making of the recommendation; or
 - (b) the Minister is satisfied that the recognised product group is no longer in existence; or
 - (c) the Minister, after consultation with the Authority, the recognised product group, and any other persons that the Minister thinks fit, is satisfied that—
   - (i) the recognised product group is no longer able or suitable to carry out its functions under this Act; or
@@ -792,6 +1127,7 @@ The Minister shall not recommend the revocation of an Order in Council made unde
 
 - Section 33 heading: amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 33: amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 33(a): amended, on 13 December 2016, by [section 19](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675677) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 33(b): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 33(c): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 
@@ -805,9 +1141,9 @@ The Minister shall not recommend the revocation of an Order in Council made unde
 
 #### 34 Exporters of prescribed product to hold export licence
 
-(1) Subject to the provisions of this section, no person shall export any prescribed product unless that person holds an export licence in respect of that product.
+(1) A person may export a prescribed product only if the person holds an export licence that allows the licence holder to export the product to the intended market.
 
-(2) Subsection (1) does not apply to the export of any product—
+(2) However, subsection (1) does not apply to the export of a product—
 
 - (a) which is not specified by Order in Council made under this Act to be subject to export licensing; or
 - (b) before the date fixed in accordance with [section 29](#DLM117794) as that on which the first approved export marketing strategy for the product will come into force; or
@@ -815,10 +1151,14 @@ The Minister shall not recommend the revocation of an Order in Council made unde
 
 (3) For the purposes of this section, any person who has applied for an export licence before the date referred to in subsection (2)(b) shall be deemed to hold an export licence until the date on which the Authority notifies that person of its determination of the application.
 
-(4) Every person who exports any prescribed product in contravention of subsection (1) commits an offence and shall be liable on conviction to a fine not exceeding $10,000.
+(4) Every person who exports any prescribed product in contravention of this section commits an offence and shall be liable on conviction to a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 34(1): replaced, on 13 December 2016, by [section 20(1)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675678) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 34(2): amended, on 13 December 2016, by [section 20(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675678) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 34(4): amended, on 13 December 2016, by [section 20(3)(a)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675678) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 34(4): amended, on 13 December 2016, by [section 20(3)(b)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675678) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 34(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -832,13 +1172,14 @@ The Minister shall not recommend the revocation of an Order in Council made unde
 - (a) be made in writing addressed to the Authority on a form to be provided for that purpose by the Authority, and signed by or on behalf of the applicant; and
 - (b) be accompanied by the prescribed fee (if any).
 
-(2) An application may be accompanied by any evidence the applicant thinks fit relating to the matters referred to in [section 36(2)](#DLM118118).
+(2) An application may be accompanied by any evidence the applicant thinks fit relating to the matters referred to in [section 36(1)](#DLM118118).
 
 (3) An applicant may make a statement in writing to the Authority, setting forth such information or comment as the applicant considers will assist the Authority in its consideration of the application.
 
 <details><summary>Amendment history</summary>
 
 - Section 35(2): substituted, on 27 October 1992, by [section 9(7)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280628) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 35(2): amended, on 13 December 2016, by [section 21](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675679) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -850,7 +1191,9 @@ The Minister shall not recommend the revocation of an Order in Council made unde
 
 - (a) has adequate experience and competence in international marketing and in handling export product; and
 - (b) is of sound financial standing and of sound business repute; and
-- (ba) is likely to be competent in handling, exporting, and marketing the product for which the licence is sought; and
+- (ba) is likely to be competent in handling, exporting, and marketing the product for which the licence is sought, having regard to any relevant requirements that—
+  - (i) are specified in the current export marketing strategy for the product; and
+  - (ii) apply in relation to that licence; and
 - (bb) understands the current export marketing strategy for the product, and is willing and able to carry on its business in a way that does not prejudice that strategy; and
 - (c) either—
   - (i) has not been convicted of an offence relating to the export of the product for which the licence is sought, or to exporting generally, and has not had any previous licence revoked; or
@@ -859,7 +1202,9 @@ The Minister shall not recommend the revocation of an Order in Council made unde
 (1A) The Authority shall not grant an export licence to an applicant without first—
 
 - (a) asking the recognised product group concerned for its views on—
-  - (i) the applicant's suitability as an exporter of the product for which the licence is sought; and
+  - (i) the applicant’s suitability as an exporter of the product for which the licence is sought, having regard to any requirements that—
+    - (A) are specified in the current export marketing strategy for the product; and
+    - (B) apply in relation to that licence; and
   - (ii) the likelihood that the applicant would carry on export operations in a way that would not prejudice the current export marketing strategy for the product; and
 - (b) considering all views received from the group within a reasonable time of asking.
 
@@ -880,10 +1225,7 @@ The Minister shall not recommend the revocation of an Order in Council made unde
 - (a) give written notice to the applicant of its decision, including the reasons for its decision in any case where it refuses to grant a licence or grants a provisional licence only; and
 - (b) where it has determined to grant a licence, issue the licence to the applicant on payment of the prescribed fee (if any).
 
-(6) Unless earlier revoked or cancelled,—
-
-- (a) every export licence granted before the commencement of the [New Zealand Horticulture Export Authority Amendment Act 1992](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280613) shall expire with the close of the fifth anniversary of that commencement; and
-- (b) every other export licence shall expire with the close of the fifth anniversary of the day on which it was granted.
+(6) An export licence expires at the end of the fifth anniversary of the date on which it was granted, unless the licence is revoked or cancelled earlier.
 
 (7) Nothing in subsection (6) limits or affects the ability of—
 
@@ -897,13 +1239,14 @@ to apply for and be granted another.
 - Section 36(1): amended, on 31 October 2003, by [section 7(1)](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226220) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
 - Section 36(1): amended, on 27 October 1992, by [section 9(1)(a)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280628) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 36(1): amended, on 27 October 1992, by [section 9(1)(b)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280628) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
-- Section 36(1)(ba): inserted, on 27 October 1992, by [section 9(2)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280628) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 36(1)(ba): replaced, on 13 December 2016, by [section 22(1)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675680) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 36(1)(bb): inserted, on 27 October 1992, by [section 9(2)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280628) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 36(1A): inserted, on 27 October 1992, by [section 9(3)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280628) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 36(1A)(a)(i): replaced, on 13 December 2016, by [section 22(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675680) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 36(2): amended, on 27 October 1992, by [section 9(4)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280628) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 36(3): amended, on 31 October 2003, by [section 7(2)](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226220) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
 - Section 36(4A): repealed, on 31 October 2003, by [section 7(3)](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226220) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
-- Section 36(6): added, on 27 October 1992, by [section 9(6)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280628) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 36(6): replaced, on 13 December 2016, by [section 22(3)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675680) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 36(7): added, on 27 October 1992, by [section 9(6)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280628) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 
 </details>
@@ -996,7 +1339,7 @@ the Authority shall inform the exporter in writing accordingly.
 (7) Any conditions imposed under subsection (6)—
 
 - (a) may, notwithstanding that the export marketing strategy deals with such matters in a general way rather than imposing obligations on individual exporters, set requirements relating to—
-  - (i) the distribution and export pricing of the product by the exporter; and
+  - (i) the distribution of the product by the exporter; and
   - (ii) the markets or market segments to which the exporter may export the product; and
   - (iii) the quantities and grade of product that may be exported; and
   - (iv) the form in which the product may be exported; and
@@ -1010,6 +1353,7 @@ the Authority shall inform the exporter in writing accordingly.
 
 - Section 38(2)(c): amended, on 27 October 1992, by [section 10(2)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280629) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
 - Section 38(2A): inserted, on 27 October 1992, by [section 10(1)](../1992/100-new-zealand-horticulture-export-authority-amendment-act-1992.md#DLM280629) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).
+- Section 38(7)(a)(i): amended, on 13 December 2016, by [section 23](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675681) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -1019,8 +1363,11 @@ the Authority shall inform the exporter in writing accordingly.
 
 (1) Subject to the provisions of this section, the Authority may revoke, or suspend for a specified period not exceeding 2 years, a licence granted under this Act if—
 
-- (a) the licensed exporter has failed to comply with any condition attached to the licence; or
-- (b) since the licence was granted, the exporter has been convicted of an offence relating to the export of the product for which the licence was granted or to exporting generally, and in the opinion of the Authority the offence is of such a nature as to cast doubt on the ability of the applicant to carry out exporting operations properly.
+- (a) the licensed exporter has—
+  - (i) failed to comply with any condition attached to the licence; or
+  - (ii) exported to a market for which the exporter does not hold the required tier of licence; or
+- (b) since the licence was granted, the exporter has been convicted of an offence relating to the export of the product for which the licence was granted or to exporting generally, and in the opinion of the Authority the offence is of such a nature as to cast doubt on the ability of the applicant to carry out exporting operations properly; or
+- (c) the licensed exporter is a participant in a joint venture that has breached a condition attached to a certificate of exemption issued to the joint venture under [section 40](#DLM118136).
 
 (2) Where the Authority proposes to revoke or suspend a licence, it shall—
 
@@ -1046,28 +1393,62 @@ the Authority shall inform the exporter in writing accordingly.
 - (b) the Authority is satisfied, after proper inquiries, that—
   - (i) the exporter has died or otherwise ceased to exist; or
   - (ii) the exporter is no longer exporting the product to which the licence relates; or
-  - (iii) the licence has otherwise become unnecessary or redundant.
+  - (iii) the licence has otherwise become unnecessary or redundant; or
+  - (iv) there has been, in relation to an exporter that is a company,—
+    - (A) a significant change in the shareholding of the company; or
+    - (B) a change in more than 50% of the directors or senior managers of the company as a result of a change in shareholding; or
+  - (v) there has been, in relation to an exporter that is a limited partnership,—
+    - (A) a change in more than 50% of the general partners; or
+    - (B) a significant change in the shareholding of more than 50% of the general partners.
+
+(7) For the purposes of subsection (6)(b)(iv)(A) and (v)(B), a change in the shareholding of a company or other body corporate is **significant** if a person who did not satisfy any of paragraphs (i) to (iv) of [section 5(1)(a)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993 before the change in shareholding does satisfy 1 or more of those provisions after the change.
+
+(8) In this section,—
+
+**director** has the meaning given in [section 126](../1993/105-companies-act-1993.md#DLM320630) of the Companies Act 1993
+
+**senior manager** means a person who is not a director of a company but who occupies a position that allows him or her to exercise significant influence over the management or administration of that company (for example, a chief executive or a chief financial officer).
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1)(a): replaced, on 13 December 2016, by [section 24(1)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675682) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 39(1)(b): amended, on 13 December 2016, by [section 24(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675682) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 39(1)(c): inserted, on 13 December 2016, by [section 24(3)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675682) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 39(5)(b): amended, on 31 October 2003, by [section 9(1)](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226222) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
 - Section 39(6)(b): substituted, on 31 October 2003, by [section 9(2)](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226222) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+- Section 39(6)(b)(iii): amended, on 13 December 2016, by [section 24(4)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675682) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 39(6)(b)(iv): inserted, on 13 December 2016, by [section 24(5)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675682) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 39(6)(b)(v): inserted, on 13 December 2016, by [section 24(5)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675682) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 39(7): inserted, on 13 December 2016, by [section 24(6)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675682) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 39(8): inserted, on 13 December 2016, by [section 24(6)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675682) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
 <a id="DLM118136"></a>
 
-#### 40 Exemption for single operation or trial shipment
+#### 40 Exemption for single operation, trial shipment, or joint venture
 
-(1) Any person (not being a licensed exporter of the product in question) who wishes to export 1 particular consignment or series of consignments of a prescribed product, or to make a trial shipment of a prescribed product, may apply to the Authority for exemption from the requirement to hold an export licence in respect of any such consignment or shipment.
+(1) The following persons may apply to the Authority for an exemption from the requirement to hold an export licence:
+
+- (a) a person who wishes to export 1 particular consignment or series of consignments of a prescribed product:
+- (b) a person who wishes to make a trial shipment of a prescribed product:
+- (c) a joint venture formed for the purpose of exporting a prescribed product.
+
+(1A) A joint venture may apply for an exemption only if each participant in the joint venture is licensed to export the product to the intended market.
 
 (2) The Authority may, where it is satisfied that the grant of the exemption would not prejudice the current export marketing strategy for the product, issue to the applicant a certificate of exemption subject to such conditions as it thinks fit. If the Authority determines not to grant the exemption applied for, it must notify the applicant of that fact in writing as soon as practicable.
+
+(2A) A certificate of exemption issued to a joint venture must specify the date on which it expires (which must be no more than 1 year after the date on which the certificate is issued).
 
 (3) The Authority may at any time, for reasonable cause, revoke a certificate of exemption issued under this section, or revoke or vary any conditions attached to any such certificate, after giving such notice to the holder of the certificate as is reasonable in all the circumstances.
 
 <details><summary>Amendment history</summary>
 
+- Section 40 heading: replaced, on 13 December 2016, by [section 25(1)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675688) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 40(1): replaced, on 13 December 2016, by [section 25(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675688) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+- Section 40(1A): inserted, on 13 December 2016, by [section 25(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675688) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 40(2): amended, on 31 October 2003, by [section 10](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226223) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+- Section 40(2A): inserted, on 13 December 2016, by [section 25(3)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675688) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -1082,7 +1463,7 @@ the Authority shall inform the exporter in writing accordingly.
 (3) The Authority, or any member or officer of the Authority authorised by it in that behalf, may, where satisfied that—
 
 - (a) the granting of the exemption would not unduly prejudice the current export marketing strategy for the product; or
-- (b) notwithstanding any prejudice to the current export market strategy, the granting of the exemption could benefit the export marketing of that product, or of horticultural products generally, or would otherwise be in the interests of New Zealand; or
+- (b) notwithstanding any prejudice to the current export marketing strategy, the granting of the exemption could benefit the export marketing of that product, or of horticultural products generally, or would otherwise be in the interests of New Zealand; or
 - (c) failure to grant the exemption would cause undue hardship to the applicant,—
 
 grant an exemption from compliance with the export marketing strategy subject to such conditions as the Authority, or the member or officer, thinks fit.
@@ -1092,6 +1473,12 @@ grant an exemption from compliance with the export marketing strategy subject to
 (5) Where in all the circumstances it is not practicable for the application to be made or the exemption to be granted in writing, the application or grant may be made orally, but shall be reduced to writing as soon as possible.
 
 (6) The Authority, or any member or officer authorised by the Authority in that behalf, may at any time revoke an exemption granted under this section, or revoke or vary any conditions attached to any such exemption, after giving such notice to the licensed exporter as is reasonable in all the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(3)(b): amended, on 13 December 2016, by [section 26](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675689) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
 
 <a id="DLM118139"></a>
 
@@ -1130,6 +1517,7 @@ grant an exemption from compliance with the export marketing strategy subject to
 - (a) in respect of a licence or provisional licence granted under this Act—
   - (i) the name and principal business address of the licensee:
   - (ii) the product or products in respect of which the licence was granted:
+  - (iia) if applicable, the tier of licence granted:
   - (iii) the date on which the licence was granted and where appropriate, the period for which it is valid:
   - (iv) any condition attached by the Authority to the licence, and, where appropriate, the period for which the condition is in force:
   - (v) any exemption granted to the licensee under [section 41](#DLM118138), and the particulars (not being information to which [section 22](#DLM117752) applies) of any such exemption:
@@ -1142,6 +1530,53 @@ grant an exemption from compliance with the export marketing strategy subject to
 - (c) such other particulars as may be prescribed by the Authority.
 
 (3) Any person may, on application to the Registrar and on payment of the prescribed fee (if any), search, inspect, and obtain particulars of any entry in the register during ordinary office hours.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2)(a)(iia): inserted, on 13 December 2016, by [section 27](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675690) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7070865"></a>
+
+#### 42A Agreements to share information with Authority
+
+(1) The purpose of this section is to enable the making of agreements under which the following people may share information about the export of prescribed products with the Authority:
+
+- (a) the chief executive of the New Zealand Customs Service (the **chief executive**):
+- (b) the Director-General of the Ministry for Primary Industries (the **Director-General**).
+
+**Agreements and their effect**
+
+(2) The Authority may enter into 1 or more agreements with the chief executive or the Director-General.
+
+(3) While an agreement is in force, the chief executive or the Director-General may provide to the Authority information that is—
+
+- (a) held by the New Zealand Customs Service or the Ministry for Primary Industries; and
+- (b) of a kind specified in the agreement; and
+- (c) provided for the specified purpose.
+
+(4) The **specified purpose** is to enable the Authority to determine whether the exporter of a prescribed product—
+
+- (a) holds a licence that allows the exporter to export the product to the intended market or is exempt from the requirement to hold a licence:
+- (b) is complying with the conditions on the exporter’s licence.
+
+**Consultation on agreements**
+
+(5) Before entering into or amending an agreement, the Authority must consult on the proposed agreement or amendment with—
+
+- (a) the Privacy Commissioner; and
+- (b) any person or organisation (such as a recognised product group) that it considers represents the interests of the exporters whose personal information will be shared under the proposed agreement.
+
+**Agreements must be published**
+
+(6) The Authority must publish on its Internet site the current version of any agreement made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 13 December 2016, by [section 28](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675691) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
 
 ### Appeals
 
@@ -1177,7 +1612,7 @@ may, within 28 days after receiving written notice of the decision, appeal in wr
 (6A) The arbitrator may also—
 
 - (a) award any of the costs of the appeal, as between the Authority and the appellant, as the arbitrator thinks fit; and
-- (b) order either party to the appeal to the pay the costs, or part of the costs, of the other party in connection with the appeal.
+- (b) order either party to the appeal to pay the costs, or part of the costs, of the other party in connection with the appeal.
 
 (7) The decision of the arbitrator shall be notified in writing to the appellant and the Authority.
 
@@ -1192,6 +1627,7 @@ may, within 28 days after receiving written notice of the decision, appeal in wr
 - Section 43(4): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 43(6): substituted, on 31 October 2003, by [section 12(3)](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226226) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
 - Section 43(6A): inserted, on 31 October 2003, by [section 12(3)](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226226) of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+- Section 43(6A)(b): amended, on 13 December 2016, by [section 29](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675696) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
 
@@ -1298,9 +1734,15 @@ the appeal shall be, in all respects, ready for hearing and the Registrar shall 
 The funds of the Authority shall consist of—
 
 - (a) any money appropriated by Parliament for the purposes of the Authority and paid to the Authority for the purposes of the Authority:
-- (b) any money received by the Authority from levies or fees imposed or prescribed by regulations made under this Act:
+- (b) any money received by the Authority from fees prescribed by regulations made under this Act:
 - (c) all other money received by the Authority for the purposes of the Authority:
 - (d) all accumulations of income derived from any such money.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(b): amended, on 13 December 2016, by [section 34](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675707) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
 
 <a id="DLM118158"></a>
 
@@ -1385,16 +1827,18 @@ The Authority must ensure that, within 5 months after the end of the financial y
 
 #### 58 Annual report and financial statements
 
-(1) As soon as reasonably practicable after the end of each financial year the Authority shall deliver to the Minister a general report of its operations during the year together with a copy of its duly audited financial statements for that year and the report of the Auditor-General on those financial statements.
+(1) As soon as reasonably practicable after the end of each financial year the Authority shall deliver to the Minister an annual report of its operations during the year together with a copy of its duly audited financial statements for that year and the report of the Auditor-General on those financial statements.
 
-(2) A copy of the general report and of the financial statements of the Authority, together with a copy of the report of the Auditor-General on the financial statements, shall be laid before the House of Representatives as soon as practicable after their receipt by the Minister.
+(2) A copy of the annual report and of the financial statements of the Authority, together with a copy of the report of the Auditor-General on the financial statements, shall be laid before the House of Representatives as soon as practicable after their receipt by the Minister.
 
 <details><summary>Amendment history</summary>
 
 - Section 58 heading: amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 58(1): amended, on 13 December 2016, by [section 30(1)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675697) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 58(1): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 58(1): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 58(1): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 58(2): amended, on 13 December 2016, by [section 30(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675697) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 58(2): amended, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 58(2): amended, on 19 December 2002, by [section 5](../2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md#DLM169063) of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
 - Section 58(2): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
@@ -1437,30 +1881,165 @@ The Authority must ensure that, within 5 months after the end of the financial y
 
 (2) Where any notice or document is sent to any person by registered letter, the notice or document shall be deemed to be given or served at the time when the letter would have been delivered in the ordinary course of post.
 
-(3) Every notice or other document shall be signed by the Chairman, or by such other officers as may from time to time be authorised by the Authority to sign notices; and every notice purporting to be signed shall, in the absence of proof to the contrary, be deemed to have been duly signed by the person or persons purporting to have signed it.
+(3) Every notice or other document shall be signed by the chairperson of the Authority, or by such other officers as may from time to time be authorised by the Authority to sign notices; and every notice purporting to be signed shall, in the absence of proof to the contrary, be deemed to have been duly signed by the person or persons purporting to have signed it.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(3): amended, on 13 December 2016, by [section 34](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675707) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
 
 <a id="DLM118175"></a>
 
-#### 62 Regulations
+#### 62 Fee regulations
 
-(1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing fees—
 
-- (a) imposing levies on prescribed products, and specifying the persons (being producers or exporters of the product) by whom any such levy is payable, the amount or method of calculation of any such levy, and the manner of its collection:
-- (b) prescribing grade standards for any prescribed product and recognition symbols or marks for those grade standards, and creating offences in respect of any unauthorised or fraudulent use of such symbols or marks:
-- (c) prescribing matters in respect of which fees may be charged by the Authority, and the amount or maximum amount or method of calculation of those fees:
-- (d) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amount of the fines that may be imposed in respect of any such offences, which fines shall not exceed $4,000:
-- (e) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+- (a) that the Authority may charge to exporters or recognised product groups in relation to the carrying out of its functions under this Act:
+- (b) that a recognised product group may charge to producers or exporters of the product in relation to the carrying out of its functions under this Act, including activities required to give effect to the group’s export marketing strategy.
 
-(2) Regulations made under subsection (1)(a) may prescribe different levies for different products, or for different grades or different varieties or cultivars of any product.
+(2) Regulations made under this section—
 
-(3) Any levy imposed by regulations made under subsection (1)(a)—
+- (a) must specify the amount or maximum amount of a fee, or the method of calculating a fee; and
+- (b) may specify different amounts or maximum amounts of a fee, or methods of calculating a fee, for different categories of person; and
+- (c) may provide for the Authority or recognised product group charging the fee to determine which category a person belongs to based on prescribed criteria or after following a prescribed process; and
+- (d) may prescribe requirements for notifying the amount of a fee—
+  - (i) for which a maximum amount is specified; or
+  - (ii) that is determined by a method of calculation; and
+- (e) may exempt persons from having to pay a fee by reference to—
+  - (i) a category of persons; or
+  - (ii) the type or quantity of product, service, or matter in respect of which the fee would otherwise be payable.
 
-- (a) shall be reasonable having regard to the expenses incurred or to be incurred by the Authority in the exercise of its functions and powers in relation to the product in respect of which the levy is imposed; and
-- (b) shall be payable to the Authority and recoverable in any court of competent jurisdiction as a debt due to the Authority.
+(3) If the regulations exempt persons from having to pay a fee, the reasons for the exemption must be set out in the explanatory note of the regulations.
 
-(4) Regulations made under paragraph (a) or paragraph (c) of subsection (1) may provide for exemptions from any fee or levy, whether by reference to any category of person by whom the fee or levy would otherwise be payable, or to any type or quantity of product, service, or matter in respect of which the fee or levy would otherwise be imposed.
+(4) Before recommending that regulations be made under this section, the Minister must take reasonable steps to consult the persons who may have to pay the fee.
 
-(5) Nothing in paragraph (c) of subsection (1) shall prevent the Authority from charging fees for the provision by the Authority, at the request of any person or body, of any information or services in respect of which no fees are prescribed by regulations made under that paragraph.
+<details><summary>Amendment history</summary>
+
+- Section 62: replaced, on 13 December 2016, by [section 31](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675698) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7070874"></a>
+
+#### 62A Levy regulations: levy payable to Authority
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations providing for the payment of a levy by recognised product groups to the Authority to fund the costs of carrying out its functions under this Act.
+
+(2) Regulations made under this section must—
+
+- (a) specify which recognised product groups or categories of group are responsible for paying the levy; and
+- (b) specify either—
+  - (i) the amount of, or method of calculating, the levy; or
+  - (ii) the different amounts of, or methods of calculating, the levy payable by different recognised product groups or categories of group; and
+- (c) prescribe requirements for notifying the amount of the levy if it is determined by a method of calculation; and
+- (d) specify when and how the levy must be paid; and
+- (e) prescribe a requirement for the Minister to review the levy at specified intervals.
+
+(3) The regulations may do 1 or more of the following:
+
+- (a) require the Authority to keep records relating to the receipt and use of levy funds:
+- (b) if the levy is determined by a method of calculation,—
+  - (i) require recognised product groups to make returns to the Authority for use in calculating the amount of the levy:
+  - (ii) allow the Authority to determine the amount of the levy payable by a recognised product group if the information needed to calculate the levy for that group is unavailable:
+- (c) exempt recognised product groups or categories of group from having to pay the levy or any part of it.
+
+(4) If the regulations allow the Authority to determine the amount of levy payable by a recognised product group, the regulations must prescribe—
+
+- (a) criteria for determining the amount; and
+- (b) a process for resolving any dispute about the amount determined by the Authority.
+
+(5) If the regulations exempt product groups from having to pay the levy, the reasons for the exemption must be set out in the explanatory note of the regulations.
+
+(6) Before recommending that regulations be made under this section, the Minister must take reasonable steps to consult the recognised product groups that will be responsible for paying the levy.
+
+(7) A levy imposed by regulations made under this section must be reasonable having regard to—
+
+- (a) the costs incurred by the Authority in carrying out its functions under this Act; and
+- (b) the amount of any income received by the Authority from any other source.
+
+<details><summary>Amendment history</summary>
+
+- Section 62A: inserted, on 13 December 2016, by [section 31](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675698) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7070875"></a>
+
+#### 62B Levy regulations: levies payable to recognised product groups
+
+(1) The purpose of this section and [section 62C](#DLM7070876) is to allow levies to be imposed for the purpose of funding—
+
+- (a) the functions of recognised product groups under this Act, including activities required to give effect to a group’s export marketing strategy:
+- (b) the payment of any fee or levy payable by recognised product groups to the Authority.
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations imposing levies in accordance with the provisions of the [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673), as applied by [section 62C](#DLM7070876).
+
+(3) Regulations made under subsection (2) are to be administered under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 62B: inserted, on 13 December 2016, by [section 31](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675698) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7070876"></a>
+
+#### 62C Application of Commodity Levies Act 1990 to prescribed products for purposes of section 62B
+
+(1) For the purposes of [section 62B](#DLM7070875), the provisions of the [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) apply to prescribed products as if they were commodities within the meaning of that Act.
+
+(2) However,—
+
+- (a) an Order in Council may be made only on the Minister’s recommendation:
+- (b) a levy may be imposed only—
+  - (i) on a prescribed product that is produced for export; and
+  - (ii) on the basis of the amount or value of the product produced for export or exported:
+- (c) if a levy is to be imposed on the basis of the amount or value of the product produced for export,—
+  - (i) the support referendum must be conducted on that basis; and
+  - (ii) [section 5(2)(ah) and (ai)](../1990/127-commodity-levies-act-1990.md#DLM227327) of the Commodity Levies Act 1990 must be read as if references to the amount or value of the commodity produced were references to the amount or value of the commodity produced for export:
+- (d) if a levy is to be imposed on the basis of the amount or value of the product exported,—
+  - (i) the support referendum must be conducted on that basis; and
+  - (ii) [section 5(2)(ah) and (ai)](../1990/127-commodity-levies-act-1990.md#DLM227327) of the Commodity Levies Act 1990 must be read as if references to the amount or value of the commodity produced were references to the amount or value of the commodity exported:
+- (e) the regulations imposing a levy may provide for it to be paid only by producers or exporters to a recognised product group:
+- (f) different levies may be prescribed for different—
+  - (i) products; or
+  - (ii) grades of a product; or
+  - (iii) varieties or cultivars of a product:
+- (g) a levy must be reasonable having regard to—
+  - (i) the costs incurred by a recognised product group in carrying out its functions under this Act in relation to the product on which the levy is imposed; and
+  - (ii) the amount of any income received by the recognised product group from any other source.
+
+(3) The provisions of the [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) must also be read with the following modifications:
+
+- (a) a recognised product group that receives a levy may spend it only for a purpose specified in [section 62B(1)](#DLM7070875):
+- (b) [section 13](../1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (levy orders to expire after 6 years) does not apply:
+- (c) a levy imposed in relation to a prescribed product ceases to be payable on and from the date that the product ceases to be a prescribed product:
+- (d) a reference to a levy order must be read as a reference to regulations made under [section 62B(2)](#DLM7070875):
+- (e) a reference to a body corporate or an industry organisation must be read as a reference to a recognised product group:
+- (f) any other necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 62C: inserted, on 13 December 2016, by [section 31](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675698) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+<a id="DLM7070891"></a>
+
+#### 62D Other regulations
+
+The Governor-General may, by Order in Council, make regulations for 1 or more of the following purposes:
+
+- (a) prescribing grade standards for prescribed products, recognition symbols or marks for those grade standards, and offences relating to the unauthorised or fraudulent use of those symbols or marks:
+- (b) prescribing offences for breaching regulations made under this Act and the fines for the offences, up to a maximum of $10,000:
+- (c) providing for matters contemplated by, or necessary for giving full effect to, the provisions of this Act and for its due administration.
+
+<details><summary>Amendment history</summary>
+
+- Section 62D: inserted, on 13 December 2016, by [section 31](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675698) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
 
 <a id="DLM118176"></a>
 
@@ -1468,10 +2047,11 @@ The Authority must ensure that, within 5 months after the end of the financial y
 
 (1) Every person commits an offence against this Act who, with intent to deceive, makes any false or misleading statement or any material omission in any application, statement, or other communication made to the Authority or to any other person for the purposes of this Act.
 
-(2) Every person who commits an offence against this Act or against any regulations made under this Act for which no penalty is provided elsewhere than in this subsection shall be liable on conviction to a fine not exceeding $4,000.
+(2) Every person who commits an offence against this Act or against any regulations made under this Act for which no penalty is provided elsewhere than in this subsection shall be liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 63(2): amended, on 13 December 2016, by [section 32](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675703) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Section 63(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1480,15 +2060,38 @@ The Authority must ensure that, within 5 months after the end of the financial y
 
 #### 64 Consequential amendments
 
-(1) *\[Repealed\]*
+<details><summary>Amendment history</summary>
 
-(2)–(4) *Amendment(s) incorporated in the Act(s).*
+- Section 64: repealed, on 13 December 2016, by [section 33](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675704) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM7071511"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2A](#DLM7069718)
 
 <details><summary>Amendment history</summary>
 
-- Section 64(1): repealed, on 3 July 1990, by section 2(4)(n) of the Ministry of Agriculture and Fisheries Amendment Act 1990 (1990 No 53).
+- Schedule 1: inserted, on 13 December 2016, by [section 36](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675710) of the  New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 
 </details>
+
+<a id="DLM7071507"></a>
+
+## Part 1 Provision relating to New Zealand Horticulture Export Authority Amendment Act 2016
+
+<a id="DLM7071508"></a>
+
+#### 1 Transitional provision: holder of existing export licence to be treated as holding all tiers of licence
+
+The holder of an export licence for a product is to be treated as holding each tier of licence specified in the export marketing strategy for that product if—
+
+- (a) the Authority granted the licence before the commencement of the [New Zealand Horticulture Export Authority Amendment Act 2016](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675602); and
+- (b) the export marketing strategy specifies 2 or more tiers of licence for that product.
 
 **Reprints notes**
 
@@ -1506,6 +2109,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[New Zealand Horticulture Export Authority Amendment Act 2016](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675602) (2016 No 99)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
@@ -1513,8 +2118,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-[New Zealand Horticulture Export Authority Amendment Act 2008](../2008/15-new-zealand-horticulture-export-authority-amendment-act-2008.md#DLM1209240) (2008 No 15)
 
 [New Zealand Horticulture Export Authority Amendment Act 2003](../2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md#DLM226208) (2003 No 117)
 
@@ -1531,10 +2134,6 @@ Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): [
 Judicature Amendment Act 1991 (1991 No 60): [section 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)
 
 National Provident Fund Restructuring Act 1990 (1990 No 126): [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616)
-
-Ministry of Agriculture and Fisheries Amendment Act 1990 (1990 No 53): section 2(4)(n)
-
-New Zealand Horticulture Export Authority Amendment Act (No 2) 1990 (1990 No 47)
 
 Land Tax Amendment Act 1989 (1989 No 50): section 10
 
