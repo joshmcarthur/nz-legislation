@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2016-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2016-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 December 2016
+**Version as at:** 13 December 2016
 
 **Assent:** 22 July 1991
 
@@ -307,7 +307,7 @@ but does not include the disposal of waste or other matter incidental to, or der
 
 - (a) any premises used for any industrial or trade purposes; or
 - (b) any premises used for the storage, transfer, treatment, or disposal of waste materials or for other waste-management purposes, or used for composting organic materials; or
-- (c) any other premises from which a contaminant is discharged in connection with any industrial or trade process—
+- (c) any other premises from which a contaminant is discharged in connection with any industrial or trade process;—
 
 but does not include any production land
 
@@ -12032,7 +12032,7 @@ On and from the date on which the relevant PHT requirement comes into force, no 
 (1) When considering an application to which [section 165ZH](#DLM236097) or [section 165ZI(7) or (8)](#DLM236200) applies, a consent authority must not only consider the relevant matters under this Act, but also consider the applicant's conduct in relation to—
 
 - (a) compliance with the relevant regional coastal plan; and
-- (b) compliance with resource consent conditions for current or previous aquaculture activities undertaken by the applicant; and
+- (b) compliance with resource consent conditions for current or previous aquaculture activities undertaken by the applicant.
 - (c) *\[Repealed\]*
 
 (2) In making an assessment under subsection (1)(a) and (b), the council must, in relation to any successful enforcement action under [Part 12](#DLM238504), consider—
@@ -14655,7 +14655,7 @@ No survey plan shall be deposited for the purposes of [section 11(1)(a)(i) or (i
 - (b) where land shown on the survey plan will vest in the Crown or a territorial authority, there is endorsed on the survey plan or deposited with the Registrar-General of Land, written consent to the subdivision given by—
   - (i) in the case of land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), every registered proprietor of an interest, including any encumbrance, in the land; or
   - (ii) in the case of land not subject to that Act, every person having an interest, including any encumbrance, in the land that is evidenced by an instrument registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); and
-- (c) there is lodged with the Registrar-General of Land a certificate signed by the chief executive or other authorised officer of the territorial authority stating that, it has approved the survey plan under [section 223](#DLM237213) (which approval states the date of the approval), and all or any of the conditions of the subdivision consent have been complied with to the satisfaction of the territorial authority and that in respect of such conditions that have not been complied with—
+- (c) there is lodged with the Registrar-General of Land a certificate signed by the chief executive or other authorised officer of the territorial authority stating that it has approved the survey plan under [section 223](#DLM237213) (which approval states the date of the approval), and all or any of the conditions of the subdivision consent have been complied with to the satisfaction of the territorial authority and that in respect of such conditions that have not been complied with—
   - (i) a completion certificate has been issued in relation to such of the conditions to which [section 222](#DLM237207) applies:
   - (ii) a consent notice has been issued in relation to such of the conditions to which [section 221](#DLM237203) applies:
   - (iii) a bond has been entered into by the subdividing owner in compliance with any condition of a subdivision consent imposed under [section 108(2)(b)](#DLM234810); and
@@ -19063,7 +19063,7 @@ any of those persons may apply to the Environment Court for an order authorising
 
 (4) A person whose application or submission is declined to be processed or considered by a board of inquiry exercising the powers of a consent authority under [section 99(8)](#DLM234338) has a right of objection to the board.
 
-(5) A person who requests a certificate of compliance from the EPA under [section 139(13)(a)](#DLM235278) has a right of objection to the EPA about the EPA's decision on the request.
+(5) A person who requests a certificate of compliance from the EPA under [section 139(13)](#DLM235278) has a right of objection to the EPA about the EPA's decision on the request.
 
 (6) A requiring authority whose notice to a territorial authority is declined under [section 182(5)](#DLM236288) has a right of objection to the territorial authority.
 
@@ -24027,7 +24027,7 @@ An application for a resource consent for reclamation must also include informat
 
 <a id="DLM1882548"></a>
 
-#### Geothermal Energy Regulations 1987 (SR 1987/73)
+#### Geothermal Energy Regulations 1961, Amendment No 2 (SR 1987/73)
 
 *Amendment(s) incorporated in the regulations.*
 
@@ -24398,6 +24398,8 @@ Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement A
 
 Pouakani Claims Settlement Act 2000
 
+Rangitāne o Manawatu Claims Settlement Act 2016
+
 Raukawa Claims Settlement Act 2014
 
 Rongowhakaata Claims Settlement Act 2012
@@ -24456,6 +24458,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Whātua Ōrākei Claims Settlement Act 2012: inserted, on 1 February 2013, by [section 41](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326157) of the Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91).
 - Schedule 11 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by [section 36](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525909) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 - Schedule 11 Pouakani Claims Settlement Act 2000: inserted, on 1 March 2001, by [section 51](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of the Pouakani Claims Settlement Act 2000 (2000 No 90).
+- Schedule 11 Rangitāne o Manawatu Claims Settlement Act 2016: inserted, on 13 December 2016, by [section 41(2)](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6680095) of the Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100).
 - Schedule 11 Raukawa Claims Settlement Act 2014: inserted, on 20 March 2014, by [section 41](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323587) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Schedule 11 Rongowhakaata Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 43](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321847) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
 - Schedule 11 Tapuika Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 45](../2014/15-tapuika-claims-settlement-act-2014.md#DLM5992974) of the Tapuika Claims Settlement Act 2014 (2014 No 15).
@@ -25052,6 +25055,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100): [section 41](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6680095)
 
 Taranaki Iwi Claims Settlement Act 2016 (2016 No 95): [section 42](../2016/95-taranaki-iwi-claims-settlement-act-2016.md#DLM6685013)
 
