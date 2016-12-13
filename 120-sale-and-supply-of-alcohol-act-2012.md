@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2016-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2016-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2016
+**Version as at:** 13 December 2016
 
 **Assent:** 18 December 2012
 
@@ -376,10 +376,11 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 
 **wine**, except in [section 58(3)](#DLM3951532), means a product that is grape wine or fruit or vegetable wine within the meaning of section 58(3)
 
-**working day** means a day that is not—
+**working day** means a day of the week other than—
 
-- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, or Labour Day; or
-- (b) a day in the period commencing on 20 December in one year and ending with 15 January in the next year.
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
+- (b) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
+- (c) a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
 (2) Any term or expression that is defined in the [Local Electoral Act 2001](../2002/84-local-government-act-2002.md#DLM170872) and used in any of [sections 300 to 396](#DLM3339829) (which relate to licensing trusts and community trusts), but not defined in this Act, has the same meaning as in the Local Electoral Act 2001.
 
@@ -393,6 +394,7 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 - Section 5(1) **permitted trading hours** paragraph (c): inserted, on 14 April 2016, by [section 4(2)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) **RNZRSA**: inserted, on 14 April 2016, by [section 4(1)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 - Section 5(1) **RNZRSA club**: inserted, on 14 April 2016, by [section 4(1)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) **working day**: replaced, on 13 December 2016, by [section 4](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6964801) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
 
 </details>
 
@@ -673,10 +675,11 @@ A licence of a particular kind cannot be issued to a person who is not empowered
 
 - (a) a natural person who has attained the age of 20 years; or
 - (b) any body corporate; or
+- (ba) any company within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that is not prevented by a restriction in its constitution (if any) from selling alcohol or from holding a licence (or a licence of the kind or kinds concerned); or
 - (c) a board, organisation, or other body, that is authorised by an enactment other than this Act to sell alcohol or hold a licence (or a licence of the kind or kinds concerned); or
 - (d) a licensing trust or community trust; or
 - (e) a limited partnership registered under [section 51](../2008/1-limited-partnerships-act-2008.md#DLM1139205) of the Limited Partnerships Act 2008 whose partnership agreement does not contain a restriction preventing it from selling alcohol, or from holding a licence (or a licence of the kind or kinds concerned); or
-- (f) a partnership each member of which is a person, body corporate, board, organisation, body, trust, or partnership, of a kind referred to in any of paragraphs (a) to (e); or
+- (f) a partnership each member of which is a person, body corporate, company, board, organisation, body, trust, or partnership, of a kind referred to in any of paragraphs (a) to (e); or
 - (g) a department of State or other instrument of the Crown; or
 - (h) a territorial authority (whether or not expressly authorised by an enactment other than this Act to hold a licence); or
 - (i) a trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
@@ -695,6 +698,13 @@ A licence of a particular kind cannot be issued to a person who is not empowered
 - (b) any provision of the constitution or equivalent governing document of any other body corporate.
 
 1989 No 63 [ss 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1)(ba): inserted, on 13 December 2016, by [section 5(1)](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6683412) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
+- Section 28(1)(f): amended, on 13 December 2016, by [section 5(2)](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6683412) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
+
+</details>
 
 <a id="DLM3339498"></a>
 
@@ -2127,13 +2137,24 @@ The licensing authority or licensing committee concerned may issue a licence sub
   - (ii) no display or promotion of, or advertisement for, alcohol is occurring inside the sub-area designated as the overflow sub-area; and
 - (c) no display or promotion of, or advertisement for, a product that is not alcohol occurs on the premises at any place inside the sub-area designated as the overflow sub-area unless it occurs at a time when no display or promotion of, or advertisement for, alcohol is occurring inside that sub-area.
 
+(4A) The effect of a single-area condition set out in subsections (1) to (4) does not apply in relation to the display or promotion of, or the advertisement for, low-alcohol or non-alcoholic beer, wine, or mead.
+
 (5) For the purposes of this section,—
 
 - (a) neither of the following is a promotion of alcohol:
   - (i) a sign (consistent with other general signage in the supermarket or grocery store concerned) giving directions to, or describing the location of, an area where alcohol is available for purchase:
   - (ii) a newspaper, magazine, or catalogue containing a promotion of or advertisement for alcohol; and
 - (b) **described** means described under [section 113](#DLM4925334); and
-- (c) **designated** means designated under [section 113(3)(b)](#DLM4925334).
+- (c) **designated** means designated under [section 113(3)(b)](#DLM4925334); and
+- (d) **low-alcohol or non-alcoholic beer, wine, or mead** means a product that is specified in [section 58(1)(a) to (d)](#DLM3951532) but that is not alcohol.
+
+<details><summary>Amendment history</summary>
+
+- Section 114(4A): inserted, on 13 December 2016, by [section 6(1)](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6683413) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
+- Section 114(5)(c): amended, on 13 December 2016, by [section 6(2)](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6683413) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
+- Section 114(5)(d): inserted, on 13 December 2016, by [section 6(3)](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6683413) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
+
+</details>
 
 <a id="DLM4925339"></a>
 
@@ -7435,6 +7456,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6683401) (2016 No 101)
 
 [Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6681611) (2016 No 15)
 
