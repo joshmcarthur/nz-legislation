@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2013-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2016-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2013
+**Version as at:** 15 December 2016
 
 Dame Sian Elias, Administrator of the Government
 
@@ -123,8 +123,8 @@ In this order, unless the context otherwise requires,—
 
 **waste** means any substance or object that is—
 
-- (a) intended to be disposed of by any of the methods specified in Part 4 of Schedule 3; or
-- (b) required, by any law of New Zealand, to be disposed of by any of the methods specified in Part 4 of Schedule 3.
+- (a) intended to be disposed of by any of the methods specified in [Part 4](#DLM1849007) of Schedule 3; or
+- (b) required, by any law of New Zealand, to be disposed of by any of the methods specified in [Part 4](#DLM1849007) of Schedule 3.
 
 <details><summary>Amendment history</summary>
 
@@ -381,15 +381,21 @@ Heptachlor
 
 Hexabromobiphenyl
 
+Hexabromocyclododecane
+
 Hexabromodiphenyl ether and heptabromodiphenyl ether
 
 Hexachlorobenzene
+
+Hexachlorobutadiene CAS No: 87-68-3
 
 Lindane
 
 Mirex
 
 Pentachlorobenzene
+
+Pentachlorophenol and its salts and esters
 
 Perfluorooctane sulfonic acid (PFOS), its salts, and perfluorooctane sulfonyl fluoride (PFOSF)
 
@@ -399,6 +405,8 @@ Polychlorinated dibenzo-p-dioxins (PCDD)
 
 Polychlorinated dibenzofurans (PCDF)
 
+Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, and octachlorinated naphthalene
+
 Technical endosulfan and its related isomers
 
 Tetrabromodiphenyl ether and pentabromodiphenyl ether
@@ -407,6 +415,7 @@ Toxaphene
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 15 December 2016, by [clause 4](../2016/300-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM7051208) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2016 (LI 2016/300).
 - Schedule 1: amended, on 18 August 2011, by [clause 4](../2011/253-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM3867482) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2011 (SR 2011/253).
 
 </details>
@@ -415,47 +424,63 @@ Toxaphene
 
 ## Schedule 2 Rotterdam chemicals
 
-[c1 4](#DLM271707)
+[cl 4](#DLM271707)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 18 August 2011, by [clause 5](../2011/253-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM3867484) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2011 (SR 2011/253).
+- Schedule 2: replaced, on 15 December 2016, by [clause 5](../2016/300-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM7051210) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2016 (LI 2016/300).
 
 </details>
 
-|  |  |
-| --- | --- |
-| 1 | 1,2-dibromoethane (EDB) |
-| 2 | 2,4,5-T and its salts and esters |
-| 3 | Actinolite asbestos |
-| 4 | Amosite asbestos |
-| 5 | Anthophyllite asbestos |
-| 6 | Binapacryl |
-| 7 | Captafol |
-| 8 | Chlordimeform |
-| 9 | Chlorobenzilate |
-| 10 | Crocidolite |
-| 11 | Dinitro-ortho-cresol (DNOC) and its salts (including ammonium salt, potassium salt, and sodium salt) |
-| 12 | Dinoseb and its salts and esters |
-| 13 | Dustable powders containing a combination of benomyl at or above 7%, carbofuran at or above 10%, and thiram at or above 15% |
-| 14 | Ethylene dichloride |
-| 15 | Ethylene oxide |
-| 16 | Fluoroacetamide |
-| 17 | HCH (mixed isomers) |
-| 18 | Mercury compounds, including inorganic mercury compounds, alkyl mercury compounds, and alkyloxyalkyl and aryl mercury compounds |
-| 19 | Methamidophos (soluble liquid formulations of the substance that exceed 600 g active ingredient/ℓ) |
-| 20 | Methyl-parathion (emulsifiable concentrates (EC) at or above 19.5% active ingredient and dusts at or above 1.5% active ingredient) |
-| 21 | Monocrotophos |
-| 22 | Parathion |
-| 23 | Pentachlorophenol and its salts and esters |
-| 24 | Phosphamidon (soluble liquid formulations of the substance that exceed 1 000 g active ingredient/ℓ) |
-| 25 | Polybrominated biphenyls (PBB) |
-| 26 | Polychlorinated terphenyls (PCT) |
-| 27 | Tetraethyl lead |
-| 28 | Tetramethyl lead |
-| 29 | Tremolite asbestos |
-| 30 | Tributylin compounds |
-| 31 | Tris (2,3-dibromopropyl) phosphate |
+|  |
+| --- |
+| 1,2-dibromoethane (EDB) |
+| 2,4,5-T and its salts and esters |
+| Actinolite asbestos |
+| Alachor |
+| Aldicarb |
+| Aldrin |
+| Amosite asbestos |
+| Anthophyllite asbestos |
+| Azinphos-methyl |
+| Binapacryl |
+| Captafol |
+| Chlordane |
+| Chlordimeform |
+| Chlorobenzilate |
+| Commercial octabromodiphenyl ether, including hexabromodiphenyl ether and heptabromodiphenyl ether |
+| Commercial pentabromodiphenyl ether, including tetrabromodiphenyl ether and pentabromodiphenyl ether |
+| Crocidolite asbestos |
+| DDT |
+| Dieldrin |
+| Dinitro-ortho-cresol (DNOC) and its salts (including ammonium salt, potassium salt, and sodium salt) |
+| Dinoseb and its salts and esters |
+| Dustable powder formulations containing a combination of benomyl at or above 7%, carbofuran at or above 10%, and thiram at or above 15% |
+| Endosulfan |
+| Ethylene dichloride |
+| Ethylene oxide |
+| Fluoroacetamide |
+| HCH (mixed isomers) |
+| Heptachlor |
+| Hexachlorobenzene |
+| Lindane |
+| Mercury compounds, including inorganic mercury compounds, alkyl mercury compounds, and alkyloxyalkyl and aryl mercury compounds |
+| Methamidophos |
+| Methyl-parathion (emulsifiable concentrates (EC) at or above 19.5% active ingredient and dusts at or above 1.5% active ingredient) |
+| Monocrotophos |
+| Parathion |
+| Pentachlorophenol and its salts and esters |
+| Perfluorooctane sulfonic acid, perfluorooctane sulfonates, perfluorooctane sulfonamides, and perfluorooctane sulfonyls, including—<br>- perfluorooctane sulfonic acid<br>- potassium perfluorooctane sulfonate<br>- lithium perfluorooctane sulfonate<br>- ammonium perfluorooctane sulfonate<br>- diethanolammonium perfluorooctane sulfonate<br>- tetraethylammonium perfluorooctane sulfonate<br>- didecyldimethylammonium perfluorooctane sulfonate<br>- N-ethylperfluorooctane sulfonamide<br>- N-methylperfluorooctane sulfonamide<br>- N-ethyl-N-(2-hydroxyethyl) perfluorooctane sulfonamide<br>- N-(2-hydroxyethyl)-Nmethylperfluorooctane sulfonamide<br>- perfluorooctane sulfonyl fluoride |
+| Phosphamidon (soluble liquid formulations of the substance that exceed 1000 g active ingredient/ℓ) |
+| Polybrominated biphenyls (PBB) |
+| Polychlorinated biphenyls (PCB) |
+| Polychlorinated terphenyls (PCT) |
+| Tetraethyl lead |
+| Tetramethyl lead |
+| Toxaphene |
+| Tremolite asbestos |
+| Tributyltin compounds |
+| Tris (2,3-dibromopropyl) phosphate |
 
 <a id="DLM1849003"></a>
 
@@ -706,12 +731,12 @@ A waste has an oxidising characteristic if that waste, while in itself not neces
 
 #### 8 Characteristic of being organic peroxide
 
-(1) A waste that falls into one of the categories of waste specified in Part 1 has the characteristic of being an organic peroxide if that waste—
+(1) A waste that falls into one of the categories of waste specified in [Part 1](#DLM1849004) has the characteristic of being an organic peroxide if that waste—
 
 - (a) contains the bivalent -O-O- structure; and
 - (b) is thermally unstable and may undergo exothermic self-accelerating decomposition.
 
-(2) A waste that has as a constituent any substance specified in Part 2 has the characteristic of being an organic peroxide if that waste is thermally unstable and may undergo exothermic self-accelerating decomposition.
+(2) A waste that has as a constituent any substance specified in [Part 2](#DLM1849005) has the characteristic of being an organic peroxide if that waste is thermally unstable and may undergo exothermic self-accelerating decomposition.
 
 <a id="DLM271795"></a>
 
@@ -762,7 +787,7 @@ A waste has ecotoxic characteristics if that waste, if released, would or may pr
 
 #### 15 Other hazardous characteristics
 
-A waste has other hazardous characteristics if it is capable by any means, after disposal by any of the methods specified in Part 4, of yielding another material (including, for example, leachate) that has any of the characteristics specified in [clauses 2 to 14](#DLM271788) of this Part.
+A waste has other hazardous characteristics if it is capable by any means, after disposal by any of the methods specified in [Part 4](#DLM1849007), of yielding another material (including, for example, leachate) that has any of the characteristics specified in [clauses 2 to 14](#DLM271788) of this Part.
 
 <a id="DLM1849007"></a>
 
@@ -812,7 +837,7 @@ Methods of disposal that may lead to resource recovery, recycling, reclamation, 
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 July 2004.
 
@@ -869,6 +894,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2016](../2016/300-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM7051200) (LI 2016/300)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477600) (SR 2013/315)
 
