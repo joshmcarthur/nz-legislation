@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2016-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2016-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2016
+**Version as at:** 15 December 2016
 
 Jerry Mateparae, Governor-General
 
@@ -1574,7 +1574,8 @@ VANZ may require a veteran to return a treatment card if—
 | atherosclerotic peripheral vascular disease | 23/2012 | 24/2012 |
 | atrial fibrillation and atrial flutter | 49/2014 | 50/2014 |
 | autosomal dominant polycystic kidney disease | 39/2015 | 40/2015 |
-| benign neoplasm of the eye and adnexa | 33/2008 | 34/2008 |
+| Barrett’s oesophagus | 67/2016 | 68/2016 |
+| benign neoplasm of the eye and adnexa | 41/2016 | 42/2016 |
 | benign prostatic hyperplasia | 17/2016 | 18/2016 |
 | bipolar disorder | 27/2009 | 28/2009 |
 | blepharitis | 63/2010 | 64/2010 |
@@ -1591,7 +1592,7 @@ VANZ may require a veteran to return a treatment card if—
 | chicken pox | 87/2015 | 88/2015 |
 | chilblains | 9/2009 | 10/2009 |
 | chloracne | 17/2012 | 18/2012 |
-| cholelithiasis | 7/2008 | 8/2008 |
+| cholelithiasis | 51/2016 | 52/2016 |
 | chondromalacia patella | 79/2010 | 80/2010 |
 | chronic fatigue syndrome | 11/2014 | 12/2014 |
 | chronic gastritis and chronic gastropathy | 25/2013 | 26/2013 |
@@ -1604,7 +1605,7 @@ VANZ may require a veteran to return a treatment card if—
 | chronic solvent encephalopathy | 71/2013 | 72/2013 |
 | chronic venous insufficiency of the lower limb | 29/2012 | 30/2012 |
 | cirrhosis of the liver | 107/2007 | 108/2007 |
-| clonorchiasis | 113/2007 | 114/2007 |
+| clonorchiasis | 47/2016 | 48/2016 |
 | cluster headache | 20/2010 | 21/2010 |
 | coeliac disease | 1/2011 | 2/2011 |
 | colorectal adenoma | 35/2013 | 36/2013 |
@@ -1613,7 +1614,7 @@ VANZ may require a veteran to return a treatment card if—
 | conjunctivitis | 1/2012 | 2/2012 |
 | Creutzfeldt-Jakob disease | 76/2014 | 77/2014 |
 | Cushing's syndrome | 33/2009 | 34/2009 |
-| cut, stab, abrasion and laceration | 3/2008 | 4/2008 |
+| cut, stab, abrasion and laceration | 53/2016 | 54/2016 |
 | decompression sickness | 13/2015 | 14/2015 |
 | deep vein thrombosis | 54/2012 | 55/2012 |
 | dementia pugilistica | 11/2012 | 12/2012 |
@@ -1689,7 +1690,7 @@ VANZ may require a veteran to return a treatment card if—
 | ingrowing nail | 106/2015 | 107/2015 |
 | inguinal hernia | 5/2013 | 6/2013 |
 | internal derangement of the knee | 51/2010 | 52/2010 |
-| intervertebral disc prolapse | 39/2007 | 40/2007 |
+| intervertebral disc prolapse | 43/2016 | 44/2016 |
 | irritable bowel syndrome | 27/2011 | 28/2011 |
 | irritant contact dermatitis | 110/2011 | 111/2011 |
 | ischaemic heart disease | 1/2016 | 2/2016 |
@@ -1732,7 +1733,7 @@ VANZ may require a veteran to return a treatment card if—
 | malignant neoplasm of the stomach | 58/2014 | 59/2014 |
 | malignant neoplasm of the testis and paratesticular tissues | 3/2015 | 4/2015 |
 | malignant neoplasm of the thyroid gland | 39/2014 | 40/2014 |
-| malignant neoplasm of the urethra | 1/2008 | 2/2008 |
+| malignant neoplasm of the urethra | 49/2016 | 50/2016 |
 | malignant neoplasm of unknown primary site | 80/2014 | 81/2014 |
 | Marfan syndrome | 25/2015 | 26/2015 |
 | melioidosis | 60/2014 | 61/2014 |
@@ -1760,7 +1761,8 @@ VANZ may require a veteran to return a treatment card if—
 | non-melanotic malignant neoplasm of the skin | 7/2016 | 8/2016 |
 | obstructive and reflux neophropathy | 31/2011 | 32/2011 |
 | open-angle glaucoma | 27/2012 | 28/2012 |
-| opisthorchiasis | 111/2007 | 112/2007 |
+| opisthorchiasis | 45/2016 | 46/2016 |
+| optochiasmatic arachnoiditis | 57/2016 | 58/2016 |
 | osteoarthritis | 13/2010 | 14/2010 |
 | osteogenesis imperfecta | 35/2015 | 36/2015 |
 | osteomyelitis | 90/2014 | 91/2014 |
@@ -1768,10 +1770,10 @@ VANZ may require a veteran to return a treatment card if—
 | otitic barotrauma | 35/2012 | 36/2012 |
 | otitis externa | 58/2012 | 59/2012 |
 | otitis media | 51/2014 | 52/2014 |
-| otosclerosis | 119/2007 | 120/2007 |
+| otosclerosis | 61/2016 | 62/2016 |
 | Paget's disease of bone | 49/2015 | 50/2015 |
 | panic disorder | 68/2009 | 69/2009 |
-| Parkinson’s disease and parkinsonism | 65/2007 | 66/2007 |
+| Parkinson’s disease and secondary parkinsonism | 55/2016 | 56/2016 |
 | patellar tendinopathy | 114/2011 | 115/2011 |
 | periodic limb movement disorder | 26/2014 | 27/2014 |
 | periodontal abscess | 49/2013 | 50/2013 |
@@ -1810,7 +1812,7 @@ VANZ may require a veteran to return a treatment card if—
 | rheumatoid arthritis | 68/2008 | 69/2008 |
 | Ross River virus infection | 90/2010 | 91/2010 |
 | rotator cuff syndrome | 100/2014 | 101/2014 |
-| sarcoidosis | 115/2007 | 116/2007 |
+| sarcoidosis | 59/2016 | 60/2016 |
 | schistosomiasis | 86/2010 | 87/2010 |
 | schizophrenia | 15/2009 | 16/2009 |
 | scrub typhus | 72/2009 | 73/2009 |
@@ -1827,7 +1829,7 @@ VANZ may require a veteran to return a treatment card if—
 | soft tissue sarcoma | 5/2015 | 6/2015 |
 | solar keratosis | 73/2012 | 74/2012 |
 | somatic symptom disorder | 24/2014 | 25/2014 |
-| spasmodic torticollis | 21/2008 | 22/2008 |
+| spasmodic torticollis | 63/2016 | 64/2016 |
 | spinal adhesive arachnoiditis | 116/2011 | 117/2011 |
 | spondylolisthesis and spondylolysis | 59/2015 | 60/2015 |
 | sprain and strain | 94/2011 | 95/2011 |
@@ -1837,7 +1839,7 @@ VANZ may require a veteran to return a treatment card if—
 | subdural haematoma | 33/2011 | 34/2011 |
 | substance use disorder | 3/2009 | 4/2009 |
 | sudden unexplained death | 57/2013 | 58/2013 |
-| suicide and attempted suicide | 11/2010 | 12/2010 |
+| suicide and attempted suicide | 65/2016 | 66/2016 |
 | systemic lupus erythematosus | 21/2016 | 22/2016 |
 | systemic sclerosis | 64/2009 | 65/2009 |
 | tension-type headache | 1/2010 | 2/2010 |
@@ -1859,6 +1861,20 @@ VANZ may require a veteran to return a treatment card if—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
+- Schedule 1: amended, on 15 December 2016, by [regulation 4(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) of the Veterans' Support Amendment Regulations (No 5) 2016 (LI 2016/263).
 - Schedule 1: amended, on 15 September 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
 - Schedule 1: amended, on 15 September 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
 - Schedule 1: amended, on 15 September 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) of the Veterans' Support Amendment Regulations (No 4) 2016 (LI 2016/181).
@@ -2294,6 +2310,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Veterans' Support Amendment Regulations (No 5) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) (LI 2016/263)
 
 [Veterans' Support Amendment Regulations (No 4) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) (LI 2016/181)
 
