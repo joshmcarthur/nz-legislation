@@ -9,15 +9,15 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2013
+**Version as at:** 17 December 2016
 
 **Assent:** 18 September 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1198,7 +1198,9 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 - (b) the person nominated as the person responsible for the activity is suitable for appointment under [section 55](#DLM203853); and
 - (c) it is in the public interest that the protections conferred by [sections 59 to 62](#DLM203860) should apply in respect of the activity.
 
-(4) Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years after the date on which it is issued, but this subsection does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
+(4) Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+(4A) Subsection (4) does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
 
 (5) The Director-General of Health may from time to time, by notice in the *Gazette*, state requirements relating to the form, content, and quality standards of an application under subsection (1); and such requirements may, without limitation, require statements in the application to be verified by statutory declaration.
 
@@ -1206,127 +1208,134 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 
 [Health Practitioners (Quality Assurance Activity—Anaesthesia Auckland Limited) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/98-health-practitioners-quality-assurance-activityanaesthesia-auckland-limited.md) [Health Practitioners (Quality Assurance Activities—Boulcott Hospital) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/99-health-practitioners-quality-assurance-activitiesboulcott-hospital-notice-2013.md)
 
-Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years after the date on which it is issued, but this subsection does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2018-04-08
 
 [Health Practitioners (Quality Assurance Activity—MidCentral DHB) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/102-health-practitioners-quality-assurance-activitymidcentral-dhb-notice-2013.md)
 
-Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years after the date on which it is issued, but this subsection does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2018-08-15
 
 [Health Practitioners (Quality Assurance Activity—Auckland DHB) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/319-health-practitioners-quality-assurance-activityauckland-dhb-notice-2013.md)
 
-Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years after the date on which it is issued, but this subsection does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2018-08-27
 
 [Health Practitioners (Quality Assurance Activity—University of Otago SAMM Audit) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/376-health-practitioners-quality-assurance-activityuniversity-of-otago-samm-audit.md) [Health Practitioners (Quality Assurance Activity—ANZCA Trainee Portfolio System—Cases and Procedures) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/375-health-practitioners-quality-assurance-activityanzca-trainee-portfolio.md)
 
-Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years after the date on which it is issued, but this subsection does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2018-11-23
 
 [Health Practitioners (Quality Assurance Activity—College of Intensive Care Medicine of Australia and New Zealand) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/475-health-practitioners-quality-assurance-activitycollege-of-intensive-care.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-01-26
 
 [Health Practitioners (Quality Assurance Activity—MidCentral DHB Medical Oncology Department) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/9-health-practitioners-quality-assurance-activitymidcentral-dhb-medical-oncology.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-03-17
 
 [Health Practitioners (Quality Assurance Activity—Australian and New Zealand Tripartite Anaesthetic Data Committee) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/113-health-practitioners-quality-assurance-activityaustralian-and-new-zealand.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-03-18
 
 [Health Practitioners (Quality Assurance Activity—BreastSurgANZ Quality Audit) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/115-health-practitioners-quality-assurance-activitybreastsurganz-quality-audit.md)
 
-Under section 54(4) of this Act, this notice remains in force for a period of 5 years after the date in which it is issued, unless it is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-04-15
 
 [Health Practitioners (Quality Assurance Activity—ANZCA Continuing Professional Development Program) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/139-health-practitioners-quality-assurance-activityanzca-continuing-professional.md)
 
-Under section 54(4) of this Act, this notice remains in force for a period of 5 years after the date in which it is issued, unless it is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-05-10
 
 [Health Practitioners (Quality Assurance Activity—New Zealand Orthopaedic Association National Joint Registry) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/150-health-practitioners-quality-assurance-activitynew-zealand-orthopaedic.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-06-24
 
 [Health Practitioners (Quality Assurance Activity—MercyAscot Hospitals) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/225-health-practitioners-quality-assurance-activitymercyascot-hospitals-notice-2014.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-07-15
 
 [Health Practitioners (Quality Assurance Activity—Bi\_National Colorectal Cancer Audit) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/240-health-practitioners-quality-assurance-activitybi-national-colorectal-cancer.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-08-28
 
 [Health Practitioners (Quality Assurance Activity—Royal Australian and New Zealand College of Psychiatrists' Peer Review Groups) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/258-health-practitioners-quality-assurance-activityroyal-australian-and-new-zealand.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless is is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-08-08
 
 [Health Practitioners (Quality Assurance Activity—Central Otago Health Services Limited) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/286-health-practitioners-quality-assurance-activitycentral-otago-health-services.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-08-25
 
 [Health Practitioners (Quality Assurance Activity—Royal Australasian College of Physicians MyCPD) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/289-health-practitioners-quality-assurance-activityroyal-australasian-college-of.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-09-05
 
 [Health Practitioners (Quality Assurance Activity—Australasian College for Emergency Medicine) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/307-health-practitioners-quality-assurance-activityaustralasian-college-for.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-09-15
 
 [Health Practitioners (Quality Assurance Activity—The Royal Australian and New Zealand College of Radiologists Radiology Events Register) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/308-health-practitioners-quality-assurance-activitythe-royal-australian-and-new.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-09-15
 
 [Health Practitioners (Quality Assurance Activity—Taranaki DHB) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/309-health-practitioners-quality-assurance-activitytaranaki-dhb-notice-2014.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2019-09-15
 
 [Health Practitioners (Quality Assurance Activity—Waikato DHB) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/310-health-practitioners-quality-assurance-activitywaikato-dhb-notice-2014.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2020-02-12
 
 [Health Practitioners (Quality Assurance Activity—Records Review Study) Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/23-health-practitioners-quality-assurance-activityrecords-review-study-notice-2015.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2020-02-19
 
 [Health Practitioners (Quality Assurance Activity—Pinnacle Incorporated Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/27-health-practitioners-quality-assurance-activitypinnacle-incorporated-notice-2015.md)
 
-This notice is revoked at the end of the period for which it remains in force under section 54(4) of the Health Practitioners Competence Assurance Act 2003, unless it is revoked before then.
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(4): replaced, on 17 December 2016, by [section 57](../2016/104-statutes-amendment-act-2016.md#DLM6623824) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 54(4A): inserted, on 17 December 2016, by [section 57](../2016/104-statutes-amendment-act-2016.md#DLM6623824) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM203853"></a>
 
@@ -5553,13 +5562,15 @@ This is a reprint of the Health Practitioners Competence Assurance Act 2003 that
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 15](../2016/104-statutes-amendment-act-2016.md#DLM6623821)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
