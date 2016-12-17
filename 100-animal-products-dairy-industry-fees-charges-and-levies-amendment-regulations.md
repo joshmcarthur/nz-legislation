@@ -10,7 +10,9 @@ gazetted: "2016-05-19"
 
 # Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/100/en/2016-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/100/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 December 2016
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 16th day of May 2016
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 These regulations are made under [sections 117](../../../act/public/1999/93-animal-products-act-1999.md#DLM35723), [118](../../../act/public/1999/93-animal-products-act-1999.md#DLM35725), and [166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999—
 
@@ -38,6 +46,12 @@ These regulations are the Animal Products (Dairy Industry Fees, Charges, and Lev
 #### 2 Commencement
 
 These regulations come into force on 1 July 2016.
+
+<details><summary>Amendment history</summary>
+
+- Regulations: confirmed, on 17 December 2016, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/103-subordinate-legislation-confirmation-act-2016.md) of the Subordinate Legislation Confirmation Act 2016 (2016 No 103).
+
+</details>
 
 <a id="DLM6836731"></a>
 
@@ -142,4 +156,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 19 May 2016.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation Confirmation Act 2016 (2016 No 103): [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/103-subordinate-legislation-confirmation-act-2016.md)
