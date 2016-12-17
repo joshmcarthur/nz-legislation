@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 19 August 2000
 
@@ -5780,7 +5780,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (f) that the employee has been subject to duress in the employee's employment in relation to membership or non-membership of a union or employees organisation; or
 - (g) that the employee's employer has failed to comply with a requirement of [Part 6A](#DLM59172); or
 - (h) that the employee has been disadvantaged by the employee’s employment agreement not being in accordance with [section 67C](#DLM6803000), [67D](#DLM6803002), [67G](#DLM6803008), or [67H](#DLM6803010); or
-- (i) that the employee’s employer has contravened [section 67F](#DLM6803005) or [67G(4)](#DLM6803008).
+- (i) that the employee’s employer has contravened [section 67F](#DLM6803005) or [67G(3)](#DLM6803008).
 - (j) that the employee’s employer has, in relation to the employee,—
   - (i) engaged in adverse conduct for a prohibited health and safety reason; or
   - (ii) contravened [section 92](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977030) of the Health and Safety at Work Act 2015 (which prohibits coercion or inducement).
@@ -5803,6 +5803,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - Section 103(1)(g): amended, on 10 September 2008, by [section 7(1)](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1574602) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
 - Section 103(1)(h): replaced, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 103(1)(i): inserted, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 103(1)(i): amended, on 17 December 2016, by [section 44](../2016/104-statutes-amendment-act-2016.md#DLM6875704) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 103(1)(j): inserted, on 4 April 2016, by [section 5](../2015/73-employment-relations-amendment-act-2015.md#DLM6565309) of the Employment Relations Amendment Act 2015 (2015 No 73) (as amended by the Employment Relations Amendment Act 2016 (2016 No 9)).
 
 </details>
@@ -12571,6 +12572,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 11](../2016/104-statutes-amendment-act-2016.md#DLM6875701)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
