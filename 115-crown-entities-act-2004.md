@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 21 December 2004
 
@@ -1777,7 +1777,7 @@ A direction may be given requiring that all Crown entities comply with e-governm
   - (i) the group is made up of at least 3 Crown entities; and
   - (ii) the entities in the group have in common at least 1 significant characteristic that relates to the direction (for example, the characteristic could relate to the Crown entities' asset holdings or presence in a region).
 
-(2A) For the purposes of subsection (2)(a), companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989 may be treated as a category of Crown entities.
+(2A) For the purposes of subsection (2)(a) and (c), companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989 may be treated as a category of Crown entities.
 
 (3) No direction may be given under this section to Crown entity subsidiaries.
 
@@ -1788,6 +1788,7 @@ A direction may be given requiring that all Crown entities comply with e-governm
 - Section 107(2)(b): amended, on 18 July 2013, by [section 21(3)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(2)(c): inserted, on 18 July 2013, by [section 21(4)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 107(2A): inserted, on 18 July 2013, by [section 21(5)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326953) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 107(2A): amended, on 17 December 2016, by [section 39](../2016/104-statutes-amendment-act-2016.md#DLM6623797) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -1830,11 +1831,19 @@ A direction under [section 107](#DLM330355) comes into force 15 sitting days aft
 
 #### 110 Obligation to give effect to direction
 
-Every Crown entity within the category or type or group of Crown entities to which the direction is given must give effect to the direction as soon as it comes into force under [section 109](#DLM330357).
+(1) Every Crown entity within the category or type or group of Crown entities to which a direction is given under [section 107](#DLM330355) must give effect to the direction on—
+
+- (a) the date on which the direction comes into force under [section 109](#DLM330357); or
+- (b) any later date specified in the direction in relation to that Crown entity or to the category or type or group of Crown entities to which the Crown entity belongs.
+
+(2) If a Crown entity is established on or after the date on which a direction is given under [section 107](#DLM330355) (a **new Crown entity**) and the direction was given to a category or type of Crown entities to which the new Crown entity belongs, the new Crown entity must give effect to the direction on—
+
+- (a) the date on which the new Crown entity is established; or
+- (b) any later date on which a Crown entity within that category or type of Crown entity must give effect to the direction in accordance with subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 110: amended, on 18 July 2013, by [section 24](../2013/51-crown-entities-amendment-act-2013.md#DLM5326956) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 110: replaced, on 17 December 2016, by [section 40](../2016/104-statutes-amendment-act-2016.md#DLM6623798) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -2449,11 +2458,12 @@ The purpose of a statement of intent is to promote the public accountability of 
 
 - (a) the responsible Minister must, as soon as practicable after granting the extension or waiver, notify the Crown entity of the extension or waiver and the Minister's reasons for granting it; and
 - (b) the Crown entity must, as soon as practicable after receiving notice under paragraph (a), publish notice of the extension or waiver, and the Minister's reasons for granting it, on an Internet site maintained by or on behalf of the Crown entity; and
-- (c) the Crown entity must include, in the next annual report that it provides to its responsible Minister for presentation to the House of Representatives under [section 150](#DLM330552), a statement of the exemption or waiver and the Minister's reasons for granting it.
+- (c) the Crown entity must include, in the next annual report that it provides to its responsible Minister for presentation to the House of Representatives under [section 150](#DLM330552), a statement of the extension or waiver and the Minister's reasons for granting it.
 
 <details><summary>Amendment history</summary>
 
 - Section 139B: inserted, on 1 July 2014, by [section 49](../2013/51-crown-entities-amendment-act-2013.md#DLM5326992) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 139B(4)(c): amended, on 17 December 2016, by [section 41](../2016/104-statutes-amendment-act-2016.md#DLM6623801) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -2959,7 +2969,7 @@ Ministers may participate in determining the contents of statements of performan
 
 (2) However, if the final statement of performance expectations relates to a period commencing on or after the next Budget day, the responsible Minister may require the Crown entity not to publish the statement in the pre-Budget period.
 
-(3) The responsible Minister (or another entity's responsible Minister, if subsection (5) applies) must present a copy of the final statement of performance expectations to the House of Representatives—
+(3) The responsible Minister (or another Minister, if subsection (5) applies) must present a copy of the final statement of performance expectations to the House of Representatives—
 
 - (a) in the same document as the entity's annual report for the previous financial year (*see* [section 150](#DLM330552)); or
 - (b) in any other document presented on or before the date on which the annual report described in paragraph (a) is presented.
@@ -2974,6 +2984,7 @@ Ministers may participate in determining the contents of statements of performan
 <details><summary>Amendment history</summary>
 
 - Section 149L: inserted, on 1 July 2014, by [section 58](../2013/51-crown-entities-amendment-act-2013.md#DLM5327106) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 149L(3): amended, on 17 December 2016, by [section 42](../2016/104-statutes-amendment-act-2016.md#DLM6623802) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -4907,6 +4918,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 10](../2016/104-statutes-amendment-act-2016.md#DLM6623794)
 
 Education Legislation Act 2016 (2016 No 72): [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
