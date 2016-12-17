@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 27 May 1989
 
@@ -2684,7 +2684,7 @@ Where the court makes an order under [section 110](#DLM150441) appointing the ch
 
 (2) Where a special guardianship order specifies the access and other rights of any existing guardian,—
 
-- (a) no existing guardian may apply for an order under [section 121(2)(c) or (d)](#DLM150478) concerning his or her access or other rights in relation to the child or young person, but any other parent or person may apply for orders under that section in relation to the child or young person, as if the special guardian were a sole guardian; and
+- (a) no existing guardian may apply for an order under [section 121(2)(d) or (e)](#DLM150478) concerning his or her access or other rights in relation to the child or young person, but any other parent or person may apply for orders under that section in relation to the child or young person, as if the special guardian were a sole guardian; and
 - (b) [section 122](#DLM150481) applies to any access rights specified in the order as if those access rights had been granted by an order made under [section 121](#DLM150478).
 
 (3) If a person who is appointed as the sole guardian of a child or young person is also appointed as a special guardian, the provisions of this Act relating to sole guardians apply, except that—
@@ -2713,6 +2713,7 @@ Where the court makes an order under [section 110](#DLM150441) appointing the ch
 <details><summary>Amendment history</summary>
 
 - Section 113B: inserted, on 30 June 2016, by [section 22](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110551) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 113B(2)(a): amended, on 17 December 2016, by [section 13](../2016/104-statutes-amendment-act-2016.md#DLM6623756) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -3381,7 +3382,7 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 - (a) in the case of a child who is under 7 years of age, 6 months:
 - (b) in the case of any other child or any young person, 12 months.
 
-(3) An agreement made under subsection (1)(d) may be entered into for any period of up to 12 months and may, if approved by a family group conference convened for the purpose, be extended by any further periods of up to 12 months.
+(3) An agreement made under subsection (1)(d) may be entered into for any period of up to 12 months and may, if approved by a family group conference, be extended by any further periods of up to 12 months.
 
 <details><summary>Amendment history</summary>
 
@@ -3392,6 +3393,7 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 - Section 140(1)(d): inserted, on 30 June 2016, by [section 27(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110561) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 140(2): amended, on 30 June 2016, by [section 27(3)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110561) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 140(3): inserted, on 30 June 2016, by [section 27(4)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110561) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 140(3): amended, on 17 December 2016, by [section 14](../2016/104-statutes-amendment-act-2016.md#DLM6623757) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -3487,7 +3489,7 @@ unless that child or young person consents in writing to the making of the agree
 
 <a id="DLM151043"></a>
 
-#### 145 Agreement not to be made without approval of family group conference
+#### 145 Agreement not to be made, extended, or terminated without approval of family group conference
 
 (1) No agreement may be made under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) unless, before the agreement is made,—
 
@@ -3499,21 +3501,25 @@ unless that child or young person consents in writing to the making of the agree
   - (ii) in the case of a proposed agreement under [section 141](#DLM151029) or [142](#DLM151035), that the family group conference has thoroughly explored the matters referred to in paragraph (b); and
   - (iii) in all cases, that the co-ordinator is satisfied that, having regard to the objects, considerations, and principles in [sections 4](#DLM149438), [5](#DLM149440), [6](#DLM149441), and [13](#DLM149454), the agreement is an appropriate care option for the child or young person.
 
-(2) A care and protection co-ordinator must convene or reconvene a family group conference for the purpose of considering—
+(2) A care and protection co-ordinator must convene or reconvene a family group conference if it is proposed that—
 
-- (a) whether an agreement should be entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) in relation to any child or young person:
-- (b) whether an agreement entered into under [section 141](#DLM151029) or [section 142](#DLM151035) should be extended or terminated:
-- (c) whether an agreement entered into under [section 140(1)(d)](#DLM151026) for the purpose of assisting a young person to achieve independence should be extended or terminated.
+- (a) an agreement be entered into under [section 140(1)](#DLM151026), [141(2)](#DLM151029), or [142(2)](#DLM151035); or
+- (b) an agreement entered into under [section 140(1)(d)](#DLM151026), [141(2)](#DLM151029), or [142(2)](#DLM151035) be extended; or
+- (c) an agreement entered into under [section 140(1)(d)](#DLM151026), [141(2)](#DLM151029), or [142(2)](#DLM151035) be terminated other than in the manner specified in the agreement in accordance with [section 146(1)(c)](#DLM151044).
 
-(3) The provisions of [sections 20 to 36](#DLM149478) shall apply with all necessary modifications with respect to the convening or reconvening of a family group conference for the purposes of this section.
+(3) If a family group conference has been convened or reconvened other than under subsection (2) in relation to a child or young person, the conference may consider a proposal referred to in subsection (2) concerning the child or young person as if the conference had been convened or reconvened under that subsection.
+
+(4) To the extent that they are relevant, [sections 20 to 36](#DLM149478), with all necessary modifications, apply to the convening or reconvening of a family group conference under subsection (2).
 
 <details><summary>Amendment history</summary>
 
+- Section 145 heading: amended, on 17 December 2016, by [section 15(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623758) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 145(1)(b): replaced, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 145(1)(c): replaced, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 145(1)(d): inserted, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
-- Section 145(2): amended, on 1 July 2014, by [section 29(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
-- Section 145(2)(c): inserted, on 30 June 2016, by [section 29(3)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 145(2): replaced, on 17 December 2016, by [section 15(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623758) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 145(3): replaced, on 17 December 2016, by [section 15(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623758) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 145(4): inserted, on 17 December 2016, by [section 15(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623758) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -12635,6 +12641,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 4](../2016/104-statutes-amendment-act-2016.md#DLM6623753)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
