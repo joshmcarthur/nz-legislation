@@ -2,16 +2,16 @@
 title: "Airport Authorities Act 1966"
 work: "act/public/1966/51"
 number: "1966 No 51"
-assent: "1966-10-19"
+assent: "1966-10-18"
 ---
 
 <a id="DLM379823"></a>
 
 # Airport Authorities Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 17 December 2016
 
 **Assent:** 19 October 1966
 
@@ -497,7 +497,7 @@ Subject to the provisions of this section, any local authority may, for the purp
 - (d) prescribing precautions to be taken for the protection of persons or property from accident or damage:
 - (e) regulating traffic, whether pedestrian or vehicular, and the provision and use of parking places for vehicles at the airport:
 - (f) prescribing the times, terms, and conditions upon which the public may enter or be in or upon the airport:
-- (ff) providing for the establishing and maintaining of facilities at the airport for the reception and storage of lost property, and, after the insertion of suitable advertisements in a newspaper circulating in the district where the airport is situated, providing for the sale by way of auction of any such property that is unclaimed after being held by the authority for not less than 3 months:
+- (ff) providing for the establishing and maintaining of facilities at the airport for the reception and storage of lost property, and, after publicising the sale in what the authority considers to be a fair and reasonable manner, providing for the sale by way of auction of any such property that is unclaimed after being held by the authority for not less than 3 months:
 
   provided that in the case of lost property which is perishable or valueless the bylaws may provide for the disposal of the property in such manner as may be determined by the authority:
 
@@ -542,6 +542,7 @@ provided that an airport authority which is an airport company shall not have th
 <details><summary>Amendment history</summary>
 
 - Section 9(1)(ff): inserted, on 13 December 1968, by section 2(1) of the Airport Authorities Amendment Act 1968 (1968 No 66).
+- Section 9(1)(ff): amended, on 17 December 2016, by [section 6](../2016/104-statutes-amendment-act-2016.md#DLM7017910) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 9(1)(h): amended, on 1 February 1998, by [section 8(1)](../1996/93-airport-authorities-amendment-act-1996.md#DLM403224) of the Airport Authorities Amendment Act 1996 (1996 No 93).
 - Section 9(1)(i): amended, on 1 February 1998, by [section 8(1)](../1996/93-airport-authorities-amendment-act-1996.md#DLM403224) of the Airport Authorities Amendment Act 1996 (1996 No 93).
 - Section 9(1)(ia): inserted, on 1 September 1990, by [section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
@@ -705,6 +706,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 2](../2016/104-statutes-amendment-act-2016.md#DLM7017908)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
