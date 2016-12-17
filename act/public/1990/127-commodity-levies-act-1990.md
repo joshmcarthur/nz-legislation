@@ -9,9 +9,9 @@ assent: "1990-09-07"
 
 # Commodity Levies Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 7 September 1990
 
@@ -121,6 +121,18 @@ in farms, forests, gardens, orchards, waters, or the wild.
 - Section 2(1) **supporter**: inserted, on 29 September 1993, by section 2(2) of the Commodity Levies Amendment Act 1993 (1993 No 151).
 - Section 2(1) **thing**: inserted, on 15 December 1995, by [section 2](../1995/85-commodity-levies-amendment-act-1995.md#DLM371918) of the Commodity Levies Amendment Act 1995 (1995 No 85).
 - Section 2(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
+
+<a id="DLM7074201"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7074208) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 17 December 2016, by [section 17](../2016/104-statutes-amendment-act-2016.md#DLM6623764) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -416,35 +428,59 @@ Every levy order shall provide for—
 
 the Minister on whose recommendation it was made shall, by notice published in the *Gazette* at least 6 months before the time at which the order may be revoked by [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, indicate the Minister's intentions with regard to its continuing in force.
 
-2017-01-01
+2021-01-01
 
-[Wine (Non-grape Wine Levy) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/260-wine-non-grape-wine-levy-order-2015.md)
+[Commodity Levies (Blackcurrants) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/213-commodity-levies-blackcurrants-order-2019.md)
 
-This order deemed to be revoked with the close of 31 December 2016, unless it has been confirmed by an Act of Parliament passed on or before that day.
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
 
-2017-01-01
+2021-01-01
 
-[Commodity Levies (Meat) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/307-commodity-levies-meat-order-2015.md)
+[Commodity Levies (Harvested Wood Material) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/232-commodity-levies-harvested-wood-material-order-2019.md)
 
-This order deemed revoked on close of 31 December 2016, unless confirmed prior to that date.
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
 
-2017-07-01
+2021-01-01
 
-[Commodity Levies (Winegrapes) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/114-commodity-levies-winegrapes-order-2016.md)
+[Commodity Levies (Citrus Fruit) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/295-commodity-levies-citrus-fruit-order-2019.md)
 
-This order deemed revoked on close of 30 June 2017, unless confirmed prior to that date.
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
 
-2017-07-01
+2021-01-01
 
-[Wine (Grape Wine Levy) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/113-wine-grape-wine-levy-order-2016.md)
+[Commodity Levies (Milksolids) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md)
 
-This order deemed revoked on close of 30 June 2017, unless confirmed prior to that date.
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
 
-2018-01-01
+2021-07-01
 
-[Commodity Levies (Eggs) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/210-commodity-levies-eggs-order-2016.md)
+[Commodity Levies (Strawberries) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/25-commodity-levies-strawberries-order-2020.md)
 
-This order deemed revoked on close of 31 December 2017, unless confirmed prior to that date.
+This order deemed revoked on close of 30 June 2021 unless confirmed prior to that date.
+
+2021-07-01
+
+[Commodity Levies (Wheat Grain) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/86-commodity-levies-wheat-grain-order-2020.md)
+
+This order deemed revoked on close of 30 June 2021 unless confirmed prior to that date.
+
+2021-07-01
+
+[Commodity Levies (Passionfruit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/140-commodity-levies-passionfruit-order-2020.md)
+
+This order deemed revoked on close of 30 June 2021 unless confirmed prior to that date.
+
+2021-07-01
+
+[Commodity Levies (Summerfruit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/141-commodity-levies-summerfruit-order-2020.md)
+
+This order deemed revoked on close of 30 June 2021 unless confirmed prior to that date.
+
+2021-07-01
+
+[Commodity Levies (Non\_proprietary and Uncertified Herbage Seeds) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md)
+
+This order deemed revoked on close of 30 June 2021 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -458,18 +494,18 @@ This order deemed revoked on close of 31 December 2017, unless confirmed prior t
 
 <a id="DLM227338"></a>
 
-#### 13 Levy orders to expire after 6 years
+#### 13 Levy orders in force no more than 6 years unless extended
 
-(1) Subject to subsection (2), a levy order shall be deemed to have been revoked with the close of the sixth anniversary of the day before the day on which it was made, unless—
+(1) A levy order is in force for a period of 6 years and, unless extended under subsection (2) or sooner revoked, is revoked at the end of that 6-year period.
 
-- (a) it has been revoked (or has been deemed to have been revoked) with effect on or before the sixth anniversary of the day on which it was made; or
-- (b) it has ceased to have effect on or before the sixth anniversary of the day on which it was made, by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+(2) The Governor-General may extend the period for which a levy order is in force by a specified period of not more than 5 years by Order in Council made—
 
-(2) Subject to subsection (3), the Governor-General may, by Order in Council made at least 12 months before the day on which the order concerned would otherwise be deemed under subsection (1) to have been revoked, extend for a specified period (of not more than 5 years) the currency of a levy order that is then in force; and in that case (subject to subsection (3)), the order shall not be deemed under subsection (1) to have been revoked until the extended period has expired.
+- (a) on the recommendation of a Minister, given after complying with the requirements of [section 5](#DLM227327) (except section 5(1)(b)); and
+- (b) at least 12 months before the levy order would otherwise be revoked.
 
-(3) Where the currency of a levy order has been extended under subsection (2), it may from time to time be further extended under that subsection.
+(3) The Governor-General may make multiple Orders in Council under subsection (2) in respect of the same levy order.
 
-(4) [Section 12](#DLM227337) and, except for subsection (1)(b), [section 5](#DLM227327) apply to the making of an order under subsection (2) of this section.
+(4) [Section 12](#DLM227337) applies to a levy order that is extended under subsection (2) as if the extension is the making of the order.
 
 2020-02-24
 
@@ -543,9 +579,177 @@ If confirmed, it will be deemed to be revoked at the end of 29 May 2022 unless r
 
 If confirmed, it will be deemed to be revoked with the close of the sixth anniversary of the day before the day on which it was made. (Made date=19 September 2016)
 
+2024-02-28
+
+[Commodity Levies (Kiwifruit) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/282-commodity-levies-kiwifruit-order-2017.md)
+
+If confirmed \[this has now been confirmed 2018 No 56, section 10(a)\] it will be deemed to be revoked with the close of the sixth anniversary of its coming into force (In force date=27 Feb 2018), unless revoked or extended before then. s 13(1)
+
+2024-02-25
+
+[Commodity Levies (Rock Lobster) Amendment Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/295-commodity-levies-rock-lobster-amendment-order-2017.md)
+
+If confirmed \[this has now been confirmed 2018 No 56, section 10(b)\], it will be deemed to be revoked at the close of 24 February 2024, unless revoked earlier or further extended.
+
+2024-02-25
+
+[Commodity Levies (Paua) Amendment Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/296-commodity-levies-paua-amendment-order-2017.md)
+
+If confirmed \[this has now been confirmed 2018 No 56, section 10(c)\], it will be deemed to be revoked at the close of 24 February 2024, unless revoked earlier or further extended.
+
+2024-07-01
+
+[Commodity Levies (Arable Crops) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/81-commodity-levies-arable-crops-order-2018.md)
+
+If confirmed \[this has now been confirmed 2018 No 56, section 10(d)\], it will be deemed to be revoked at the close of 30 June 2024, unless revoked earlier or further extended.
+
+2024-07-01
+
+[Commodity Levies (Maize) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/82-commodity-levies-maize-order-2018.md)
+
+If confirmed \[this has now been confirmed 2018 No 56, section 10(e)\], it will be deemed to be revoked at the close of 30 June 2024, unless revoked earlier or further extended.
+
+2024-07-01
+
+[Commodity Levies (Cereal Silage) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/83-commodity-levies-cereal-silage-order-2018.md)
+
+If confirmed \[this has now been confirmed 2018 No 56, section 10(f)\], it will be deemed to be revoked at the close of 30 June 2024, unless revoked earlier or further extended.
+
+2024-07-22
+
+[Commodity Levies (Asparagus) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/88-commodity-levies-asparagus-order-2018.md)
+
+If confirmed \[this has now been confirmed 2018 No 56, section 10(g)\], it will be deemed to be revoked at the close of 21 July 2024, unless revoked earlier or further extended.
+
+2024-10-01
+
+[Commodity Levies (Foveaux Strait Dredge Oysters) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/117-commodity-levies-foveaux-strait-dredge-oysters-order-2018.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(a)\] it will be deemed to be revoked at the close of 30 September 2024, unless revoked earlier or further extended.
+
+2024-09-07
+
+[Commodity Levies (Paeonies) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/130-commodity-levies-paeonies-order-2018.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(b)\] it will be deemed to be revoked at the close of 6 September 2024, unless revoked earlier or further extended.
+
+2024-12-06
+
+[Commodity Levies (Summerfruit) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(c)\] it will be deemed to be revoked at the close of 5 December 2024, unless revoked earlier or further extended.
+
+2025-01-17
+
+[Commodity Levies (Apples and Pears) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/274-commodity-levies-apples-and-pears-order-2018.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(d)\] it will be deemed to be revoked at the close of 16 January 2025, unless revoked earlier or further extended.
+
+2025-04-01
+
+[Commodity Levies (Vegetables and Fruit) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/39-commodity-levies-vegetables-and-fruit-order-2019.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(e)\] it will be deemed to be revoked at the close of 31 March 2025, unless revoked earlier or further extended.
+
+2025-04-01
+
+[Commodity Levies (Process Vegetables) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/40-commodity-levies-process-vegetables-order-2019.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(f)\] it will be deemed to be revoked at the close of 31 March 2025, unless revoked earlier or further extended.
+
+2025-04-01
+
+[Commodity Levies (Fresh Vegetables) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/41-commodity-levies-fresh-vegetables-order-2019.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(g)\] it will be deemed to be revoked at the close of 31 March 2025, unless revoked earlier or further extended.
+
+2025-04-01
+
+[Commodity Levies (Fresh Tomatoes) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/42-commodity-levies-fresh-tomatoes-order-2019.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(h)\] it will be deemed to be revoked at the close of 31 March 2025, unless revoked earlier or further extended.
+
+2025-05-12
+
+[Commodity Levies (Onions) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/43-commodity-levies-onions-order-2019.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(i)\] unless revoked earlier or further extended. Note: I have changed the expiry date to 12 May 2025 as the Explanatory note reads “If this order is confirmed, it will be revoked 12 May 2025”
+
+2025-06-09
+
+[Commodity Levies (Avocados) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/86-commodity-levies-avocados-order-2019.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(j)\] this order will be deemed to be revoked on 9 June 2025, unless revoked earlier or further extended.
+
+2025-06-09
+
+[Commodity Levies (Potatoes) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/87-commodity-levies-potatoes-order-2019.md)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(k)\] this order will be deemed to be revoked on 9 June 2025, unless revoked earlier or further extended.
+
+2025-06-14
+
+[Commodity Levies (Mussels, Oysters, and Salmon) Order 2019](../../../secondary-legislation/pco-drafted/2019/100-commodity-levies-mussels-oysters-and-salmon-order-2019.md#LMS193715)
+
+If confirmed, \[order confirmed 20 December 2019 by Subordinate Legislation Confirmation Act 2019 by section 12(l)\] this order will be deemed to be revoked on the close of 13 June 2025, unless revoked earlier or further extended.
+
+2025-09-29
+
+[Commodity Levies (Blackcurrants) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/213-commodity-levies-blackcurrants-order-2019.md)
+
+If confirmed, this order will be deemed to be revoked on 29 September 2025, unless revoked earlier or further extended.
+
+2025-11-18
+
+[Commodity Levies (Harvested Wood Material) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/232-commodity-levies-harvested-wood-material-order-2019.md)
+
+If confirmed, this order will be deemed to be revoked on the close of 17 November 2025, unless revoked earlier or further extended.
+
+2026-02-24
+
+[Commodity Levies (Citrus Fruit) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/295-commodity-levies-citrus-fruit-order-2019.md)
+
+If confirmed, this order will be deemed to be revoked at the close of 23 February 2026, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence \]
+
+2026-04-01
+
+[Commodity Levies (Strawberries) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/25-commodity-levies-strawberries-order-2020.md)
+
+If confirmed this order will be deemed to be revoked at the close of 31 March 2026, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence \]
+
+2026-08-11
+
+[Commodity Levies (Wheat Grain) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/86-commodity-levies-wheat-grain-order-2020.md)
+
+If confirmed this order will be deemed to be revoked at the close of 10 August 2026, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence \]
+
+2026-08-11
+
+[Commodity Levies (Passionfruit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/140-commodity-levies-passionfruit-order-2020.md)
+
+If confirmed this order will be deemed to be revoked at the close of 10 August 2026, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence \]
+
+2026-08-18
+
+[Commodity Levies (Summerfruit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/141-commodity-levies-summerfruit-order-2020.md)
+
+If confirmed this order will be deemed to be revoked at the close of 17 August 2026, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence \]
+
+2026-12-01
+
+[Commodity Levies (Milksolids) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md)
+
+If confirmed this order will be deemed to be revoked at the close of 30 November 2026, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence \]
+
+2026-12-08
+
+[Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md)
+
+If confirmed this order will be deemed to be revoked at the close of 7 December 2026, unless revoked earlier or further extended. \[note: differs from exp note wording; interpretation of Act took precedence \]
+
 <details><summary>Amendment history</summary>
 
-- Section 13(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 13: replaced, on 17 December 2016, by [section 18](../2016/104-statutes-amendment-act-2016.md#DLM6623766) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -817,6 +1021,28 @@ the organisation shall, to the extent that the enactment and subsection (3) impo
 
 </details>
 
+<a id="DLM7074208"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#DLM7074201)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 17 December 2016, by [section 19](../2016/104-statutes-amendment-act-2016.md#DLM6623768) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
+
+<a id="DLM7074209"></a>
+
+### Part 1 Provision relating to Part 5 of Statutes Amendment Act 2016
+
+<a id="DLM7074210"></a>
+
+###### Part 5 of Statutes Amendment Act 2016 has no effect in relation to levy orders made before its commencement
+
+This Act continues to apply, as if [Part 5](../2016/104-statutes-amendment-act-2016.md#DLM6623761) of the Statutes Amendment Act 2016 were not in force, to a levy order made before the commencement of that Act.
+
 <a id="DLM227360"></a>
 
 ## Schedule Form of search warrant
@@ -844,6 +1070,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 5](../2016/104-statutes-amendment-act-2016.md#DLM6623761)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
