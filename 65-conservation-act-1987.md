@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2014
+**Version as at:** 17 December 2016
 
 **Assent:** 31 March 1987
 
@@ -5121,9 +5121,9 @@ issue permits for hunting in the area or any specified part of it.
 - (b) molests or pursues any animal in a conservation area; or
 - (c) captures, kills, poisons, tranquillises, traps, or immobilises by any means, any animal in a conservation area; or
 - (d) has in possession in any conservation area any animal or animal product; or
-- (e) whether or not any animal or animal product is taken, takes or uses in or over any conservation area any aircraft, dog, hunting weapon, net, poison, ship, snare, or vehicle, for the purpose of molesting, pursuing, capturing, killing, poisoning, tranquillising, trapping, or immobilising, by any means, any animal; or
+- (e) whether or not any animal or animal product is taken, takes or uses in or over any conservation area any aircraft, dog, hunting weapon, net, trap, poison, ship, snare, or vehicle, for the purpose of molesting, pursuing, capturing, killing, poisoning, tranquillising, trapping, or immobilising, by any means, any animal; or
 - (f) takes any animal product in a conservation area; or
-- (g) whether or not any animal product is taken, takes or uses in or over any conservation area any aircraft, dog, net, ship, or vehicle, for the purpose of taking any animal product; or
+- (g) whether or not any animal product is taken, takes or uses in or over any conservation area any aircraft, dog, net, trap, ship, or vehicle, for the purpose of taking any animal product; or
 - (h) enters any conservation area with a hunting weapon, net, trap, or snare, or with poison; or
 - (i) sets any net, trap, or snare, on any conservation area; or
 - (j) allows any animal to molest, pursue, or kill, any animal, in a conservation area.
@@ -5139,6 +5139,8 @@ issue permits for hunting in the area or any specified part of it.
 <details><summary>Amendment history</summary>
 
 - Section 38(4): amended, on 2 May 1996, by section 4 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 38(4)(e): amended, on 17 December 2016, by [section 26](../2016/104-statutes-amendment-act-2016.md#DLM6623778) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 38(4)(g): amended, on 17 December 2016, by [section 26](../2016/104-statutes-amendment-act-2016.md#DLM6623778) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -7157,6 +7159,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 8](../2016/104-statutes-amendment-act-2016.md#DLM6623775)
 
 Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): [section 163](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322752)
 
