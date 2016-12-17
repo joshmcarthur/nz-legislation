@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 8 December 1998
 
@@ -3004,8 +3004,8 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 (1) A driver must—
 
-- (a) retain a logbook required to be maintained by that driver under [section 30ZF](#DLM434629) for a period of 36 months after the date of the last entry in that logbook; and
-- (b) in the case of a driver who is an employee, deliver a copy of each completed logbook record to the driver's employer within 14 days after completing that record, and the employer must retain the copy of each logbook record for a period of 36 months from the date of the record.
+- (a) retain a logbook required to be maintained by that driver under [section 30ZF](#DLM434629) for a period of 12 months after the date of the last entry in that logbook; and
+- (b) in the case of a driver who is an employee, deliver a copy of each completed logbook record to the driver's employer within 14 days after completing that record, and the employer must retain the copy of each logbook record for a period of 12 months from the date of the record.
 
 (1A) Despite anything in subsection (1), if the logbook only contains entries for a light RUC vehicle (as defined in [section 5(1)](../2012/1-road-user-charges-act-2012.md#DLM3394838) of the Road User Charges Act 2012), the driver must retain the logbook only for a period of 12 months.
 
@@ -3032,8 +3032,8 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 <details><summary>Amendment history</summary>
 
 - Section 30ZH: inserted, on 1 October 2007, by [section 19](../2005/77-land-transport-amendment-act-2005.md#DLM352532) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 30ZH(1)(a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
-- Section 30ZH(1)(b): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Section 30ZH(1)(a): amended, on 17 December 2016, by [section 59](../2016/104-statutes-amendment-act-2016.md#DLM6623828) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 30ZH(1)(b): amended, on 17 December 2016, by [section 59](../2016/104-statutes-amendment-act-2016.md#DLM6623828) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 30ZH(1A): inserted, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 30ZH(2)(a): amended, on 1 October 2007, by [section 6](../2007/66-land-transport-amendment-act-2007.md#DLM968377) of the Land Transport Amendment Act 2007 (2007 No 66).
 
@@ -6612,10 +6612,10 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 #### 98 Release of vehicle after 28 days
 
-(1) On or after the close of the 28-day impoundment period, the person in respect of the vehicle, or a person authorised for the purpose by the person, or a bailiff or a constable executing a warrant to seize property under [section 94](../1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002, is entitled to remove the vehicle from storage by—
+(1) On or after the close of the 28-day impoundment period, the owner of the vehicle, or a person authorised for the purpose by the owner, or a bailiff or a constable executing a warrant to seize property under [section 94](../1957/87-summary-proceedings-act-1957.md#DLM312535) of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under [section 132](../2002/9-sentencing-act-2002.md#DLM136861) of the Sentencing Act 2002, is entitled to remove the vehicle from storage by—
 
 - (a) showing the storage provider proof of identity and either,—
-  - (i) in the case of the person in respect of the vehicle, or a person authorised for the purpose by him or her, proof of ownership of the vehicle or the owner's copy of the notice of acknowledgement of seizure and impoundment; or
+  - (i) in the case of the owner of the vehicle, or a person authorised for the purpose by him or her, proof of ownership of the vehicle or the owner's copy of the notice of acknowledgement of seizure and impoundment; or
   - (ii) in the case of a Registrar, bailiff, or constable, the warrant; and
 - (b) paying the fees and charges for towage and storage of the vehicle, or entering into an arrangement to pay those fees and charges.
 
@@ -6664,8 +6664,8 @@ the storage provider may apply to an enforcement officer authorised for the purp
 <details><summary>Amendment history</summary>
 
 - Section 98(1): substituted, on 1 December 2009, by [section 25(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 98(1): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 98(1)(a)(i): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 98(1): amended, on 17 December 2016, by [section 60(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623829) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 98(1)(a)(i): amended, on 17 December 2016, by [section 60(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623829) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 98(2): amended, on 1 December 2009, by [section 25(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(4): amended, on 1 December 2009, by [section 25(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095548) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(4)(a): amended, on 16 January 2006, by [section 52](../2005/77-land-transport-amendment-act-2005.md#DLM352934) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -7574,12 +7574,12 @@ must release the vehicle to that person immediately.
 - (a) if—
   - (i) an enforcement officer has been freshly pursuing the vehicle; or
   - (ii) it is likely that a person was about to remove, conceal, destroy, or dispose of the vehicle; or
-  - (iii) an enforcement officer believes on reasonable grounds that the vehicle was about to be used in the commission of a crime; and
+  - (iii) an enforcement officer believes on reasonable grounds that the vehicle was about to be used in the commission of an imprisonable offence (within the meaning of [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011); and
 - (b) if, because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do anything referred to in paragraph (a)(ii) or (iii).
 
 (4) For the purposes of seizing and impounding a vehicle under [section 96](#DLM435033) or [section 96A](#DLM435045) or [section 123](#DLM435118) in any case where subsection (3) does not apply, an enforcement officer may enter a building or place where a vehicle to which that section applies is being stored or kept only with the consent of the occupier or under a warrant issued under subsection (5).
 
-(5) An enforcement officer may apply, in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, to an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of that Act), for a warrant to enter a place referred to in subsection (4) and, if satisfied that there is reasonable ground for believing that a vehicle to which [section 96](#DLM435033) or [section 96A](#DLM435045) or [section 123](#DLM435118) applies is being stored or kept in the building or place, the Judge may issue a warrant authorising an enforcement officer to enter, by force if necessary, any part of the building or place, and seize and impound the vehicle.
+(5) An enforcement officer may apply, in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, to an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of that Act), for a warrant to enter a place referred to in subsection (4) and, if satisfied that there is reasonable ground for believing that a vehicle to which [section 96](#DLM435033) or [section 96A](#DLM435045) or [section 123](#DLM435118) applies is being stored or kept in the building or place, the issuing officer may issue a warrant authorising an enforcement officer to enter, by force if necessary, any part of the building or place, and seize and impound the vehicle.
 
 (6) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 apply in respect of the powers in subsections (3) and (5) (except for [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of that Part in relation to subsection (3)).
 
@@ -7591,7 +7591,9 @@ must release the vehicle to that person immediately.
 
 - Section 119(2A): inserted, on 1 October 2012, by [section 268(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(3): replaced, on 1 October 2012, by [section 268(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 119(3)(a)(iii): amended, on 17 December 2016, by [section 61(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623830) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 119(4): amended, on 1 October 2007, by [section 67(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352956) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 119(5): amended, on 17 December 2016, by [section 61(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623830) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 119(5): amended, on 1 October 2012, by [section 268(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 119(5): amended, on 1 October 2007, by [section 67(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352956) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 119(6): replaced, on 1 October 2012, by [section 268(5)](../2012/24-search-and-surveillance-act-2012.md#DLM2137013) of the Search and Surveillance Act 2012 (2012 No 24).
@@ -9136,7 +9138,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (a) standards, requirements, or recommended practices of another State or an international organisation:
 - (b) standards, requirements, or rules of the NZ Standards Organisation, or a body or organisation outside New Zealand that has functions corresponding to the functions of the NZ Standards Organisation:
 - (c) material formulated by a specialist public sector organisation or a specialist private sector organisation:
-- (d) any other material or document that, in the opinion of the Minister or the Agency, is too large or impractical to be printed as part of the rule.
+- (d) any other material or document that, in the opinion of the Minister or the Agency (as the case may be), is too large or impractical to be printed as part of the rule.
 
 (2) Material may be incorporated by reference in a rule—
 
@@ -9173,6 +9175,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 - Section 165: substituted, on 10 May 2011, by [section 86](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231270) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 165(1)(b): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 165(1)(d): amended, on 17 December 2016, by [section 62](../2016/104-statutes-amendment-act-2016.md#DLM6623831) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 165(7): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 165(8): repealed, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 165(9): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
@@ -11752,12 +11755,6 @@ An enforcement authority may, in relation to infringement offences against regul
 
 (8) *\[Repealed\]*
 
-2017-07-01
-
-[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2016](../../../secondary-legislation/pco-drafted/2016/25-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6727418)
-
-Revoked on close of 30 June 2017 unless earlier confirmed by Act of Parliament
-
 <details><summary>Amendment history</summary>
 
 - Section 270: added, on 29 June 2009, by [section 32(16)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -12279,6 +12276,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 16](../2016/104-statutes-amendment-act-2016.md#DLM6623825)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
