@@ -2,16 +2,16 @@
 title: "Misuse of Drugs Act 1975"
 work: "act/public/1975/116"
 number: "1975 No 116"
-assent: "1975-10-10"
+assent: "1975-10-09"
 ---
 
 <a id="DLM436100"></a>
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2015
+**Version as at:** 17 December 2016
 
 **Assent:** 10 October 1975
 
@@ -1150,7 +1150,7 @@ that person is liable on conviction to imprisonment for a term not exceeding 3 m
 - (a) in the case of a medical practitioner, except on the recommendation of the Medical Council of New Zealand; or
 - (b) in the case of a dentist, except on the recommendation of the Dental Council of New Zealand; or
 - (c) in the case of a veterinarian, except on the recommendation of the Veterinary Council of New Zealand; or
-- (ca) in the case of a midwife, except on the recommendation of the Nursing Council of New Zealand; or
+- (ca) in the case of a midwife, except on the recommendation of the Midwifery Council; or
 - (d) in the case of a pharmacist, except on the recommendation of the Pharmacy Council; or
 - (da) in the case of a nurse practitioner, except on the recommendation of the Nursing Council; or
 - (db) in the case of an optometrist, except on the recommendation of the Optometrists and Dispensing Opticians Board; or
@@ -1182,6 +1182,7 @@ SR 1966/82 rr 13(2), 21, 35
 - Section 23(1)(aa): repealed, on 1 July 2014, by [section 44(2)](../2013/141-medicines-amendment-act-2013.md#DLM4640417) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 23(2)(c): amended, on 22 December 2005, by [section 105](../2005/126-veterinarians-act-2005.md#DLM364675) of the Veterinarians Act 2005 (2005 No 126).
 - Section 23(2)(ca): inserted, on 28 August 1990, by section 16(2) of the Nurses Amendment Act 1990 (1990 No 107).
+- Section 23(2)(ca): amended, on 17 December 2016, by [section 68](../2016/104-statutes-amendment-act-2016.md#DLM6623843) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 23(2)(ca): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(2)(d): amended, on 22 June 2005, by [section 15](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356254) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 23(2)(da): inserted, on 1 July 2014, by [section 44(3)](../2013/141-medicines-amendment-act-2013.md#DLM4640417) of the Medicines Amendment Act 2013 (2013 No 141).
@@ -3926,6 +3927,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 19](../2016/104-statutes-amendment-act-2016.md#DLM6623840)
 
 [Misuse of Drugs Amendment Act 2015](../2015/106-misuse-of-drugs-amendment-act-2015.md#DLM6603802) (2015 No 106)
 
