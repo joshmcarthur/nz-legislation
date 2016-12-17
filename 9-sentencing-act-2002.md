@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 5 May 2002
 
@@ -1062,7 +1062,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (2) Subsection (1) does not apply if the court is satisfied that the offender—
 
-- (a) was informed of his or her rights relating to legal representation, including, where appropriate, the right to apply for legal aid under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md); and
+- (a) was informed of his or her rights relating to legal representation, including, where appropriate, the right to apply for legal aid under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702); and
 - (b) fully understood those rights; and
 - (c) had the opportunity to exercise those rights; and
 - (d) refused or failed to exercise those rights, or engaged counsel but subsequently dismissed him or her.
@@ -1074,14 +1074,16 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (4) For the purposes of this section, an offender refuses or fails to exercise his or her rights relating to legal representation if the offender—
 
-- (a) refuses or fails to apply for legal aid under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) or applies for it unsuccessfully; and
+- (a) refuses or fails to apply for legal aid under the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) or applies for it unsuccessfully; and
 - (b) refuses or fails to engage counsel by other means.
 
 1985 No 120 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 30(2)(a): amended, on 17 December 2016, by [section 95(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623889) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 30(3)(b): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 30(4)(a): amended, on 17 December 2016, by [section 95(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623889) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -2499,7 +2501,7 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 - (c) cancel the sentence; or
 - (d) cancel the sentence and substitute any other sentence (including another sentence of community detention) that could have been imposed on the offender at the time that the offender was convicted of the offence for which the sentence was imposed.
 
-(3A) When an application is made under this section for variation of conditions on the ground specified in subsection (1)(b) and there is no suitable alternative curfew address available, the court may do either or both of the following things:
+(3A) When an application is made under this section on the ground specified in subsection (1)(b) and there is no suitable alternative curfew address available, the court may do either or both of the following things:
 
 - (a) issue to a constable a warrant for the offender's arrest:
 - (b) bail the offender or remand the offender in custody if the application cannot be determined immediately.
@@ -2514,6 +2516,7 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 
 - Section 69I: inserted, on 1 October 2007, by [section 33](../2007/27-sentencing-amendment-act-2007.md#DLM410618) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 69I(3A): inserted, on 22 January 2014, by [section 27](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088241) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 69I(3A): amended, on 17 December 2016, by [section 96](../2016/104-statutes-amendment-act-2016.md#DLM6623890) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -3256,7 +3259,7 @@ When an offender performs any service or does any work or attends any course or 
 - (c) cancel the sentence; or
 - (d) cancel the sentence and substitute any other sentence (including another sentence of home detention) that could have been imposed on the offender at the time that the offender was convicted of the offence for which the sentence was imposed.
 
-(4A) When an application is made under this section for variation of conditions on the ground specified in subsection (1)(c) and there is no suitable alternative residence available, the court may do either or both of the following things:
+(4A) When an application is made under this section on the ground specified in subsection (1)(c) and there is no suitable alternative residence available, the court may do either or both of the following things:
 
 - (a) issue to a constable a warrant for the offender's arrest:
 - (b) bail the offender or remand the offender in custody if the application cannot be determined immediately.
@@ -3269,36 +3272,50 @@ When an offender performs any service or does any work or attends any course or 
 
 - Section 80F: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 80F(4A): inserted, on 22 January 2014, by [section 35](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088248) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 80F(4A): amended, on 17 December 2016, by [section 97](../2016/104-statutes-amendment-act-2016.md#DLM6623891) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
 <a id="DLM5887642"></a>
 
-#### 80FA Chief executive of Department of Corrections may vary offender's home detention address
+#### 80FA Chief executive of Department of Corrections may vary offender's home detention residence
 
-(1) The chief executive of the Department of Corrections may vary an offender's home detention address if—
+(1) The chief executive of the Department of Corrections may vary an offender's home detention residence if—
 
-- (a) the home detention address is no longer available or suitable because of a change in circumstances; and
-- (b) an alternative address is suitable; and
-- (c) every relevant occupant (as defined in [section 26A(4)(a)](#DLM135582)) at the alternative address has given their informed consent to the offender remaining at that address while serving his or her home detention sentence; and
-- (d) the alternative address is in an area in which a home detention scheme is administered by the Department of Corrections; and
-- (e) the offender has given written consent to the change in address.
+- (a) the home detention residence is no longer available or suitable because of a change in circumstances; and
+- (b) an alternative residence is suitable; and
+- (c) every relevant occupant (as defined in [section 26A(4)(a)](#DLM135582)) at the alternative residence has given their informed consent to the offender remaining at that residence while serving his or her home detention sentence; and
+- (d) the alternative residence is in an area in which a home detention scheme is administered by the Department of Corrections; and
+- (e) the offender has given written consent to the change in residence.
 
-(2) A probation officer may, subject to subsection (3), approve a provisional home detention address at which the offender must remain pending a decision by the chief executive under subsection (1).
+(2) A probation officer may, subject to subsection (3), approve a provisional home detention residence at which the offender must remain pending a decision by the chief executive under subsection (1).
 
-(3) If the chief executive does not vary a home detention address within 10 working days after a provisional home detention address is approved under subsection (2),—
+(3) If the chief executive does not vary a home detention residence within 10 working days after a provisional home detention residence is approved under subsection (2),—
 
-- (a) the probation officer must approve another provisional home detention address at which the offender must remain pending a decision by the chief executive under subsection (1); or
-- (b) the probation officer must apply to the court for an order under [section 80F(4)](#DLM136406) at the earliest opportunity and the offender must, unless the probation officer directs otherwise, remain at the provisional home detention address approved under subsection (2) pending the decision of the court.
+- (a) the probation officer must approve another provisional home detention residence at which the offender must remain pending a decision by the chief executive under subsection (1); or
+- (b) the probation officer must apply to the court for an order under [section 80F(4)](#DLM136406) at the earliest opportunity and the offender must, unless the probation officer directs otherwise, remain at the provisional home detention residence approved under subsection (2) pending the decision of the court.
 
-(4) If the chief executive does not vary a home detention address within 10 days after the probation officer has approved a provisional home detention address under subsection (3)(a),—
+(4) If the chief executive does not vary a home detention residence within 10 days after the probation officer has approved a provisional home detention residence under subsection (3)(a),—
 
 - (a) the probation officer must apply to the court for an order under [section 80F(4)](#DLM136406) at the earliest opportunity; and
-- (b) the offender must, unless the probation officer directs otherwise, remain at the provisional home detention address approved under subsection (3)(a) pending the decision of the court.
+- (b) the offender must, unless the probation officer directs otherwise, remain at the provisional home detention residence approved under subsection (3)(a) pending the decision of the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 80FA: inserted, on 22 January 2014, by [section 36](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4825719) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 80FA heading: amended, on 17 December 2016, by [section 98(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(1): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(1)(a): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(1)(b): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(1)(c): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(1)(d): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(1)(e): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(2): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(3): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(3)(a): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(3)(b): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(4): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 80FA(4)(b): amended, on 17 December 2016, by [section 98(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623892) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -3450,7 +3467,7 @@ If the outcome of an offender's appeal against a sentence of home detention is u
 
 (2) If a court sentences an offender to a term of home detention of more than 6 months,—
 
-- (a) the standard post-detention conditions apply to the offender for a period of 12 months from the detention end date, unless the court specifies otherwise; and [sections 80Q](#DLM136417), [80R](#DLM136418), [80U](#DLM136421), and [80ZG](#DLM136433) apply as if the standard conditions had been imposed by order of the court; and
+- (a) the standard post-detention conditions apply to the offender for a period of 12 months from the detention end date, unless the court specifies a different period; and [sections 80Q](#DLM136417), [80R](#DLM136418), [80U](#DLM136421), and [80ZG](#DLM136433) apply as if the standard conditions had been imposed by order of the court; and
 - (b) the court may, at the same time, impose any special post-detention conditions on the offender and, if it does so, must specify when the conditions expire.
 
 (3) The court may specify that post-detention conditions imposed under this section expire on a date that is a specified period of at least 6 months, but no more than 12 months, from the detention end date.
@@ -3467,6 +3484,7 @@ If the outcome of an offender's appeal against a sentence of home detention is u
 <details><summary>Amendment history</summary>
 
 - Section 80N: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80N(2)(a): amended, on 17 December 2016, by [section 99](../2016/104-statutes-amendment-act-2016.md#DLM6623893) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 80N(2)(a): amended, on 22 January 2014, by [section 39(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088249) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 80N(6): inserted, on 22 January 2014, by [section 39(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088249) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
@@ -3967,7 +3985,7 @@ No period during which a sentence of home detention is suspended under section 8
 
 (3) If the offender has been on bail for more than 2 months, the probation officer must, before the sentence of home detention resumes,—
 
-- (a) review the suitability of the home detention address; and
+- (a) review the suitability of the home detention residence; and
 - (b) ensure every relevant occupant consents, in accordance with [section 26A(3)](#DLM135582), to the offender resuming the sentence at the home detention residence; and
 - (c) if necessary, apply to the court for a variation or cancellation of the sentence under [section 80F](#DLM136406) or obtain from the chief executive of the Department of Corrections a variation of the home detention residence under [section 80FA](#DLM5887642).
 
@@ -3976,6 +3994,7 @@ No period during which a sentence of home detention is suspended under section 8
 <details><summary>Amendment history</summary>
 
 - Section 80ZGD: inserted, on 23 October 2013, by [section 43](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088253) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 80ZGD(3)(a): amended, on 17 December 2016, by [section 100](../2016/104-statutes-amendment-act-2016.md#DLM6623894) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -4687,7 +4706,7 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 (2) If a court sentences an offender to a term of imprisonment of more than 12 months but not more than 24 months,—
 
-- (a) the standard conditions apply to the offender until the sentence expiry date, unless the court specifies otherwise; and [sections 94](#DLM136479), [95](#DLM136480), and [96](#DLM136481) apply as if the standard conditions had been imposed by order of the court; and
+- (a) the standard conditions apply to the offender until the sentence expiry date, unless the court specifies a different date; and [sections 94](#DLM136479), [95](#DLM136480), and [96](#DLM136481) apply as if the standard conditions had been imposed by order of the court; and
 - (b) the court may at the same time impose any special conditions on the offender and, if it does so, must specify when the conditions expire.
 
 (2A) The court may specify that conditions imposed under this section expire on—
@@ -4735,6 +4754,7 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 - Section 93(1): replaced, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 93(2): replaced, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
+- Section 93(2)(a): amended, on 17 December 2016, by [section 101](../2016/104-statutes-amendment-act-2016.md#DLM6623895) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 93(2A): inserted, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 93(2AB): inserted, on 22 January 2014, by [section 45(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088260) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 93(2B): inserted, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
@@ -5595,7 +5615,7 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 
 (1) Subject to the modifications set out in subsection (2), the following provisions apply so far as applicable to a protection order made under [section 123B](#DLM3051172) as if that order were a final protection order made under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
 
-- (a) [sections 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (3)), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (5)), [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsections (2)(a), (4), and (5)), [24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except paragraph (a)), [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (6)), [32(1) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995; and
+- (a) [sections 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (3)), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (5)), [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsections (2)(a), (4), and (5)), [24(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except paragraph (a)), [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (except subsection (6)), [51D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [51L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995; and
 - (b) [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995, except that the court may not impose a condition relating to the matters set out in subsection (2) of that section.
 
 (2) The modifications referred to in subsection (1) are as follows:
@@ -5607,6 +5627,7 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 <details><summary>Amendment history</summary>
 
 - Section 123C: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+- Section 123C(1)(a): amended, on 17 December 2016, by [section 102](../2016/104-statutes-amendment-act-2016.md#DLM6623896) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -5618,7 +5639,7 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 
 - (a) the effect of—
   - (i) the order; and
-  - (ii) any direction to attend a programme made under [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (as applied by [section 123C(1)(a)](#DLM3051173)); and
+  - (ii) any direction to attend a programme made under [section 51D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 (as applied by [section 123C(1)(a)](#DLM3051173)); and
 - (b) the consequences that may follow if the offender fails to—
   - (i) comply with the terms of the order; or
   - (ii) attend any session of a programme that he or she has been directed to attend; and
@@ -5629,6 +5650,7 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 <details><summary>Amendment history</summary>
 
 - Section 123D: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+- Section 123D(1)(a)(ii): amended, on 17 December 2016, by [section 103](../2016/104-statutes-amendment-act-2016.md#DLM6623897) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -5670,11 +5692,12 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 As soon as an order has been entered in the records of the Family Court under [section 123F(2)](#DLM3051176),—
 
 - (a) the order is to be treated as if it were a final protection order made by that court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md); and
-- (b) [sections 22(2)(b) and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [29 to 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [38 to 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [48 to 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [88 to 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 apply to the order accordingly.
+- (b) [sections 22(2)(b) and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [51G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [51H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [51L to 51T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [88 to 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 apply to the order accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 123G: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+- Section 123G(b): replaced, on 17 December 2016, by [section 104](../2016/104-statutes-amendment-act-2016.md#DLM6623898) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -8097,6 +8120,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 26](../2016/104-statutes-amendment-act-2016.md#DLM6623886)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
