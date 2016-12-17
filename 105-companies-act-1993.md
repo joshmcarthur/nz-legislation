@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 28 September 1993
 
@@ -5462,6 +5462,42 @@ The Registrar must pay all infringement fees received into a Crown Bank Account.
 <details><summary>Amendment history</summary>
 
 - Section 209B: inserted, on 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+
+</details>
+
+<a id="DLM7077722"></a>
+
+#### 209C Alternative obligations for FMC reporting entities
+
+(1) This section applies, in respect of a company (**company A**) that is an FMC reporting entity, on and after the date on which FMC regulations impose obligations on any company in relation to the way in which it must make its annual report available (including by electronic means).
+
+(2) If company A is an issuer of regulated products within the meaning of the FMC Act that is required to comply with those FMC regulations, [sections 209 to 209B](#DLM321107) do not apply to an annual report to which the FMC regulations apply.
+
+(3) If company A is not an issuer of regulated products within the meaning of the FMC Act that is required to comply with those FMC regulations, the board of the company may elect, in respect of an annual report, to comply with the FMC regulations instead of with [sections 209 to 209B](#DLM321107) (as if company A were an issuer of that type).
+
+(4) If subsection (3) applies,—
+
+- (a) if the board complies with the FMC regulations, there is no liability for breach of [sections 209 to 209B](#DLM321107); and
+- (b) if the board fails to comply with the FMC regulations, every director is liable for a breach of [sections 209 to 209B](#DLM321107) (except to the extent that the board complies with those sections), but is not liable under the FMC Act.
+
+(5) In this section,—
+
+**annual report**—
+
+- (a) means a report prepared under [section 208](#DLM321105); and
+- (b) includes a concise annual report (if any)
+
+**FMC Act** means the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
+
+**FMC regulations** means regulations made under [section 543(1)(e)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091804) of the FMC Act that impose obligations on any FMC reporting entities in relation to the way in which an entity must make its annual report available under either or both of [sections 96](../2013/69-financial-markets-conduct-act-2013.md#DLM4091065) and [97](../2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the FMC Act (including by electronic means)
+
+**FMC reporting entity** has the same meaning as in [section 451](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of the FMC Act.
+
+(6) Regulations may be made under [section 543(1)(e)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091804) of the FMC Act for the purpose of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 209C: inserted, on 17 December 2016, by [section 24](../2016/104-statutes-amendment-act-2016.md#DLM7068300) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -15991,6 +16027,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 7](../2016/104-statutes-amendment-act-2016.md#DLM7017911)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
