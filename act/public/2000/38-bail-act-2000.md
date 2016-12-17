@@ -9,15 +9,15 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2013
+**Version as at:** 17 December 2016
 
 **Assent:** 10 October 2000
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -347,11 +347,18 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 
 #### 14 Exercise of discretion when considering bail pending appeal
 
-(1) If a person is in custody or subject to a sentence of home detention under a conviction and is appealing the conviction or sentence, or both, the court must not grant bail unless it is satisfied on the balance of probabilities that it would be in the interests of justice in the particular case to do so.
+(1) This section applies if an appellant—
+
+- (a) is appealing his or her conviction or sentence, or both; and
+- (b) is—
+  - (i) in custody; or
+  - (ii) in a home detention residence subject to a sentence of home detention.
+
+(1A) The court must not grant bail to the appellant unless it is satisfied on the balance of probabilities that it would be in the interests of justice in the particular case to do so.
 
 (2) The onus is on the appellant to show cause why bail should be granted.
 
-(3) When considering the interests of justice under subsection (1) the court may, instead of the considerations in [section 8](#DLM68904), take into account the following considerations:
+(3) When considering the interests of justice under subsection (1A) the court may, instead of the considerations in [section 8](#DLM68904), take into account the following considerations:
 
 - (a) the apparent strength of the grounds of appeal:
 - (b) the length of the sentence that has been imposed on the appellant:
@@ -361,7 +368,9 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 
 <details><summary>Amendment history</summary>
 
-- Section 14(1): amended, on 23 October 2013, by [section 4](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088215) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 14(1): replaced, on 17 December 2016, by [section 8(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623743) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 14(1A): inserted, on 17 December 2016, by [section 8(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623743) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 14(3): amended, on 17 December 2016, by [section 8(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623743) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -1933,10 +1942,12 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 #### 53 Granting of bail to appellant in custody or on home detention pending appeal to District Court presided over by District Court Judge
 
-(1) This section applies if a person—
+(1) This section applies if an appellant—
 
-- (a) is in custody under a conviction or sentence, or is subject to a sentence of home detention; and
-- (b) is appealing the conviction or sentence, or both, to a District Court presided over by a District Court Judge.
+- (a) is appealing his or her conviction or sentence, or both, to the District Court presided over by a District Court Judge; and
+- (b) is—
+  - (i) in custody; or
+  - (ii) in a home detention residence subject to a sentence of home detention.
 
 (2) If the appellant is in custody, or is subject to a sentence of home detention, only under the conviction to which the appeal relates, the appellant is bailable, at any time before the hearing of the appeal,—
 
@@ -1960,7 +1971,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 - Section 53: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 53 heading: amended, on 23 October 2013, by [section 6(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
-- Section 53(1): replaced, on 23 October 2013, by [section 6(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 53(1): replaced, on 17 December 2016, by [section 9](../2016/104-statutes-amendment-act-2016.md#DLM6623744) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 53(2): amended, on 23 October 2013, by [section 6(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 53(4): amended, on 23 October 2013, by [section 6(4)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 53(6): replaced, on 23 October 2013, by [section 6(5)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
@@ -1971,10 +1982,12 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 #### 54 Granting of bail to appellant in custody or on home detention pending appeal to High Court
 
-(1) This section applies if a person—
+(1) This section applies if an appellant—
 
-- (a) is in custody under a conviction or is subject to a sentence of home detention; and
-- (b) is appealing the conviction or sentence, or both, to the High Court.
+- (a) is appealing his or her conviction or sentence, or both, to the High Court; and
+- (b) is—
+  - (i) in custody; or
+  - (ii) in a home detention residence subject to a sentence of home detention.
 
 (2) If the appellant is in custody, or is subject to a sentence of home detention, only under the conviction to which the appeal relates, the appellant is bailable at any time before the hearing of the appeal—
 
@@ -1997,7 +2010,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 - Section 54: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 54 heading: amended, on 23 October 2013, by [section 7(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342105) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
-- Section 54(1): replaced, on 23 October 2013, by [section 7(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342105) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 54(1): replaced, on 17 December 2016, by [section 10](../2016/104-statutes-amendment-act-2016.md#DLM6623745) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 54(2): amended, on 23 October 2013, by [section 7(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342105) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 54(4): amended, on 4 September 2013, by [section 38](../2013/66-bail-amendment-act-2013.md#DLM4869219) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 54(6): replaced, on 23 October 2013, by [section 7(4)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342105) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
@@ -2008,10 +2021,12 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 #### 55 Granting of bail to appellant in custody or on home detention pending appeal to Court of Appeal or Supreme Court
 
-(1) This section applies if a person—
+(1) This section applies if an appellant—
 
-- (a) is in custody under a conviction or is subject to a sentence of home detention; and
-- (b) is appealing the conviction or sentence, or both, to the Court of Appeal or the Supreme Court.
+- (a) is appealing his or her conviction or sentence, or both, to the Court of Appeal or the Supreme Court; and
+- (b) is—
+  - (i) in custody; or
+  - (ii) in a home detention residence subject to a sentence of home detention.
 
 (2) The Court of Appeal or the Supreme Court (as the case may be) or the Judge who presided at the trial in the court below may, if it or the Judge thinks fit, on the application of an appellant and on such terms and subject to such conditions as the court or Judge thinks fit, grant bail to the appellant pending the determination of the appeal, if the appellant is in custody, or is subject to a sentence of home detention, only under the conviction to which the appeal relates.
 
@@ -2023,7 +2038,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 - Section 55: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 55 heading: amended, on 23 October 2013, by [section 8(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342106) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
-- Section 55(1): replaced, on 23 October 2013, by [section 8(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342106) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 55(1): replaced, on 17 December 2016, by [section 11](../2016/104-statutes-amendment-act-2016.md#DLM6623746) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 55(2): amended, on 23 October 2013, by [section 8(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342106) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 55(4): replaced, on 23 October 2013, by [section 8(4)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342106) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
@@ -2445,13 +2460,15 @@ This is a reprint of the Bail Act 2000 that incorporates all the amendments to t
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 3](../2016/104-statutes-amendment-act-2016.md#DLM6623740)
 
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): [Parts 1](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088213), [2](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342102)
 
