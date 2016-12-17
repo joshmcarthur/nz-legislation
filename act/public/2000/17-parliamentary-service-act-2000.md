@@ -9,9 +9,9 @@ assent: "2000-06-27"
 
 # Parliamentary Service Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 17 December 2016
 
 **Assent:** 27 June 2000
 
@@ -471,7 +471,7 @@ There is a commission called the Parliamentary Service Commission.
 
 - (a) to advise the Speaker on the nature of the services to be provided to the House of Representatives, members of Parliament, parties, and qualifying electoral candidates (other than services in respect of members participating in the official inter-parliamentary relations programme):
 - (b) to advise the Speaker on proposed directions relating to the allocation and administration of funding appropriated in Appropriation Acts to support the parliamentary operations of members of Parliament, parties, and qualifying electoral candidates:
-- (c) to nominate members of Parliament for participation in the political exchange programme.
+- (c) to recommend to the Speaker persons who are suitable to be members of a review committee.
 
 (2) The Commission may at any time require the Speaker or the General Manager to report on, or inquire into, matters relating to the administration of this Act or the exercise or performance of any function, duty, or power under this Act.
 
@@ -488,6 +488,7 @@ There is a commission called the Parliamentary Service Commission.
 <details><summary>Amendment history</summary>
 
 - Section 14(1): replaced, on 16 December 2013, by [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Section 14(1)(c): replaced, on 17 December 2016, by [section 75](../2016/104-statutes-amendment-act-2016.md#DLM6623856) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 14(4)(b): amended, on 16 December 2013, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 14(4)(c): inserted, on 16 December 2013, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
@@ -1110,7 +1111,7 @@ The Parliamentary Service Commission is a public entity as defined in [section 4
 All assets and liabilities of the Parliamentary Corporation must be treated as the assets and liabilities of the Parliamentary Service for each of the following purposes:
 
 - (a) the audit of the Service:
-- (b) the information that is required to be provided by the Service under [sections 14 to 15A](../1989/44-public-finance-act-1989.md#DLM161614) and 15E of the Public Finance Act 1989:
+- (b) the information that is required to be provided by the Service under [sections 14 to 15A](../1989/44-public-finance-act-1989.md#DLM161614) and [15E](../1989/44-public-finance-act-1989.md#DLM6184221) of the Public Finance Act 1989:
 - (c) the reports and information required to be prepared under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808):
 - (d) any other matter done under, or in connection with, the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
 
@@ -1454,6 +1455,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 22](../2016/104-statutes-amendment-act-2016.md#DLM6623853)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [sections 48–58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
