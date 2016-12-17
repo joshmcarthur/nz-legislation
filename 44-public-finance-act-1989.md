@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2016-12-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 December 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 26 July 1989
 
@@ -3477,6 +3477,13 @@ A department's annual report must include—
 - (e) if [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004 (which is the obligation to prepare a statement of intent) applies to the organisation under paragraph (d), [sections 138](../2004/115-crown-entities-act-2004.md#DLM330539), [139A](../2004/115-crown-entities-act-2004.md#DLM6176626), [139](../2004/115-crown-entities-act-2004.md#DLM330540), [141](../2004/115-crown-entities-act-2004.md#DLM330542), and [144 to 149A](../2004/115-crown-entities-act-2004.md#DLM330545) of that Act (which also relate to statements of intent):
 - (f) if [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 (which is the obligation to prepare, present, and publish an annual report) applies to the organisation under paragraph (d), [sections 151](../2004/115-crown-entities-act-2004.md#DLM330553) (other than subsection (1)(b)), [152](../2004/115-crown-entities-act-2004.md#DLM330554), and [154 to 157A](../2004/115-crown-entities-act-2004.md#DLM330556) of that Act (which also relate to annual reports).
 
+(1A) If [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 does not apply to a [Schedule 4](../2004/115-crown-entities-act-2004.md#DLM331129) organisation under subsection (1)(d), the organisation and the responsible Minister for that organisation must, in relation to the annual financial statements, statement of responsibility, and audit report required under subsection (1)(b), comply with the provision, presentation, and publication obligations set out in section 150(1)(b) and (3) to (6) of the Crown Entities Act 2004—
+
+- (a) as if, in those provisions,—
+  - (i) every reference to a Crown entity were a reference to a Schedule 4 organisation; and
+  - (ii) every reference to the annual report were a reference to the annual financial statements, statement of responsibility, and audit report required under subsection (1)(b); and
+- (b) with all other necessary modifications.
+
 (2) The responsible Minister for a Schedule 4 organisation that is required, under subsection (1)(d), to produce a statement of performance under [section 153](../2004/115-crown-entities-act-2004.md#DLM330555) of the Crown Entities Act 2004 must present that statement to the House of Representatives with the annual financial statements required under subsection (1)(b).
 
 (3) If a Schedule 4 organisation is established or regulated under an Act, the provisions applied by this section apply to the organisation subject to any express negation or modification of the provision in that Act.
@@ -3486,6 +3493,7 @@ A department's annual report must include—
 - Section 45M: replaced, on 18 July 2013, by [section 30](../2013/50-public-finance-amendment-act-2013.md#DLM5326098) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45M(1)(e): amended, on 1 July 2014, by [section 94(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328651) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45M(1)(f): amended, on 1 July 2014, by [section 94(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328651) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45M(1A): inserted, on 17 December 2016, by [section 85](../2016/104-statutes-amendment-act-2016.md#DLM6623874) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 45M(2): amended, on 1 July 2014, by [section 94(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328651) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
@@ -6187,6 +6195,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 24](../2016/104-statutes-amendment-act-2016.md#DLM6623871)
 
 [Public Finance (Predator Free 2050 Limited) Order 2016](../../../secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md#DLM7042222) (LI 2016/291)
 
