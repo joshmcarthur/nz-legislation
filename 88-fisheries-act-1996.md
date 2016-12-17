@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 13 August 1996
 
@@ -785,6 +785,18 @@ This Act shall be interpreted, and all persons exercising or performing function
 - Section 6(3) **fishing sector** paragraph (d): repealed, on 1 October 2011, by [section 5(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960730) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 6(3) **occupy**: amended, on 1 January 2005, by [section 5(2)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324148) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 6(4): repealed, on 1 January 2005, by [section 5(3)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324148) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+
+</details>
+
+<a id="DLM7075401"></a>
+
+#### 6A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7075410) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 17 December 2016, by [section 46](../2016/104-statutes-amendment-act-2016.md#DLM6623806) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -3520,12 +3532,6 @@ The explanatory note of an Order in Council made under [section 74(7)](#DLM39651
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-2017-07-01
-
-[Fisheries (Schedule 8) Order 2016](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872410)
-
-Order is revoked at the end of 30 June 2017, unless earlier confirmed by an Act of Parliament.
 
 <details><summary>Amendment history</summary>
 
@@ -7616,7 +7622,7 @@ because of the colour, race, or ethnic or national origins of that person or of 
 
 (5) A notice given under subsection (1)—
 
-- (a) may not be in force beyond 2 years after the date of its notification in the *Gazette*:
+- (a) may be in force for a period of not more than 2 years and, unless sooner revoked, is revoked at the end of that 2-year period:
 - (b) subject to paragraph (a), may be expressed to be in force for any particular year or period, or for any particular date or dates, or for any particular month or months of the year, week or weeks of the month, or day or days of the week.
 
 (6) Nothing in subsection (5)(a) prevents a further notice being given under subsection (1) in respect of any species and area before or on or about the expiry of an existing notice that relates to that species and area.
@@ -7643,6 +7649,7 @@ because of the colour, race, or ethnic or national origins of that person or of 
 - Section 186A: inserted, on 23 June 1998, by [section 17](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427251) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 186A(1)(a): amended, on 1 October 1998, by [section 310](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430225) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 186A(1)(b): amended, on 1 October 1998, by [section 310](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430225) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186A(5)(a): replaced, on 17 December 2016, by [section 47](../2016/104-statutes-amendment-act-2016.md#DLM6623808) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -7664,7 +7671,7 @@ because of the colour, race, or ethnic or national origins of that person or of 
 
 (4) A notice given under subsection (1)—
 
-- (a) may not be in force beyond 2 years after the date of its notification in the *Gazette*:
+- (a) may be in force for a period of not more than 2 years and, unless sooner revoked, is revoked at the end of that 2-year period:
 - (b) subject to paragraph (a), may be expressed to be in force for any particular year or period, or for any particular date or dates, or for any particular month or months of the year, week or weeks of the month, or day or days of the week.
 
 (5) Nothing in subsection (4)(a) prevents a further notice being given under subsection (1) in respect of any stock and area before or on or about the expiry of an existing notice that relates to that stock and area.
@@ -7689,6 +7696,7 @@ because of the colour, race, or ethnic or national origins of that person or of 
 <details><summary>Amendment history</summary>
 
 - Section 186B: inserted, on 1 October 1998, by [section 311](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430226) of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186B(4)(a): replaced, on 17 December 2016, by [section 48](../2016/104-statutes-amendment-act-2016.md#DLM6623809) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -9164,12 +9172,18 @@ shall be deemed to be a fishery officer and may, without warrant, exercise the p
 
 (3) There may be paid to any honorary fishery officer out of money appropriated by Parliament for the purpose—
 
-- (a) an honorarium not exceeding $1,000 in any one year; and
+- (a) an honorarium at a rate determined by the chief executive; and
 - (b) reimbursement of actual and reasonable expenses incurred in the course of carrying out his or her powers and duties, where the chief executive has given prior authorisation and has subsequently approved the expenses.
 
 (4) No person appointed as an honorary fishery officer under this section shall be deemed to be employed by the Crown by reason of the appointment or any money paid to the person under this section.
 
 1983 No 14 [s 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1987 No 65 [s 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
+
+<details><summary>Amendment history</summary>
+
+- Section 197(3)(a): amended, on 17 December 2016, by [section 49](../2016/104-statutes-amendment-act-2016.md#DLM6623810) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM398603"></a>
 
@@ -14510,6 +14524,28 @@ made or done before the commencement of the section is deemed to be of no effect
 - (c) a fishery officer; or
 - (d) the Fisheries Authority.
 
+<a id="DLM7075410"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 6A](#DLM7075401)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 17 December 2016, by [section 50](../2016/104-statutes-amendment-act-2016.md#DLM6623811) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
+
+<a id="DLM7075411"></a>
+
+### Part 1 Provision relating to Part 12 of Statutes Amendment Act 2016
+
+<a id="DLM7075412"></a>
+
+###### Part 12 of Statutes Amendment Act 2016 has no effect in relation to notices made under section 186A or 186B before its commencement
+
+This Act continues to apply, as if [Part 12](../2016/104-statutes-amendment-act-2016.md#DLM6623803) of the Statutes Amendment Act 2016 were not in force, to a notice made under [section 186A](#DLM397974) or [186B](#DLM397977) before the commencement of that Act.
+
 <a id="DLM401101"></a>
 
 ## Schedule 1A Agreement for the implementation of the provisions of the United Nations Convention on the Law of the Sea of 10 December 1982 relating to the conservation and management of straddling fish stocks and highly migratory fish stocks
@@ -18905,6 +18941,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 12](../2016/104-statutes-amendment-act-2016.md#DLM6623803)
 
 Fisheries (Schedule 8) Order 2016 (LI 2016/145): [clause 4](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418)
 
