@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2016-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 October 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 3 June 2004
 
@@ -69,7 +69,7 @@ This Act is the Corrections Act 2004.
 - (g) *\[Repealed\]*
 - (h) any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury)
 
-**authorised property** means property that is declared by rules made under [section 45A](#DLM5265634) as property that may be issued to a prisoner
+**authorised property** means property that is declared by rules made under [section 45A](#DLM5265634) as property that prisoners may be issued with or allowed to keep
 
 **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
@@ -238,7 +238,7 @@ This Act is the Corrections Act 2004.
 - (a) a prisoner:
 - (b) a person who is subject to a community-based sentence:
 - (c) a person who is subject to a sentence of home detention:
-- (d) a person who is serving a sentence of imprisonment on home detention:
+- (d) *\[Repealed\]*
 - (e) a person who is subject to conditions under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or under [section 80N](../2002/9-sentencing-act-2002.md#DLM136414) or [93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002
 
 **Police jail** means a prison established or deemed to be established as a Police jail under [section 32(1)(b)](#DLM295436)
@@ -374,6 +374,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1): amended, on 15 December 2005, by [section 3](../2005/97-corrections-amendment-act-2005.md#DLM361178) of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 3(1) **attendance for judicial purposes** paragraph (g): repealed, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) **authorised property**: replaced, on 4 June 2013, by [section 4(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 3(1) **authorised property**: amended, on 17 December 2016, by [section 28(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623782) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 3(1) **contract prison**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **contractor**: amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **electronic communication device**: inserted, on 3 April 2009, by [section 4(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -393,6 +394,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **official agency** paragraph (j): amended, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **official agency** paragraph (k): inserted, on 3 April 2009, by [section 4(4)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **person under control or supervision**: replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) **person under control or supervision** paragraph (d): repealed, on 17 December 2016, by [section 28(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623782) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 3(1) **Police Complaints Authority**: repealed, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) **prison management contract**: inserted, on 8 December 2009, by [section 4](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888317) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 - Section 3(1) **staff member of a prison** or **staff member** paragraph (a)(ii): amended, on 3 April 2009, by [section 4(5)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -502,7 +504,7 @@ This Act binds the Crown.
 
 - (a) ensuring that the corrections system operates in accordance with the purposes set out in [section 5](#DLM295298) and the principles set out in [section 6](#DLM295299):
 - (b) ensuring the safe custody and welfare of prisoners (other than prisoners detained in Police jails or in institutions that are not corrections prisons):
-- (c) ensuring the welfare of offenders serving a sentence of imprisonment on home detention, or subject to community-based sentences or sentences of home detention or conditions imposed under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
+- (c) ensuring the welfare of offenders subject to community-based sentences or sentences of home detention or conditions imposed under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), during periods while, in the presence of any employee of the department, those offenders carry out their sentences or undergo any supervision forming part of the conditions to which they are subject:
 - (d) exercising the powers conferred by [section 62](#DLM295478) (which relates to the temporary release or removal of prisoners):
 - (e) visiting and inspecting any prison, community work centre, or probation office and, at his or her discretion, interviewing any person under control or supervision:
 - (f) inquiring into the treatment and conduct of persons under control or supervision:
@@ -528,6 +530,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 8(1)(c): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 8(1)(c): amended, on 17 December 2016, by [section 29](../2016/104-statutes-amendment-act-2016.md#DLM6623785) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -845,11 +848,12 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 </details>
 
-### Persons with powers and functions in relation to administration of community-based sentences, sentences of home detention, conditions of release, parole, or sentences of imprisonment served on home detention
+### Persons with powers and functions in relation to administration of community-based sentences, sentences of home detention, conditions of release, or parole
 
 <details><summary>Amendment history</summary>
 
 - Heading: replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Heading: amended, on 17 December 2016, by [section 30](../2016/104-statutes-amendment-act-2016.md#DLM6623786) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -879,7 +883,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 (1) It is the function of every probation officer—
 
-- (a) to supervise all persons placed under the officer's supervision under a sentence of supervision or intensive supervision or community detention or home detention, or while serving a sentence of imprisonment on home detention, and to ensure that the conditions of the sentence or of the release are complied with:
+- (a) to supervise all persons placed under the officer's supervision under a sentence of supervision or intensive supervision or community detention or home detention, and to ensure that the conditions of the sentence or of the release are complied with:
 - (ab) to supervise all persons placed under the officer's supervision under an extended supervision order made under [Part 1A](../2002/10-parole-act-2002.md#DLM139601) of the Parole Act 2002, and to ensure that the conditions of the order are complied with:
 - (ac) to supervise all offenders released on parole and to ensure that the conditions of parole are complied with:
 - (ad) to supervise offenders released on compassionate release under [section 41](../2002/10-parole-act-2002.md#DLM138832) of the Parole Act 2002 and to ensure that the conditions of release (if any) are complied with:
@@ -904,6 +908,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 <details><summary>Amendment history</summary>
 
 - Section 25(1)(a): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 25(1)(a): amended, on 17 December 2016, by [section 31](../2016/104-statutes-amendment-act-2016.md#DLM6623787) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 25(1)(ab): inserted, on 7 July 2004, by [section 14(3)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 25(1)(ac): inserted, on 15 December 2005, by [section 4](../2005/97-corrections-amendment-act-2005.md#DLM361179) of the Corrections Amendment Act 2005 (2005 No 97).
 - Section 25(1)(ad): inserted, on 15 December 2005, by [section 4](../2005/97-corrections-amendment-act-2005.md#DLM361179) of the Corrections Amendment Act 2005 (2005 No 97).
@@ -1085,7 +1090,7 @@ The chief executive must appoint as many suitable employees of the department as
 
 #### 34 Detention of prisoners
 
-(1) A person who is sentenced to imprisonment (other than a person who is serving a sentence of imprisonment on home detention) must serve the sentence in a corrections prison.
+(1) A person who is sentenced to imprisonment must serve the sentence in a corrections prison.
 
 (2) Despite subsection (1), any person sentenced to imprisonment may be detained in a Police jail on 1 or more occasions for a period not exceeding—
 
@@ -1119,7 +1124,7 @@ The chief executive must appoint as many suitable employees of the department as
 
 <details><summary>Amendment history</summary>
 
-- Section 34(1): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 34(1): amended, on 17 December 2016, by [section 32](../2016/104-statutes-amendment-act-2016.md#DLM6623788) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -1477,7 +1482,7 @@ SR 2000/81 rr 125, 128
 
 (1) The chief executive must ensure that every prisoner who is subject to a sentence of imprisonment for a term exceeding 3 months is assigned a security classification that reflects the level of risk posed by that prisoner while inside or outside prison, including the risk of escape and the risk that escape would pose to the public.
 
-(2) Subsection (1) does not apply in respect of any prisoner who is released on home detention within 3 months of the commencement of his or her sentence.
+(2) *\[Repealed\]*
 
 (3) The security classification of each prisoner must—
 
@@ -1494,6 +1499,12 @@ SR 2000/81 rr 125, 128
 - (d) in the opinion of the prison manager, there is an event, or a change in the prisoner's circumstances or behaviour, that indicates that the prisoner's present security classification may be inappropriate.
 
 1954 No 51 s 17A
+
+<details><summary>Amendment history</summary>
+
+- Section 47(2): repealed, on 17 December 2016, by [section 33](../2016/104-statutes-amendment-act-2016.md#DLM6623789) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM295459"></a>
 
@@ -2839,7 +2850,7 @@ Authority conferred by this Act to search any person includes the authority to d
 - (a) detain that person; and
 - (b) for the purposes of paragraph (a), use any physical force (and no more) that is reasonably necessary in the circumstances.
 
-(2) An officer may detain a person under this section only for the purpose of obtaining the attendance of a constable who is entitled to exercise any power conferred by [section 18](../1975/116-misuse-of-drugs-act-1975.md#DLM436426) of the Misuse of Drugs Act 1975 or [section 13](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23462) or [section 13A](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23471) of the Misuse of Drugs Amendment Act 1978 or [section 23](../2012/24-search-and-surveillance-act-2012.md#DLM2136658) of the Search and Surveillance Act 2012.
+(2) An officer may detain a person under this section only for the purpose of obtaining the attendance of a constable who is entitled in the circumstances to exercise any statutory search power.
 
 (3) An officer who detains a person under this section must—
 
@@ -2852,9 +2863,7 @@ Authority conferred by this Act to search any person includes the authority to d
 
 <details><summary>Amendment history</summary>
 
-- Section 103(2): amended, on 1 October 2012, by [section 324(5)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137118) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 103(2): amended, on 1 October 2012, by [section 324(5)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137118) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 103(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 103(2): replaced, on 17 December 2016, by [section 34](../2016/104-statutes-amendment-act-2016.md#DLM6623790) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 103(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 103(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -4091,7 +4100,7 @@ A person who is or was under control or supervision may, at any time, seek assis
 - (b) any contractor, security contractor, or other person who is or has been responsible for—
   - (i) the supervision or oversight of a complainant while the complainant carries or carried out his or her sentence or order; or
   - (ii) the monitoring of a complainant while the complainant is or was—
-    - (A) serving a sentence of imprisonment by way of home detention:
+    - (A) *\[Repealed\]*
     - (B) serving a sentence of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002:
     - (C) serving a sentence of community detention:
     - (D) on parole subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002; or
@@ -4108,6 +4117,7 @@ A person who is or was under control or supervision may, at any time, seek assis
 <details><summary>Amendment history</summary>
 
 - Section 156(2)(b)(ii): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 156(2)(b)(ii)(A): repealed, on 17 December 2016, by [section 35](../2016/104-statutes-amendment-act-2016.md#DLM6623791) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 156(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -4953,7 +4963,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 (3) The purposes for which personal information about a child sex offender may be disclosed under an information sharing agreement between specified agencies are:
 
-- (a) to monitor compliance by the child sex offender with his or her release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, conditions of an extended supervision order, restrictions related to a public protection order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001), or requirements of a protective supervision order under the Public Safety (Public Protection Orders) Act 2014:
+- (a) to monitor compliance by the child sex offender with his or her release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, conditions of an extended supervision order, restrictions related to a public protection order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001), or requirements of a protective supervision order under the Public Safety (Public Protection Orders) Act 2014:
 - (b) to manage the risk that the offender may commit further sexual offences against children:
 - (c) to identify any increased risk that the offender may breach his or her conditions or will commit further sexual offences against children:
 - (d) to facilitate the reintegration of the offender into the community.
@@ -4964,6 +4974,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 - Section 182A: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 182A(3)(a): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182A(3)(a): amended, on 17 December 2016, by [section 36](../2016/104-statutes-amendment-act-2016.md#DLM6623792) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 182A(3)(a): amended, on 14 October 2016, by [section 57](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464044) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).
 - Section 182A(4): inserted, on 3 April 2009, by [section 33](../2009/3-corrections-amendment-act-2009.md#DLM1098381) of the Corrections Amendment Act 2009 (2009 No 3).
 
@@ -4973,11 +4984,11 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 #### 182B Definition of child sex offender
 
-(1) For the purposes of [section 182A](#DLM296579), **child sex offender** means a person who—
+(1) For the purposes of [section 182A](#DLM296579), **child sex offender** means a person—
 
-- (a) has been convicted of a qualifying offence or a corresponding offence as defined in [section 4](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463920) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016; and
+- (a) who has been convicted of a qualifying offence or a corresponding offence as defined in [section 4](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463920) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016; and
 - (b) whose sentence for the relevant offence has not been quashed or otherwise set aside; and
-- (c) who is subject to release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order.
+- (c) who is subject to release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order.
 
 (2) However, a person is not a child sex offender for the purposes of [section 182A](#DLM296579) if,—
 
@@ -4987,8 +4998,11 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 <details><summary>Amendment history</summary>
 
 - Section 182B: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182B(1): amended, on 17 December 2016, by [section 37(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623793) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 182B(1)(a): replaced, on 14 October 2016, by [section 58](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464045) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).
+- Section 182B(1)(a): amended, on 17 December 2016, by [section 37(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623793) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 182B(1)(c): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182B(1)(c): amended, on 17 December 2016, by [section 37(3)](../2016/104-statutes-amendment-act-2016.md#DLM6623793) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 182B(2)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
@@ -6949,6 +6963,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 9](../2016/104-statutes-amendment-act-2016.md#DLM6623779)
 
 Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42): [sections 57](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464044), [58](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464045)
 
