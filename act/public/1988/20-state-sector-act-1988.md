@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 30 March 1988
 
@@ -176,8 +176,8 @@ An event that could terminate the staff's events-based agreement is Minister Abl
 
 - (a) means all instruments of the Crown in respect of the Government of New Zealand, whether departments, corporations, agencies, or other instruments; and
 - (ab) includes a Crown entity; and
-- (aba) organisations named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544), and companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801), of the Public Finance Act 1989; and
-- (ac) includes a Crown Research Institute; and
+- (aba) includes organisations named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544), and companies named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801), of the Public Finance Act 1989; and
+- (ac) *\[Repealed\]*
 - (b) includes the education service; but
 - (c) does not include—
   - (i) the Governor-General; or
@@ -240,7 +240,8 @@ An event that could terminate the staff's events-based agreement is Minister Abl
 - Section 2 **senior executive service**: repealed, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **State services** paragraph (ab): inserted, on 25 January 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **State services** paragraph (aba): inserted, on 18 July 2013, by [section 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 2 **State services** paragraph (ac): inserted, on 25 January 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 **State services** paragraph (aba): amended, on 17 December 2016, by [section 106(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623902) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 2 **State services** paragraph (ac): repealed, on 17 December 2016, by [section 106(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623902) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 2 **State services** paragraph (b): amended, on 1 January 2001, by [section 108(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2 **State services** paragraph (c)(vi): substituted, on 25 January 2005, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2 **stewardship**: inserted, on 18 July 2013, by [section 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
@@ -1525,12 +1526,13 @@ for the time being appointed by the Commissioner to exercise and perform them, w
 
 (1A) When reviewing the performance of a chief executive of a departmental agency, the Commissioner must consult the chief executive of the host department.
 
-(2) In carrying out its functions under subsection (1), the Commissioner shall report to the appropriate Minister or appropriate Ministers on the manner and extent to which the chief executive is fulfilling all of the requirements imposed upon that chief executive, whether under this Act or otherwise.
+(2) In carrying out the functions under subsection (1), the Commissioner shall report to the appropriate Minister or appropriate Ministers on the manner and extent to which the chief executive is fulfilling all of the requirements imposed upon that chief executive, whether under this Act or otherwise.
 
 <details><summary>Amendment history</summary>
 
 - Section 43(1): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 43(1A): inserted, on 18 July 2013, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 43(2): amended, on 17 December 2016, by [section 107](../2016/104-statutes-amendment-act-2016.md#DLM6623905) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 43(2): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
@@ -3711,7 +3713,7 @@ The Treasury
 
 <a id="DLM6379002"></a>
 
-## Schedule 1A
+## Schedule 1A Departmental agencies and their host departments
 
 [ss 27A](#DLM5485261), [30A](#DLM129513)
 
@@ -4411,6 +4413,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 27](../2016/104-statutes-amendment-act-2016.md#DLM6623899)
 
 Education Legislation Act 2016 (2016 No 72): Part 2 [subpart 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
