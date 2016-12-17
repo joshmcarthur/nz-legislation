@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Vulnerable Children Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2016-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 30 June 2014
 
@@ -653,7 +653,10 @@ It is a defence to a charge for an offence against [sections 25 to 28](#DLM55017
   - (ii) the date of conviction; and
   - (iii) any sentence imposed; and
   - (iv) the sentence expiry date (if any):
-- (c) whether the person is subject to any conditions imposed under the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) or the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md):
+- (c) whether the person is subject to any conditions imposed under—
+  - (i) the [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631); or
+  - (ii) the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
+  - (iii) the [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md):
 - (d) any other information prescribed by regulations made under [section 33](#DLM5501718):
 - (e) any other information the applicant wishes to place before the chief executive to whom the application is sent.
 
@@ -663,6 +666,12 @@ It is a defence to a charge for an offence against [sections 25 to 28](#DLM55017
 
 - (a) whether the person has previously applied for an exemption, and the outcome of that application; and
 - (b) whether the person has ever had an exemption revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1)(c): replaced, on 17 December 2016, by [section 109](../2016/104-statutes-amendment-act-2016.md#DLM6623918) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM5501722"></a>
 
@@ -884,7 +893,7 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
   - (28) [section 188](../1961/43-crimes-act-1961.md#DLM329371) (wounding with intent):
   - (29) [section 189(1)](../1961/43-crimes-act-1961.md#DLM329374) (injuring with intent to cause grievous bodily harm):
   - (30) [section 191](../1961/43-crimes-act-1961.md#DLM329378) (aggravated wounding or injury):
-  - (31) [section 194](../1961/43-crimes-act-1961.md#DLM329383) (assault on child):
+  - (31) [section 194(a)](../1961/43-crimes-act-1961.md#DLM329383) (assault on child):
   - (32) [section 195](../1961/43-crimes-act-1961.md#DLM329384) (ill-treatment or neglect of child or vulnerable adult):
   - (33) [section 195A](../1961/43-crimes-act-1961.md#DLM4360818) (failure to protect child or vulnerable adult):
   - (34) [section 198](../1961/43-crimes-act-1961.md#DLM329389) (discharging firearm or doing dangerous act with intent):
@@ -897,6 +906,7 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 1(2A): inserted, on 7 May 2015, by [section 4](../2015/46-vulnerable-children-childrens-worker-safety-checkingindecency-offence-amendment.md#DLM6433603) of the Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015 (2015 No 46).
+- Schedule 2 clause 1(31): replaced, on 17 December 2016, by [section 110](../2016/104-statutes-amendment-act-2016.md#DLM6623919) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -924,6 +934,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 28](../2016/104-statutes-amendment-act-2016.md#DLM6623915)
 
 Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164): [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310)
 
