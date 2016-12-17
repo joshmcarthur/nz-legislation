@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 12 November 2003
 
@@ -2251,7 +2251,7 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 
 (3A) Notice under subsection (3) may be given by—
 
-- (a) ordinary post delivered to the street address of the registered person's usual or last known place of business or residence:
+- (a) sending it, or a copy of it, by post addressed to the registered person at that person’s last known place of residence or business or postal address; or
 - (b) electronic means of communication delivered to the registered person's electronic address if the toll operator complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
 
 (3B) Unless the registered person proves that the registered person did not (through no fault of the registered person) receive the notice given under subsection (3), a notice delivered by—
@@ -2278,6 +2278,7 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 - Section 52(3): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 52(3)(a): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 52(3A): inserted, on 13 June 2013, by [section 46(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 52(3A)(a): replaced, on 17 December 2016, by [section 64](../2016/104-statutes-amendment-act-2016.md#DLM6623835) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 52(3B): inserted, on 13 June 2013, by [section 46(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(5): replaced, on 13 June 2013, by [section 46(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 52(6): inserted, on 13 June 2013, by [section 46(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663306) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -5573,6 +5574,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 17](../2016/104-statutes-amendment-act-2016.md#DLM6623832)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
