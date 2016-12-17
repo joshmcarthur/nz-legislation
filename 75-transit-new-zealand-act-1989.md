@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 17 December 2016
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -19,7 +19,7 @@ assent: "1989-09-28"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1295,7 +1295,7 @@ All Government roads declared as such under this Act, the [Public Works Act 1981
 
 (1) All rights and powers vested in any local authority under [sections 331](../1974/66-local-government-act-1974.md#DLM420447), [332](../1974/66-local-government-act-1974.md#DLM420453), [334](../1974/66-local-government-act-1974.md#DLM420459), [335](../1974/66-local-government-act-1974.md#DLM420465), [337 to 341](../1974/66-local-government-act-1974.md#DLM420487), and [353](../1974/66-local-government-act-1974.md#DLM420693) of the Local Government Act 1974, and all rights and powers vested in any local authority in relation to roads under any other Act, may, in respect of any Government road, be exercised by the Minister.
 
-(2) The Minister may from time to time, by notice in the *Gazette*, make bylaws with respect to any Government road on the subject matters referred to in paragraphs (13) to (20) and (38) to (41A) of [section 684(1)](../1974/66-local-government-act-1974.md#DLM423807) of the Local Government Act 1974.
+(2) The Minister may from time to time, by notice in the *Gazette*, make bylaws with respect to any Government road on the subject matters referred to in [section 22AB(1)](../1998/110-land-transport-act-1998.md#DLM2609705) of the Land Transport Act 1998.
 
 (3) The Minister shall have power to do all things necessary to construct and maintain in good repair any road under the Minister's control, and in particular, but without limiting any power conferred on the Minister elsewhere in this Act, to do the following things:
 
@@ -1343,6 +1343,7 @@ and all persons concerned shall be bound by any such order.
 
 <details><summary>Amendment history</summary>
 
+- Section 48(2): amended, on 17 December 2016, by [section 52](../2016/104-statutes-amendment-act-2016.md#DLM6623815) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 48(3A): inserted, on 6 August 2010, by [section 22](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924936) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 48(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 48(8): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
@@ -1686,7 +1687,7 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 
 (2B) Any pilot of an overweight or over dimension vehicle for which a permit has been issued by the Agency under regulations or rules made under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), who is authorised for the purpose by that permit, may stop other vehicles on any State highway under the control of the Agency where such action is necessary for the purposes of safety.
 
-(3) The Agency may from time to time, by notice in the *Gazette*, make bylaws with respect to any State highway on the subject matters referred to in paragraphs (13) to (20), and (38) to (41A) of [section 684(1)](../1974/66-local-government-act-1974.md#DLM423807) of the Local Government Act 1974.
+(3) The Agency may from time to time, by notice in the *Gazette*, make bylaws with respect to any State highway on the subject matters referred to in [section 22AB(1)](../1998/110-land-transport-act-1998.md#DLM2609705) of the Land Transport Act 1998.
 
 (4) The Agency shall have power to do all things necessary to construct and maintain in good repair any State highway, and in particular, but without limiting any power conferred on the Agency elsewhere in this Act, to do the following things:
 
@@ -1745,6 +1746,7 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 - Section 61(2B): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(2B): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(2B): amended, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
+- Section 61(3): amended, on 17 December 2016, by [section 53](../2016/104-statutes-amendment-act-2016.md#DLM6623816) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 61(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -3256,13 +3258,15 @@ This is a reprint of the Government Roading Powers Act 1989 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 13](../2016/104-statutes-amendment-act-2016.md#DLM6623812)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
