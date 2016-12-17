@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2016-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 18 December 2012
 
@@ -602,9 +602,9 @@ On the premises a club licence is held for, the licensee can sell and supply alc
 
 (1) There are 2 kinds of special licence: on-site special licences and off-site special licences.
 
-(2) On the premises a special licence designated as an on-site special licence is held for, the licensee can sell or supply alcohol, for consumption there, to people attending an event described in it.
+(2) On the premises a special licence designated as an on-site special licence is held for, the licensee can sell and supply alcohol, for consumption there, to people attending an event described in it.
 
-(3) Where the holder of an on-licence or a club licence for any premises also holds a special licence designated as an on-site special licence for the premises, the holder can at a time when the sale of alcohol on the premises would otherwise be unlawful (whether by virtue of a provision of this Act relating to licensed premises or licensed premises of any kind, or by virtue of any condition subject to which the on-licence or club licence was issued) sell or supply alcohol, for consumption there, if it is sold or supplied—
+(3) Where the holder of an on-licence or a club licence for any premises also holds a special licence designated as an on-site special licence for the premises, the holder can at a time when the sale of alcohol on the premises would otherwise be unlawful (whether by virtue of a provision of this Act relating to licensed premises or licensed premises of any kind, or by virtue of any condition subject to which the on-licence or club licence was issued) sell and supply alcohol, for consumption there, if it is sold or supplied—
 
 - (a) to people attending an event described in the special licence; and
 - (b) in accordance with the special licence.
@@ -616,6 +616,13 @@ On the premises a club licence is held for, the licensee can sell and supply alc
 (6) While the premises a special licence designated as an off-site special licence is held for are open for the sale of the licensee's alcohol for consumption somewhere else, the licensee can also supply alcohol free, as a sample, for consumption on the premises.
 
 1989 No 63 [ss 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(2): amended, on 17 December 2016, by [section 87(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623878) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 22(3): amended, on 17 December 2016, by [section 87(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623878) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM3339491"></a>
 
@@ -1904,7 +1911,7 @@ An applicant for a licence must,—
 
 #### 102 Objections to applications
 
-(1) A person may object to the grant of a licence only if he or she has a greater interest in the application for it than the public generally.
+(1) A person may object to the grant of a licence only if he or she has a greater interest in the application for the licence than the public generally.
 
 (2) An objection must be in writing and filed with the licensing committee within 15 working days after the first publication of the public notice of the making of the application.
 
@@ -1921,6 +1928,7 @@ An applicant for a licence must,—
 
 <details><summary>Amendment history</summary>
 
+- Section 102(1): amended, on 17 December 2016, by [section 88](../2016/104-statutes-amendment-act-2016.md#DLM6623879) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 102(4): replaced, on 26 March 2015, by [section 6](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404810) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
 - Section 102(4A): inserted, on 26 March 2015, by [section 6](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404810) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
 
@@ -1947,9 +1955,15 @@ An applicant for a licence must,—
 - (a) must each inquire into the application; and
 - (b) if either has any matters in opposition to it, must file with the licensing committee a report on it within 15 working days after receiving the copy of it.
 
-(4) The licensing committee may assume that, if no report is received from the Police or Medical Officer of Health within 15 working days after sending the copy of the application to them, the Police or Medical Officer of Health does not oppose the application.
+(4) The licensing committee may assume that, if no report is received from the Police or Medical Officer of Health within 15 working days after the Police or Medical Officer of Health received the copy of the application, the Police or Medical Officer of Health does not oppose the application.
 
 (5) The secretary must send to the applicant a copy of any report filed with the licensing committee under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(4): amended, on 17 December 2016, by [section 89](../2016/104-statutes-amendment-act-2016.md#DLM6623880) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM3339583"></a>
 
@@ -2562,13 +2576,19 @@ An applicant for a special licence—
 - (a) may inquire into the application; and
 - (b) if he or she has any matters in opposition to it, may file with the licensing committee a report on it within 15 working days after receiving the copy of it.
 
-(5) The licensing committee may assume that, if no report is received from the Police or Medical Officer of Health within 15 working days after sending the copy of the application to them, the Police or Medical Officer of Health does not oppose the application.
+(5) The licensing committee may assume that, if no report is received from the Police or Medical Officer of Health within 15 working days after the Police or Medical Officer of Health received the copy of the application, the Police or Medical Officer of Health does not oppose the application.
 
 (6) The secretary must send to the applicant a copy of any report filed with the licensing committee under this section.
 
 (7) This section is subject to [section 137(4)](#DLM3339618).
 
 1989 No 63 [s 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 141(5): amended, on 17 December 2016, by [section 90](../2016/104-statutes-amendment-act-2016.md#DLM6623881) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM3339623"></a>
 
@@ -6042,7 +6062,13 @@ Two or more licensing trusts may be amalgamated into 1 new trust in accordance w
 
 #### 360 Existing community trust continues in existence
 
-The trust listed in [Part 3](#DLM3340040) of Schedule 1 continues in existence as if it were established under this Act except that the next election of its trustees must be held on the day on which the next succeeding triennial general election of members of territorial authorities is held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
+Each of the trusts listed in [Part 3](#DLM3340040) of Schedule 1 continues in existence as if it were established under this Act except that the next election of its trustees must be held on the day on which the next succeeding triennial general election of members of territorial authorities is held under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300).
+
+<details><summary>Amendment history</summary>
+
+- Section 360: amended, on 17 December 2016, by [section 91](../2016/104-statutes-amendment-act-2016.md#DLM6623882) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM3339910"></a>
 
@@ -6899,6 +6925,18 @@ Before recommending the making of regulations under [section 397(1)(b) or (c)](#
 
 (2) Subsection (1) is subject to [sections 406](#DLM4925352) and [407](#DLM4925359).
 
+<a id="DLM7079307"></a>
+
+#### 415A Application of amendments to section 360 and Schedule 1
+
+This Act must be read as if the amendments to [section 360](#DLM3339909) and [Schedule 1](#DLM3340037) made by [Part 25](../2016/104-statutes-amendment-act-2016.md#DLM6623875) of the Statutes Amendment Act 2016 had come into force on 18 December 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 415A: inserted, on 17 December 2016, by [section 92](../2016/104-statutes-amendment-act-2016.md#DLM6623883) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
+
 ### Amendment to Children, Young Persons, and Their Families Act 1989
 
 <a id="DLM3339982"></a>
@@ -7004,19 +7042,31 @@ Hawarden Licensing Trust
 
 Mt Wellington Licensing Trust
 
-Parakai Licensing Trust
-
 Rimutaka Licensing Trust
 
 Te Kauwhata Licensing Trust
 
 Wiri Licensing Trust
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 Parakai Licensing Trust: repealed, on 17 December 2016, by [section 93(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623885) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
+
 <a id="DLM3340040"></a>
 
 ### Part 3 Community trusts
 
+Parakai Community Trust
+
 Porirua Community Trust
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3 Parakai Community Trust: inserted, on 17 December 2016, by [section 93(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623885) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM3340041"></a>
 
@@ -7456,6 +7506,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 25](../2016/104-statutes-amendment-act-2016.md#DLM6623875)
 
 [Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6683401) (2016 No 101)
 
