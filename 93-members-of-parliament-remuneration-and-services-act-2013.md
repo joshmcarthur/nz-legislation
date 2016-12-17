@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # Members of Parliament (Remuneration and Services) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 17 December 2016
 
 **Assent:** 18 November 2013
 
@@ -478,7 +478,7 @@ The Remuneration Authority may, at any time in the course of preparing a determi
 
 (1) The Speaker must issue directions that set out—
 
-- (a) the entitlements of members of Parliament and qualifying electoral candidates to travel services; and
+- (a) the entitlements of members of Parliament and qualifying electoral candidates to travel services, including the extent (if at all) to which travel services may continue to be provided after a member of Parliament vacates his or her seat for the purpose of enabling the member to attend to matters associated with leaving Parliament; and
 - (b) the administrative and support services that must be provided to members of Parliament, parties, and qualifying electoral candidates to support their parliamentary operations; and
 - (c) the entitlements of members of Parliament and qualifying electoral candidates to communications services (other than services including electioneering), including the extent (if at all) to which communications services may continue to be provided after a member of Parliament vacates his or her seat for either or both of the following purposes:
   - (i) enabling a member to attend to matters associated with leaving Parliament:
@@ -492,6 +492,12 @@ The Remuneration Authority may, at any time in the course of preparing a determi
 (3) The Speaker's directions may allow for the costs of international travel and international accommodation services for a member of Parliament travelling for parliamentary purposes, and the costs specified in subsection (4), to be met from the party and member support funding appropriated for that member's party as a charge against the leadership funding allocation.
 
 (4) The specified costs for the purposes of subsection (3) are the costs of international travel and international accommodation services for a spouse or partner of a party leader who accompanies the party leader when he or she is travelling for parliamentary purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1)(a): replaced, on 17 December 2016, by [section 66](../2016/104-statutes-amendment-act-2016.md#DLM6623839) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM4034291"></a>
 
@@ -1474,6 +1480,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 18](../2016/104-statutes-amendment-act-2016.md#DLM6623836)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
