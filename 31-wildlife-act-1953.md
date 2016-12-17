@@ -2,16 +2,16 @@
 title: "Wildlife Act 1953"
 work: "act/public/1953/31"
 number: "1953 No 31"
-assent: "1953-10-31"
+assent: "1953-10-30"
 ---
 
 <a id="DLM276813"></a>
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 17 December 2016
 
 **Assent:** 31 October 1953
 
@@ -367,9 +367,9 @@ provided that, where the Minister considers that hunting by other persons is lik
 
 <a id="DLM277098"></a>
 
-#### 7A Noxious animals
+#### 7A Wild animals
 
-(1) Wild animals of any of the species for the time being specified in [Schedule 6](#DLM278592) are hereby declared to be noxious animals, and shall be subject to the Noxious Animals Act 1956.
+(1) Animals of any of the species for the time being specified in [Schedule 6](#DLM278592) are hereby declared to be wild animals, and shall be subject to the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622).
 
 (2) The Governor-General may from time to time, by Order in Council,—
 
@@ -379,6 +379,10 @@ provided that, where the Minister considers that hunting by other persons is lik
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted (with effect on 1 April 1956), on 10 May 1956, by section 2(1) of the Wildlife Amendment Act 1956 (1956 No 5).
+- Section 7A heading: replaced, on 17 December 2016, by [section 112(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623923) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 7A(1): amended, on 17 December 2016, by [section 112(2)(a)](../2016/104-statutes-amendment-act-2016.md#DLM6623923) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 7A(1): amended, on 17 December 2016, by [section 112(2)(b)](../2016/104-statutes-amendment-act-2016.md#DLM6623923) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 7A(1): amended, on 17 December 2016, by [section 112(2)(c)](../2016/104-statutes-amendment-act-2016.md#DLM6623923) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -3286,7 +3290,7 @@ Silvereye (*Zosterops lateralis*)
 
 <a id="DLM278592"></a>
 
-## Schedule 6 Animals declared to be noxious animals subject to the Noxious Animals Act 1956
+## Schedule 6 Animals declared to be wild animals subject to the Wild Animal Control Act 1977
 
 [s 7A](#DLM277098)
 
@@ -3317,6 +3321,7 @@ Silvereye (*Zosterops lateralis*)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 heading: replaced, on 17 December 2016, by [section 113](../2016/104-statutes-amendment-act-2016.md#DLM6623924) of the Statutes Amendment Act 2016 (2016 No 104).
 - Schedule 6: amended, on 18 September 2012, by [section 91(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388549) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Schedule 6: amended, on 8 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/159-wildlife-order-2010.md#DLM3012913) of the Wildlife Order 2010 (SR 2010/159).
 
@@ -3799,6 +3804,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 29](../2016/104-statutes-amendment-act-2016.md#DLM6623920)
 
 [Wildlife Amendment Act 2015](../2015/39-wildlife-amendment-act-2015.md#DLM6404942) (2015 No 39)
 
