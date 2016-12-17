@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2016-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2016
+**Version as at:** 17 December 2016
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -2857,8 +2857,6 @@ New Zealand Labour Party
 
 New Zealand National Party
 
-Progressive Coalition Party
-
 United Future New Zealand
 
 <details><summary>Amendment history</summary>
@@ -2866,7 +2864,7 @@ United Future New Zealand
 - Schedule 4 Part 1 Green Party: added, on 20 November 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216849) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
 - Schedule 4 Part 1 New Zealand Labour Party: added, on 20 November 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216849) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
 - Schedule 4 Part 1 New Zealand National Party: inserted, on 13 January 2005, by [clause 3](../../../secondary-legislation/pco-drafted/2004/431-new-zealand-superannuation-political-commitment-order-2004.md#DLM304133) of the New Zealand Superannuation (Political Commitment) Order 2004 (SR 2004/431).
-- Schedule 4 Part 1 Progressive Coalition Party: added, on 20 November 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216849) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
+- Schedule 4 Part 1 Progressive Coalition Party: repealed, on 17 December 2016, by [section 70](../2016/104-statutes-amendment-act-2016.md#DLM6623847) of the Statutes Amendment Act 2016 (2016 No 104).
 - Schedule 4 Part 1 United Future New Zealand: added, on 20 November 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216849) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
 
 </details>
@@ -2879,15 +2877,13 @@ New Zealand Labour Party
 
 New Zealand National Party
 
-Progressive Coalition Party
-
 United Future New Zealand
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 Part 2 New Zealand Labour Party: added, on 20 November 2003, by [clause 4](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216852) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
 - Schedule 4 Part 2 New Zealand National Party: inserted, on 13 January 2005, by [clause 4](../../../secondary-legislation/pco-drafted/2004/431-new-zealand-superannuation-political-commitment-order-2004.md#DLM304134) of the New Zealand Superannuation (Political Commitment) Order 2004 (SR 2004/431).
-- Schedule 4 Part 2 Progressive Coalition Party: added, on 20 November 2003, by [clause 4](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216852) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
+- Schedule 4 Part 2 Progressive Coalition Party: repealed, on 17 December 2016, by [section 70](../2016/104-statutes-amendment-act-2016.md#DLM6623847) of the Statutes Amendment Act 2016 (2016 No 104).
 - Schedule 4 Part 2 United Future New Zealand: added, on 20 November 2003, by [clause 4](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216852) of the New Zealand Superannuation (Political Commitment) Order 2003 (SR 2003/278).
 
 </details>
@@ -3112,6 +3108,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 20](../2016/104-statutes-amendment-act-2016.md#DLM6623844)
 
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md)
 
