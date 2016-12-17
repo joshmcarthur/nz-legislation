@@ -2,24 +2,24 @@
 title: "Oaths and Declarations Act 1957"
 work: "act/public/1957/88"
 number: "1957 No 88"
-assent: "1957-10-24"
+assent: "1957-10-23"
 ---
 
 <a id="DLM314552"></a>
 
 # Oaths and Declarations Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 17 December 2016
 
 **Assent:** 24 October 1957
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -382,7 +382,7 @@ I, \[*specify*\], swear that I will well and truly serve Her \[*or* His\] Majest
 
 (2) The oaths to be taken under this section shall be administered by the following persons in such manner as the person administering the oath sees fit to adopt:
 
-- (a) in the case of the Chief Justice, the Judges of the High Court, the Masters of the High Court, the Judges of the Arbitration Court, by a Judge of the High Court:
+- (a) in the case of the Chief Justice, a Judge of the High Court, or a Master of the High Court, by a Judge of the High Court:
 - (aaa) in the case of a Judge of the Court Martial, by the Judge Advocate General or a Judge of the High Court:
 - (aa) in the case of a Judge of the Employment Court, by a Judge of the High Court or a Judge of the Employment Court:
 - (b) in the case of a Judge of the Maori Land Court, by a Judge of the High Court or a Judge of the Maori Land Court:
@@ -392,8 +392,7 @@ I, \[*specify*\], swear that I will well and truly serve Her \[*or* His\] Majest
 
 <details><summary>Amendment history</summary>
 
-- Section 22(2)(a): replaced, on 6 November 1986, by section 7(1) of the Judicature Amendment Act 1986 (1986 No 93).
-- Section 22(2)(a): amended, on 1 July 1992, by section 168 of the Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
+- Section 22(2)(a): replaced, on 17 December 2016, by [section 72](../2016/104-statutes-amendment-act-2016.md#DLM6623851) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 22(2)(aaa): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 22(2)(aa): inserted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 22(2)(b): amended, on 4 December 1982, by [section 5(6)(a)](../1982/124-maori-purposes-act-1982.md#DLM63926) of the Maori Purposes Act 1982 (1982 No 124).
@@ -571,7 +570,7 @@ The Judges of the Court Martial
 
 The appointed Judges of the Court Martial Appeal Court (other than retired High Court Judges)
 
-The Judges of the Arbitration Court
+Employment Court Judges
 
 The Judge of the Compensation Court
 
@@ -593,6 +592,7 @@ Referees of the Disputes Tribunals established under the [Disputes Tribunals Act
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 17 December 2016, by [section 73](../2016/104-statutes-amendment-act-2016.md#DLM6623852) of the Statutes Amendment Act 2016 (2016 No 104).
 - Schedule 2: amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Schedule 2: amended, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Schedule 2: amended, on 20 May 2004, pursuant to [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
@@ -769,50 +769,23 @@ Statutory Declarations Act 1835 (5 and 6 Will 4, Ch 62)
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Oaths and Declarations Act 1957. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Oaths and Declarations Act 1957 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Statutes Amendment Act 2016 (2016 No 104): [Part 21](../2016/104-statutes-amendment-act-2016.md#DLM6623848)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -846,15 +819,11 @@ Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-
 
 [Oaths and Declarations Amendment Act 1998](../1998/81-oaths-and-declarations-amendment-act-1998.md#DLM428136) (1998 No 81)
 
-Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13): section 168
-
 Defence Act 1990 (1990 No 28): [section 105(2)](../1990/28-defence-act-1990.md#DLM206946)
 
 Disputes Tribunals Act 1988 (1988 No 110): [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169)
 
 Constitution Act 1986 (1986 No 114): [sections 27](../1986/114-constitution-act-1986.md#DLM94261), [29(2)](../1986/114-constitution-act-1986.md#DLM94263)
-
-Judicature Amendment Act 1986 (1986 No 93): section 7(1)
 
 Acts Interpretation Amendment Act 1983 (1983 No 22): section 5(b)
 
