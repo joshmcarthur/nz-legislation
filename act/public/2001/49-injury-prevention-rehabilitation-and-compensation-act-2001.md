@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 17 December 2016
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -3604,15 +3604,27 @@ When the Corporation receives a review application, it must send the applicant a
 
 #### 139 Corporation's duties to secure independence of reviewer
 
-(1) The Corporation must not engage as a reviewer a person who is currently employed or engaged by the Corporation to make decisions on claims in a capacity other than that of reviewer.
+(1) The Corporation must not engage as a reviewer a person who is currently—
 
-(2) The Corporation may engage a reviewer on a contract of service or contract for services.
+- (a) employed by the Corporation; or
+- (b) engaged by the Corporation to make decisions on claims in a capacity other than that of reviewer; or
+- (c) employed or engaged by a subsidiary of the Corporation.
 
-(3) The Corporation must not include in the reviewer's contract any term or condition that could have the effect, directly or indirectly, of influencing the reviewer, when conducting a review, in favour of the Corporation.
+(2) *\[Repealed\]*
+
+(3) The Corporation must not include in a contract with a reviewer any term or condition that could have the effect, directly or indirectly, of influencing the reviewer, when conducting a review, in favour of the Corporation.
 
 (4) The Corporation must not allocate a claim to a reviewer who discloses to the Corporation any previous involvement in the claim other than as a reviewer.
 
 1998 No 114 s 142
+
+<details><summary>Amendment history</summary>
+
+- Section 139(1): replaced, on 17 December 2016, by [section 4(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623739) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 139(2): repealed, on 17 December 2016, by [section 4(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623739) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 139(3): amended, on 17 December 2016, by [section 4(3)](../2016/104-statutes-amendment-act-2016.md#DLM6623739) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
 
 <a id="DLM101831"></a>
 
@@ -13189,6 +13201,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2016 (2016 No 104): [Part 1](../2016/104-statutes-amendment-act-2016.md#DLM6623736)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
