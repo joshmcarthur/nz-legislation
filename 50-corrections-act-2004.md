@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2016-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 22 December 2016
 
 **Assent:** 3 June 2004
 
@@ -1813,6 +1813,8 @@ The opportunity of a prisoner to associate with other prisoners may be restricte
 
 (1) Any temporary release from custody under [section 62](#DLM295478) is for a period fixed by the chief executive and may be subject to conditions imposed by the chief executive.
 
+(1A) The conditions that may be imposed by the chief executive under subsection (1) include, without limitation, a condition requiring the person who is temporarily released from custody to submit to the electronic monitoring of compliance with any temporary release conditions that relate to his or her whereabouts.
+
 (2) The chief executive or the prison manager may, at any time, direct the return to a prison of any person temporarily released from custody under [section 62](#DLM295478).
 
 (3) Every person temporarily released from custody under [section 62](#DLM295478) is deemed to be unlawfully at large if he or she—
@@ -1825,17 +1827,59 @@ The opportunity of a prisoner to associate with other prisoners may be restricte
 
 1954 No 51 ss 21(2)–(5), 21A(2)–(9)
 
+<details><summary>Amendment history</summary>
+
+- Section 63(1A): inserted, on 22 December 2016, by [section 4](../2016/45-corrections-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6662404) of the Corrections (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 45).
+
+</details>
+
 <a id="DLM295480"></a>
 
 #### 64 Temporary removal from prison
 
-Any temporary removal from prison under [section 62](#DLM295478)—
+(1) Any temporary removal from prison under [section 62](#DLM295478)—
 
 - (a) is for a period fixed by the chief executive; and
 - (b) is subject to the condition that the person removed must be under the control or supervision of an officer, a staff member, or a probation officer during the period of removal; and
 - (c) may be subject to any other condition imposed by the chief executive.
 
+(2) The conditions that may be imposed by the chief executive under subsection (1)(c) include, without limitation, a condition requiring the person who is to be removed to submit to the electronic monitoring of compliance with any temporary removal conditions that relate to his or her whereabouts.
+
 1954 No 51 ss 27, 28
+
+<details><summary>Amendment history</summary>
+
+- Section 64(2): inserted, on 22 December 2016, by [section 5](../2016/45-corrections-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6662405) of the Corrections (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 45).
+
+</details>
+
+<a id="DLM7081804"></a>
+
+#### 64A Electronic monitoring for persons temporarily released from custody or temporarily removed from prison
+
+(1) This section applies to electronic monitoring imposed as a condition under [section 63](#DLM295479) or [64](#DLM295480).
+
+(2) The purposes of an electronic monitoring condition are—
+
+- (a) to deter the person who is subject to electronic monitoring from breaching a condition that relates to his or her whereabouts; and
+- (b) to monitor compliance with a condition that relates to his or her whereabouts.
+
+(3) Information about a person that is obtained through electronic monitoring may be used both for the purposes specified in subsection (2) and for the following purposes:
+
+- (a) to verify compliance with conditions that relate to the whereabouts of the person:
+- (b) to detect non-compliance with conditions that relate to the whereabouts of the person and the commission of offences:
+- (c) to provide evidence of non-compliance with conditions that relate to the whereabouts of the person and of the commission of offences:
+- (d) to verify that the person who is subject to the electronic monitoring condition has not tampered or otherwise interfered with the ability of the electronic monitoring equipment to operate effectively and accurately.
+
+(4) A person who is subject to an electronic monitoring condition may be required to have electronic monitoring equipment attached to his or her body.
+
+(5) Where there is evidence indicating that the person who is subject to the electronic monitoring condition may have tampered with or otherwise interfered with the ability of the electronic monitoring equipment to operate effectively and accurately, the person is deemed to be unlawfully at large unless there is evidence that he or she is not unlawfully at large.
+
+<details><summary>Amendment history</summary>
+
+- Section 64A: inserted, on 22 December 2016, by [section 6](../2016/45-corrections-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6662406) of the Corrections (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 45).
+
+</details>
 
 <a id="DLM295481"></a>
 
@@ -1867,6 +1911,50 @@ Any temporary removal from prison under [section 62](#DLM295478)—
 - Section 65(2)(ab): inserted, on 7 July 2004, by [section 14(4)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 65(2)(ab): amended, on 12 December 2014, by [section 29(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010250) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 65(2)(ac): inserted, on 12 December 2014, by [section 144](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751277) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
+
+</details>
+
+### Electronic monitoring of prisoners employed in work or accommodated outside secure perimeter
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 22 December 2016, by [section 7](../2016/45-corrections-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6662408) of the Corrections (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 45).
+
+</details>
+
+<a id="DLM7081809"></a>
+
+#### 65A Electronic monitoring of prisoners employed in work or accommodated outside secure perimeter
+
+(1) This section applies to a prisoner who—
+
+- (a) is employed in work directed or provided by the prison manager under [section 66](#DLM295485) that is outside the secure perimeter, whether or not it is also outside the prison; or
+- (b) is accommodated in a building that is outside the secure perimeter but still within the prison.
+
+(2) However, this section does not apply to a prisoner who has been temporarily released from custody or temporarily removed from prison under [section 62](#DLM295478).
+
+(3) The prison manager may require the prisoner to submit to electronic monitoring of his or her whereabouts while the prisoner is outside the secure perimeter (in this section, an **electronic monitoring condition**).
+
+(4) The purposes of an electronic monitoring condition are—
+
+- (a) to deter the prisoner from attempting to escape from lawful custody; and
+- (b) to help locate and arrest a prisoner who escapes from lawful custody; and
+- (c) to deter and detect the commission of offences against [section 128(1)(e)](#DLM296503).
+
+(5) Information about a prisoner that is obtained through an electronic monitoring condition may be used both for the purposes in subsection (4) and for the following purposes:
+
+- (a) to verify that the prisoner has not escaped from lawful custody:
+- (b) to detect that the prisoner has escaped from lawful custody, and the commission of offences:
+- (c) to provide evidence of escape from lawful custody, and the commission of offences:
+- (d) to verify that the prisoner has not tampered or otherwise interfered with the ability of the electronic monitoring equipment to operate effectively and accurately.
+
+(6) A prisoner who is subject to an electronic monitoring condition may be required to have electronic monitoring equipment attached to his or her body.
+
+(7) Where there is evidence indicating that the prisoner who is subject to the electronic monitoring condition may have tampered with or otherwise interfered with the ability of the electronic monitoring equipment to operate effectively and accurately, the prisoner is deemed to be unlawfully at large unless there is evidence that he or she is not unlawfully at large.
+
+<details><summary>Amendment history</summary>
+
+- Section 65A: inserted, on 22 December 2016, by [section 7](../2016/45-corrections-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6662408) of the Corrections (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 45).
 
 </details>
 
@@ -5971,7 +6059,7 @@ Regulations made under [section 200(1)(a)](#DLM297121) may include (without limi
 
 #### 202 Regulations relating to safe custody of prisoners
 
-Regulations made under section 200(1)(c) may include (without limitation) provisions—
+Regulations made under [section 200(1)(c)](#DLM297121) may include (without limitation) provisions—
 
 - (a) regulating the separation of prisoners, including (without limitation) provisions requiring the separation of—
   - (i) accused and convicted persons:
@@ -6965,6 +7053,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 9](../2016/104-statutes-amendment-act-2016.md#DLM6623779)
+
+[Corrections (Electronic Monitoring of Offenders) Amendment Act 2016](../2016/45-corrections-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6474202) (2016 No 45)
 
 Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42): [sections 57](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464044), [58](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464045)
 
