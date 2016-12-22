@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2016-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 22 December 2016
 
 **Assent:** 5 May 2002
 
@@ -238,6 +238,18 @@ The purposes of this Act are—
 - Section 4(4): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(4): amended, on 1 July 2015, by [section 43(2)](../2014/40-vulnerable-children-act-2014.md#DLM5501731) of the Vulnerable Children Act 2014 (2014 No 40).
 - Section 4(4): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+
+</details>
+
+<a id="DLM7082301"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7082323) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 22 December 2016, by [section 4](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923523) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
 
 </details>
 
@@ -920,7 +932,11 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
   - (ii) consents to taking the prescription medication:
 - (h) in the case of a proposed sentence of community work,—
   - (i) information regarding the availability of community work of a kind referred to in [section 63](#DLM136053) in the area in which the offender will reside; and
-  - (ii) recommendations on whether the court should authorise, under [section 66A](#DLM136057), hours of work to be spent undertaking training in basic work and living skills.
+  - (ii) recommendations on whether the court should authorise, under [section 66A](#DLM136057), hours of work to be spent undertaking training in basic work and living skills:
+- (i) in the case of a proposed sentence of intensive supervision or possible release conditions for a proposed sentence of imprisonment for 24 months or less, the opinion of the chief executive of the Department of Corrections as to whether—
+  - (i) a condition that prohibits the offender from entering or remaining in specified places or areas at specified times or at all times (a **whereabouts condition** in this paragraph) would facilitate or promote the objective of reducing the risk of the offender reoffending while subject to the sentence or release conditions; and
+  - (ii) a whereabouts condition would facilitate or promote the objective of rehabilitating and reintegrating the offender; and
+  - (iii) a further condition requiring the offender to submit to electronic monitoring of his or her compliance with a whereabouts condition is warranted, having regard to the likelihood of non-compliance with the whereabouts condition.
 
 (3) The court must not direct the preparation of a report under subsection (1) on any aspects of the personal characteristics or personal history of an offender if a report covering those aspects is readily available to the court and there is no reason to believe that there has been any change of significance to the court since the report was prepared.
 
@@ -940,6 +956,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - Section 26(2)(f): amended, on 1 October 2007, by [section 13(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410276) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 26(2)(g): amended, on 1 October 2007, by [section 13(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410276) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 26(2)(h): replaced, on 1 October 2007, by [section 13(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410276) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 26(2)(i): inserted, on 22 December 2016, by [section 5](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923525) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
 
 </details>
 
@@ -1841,13 +1858,14 @@ For the purposes of [section 54G](#DLM136037), **programme** means any of the fo
 - (b) conditions requiring the offender to take prescription medication:
 - (c) conditions requiring the offender to undertake training in basic work and living skills:
 - (d) a condition requiring the offender to comply with the requirements of judicial monitoring under [subpart 2B](#DLM136436) as directed by a probation officer or the sentencing Judge:
-- (e) any other conditions that the court thinks fit to reduce the likelihood of further offending by the offender.
+- (e) any other conditions that the court thinks fit to reduce the likelihood of further offending by the offender:
+- (f) a condition that the offender must, when required to do so by a probation officer, submit to the electronic monitoring of compliance with any conditions of his or her sentence imposed under paragraph (e) that prohibit the offender from entering or remaining in specified places or areas at specified times or at all times.
 
 (4) No court may impose a condition under this section that—
 
 - (a) the offender pay any fine, reparation, or other sum ordered to be paid on conviction; or
-- (b) the offender perform any service that he or she could have been required to perform if he or she had been sentenced to community work; or
-- (c) the offender submit to electronic monitoring.
+- (b) the offender perform any service that he or she could have been required to perform if he or she had been sentenced to community work.
+- (c) *\[Repealed\]*
 
 (5) No offender may be made subject to a special condition that requires the offender to take prescription medication unless the offender—
 
@@ -1859,6 +1877,52 @@ For the purposes of [section 54G](#DLM136037), **programme** means any of the fo
 <details><summary>Amendment history</summary>
 
 - Section 54I: inserted, on 1 October 2007, by [section 24](../2007/27-sentencing-amendment-act-2007.md#DLM410291) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 54I(3)(f): inserted, on 22 December 2016, by [section 6(1)](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923527) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
+- Section 54I(4)(b): amended, on 22 December 2016, by [section 6(2)](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923527) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
+- Section 54I(4)(c): repealed, on 22 December 2016, by [section 6(3)](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923527) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
+
+</details>
+
+<a id="DLM7082308"></a>
+
+#### 54IA Electronic monitoring
+
+(1) This section applies to electronic monitoring imposed as a condition under [section 54I(3)(f)](#DLM136039).
+
+(2) The purposes of an electronic monitoring condition are—
+
+- (a) to deter the offender from breaching a whereabouts condition; and
+- (b) to monitor compliance with a whereabouts condition.
+
+(3) The court must not impose an electronic monitoring condition unless it has had regard to the opinion of the chief executive of the Department of Corrections in a pre-sentence report provided under [section 26](#DLM135581).
+
+(4) Information about an offender that is obtained through an electronic monitoring condition may be used both for the purposes referred to in subsection (2) and for the following purposes:
+
+- (a) to verify compliance with a whereabouts condition:
+- (b) to detect non-compliance with a whereabouts condition and the commission of offences:
+- (c) to provide evidence of non-compliance with a whereabouts condition and the commission of offences:
+- (d) to verify that the offender has not tampered or otherwise interfered with the ability of the electronic monitoring equipment to operate effectively and accurately.
+
+(5) An offender who is subject to an electronic monitoring condition—
+
+- (a) may be required to have electronic monitoring equipment attached to his or her body; and
+- (b) must comply with written instructions from a probation officer that are reasonably necessary for the effective administration of the electronic monitoring (for example, an instruction to regularly charge the equipment); and
+- (c) fails to comply with the electronic monitoring condition if he or she does not comply with those written instructions.
+
+(6) The annual report of the Department of Corrections must include the following information about the use of electronic monitoring in the year reported on:
+
+- (a) the number of offenders who were at any time subject to an electronic monitoring condition:
+- (b) the average number of offenders who were subject to an electronic monitoring condition and the average duration of the condition:
+- (c) the percentage of offenders who, while subject to an electronic condition, were—
+  - (i) convicted for failing to comply with the condition; or
+  - (ii) convicted of any other offence:
+- (d) a description of the processes and systems that relate to electronic monitoring and that were in place during the year reported on.
+
+(7) In this section, **whereabouts condition** means a condition imposed under [section 54I(3)(e)](#DLM136039) that prohibits an offender from entering or remaining in specified places or areas at specified times or at all times.
+
+<details><summary>Amendment history</summary>
+
+- Section 54IA: inserted, on 22 December 2016, by [section 7](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923528) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
 
 </details>
 
@@ -3217,7 +3281,7 @@ When an offender performs any service or does any work or attends any course or 
 
 #### 80E Electronic monitoring
 
-(1) The purpose of an electronic monitoring condition is to deter the offender from breaching conditions that relate to his or her whereabouts, and to monitor compliance with those conditions.
+(1) The purpose of an electronic monitoring condition imposed as a condition under [section 80C(2)(d)](#DLM136403) is to deter the offender from breaching conditions that relate to his or her whereabouts, and to monitor compliance with those conditions.
 
 (2) Information about an offender that is obtained through electronic monitoring may be used both for the purposes referred to in subsection (1) and for the following purposes:
 
@@ -3229,6 +3293,7 @@ When an offender performs any service or does any work or attends any course or 
 <details><summary>Amendment history</summary>
 
 - Section 80E: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80E(1): amended, on 22 December 2016, by [section 8](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923531) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
 
 </details>
 
@@ -4721,7 +4786,7 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 **sentence expiry date** has the meaning given to it in [section 4](10-parole-act-2002.md#DLM137641) of the Parole Act 2002
 
-**special conditions** includes, without limitation, conditions of a kind described in [section 15(3)](10-parole-act-2002.md#DLM138471) of the Parole Act 2002, other than an electronic monitoring condition as referred to in section 15(3)(f) of that Act, or a residential restriction condition as referred to in section 15(3)(ab) of that Act
+**special conditions** includes, without limitation, conditions of a kind described in [section 15(3)](10-parole-act-2002.md#DLM138471) of the Parole Act 2002, other than a residential restriction condition referred to in section 15(3)(ab) of that Act
 
 **standard conditions** means the conditions set out in [section 14(1)](10-parole-act-2002.md#DLM138469) of the Parole Act 2002.
 
@@ -4730,6 +4795,8 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 - (a) reduce the risk of reoffending by the offender; or
 - (b) facilitate or promote the rehabilitation and reintegration of the offender; or
 - (c) provide for the reasonable concerns of victims of the offender.
+
+(3A) The court must not impose an electronic monitoring condition described in [section 15(3)(f)](10-parole-act-2002.md#DLM138471) of the Parole Act 2002 unless it has had regard to the opinion of the chief executive of the Department of Corrections in a pre-sentence report provided under [section 26](#DLM135581).
 
 (4) No offender may be made subject to a special condition that requires the offender to take prescription medication unless the offender—
 
@@ -4758,7 +4825,8 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 - Section 93(2A): inserted, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 93(2AB): inserted, on 22 January 2014, by [section 45(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088260) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 93(2B): inserted, on 7 July 2004, by [section 9(1)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
-- Section 93(2B) **special conditions**: amended, on 1 October 2007, by [section 49(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410694) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 93(2B) **special conditions**: replaced, on 22 December 2016, by [section 9(1)](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923532) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
+- Section 93(3A): inserted, on 22 December 2016, by [section 9(2)](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923532) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
 - Section 93(7): repealed, on 7 July 2004, by [section 9(2)](../2004/68-sentencing-amendment-act-2004.md#DLM304585) of the Sentencing Amendment Act 2004 (2004 No 68).
 
 </details>
@@ -5230,7 +5298,7 @@ The court must not discharge an offender without conviction unless the court is 
 - (b) make any order for the payment of any sum that the court thinks fair and reasonable to compensate any person who, through, or by means of, the offence, has suffered—
   - (i) loss of, or damage to, property; or
   - (ii) emotional harm; or
-  - (iii) loss or damage consequential on any emotional or physical harm or loss of, or damage to, property:
+  - (iii) loss or damage consequential on any emotional or physical harm or loss of, or damage to, property; or
 - (c) make any order that the court is required to make on conviction.
 
 (2A) [Sections 32 to 38A](#DLM135596) apply, with any necessary modifications, to an order under subsection (2)(b) as they apply to a sentence of reparation.
@@ -7642,6 +7710,62 @@ The Acts set out in [Schedule 1](#DLM137269) are amended in the manner set out i
 
 The enactments set out in [Schedule 2](#DLM137604) are repealed.
 
+<a id="DLM7082323"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4A](#DLM7082301)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 22 December 2016, by [section 10](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923536) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
+
+</details>
+
+<a id="DLM7082324"></a>
+
+## Part 1 Provisions relating to Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016
+
+###
+
+<a id="DLM7082326"></a>
+
+#### 1 Interpretation
+
+In this Part, **commencement date** means the date on which the [Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923517) comes into force.
+
+<a id="DLM7082328"></a>
+
+#### 2 Varying special conditions for sentence of intensive supervision imposed before commencement date
+
+(1) This clause applies to a sentence of intensive supervision imposed before the commencement date.
+
+(2) An electronic monitoring condition may be imposed in the circumstances specified in subclause (3) even though such a condition—
+
+- (a) was not available as a special condition before the commencement date; and
+- (b) could not have been imposed on the offender at the time when the offender was convicted of the offence for which the sentence of intensive supervision was imposed.
+
+(3) The circumstances are as follows:
+
+- (a) if the court imposes additional special conditions under [section 54K(3)(a)](#DLM136041):
+- (b) if the court cancels a sentence and substitutes a sentence of intensive supervision (that could have been imposed on the offender at the time when the offender was convicted of the offence for which the sentence was imposed).
+
+<a id="DLM7082329"></a>
+
+#### 3 Varying release conditions for sentence of imprisonment of not more than 24 months imposed before commencement date
+
+(1) This clause applies to a sentence of imprisonment of not more than 24 months imposed before the commencement date.
+
+(2) An electronic monitoring condition may be imposed in the circumstances specified in subclause (3) even though such a condition—
+
+- (a) was not available before the commencement date; and
+- (b) could not have been imposed on the offender at the time when the offender was convicted of the offence for which the sentence of imprisonment of not more than 24 months was imposed.
+
+(3) The circumstances are as follows:
+
+- (a) if the court imposes an additional release condition under [section 94(3)(a)](#DLM136479):
+- (b) if the court discharges a release condition and substitutes another release condition under [section 94(3)(b)](#DLM136479).
+
 <a id="DLM137269"></a>
 
 ## Schedule 1 Amendments to other enactments
@@ -8124,6 +8248,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2016 (2016 No 104): [Part 26](../2016/104-statutes-amendment-act-2016.md#DLM6623886)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+
+[Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923517) (2016 No 47)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
