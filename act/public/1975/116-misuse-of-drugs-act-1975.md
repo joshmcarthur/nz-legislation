@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2016-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 22 December 2016
 
 **Assent:** 10 October 1975
 
@@ -1910,6 +1910,12 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 #### 1 The following substances, namely:
 
+**25B-NBOMe** (2-(4-bromo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
+
+**25C-NBOMe** (2-(4-chloro-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
+
+**25I-NBOMe** (2-(4-iodo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine)
+
 **Amphetamine** (2-amino-1-phenylpropane)
 
 **Cannabis** preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly known as hashish) and cannabis oil (commonly know as hash oil), produced by subjecting cannabis plant material to any kind of processing
@@ -1926,6 +1932,9 @@ Substances containing any proportion of a substance mentioned in [clause 1](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1 clause 1 **25B-NBOMe**: inserted, on 22 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830418) of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+- Schedule 2 Part 1 clause 1 **25C-NBOMe**: inserted, on 22 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830418) of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+- Schedule 2 Part 1 clause 1 **25I-NBOMe**: inserted, on 22 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830418) of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
 - Schedule 2 Part 1 clause 1 **Amphetamine**: inserted, on 9 September 2005, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2005/175-misuse-of-drugs-changes-to-controlled-drugs-order-2005.md#DLM335121) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 - Schedule 2 Part 1 clause 1 **Cannabis**: replaced, on 13 January 1983, by section 7 of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
 - Schedule 2 Part 1 clause 1 **Cocaine**: repealed, on 13 January 1988, by section 9(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
@@ -3037,7 +3046,9 @@ The controlled drugs listed in the first column are presumed to be for supply at
 
 |  |  |
 | --- | --- |
-|  |  |
+| 25B-NBOMe (2-(4-bromo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine) | 25 milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| 25C-NBOMe (2-(4-chloro-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine) | 25 milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
+| 25I-NBOMe (2-(4-iodo-2,5-dimethoxyphenyl)-N-(2-methoxybenzyl)ethanamine) | 25 milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | Amphetamine | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | Morphine | 5 grams, whether or not contained in a substance, preparation, or mixture |
 | Cocaine | half a gram, whether or not contained in a substance, preparation, or mixture |
@@ -3063,6 +3074,9 @@ The controlled drugs listed in the first column are presumed to be for supply at
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 clause 1 25B-NBOMe: inserted, on 22 December 2016, by [clause 4](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830425) of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+- Schedule 5 clause 1 25C-NBOMe: inserted, on 22 December 2016, by [clause 4](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830425) of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
+- Schedule 5 clause 1 25I-NBOMe: inserted, on 22 December 2016, by [clause 4](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830425) of the Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016 (LI 2016/89).
 - Schedule 5 clause 1 Amphetamine: inserted, on 9 September 2005, by [clause 4](../../../secondary-legislation/pco-drafted/2005/174-misuse-of-drugs-presumption-of-supplyamphetamine-order-2005.md#DLM335109) of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
 - Schedule 5 clause 1 Ketamine: inserted, on 1 December 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270016) of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256).
 - Schedule 5 clause 1 BZP: inserted, on 1 April 2008, by [section 5](../2008/5-misuse-of-drugs-classification-of-bzp-amendment-act-2008.md#DLM1152230) of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
@@ -3929,6 +3943,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 19](../2016/104-statutes-amendment-act-2016.md#DLM6623840)
+
+[Misuse of Drugs (Classification and Presumption of Supply—25B-NBOMe, 25C-NBOMe, and 25I-NBOMe) Order 2016](../../../secondary-legislation/pco-drafted/2016/89-misuse-of-drugs-classification-and-presumption-of-supply25b-nbome-25c-nbome-and.md#DLM6830412) (LI 2016/89)
 
 [Misuse of Drugs Amendment Act 2015](../2015/106-misuse-of-drugs-amendment-act-2015.md#DLM6603802) (2015 No 106)
 
