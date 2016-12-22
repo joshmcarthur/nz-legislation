@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2015-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2016-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 November 2015
+**Version as at:** 22 December 2016
 
 **Assent:** 5 May 2002
 
@@ -553,7 +553,7 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - (c) provide for the reasonable concerns of victims of the offender; or
 - (d) comply, in the case of an offender subject to an extended supervision order, with an order of the court, made under [section 107IAC](#DLM6366607), to impose an intensive monitoring condition.
 
-(3) The kinds of conditions that may be imposed as a special condition include, without limitation,—
+(3) The kinds of conditions that may be imposed as special conditions include, without limitation,—
 
 - (a) conditions relating to the offender's place of residence (which may include a condition that the offender reside at a particular place), or his or her finances or earnings:
 - (ab) residential restrictions:
@@ -561,7 +561,7 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - (c) conditions that the offender not associate with any person, persons, or class of persons:
 - (d) conditions requiring the offender to take prescription medication:
 - (e) conditions prohibiting the offender from entering or remaining in specified places or areas, at specified times, or at all times:
-- (f) conditions requiring the offender to submit to the electronic monitoring of compliance with any release conditions, or conditions of an extended supervision order, that relate to the whereabouts of the offender:
+- (f) conditions requiring the offender to submit to the electronic monitoring of compliance with any release conditions or conditions of an extended supervision order, imposed under paragraph (ab) or (e), that relate to the whereabouts of the offender:
 - (g) an intensive monitoring condition, which must, and may only, be imposed if a court orders (under [section 107IAC](#DLM6366607)) the imposition of an intensive monitoring condition.
 
 (3A) If the Board imposes on an offender special conditions relating to residential restrictions (specified under subsection (3)(ab)),—
@@ -583,9 +583,10 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - Section 15(1): replaced, on 2 September 2015, by [section 7](../2015/4-parole-amendment-act-2015.md#DLM4769556) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 15(2)(c): replaced, on 12 December 2014, by [section 5(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010216) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(2)(d): inserted, on 12 December 2014, by [section 5(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010216) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 15(3): amended, on 22 December 2016, by [section 4(1)](../2016/46-parole-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923510) of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
 - Section 15(3)(ab): inserted, on 1 October 2007, by [section 11(2)](../2007/28-parole-amendment-act-2007.md#DLM411063) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15(3)(e): added, on 7 July 2004, by [section 5](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304071) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Section 15(3)(f): added, on 7 July 2004, by [section 5](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304071) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 15(3)(f): replaced, on 22 December 2016, by [section 4(2)](../2016/46-parole-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923510) of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
 - Section 15(3)(g): inserted, on 12 December 2014, by [section 5(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010216) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(3A): inserted, on 22 January 2014, by [section 47](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088263) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
@@ -604,7 +605,11 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - (c) to provide evidence of non-compliance with conditions and the commission of offences:
 - (d) to verify that the offender has not tampered or otherwise interfered with the ability of the electronic monitoring equipment to operate effectively and accurately.
 
-(3) To avoid doubt, an offender who is subject to an electronic monitoring condition may be required to have equipment attached to his or her body.
+(3) An offender who is subject to an electronic monitoring condition—
+
+- (a) may be required to have electronic monitoring equipment attached to his or her body; and
+- (b) must comply with written instructions from a probation officer that are reasonably necessary for the effective administration of the electronic monitoring (for example, an instruction to regularly charge the equipment); and
+- (c) breaches the electronic monitoring condition if he or she does not comply with those written instructions.
 
 (4) The annual report of the Department of Corrections must include the following information about the use of electronic monitoring in the year reported on:
 
@@ -621,6 +626,7 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - Section 15A(1): amended, on 1 October 2007, by [section 12(1)](../2007/28-parole-amendment-act-2007.md#DLM411064) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15A(2)(a): amended, on 1 October 2007, by [section 12(2)](../2007/28-parole-amendment-act-2007.md#DLM411064) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15A(2)(d): added, on 1 October 2007, by [section 12(3)](../2007/28-parole-amendment-act-2007.md#DLM411064) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15A(3): replaced, on 22 December 2016, by [section 5](../2016/46-parole-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923511) of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
 - Section 15A(4)(c): substituted, on 1 October 2007, by [section 12(4)](../2007/28-parole-amendment-act-2007.md#DLM411064) of the Parole Amendment Act 2007 (2007 No 28).
 
 </details>
@@ -1435,7 +1441,7 @@ The fact that a person is subject to residential restrictions does not, of itsel
 - (b) every victim of the offender:
 - (c) the manager of the prison in which the offender is detained (if applicable):
 - (d) *\[Repealed\]*
-- (e) the Director of Area Mental Health Services (in the case of an offender currently detained, or on leave from, in a hospital):
+- (e) the Director of Area Mental Health Services (in the case of an offender currently detained in, or on leave from, a hospital):
 - (ea) the compulsory care co-ordinator (in the case of an offender currently detained in, or on leave from, a secure facility):
 - (f) the Police.
 
@@ -3168,7 +3174,7 @@ This Part—
   - (i) has arrived in New Zealand within 6 months of ceasing to be subject to any sentence, supervision conditions, or order imposed on the person for a relevant offence by an overseas court; and
   - (ii) has, since that arrival, been in New Zealand for less than 6 months; and
   - (iii) resides or intends to reside in New Zealand; or
-- (c) has been convicted of a relevant offence and in respect of that offence has been determined to be a returning prisoner under the [Returning Offenders (Management and Information) Act 2015](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660002):
+- (c) has been convicted of a relevant offence and in respect of that offence has been determined to be a returning prisoner under the [Returning Offenders (Management and Information) Act 2015](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660002); or
 - (d) is a person to whom [subpart 3](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660097) of Part 2 of the Returning Offenders (Management and Information) Act 2015 applies.
 
 (2) To avoid doubt, and to confirm the retrospective application of this provision, despite any enactment or rule of law, an offender may be an eligible offender even if he or she committed a relevant offence, was most recently convicted, or became subject to release conditions or an extended supervision order before this Part and any amendments to it came into force.
@@ -3592,7 +3598,7 @@ In this Part, **sentencing court**, in relation to an offender, means the High C
 - (j) the offender must not associate with, or contact, a victim of the offender without the prior written approval of a probation officer:
 - (k) the offender must not associate with, or contact, any person or class of person specified in a written direction given to the offender for the purposes of this paragraph.
 
-(2) In this section, **contact**, includes communicating, or attempting to communicate, with a person by any means, such as by telephone or via the Internet.
+(2) In this section, **contact** includes communicating, or attempting to communicate, with a person by any means, such as by telephone or via the Internet.
 
 (3) The condition in subsection (1)(i) applies to extended supervision orders made before and after the commencement of [section 17](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323709) of the Parole (Extended Supervision Orders) Amendment Act 2014.
 
@@ -4686,6 +4692,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Parole (Electronic Monitoring of Offenders) Amendment Act 2016](../2016/46-parole-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923504) (2016 No 46)
 
 Returning Offenders (Management and Information) Act 2015 (2015 No 112): [section 35](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660104)
 
