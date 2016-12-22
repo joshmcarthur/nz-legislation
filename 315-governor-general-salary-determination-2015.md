@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Governor-General (Salary) Determination 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/315/en/2016-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/315/en/2016-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2016
+**Version as at:** 22 December 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Governor-General (Salary) Determination 2015: expired, on the close of 31 October 2016, by [clause 3](#DLM6678833).
+- Governor-General (Salary) Determination 2015: revoked (with effect on 1 November 2016), on 22 December 2016 (after expiring on the close of 31 October 2016), by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/308-governor-general-salary-determination-2016.md) of the Governor-General (Salary) Determination 2016 (LI 2016/308).
 
 </details>
 
@@ -105,5 +105,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Governor-General (Salary) Determination 2016 (LI 2016/308): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/308-governor-general-salary-determination-2016.md)
 
 Governor-General (Salary) Determination 2015 (LI 2015/315): [clause 3](#DLM6678833)
