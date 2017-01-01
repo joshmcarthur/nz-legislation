@@ -9,19 +9,25 @@ assent: "1987-07-20"
 
 # Fencing of Swimming Pools Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/178/en/2013-11-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/178/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 November 2013
+**Version as at:** 1 January 2017
 
 **Assent:** 20 July 1987
 
 **Commencement:** 20 July 1987
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Fencing of Swimming Pools Act 1987: repealed, on 1 January 2017, by [section 19](../2016/71-building-pools-amendment-act-2016.md#DLM6581369) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+
+</details>
 
 An Act to promote the safety of young children by requiring the fencing of certain swimming pools
 
@@ -195,7 +201,7 @@ may at any reasonable time enter on the land and carry out an inspection to dete
 
 #### 12 Delegation of powers to committees of councillors
 
-The territorial authority may delegate its powers and functions under [section 6](#DLM124813) and clause 11 of the [Schedule](#DLM124497) to any committee of the territorial authority appointed under [clause 30](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002 that comprises only members of the territorial authority; but may not delegate those powers and functions to any committee that has any members who are not members of the territorial authority or to any officer of the authority.
+The territorial authority may delegate its powers and functions under [section 6](#DLM124472) and clause 11 of the [Schedule](#DLM124497) to any committee of the territorial authority appointed under [clause 30](../2002/84-local-government-act-2002.md#DLM175699) of Schedule 7 of the Local Government Act 2002 that comprises only members of the territorial authority; but may not delegate those powers and functions to any committee that has any members who are not members of the territorial authority or to any officer of the authority.
 
 <details><summary>Amendment history</summary>
 
@@ -419,13 +425,15 @@ This is a reprint of the Fencing of Swimming Pools Act 1987 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Building (Pools) Amendment Act 2016 (2016 No 71): [section 19](../2016/71-building-pools-amendment-act-2016.md#DLM6581369)
 
 Building Amendment Act 2013 (2013 No 100): [section 76](../2013/100-building-amendment-act-2013.md#DLM3957685)
 
