@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 January 2017
 
 **Assent:** 18 November 2002
 
@@ -3359,11 +3359,25 @@ A participant must, in respect of each activity listed in [Schedule 3](#DLM16628
 - (a) carries out an activity listed in any of [Parts 2 to 6](#DLM1662844) of Schedule 3; or
 - (b) is a participant in relation to an activity listed in [Part 3](#DLM1662874) or [4](#DLM1662876) of Schedule 4.
 
-(2) Despite anything in this Act, a person to whom this section applies is only liable to surrender, and may only surrender, 1 unit for each 2 whole tonnes of emissions from the activity.
+(2) Despite anything in this Act, a person to whom this section applies is liable to surrender, and may surrender, only the following for emissions from the activity:
+
+- (a) for the period ending on 31 December 2016, 1 unit for each 2 whole tonnes of emissions:
+- (b) for the year starting on 1 January 2017, 1 unit for each 1.5 whole tonnes of emissions:
+- (c) for the year starting on 1 January 2018, 1 unit for each 1.2 whole tonnes of emissions.
+
+(3) This section is repealed on 1 January 2019.
+
+2019-01-01
+
+[Climate Change Response Act 2002](#DLM158583)
+
+Affects 4 sections: 63A, 64A, 84A, 235.
 
 <details><summary>Amendment history</summary>
 
 - Section 63A: inserted, on 1 January 2013, by [section 26](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677208) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 63A(2): replaced, on 1 January 2017, by [section 4](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850615) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 63A(3): inserted, on 1 January 2017, by [section 4](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850615) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
 
 </details>
 
@@ -3402,11 +3416,19 @@ A participant must, in respect of each activity listed in [Schedule 3](#DLM16628
 - (a) is a participant in respect of an activity listed in [Part 2](#DLM1662867) of Schedule 4; and
 - (b) is entitled to receive New Zealand units under [section 64](#DLM1662494).
 
-(2) Despite [section 64](#DLM1662494), a participant to whom this section applies is entitled to receive only 1 New Zealand unit for each 2 whole tonnes of removals from the activity.
+(2) Despite [section 64](#DLM1662494), a participant to whom this section applies is entitled to receive only the following for removals from the activity:
+
+- (a) for the period ending on 31 December 2016, 1 New Zealand unit for each 2 whole tonnes of removals:
+- (b) for the year starting on 1 January 2017, 1 New Zealand unit for each 1.5 whole tonnes of removals:
+- (c) for the year starting on 1 January 2018, 1 New Zealand unit for each 1.2 whole tonnes of removals.
+
+(3) This section is repealed on 1 January 2019.
 
 <details><summary>Amendment history</summary>
 
 - Section 64A: inserted, on 1 January 2013, by [section 27](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677210) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 64A(2): replaced, on 1 January 2017, by [section 5](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850616) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 64A(3): inserted, on 1 January 2017, by [section 5](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850616) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
 
 </details>
 
@@ -4163,18 +4185,22 @@ where—
 
 (2) This section applies to the allocation entitlement (including the provisional allocation entitlement) of an eligible person in respect of an eligible industrial activity calculated under [sections 81 to 84](#DLM1662643).
 
-(3) Despite anything in this Act, an eligible person who carries out an eligible industrial activity is entitled to be allocated, in respect of an application made under [section 86](#DLM1662648), only half of the person's allocation entitlement during the period—
+(3) Despite anything in this Act, an eligible person who carries out an eligible industrial activity is entitled to be allocated, in respect of an application made under [section 86](#DLM1662648), only the following:
 
-- (a) beginning on the day that this section comes into force; and
-- (b) ending on the close of the date specified for the purpose of this section as the closure date by an Order in Council made by the Governor-General on the recommendation of the Minister.
+- (a) for the period starting on 1 January 2013 and ending on 31 December 2016, one-half of the person’s allocation entitlement:
+- (b) for the year starting on 1 January 2017, two-thirds of the person’s allocation entitlement:
+- (c) for the year starting on 1 January 2018, five-sixths of the person’s allocation entitlement.
 
-(4) Before the Minister may make a recommendation under subsection (3)(b), the Minister must be satisfied that the relevant participants face full surrender obligations.
+(4) This section is repealed on 1 January 2019.
 
-(5) This section is repealed on the day after the closure date specified in an Order in Council made under subsection (3)(b).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 84A: inserted, on 1 January 2013, by [section 34](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677217) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 84A(3): replaced, on 1 January 2017, by [section 6](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850617) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 84A(4): replaced, on 1 January 2017, by [section 6](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850617) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 84A(5): repealed, on 1 January 2017, by [section 6](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850617) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
 
 </details>
 
@@ -4246,24 +4272,13 @@ where—
 
 #### 85B Temporary suspension of allocation entitlement for eligible agricultural activities
 
-(1) The purpose of this section is to suspend temporarily the allocation entitlement of an eligible person in respect of an eligible agricultural activity until the relevant participants face full surrender obligations.
-
-(2) This section applies to the allocation entitlement of an eligible person in respect of an eligible agricultural activity.
-
-(3) Despite anything in this Act, an eligible person who carries out an eligible agricultural activity is entitled to be allocated, in respect of an application made under [section 86](#DLM1662648), only half of the person's allocation entitlement during the period—
-
-- (a) beginning on the date that the surrender obligations commence; and
-- (b) ending on the close of the date specified for the purpose of this section as the closure date by Order in Council made by the Governor-General on the recommendation of the Minister.
-
-(4) Before the Minister may make a recommendation under subsection (3)(b), the Minister must be satisfied that the relevant participants face full surrender obligations.
-
-(5) This section is repealed on the day after the closure date specified in an Order in Council made under subsection (3)(b) that specifies the end of suspensions under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 85B: inserted, on 1 January 2013, by [section 36](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677220) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 85B: repealed, on 1 January 2017, by [section 7](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850618) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1662648"></a>
 
@@ -6717,7 +6732,7 @@ If an entity ceases to be a member of a consolidated group, the entity—
 
 #### 158 Compensation for participants where public works result in liability to surrender units
 
-(1) This section applies if a person becomes a participant in respect of an activity listed in [Schedule 3](#DLM1662841) fter being required to carry out the activity as a result of the exercise of a power that relates to a public work.
+(1) This section applies if a person becomes a participant in respect of an activity listed in [Schedule 3](#DLM1662841) after being required to carry out the activity as a result of the exercise of a power that relates to a public work.
 
 (2) If this section applies, the person who exercised the power must, to the extent that the participant is not compensated under any other Act, compensate the participant for any liability to surrender units that the participant incurs as a result of the exercise of the power.
 
@@ -10134,31 +10149,38 @@ where—
 
 (1) This section applies to suspend temporarily the operation of [section 233](#DLM4973786) in relation to the calculation of the levy.
 
-(2) Despite anything in [section 233](#DLM4973786), the operation of that section is suspended for the period—
-
-- (a) beginning on the date on which this section comes into force; and
-- (b) ending on the close of the date specified for the purpose of this section as the closure date by the Governor-General by Order in Council made on the recommendation of the Minister.
+(2) Despite anything in [section 233](#DLM4973786), the operation of that section is suspended for the period starting on 1 January 2013 and ending on 31 December 2018.
 
 (3) Instead, subsection (4) applies to the calculation of the levy rate while the operation of [section 233](#DLM4973786) is suspended.
 
 (4) The levy rate that applies to a class of leviable motor vehicles or an item or a class of leviable goods in a levy year must be calculated in accordance with the following formula:
 
-R = A × B × GWP × 0.5
+R = A × B × GWP × C
 
 where—
 
 - (a) items A, B, GWP, and R have the same meanings as in [section 233(1)](#DLM4973786); and
+- (aa) item C means—
+  - (i) one-half, for the period starting on 1 January 2013 and ending on 31 December 2016:
+  - (ii) two-thirds, for the levy year starting on 1 January 2017:
+  - (iii) five-sixths, for the levy year starting on 1 January 2018; and
 - (b) [section 233(4)](#DLM4973786) applies to the calculation of item B.
 
-(5) Before the Minister may make a recommendation under subsection (2)(b), the Minister must be satisfied that [section 63A](#DLM4970286) no longer applies to any person and no person is liable to surrender, or is restricted to surrendering, 1 unit for each 2 whole tonnes of emissions.
+(5) This section is repealed on 1 January 2019.
 
-(6) This section is repealed on the day after the closure date specified in an Order in Council made under subsection (2)(b).
+(6) *\[Repealed\]*
 
-(7) An Order in Council made under subsection (2)(b) may be revoked, replaced, or amended at any time before the closure date specified in that order.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 235: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 235(2): replaced, on 1 January 2017, by [section 8(1)](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850619) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 235(4): amended, on 1 January 2017, by [section 8(2)](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850619) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 235(4)(aa): inserted, on 1 January 2017, by [section 8(3)](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850619) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 235(5): replaced, on 1 January 2017, by [section 8(4)](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850619) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 235(6): repealed, on 1 January 2017, by [section 8(4)](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850619) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
+- Section 235(7): repealed, on 1 January 2017, by [section 8(4)](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850619) of the Climate Change Response (Removal of Transitional Measure) Amendment Act 2016 (2016 No 24).
 
 </details>
 
@@ -12354,6 +12376,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change Response (Removal of Transitional Measure) Amendment Act 2016](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850600) (2016 No 24)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
