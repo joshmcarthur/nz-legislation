@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 January 2017
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -151,8 +151,8 @@ These regulations come into force on 1 January 2010.
 
 **synthetic greenhouse gas** means—
 
-- (a) any hydro fluorocarbon (HFC); or
-- (b) any per fluorocarbon (PFC)
+- (a) any hydrofluorocarbon (HFC); or
+- (b) any perfluorocarbon (PFC)
 - (c) *\[Revoked\]*
 
 **UCG operation** means an underground coal gasification operation in which—
@@ -262,12 +262,12 @@ In these regulations, unless the context otherwise requires, **class**,—
     - (A) a class of used oil, waste oil, used tyres or waste listed in the first column of [table 7](#DLM2390359) of Schedule 2; or
     - (B) a subset of a class referred to in subsubparagraph (A), which is combusted in particular equipment:
   - (ii) if there is a unique emissions factor in force in relation to used oil, waste oil, used tyres, or waste, the class of used oil, waste oil, used tyres, or waste to which the unique emissions factor relates.
-- (h) in relation to hydro fluorocarbons or per fluorocarbons, means—
+- (h) in relation to hydrofluorocarbons or perfluorocarbons, means—
   - (i) a refrigerant gas or mix described by reference to its ASHRAE designation and listed in the first column of [table 2](#DLM3514039) of Schedule 2A; or
   - (ii) any other mix of constituents that—
     - (A) is not listed in the first column of [table 2](#DLM3514039) of Schedule 2A; but
-    - (B) contains a hydro fluorocarbon or per fluorocarbon listed in [table 1](#DLM3514037) of Schedule 2A; or
-  - (iii) if it is not mixed with other constituents, any hydro fluorocarbon or per fluorocarbon listed in [table 1](#DLM3514037) of Schedule 2A:
+    - (B) contains a hydrofluorocarbon or perfluorocarbon listed in [table 1](#DLM3514037) of Schedule 2A; or
+  - (iii) if it is not mixed with other constituents, any hydrofluorocarbon or perfluorocarbon listed in [table 1](#DLM3514037) of Schedule 2A:
 - (i) in relation to synthetic greenhouse gases, means a class of hydrofluorocarbons or perfluorocarbons specified in paragraph (h).
 
 <details><summary>Amendment history</summary>
@@ -593,7 +593,7 @@ where—
 
 *EF* is the emissions factor for the class of LPG
 
-*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>![formula](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009/climater14.jpg)<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
+*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>EF<sub>LPG</sub> = 3.029 – {(18.09 × V<sub>PRO</sub>) ÷ \[572.6 – (65.9 × V<sub>PRO</sub>)\]}<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
 
 *EF<sub>M+N</sub>* is the aggregate emission factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/t from [table 5](#DLM2391207) in Schedule 2
 
@@ -937,10 +937,7 @@ A person who wishes to use the standard method option 2 to calculate emissions f
     - (B) the calorific value of the used or waste oil; and
 - (b) calculate emissions from the class of used or waste oil, used tyres, or municipal waste as follows:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | E<sub>2</sub> = ( | D | − B × CV) × EF |
-  | U |  |  |
+  E<sub>2</sub> = \[(D ÷ U) – B × CV\] × EF
 
   where—
 
@@ -990,10 +987,7 @@ A person who wishes to use the standard method option 2 to calculate emissions f
   - (ii) the temperature, in Kelvin, of the gas stream; and
 - (c) using each set of data obtained under paragraphs (a) and (b), calculate the rate of emissions of CO<sub>2</sub>, CH<sub>4</sub>, and N<sub>2</sub>O from the stacks at the time of measurement in accordance with the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | mr<sub>gastype</sub> = |  | mw<sub>gastype</sub> × P × F × C |
-  |  | R × T |  |
+  mr<sub>gastype</sub> = (mw<sub>gastype</sub> × P × F × C) ÷ (R × T)
 
   where—
 
@@ -1338,10 +1332,7 @@ The following information must be collected and recorded in relation to aluminiu
 
 (1) Emissions in relation to aluminium produced by the person in the year must be calculated in accordance with the following formula:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| TE = (A + B + C) + \[D × F × |  | (G × H) + (I × J) | \] |
-|  | 1000 |  |  |
+TE = A + B + C + {D × F × \[(G × H) + (I × J)\] × 0.001}
 
 where—
 
@@ -1548,10 +1539,7 @@ A person must comply with [regulations 44B](#DLM3513334) and [44C](#DLM3513335) 
 
 Emissions in relation to an item of electrical switchgear that uses sulphur hexafluoride and is operated by the person in the year must be calculated in accordance with the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| TE = |  | GWP × \[(A − (Σ (B − C)) + (Σ (D − E))\] |
-|  | 1000 |  |
+TE = 0.001 × GWP × \[A − Σ (B − C) + Σ (D − E)\]
 
 where—
 
@@ -1611,7 +1599,7 @@ where—
 
 *\[Revoked\]*
 
-### Importing hydro fluorocarbons or per fluorocarbons
+### Importing hydrofluorocarbons or perfluorocarbons
 
 <details><summary>Amendment history</summary>
 
@@ -1623,7 +1611,7 @@ where—
 
 #### 44G Application of regulations 44H to 44N
 
-A person must comply with [regulations 44H to 44N](#DLM3513345) if the person, in any year, is a participant in respect of the activity in subpart 2 of Part 4 of Schedule 3 of the Act of importing hydro fluorocarbons or per fluorocarbons.
+A person must comply with [regulations 44H to 44N](#DLM3513345) if the person, in any year, is a participant in respect of the activity in subpart 2 of Part 4 of Schedule 3 of the Act of importing hydrofluorocarbons or perfluorocarbons.
 
 <details><summary>Amendment history</summary>
 
@@ -1648,12 +1636,12 @@ A person must comply with [regulations 44H to 44N](#DLM3513345) if the person, i
 
 <a id="DLM3513346"></a>
 
-#### 44I Collection of information for purpose of calculating emissions from importing bulk hydro fluorocarbons or per fluorocarbons
+#### 44I Collection of information for purpose of calculating emissions from importing bulk hydrofluorocarbons or perfluorocarbons
 
 The person must collect and record—
 
-- (a) the constituents of each class of hydro fluorocarbons or per fluorocarbons imported in bulk by the person in the year; and
-- (b) the total number of kilograms of each class of hydro fluorocarbons or per fluorocarbons imported in bulk by the person in the year, as recorded at the customs point.
+- (a) the constituents of each class of hydrofluorocarbons or perfluorocarbons imported in bulk by the person in the year; and
+- (b) the total number of kilograms of each class of hydrofluorocarbons or perfluorocarbons imported in bulk by the person in the year, as recorded at the customs point.
 
 <details><summary>Amendment history</summary>
 
@@ -1663,22 +1651,19 @@ The person must collect and record—
 
 <a id="DLM3513347"></a>
 
-#### 44J Method of calculating emissions from importing bulk hydro fluorocarbons or per fluorocarbons
+#### 44J Method of calculating emissions from importing bulk hydrofluorocarbons or perfluorocarbons
 
-(1) Emissions in relation to each class of hydro fluorocarbons or per fluorocarbons imported in bulk by the person in the year must be calculated in accordance with the following formula:
+(1) Emissions in relation to each class of hydrofluorocarbons or perfluorocarbons imported in bulk by the person in the year must be calculated in accordance with the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| E = A × |  | GWP |
-|  | 1000 |  |
+E = A × GWP × 0.001
 
 where—
 
-*A* is the total number of kilograms of the class of hydro fluorocarbons or per fluorocarbons imported in bulk in the year, as recorded under [regulation 44I(b)](#DLM3513346)
+*A* is the total number of kilograms of the class of hydrofluorocarbons or perfluorocarbons imported in bulk in the year, as recorded under [regulation 44I(b)](#DLM3513346)
 
-*E* is the emissions in tonnes for the class of hydro fluorocarbons or per fluorocarbons imported in bulk
+*E* is the emissions in tonnes for the class of hydrofluorocarbons or perfluorocarbons imported in bulk
 
-*GWP* is, for a class of hydro fluorocarbons or per fluorocarbons—<br>- (a) listed in the first column of [table 2](#DLM3514039) of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table; and<br>- (b) not listed in [table 2](#DLM3514039) of Schedule 2A and that contains more than 1 hydro fluorocarbon or per fluorocarbon, the GWP figure determined under [regulation 44R](#DLM3513369); and<br>- (c) that contains a single hydro fluorocarbon or per fluorocarbon, the GWP figure for the hydro fluorocarbon or per fluorocarbon in [table 1](#DLM3514037) of Schedule 2A.
+*GWP* is, for a class of hydrofluorocarbons or perfluorocarbons—<br>- (a) listed in the first column of [table 2](#DLM3514039) of Schedule 2A, the GWP figure for the class specified in the right-hand column of the table; and<br>- (b) not listed in [table 2](#DLM3514039) of Schedule 2A and that contains more than 1 hydrofluorocarbon or perfluorocarbon, the GWP figure determined under [regulation 44R](#DLM3513369); and<br>- (c) that contains a single hydrofluorocarbon or perfluorocarbon, the GWP figure for the hydrofluorocarbon or perfluorocarbon in [table 1](#DLM3514037) of Schedule 2A.
 
 (2) If a person who is required to comply with this regulation is required to submit an emissions return for a period other than a year, this regulation applies with any necessary modifications.
 
@@ -1690,7 +1675,7 @@ where—
 
 <a id="DLM3513350"></a>
 
-#### 44K Collection of information for purpose of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in pre-charged equipment
+#### 44K Collection of information for purpose of calculating emissions from importing hydrofluorocarbons or perfluorocarbons in pre-charged equipment
 
 <details><summary>Amendment history</summary>
 
@@ -1702,7 +1687,7 @@ where—
 
 <a id="DLM3513351"></a>
 
-#### 44L Method of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in pre-charged equipment
+#### 44L Method of calculating emissions from importing hydrofluorocarbons or perfluorocarbons in pre-charged equipment
 
 <details><summary>Amendment history</summary>
 
@@ -1714,7 +1699,7 @@ where—
 
 <a id="DLM3513354"></a>
 
-#### 44M Collection of information for purpose of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in motor vehicles
+#### 44M Collection of information for purpose of calculating emissions from importing hydrofluorocarbons or perfluorocarbons in motor vehicles
 
 <details><summary>Amendment history</summary>
 
@@ -1726,7 +1711,7 @@ where—
 
 <a id="DLM3513355"></a>
 
-#### 44N Method of calculating emissions from importing hydro fluorocarbons or per fluorocarbons in motor vehicles
+#### 44N Method of calculating emissions from importing hydrofluorocarbons or perfluorocarbons in motor vehicles
 
 <details><summary>Amendment history</summary>
 
@@ -1748,7 +1733,7 @@ where—
 
 #### 44O Application of regulations 44P and 44Q
 
-A person must comply with [regulations 44P](#DLM3513364) and [44Q](#DLM3513365) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662851) of Part 4 of Schedule 3 of the Act of manufacturing hydro fluorocarbons, or per fluorocarbons, other than through producing aluminium resulting in the consumption of anodes or the production of anode effects.
+A person must comply with [regulations 44P](#DLM3513364) and [44Q](#DLM3513365) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [subpart 2](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662851) of Part 4 of Schedule 3 of the Act of manufacturing hydrofluorocarbons, or perfluorocarbons, other than through producing aluminium resulting in the consumption of anodes or the production of anode effects.
 
 <details><summary>Amendment history</summary>
 
@@ -1780,10 +1765,7 @@ The person must collect and record the following information in relation to each
 
 (1) Emissions in relation to each class of synthetic greenhouse gas manufactured by the person in the year at each facility used by the person to manufacture a synthetic greenhouse gas (whether in bulk or as a by-product of another manufacturing process) must be calculated in accordance with the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| E = (A + B + C) × |  | GWP |
-|  | 1000 |  |
+E = (A + B + C) × GWP × 0.001
 
 where—
 
@@ -2027,7 +2009,7 @@ where—
 
 *EF* is the emissions factor for the class of LPG in tCO<sub>2</sub>e/t
 
-*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>![formula](285-climate-change-stationary-energy-and-industrial-processes-regulations-2009/climater14.jpg)<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
+*EF<sub>LPG</sub>* is the carbon dioxide emissions factor for LPG calculated as follows:<br>EF<sub>LPG</sub> = 3.029 − {(18.09 × V<sub>PRO</sub>) ÷ \[572.6 − (65.9 × V<sub>PRO</sub>)\]}<br>where—<br>*v<sub>PRO</sub>* is the volume fraction of propane in the LPG
 
 *EF<sub>M+N</sub>* is the aggregate emissions factor for CH<sub>4</sub> and N<sub>2</sub>O emissions for natural gas expressed in tCO<sub>2</sub>e/t from [table 5](#DLM2391207) in Schedule 2
 
@@ -2226,10 +2208,7 @@ During 2013, 40 000 tonnes of imported lignite are added to the stockpile and 30
 
 (3) S in the formula in [regulation 8(1)](#DLM2390322) or [47(1)](#DLM2390335) must be calculated in accordance with the following formula:
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| S = TC<sub>added</sub> − (TS<sub>removed</sub> × |  | (SC<sub>opening</sub> + TC<sub>added</sub>) | ) |
-|  | TS |  |  |
+S = TC<sub>added</sub> − {TS<sub>removed</sub> × \[(SC<sub>opening</sub> + TC<sub>added</sub>) ÷ TS\]}
 
 where—
 
@@ -2404,10 +2383,7 @@ Using the figures from the example for clause 5, if the participant referred to 
 
 (2) For the purposes of subclause (1)(a), CV<sub>2</sub> is the figure calculated in accordance with the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| CV<sub>2</sub> = |  | (SC<sub>opening</sub> × CV<sub>opening</sub>) + (TC<sub>added</sub> × CVT<sub>added</sub>) |
-|  | SC<sub>opening</sub> + TC<sub>added</sub> |  |
+CV<sub>2</sub> = \[(SC<sub>opening</sub> × CV<sub>opening</sub>) + (TC<sub>added</sub> × CVT<sub>added</sub>)\] ÷ (SC<sub>opening</sub> + TC<sub>added</sub>)
 
 where—
 
@@ -2427,26 +2403,15 @@ where—
 
 A participant has a stockpile of lignite. In the first stockpile adjustment year 20 000 tonnes of imported lignite with a calorific value of 0.01675 TJ/t and 15 000 tonnes of purchased lignite with a calorific value of 0.01695 TJ/t were added. No tonnes were removed. CV<sub>2</sub> for the first year is calculated in accordance with the following formula:
 
-|  |  |  |
-| --- | --- | --- |
-| CV<sub>2</sub> = |  | (SC<sub>opening</sub> × CV<sub>opening</sub>) + (TC<sub>added</sub> × CVT<sub>added</sub>) |
-|  | SC<sub>opening</sub> + TC<sub>added</sub> |  |
+CV<sub>2</sub> = \[(SC<sub>opening</sub> × CV<sub>opening</sub>) + (TC<sub>added</sub> × CVT<sub>added</sub>)\] ÷ (SC<sub>opening</sub> + TC<sub>added</sub>)
 
 **Imported lignite**
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| CV<sub>2</sub> | = |  | (0 × 0) + (20 000 × 0.01675) |
-|  |  | 0 + 20 000 |  |
-|  | = |  | 0.01675 TJ/t |
+CV<sub>2</sub> = \[(0 × 0) + (20 000 × 0.01675)\] ÷ (0 + 20 000) = 0.01675 TJ/t
 
 **Purchased lignite**
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| CV<sub>2</sub> | = |  | (0 × 0) + (15 000 × 0.01695) |
-|  |  | 0 + 15 000 |  |
-|  | = |  | 0.01695 TJ/t |
+CV<sub>2</sub> = \[(0 × 0) + (15 000 × 0.01695)\] ÷ (0 + 15 000) = 0.01695 TJ/t
 
 **Year 2**
 
@@ -2457,19 +2422,11 @@ SC<sub>opening</sub> for the next year is ∑(SY). This was 20 000 for the impor
 
 **Imported lignite**
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| CV<sub>2</sub> | = |  | (20 000 × 0.01675) + (60 000 × 0.01695) |
-|  |  | 20 000 + 60 000 |  |
-|  | = |  | 0.01690 TJ/t |
+CV<sub>2</sub> = \[(20 000 × 0.01675) + (60 000 × 0.01695)\] ÷ (20 000 + 60 000) = 0.01690 TJ/t
 
 **Purchased lignite**
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| CV<sub>2</sub> | = |  | (15 000 × 0.01695) + (18 000 × 0.01675) |
-|  |  | 15 000 + 18 000 |  |
-|  | = |  | 0.01684 TJ/t |
+CV<sub>2</sub> = \[(15 000 × 0.01695) + (18 000 × 0.01675)\] ÷ (15 000 + 18 000) = 0.01684 TJ/t
 
 <a id="DLM2390302"></a>
 
@@ -2651,18 +2608,18 @@ In this schedule—
 | --- | --- | --- |
 | **Class** | **Emissions factor** | **Unit** |
 | Kapuni | 53.40 | tCO<sub>2</sub>e/TJ |
-| Kapuni LTS | 85.90 | tCO<sub>2</sub>e/TJ |
+| Kapuni LTS | 85.89 | tCO<sub>2</sub>e/TJ |
 | Kowhai | 53.55 | tCO<sub>2</sub>e/TJ |
-| Kupe | 54.82 | tCO<sub>2</sub>e/TJ |
-| McKee | 53.41 | tCO<sub>2</sub>e/TJ |
+| Kupe | 53.27 | tCO<sub>2</sub>e/TJ |
+| McKee | 53.05 | tCO<sub>2</sub>e/TJ |
 | Maari | 53.48 | tCO<sub>2</sub>e/TJ |
-| Mangahewa | 53.37 | tCO<sub>2</sub>e/TJ |
-| Maui | 52.32 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 53.82 | tCO<sub>2</sub>e/TJ |
+| Maui | 52.55 | tCO<sub>2</sub>e/TJ |
 | Ngatoro–Kaimiro | 54.59 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 54.37 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 54.69 | tCO<sub>2</sub>e/TJ |
 | Rimū/Kauri | 52.00 | tCO<sub>2</sub>e/TJ |
 | Turangi | 55.02 | tCO<sub>2</sub>e/TJ |
-| National average (2013 calendar year) | 53.69 | tCO<sub>2</sub>e/TJ |
+| National average | 53.87 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
@@ -2682,7 +2639,7 @@ In this schedule—
 - Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 7: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 8A: inserted, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(7)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 10: replaced, on 1 January 2016, by [regulation 7](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586413) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
+- Schedule 2 table 10: replaced, on 1 January 2017, by [regulation 4](../2016/215-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6965717) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2016 (LI 2016/215).
 
 </details>
 
@@ -2862,6 +2819,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2016](../2016/215-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6965709) (LI 2016/215)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586418) (LI 2015/218)
 
