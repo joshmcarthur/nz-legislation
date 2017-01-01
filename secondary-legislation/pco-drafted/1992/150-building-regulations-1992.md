@@ -10,9 +10,11 @@ gazetted: "1992-06-11"
 
 # Building Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2012-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/150/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2012
+**Version as at:** 1 January 2017
+
+**Former title:** Building Code
 
 Catherine A Tizard, Governor-General
 
@@ -22,11 +24,11 @@ At Wellington this 8th day of June 1992
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Department of Building and Housing.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 <details><summary>Amendment history</summary>
 
@@ -211,6 +213,7 @@ Pursuant to the Building Act 1991, Her Excellency the Governor-General, acting b
 | [F6](#DLM164941) | [Visibility in escape routes](#DLM164941) |
 | [F7](#DLM164946) | [Warning systems](#DLM164946) |
 | [F8](#DLM164951) | [Signs](#DLM164951) |
+| [F9](#DLM7084015) | [Means of restricting access to residential pools](#DLM7084015) |
 | **Services and facilities** |  |
 | [G1](#DLM164955) | [Personal hygiene](#DLM164955) |
 | [G2](#DLM164958) | [Laundering](#DLM164958) |
@@ -268,7 +271,7 @@ Applies to a *building* or use where groups of people live as one large extended
 
 (3.0.2) **Community service**
 
-Applies to a residential *building* or use where limited assistance or care is extended to the *principal users*. Examples: a boarding house, hall of residence, holiday cabin, *backcountry hut*, hostel, hotel, motel, nurse's home, retirement village, time-share accommodation, a work camp, or camping ground.
+Applies to a residential *building* or use where limited assistance or care is extended to the *principal users*. Examples: a boarding house, hall of residence, holiday cabin, *backcountry hut*, hostel, hotel, motel, nurses' home, retirement village, time-share accommodation, a work camp, or camping ground.
 
 (3.0.3) **Community care**
 
@@ -320,7 +323,7 @@ Applies to a *building* or use where a large degree of care and service is provi
 - (c) repair goods, or
 - (d) store goods (ensuing from the industrial process).
 
-Examples: an agricultural building, agricultural processing facility, aircraft hanger, factory, power station, sewage treatment works, warehouse or utility.
+Examples: an agricultural building, agricultural processing facility, aircraft hangar, factory, power station, sewage treatment works, warehouse or utility.
 
 <a id="DLM1977118"></a>
 
@@ -358,7 +361,7 @@ In this building code unless the context otherwise requires, words shall have th
 - (2) For the purpose of subsection (1), the subdivision shown on the survey plan referred to in that subsection is:
   - (a) the subdivision approved by way of a subdivision consent granted under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264); or
   - (b) the subdivision allowed or granted under any other Act.
-- (3) For the purposes of subsection (1), and *allotment* shall be deemed to be a continuous area of land notwithstanding that part of it is physically separated from any other part by a road or in any other manner whatsoever, unless the division of the *allotment* into such parts has been allowed by a subdivision consent granted under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) or a subdivision approval under any former enactment relating to the subdivision of land
+- (3) For the purposes of subsection (1), an *allotment* shall be deemed to be a continuous area of land notwithstanding that part of it is physically separated from any other part by a road or in any other manner whatsoever, unless the division of the *allotment* into such parts has been allowed by a subdivision consent granted under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) or a subdivision approval under any former enactment relating to the subdivision of land
 
 **alter**, in relation to a *building*, includes to rebuild, re-erect, repair, enlarge and extend; and **alteration** has a corresponding meaning
 
@@ -1189,19 +1192,18 @@ For the purposes of [clause C](#DLM164793), a *building* has one of the importan
 | **Performance** |  |
 | - (F4.3.1) Where people could fall 1 metre or more from an opening in the external envelope or floor of a *building*, or from a sudden change of level within or associated with a *building*, a barrier shall be provided. | Performance F4.3.1 shall not apply where such a barrier would be incompatible with the *intended use* of an area, or to temporary barriers on *construction* sites where the possible fall is less than 3 metres, or to *buildings* providing pedestrian access in remote locations where the route served presents similar natural hazards. |
 | - (F4.3.2) Roofs with permanent access shall have barriers provided. |  |
-| - (F4.3.3) Swimming pools having a depth of water exceeding 400 mm, shall have barriers provided. | Performance F4.3.3 shall not apply to any pool exempted under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the Fencing of Swimming Pools Act 1987. |
-| - (F4.3.4) Barriers shall:<br>- (a) be continuous and extend for the full extent of the hazard,<br>- (b) be of appropriate height,<br>- (c) be constructed with *adequate* rigidity,<br>- (d) be of *adequate* strength to withstand the foreseeable impact of people and, where appropriate, the static pressure of people pressing against them,<br>- (e) be constructed to prevent people from falling through them, and<br>- (f) in the case of a swimming pool, restrict the access of children under 6 years of age to the pool or the immediate pool area.<br>- (g) restrict the passage of children under 6 years of age when provided to guard a change of level in areas likely to be frequented by them.<br>- (h) be constructed so that they are not readily able to be used as seats. | Performance F4.3.4(f) shall not apply to any pool exempted under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the Fencing of Swimming Pools Act 1987.<br>Performance F4.3.4(h) does not apply to *housing*. |
-| - (F4.3.5) Barriers to swimming pools shall have in addition to performance F4.3.4:<br>- (a) all gates and doors fitted with latching devices not readily operated by children, and constructed to automatically close and latch when released from any stationary position 150 mm or more from the closed and secured position, but excluding sliding and sliding-folding doors that give access to the immediate pool surround from a building that forms part of the barrier, and<br>- (b) no permanent objects on the outside of the barrier that could provide a climbing step. |  |
+| - (F4.3.3) *\[Revoked\]* |  |
+| - (F4.3.4) Barriers shall:<br>- (a) be continuous and extend for the full extent of the hazard,<br>- (b) be of appropriate height,<br>- (c) be constructed with *adequate* rigidity,<br>- (d) be of *adequate* strength to withstand the foreseeable impact of people and, where appropriate, the static pressure of people pressing against them,<br>- (e) be constructed to prevent people from falling through them, and<br>- (f) *\[Revoked\]*<br>- (g) restrict the passage of children under 6 years of age when provided to guard a change of level in areas likely to be frequented by them.<br>- (h) be constructed so that they are not readily able to be used as seats. | Performance F4.3.4(h) does not apply to *housing*. |
+| - (F4.3.5) *\[Revoked\]* |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause F4.3.1 limit on application: amended, on 3 January 2002, by regulation 3(9) of the Building Amendment Regulations 2001 (SR 2001/374).
-- Schedule 1 clause F4.3.3: amended, on 22 December 1994, by regulation 5(1) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
-- Schedule 1 clause F4.3.4(f): substituted, on 22 December 1994, by regulation 5(2)(a) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
-- Schedule 1 clause F4.3.4(f) limit on application: inserted, on 22 December 1994, by regulation 5(2)(b) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
+- Schedule 1 clause F4.3.3: revoked, on 1 January 2017, by [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Schedule 1 clause F4.3.4(f): revoked, on 1 January 2017, by [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 - Schedule 1 clause F4.3.4(g): added, on 22 December 1994, by regulation 5(2)(c) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
 - Schedule 1 clause F4.3.4(h): added, on 21 June 2007, by [regulation 5](../2007/124-building-amendment-regulations-2007.md#DLM436833) of the Building Amendment Regulations 2007 (SR 2007/124).
-- Schedule 1 clause F4.3.5(a): substituted, on 22 December 1994, by regulation 5(3) of the Building Regulations 1992, Amendment No 1 (SR 1994/263).
+- Schedule 1 clause F4.3.5: revoked, on 1 January 2017, by [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 
 </details>
 
@@ -1309,6 +1311,29 @@ For the purposes of [clause C](#DLM164793), a *building* has one of the importan
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause F8: replaced, on 10 April 2012, by [regulation 7](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326050) of the Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012 (SR 2012/33).
+
+</details>
+
+<a id="DLM7084015"></a>
+
+#### Clause F9—Means of restricting access to residential pools
+
+| **Provisions** | **Limits on application** |
+| --- | --- |
+| **Objective** |  |
+| - (F9.1) The objective of this provision is to prevent injury or death to young children involving *residential pools*. |  |
+| **Functional requirement** |  |
+| - (F9.2) *Residential pools* with a maximum depth of water of 400 mm or more that are filled or partly filled with water must have means of restricting access that prevents unsupervised access by a child under 5 years of age. |  |
+| **Performance** |  |
+| - (F9.3.1) *Residential pools* must have or be provided with physical barriers that restrict access to the *pool* or the *immediate pool area* by unsupervised young children (ie, under 5 years of age). | In the case of a *small heated pool*, the means of restricting access referred to in Performance F9.3.1 need only restrict access to the *pool* when the *pool* is not in use. |
+| - (F9.3.2) Barriers must either—<br>- (a) surround the *pool* (and may enclose the whole or part of the *immediate pool area*); or<br>- (b) in the case of a *small heated pool*, cover the *pool* itself. | Performance F9.3.2(b) applies only to those *small heated pools* where the top surface of every wall of the *pool* is at all points not less than 760 mm above the adjacent floor or ground and the walls of the *pool* inhibit climbing. |
+| - (F9.3.3) A barrier surrounding a *pool* must have no permanent objects or projections on the outside that could assist children in negotiating the barrier.<br>- Any gates must—<br>- (a) open away from the *pool*; and<br>- (b) not be able to be readily opened by children; and<br>- (c) automatically return to the closed position after use. |  |
+| - (F9.3.4) Where a *building* forms all or part of an *immediate pool area* barrier,—<br>- (a) doors between the *building* and the *immediate pool area* must not be able to be readily opened by children, and must either—<br>- (i) emit an audible warning when the door is open; or<br>- (ii) close automatically after use:<br>- (b) windows opening from a building into the *immediate pool area* must be constructed or positioned to restrict the passage of children. |  |
+| - (F9.3.5) Where a cover is provided as a barrier to a *small heated pool*, it must—<br>- (a) restrict the entry of children when closed; and<br>- (b) be able to withstand a reasonably foreseeable load; and<br>- (c) be able to be readily returned to the closed position; and<br>- (d) have signage indicating its child safety features. |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause F9: inserted, on 1 January 2017, by [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 
 </details>
 
@@ -1690,7 +1715,7 @@ For the purposes of [clause C](#DLM164793), a *building* has one of the importan
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 11 June 1992.
 
@@ -1712,9 +1737,13 @@ Pursuant to [section 402](../../../act/public/2004/72-building-act-2004.md#DLM30
 
 **Regulations**
 
+<a id="LMS161770"></a>
+
 #### 1 Title
 
 These regulations are the Building (Forms) Regulations 2004.
+
+<a id="LMS161771"></a>
 
 #### 2 Commencement
 
@@ -1723,6 +1752,8 @@ These regulations are the Building (Forms) Regulations 2004.
 (2) Regulations 5 and 8 and Part 2 of the Schedule come into force on 31 March 2005.
 
 ### Revocation
+
+<a id="LMS161773"></a>
 
 #### 8 Revocation
 
@@ -1755,9 +1786,13 @@ Pursuant to [section 400](../../../act/public/2004/72-building-act-2004.md#DLM30
 
 **Regulations**
 
+<a id="LMS161775"></a>
+
 #### 1 Title
 
 These regulations are the [Building Amendment Regulations (No 2) 2007](../2007/226-building-amendment-regulations-no-2-2007.md#DLM445321).
+
+<a id="LMS161776"></a>
 
 #### 2 Commencement
 
@@ -1766,6 +1801,8 @@ These regulations are the [Building Amendment Regulations (No 2) 2007](../2007/2
 (2) Regulation 6 comes into force on 30 June 2008.
 
 (3) Regulation 7 comes into force on 30 September 2008.
+
+<a id="LMS161777"></a>
 
 #### 8 Saving: building work not affected by amendments
 
@@ -1807,13 +1844,19 @@ Pursuant to [section 400](../../../act/public/2004/72-building-act-2004.md#DLM30
 
 **Regulations**
 
+<a id="LMS161779"></a>
+
 #### 1 Title
 
 These regulations are the [Building (Building Code: Energy Efficiency of Temperature, Humidity, and Ventilation Systems) Amendment Regulations 2008](../2008/97-building-building-code-energy-efficiency-of-temperature-humidity-and.md#DLM1248200).
 
+<a id="LMS161780"></a>
+
 #### 2 Commencement
 
 These regulations come into force on 1 February 2009.
+
+<a id="LMS161781"></a>
 
 #### 7 Saving: building work not affected by amendments
 
@@ -1844,13 +1887,19 @@ Pursuant to [section 400](../../../act/public/2004/72-building-act-2004.md#DLM30
 
 **Regulations**
 
+<a id="LMS161783"></a>
+
 #### 1 Title
 
 These regulations are the [Building (Building Code: Energy Efficiency of Domestic Hot Water Systems) Amendment Regulations 2008](../2008/256-building-building-code-energy-efficiency-of-domestic-hot-water-systems.md#DLM1494400).
 
+<a id="LMS161784"></a>
+
 #### 2 Commencement
 
 These regulations come into force on 1 February 2009.
+
+<a id="LMS161785"></a>
 
 #### 6 Saving: building work not affected by amendments
 
@@ -1877,13 +1926,19 @@ Pursuant to section 400 of the Building Act 2004, His Excellency the Governor-Ge
 
 **Regulations**
 
+<a id="LMS161786"></a>
+
 #### 1 Title
 
 These regulations are the [Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326000).
 
+<a id="LMS161787"></a>
+
 #### 2 Commencement
 
 These regulations come into force on 10 April 2012.
+
+<a id="LMS161789"></a>
 
 #### 3 Principal regulations
 
@@ -1891,6 +1946,8 @@ These regulations amend the Building Regulations 1992 (the **principal regulatio
 
 - (a) section 415(2)(a) of the Building Act 2004; and
 - (b) regulation 8(2)(a) of the Building (Forms) Regulations 2004.
+
+<a id="LMS161790"></a>
 
 #### 8 Transitional provision
 
@@ -1904,50 +1961,23 @@ Rebecca Kitteridge, <br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 8 March 2012.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Building Regulations 1992. The reprint incorporates all the amendments to the regulations as at 10 April 2012, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Building Regulations 1992 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Building (Pools) Amendment Act 2016 (2016 No 71): [section 20](../../../act/public/2016/71-building-pools-amendment-act-2016.md#DLM6581370)
 
 [Building (Building Code: Fire Safety and Signs) Amendment Regulations 2012](../2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md#DLM4326000) (SR 2012/33)
 
