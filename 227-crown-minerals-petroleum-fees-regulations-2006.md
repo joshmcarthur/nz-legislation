@@ -10,9 +10,9 @@ gazetted: "2006-08-24"
 
 # Crown Minerals (Petroleum Fees) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/227-crown-minerals-petroleum-fees-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/227-crown-minerals-petroleum-fees-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/227-crown-minerals-petroleum-fees-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/227/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/227-crown-minerals-petroleum-fees-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/227-crown-minerals-petroleum-fees-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/227-crown-minerals-petroleum-fees-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/227/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 1 January 2017
 
 Dame Sian Elias, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Crown Minerals (Petroleum Fees) Regulations 2006: revoked, on 1 January 2017, by [regulation 16](../2016/274-crown-minerals-petroleum-fees-regulations-2016.md#DLM7031257) of the Crown Minerals (Petroleum Fees) Regulations 2016 (LI 2016/274).
+
+</details>
 
 Pursuant to [section 105(1)(i), (j), and (k)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247303) of the Crown Minerals Act 1991, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -395,5 +401,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Crown Minerals (Petroleum Fees) Regulations 2016 (LI 2016/274): [regulation 16](../2016/274-crown-minerals-petroleum-fees-regulations-2016.md#DLM7031257)
 
 [Crown Minerals (Petroleum Fees) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/382-crown-minerals-petroleum-fees-amendment-regulations-2014.md) (LI 2014/382)
