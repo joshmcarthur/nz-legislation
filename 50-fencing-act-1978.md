@@ -9,9 +9,9 @@ assent: "1978-10-15"
 
 # Fencing Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 1 January 2017
 
 **Assent:** 16 October 1978
 
@@ -185,9 +185,9 @@ Subject to the provisions of this Act, and to any order of the court made under 
 
 <a id="DLM21857"></a>
 
-#### 9A Contributions where fence required by Fencing of Swimming Pools Act 1987
+#### 9A Contributions where Building Act 2004 requires pool to have means of restricting access
 
-Where any person is required to provide a fence in order to comply with the [Fencing of Swimming Pools Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md)—
+Where any person is required to provide a fence in order to comply with the [subpart 7A](../2004/72-building-act-2004.md#DLM7083799) of Part 2 of the Building Act 2004—
 
 - (a) all work on that fence that is required because of the application of that Act and would not otherwise be required shall be the responsibility of the owner of the swimming pool; and
 - (b) no person, other than the owner of the swimming pool, shall be required to make any contribution under this Act to the work on a fence greater than the contribution that the person would be required to make to the work on a fence (whether of the same type or not) if the swimming pool did not exist.
@@ -195,6 +195,8 @@ Where any person is required to provide a fence in order to comply with the [Fen
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 20 July 1987, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) of the Fencing of Swimming Pools Act 1987 (1987 No 178).
+- Section 9A heading: amended, on 1 January 2017, by [section 20](../2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
+- Section 9A: amended, on 1 January 2017, by [section 20](../2016/71-building-pools-amendment-act-2016.md#DLM6581370) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 
 </details>
 
@@ -651,6 +653,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Building (Pools) Amendment Act 2016 (2016 No 71): [section 20](../2016/71-building-pools-amendment-act-2016.md#DLM6581370)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
