@@ -10,9 +10,9 @@ gazetted: "1996-08-15"
 
 # Ozone Layer Protection Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2016-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 October 2016
+**Version as at:** 1 January 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 11th day of August 1996
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -176,10 +176,11 @@ and **sell** and **sold** have corresponding meanings
 
 #### 3 Prohibition on importation of certain bulk controlled substances
 
-Subject to [regulation 4](#DLM218237), the importation into New Zealand of any bulk CFC, halon, carbon tetrachloride, methyl chloroform, HBFC or bromochloromethane is hereby prohibited.
+Subject to [regulation 4](#DLM218237), the importation into New Zealand of any bulk CFC, halon, carbon tetrachloride, methyl chloroform, HBFC, HCFC, or bromochloromethane is hereby prohibited.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3: amended, on 1 January 2017, by [regulation 4](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916325) of the Ozone Layer Protection Amendment Regulations 2016 (LI 2016/247).
 - Regulation 3: amended, on 1 January 2002, by [regulation 4(2)](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM11310) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
 
 </details>
@@ -250,94 +251,59 @@ Nothing in [regulation 3](#DLM218235) applies to bulk recycled substances.
 
 ### HCFCs
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 January 2017, by [regulation 5](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916327) of the Ozone Layer Protection Amendment Regulations 2016 (LI 2016/247).
+
+</details>
+
 <a id="DLM218247"></a>
 
 #### 8 Conditional prohibition on importation of HCFCs
 
-(1) The importation into New Zealand of HCFCs is prohibited.
-
-(2) Despite subclause (1), an HCFC may be imported into New Zealand if it is imported—
-
-- (a) from a party or a complying country; and
-- (b) under the authority of—
-  - (i) a base year permit granted under [regulation 9](#DLM218250); or
-  - (ii) a special permit granted under [regulation 9A](#DLM218252); or
-  - (iii) a wholesaler permit granted under [regulation 11](#DLM218260).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8: substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 8: revoked, on 1 January 2017, by [regulation 5](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916327) of the Ozone Layer Protection Amendment Regulations 2016 (LI 2016/247).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM218250"></a>
 
 #### 9 Base year permits for HCFCs
 
-(1) A person may apply to the EPA on the approved form for a base year permit to import HCFCs.
-
-(2) The application shall specify—
-
-- (a) the base year chosen by the applicant, being one of 1991, 1992, or 1993; and
-- (b) the amount of ODP tonnage of HCFCs that the applicant consumed during that base year.
-
-(3) The amount of HCFCs which the applicant may import under a base year permit shall be the ODP tonnage of HCFCs determined by the EPA to be the ODP tonnage of HCFCs consumed by the applicant during that base year, reduced in accordance with the following reduction timetable:
-
-| **Period** | **Reduction (%)** |
-| --- | --- |
-| 1 January 1996 to 31 December 1999 | 0 |
-| 1 January 2000 to 31 December 2009 | 33 |
-| 1 January 2010 to 31 December 2014 | 75 |
-| 1 January 2015 | 100 |
-
 <details><summary>Amendment history</summary>
 
-- Regulation 9(1): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Regulation 9(3): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 9: revoked, on 1 January 2017, by [regulation 5](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916327) of the Ozone Layer Protection Amendment Regulations 2016 (LI 2016/247).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM218252"></a>
 
 #### 9A Special permits for HCFCs
 
-(1) A person may apply to the EPA in the approved form for a special permit to import HCFCs.
-
-(2) The application must specify the following information:
-
-- (a) the extent to which the applicant’s entitlement (if any) to import HCFCs has been fully used or accounted for; and
-- (b) evidence of the applicant’s commitment to use, in a timely manner, cost-effective alternatives to HCFCs; and
-- (c) evidence of the applicant’s commitment to obtain, under [regulation 14](#DLM218266), a transfer of entitlement to a permit for HCFCs; and
-- (d) evidence of energy efficiency or other environmental advantages (if any) from granting a special permit for HCFCs to the applicant; and
-- (e) evidence of adverse economic or social impacts (if any) that may occur if the EPA does not grant a special permit for HCFCs to the applicant.
-
-(3) The amount of HCFCs that an applicant may import under a special permit is the ODP tonnage of HCFCs specified in the permit, reduced in accordance with the following reduction timetable:
-
-| **Period** | **Reduction %** |
-| --- | --- |
-| 1 January 2001 to 31 December 2009 | 0 |
-| 1 January 2010 to 31 December 2014 | 75 |
-| 1 January 2015 | 100 |
-
 <details><summary>Amendment history</summary>
 
-- Regulation 9A: inserted, on 19 April 2001, by [regulation 4](../2001/40-ozone-layer-protection-amendment-regulations-2001.md#DLM23125) of the Ozone Layer Protection Amendment Regulations 2001 (SR 2001/40).
-- Regulation 9A(1): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Regulation 9A(2)(e): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 9A: revoked, on 1 January 2017, by [regulation 5](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916327) of the Ozone Layer Protection Amendment Regulations 2016 (LI 2016/247).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM218255"></a>
 
 #### 9B Total allocation of HCFCs
 
-The total ODP tonnage of HCFCs allocated each year under [regulations 9](#DLM218250) and [9A](#DLM218252) must not exceed the consumption limits under the Protocol, as modified by the reduction timetables set out in regulations 9(3) and 9A(3).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 9B: inserted, on 19 April 2001, by [regulation 4](../2001/40-ozone-layer-protection-amendment-regulations-2001.md#DLM23125) of the Ozone Layer Protection Amendment Regulations 2001 (SR 2001/40).
+- Regulation 9B: revoked, on 1 January 2017, by [regulation 5](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916327) of the Ozone Layer Protection Amendment Regulations 2016 (LI 2016/247).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM218257"></a>
 
@@ -355,24 +321,13 @@ The total ODP tonnage of HCFCs allocated each year under [regulations 9](#DLM218
 
 #### 11 Wholesaler permits
 
-(1) This regulation applies to a wholesaler who distributes HCFCs throughout New Zealand.
-
-(1A) The wholesaler may apply to the EPA in the approved form for a wholesaler permit to import HCFCs.
-
-(1B) The application must be made no later than 1 December in any year for a permit for the following year.
-
-(2) The EPA may issue wholesaler permits not exceeding a total of 2.5 ODP tonnes of HCFCs in a year, divided as far as practicable as the EPA considers fair among the applicants for the permits.
-
-(3) The Minister shall publish, in the annual report required under the Act, the names of the persons to whom wholesaler permits were granted, and the amount of HCFCs that may be imported in accordance with each permit.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11(1): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Regulation 11(1A): inserted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Regulation 11(1B): inserted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Regulation 11(2): substituted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 11: revoked, on 1 January 2017, by [regulation 5](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916327) of the Ozone Layer Protection Amendment Regulations 2016 (LI 2016/247).
 
 </details>
+
+*\[Revoked\]*
 
 ### Bulk recycled substances
 
