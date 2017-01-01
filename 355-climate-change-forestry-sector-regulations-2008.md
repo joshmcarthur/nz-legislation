@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 January 2017
 
 Anand Satyanand, Governor-General
 
@@ -26,7 +26,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry for Primary Industries.
+These regulations are administered by the Ministry for the Environment.
 
 Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740), [167](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662744), and [168](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662745) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -131,6 +131,7 @@ These regulations apply on and after 1 January 2008.
   - (i) that has the same forest type; and
   - (ii) that is in one region, if the forest type is *Pinus radiata*; and
   - (iii) where the trees of the forest type are the same age; and
+  - (iv) that, in relation to determining an area of deforestation, comprises land that is cleared in a single year; and
 - (b) in relation to post-1989 forest land, means any area of 1 or more hectares within a single carbon accounting area—
   - (i) that has the same forest type; and
   - (ii) that, if the forest type is *Pinus radiata*, and the carbon stock change of the sub-area is required to be calculated using the tables in [Schedule 6](#DLM1633733), is in one region; and
@@ -174,6 +175,7 @@ These regulations apply on and after 1 January 2008.
 - Regulation 4(1) **regenerate**: substituted, on 1 October 2010, by [regulation 4(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048745) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 4(1) **registered post-1989 forest land**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **shrub species**: inserted, on 1 September 2011, by [regulation 4(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 4(1) **sub-area** paragraph (a)(iv): inserted, on 1 January 2017, by [regulation 4](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964832) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
 - Regulation 4(1) **sub-area** paragraph (b): amended, on 19 June 2011, by [regulation 4(5)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **sub-area** paragraph (b)(ii): substituted, on 1 September 2011, by [regulation 4(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 4(1) **sub-area** paragraph (b)(iv)(D): substituted, on 1 September 2011, by [regulation 4(3)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733304) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
@@ -453,7 +455,7 @@ An application for a declaration that pre-1990 forest land is exempt land under 
 
 (1) A pre-1990 forest land participant must calculate the emissions from each sub-area of pre-1990 forest land deforested by the participant in an emissions return period in accordance with the following formula:
 
-A × C = E
+E = A × C
 
 where—
 
@@ -469,6 +471,12 @@ where—
 - (b) [section 186](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662778) of the Act, which provides special rules where the trees cleared from pre-1990 forest land are 8 years old or younger.
 
 (3) An emissions return submitted by a pre-1990 forest land participant must record the participant's total emissions from deforestation for the emissions return period determined by adding together the emissions from each sub-area, as calculated under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1) formula: replaced, on 1 January 2017, by [regulation 5](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964834) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
+
+</details>
 
 <a id="DLM4967830"></a>
 
@@ -486,7 +494,7 @@ where—
 
 (6) The following formula must be used to calculate the carbon stock of a sub-area of offsetting forest land:
 
-A × C = T
+T = A × C
 
 where—
 
@@ -523,6 +531,7 @@ Ensure that the offsetting forest land is at least equivalent in size to the are
 <details><summary>Amendment history</summary>
 
 - Regulation 15A: inserted, on 1 January 2013, by [regulation 8](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918714) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+- Regulation 15A(6) formula: replaced, on 1 January 2017, by [regulation 6](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964836) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
 
 </details>
 
@@ -552,13 +561,15 @@ The usual rotation periods for the purposes of [section 186F(a)](../../../act/pu
 
 The following rules must be used when applying the tables in [Schedule 4](#DLM1633721) for the purpose of calculating emissions under [regulation 15](#DLM1633726):
 
-- (a) the age of a tree is the number of years from the year of planting or regeneration of the tree to the year of clearing of the tree, no matter when in the relevant year the tree was planted, regenerated, or cleared:
+- (a) the age of a tree is the number of years from the year of planting or regeneration of the tree in its final location to the year of clearing of the tree, no matter when in the relevant year the tree was planted, regenerated, or cleared:
 
   **Example**
 
   **Example**
 
   A tree is planted at any time in 1985 and felled at any time during 2011. For the purposes of applying the tables in Schedule 4, the tree is 26 years old.
+
+  The tree spent a period in a nursery (starting in 1984) before being planted in its final location in 1985. The period in the nursery is not relevant to the calculation.
 
 - (b) if a tree regenerates on land on which a forest species was cleared immediately prior to the regeneration, the tree is to be treated for the purposes of paragraph (a) as having regenerated in the year following the year in which the forest species was cleared:
 
@@ -609,6 +620,8 @@ The following rules must be used when applying the tables in [Schedule 4](#DLM16
 
 <details><summary>Amendment history</summary>
 
+- Regulation 16(a): amended, on 1 January 2017, by [regulation 7(1)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964838) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
+- Regulation 16(a) example: replaced, on 1 January 2017, by [regulation 7(2)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964838) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
 - Regulation 16(c)(v): added, on 19 June 2011, by [regulation 8(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733406) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 16(d): revoked, on 1 October 2010, by [regulation 6(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 16(f): substituted, on 1 October 2010, by [regulation 6(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048754) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
@@ -741,7 +754,7 @@ where—
 
 (2) The following formula must be used to calculate the carbon stock of a sub-area under subclause (1)(a)(i):
 
-A × C = T<sub>1</sub>
+T<sub>1</sub> = A × C
 
 where—
 
@@ -753,7 +766,7 @@ where—
 
 (3) The following formula must be used to calculate the carbon stock of a sub-area under subclause (1)(a)(ii):
 
-A × C × Y/10 = T<sub>2</sub>
+T<sub>2</sub> = A × C × (10 – T<sub>SC</sub>)/10
 
 where—
 
@@ -761,7 +774,7 @@ where—
 
 *C* is the figure for carbon stock per hectare in the above ground residual wood and below ground roots from cleared trees from table 3 or 4 in [Schedule 6](#DLM1633733) for non-FMA participants, or the table required under [regulation 22E](#DLM3983428) for FMA participants, that reflects—<br>- (a) the forest type of the residual wood decaying on the sub-area; and<br>- (b) the age of the trees when cleared; and<br>- (c) where the forest type cleared was *Pinus radiata* and a table in [Schedule 6](#DLM1633733) is being used, the region in which the sub-area is located
 
-*Y* is 10 minus the number of years up to 10 since the trees were cleared (including the year in which the trees were cleared)
+*T<sub>SC</sub>* is the number of years up to 10 since the trees were cleared and is equal to the difference between—<br>- (a) the year in which the end of the emissions return period falls (or, if the emissions return period ends on 31 December, the following year); and<br>- (b) the year that the trees were cleared (no matter when in that year the trees were cleared)
 
 *T<sub>2</sub>* is the carbon stock of the sub-area from above ground residual wood and below ground roots from any cleared trees, in tonnes of carbon dioxide.
 
@@ -770,12 +783,15 @@ where—
 <details><summary>Amendment history</summary>
 
 - Regulation 21(1)(a): substituted, on 1 September 2011, by [regulation 9(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 21(2) formula: replaced, on 1 January 2017, by [regulation 8(1)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964839) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
 - Regulation 21(2) formula item C: amended, on 1 September 2011, by [regulation 9(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 21(2) formula item C paragraph (c): amended, on 1 September 2011, by [regulation 9(3)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 21(2) formula item T<sub>1</sub>: amended, on 1 September 2011, by [regulation 9(4)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 21(3) formula: replaced, on 1 January 2017, by [regulation 8(2)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964839) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
 - Regulation 21(3) formula item C: amended, on 1 September 2011, by [regulation 9(5)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 21(3) formula item C paragraph (c): amended, on 1 September 2011, by [regulation 9(6)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
-- Regulation 21(3) formula item Y: amended, on 1 October 2010, by [regulation 7](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048755) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 21(3) formula item Y: revoked, on 1 January 2017, by [regulation 8(3)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964839) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
+- Regulation 21(3) formula item Tsc: inserted, on 1 January 2017, by [regulation 8(3)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964839) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
 - Regulation 21(4) : amended, on 1 September 2011, by [regulation 9(7)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733308) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 
 </details>
@@ -786,7 +802,7 @@ where—
 
 The following rules must be used when applying the tables in [Schedule 6](#DLM1633733) or participant-specific tables for the purposes of calculating carbon stock under [regulation 21](#DLM1633742):
 
-- (a) the age of a tree is the number of years from the year of planting or regeneration of the tree, no matter when in the relevant year the tree was planted or regenerated, to (as the case may be)—
+- (a) the age of a tree is the number of years from the year of planting or regeneration of the tree in its final location, no matter when in the relevant year the tree was planted or regenerated, to (as the case may be)—
   - (i) the year of commencement of the emissions return period; or
   - (ii) the year of clearing of the tree, no matter when in that year the tree was cleared; or
   - (iii) the year in which the end of the emissions return period falls, unless the return ends on 31 December, in which case the age is to be calculated as at 1 January of the following year:
@@ -795,7 +811,9 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
   **Example**
 
-  A tree is planted at any time during 1995. An emissions return is submitted for the period 1 January 2008 to 31 December 2010. For the purposes of applying the tables in Schedule 6, the tree was 13 years old (2008 − 1995) at the start of the emissions return period and 16 years old (2011 − 1995) at the end of the period.
+  A tree is planted at any time during 1995. An emissions return is submitted for the period 1 January 2008 to 31 December 2010. For the purposes of applying the tables in Schedule 6, the tree was 13 years old (2008−1995) at the start of the emissions return period and 16 years old (2011−1995) at the end of the period.
+
+  The tree had spent a period in a nursery (starting in 1994) before being planted in its final location in 1995. The period in the nursery is not relevant to the calculation.
 
 - (b) if a tree that is an exotic forest species regenerates on land from which a forest species has been cleared, and the regeneration occurs in the same calendar year as the clearing, the tree is to be treated for the purposes of paragraph (a) as having regenerated in the year following the year in which the forest species was cleared:
 
@@ -849,6 +867,8 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
 - Regulation 22 heading: amended, on 1 September 2011, by [regulation 10(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 22: amended, on 1 September 2011, by [regulation 10(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 22(a): amended, on 1 January 2017, by [regulation 9(1)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964842) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
+- Regulation 22(a) example: replaced, on 1 January 2017, by [regulation 9(2)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964842) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
 - Regulation 22(b): substituted, on 1 October 2010, by [regulation 8(1)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 - Regulation 22(b): amended, on 1 September 2011, by [regulation 10(3)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733409) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Regulation 22(d): revoked, on 1 October 2010, by [regulation 8(2)](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048756) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
@@ -1083,10 +1103,7 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 
 #### 22F Application for allocation of new permanent sample plots
 
-(1) An FMA participant who has permanent sample plots on the FMA participant's registered post-1989 forest land may apply for the allocation of new plots to the land if the FMA participant—
-
-- (a) has not previously applied for the allocation of plots to the land in the mandatory emissions return period in which the application is made (other than applying for additional plots as provided in [regulation 22G](#DLM3983430) or [22J](#DLM3983433)); and
-- (b) has not yet submitted an emissions return in respect of any of the FMA participant’s registered post-1989 forest land that relates to any part of the mandatory emissions return period in which the application is made.
+(1) An FMA participant who has permanent sample plots on the FMA participant’s registered post-1989 forest land may apply for the allocation of new plots to the land if the FMA participant has not previously applied for the allocation of plots to the land in the mandatory emissions return period in which the application is made (other than applying for additional plots as provided in [regulation 22G](#DLM3983430) or [22J](#DLM3983433)).
 
 (2) Before making an application under subclause (1), the FMA participant—
 
@@ -1100,12 +1117,16 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 - (a) establish those plots at the locations allocated by the EPA; and
 - (b) use, for any emissions return submitted after the date of allocation of the plots that is in respect of the mandatory emissions return period in which the application was made, participant-specific tables produced by the EPA based on FMA information collected from the plots allocated to the land.
 
+(4) Subclause (3)(b) does not apply if the emissions return is submitted under [section 189(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662782) of the Act.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 22F: inserted, on 1 September 2011, by [regulation 11](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733410) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Regulation 22F(1): replaced, on 1 January 2017, by [regulation 10(1)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964843) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
 - Regulation 22F(2)(b): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
 - Regulation 22F(3)(a): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
 - Regulation 22F(3)(b): amended, on 22 November 2012, by [regulation 4](../2012/321-climate-change-forestry-sector-amendment-regulations-2012.md#DLM4807907) of the Climate Change (Forestry Sector) Amendment Regulations 2012 (SR 2012/321).
+- Regulation 22F(4): inserted, on 1 January 2017, by [regulation 10(2)](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964843) of the Climate Change (Forestry Sector) Amendment Regulations 2016 (LI 2016/216).
 
 </details>
 
@@ -2425,6 +2446,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Forestry Sector) Amendment Regulations 2016](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964824) (LI 2016/216)
 
 [Climate Change (Forestry Sector) Amendment Regulations 2015](../2015/217-climate-change-forestry-sector-amendment-regulations-2015.md#DLM6586510) (LI 2015/217)
 
