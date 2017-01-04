@@ -2,6 +2,7 @@
 title: "Health (Infectious and Notifiable Diseases) Amendment Regulations 2003"
 work: "secondary-legislation/pco-drafted/2003/207"
 number: "SR 2003/207"
+made: "2003-08-25"
 gazetted: "2003-08-28"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2003-08-28"
 
 # Health (Infectious and Notifiable Diseases) Amendment Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/207-health-infectious-and-notifiable-diseases-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/207-health-infectious-and-notifiable-diseases-amendment-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/207-health-infectious-and-notifiable-diseases-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/207/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/207-health-infectious-and-notifiable-diseases-amendment-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/207-health-infectious-and-notifiable-diseases-amendment-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/207-health-infectious-and-notifiable-diseases-amendment-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/207/en/2017-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Health.
+**Version as at:** 4 January 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Health (Infectious and Notifiable Diseases) Amendment Regulations 2003: revoked, on 4 January 2017, pursuant to [regulation 16](../2016/272-health-infectious-and-notifiable-diseases-regulations-2016.md#DLM7036554) of the Health (Infectious and Notifiable Diseases) Regulations 2016 (LI 2016/272).
+
+</details>
 
 Pursuant to the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -69,6 +80,20 @@ The effect of the amendment is to—
 - • impose duties (to secure compliance with the previous 2 requirements, and to give to the Medical Officer of Health, or to an Inspector, certain information he or she requested) in relation to SARS on certain parents or guardians, certain school teachers, and certain head teachers or other persons in charge of schools (*see* regulation [14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) of the principal regulations):
 - • make contraventions of those prohibitions or of those requirements, or failures to comply with those duties, an offence punishable by a fine not exceeding $500 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day on which the offence has continued (*see* regulation [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) of the principal regulations and section [136](../../../act/public/1956/65-health-act-1956.md#DLM308720) of the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839)).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 August 2003.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Health (Infectious and Notifiable Diseases) Amendment Regulations 2003 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Health (Infectious and Notifiable Diseases) Regulations 2016 (LI 2016/272): [regulation 16](../2016/272-health-infectious-and-notifiable-diseases-regulations-2016.md#DLM7036554)
