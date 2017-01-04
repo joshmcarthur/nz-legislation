@@ -10,9 +10,9 @@ gazetted: "1974-07-04"
 
 # Food Hygiene Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/169/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/169/en/2017-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 4 January 2017
 
 Denis Blundell, Governor-General
 
@@ -705,11 +705,11 @@ provided that this subclause shall not apply to partially exempted premises or o
 
 (9) Every person engaged in the manufacture, preparation, packing, handling, or service of food for sale, or in the sale of food, shall keep his or her fingernails short and clean.
 
-(10) The requirements of this regulation are additional to the requirements of the Venereal Diseases Regulations 1982 (SR 1982/215).
+(10) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 19(10): amended, on 7 October 1982, pursuant to [regulation 15(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/215-venereal-diseases-regulations-1982.md) of the Venereal Diseases Regulations 1982 (SR 1982/215).
+- Regulation 19(10): revoked, on 4 January 2017, by [section 17](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459815) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
@@ -2224,6 +2224,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Health (Protection) Amendment Act 2016 (2016 No 35): [section 17](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459815)
+
 [Food Hygiene Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/163-food-hygiene-amendment-regulations-2014.md) (LI 2014/163)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(2)](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
@@ -2251,8 +2253,6 @@ Trade and Industry Act Repeal Act 1988 (1988 No 156): [section 3(1)](https://git
 Food Hygiene Regulations 1974, Amendment No 4 (SR 1983/290)
 
 Health (Quarantine) Regulations 1983 (SR 1983/52): [regulation 28](../1983/52-health-quarantine-regulations-1983.md#DLM85457)
-
-Venereal Diseases Regulations 1982 (SR 1982/215): [regulation 15(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/215-venereal-diseases-regulations-1982.md)
 
 Wine Makers Regulations 1982 (SR 1982/63): regulation 19
 
