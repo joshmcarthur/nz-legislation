@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2017-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 4 January 2017
 
 **Assent:** 25 October 1956
 
@@ -49,9 +49,9 @@ An Act to consolidate and amend the law relating to public health
 
 **cleansing**, in relation to any building, includes lime-washing, papering, painting, and the destruction of vermin
 
-**communicable disease** includes any infectious disease, tuberculosis, venereal disease, and any other disease declared by the Governor-General, by Order in Council, to be a communicable disease for the purposes of this Act
+**communicable disease** includes any infectious disease, and any other disease declared by the Governor-General, by Order in Council, to be a communicable disease for the purposes of this Act
 
-**contact**, in relation to any infectious disease, means any person who has been exposed to risk of infection from an infectious disease within a period not exceeding the prescribed period of incubation of that disease
+**contact**, in relation to any infectious disease, means any person who has been exposed to risk of infection from an infectious disease
 
 **craft** means an aircraft, ship, or other device or machine, that can be used to carry or transport people or goods—
 
@@ -64,19 +64,35 @@ An Act to consolidate and amend the law relating to public health
 
 **dwellinghouse** means any building, tent, caravan, or other structure or erection, whether permanent or temporary, that is used or intended to be used in whole or in part for human habitation, and includes the land and any outbuildings and appurtenances belonging thereto or usually enjoyed therewith
 
+**educational institution**—
+
+- (a) means any place where people gather for the purpose of education or training; and
+- (b) includes an early childhood education and care centre within the meaning of [section 310(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+
 **environmental health officer** means an environmental health officer appointed under [section 28](#DLM306926) or a health protection officer
 
 **epidemic management notice** means a notice under [section 8(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404486) of the Epidemic Preparedness Act 2006
 
 **epidemic notice** means a notice under [section 5(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006
 
+**health practitioner** has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003
+
 **health protection officer** means a person designated by the Director-General as a health protection officer under this Act
+
+**health provider** means a person or an organisation that provides, or arranges the provision of, personal health services or public health services
 
 **hospital** means a hospital care institution within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001
 
 **infectious disease** means any disease for the time being specified in [Part 1](#DLM308730) or [Part 2](#DLM308741) of Schedule 1
 
 **local authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+
+**medical examination**, in [Part 3A](#DLM307296), means the physical examination or testing of a person for the purpose of determining whether the person has or is likely to have an infectious disease, and includes—
+
+- (a) the taking of a sample of tissue, blood, urine, or other bodily material for medical testing; and
+- (b) any diagnostic tests required to detect the presence of, or immunity to, an infectious disease in a person
+
+**medical examination order** means an order made under [section 92ZH](#DLM7086351)
 
 **medical officer of health** means the medical officer of health appointed under this Act for a health district, and includes any deputy medical officer of health; and, for the purposes of [Part 4](#DLM307455), includes any medical practitioner acting under the direction of the medical officer of health
 
@@ -100,11 +116,18 @@ An Act to consolidate and amend the law relating to public health
 
 **personal health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-**premises** includes a ship or an aircraft
+**premises** includes any commercial premises, private premises, vehicle, ship, or aircraft
 
 **prescribed** means prescribed by this Act or by regulations or bylaws thereunder
 
 **public health** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+
+**public health order** means an order made under [section 92Z](#DLM7086341)
+
+**public health risk**, in [Part 3A](#DLM307296) and [sections 74](#DLM307220) and [74AA](#DLM307228), means a substantial risk of serious harm that 1 or more individuals who have, or may have, an infectious disease pose to the health or safety of 1 or more other persons because of the infectious disease, having regard to—
+
+- (a) the nature of the infectious disease, including, without limitation, the transmissibility and mode of transmission of the infectious disease; and
+- (b) the relevant circumstances of the particular case
 
 **public health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
@@ -112,13 +135,13 @@ An Act to consolidate and amend the law relating to public health
 
 **ship** includes every description of vessel used in navigation
 
-**smoke** includes any fumes, gases, dust, soot, grit, or other matters produced in the process of combustion
-
-**venereal disease** means gonorrhoea, gonorrhoeal ophthalmia, syphilis, soft chancre, venereal warts, or venereal granuloma.
+**smoke** includes any fumes, gases, dust, soot, grit, or other matters produced in the process of combustion.
 
 (2) If, in any proceedings for an offence against this Act or against any regulations thereunder, a question arises as to whether or not any person is a contact, as defined in subsection (1), the question shall be determined in accordance with the opinion of the medical officer of health.
 
 (3) The Governor-General may, by Order in Council, amend [Part 3](#DLM308744) of Schedule 1 by adding or omitting the name of a disease, or substituting a new name for a disease.
+
+(4) In this Act, a reference to an individual who has an infectious disease includes an individual who is infected or colonised by, or is a carrier of, an organism capable of causing the disease, even if the individual does not exhibit any of the symptoms of the disease.
 
 1920 No 45 s 2; 1940 No 17 ss 4, 9, 11(1), 16, 18; SR 1951/282
 
@@ -128,17 +151,24 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **aircraft**: amended, on 1 September 1990, pursuant to [section 101(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 2(1) **Board**: repealed, on 1 October 1988, by [section 4(3)](../1988/99-health-amendment-act-1988.md#DLM132551) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) **chemical works**: repealed, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
+- Section 2(1) **communicable disease**: amended, on 4 January 2017, by [section 4(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 2(1) **contact**: amended, on 4 January 2017, by [section 4(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **craft**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **Director-General**: replaced, on 1 July 1993, by [section 2(1)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) **district health board**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **educational institution**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **environmental health officer**: replaced, on 1 July 1993, by [section 2(2)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **epidemic notice**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(1) **health practitioner**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **health protection officer**: replaced, on 1 July 1993, by [section 2(3)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
+- Section 2(1) **health provider**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **hospital**: replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) **inspector**: repealed, on 26 July 1988, by [section 2(3)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) **inspector of health**: repealed, on 26 July 1988, by [section 2(3)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **medical examination**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 2(1) **medical examination order**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **medical officer of health**: amended, on 1 July 1993, by [section 2(6)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
 - Section 2(1) **medical officer of health**: amended, on 26 November 1982, by section 2(a) of the Health Amendment Act 1982 (1982 No 34).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -148,10 +178,15 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **personal health**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **personal health services**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **port health officer**: repealed, on 26 November 1982, by section 2(b) of the Health Amendment Act 1982 (1982 No 34).
+- Section 2(1) **premises**: replaced, on 4 January 2017, by [section 4(3)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **public health**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(1) **public health order**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 2(1) **public health risk**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **public health services**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **quarantinable disease**: replaced, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(1) **venereal disease**: repealed, on 4 January 2017, by [section 4(5)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(3): inserted, on 19 December 2006, by [section 4(2)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
+- Section 2(4): inserted, on 4 January 2017, by [section 4(6)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
@@ -387,10 +422,13 @@ In order to ensure that the views of the public, persons involved in the provisi
 
 (7) Where by virtue of any enactment, a reasonable belief in any particular state of affairs is a prerequisite for the exercise of any power by a medical officer of health, health protection officer, or other officer designated by the Director-General, it shall be sufficient if that officer exercises that power at the direction of the Director-General (or any other person designated by the Director-General for the purposes of this subsection) so long as, at the time of giving the direction, the Director-General or other person held such a belief in that state of affairs.
 
+(8) A medical officer of health for any health district may perform or exercise in that or any other health district any of the functions, duties, or powers of a medical officer of health that relate to contact tracing.
+
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 1 July 1993, by [section 4](../1993/24-health-amendment-act-1993.md#DLM295796) of the Health Amendment Act 1993 (1993 No 24).
 - Section 7A(2): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 7A(8): inserted, on 4 January 2017, by [section 5](../2016/35-health-protection-amendment-act-2016.md#DLM6459802) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
@@ -747,6 +785,8 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - (a) by that individual personally, if he or she has attained the age of 16 years; or
 - (b) by a representative of that individual.
 
+(4) Information provided or obtained under [Part 3A](#DLM307296) may not be used or disclosed by anyone except as authorised or required under a provision of this Act or another Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 22C: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
@@ -759,6 +799,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - Section 22C(2)(h): replaced, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22C(2)(j): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22C(4): inserted, on 4 January 2017, by [section 6](../2016/35-health-protection-amendment-act-2016.md#DLM6459803) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
@@ -4373,18 +4414,27 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 
 <a id="DLM307220"></a>
 
-#### 74 Medical practitioners to give notice of cases of notifiable disease
+#### 74 Health practitioners to give notice of cases of notifiable disease
 
-(1) Every medical practitioner who has reason to believe that any person professionally attended by him is suffering from a notifiable disease or from any sickness of which the symptoms create a reasonable suspicion that it is a notifiable disease shall—
+(1) Every health practitioner who has reason to believe that any person professionally attended by him is suffering from a notifiable disease or from any sickness of which the symptoms create a reasonable suspicion that it is a notifiable disease shall—
 
-- (a) in the case of a notifiable infectious disease, forthwith inform the occupier of the premises and every person nursing or in immediate attendance on the patient of the infectious nature of the disease and the precautions to be taken, and forthwith give notices in the prescribed form to the medical officer of health, and, except where the disease is specified in [section B](#DLM308730) of Part 1 of Schedule 1, to the local authority of the district:
+- (a) in the case of a notifiable infectious disease, forthwith inform the occupier of the premises and every person nursing or in immediate attendance on the patient of the infectious nature of the disease and the precautions to be taken, and forthwith give notices in the prescribed form to the medical officer of health, and, if the disease is specified in [section A](#DLM308730) of Part 1 of Schedule 1, to the local authority of the district:
 - (b) in the case of a notifiable disease other than a notifiable infectious disease, forthwith give notice in the prescribed form to the medical officer of health.
 
 (2) *\[Repealed\]*
 
-(3) Every medical practitioner who by post-mortem examination or otherwise becomes aware that any deceased person was affected with a notifiable disease shall forthwith give notice in the prescribed form to the medical officer of health.
+(3) Every health practitioner who by post-mortem examination or otherwise becomes aware that any deceased person was affected with a notifiable disease shall forthwith give notice in the prescribed form to the medical officer of health.
 
-(4) Every medical practitioner commits an offence against this Act who fails to comply with the requirements of this section.
+(3A) A health practitioner who gives notice of a notifiable disease under subsection (1) or (3) must not disclose identifying information of the patient or deceased person if the disease is specified in [section C](#DLM308729) of Part 1 of Schedule 1.
+
+(3B) Despite subsection (3A), a medical officer of health may require a health practitioner to disclose identifying information of the patient or deceased person if disclosure of the identifying information is necessary to respond effectively to a public health risk.
+
+(3C) In this section and [section 74AA](#DLM307228), **identifying information**, in relation to a person, means—
+
+- (a) the person’s name, address, and place of work or education; and
+- (b) any other information required by regulations made under this Act.
+
+(4) Every health practitioner commits an offence against this Act who fails to comply with the requirements of this section.
 
 (5) *\[Repealed\]*
 
@@ -4392,8 +4442,16 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 
 <details><summary>Amendment history</summary>
 
+- Section 74 heading: amended, on 4 January 2017, by [section 7(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223033) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 74(1): amended, on 4 January 2017, by [section 7(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223033) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 74(1)(a): amended, on 4 January 2017, by [section 7(3)](../2016/35-health-protection-amendment-act-2016.md#DLM6223033) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 74(1)(a): amended, on 6 December 1962, by section 2(1) of the Health Amendment Act 1962 (1962 No 76).
 - Section 74(2): repealed, on 1 July 1993, by [section 20(1)](../1993/24-health-amendment-act-1993.md#DLM296615) of the Health Amendment Act 1993 (1993 No 24).
+- Section 74(3): amended, on 4 January 2017, by [section 7(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223033) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 74(3A): inserted, on 4 January 2017, by [section 7(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223033) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 74(3B): inserted, on 4 January 2017, by [section 7(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223033) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 74(3C): inserted, on 4 January 2017, by [section 7(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223033) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 74(4): amended, on 4 January 2017, by [section 7(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223033) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 74(5): repealed, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 
 </details>
@@ -4406,6 +4464,10 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 
 (2) The person for the time being in charge of a medical laboratory to whom results are reported under subsection (1) (or who himself or herself becomes aware of results of a kind to which that subsection applies) must immediately tell the health practitioner for whom the test or other procedure concerned was undertaken, and the medical officer of health, of the infectious nature of the disease concerned.
 
+(2A) A person in charge of a medical laboratory who gives notice of a notifiable disease under subsection (2) must not disclose identifying information of a person who is, or has been, or may be or may have been, infected with a disease specified in [section C](#DLM308729) of Part 1 of Schedule 1.
+
+(2B) Despite subsection (2A), a medical officer of health may require a person in charge of a medical laboratory to disclose identifying information of the person who is, or has been, or may be or may have been, infected with a disease if disclosure of the identifying information is necessary to respond effectively to a public health risk.
+
 (3) A person who fails to comply with subsection (2)—
 
 - (a) commits an offence against this Act; and
@@ -4414,6 +4476,8 @@ A person commits an offence and is liable on conviction to imprisonment for a te
 <details><summary>Amendment history</summary>
 
 - Section 74AA: inserted, on 18 December 2007, by [section 8](../2006/86-health-amendment-act-2006.md#DLM404634) of the Health Amendment Act 2006 (2006 No 86).
+- Section 74AA(2A): inserted, on 4 January 2017, by [section 8](../2016/35-health-protection-amendment-act-2016.md#DLM6223035) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 74AA(2B): inserted, on 4 January 2017, by [section 8](../2016/35-health-protection-amendment-act-2016.md#DLM6223035) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 74AA(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4549,30 +4613,13 @@ If the death of any person is suspected to have been due to a notifiable disease
 
 #### 79 Isolation of persons likely to spread infectious disease
 
-(1) If the medical officer of health or any health protection officer has reason to believe or suspect that any person, whether suffering from an infectious disease or not, is likely to cause the spread of any infectious disease, he may make an order for the removal of that person to a hospital or other suitable place where he can be effectively isolated.
-
-(2) An order under this section shall be made in every case where the medical officer of health or the health protection officer is satisfied that any person who is likely to spread an infectious disease cannot, without removal, be effectively isolated or properly attended.
-
-(3) An order under this section may be executed by the medical officer of health or the health protection officer, or by any person authorised in that behalf by the medical officer of health or the health protection officer, and may be executed by force if necessary.
-
-(4) The medical officer or other person in charge of the hospital or other place to which any person is ordered to be removed as aforesaid shall, on the presentation of the order, receive the person to whom the order relates and shall arrange for his isolation in accordance with the requirements of the medical officer of health or the health protection officer and, in the case of a person requiring medical treatment, for such treatment, and, unless the medical officer of health otherwise permits, shall detain him, by force if necessary, in isolation until he has been medically examined and found to be free from infectious disease and until he has undergone such preventive treatment as the medical officer of health may prescribe.
-
-(5) Any person who is isolated in accordance with this Act, whether pursuant to an order under this section or not, and who leaves the place of isolation while he is required to be so isolated, may be arrested by any officer of the Ministry of Health or by any member of the staff of the hospital or other place of isolation or by any constable, without warrant, and delivered forthwith to the same or another suitable place of isolation, and detained there pursuant to subsection (4).
-
-(6) Every person commits an offence against this Act who wilfully disobeys an order under this section, or who obstructs or delays or in any way interferes with the prompt execution thereof, or who, being isolated in accordance with this Act, leaves or attempts to leave the place of isolation without proper authority.
-
-1941 No 26 s 31
-
 <details><summary>Amendment history</summary>
 
-- Section 79(1): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
-- Section 79(2): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
-- Section 79(3): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
-- Section 79(4): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
-- Section 79(5): amended, on 1 July 1993, by [section 22](../1993/24-health-amendment-act-1993.md#DLM296618) of the Health Amendment Act 1993 (1993 No 24).
-- Section 79(5): amended, on 1 July 1993, pursuant to [section 38(3)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
+- Section 79: repealed, on 4 January 2017, by [section 9](../2016/35-health-protection-amendment-act-2016.md#DLM6459804) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307251"></a>
 
@@ -4771,248 +4818,1392 @@ Where any article dealt with by a local authority or any environmental health of
 
 ### Venereal disease
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 4 January 2017, by [section 10](../2016/35-health-protection-amendment-act-2016.md#DLM6459805) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
 <a id="DLM307283"></a>
 
 #### 88 Persons suffering from venereal disease to undergo treatment
 
-(1) Every person suffering from any venereal disease, or who has reason to believe that he is suffering from any such disease, shall forthwith consult a medical practitioner with respect thereto, and shall place himself under treatment by that medical practitioner, or by some other medical practitioner, or shall attend for treatment at any hospital or other place available for the treatment of venereal diseases.
-
-(2) Every person undergoing treatment for any venereal disease as aforesaid shall, until he has been cured of that disease or is free from that disease in a communicable form, continue to submit himself to such treatment at such intervals as may be prescribed, not exceeding in any case an interval of 4 weeks.
-
-(3) Every person commits an offence against this Act who contravenes or fails to comply in any respect with any of the provisions of this section.
-
-1917 No 24 s 3
-
 <details><summary>Amendment history</summary>
 
-- Section 88(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 88: repealed, on 4 January 2017, by [section 10](../2016/35-health-protection-amendment-act-2016.md#DLM6459805) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307285"></a>
 
 #### 89 Duty of medical practitioner as to patient suffering from venereal disease
 
-Every medical practitioner who attends or advises any patient for or in respect of any venereal disease from which the patient is suffering shall, by written notice in the prescribed form delivered to the patient,—
-
-- (a) direct the attention of the patient to the infectious character of the disease, and to the penalties prescribed by this Act for infecting any other person with that disease; and
-- (b) warn the patient against having a sexual relationship until he has been cured of that disease or is free from that disease in a communicable form; and
-- (c) give to the patient such printed information relating to the treatment of venereal disease, and to the duties of persons suffering from such disease, as may be issued by the directions of the Minister.
-
-1917 No 24 s 4
-
 <details><summary>Amendment history</summary>
 
-- Section 89(b): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 89: repealed, on 4 January 2017, by [section 10](../2016/35-health-protection-amendment-act-2016.md#DLM6459805) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307287"></a>
 
 #### 90 Treatment of children
 
-(1) Any parent, guardian, or other person in charge of a child suffering from any venereal disease shall cause the child to be treated for that disease by a medical practitioner.
-
-(2) Every parent, guardian, or other person in charge of any such child as aforesaid who fails or neglects to have that child treated as aforesaid by a medical practitioner commits an offence against this Act.
-
-(3) For the purposes of this section the term **child** means a person under the age of 16 years.
-
-1917 No 24 s 5
-
 <details><summary>Amendment history</summary>
 
-- Section 90(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 90(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 90: repealed, on 4 January 2017, by [section 10](../2016/35-health-protection-amendment-act-2016.md#DLM6459805) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307290"></a>
 
 #### 91 Persons other than medical practitioners treating venereal disease
 
-Every person, other than a medical practitioner, who undertakes for payment or other reward the treatment or cure of any venereal disease commits an offence and is liable, on conviction before a District Court Judge, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 1 year, or to both.
-
-1917 No 24 s 7
-
 <details><summary>Amendment history</summary>
 
-- Section 91 heading: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 91: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 91: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 91: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 91: amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
+- Section 91: repealed, on 4 January 2017, by [section 10](../2016/35-health-protection-amendment-act-2016.md#DLM6459805) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM307294"></a>
 
 #### 92 Infecting any person with venereal disease
 
-Every person who knowingly infects any other person with a venereal disease, or knowingly does or permits or suffers any act likely to lead to the infection of any other person with any such disease, commits an offence and is liable, on conviction before a District Court Judge, to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 1 year, or to both.
-
-1917 No 24 s 8
-
 <details><summary>Amendment history</summary>
 
-- Section 92: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 92: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 92: amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
+- Section 92: repealed, on 4 January 2017, by [section 10](../2016/35-health-protection-amendment-act-2016.md#DLM6459805) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM307296"></a>
 
-## Part 3A Trading in human blood and controlled human substance
+## Part 3A Management of infectious diseases
 
 <details><summary>Amendment history</summary>
 
-- Part 3A: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Part 3A: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086876"></a>
+
+### Subpart 1 Overarching principles
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
 <a id="DLM307400"></a>
 
-#### 92A Interpretation
+#### 92A Principles to be taken into account
+
+(1) The principles set out in [sections 92C to 92H](#DLM307414) are to be taken into account by every person and every court performing a function under this Part.
+
+(2) Nothing in [sections 92C to 92H](#DLM307414) is to be taken as indicating that the principles in those sections are set out in any order of importance.
+
+(3) To avoid doubt, an individual undertaking contact tracing in response to a request under [section 92ZZD(2)](#DLM7086378) is not performing a function under this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 92A: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92A: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307410"></a>
 
-#### 92B Trading in own blood or controlled human substance prohibited
+#### 92B Paramount consideration
+
+The paramount consideration in the application of the principles in [sections 92C to 92H](#DLM307414) is the protection of public health.
 
 <details><summary>Amendment history</summary>
 
-- Section 92B: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92B: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307414"></a>
 
-#### 92C Collection of blood or controlled human substance
+#### 92C Respect for individuals
+
+(1) An individual must be treated with respect for the dignity of the individual when any functions, duties, or powers are exercised or performed in relation to him or her under this Part.
+
+(2) The person exercising or performing the functions, duties, or powers must take into account any known special circumstances or vulnerabilities of the individual, to the extent that the protection of public health permits this to be done.
 
 <details><summary>Amendment history</summary>
 
-- Section 92C: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92C: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307418"></a>
 
-#### 92D Charging for administered blood or controlled human substance
+#### 92D Voluntary compliance
+
+(1) If an individual poses a public health risk, and that risk can be prevented or minimised by the individual’s voluntary compliance with certain measures, the individual must be given the opportunity to voluntarily comply with those measures before measures under this Part are applied to the individual.
+
+(2) A person or court exercising or performing any functions, duties, or powers under this Part must take into account whether the individual has had an opportunity to minimise the risk of transmitting the infectious disease, and whether he or she has done so, or the extent to which he or she has done so, particularly in response to—
+
+- (a) any directions given to the individual:
+- (b) any request or instruction from a medical practitioner, medical officer of health, or health protection officer.
+
+(3) Individuals and communities should be encouraged to take responsibility for their own health and, to that end, to participate in decisions about how to protect and promote their own health and the health of their communities.
 
 <details><summary>Amendment history</summary>
 
-- Section 92D: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92D: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307422"></a>
 
-#### 92E Exemptions
+#### 92E Individual to be informed
+
+A person exercising or performing any functions, duties, or powers in relation to an individual under this Part must, so far as is practicable in the circumstances, promptly inform the individual, in a way that the individual is most likely to understand, about—
+
+- (a) the nature of the functions, duties, or powers being exercised or performed and their implications for the individual:
+- (b) any steps planned to be taken in respect of the individual:
+- (c) any right of the individual to appeal against the exercise or performance of the functions, duties, or powers and to apply for judicial review.
 
 <details><summary>Amendment history</summary>
 
-- Section 92E: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92E: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307426"></a>
 
-#### 92F Unauthorised advertising prohibited
+#### 92F Principle of proportionality
+
+Measures applied to an individual under this Part must—
+
+- (a) be proportionate to the public health risk sought to be prevented, minimised, or managed; and
+- (b) not be made or taken in an arbitrary manner.
 
 <details><summary>Amendment history</summary>
 
-- Section 92F: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92F: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307431"></a>
 
-#### 92G Liability of employers, principals, and directors
+#### 92G Least restrictive alternative
+
+In any case where this Part enables alternative measures to be applied to an individual, preference must be given to the least restrictive measure that, in the judgment of the person or court concerned, will achieve the objective of minimising the public health risk posed by the individual.
 
 <details><summary>Amendment history</summary>
 
-- Section 92G: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92G: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307436"></a>
 
-#### 92H Appointed entities to collect and distribute blood and controlled human substances
+#### 92H Measures to apply no longer than necessary
+
+Measures applied to an individual under this Part must not be applied longer than is necessary to prevent or minimise the public health risk that the individual poses.
 
 <details><summary>Amendment history</summary>
 
-- Section 92H: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92H: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM7086886"></a>
+
+### Subpart 2 Directions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
 
 <a id="DLM307440"></a>
 
-#### 92I Exemption from Part 2 of Commerce Act 1986
+#### 92I Medical officer of health may give directions to individual posing public health risk
+
+(1) This section applies if a medical officer of health believes on reasonable grounds that an individual poses a public health risk.
+
+(2) The medical officer of health may give the individual any direction or directions listed in subsection (4) that the medical officer of health thinks are necessary to prevent or minimise the public health risk posed by the individual.
+
+(3) If the disease that the individual is believed to have is not a notifiable infectious disease, every direction given to the individual must have the prior approval of the Director-General.
+
+(4) The medical officer of health may direct the individual to—
+
+- (a) participate in any of the following that are conducted by a health provider:
+  - (i) counselling:
+  - (ii) education:
+  - (iii) other activities related to the infectious disease:
+- (b) refrain from carrying out specified activities (for example, undertaking employment, using public transport, or travelling within and outside New Zealand) either absolutely or unless stated conditions are observed:
+- (c) refrain from going to specified places either absolutely or unless stated conditions are observed:
+- (d) refrain from associating with specified persons or specified classes of persons:
+- (e) take specified actions to prevent or minimise the public health risk posed by the individual:
+- (f) stay, at all times or at specified times, at a specified place of residence, subject to specified conditions:
+- (g) accept supervision by a named person or a person for the time being holding a named office, including, without limitation,—
+  - (i) attending meetings arranged by that person; and
+  - (ii) providing that person with information on any action, occurrence, or plan that is relevant to the public health risk posed by the individual:
+- (h) comply with instructions to prevent the spread of the infectious disease.
+
+(5) In no case may a direction require an individual to submit to compulsory treatment.
+
+(6) Subsection (7) applies if a direction requires an individual to refrain from carrying out a specified activity either absolutely or unless stated conditions are observed and a medical officer of health believes on reasonable grounds that the persons responsible for the activity need to be informed in order to prevent or minimise the public health risk posed by the individual.
+
+(7) The medical officer of health may contact any person who occupies a position of responsibility in relation to the activity and tell that person about 1 or more of the following matters:
+
+- (a) the direction:
+- (b) the public health risk posed by the individual’s engagement in the activity:
+- (c) ways of minimising that public health risk.
+
+(8) If the Director-General so requires, the medical officer of health must send him or her a copy of all or any of the directions given by the medical officer of health under this section.
+
+(9) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if a person requires another person to provide information under this section,—
+
+- (a) the person required to provide the information must comply with the requirement and be advised that the information must be provided for the effective management of infectious diseases; and
+- (b) nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 92I: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92I: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307444"></a>
 
-#### 92J Protection of appointed entities
+#### 92J Medical officer of health may give directions to contacts of individuals posing public health risk
+
+(1) This section applies if a medical officer of health believes on reasonable grounds that—
+
+- (a) an individual has been in contact with a person who has, or may have, an infectious disease; and
+- (b) if the disease has been transmitted to the individual, the individual poses, or is likely to pose, a public health risk.
+
+(2) The medical officer of health may give the individual any 1 or more directions listed in subsection (4) that the medical officer of health thinks are necessary to prevent or minimise the public health risk posed by the individual.
+
+(3) If the disease that the individual is believed to have is not a notifiable infectious disease, every direction given to the individual must have the prior approval of the Director-General.
+
+(4) The medical officer of health may direct the individual to—
+
+- (a) participate in any of the following that are conducted by a health provider:
+  - (i) counselling:
+  - (ii) education:
+  - (iii) other activities related to the infectious disease:
+- (b) refrain from carrying out specified activities (for example, undertaking employment, using public transport, or travelling within and outside New Zealand) either absolutely or unless stated conditions are observed:
+- (c) refrain from going to specified places either absolutely or unless stated conditions are observed:
+- (d) refrain from associating with specified persons or specified classes of persons:
+- (e) take specified actions to prevent or minimise the public health risk posed by the individual:
+- (f) stay, at all times or at specified times, at a specified place of residence, subject to specified conditions:
+- (g) accept supervision by a named person or a person for the time being holding a named office, including, without limitation,—
+  - (i) attending meetings arranged by that person; and
+  - (ii) providing that person with information on any action, occurrence, or plan that is relevant to the public health risk posed by the individual:
+- (h) comply with instructions to prevent the spread of the infectious disease.
+
+(5) In no case may a direction require an individual to submit to compulsory treatment.
+
+(6) Subsection (7) applies if a direction requires an individual to refrain from carrying out a specified activity either absolutely or unless stated conditions are observed and a medical officer of health believes on reasonable grounds that the persons responsible for the activity need to be informed in order to prevent or minimise the public health risk posed by the individual.
+
+(7) The medical officer of health may contact any person who occupies a position of responsibility in relation to the activity and tell that person about 1 or more of the following matters:
+
+- (a) the direction:
+- (b) the public health risk posed by the individual’s engagement in the activity:
+- (c) ways of minimising that public health risk.
+
+(8) If the Director-General so requires, the medical officer of health must send him or her a copy of all or any of the directions given by the medical officer of health under this section.
+
+(9) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if a person requires another person to provide information under this section,—
+
+- (a) the person required to provide the information must comply with the requirement and be advised that the information must be provided for the effective management of infectious diseases; and
+- (b) nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 92J: repealed, on 1 November 2008, by [section 93(2)](../2008/28-human-tissue-act-2008.md#DLM1154312) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92J: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307448"></a>
 
-#### 92K Exemption from Part 2 of Commerce Act 1986
+#### 92K Direction for medical examination
+
+(1) This section applies if a medical officer of health believes on reasonable grounds that—
+
+- (a) an individual may have an infectious disease (for example, because the individual has been in contact with a person who has an infectious disease); and
+- (b) the individual’s medical practitioner or a medical officer of health has requested the individual to undergo, within a specified period, a medical examination to establish whether the individual has the infectious disease; and
+- (c) the individual has not undergone that examination within that period; and
+- (d) if the individual has the infectious disease, the individual poses a public health risk.
+
+(2) The medical officer of health may direct the individual to undergo 1 or more medical examinations and may specify the places where those examinations are to be conducted and the health providers who are to conduct them.
+
+(3) The medical officer of health may also direct the individual, until those examinations are completed, to—
+
+- (a) participate in any of the following that are conducted by a health provider:
+  - (i) counselling:
+  - (ii) education:
+  - (iii) other activities related to the infectious disease:
+- (b) refrain from carrying out specified activities (for example, undertaking employment, using public transport, or travelling within and outside New Zealand) either absolutely or unless stated conditions are observed:
+- (c) refrain from going to specified places either absolutely or unless stated conditions are observed:
+- (d) refrain from associating with specified persons or specified classes of persons:
+- (e) take specified actions to prevent or minimise the public health risk posed by the individual:
+- (f) stay, at all times or at specified times, at a specified place of residence, subject to specified conditions:
+- (g) accept supervision by a named person or a person for the time being holding a named office, including, without limitation,—
+  - (i) attending meetings arranged by that person; and
+  - (ii) providing that person with information on any action, occurrence, or plan that is relevant to the public health risk posed by the individual:
+- (h) comply with instructions to prevent the spread of the infectious disease.
+
+(4) In no case may a direction require an individual to submit to compulsory treatment.
+
+(5) Subsection (6) applies if a direction requires an individual to refrain from carrying out a specified activity either absolutely or unless stated conditions are observed and a medical officer of health believes on reasonable grounds that the persons responsible for the activity need to be informed in order to prevent or minimise the public health risk posed by the individual.
+
+(6) The medical officer of health may contact any person who occupies a position of responsibility in relation to the activity and tell that person about 1 or more of the following matters:
+
+- (a) the direction:
+- (b) the public health risk posed by the individual’s engagement in the activity:
+- (c) ways of minimising that public health risk.
+
+(7) Any medical examination an individual is directed to undergo must be—
+
+- (a) in accordance with current best practice in diagnosing the presence of, or immunity to, the infectious disease; and
+- (b) the least invasive type of examination that is necessary to establish whether the individual has, or is immune to, the infectious disease.
+
+(8) The medical officer of health must send to the Director-General a copy of every direction given under this section.
+
+(9) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if a person requires another person to provide information under this section,—
+
+- (a) the person required to provide the information must comply with the requirement and be advised that the information must be provided for the effective management of infectious diseases; and
+- (b) nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 92K: repealed, on 4 July 1998, by [section 3](../1998/86-health-amendment-act-1998.md#DLM428184) of the Health Amendment Act 1998 (1998 No 86).
+- Section 92K: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307452"></a>
 
-#### 92L Protection of trustees of blood transfusion trust
+#### 92L Direction to close educational institutions
+
+(1) This section applies if a medical officer of health believes on reasonable grounds that—
+
+- (a) 1 or more persons attending an educational institution have, or may have, an infectious disease; and
+- (b) there is a substantial risk that the infectious disease will be transmitted to other persons attending the educational institution; and
+- (c) the risk of the infectious disease being transmitted to other persons attending the educational institution cannot be adequately managed solely by giving directions to the individual with the infectious disease.
+
+(2) The medical officer of health may give a direction to the person in charge of the educational institution to—
+
+- (a) direct persons attending the educational institution to stay away from its property until further notice:
+- (b) close part of the educational institution:
+- (c) close the entire educational institution.
+
+(3) The medical officer of health must not give a direction under subsection (2) without first consulting the person in charge of the educational institution.
+
+(4) If the Director-General so requires, the medical officer of health must send him or her a copy of all or any of the directions given by the medical officer of health under this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 92L: repealed, on 4 July 1998, by [section 3](../1998/86-health-amendment-act-1998.md#DLM428184) of the Health Amendment Act 1998 (1998 No 86).
+- Section 92L: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM7086323"></a>
+
+#### 92M Director-General may require copies of directions given under this Part
+
+The Director-General may from time to time require a medical officer of health to provide him or her with a report on any directions given by the medical officer of health under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 92M: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+### General provisions concerning directions and notices
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086325"></a>
+
+#### 92N Written directions and notices to be served on individual
+
+(1) A direction or notice under this Part must be in writing and must be served on the individual to whom it is given.
+
+(2) If the person to whom the direction or notice relates is under the age of 16 years or lacks legal capacity, a medical officer of health or a health protection officer must serve the direction or notice on the parent, guardian, or other person in charge of the person to whom the direction or notice relates.
+
+(3) However, if it is not reasonably practicable in the circumstances to serve the direction or notice on the individual in person, alternative steps must be taken to bring the direction to the attention of the individual as soon as possible.
+
+(4) In this section, **notice** does not include an urgent public health order or a court order.
+
+<details><summary>Amendment history</summary>
+
+- Section 92N: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086327"></a>
+
+#### 92O Duration of directions
+
+(1) When giving a direction under this Part, a medical officer of health must specify the period for which the direction is to remain in effect.
+
+(2) A direction given by the medical officer of health must not remain in effect for more than 6 months, unless the direction is extended under [section 92Q](#DLM7086329).
+
+(3) A direction ceases to have effect at the close of the earliest of the following days:
+
+- (a) the last day of the period stated in the direction or in the extension of the direction:
+- (b) the day (if any) on which the medical officer of health rescinds the direction under [section 92S](#DLM7086331):
+- (c) the day (if any) on which the direction is cancelled on appeal under [section 92T](#DLM7086332):
+- (d) the day (if any) on which the medical examinations required by a direction under [section 92K(2)](#DLM307448) have been completed.
+
+<details><summary>Amendment history</summary>
+
+- Section 92O: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086328"></a>
+
+#### 92P Medical officer of health must review directions
+
+A medical officer of health must—
+
+- (a) regularly review each direction that is in effect in the health district or districts for which the officer is responsible; and
+- (b) consider whether the direction is still required; and
+- (c) rescind the direction under [section 92S](#DLM7086331) if he or she is satisfied that the individual no longer poses a public health risk; and
+- (d) if directed by the Director-General to do so, advise the Director-General why the direction needs to continue in effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 92P: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086329"></a>
+
+#### 92Q Directions may be extended
+
+(1) A medical officer of health may at a reasonable time before the expiry of a direction, by notice to the individual concerned, extend the direction for a period of not more than 6 months if he or she is satisfied that the conditions for giving the direction continue to be satisfied.
+
+(2) The medical officer of health may extend the direction on 1 or more occasions.
+
+<details><summary>Amendment history</summary>
+
+- Section 92Q: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086330"></a>
+
+#### 92R Repeated directions may be given
+
+A direction under this Part may be given to an individual on 1 or more occasions.
+
+<details><summary>Amendment history</summary>
+
+- Section 92R: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086331"></a>
+
+#### 92S Directions may be varied or rescinded
+
+A medical officer of health may at any time, by notice to the individual concerned, vary or rescind a direction previously given.
+
+<details><summary>Amendment history</summary>
+
+- Section 92S: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086332"></a>
+
+#### 92T Appeal against directions
+
+(1) An individual who is required to comply with a direction may appeal to the District Court against—
+
+- (a) the direction, or any part of the direction:
+- (b) a variation of the direction:
+- (c) an extension of the direction.
+
+(2) On the appeal, the District Court may confirm, vary, or cancel the direction, variation, or extension.
+
+(3) The filing of the appeal does not affect the direction, variation, or extension unless the District Court otherwise orders.
+
+(4) A party to an appeal under this section may appeal against the court’s determination of the appeal in accordance with [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+
+<details><summary>Amendment history</summary>
+
+- Section 92T: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086333"></a>
+
+#### 92U Confidentiality
+
+Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information provided or obtained under a direction under this Part may not be used or disclosed by anyone except for the effective management of infectious diseases, but nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 92U: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+### Compliance with directions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086335"></a>
+
+#### 92V Offence for failing to comply with directions
+
+An individual commits an offence and is liable on conviction to a fine not exceeding $2,000 who, without reasonable excuse, fails to comply with a direction given by a medical officer of health under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 92V: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086336"></a>
+
+#### 92W Offence to obstruct compliance with directions
+
+(1) This section applies to—
+
+- (a) a parent, guardian, or person in charge of an individual aged under 16 years; and
+- (b) a person in charge of an individual who is lacking in legal capacity.
+
+(2) A person to whom this section applies commits an offence who intentionally obstructs that other individual's compliance with a direction given by a medical officer of health under this Part.
+
+(3) A person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 92W: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086337"></a>
+
+#### 92X Duty of care relating to individuals under 16 years and persons lacking in legal capacity
+
+(1) This section applies to—
+
+- (a) a parent, guardian, or person in charge of an individual aged under 16 years; and
+- (b) a person in charge of an individual who is lacking in legal capacity.
+
+(2) If the individual aged under 16 years or lacking in legal capacity is suffering from any infectious disease, the person to whom this section applies must take reasonable steps and care to—
+
+- (a) ensure that the individual is professionally attended by a medical practitioner, and facilitate diagnosis and treatment; and
+- (b) prevent or minimise the risk of transmission of the disease by the individual.
+
+(3) Nothing in this section limits or affects the operation of any provisions of the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) or any other Act that are applicable to a person or individual referred to in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 92X: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086338"></a>
+
+#### 92Y Force not permissible
+
+In no case may force be used to secure compliance with a direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 92Y: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086339"></a>
+
+### Subpart 3 Orders
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+### Public health orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086341"></a>
+
+#### 92Z District Court may make public health order
+
+On an application by a medical officer of health, the District Court may make a public health order in respect of an individual if the court is satisfied that the individual poses a public health risk.
+
+<details><summary>Amendment history</summary>
+
+- Section 92Z: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086342"></a>
+
+#### 92ZA Public health order may impose certain requirements on individual
+
+(1) The District Court may, in making a public health order, impose on an individual any 1 or more of the following requirements the court thinks are necessary to prevent or minimise the public health risk posed by the individual:
+
+- (a) to be detained, at all times or at specified times, in a hospital or other suitable place or in specified parts of the hospital or place:
+- (b) to stay, at all times or at specified times, at a specified place of residence:
+- (c) to refrain from carrying out specified activities (for example, undertaking employment, using public transport, or travelling within and outside New Zealand) either absolutely or unless stated conditions are observed:
+- (d) to be supervised by a named person or by a person for the time being holding a named office, including, without limitation,—
+  - (i) attending meetings arranged by that person; and
+  - (ii) providing that person with information on any action, occurrence, or plan that is relevant to the public health risk posed by the individual:
+- (e) after the views of the individual have been taken into account, to be subject to public health surveillance, with or without the aid of electronic communication devices, by a named person or by a person for the time being holding a named office or by a named organisation:
+- (f) to be treated for the infectious disease by a specified health provider:
+- (g) to participate in any of the following that are conducted by a health provider:
+  - (i) counselling:
+  - (ii) education:
+  - (iii) other activities related to the infectious disease:
+- (h) to refrain from going to specified places either absolutely or unless stated conditions are observed:
+- (i) to refrain from associating with specified persons or specified classes of persons:
+- (j) to take specified actions to prevent or minimise the public health risk posed by the individual.
+
+(2) Before the court imposes a requirement of the kind described in subsection (1)(f), the court must be satisfied that, short of detaining the individual indefinitely, treating him or her is the only effective means of managing the public health risk posed by the individual.
+
+(3) If an order requires an individual to be detained in a hospital or other place operated by a district health board, the district health board must permit the individual to be detained in the hospital or place.
+
+(4) The court may impose any requirement specified in subsection (1) subject to any conditions or restrictions that the court considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZA: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086343"></a>
+
+#### 92ZB Matters that District Court may take into account in assessing public health risk
+
+In assessing, for the purposes of an application for a public health order, whether an individual poses a public health risk, the District Court may, without limitation, take into account—
+
+- (a) the infectious disease that the individual has or may have:
+- (b) if the individual has had an opportunity to minimise the risk of communicating the infectious disease, whether he or she has done so, or the extent to which he or she has done so, and, in particular,—
+  - (i) if directions have been given to the individual, whether the individual has complied with, or the extent to which the individual has complied with, those directions:
+  - (ii) if a medical practitioner, medical officer of health, person acting under the direction of a medical officer of health, or health protection officer has requested the individual to take steps to prevent or minimise the risk, whether the individual has responded to those requests or the extent to which the individual has responded to those requests.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZB: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086344"></a>
+
+#### 92ZC Duration of public health order
+
+(1) When making a public health order under [section 92Z](#DLM7086341), the District Court must specify the period for which the order is to remain in effect.
+
+(2) A public health order must not remain in effect for more than 6 months, unless the order is extended under [section 92ZD](#DLM7086345).
+
+(3) A public health order ceases to have effect at the close of the earliest of the following days:
+
+- (a) the last day of the period stated in the order or in the extension of the order or, if no period is stated in the order, the day that is 6 months after the date on which the order is made:
+- (b) the day (if any) on which the court cancels the order under [section 92ZR](#DLM7086345):
+- (c) the day (if any) on which the order is cancelled on appeal under [section 92ZT](#DLM7086366) or [92ZU](#DLM7086367):
+- (d) the day (if any) on which the Registrar cancels the order after being satisfied that the medical officer of health has certified that the order is no longer necessary to manage the public health risk posed by the individual.
+
+(4) A requirement imposed by a public health order under [section 92ZA](#DLM7086342) ceases to have effect at the close of the earlier of the following days:
+
+- (a) the day on which the order ceases to have effect:
+- (b) the day (if any) on which the Registrar cancels the order after being satisfied that the medical officer of health has certified that the requirement is no longer necessary to manage the public health risk posed by the individual.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZC: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086345"></a>
+
+#### 92ZD Public health order may be extended
+
+(1) The District Court may, at a reasonable time before the expiry of a public health order made under [section 92Z](#DLM7086341), on the application of a medical officer of health, extend the order for a period of not more than 6 months if the court considers that extending the public health order is necessary to remove or minimise a public health risk.
+
+(2) The court may extend the public health order on 1 or more occasions.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZD: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086346"></a>
+
+#### 92ZE Relationship between directions and public health orders
+
+(1) The District Court may make a public health order that corresponds to, or differs from, any direction previously given.
+
+(2) Any direction previously given to an individual ceases to have effect when a public health order is made in respect of that individual.
+
+(3) However, the making of a public health order in respect of an individual does not of itself cancel a direction for a medical examination under [section 92K](#DLM7086355) or a medical examination order under [section 92ZH](#DLM7086351) in respect of the individual.
+
+(4) A medical officer of health may not give a direction under this Part to an individual while a public health order made in respect of that individual is in force.
+
+(5) However, nothing in this section or in any other provision of this Part requires a prior direction before a public health order may be made.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZE: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+### Urgent public health orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086348"></a>
+
+#### 92ZF Medical officer of health may make urgent public health order
+
+(1) This section applies if a medical officer of health believes on reasonable grounds that—
+
+- (a) an individual poses a public health risk; and
+- (b) the medical officer of health cannot adequately manage the public health risk by giving the individual a direction; and
+- (c) to address the risk, the medical officer of health needs to take urgent action; and
+- (d) it is not practicable to wait for the District Court to determine an application for a public health order.
+
+(2) The medical officer of health may sign and give, or authorise another person to give, the individual an urgent public health order that requires the individual to be detained at specified premises or specified parts of premises, subject to any stated conditions.
+
+(3) If the infectious disease that the individual is believed to have is not a notifiable disease, the urgent public health order must not be given to the individual without the prior approval of the Director-General.
+
+(4) The medical officer of health must write on the order the date and time it is given to the individual.
+
+(5) The medical officer of health must send to the Director-General a copy of the urgent public health order.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZF: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086349"></a>
+
+#### 92ZG Duration of urgent public health order
+
+(1) An urgent public health order has effect for 72 hours from the time that it is given to an individual.
+
+(2) However, if the District Court determines an application for a public health order in respect of the individual before the close of the 72-hour period, the urgent public health order ceases to have effect on the court’s determination of the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZG: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+### Medical examination orders and orders concerning contacts
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086351"></a>
+
+#### 92ZH Medical examination orders
+
+(1) The District Court may, on the application of a medical officer of health, make a medical examination order in respect of an individual if the court is satisfied that—
+
+- (a) the individual may have an infectious disease (for example, because the individual is, or has been, in contact with a person who has the infectious disease); and
+- (b) the individual’s medical practitioner or a medical officer of health has asked the individual to undergo, within a specified period, a medical examination to establish whether the individual has the infectious disease; and
+- (c) the individual has not undergone that examination within that period; and
+- (d) the individual poses a public health risk.
+
+(2) The medical examination order must direct the individual to undergo whatever medical examinations the medical officer of health considers necessary to establish whether the individual has the infectious disease.
+
+(3) The medical examination order may also impose on the individual, until those examinations are completed, any 1 or more of the requirements stated in [section 92ZA(1)(b), (c), (d), (h), (i), and (j)](#DLM7086342) that the court thinks necessary to prevent or minimise the public health risk that the individual may pose.
+
+(4) The court may impose any requirement referred to in subsection (3) subject to any conditions or restrictions that the court thinks appropriate.
+
+(5) If the court makes a medical examination order under this section, any medical examination an individual is directed to undergo must be—
+
+- (a) in accordance with current best practice in diagnosing the presence of, or immunity to, the infectious disease; and
+- (b) the least invasive type of examination that is necessary to establish whether the individual has, or is immune to, the infectious disease.
+
+(6) The medical examination order ceases to have effect when the medical examination has been completed and it has been established whether the individual has the infectious disease.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZH: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086352"></a>
+
+#### 92ZI District Court may make public health order contingent on examinations establishing infectious disease
+
+(1) When the District Court makes a medical examination order in respect of an individual, the court may also make a public health order under [section 92Z](#DLM7086341).
+
+(2) The public health order—
+
+- (a) must be made in accordance with [section 92Z](#DLM7086341), with the court entitled to assume that the individual has the infectious disease for which he or she is to be examined; and
+- (b) takes effect in accordance with subsection (3).
+
+(3) The public health order may provide that it takes effect only if a medical officer of health signs and dates a certificate that states that the individual has undergone the examinations in accordance with the medical examination order and that those examinations establish that the individual has the infectious disease for which he or she has been examined.
+
+(4) The order may be sealed only if the Registrar of the court has seen and filed the certificate described in subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZI: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086353"></a>
+
+#### 92ZJ Order for contacts
+
+(1) The District Court may, on the application of a medical officer of health, make an order in respect of an individual if the court is satisfied that—
+
+- (a) the individual has been in contact with a person who has, or may have, an infectious disease; and
+- (b) if the infectious disease has been transmitted to the individual, the individual poses, or is likely to pose, a public health risk.
+
+(2) The order may impose on the individual any of the requirements stated in [section 92ZA(1)(b), (c), (d), (h), (i), and (j)](#DLM7086342) that the court thinks are necessary to prevent or minimise the public health risk that the individual may pose.
+
+(3) The court may impose any requirement referred to in subsection (2) subject to any conditions or restrictions that the court considers appropriate.
+
+(4) If the terms of the order provide that the order may be brought to an end if the medical officer of health certifies to a Registrar of the court that the order is no longer necessary to manage the public health risk posed by the individual and the Registrar is satisfied that the medical officer of health has given an appropriate certification,—
+
+- (a) the Registrar must cancel the order; and
+- (b) the order ceases to have effect on cancellation.
+
+(5) In determining, for the purposes of subsection (4), that the individual no longer poses a public health risk, the medical officer of health must have regard to any known incubation period for the infectious disease.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZJ: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+### Proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086355"></a>
+
+#### 92ZK Proceedings under this Part in District Court to be heard by Family Court Judges, if practicable
+
+(1) The District Court has jurisdiction to hear and determine—
+
+- (a) appeals under this Part against directions given; and
+- (b) applications for orders made under this Part.
+
+(2) Every proceeding referred to in subsection (1) must, if practicable having regard to the time required and to the availability of Judges and court staff and resources, be heard and determined by a Family Court Judge.
+
+(3) Any District Court Judge may hear and determine a proceeding referred to in subsection (1) that cannot practicably be heard and determined by a Family Court Judge.
+
+(4) The fact that a District Court Judge exercises jurisdiction under this section is conclusive evidence of the authority of the District Court Judge to do so.
+
+(5) Appeals under this section should be heard as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZK: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086356"></a>
+
+#### 92ZL Proceedings under this Part not open to public
+
+(1) Unless the Judge presiding at a hearing of a proceeding referred to in [section 92ZK(1)](#DLM7086355) otherwise directs, no person may be present during the hearing except the following:
+
+- (a) the Judge:
+- (b) officers of the court:
+- (c) parties to the proceeding and their lawyers and any other person nominated by the individual who is the subject of the proceeding:
+- (d) witnesses:
+- (e) any other person whom the Judge permits to be present.
+
+(2) The parties or their lawyers on their behalf have the right to be heard, present evidence, and cross-examine witnesses in the proceeding.
+
+(3) A witness must leave the courtroom if asked to do so by the Judge.
+
+(4) The Judge may, by order, restrict or prohibit the public availability of all or any part of the court record and judgment.
+
+(5) This section does not limit any other power of the court to hear proceedings in private or to exclude any person from the court.
+
+1992 No 46 [s 24](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263043)
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZL: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086357"></a>
+
+#### 92ZM District Court may appoint lawyers to act for individuals under 16 years
+
+Whenever an individual aged under 16 years or lacking in legal capacity is the subject of an application for an order under this Part, the District Court that hears the application may appoint a lawyer to act for the individual.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZM: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+### General provisions concerning orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086359"></a>
+
+#### 92ZN Application for order
+
+(1) A medical officer of health may apply to the District Court for an order under this Part in respect of an individual who the medical officer of health believes, on reasonable grounds, poses a public health risk.
+
+(2) If the infectious disease that the individual is believed to have is not a notifiable disease, the application must not be made without the prior approval of the Director-General.
+
+(3) The medical officer of health must send to the Director-General a copy of the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZN: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086360"></a>
+
+#### 92ZO Prior consultation with individual and individual’s family or whānau
+
+(1) If a medical officer of health is considering applying to the District Court for an order under this Part, the medical officer of health must, whenever practicable, consult the individual and may, at the officer's discretion, consult the individual’s family or whānau.
+
+(2) The purpose of consultation under subsection (1) is to enable the medical officer of health—
+
+- (a) to ascertain if the need for an order can be avoided by voluntary compliance by the individual and, if the individual agrees, by any assistance on the part of the family or whānau; and
+- (b) to ascertain, if an order is required, the extent to which the terms of the order and the way it is implemented can take into account the needs and wishes of the individual without prejudicing the protection of public health.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZO: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086361"></a>
+
+#### 92ZP Case conferences
+
+The consultation under [section 92ZO](#DLM7086360) may, at the discretion of the medical officer of health, take the form of a case conference, which may be conducted by telephone or video link.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZP: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086362"></a>
+
+#### 92ZQ Medical officer of health must review orders
+
+(1) A medical officer of health must—
+
+- (a) regularly review each order that is in effect in the health district or districts for which the officer is responsible; and
+- (b) consider whether the order is still required; and
+- (c) apply to the District Court to cancel the order under [section 92ZR](#DLM7086363) if he or she is satisfied that the order is no longer required; and
+- (d) if directed by the Director-General to do so, advise the Director-General why the order needs to continue in effect.
+
+(2) A medical officer of health may apply to the District Court for variation of an order under [section 92ZR(2)](#DLM7086363).
+
+(3) If, following a review, a medical officer of health wishes to apply for an extension of the duration of an order, the application must be made under [section 92ZD](#DLM7086345).
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZQ: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086363"></a>
+
+#### 92ZR District Court may cancel or vary orders
+
+(1) The District Court may, on the application of a medical officer of health or of the individual concerned, cancel an order made under this Part if the court is satisfied that the order is no longer required.
+
+(2) The court may, on the application of a medical officer of health or of the individual concerned, vary the terms of an order by making a determination that the court is otherwise authorised to make under this Part and that the court considers desirable in the circumstances.
+
+(3) If the medical officer of health applies to the court to cancel an order, the order is suspended, and the individual subject to the order ceases to be required to comply with the terms of the order until the court has determined the application to cancel the order.
+
+(4) The medical officer of health must send to the Director-General a copy of every application under this section.
+
+(5) The court may deal with an application under this section on the papers if the parties agree.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZR: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086364"></a>
+
+#### 92ZS Confidentiality
+
+Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information provided or obtained under an order under this Part may not be used or disclosed by anyone except for the effective management of infectious diseases, but nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZS: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086365"></a>
+
+### Subpart 4 Appeals and enforcement
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086366"></a>
+
+#### 92ZT Appeals to High Court
+
+(1) A medical officer of health and an individual in respect of whom an order has been made under this Part (other than an urgent public health order made under [section 92ZF](#DLM7086348)) may each appeal to the High Court against the decision of the District Court.
+
+(2) The medical officer of health may appeal against the dismissal of an application under this Part or against the District Court’s refusal to make an order, or impose a requirement, sought in the application.
+
+(3) The individual may appeal against—
+
+- (a) the order, or any part of the order:
+- (b) a variation of the order:
+- (c) an extension of the order.
+
+(4) Subject to subsection (5), the High Court Rules and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+
+(5) On the without notice application of the appellant, the District Court may order that the appellant is not required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
+
+(6) Subject to [section 92ZU](#DLM7086367), the decision of the High Court on an appeal to that court under this section is final.
+
+(7) The medical officer of health must send to the Director-General a copy of every notice of appeal under this section.
+
+(8) Appeals under this section should be heard as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZT: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086367"></a>
+
+#### 92ZU Appeals to Court of Appeal
+
+(1) A party to any appeal under [section 92ZT](#DLM7086366) may, with the leave of the Court of Appeal, appeal to the Court of Appeal against any determination of the High Court on a question of law arising in that appeal.
+
+(2) On an appeal to the Court of Appeal under this section, the Court of Appeal has the same power to adjudicate on the proceedings as the High Court had.
+
+(3) The decision of the Court of Appeal on an appeal to that court under this section, and on an application to it under this section for leave to appeal, is final.
+
+(4) Appeals under this section should be heard as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZU: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086368"></a>
+
+#### 92ZV Enforcement of order by medical officer of health
+
+(1) A medical officer of health may require an individual to comply with an order made under this Part that imposes requirements on the individual, and in doing so may be assisted by any number of assistants (who may be or include constables) and use any force that is reasonable in the circumstances.
+
+(2) However, in no case may force be used to require an individual to accept medical treatment.
+
+(3) The medical officer of health must promptly advise the Director-General of any force used for the purpose of requiring an individual to comply with an order.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZV: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086369"></a>
+
+#### 92ZW Offence not to comply with order
+
+(1) An individual commits an offence who, without reasonable excuse, intentionally fails to comply with an order made under this Part that is binding on the individual.
+
+(2) An individual who commits an offence against this section is liable on conviction to a term of imprisonment not exceeding 6 months or to a fine not exceeding $2,000.
+
+(3) The District Court may, instead of imposing a sentence, make an order under one or both of [sections 92Z](#DLM7086341) and [92ZH](#DLM7086351).
+
+(4) This section does not limit the power of the District Court to punish the failure or refusal to comply with an order made by a court as a contempt of court.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZW: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086370"></a>
+
+#### 92ZX Offence to obstruct compliance with order
+
+(1) This section applies to—
+
+- (a) a parent, guardian, or person in charge of an individual aged under 16 years; and
+- (b) a person in charge of an individual who is lacking in legal capacity.
+
+(2) A person to whom this section applies commits an offence who intentionally obstructs that other individual’s compliance with an order made under this Part.
+
+(3) A person who commits an offence against subsection (2) is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZX: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086371"></a>
+
+### Subpart 5 Contact tracing
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5 heading: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086372"></a>
+
+#### 92ZY Purpose of contact tracing
+
+The purpose of contact tracing is to obtain information about the contacts of persons with infectious diseases or suspected of having infectious diseases in order to—
+
+- (a) identify the source of the infectious disease or suspected infectious disease:
+- (b) make the contacts aware that they too may be infected, thereby encouraging them to seek testing and treatment if necessary:
+- (c) limit the transmission of the infectious disease or suspected infectious disease.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZY: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086373"></a>
+
+#### 92ZZ What contact tracing involves
+
+Contact tracing, in respect of an individual with an infectious disease or suspected of having an infectious disease, involves—
+
+- (a) ascertaining the identity of each of the individual’s contacts; and
+- (b) communicating with each contact, so far as this is practicable and appropriate; and
+- (c) ascertaining the circumstances in which the infectious disease or suspected infectious disease may have been transmitted to or by the contact; and
+- (d) providing information and advice to the contact about the risks that the contact faces because of his or her exposure to the infectious disease or suspected infectious disease, including, where appropriate, advice about—
+  - (i) medical examinations for the infectious disease or suspected infectious disease; and
+  - (ii) the risk that the contact may have transmitted the infectious disease or suspected infectious disease to others; and
+  - (iii) the risk that the contact may pose to others; and
+  - (iv) appropriate exclusion, treatment, and prophylaxis; and
+- (e) obtaining information about the contacts of that contact, including information required under [section 92ZZC](#DLM7086377) in relation to those other contacts.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZZ: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086374"></a>
+
+#### 92ZZA Who may be contact tracer
+
+(1) For the purposes of this Part, in any case involving proposed or actual contact tracing in respect of an individual, the **contact tracer** may be a—
+
+- (a) medical officer of health:
+- (b) health protection officer:
+- (c) person suitably qualified in health or community work who is nominated to undertake contact tracing by a district health board or medical officer of health.
+
+(2) To avoid doubt, nothing in this Part makes it unlawful to undertake contact tracing otherwise than under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZZA: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086376"></a>
+
+#### 92ZZB Appropriateness of contact tracing
+
+(1) The contact tracer may form the view that contact tracing in respect of an individual with an infectious disease or suspected of having an infectious disease should be undertaken if the contact tracer considers that the purpose of contact tracing is likely to be achieved by doing so.
+
+(2) If the contact tracer is a medical officer of health, he or she may take into account any recommendation made by the individual’s medical practitioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZZB: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086377"></a>
+
+#### 92ZZC Duty of individual with infectious disease to provide information about contacts
+
+(1) If the contact tracer has, under [section 92ZZB](#DLM7086376), formed the view that contact tracing in respect of an individual with an infectious disease or suspected of having an infectious disease should be undertaken, the contact tracer may require the individual to give the contact tracer information about the circumstances in which the infectious disease may have been transmitted to, or by, the individual.
+
+(2) Before requiring an individual under subsection (1), the contact tracer must inform the individual of the reasons for the requirement.
+
+(3) An individual with an infectious disease or suspected of having an infectious disease must, if required by the contact tracer, provide information about—
+
+- (a) those people with whom he or she is, and has been, in contact:
+- (b) the circumstances in which he or she believes he or she contracted, or may have transmitted, the infectious disease.
+
+(4) For the purposes of subsection (3), the information the individual with an infectious disease or suspected of having an infectious disease may be required to provide about each person with whom he or she has been in contact includes—
+
+- (a) the name of each contact:
+- (b) the age of each contact:
+- (c) the sex of each contact:
+- (d) the address and other contact details of each contact:
+- (e) any other information required by regulations made under this Act.
+
+(5) If the individual is under 16 years of age, or lacks legal capacity, or the individual is deceased, the contact tracer may require that the applicable one of the following persons provide the information:
+
+- (a) the parent, guardian, or person in charge of the individual who is under 16 years of age:
+- (b) the person in charge of the individual who lacks legal capacity:
+- (c) the individual’s legal representative.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZZC: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086378"></a>
+
+#### 92ZZD Consideration as to whether contact tracing can be undertaken by individual
+
+(1) Before requiring information from an individual under [section 92ZZC](#DLM7086377), the contact tracer must consider whether the information is necessary, taking into account—
+
+- (a) the seriousness of the public health risk posed by the individual; and
+- (b) the ability and willingness of the individual to undertake the contact tracing.
+
+(2) If the contact tracer considers that it would be appropriate for the individual to undertake the contact tracing, the contact tracer must ask the individual to undertake the contact tracing, to the extent of the individual's ability, and to report back to the contact tracer by a time specified by the contact tracer.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZZD: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086379"></a>
+
+#### 92ZZE When contact tracer may undertake contact tracing
+
+(1) This section applies whenever a contact tracer requires an individual to provide information under [section 92ZZC](#DLM7086377) and one of the following applies:
+
+- (a) the contact tracer does not consider that it would be possible or appropriate for the individual to undertake the contact tracing; or
+- (b) the contact tracer has asked the individual to undertake the contact tracing, and the contact tracer is not satisfied that the contact tracing has been undertaken or that it has been undertaken adequately.
+
+(2) If this section applies, the contact tracer may undertake the contact tracing.
+
+(3) The contact tracer must, wherever practicable, inform the individual of the course of action taken under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZZE: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086380"></a>
+
+#### 92ZZF Contact tracer may require certain persons to provide information
+
+(1) For the purpose of identifying the contacts of an individual who has been given a direction under [section 92ZZC](#DLM7086377), a contact tracer may approach a person specified in subsection (2) and require that person to provide the contact tracer with the names and addresses of the contacts of the individual that are known to the person.
+
+(2) The persons are—
+
+- (a) the employer of the individual:
+- (b) an educational institution attended by the individual:
+- (c) any business or other organisation that the individual has dealt with:
+- (d) an event co-ordinator or other person likely to have a list of persons attending an event.
+
+(3) A person referred to in subsection (2) must provide information in response to a request made under subsection (1) despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+(4) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if a person requires another person to provide information under this section,—
+
+- (a) the person required to provide the information must comply with the requirement and be advised that the information must be provided for the effective management of infectious diseases; and
+- (b) nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZZF: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086381"></a>
+
+#### 92ZZG Duty of confidentiality
+
+(1) A contact tracer who approaches a contact under this Part or approaches a person under [section 92ZZF](#DLM7086380) must not, as far as practicable, disclose to the contact or that other person the identity of the individual who may have—
+
+- (a) transmitted the infectious disease to the contact; or
+- (b) exposed the contact to the risk of contracting the infectious disease.
+
+(2) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information provided or obtained by a contact tracer under this Part may not be used or disclosed by anyone except for the effective management of infectious diseases, but nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZZG: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086382"></a>
+
+#### 92ZZH Offence to fail to comply with direction to provide required information about contacts
+
+(1) A person commits an offence who, having been required to provide information under [section 92ZZC](#DLM7086377) or [92ZZF](#DLM7086380),—
+
+- (a) without reasonable excuse, fails to give the required information; or
+- (b) intentionally omits any part of that information or gives any information that the person knows to be false.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 92ZZH: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
 
 <a id="DLM307455"></a>
 
@@ -6509,61 +7700,161 @@ Standards incorporated by reference in regulations that expire or that are revok
 
 <a id="DLM307984"></a>
 
-## Part 5 Air pollution
+## Part 5 Artificial UV tanning services
 
 <details><summary>Amendment history</summary>
 
-- Part 5: repealed, on 1 April 1974, pursuant to section 56(2) of the Clean Air Act 1972 (1972 No 31).
+- Part 5: replaced, on 4 January 2017, by [section 22](../2016/35-health-protection-amendment-act-2016.md#DLM6223119) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+### Preliminary provision
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 January 2017, by [section 22](../2016/35-health-protection-amendment-act-2016.md#DLM6223119) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
 <a id="DLM307985"></a>
 
-#### 113 Commencement of this Part
+#### 113 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**approved evidence of age document** has the same meaning as in [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
+
+**artificial UV tanning services** means the provision, for payment or other consideration, of ultraviolet (**UV**) radiation via sunbeds, sunlamps, or any other device that emits UV radiation.
 
 <details><summary>Amendment history</summary>
 
-- Section 113: repealed, on 1 April 1974, by section 56(2) of the Clean Air Act 1972 (1972 No 31).
+- Section 113: replaced, on 4 January 2017, by [section 22](../2016/35-health-protection-amendment-act-2016.md#DLM6223119) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
-*\[Repealed\]*
+### Ban on provision of services to persons under 18 years
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 January 2017, by [section 22](../2016/35-health-protection-amendment-act-2016.md#DLM6223119) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
 
 <a id="DLM307987"></a>
 
-#### 114 Inspection of chemical works
+#### 114 Ban on providing artificial UV tanning services to persons under 18 years
+
+(1) This section applies to owners and operators of premises providing artificial UV tanning services.
+
+(2) The owner or operator must not provide artificial UV tanning services to a person under the age of 18 years.
+
+(3) A person who contravenes subsection (2) commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $2,000:
+- (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+(4) Subsection (2) does not apply to a person who provides artificial UV tanning services to a person under the age of 18 years at a hospital if a medical practitioner prescribed the services for the purpose of medical treatment.
+
+(5) It is a defence to a charge under subsection (2) if the defendant proves that,—
+
+- (a) before or at the time the artificial UV tanning services were provided, there was produced to the defendant a document purporting to be an approved evidence of age document; and
+- (b) the defendant believed on reasonable grounds that the document—
+  - (i) was in fact an approved evidence of age document; and
+  - (ii) related to the person to whom the artificial UV tanning services were provided; and
+  - (iii) indicated that the person to whom artificial UV tanning services were provided was aged 18 years or over.
 
 <details><summary>Amendment history</summary>
 
-- Section 114: repealed, on 1 April 1973, by section 56(4) of the Clean Air Act 1972 (1972 No 31).
+- Section 114: replaced, on 4 January 2017, by [section 22](../2016/35-health-protection-amendment-act-2016.md#DLM6223119) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
-*\[Repealed\]*
+### Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 January 2017, by [section 22](../2016/35-health-protection-amendment-act-2016.md#DLM6223119) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
 
 <a id="DLM307989"></a>
 
-#### 115 Duties of occupier of chemical works
+#### 115 Infringement offences
+
+In this section and [sections 116 to 116B](#DLM307991),—
+
+**infringement fee**, in relation to an infringement offence, means an amount prescribed for the purposes of this section in regulations made under [section 117(1)(rb)](#DLM307994)
+
+**infringement offence** means an offence against [section 114](#DLM307987) or any regulations made under [section 119(d)](#DLM308408) in relation to artificial UV tanning services.
 
 <details><summary>Amendment history</summary>
 
-- Section 115: repealed, on 1 April 1973, by section 56(4) of the Clean Air Act 1972 (1972 No 31).
+- Section 115: replaced, on 4 January 2017, by [section 22](../2016/35-health-protection-amendment-act-2016.md#DLM6223119) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM307991"></a>
 
-#### 116 Duties of occupiers of fertiliser works and sulphuric acid works
+#### 116 Commission of infringement offences
+
+A person who is alleged to have committed an infringement offence may either—
+
+- (a) be proceeded against for the alleged offence by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice as provided for in [section 116A](#DLM7086840).
 
 <details><summary>Amendment history</summary>
 
-- Section 116: repealed, on 1 April 1974, by section 56(2) of the Clean Air Act 1972 (1972 No 31).
+- Section 116: replaced, on 4 January 2017, by [section 22](../2016/35-health-protection-amendment-act-2016.md#DLM6223119) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM7086840"></a>
+
+#### 116A Infringement notices
+
+(1) If a person authorised to issue infringement notices under this section observes a person committing an infringement offence, or he or she has reasonable cause to believe that such an offence is being or has been committed by that person, an infringement notice in respect of that offence may be served on that person.
+
+(2) Any person authorised to issue infringement notices under this section (not necessarily the person who issued the notice) may deliver the infringement notice (or a copy of it) to the person alleged to have committed an infringement offence personally or by post addressed to that person's last known place of residence or business.
+
+(3) An infringement notice (or a copy of it) sent to a person under subsection (2) is to be treated as having been served on that person when it was posted.
+
+(4) Every infringement notice must be in the prescribed form and must contain the following particulars:
+
+- (a) such details of the alleged infringement offence as are sufficient fairly to inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee; and
+- (c) the address of the place at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice neither pays the infringement fee nor requests a hearing; and
+- (h) any other particulars that may be prescribed.
+
+(5) If an infringement notice has been issued under this section, the procedure under [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 may be used in respect of the offence to which the infringement notice relates and, in that case, the provisions of that section apply with the necessary modifications.
+
+(6) For the purposes of this section, the following persons are authorised to issue infringement notices under this section:
+
+- (a) any environmental health officer:
+- (b) any person, whether or not an employee of the Ministry or a local authority, who is authorised in writing by the Director-General to issue infringement notices under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 116A: inserted, on 4 January 2017, by [section 22](../2016/35-health-protection-amendment-act-2016.md#DLM6223119) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+<a id="DLM7086842"></a>
+
+#### 116B Payment of infringement fees
+
+(1) Infringement fees for infringement notices issued on behalf of the Ministry are payable to the Ministry.
+
+(2) Infringement fees for infringement notices issued on behalf of a local authority are payable to the local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 116B: inserted, on 4 January 2017, by [section 22](../2016/35-health-protection-amendment-act-2016.md#DLM6223119) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
 
 <a id="DLM307993"></a>
 
@@ -6579,10 +7870,12 @@ Standards incorporated by reference in regulations that expire or that are revok
 - (b) the inspection, cleansing, purifying, disinfection, fumigation, and isolation of ships, aircraft, houses, buildings, yards, conveyances, drains, sewers, and things:
 - (c) the destruction of insanitary things:
 - (d) the vaccination of persons for the prevention of quarantinable diseases and other diseases, and the adoption of any other measures for the prevention and mitigation of disease:
+- (da) the management of persons with, or suspected of having, infectious diseases, including persons subject to an urgent public health order or a court order under [Part 3A](#DLM307296), and their contacts:
 - (e) the provision of medical aid, transport, accommodation, and curative treatment for the sick:
 - (f) the transportation and disposal of the dead:
 - (g) the isolation, disinfection, and treatment of persons suffering from any infectious disease:
 - (h) the isolation or medical observation and surveillance of persons suspected to be suffering from any infectious disease, of persons in charge of or in attendance on persons suffering from any infectious disease, and of other persons who may have been exposed to the infection of any infectious disease:
+- (ha) the identification of, and communication with, contacts of persons with, or suspected of having, infectious diseases:
 - (i) the prevention of the spread of any infectious disease by persons who are contacts or carriers within the meaning of this Act, and the keeping of such persons under medical surveillance, and the restriction of the movements and the preventive treatment of such persons:
 - (j) with respect to any infectious disease, prescribing the period which shall be deemed to be the period of incubation of that disease for the purposes of this Act:
 - (k) the clinical, chemical, bacteriological, and other examinations and investigations necessary to determine whether any person is suffering from disease or is a carrier of any infectious disease, and whether any person who has been suffering from any infectious disease has ceased to be likely to convey infection:
@@ -6592,7 +7885,12 @@ Standards incorporated by reference in regulations that expire or that are revok
 - (o) the regulation or restriction of the attendance of the public, or of any section of the public, at any place of public recreation or amusement or concourse, or the closing of any such places for admission to the public:
 - (p) the regulation, restriction, or prohibition of the convening, holding, or attending of any public gatherings:
 - (q) the regulation or restriction of traffic and the movements of persons within or from any area in which an infectious disease is prevalent:
-- (r) the notifications with respect to disease by medical practitioners and other persons, and prescribing the fees payable to medical practitioners, veterinary surgeons, or persons in charge of laboratories in respect of such notifications:
+- (r) prescribing the form and content of the notifications with respect to disease by medical practitioners and other persons, and prescribing the fees payable to medical practitioners, veterinary surgeons, or persons in charge of laboratories in respect of such notifications:
+- (ra) prescribing identifying information for the purpose of [section 74(3C)(b)](#DLM307220):
+- (rb) prescribing, for the purposes of [section 115](#DLM307989), the infringement fee or infringement fees payable in respect of an infringement offence, which,—
+  - (i) in the case of an individual, may not exceed $1,000:
+  - (ii) in the case of a body corporate, may not exceed $5,000:
+- (rc) prescribing, for the purposes of [section 116A](#DLM7086840) (and for the purposes of the procedure in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 as modified and applied by [section 116A](#DLM7086840)), the form of infringement notices and reminder notices for infringement offences, and any other particulars to be contained in infringement notices and reminder notices:
 - (s) the prohibition or regulation of the importation into New Zealand of any animal or thing likely to introduce or disseminate disease:
 - (t) the destruction of rats, mice, and other vermin, whether on land or on board any ship or any aircraft, the abolition or prevention of conditions favourable to vermin, and the prevention of the migration of rats and mice from ships and aircraft:
 - (u) securing and maintaining the cleanliness and efficient sanitation of ships and aircraft, and preventing danger to health from overcrowding on any ship within any harbour in New Zealand, and preventing the pollution of the waters of any harbour with offensive matter from any ship:
@@ -6620,7 +7918,13 @@ Standards incorporated by reference in regulations that expire or that are revok
 
 - Section 117(1)(a): replaced, on 22 January 1996, by [section 3(3)](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371289) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
 - Section 117(1)(c): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 117(1)(da): inserted, on 4 January 2017, by [section 12(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223107) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 117(1)(ha): inserted, on 4 January 2017, by [section 12(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223107) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 117(1)(r): amended, on 4 January 2017, by [section 12(3)](../2016/35-health-protection-amendment-act-2016.md#DLM6223107) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 117(1)(r): amended, on 3 November 1964, by [section 7(a)](../1964/34-health-amendment-act-1964.md#DLM352246) of the Health Amendment Act 1964 (1964 No 34).
+- Section 117(1)(ra): inserted, on 4 January 2017, by [section 12(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223107) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 117(1)(rb): inserted, on 4 January 2017, by [section 12(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223107) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 117(1)(rc): inserted, on 4 January 2017, by [section 12(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223107) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 117(1)(w): amended, on 3 November 1964, by [section 7(b)](../1964/34-health-amendment-act-1964.md#DLM352246) of the Health Amendment Act 1964 (1964 No 34).
 - Section 117(1)(y): amended, on 20 October 1972, by section 3 of the Health Amendment Act 1972 (1972 No 65).
 - Section 117(1)(y): amended, on 3 November 1964, by [section 7(c)](../1964/34-health-amendment-act-1964.md#DLM352246) of the Health Amendment Act 1964 (1964 No 34).
@@ -6980,23 +8284,26 @@ provided that no meeting of the board shall be held unless all the members of th
 
 (1) In this section—
 
-**child care centre** has the same meaning as in section 105(3) of the Children and Young Persons Act 1974
+**early childhood education and care centre** has the same meaning as in [section 310(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **partnership school kura hourua** has the meaning given by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
-**private school** means a school registered under [section 186](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 and any premises, not being so registered and being neither a child care centre nor a public school, which are or purport to be mainly for the care or training of children, whether for reward or not
+**private school** means a school registered under [section 186](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 and any premises, not being so registered and being neither an early childhood education and care centre nor a public school, which are or purport to be mainly for the care or training of children, whether for reward or not
 
 **public school** means a school established under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964; and includes a kindergarten or other institution providing pre-school education recognised under regulations made pursuant to [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of that Act.
 
-(2) Any medical officer employed in the Ministry or other person authorised by the Minister to exercise the powers conferred by this section on an officer so authorised, or any nurse employed by the Royal New Zealand Society for the Health of Women and Children (Incorporated) engaged in work pursuant to a contract in that behalf between the said Society and the Minister, may at all reasonable times enter any public school, partnership school kura hourua, or child care centre and examine the children attending the school or centre, and may notify the parent or guardian of any such child, or any other person whom he reasonably believes to be concerned with the welfare of the child, of any condition which in his opinion is affecting the health or normal development of the child or of any disease or defect from which in his opinion the child may be suffering.
+(2) Any medical officer employed in the Ministry or other person authorised by the Minister to exercise the powers conferred by this section on an officer so authorised, or any nurse employed by the Royal New Zealand Society for the Health of Women and Children (Incorporated) engaged in work pursuant to a contract in that behalf between the said Society and the Minister, may at all reasonable times enter any public school, partnership school kura hourua, or early childhood education and care centre and examine the children attending the school or centre, and may notify the parent or guardian of any such child, or any other person whom he reasonably believes to be concerned with the welfare of the child, of any condition which in his opinion is affecting the health or normal development of the child or of any disease or defect from which in his opinion the child may be suffering.
 
 (3) The powers conferred by subsection (2) may be exercised in respect of any private school, and in respect of the children attending there, if application in that behalf is made in writing to the medical officer of health by the controlling authority thereof. Any such application may be revoked in like manner at any time.
 
 <details><summary>Amendment history</summary>
 
 - Section 125: replaced, on 23 November 1967, by section 3(1) of the Health Amendment Act 1967 (1967 No 78).
-- Section 125(1) **child care centre**: amended, on 1 April 1975, pursuant to section 109 of the Children and Young Persons Act 1974 (1974 No 72).
+- Section 125(1) **child care centre**: repealed, on 4 January 2017, by [section 13(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223108) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 125(1) **early childhood education and care centre**: inserted, on 4 January 2017, by [section 13(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223108) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 125(1) **partnership school kura hourua**: inserted, on 13 June 2013, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 125(1) **private school**: amended, on 4 January 2017, by [section 13(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223108) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 125(2): amended, on 4 January 2017, by [section 13(3)](../2016/35-health-protection-amendment-act-2016.md#DLM6223108) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 125(2): amended, on 13 June 2013, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 125(2): amended, on 1 July 1993, by [section 35](../1993/24-health-amendment-act-1993.md#DLM296634) of the Health Amendment Act 1993 (1993 No 24).
 - Section 125(2): amended, on 30 November 1979, by section 8 of the Health Amendment Act 1979 (1979 No 64).
@@ -7555,8 +8862,6 @@ Yersiniosis
 
 #### Section B Infectious diseases notifiable to medical officer of health
 
-Acquired Immunodeficiency Syndrome
-
 Anthrax
 
 Arboviral diseases
@@ -7619,6 +8924,8 @@ Severe Acute Respiratory Syndrome
 
 Tetanus
 
+Tuberculosis
+
 Verotoxin-producing or shiga toxin-producing *Escherichia coli*
 
 Viral haemorrhagic fevers
@@ -7627,6 +8934,8 @@ Yellow fever
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 Section B: amended, on 4 January 2017, by [section 14(1)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Schedule 1 Part 1 Section B: amended, on 4 January 2017, by [section 14(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Schedule 1 Part 1 Section B: amended, on 5 September 2014, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2014/293-infectious-and-notifiable-diseases-order-2014.md#DLM6248506) of the Infectious and Notifiable Diseases Order 2014 (LI 2014/293).
 - Schedule 1 Part 1 Section B: amended, on 6 September 2013, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2013/355-infectious-and-notifiable-diseases-order-2013.md#DLM5553706) of the Infectious and Notifiable Diseases Order 2013 (SR 2013/355).
 - Schedule 1 Part 1 Section B: amended, on 13 December 2012, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2012/339-infectious-and-notifiable-diseases-order-2012.md#DLM4865552) of the Infectious and Notifiable Diseases Order 2012 (SR 2012/339).
@@ -7651,13 +8960,37 @@ Yellow fever
 
 </details>
 
+<a id="DLM7086812"></a>
+
+#### Section C Infectious diseases notifiable to medical officer of health without identifying information of patient or deceased person
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 Section C heading: inserted, on 4 January 2017, by [section 14(3)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+Acquired Immunodeficiency Syndrome
+
+Gonorrhoeal infection
+
+Human Immunodeficiency Virus (HIV) infection
+
+Syphilis
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 Section C: inserted, on 4 January 2017, by [section 14(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
 <a id="DLM308741"></a>
 
 ### Part 2 Other infectious diseases
 
 Chancroid
 
-Gonorrhoeal infection
+Chlamydia
 
 Herpes simplex
 
@@ -7671,16 +9004,22 @@ Pediculosis
 
 Scabies
 
-Streptococcal infection group A
+Soft chancre
 
-Syphilis
+Streptococcal infection group A
 
 Varicella-zoster infection
 
-Venereal granuloma
+Venereal granuloma (*Lymphogranuloma venereum or granuloma inguinale*)
+
+Venereal warts
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 4 January 2017, by [section 14(5)(a)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Schedule 1 Part 2: amended, on 4 January 2017, by [section 14(5)(b)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Schedule 1 Part 2: amended, on 4 January 2017, by [section 14(5)(c)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Schedule 1 Part 2: amended, on 4 January 2017, by [section 14(6)](../2016/35-health-protection-amendment-act-2016.md#DLM6223113) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(a)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 - Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(b)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 - Schedule 1 Part 2: amended, on 6 June 1996, by [clause 4(1)(c)](../../../secondary-legislation/pco-drafted/1996/92-infectious-and-notifiable-diseases-order-1996.md#DLM209672) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
@@ -8291,6 +9630,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Health (Protection) Amendment Act 2016](../2016/35-health-protection-amendment-act-2016.md#DLM6223002) (2016 No 35)
+
 Standards and Accreditation Act 2015 (2015 No 91): [section 45](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Infectious and Notifiable Diseases Order 2014](../../../secondary-legislation/pco-drafted/2014/293-infectious-and-notifiable-diseases-order-2014.md#DLM6248500) (LI 2014/293)
@@ -8441,13 +9782,11 @@ Health Amendment Act 1976 (1976 No 91)
 
 Plumbers, Gasfitters, and Drainlayers Act 1976 (1976 No 69): [section 68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
 
-Children and Young Persons Act 1974 (1974 No 72): section 109
-
 Health Amendment Act 1973 (1973 No 111)
 
 Health Amendment Act 1972 (1972 No 65)
 
-Clean Air Act 1972 (1972 No 31): section 56(1), (2), (4)
+Clean Air Act 1972 (1972 No 31): section 56(1), (2)
 
 Health Amendment Act 1971 (1971 No 100)
 
