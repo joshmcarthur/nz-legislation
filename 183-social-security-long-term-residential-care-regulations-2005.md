@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2016-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2017-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2016
+**Version as at:** 4 January 2017
 
 Silvia Cartwright, Governor-General
 
@@ -130,9 +130,15 @@ For the purposes of [Part 4](https://github.com/joshmcarthur/nz-legislation/blob
   - (i) under [section 50](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263431) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
   - (ii) under [section 52](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263435) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
 - (g) is subject to a compulsory care order; or
-- (h) is removed to any hospital or rest home under [section 79](../../../act/public/1956/65-health-act-1956.md#DLM307246) of the Health Act 1956; or
+- (h) is residing in a hospital or other place of residence as a result of the making of a direction or an order under [section 92I(4)(f)](../../../act/public/1956/65-health-act-1956.md#DLM307440), [92J(4)(f)](../../../act/public/1956/65-health-act-1956.md#DLM307444), [92K(3)(f)](../../../act/public/1956/65-health-act-1956.md#DLM307448), [92ZA(1)(a) or (b)](../../../act/public/1956/65-health-act-1956.md#DLM7086342), or [92ZJ(2)](../../../act/public/1956/65-health-act-1956.md#DLM7086353) of the Health Act 1956; or
 - (i) is committed to any hospital or rest home under [section 126](../../../act/public/1956/65-health-act-1956.md#DLM308473) of the Health Act 1956; or
 - (j) was receiving continuing hospital care in a rest home or hospital before 1 July 1993.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(h): replaced, on 4 January 2017, by [section 21](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459819) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
 
 <a id="DLM336058"></a>
 
@@ -654,6 +660,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health (Protection) Amendment Act 2016 (2016 No 35): [section 21](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459819)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/234-social-security-long-term-residential-care-amendment-regulations-no-2-2016.md) (LI 2016/234)
 
