@@ -10,9 +10,9 @@ gazetted: "1966-06-02"
 
 # Health (Infectious and Notifiable Diseases) Regulations 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1966/87/en/2013-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1966/87-health-infectious-and-notifiable-diseases-regulations-1966.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1966/87/en/2017-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 September 2013
+**Version as at:** 4 January 2017
 
 Bernard Fergusson, Governor-General
 
@@ -22,11 +22,17 @@ At the Government House at Wellington this 1st day of June 1966
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Health (Infectious and Notifiable Diseases) Regulations 1966: revoked, on 4 January 2017, by [regulation 16](../2016/272-health-infectious-and-notifiable-diseases-regulations-2016.md#DLM7036554) of the Health (Infectious and Notifiable Diseases) Regulations 2016 (LI 2016/272).
+
+</details>
 
 Pursuant to the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -68,9 +74,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3 Application of section 79 of the Act
 
-(1) Nothing in these regulations shall be construed to limit or restrict the application of [section 79](../../../act/public/1956/65-health-act-1956.md#DLM307246) of the Act.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (5) of [section 79](../../../act/public/1956/65-health-act-1956.md#DLM307246) of the Act shall apply in respect of any person who is required to be isolated pursuant to these regulations.
+- Regulation 3: revoked, on 4 January 2017, by [section 18](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459816) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM24223"></a>
 
@@ -570,7 +580,7 @@ Medical practitioner:
 
 T J Sherrard,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 June 1966.
 
@@ -582,13 +592,17 @@ This is a reprint of the Health (Infectious and Notifiable Diseases) Regulations
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health (Infectious and Notifiable Diseases) Regulations 2016 (LI 2016/272): [regulation 16](../2016/272-health-infectious-and-notifiable-diseases-regulations-2016.md#DLM7036554)
+
+Health (Protection) Amendment Act 2016 (2016 No 35): [section 18](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459816)
 
 [Health (Infectious and Notifiable Diseases) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/354-health-infectious-and-notifiable-diseases-amendment-regulations-2013.md) (SR 2013/354)
 
