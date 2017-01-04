@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Courts Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2017-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 4 January 2017
 
 Jerry Mateparae, Governor-General
 
@@ -58,7 +58,7 @@ These rules come into force on 1 July 2014.
 
 The objective of these rules is to secure the just, speedy, and inexpensive determination of any proceeding or interlocutory application.
 
-[HCR 1.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 1.2](../2016/225-high-court-rules-2016.md#DLM6951105)
 
 <a id="DLM4891280"></a>
 
@@ -174,7 +174,7 @@ to **file**, in relation to a document, means to lodge the document in the form 
 
 **working day** has the same meaning as in subclause (1).
 
-[HCR 1.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [rr 1.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), [1.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.3](../2016/225-high-court-rules-2016.md#DLM6951106); SR 2009/257 [rr 1.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), [1.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <details><summary>Amendment history</summary>
 
@@ -205,7 +205,7 @@ to **file**, in relation to a document, means to lodge the document in the form 
   - (i) [section 151](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989; or
   - (ii) [section 15](../../../act/public/1980/161-family-courts-act-1980.md#DLM42292) of the Family Courts Act 1980.
 
-[HCR 1.4(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 1.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.4(1)–(3)](../2016/225-high-court-rules-2016.md#DLM6951195); SR 2009/257 [r 1.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM6115771"></a>
 
@@ -219,7 +219,7 @@ Transitional and savings provisions relating to the commencement of these rules 
 
 If, in any civil proceeding, any question arises as to the application of any provision of these rules or the High Court Rules, the court may, either on the application of a party or on its own initiative, determine the questions and give any directions it thinks just.
 
-1947 No 16 [s 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); [HCR r 1.4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1947 No 16 [s 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); [HCR r 1.4(4)](../2016/225-high-court-rules-2016.md#DLM6951195)
 
 <a id="DLM4891398"></a>
 
@@ -245,7 +245,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 
 (4) The court must not set aside any proceeding or any step taken in a proceeding or any document, judgment, or order in any proceeding on the ground of a failure to which subclause (1) applies on the application of a party unless the application is made within a reasonable time and before the party applying has taken any fresh step after becoming aware of the irregularity.
 
-[HCR 1.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 1.5](../2016/225-high-court-rules-2016.md#DLM6951196)
 
 <a id="DLM4891399"></a>
 
@@ -264,7 +264,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 - (a) whether it is correct or appropriate to join a person as a party; or
 - (b) the proper court or registry in which to commence or take a step in a proceeding.
 
-[HCR r 7.43A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR r 7.43A](../2016/225-high-court-rules-2016.md#DLM6951655)
 
 <a id="DLM6129578"></a>
 
@@ -278,7 +278,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 
 (4) If any surety becomes bankrupt or insolvent or makes a composition with his or her creditors, all further steps in the proceeding by the principal party to the security may be stayed by the court until another surety has been found.
 
-[HCR r 1.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR r 1.10](../2016/225-high-court-rules-2016.md#DLM6951202)
 
 <a id="DLM4891416"></a>
 
@@ -288,7 +288,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 
 (2) If there are no relevant High Court Rules, the court must dispose of the case in the manner that the court thinks best calculated to promote the objective of these rules.
 
-[HCR 1.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 1.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.6](../2016/225-high-court-rules-2016.md#DLM6951197); SR 2009/257 [r 1.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891417"></a>
 
@@ -300,7 +300,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 
 (3) Amendments made under subclause (1) or (2) may be made with or without costs and on terms that the court thinks just.
 
-[HCR 1.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 1.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.9](../2016/225-high-court-rules-2016.md#DLM6951200); SR 2009/257 [r 1.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4889592"></a>
 
@@ -312,7 +312,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 
 (3) Relief may be granted on terms and conditions considered just.
 
-[HCR 1.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 1.7](../2016/225-high-court-rules-2016.md#DLM6951198)
 
 <a id="DLM4889593"></a>
 
@@ -325,7 +325,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 - (a) make and seal an order in terms of the memorandum; or
 - (b) refer the memorandum to the court, in which case the memorandum must be treated as an interlocutory application for the leave.
 
-[HCR 1.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 1.8](../2016/225-high-court-rules-2016.md#DLM6951199)
 
 <a id="DLM4889596"></a>
 
@@ -353,7 +353,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 - (b) if the person intends to speak Māori at conferences and hearings held after a particular conference or hearing, not less than 10 working days before the first conference or hearing at which the person intends to speak Māori; or
 - (c) if the person intends to speak Māori at a particular conference or hearing, not less than 10 working days before the conference or hearing.
 
-[HCR 1.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.11](../2016/225-high-court-rules-2016.md#DLM6951204); SR 2009/257 [r 3.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <details><summary>Amendment history</summary>
 
@@ -391,7 +391,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 - (b) the proceeding in which the document is issued must be stayed as far as the person entitled to the translation is concerned until the translation is so served; and
 - (c) every subsequent document served on the person in the proceeding and every enforcement process or other process issued against the person to enforce any judgment entered or order made in the proceeding must, unless the person is at the time represented by a solicitor, be accompanied by a translation into the Māori language complying with this rule.
 
-[HCR 1.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.12](../2016/225-high-court-rules-2016.md#DLM6951206); SR 2009/257 [r 3.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <details><summary>Amendment history</summary>
 
@@ -408,7 +408,7 @@ A failure to comply with [rule 1.15](#DLM4891271) does not prevent a person spea
 - (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [clause 1(2)(a) or (c)](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174652) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016, or some other person competent to interpret Māori, to be available at the adjourned conference or hearing:
 - (b) the court may treat the failure to comply as a relevant consideration in an award of costs.
 
-[HCR 1.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.13](../2016/225-high-court-rules-2016.md#DLM6951208); SR 2009/257 [r 3.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <details><summary>Amendment history</summary>
 
@@ -426,7 +426,7 @@ A failure to comply with [rule 1.15](#DLM4891271) does not prevent a person spea
 
 (3) The court may, on ordering a translation under this rule, grant an adjournment of the proceeding if it thinks fit in the interests of justice.
 
-[HCR 1.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.14](../2016/225-high-court-rules-2016.md#DLM6951210); SR 2009/257 [r 3.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891464"></a>
 
@@ -439,7 +439,7 @@ A failure to comply with [rule 1.15](#DLM4891271) does not prevent a person spea
 - (a) a copy of the non-English-language affidavit; and
 - (b) the interpreter’s translation of the non-English-language affidavit.
 
-[HCR 1.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.15](../2016/225-high-court-rules-2016.md#DLM6951211); SR 2009/257 [r 3.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891466"></a>
 
@@ -461,7 +461,7 @@ A failure to comply with [rule 1.15](#DLM4891271) does not prevent a person spea
 
 (4) In this rule, **competent interpreter** means an interpreter who meets the standards of competency specified in regulations made under the [New Zealand Sign Language Act 2006](../../../act/public/2006/18-new-zealand-sign-language-act-2006.md#DLM372753), and in the absence of such regulations means a person who the Judge is satisfied is competent to translate from English or Māori (as the case requires) into New Zealand Sign Language and from New Zealand sign language into English or Māori (as the case requires).
 
-[HCR 1.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.16](../2016/225-high-court-rules-2016.md#DLM6951213); SR 2009/257 [r 3.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4889605"></a>
 
@@ -477,7 +477,7 @@ A failure to comply with [rule 1.15](#DLM4891271) does not prevent a person spea
 
 (3) Nothing in this rule or in [rules 1.22](#DLM4889607) and [1.23](#DLM4889608) affects the reckoning of a period of time fixed by the [Limitation Act 2010](../../../act/public/2010/110-limitation-act-2010.md#DLM2033100) or any other statute or the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) in relation to the Limitation Act 2010 or any other statute.
 
-[HCR 1.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 1.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.17](../2016/225-high-court-rules-2016.md#DLM6951216); SR 2009/257 [r 1.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4889607"></a>
 
@@ -485,7 +485,7 @@ A failure to comply with [rule 1.15](#DLM4891271) does not prevent a person spea
 
 When the time for doing any act at a registry of the court expires on a day on which that registry is closed, so that that act cannot be done on that day, the act is in time if done on the next day on which that registry is open.
 
-[HCR 1.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md); SR 2009/257 [r 1.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.18](../2016/225-high-court-rules-2016.md#DLM6951218); SR 2009/257 [r 1.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4889608"></a>
 
@@ -497,7 +497,7 @@ When the time for doing any act at a registry of the court expires on a day on w
 
 (3) The court or a Registrar may order an extension of time on application made by written notice instead of by interlocutory application, if the parties consent.
 
-[HCR 1.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 1.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 1.19](../2016/225-high-court-rules-2016.md#DLM6951219); SR 2009/257 [r 1.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4889609"></a>
 
@@ -515,7 +515,7 @@ When the time for doing any act at a registry of the court expires on a day on w
 
 (4) In applying these rules, the court may have regard to the obligations referred to in subclause (1).
 
-[HCR 1.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 1.20](../2016/225-high-court-rules-2016.md#DLM6951221)
 
 <a id="DLM4889612"></a>
 
@@ -532,7 +532,7 @@ When the time for doing any act at a registry of the court expires on a day on w
 
 (2) Subclause (1) does not apply if a Judge orders that a court document be prepared in a particular format or with prescribed content.
 
-[HCR 1.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 1.21](../2016/225-high-court-rules-2016.md#DLM6951224)
 
 <a id="DLM4889614"></a>
 
@@ -553,7 +553,7 @@ When the time for doing any act at a registry of the court expires on a day on w
 
 (4) The communication and any reply must be treated as part of the record of the proceeding or interlocutory application.
 
-[HCR 1.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 1.22](../2016/225-high-court-rules-2016.md#DLM6951226)
 
 <a id="DLM4889616"></a>
 
@@ -584,7 +584,7 @@ When the time for doing any act at a registry of the court expires on a day on w
 
 (2) This rule is subject to the [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md#DLM236386).
 
-[HCR 3.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 1.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.2](../2016/225-high-court-rules-2016.md#DLM6951245); SR 2009/257 [r 1.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891427"></a>
 
@@ -599,7 +599,7 @@ When the time for doing any act at a registry of the court expires on a day on w
 - (a) authorise the receipt or issue of any document complying with these rules:
 - (b) authorise the service of any document received or issued under paragraph (a).
 
-[HCR 3.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 1.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.3](../2016/225-high-court-rules-2016.md#DLM6951246); SR 2009/257 [r 1.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891428"></a>
 
@@ -625,7 +625,7 @@ SR 2009/257 [r 1.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (4) A notice of the registry hours must be posted in some convenient place accessible to the public.
 
-[HCR 3.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 1.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.1](../2016/225-high-court-rules-2016.md#DLM6951244); SR 2009/257 [r 1.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4889621"></a>
 
@@ -635,7 +635,7 @@ SR 2009/257 [r 1.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) A Registrar must ensure that an order made under this rule is immediately advertised in the manner the Judge directs.
 
-[HCR 3.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 3.4](../2016/225-high-court-rules-2016.md#DLM6951249)
 
 ### Postal provision
 
@@ -671,7 +671,7 @@ A Registrar has the jurisdiction and powers of a Judge to do the following:
   - (i) if the consent of all relevant parties is endorsed on the application or filed; or
   - (ii) on receiving a draft order consented to in writing by all relevant parties or by their solicitor or counsel.
 
-[HCR 2.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 2.5](../2016/225-high-court-rules-2016.md#DLM6951234)
 
 <a id="DLM4900603"></a>
 
@@ -686,7 +686,7 @@ A Registrar has the jurisdiction and powers of a Judge to do the following:
 
 (3) In exercising a jurisdiction conferred by these rules, a Registrar is not subject to direction by any person except a Judge acting under [rule 2.12](#DLM4900607).
 
-[HCR 2.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 2.7](../2016/225-high-court-rules-2016.md#DLM6951237)
 
 <a id="DLM4900604"></a>
 
@@ -694,7 +694,7 @@ A Registrar has the jurisdiction and powers of a Judge to do the following:
 
 A Registrar may exercise powers ancillary to jurisdiction under [rule 2.7](#DLM4900601) if a Judge may exercise those ancillary powers in the same circumstances.
 
-[HCR 2.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 2.8](../2016/225-high-court-rules-2016.md#DLM6951238)
 
 <a id="DLM4900605"></a>
 
@@ -702,7 +702,7 @@ A Registrar may exercise powers ancillary to jurisdiction under [rule 2.7](#DLM4
 
 A Registrar may exercise jurisdiction under [rule 2.7](#DLM4900601) in respect of an application filed in a registry of the court other than the one at which he or she is Registrar.
 
-[HCR 2.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 2.9](../2016/225-high-court-rules-2016.md#DLM6951239)
 
 <a id="DLM4900606"></a>
 
@@ -714,7 +714,7 @@ An order made by a Registrar under [rule 2.7](#DLM4900601) must—
 - (b) be signed by a Registrar or Deputy Registrar, and sealed with the seal of the court; and
 - (c) state the rule under which it is made.
 
-[HCR 2.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 2.10](../2016/225-high-court-rules-2016.md#DLM6951240)
 
 <a id="DLM4900607"></a>
 
@@ -735,7 +735,7 @@ An order made by a Registrar under [rule 2.7](#DLM4900601) must—
 
 (4) An application for review under this rule is not a stay of proceeding or a step in the proceeding, unless a Judge, or a Registrar acting under [rule 2.7](#DLM4900601), so directs.
 
-HCR 2.11
+[HCR 2.11](../2016/225-high-court-rules-2016.md#DLM6951241)
 
 <a id="DLM4889634"></a>
 
@@ -754,7 +754,7 @@ HCR 2.11
 
 (3) Unless the court otherwise orders, an application may not be made until 15 working days after the money has been paid into court.
 
-[HCR 3.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 3.17](../2016/225-high-court-rules-2016.md#DLM6951288)
 
 <a id="DLM4889636"></a>
 
@@ -769,7 +769,7 @@ HCR 2.11
 
 (2) An order may be varied by the court on the application of a party to the proceeding.
 
-[HCR 3.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 3.18](../2016/225-high-court-rules-2016.md#DLM6951290)
 
 <a id="DLM4889637"></a>
 
@@ -788,7 +788,7 @@ HCR 2.11
 
 (3) Unless the court directs otherwise, the income received from an investment under an order under [rule 2.13](#DLM4889635) must be paid to the party or parties who are found by the court to be entitled to the capital, in the shares or proportions the court thinks just.
 
-[HCR 3.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 3.19](../2016/225-high-court-rules-2016.md#DLM6951292)
 
 <a id="DLM6124947"></a>
 
@@ -821,7 +821,7 @@ In this Part, unless the context otherwise requires,—
   - (ii) constitutes notice of its contents to the public:
 - (d) a judgment, order, or minute of the court, including any record of the reasons given by the Judge.
 
-[HCR 3.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.5](../2016/225-high-court-rules-2016.md#DLM6951252); SR 2009/257 [r 3.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891492"></a>
 
@@ -833,7 +833,7 @@ In this Part, unless the context otherwise requires,—
 
 (3) Nothing in this Part applies to documents to which the Family Courts Rules 2002 apply.
 
-[HCR 3.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.6](../2016/225-high-court-rules-2016.md#DLM6951262); SR 2009/257 [r 3.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891493"></a>
 
@@ -841,7 +841,7 @@ In this Part, unless the context otherwise requires,—
 
 Subject to [rule 3.8](#DLM4891500), every person has the right to access the formal court record kept in a registry of the court.
 
-[HCR 3.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.7](../2016/225-high-court-rules-2016.md#DLM6951264); SR 2009/257 [r 3.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891494"></a>
 
@@ -856,7 +856,7 @@ Subject to [rule 3.8](#DLM4891500), every person has the right to access the for
 
 (3) Despite subclause (1), a Judge may direct that the court file or any document relating to the proceeding not be accessed by the parties or their counsel without the permission of the court.
 
-[HCR 3.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.8](../2016/225-high-court-rules-2016.md#DLM6951266); SR 2009/257 [r 3.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891495"></a>
 
@@ -895,7 +895,7 @@ Subject to [rule 3.8](#DLM4891500), every person has the right to access the for
 
 (7) For the purposes of subclause (2)(b) and (c), **admitted into evidence** does not include evidence admitted provisionally.
 
-[HCR 3.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.9](../2016/225-high-court-rules-2016.md#DLM6951268); SR 2009/257 [r 3.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891497"></a>
 
@@ -913,7 +913,7 @@ Subject to [rule 3.8](#DLM4891500), every person has the right to access the for
 
 (3) This rule overrides [rule 6.6](#DLM4874300).
 
-[HCR 3.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.10](../2016/225-high-court-rules-2016.md#DLM6951271); SR 2009/257 [r 3.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891499"></a>
 
@@ -921,7 +921,7 @@ Subject to [rule 3.8](#DLM4891500), every person has the right to access the for
 
 If a person is not eligible to access a document, court file, or any part of the formal court record under any of [rules 3.3 to 3.5](#DLM4891493), the person may access the document, court file, or any part of the formal court record with the permission of the court, given on an application made under [rule 3.9](#DLM4891501).
 
-[HCR 3.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.11](../2016/225-high-court-rules-2016.md#DLM6951274); SR 2009/257 [r 3.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891500"></a>
 
@@ -958,7 +958,7 @@ If a person is not eligible to access a document, court file, or any part of the
 
 (4) A person may search, inspect, or copy a document, court file, judgment, or order of a District Court relating to an application under [rule 9.51](#DLM6117353) (which relates to the service of New Zealand subpoenas in Australia) only with the leave of a Judge.
 
-[HCR 3.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.12](../2016/225-high-court-rules-2016.md#DLM6951276); SR 2009/257 [r 3.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891501"></a>
 
@@ -981,7 +981,7 @@ If a person is not eligible to access a document, court file, or any part of the
 
 (7) The Judge or Registrar may deal with an application on the papers, at an oral hearing, or in any other manner the Judge or Registrar considers just.
 
-[HCR 3.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.13](../2016/225-high-court-rules-2016.md#DLM6951278); SR 2009/257 [r 3.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891502"></a>
 
@@ -991,7 +991,7 @@ If a person is not eligible to access a document, court file, or any part of the
 
 (2) A Judge may permit access to a series of files for the purposes of research.
 
-[HCR 3.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.14](../2016/225-high-court-rules-2016.md#DLM6951280); SR 2009/257 [r 3.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891503"></a>
 
@@ -1001,7 +1001,7 @@ If a person is not eligible to access a document, court file, or any part of the
 
 (2) [Rule 2.12](#DLM4900607) applies as if the reference in that rule to a party were a reference to the applicant or any person affected.
 
-[HCR 3.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.15](../2016/225-high-court-rules-2016.md#DLM6951282); SR 2009/257 [r 3.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891504"></a>
 
@@ -1016,7 +1016,7 @@ In determining an application under [rule 3.9](#DLM4891501), or a request for pe
 - (e) whether a document to which the application or request relates is subject to any restriction under [rule 3.8](#DLM4891500):
 - (f) any other matter that the Judge or Registrar thinks just.
 
-[HCR 3.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 3.16](../2016/225-high-court-rules-2016.md#DLM6951284); SR 2009/257 [r 3.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4874100"></a>
 
@@ -1035,7 +1035,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 - (a) persons whose presence before the court is necessary to justly determine the issues arising; and
 - (b) persons who ought to be bound by any judgment given.
 
-[HCR 4.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.1](../2016/225-high-court-rules-2016.md#DLM6951296)
 
 <a id="DLM4874103"></a>
 
@@ -1052,7 +1052,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 
 (2) On the application of a defendant, the court may, if it considers a joinder may prejudice or delay the hearing of a proceeding, order separate trials or make any order it thinks just.
 
-[HCR 4.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.2](../2016/225-high-court-rules-2016.md#DLM6951298)
 
 <a id="DLM4874105"></a>
 
@@ -1073,7 +1073,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 - (a) which (if any) of the defendants is liable; and
 - (b) to what extent.
 
-[HCR 4.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.3](../2016/225-high-court-rules-2016.md#DLM6951300)
 
 <a id="DLM4874107"></a>
 
@@ -1100,7 +1100,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 
 (3) A third party notice may be issued only with the leave of the court if an application for judgment is pending under [rule 12.2](#DLM4890290) or [12.3](#DLM4890291).
 
-[HCR 4.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.4](../2016/225-high-court-rules-2016.md#DLM6951302)
 
 <a id="DLM4874110"></a>
 
@@ -1117,7 +1117,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 
 (3) [Rule 4.4(3)](#DLM4874108) applies to fourth party notices.
 
-[HCR 4.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.5](../2016/225-high-court-rules-2016.md#DLM6951304)
 
 <a id="DLM4874112"></a>
 
@@ -1132,7 +1132,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 
 (3) [Rules 4.4(3)](#DLM4874108) and [4.5(2)](#DLM4874110) apply, with all necessary modifications, to subsequent party notices.
 
-[HCR 4.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.6](../2016/225-high-court-rules-2016.md#DLM6951306)
 
 <a id="DLM4874114"></a>
 
@@ -1142,7 +1142,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 
 (2) A third, fourth, or subsequent party has the same rights of defence as a defendant to the proceeding.
 
-[HCR 4.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.7](../2016/225-high-court-rules-2016.md#DLM6951308)
 
 <a id="DLM4874115"></a>
 
@@ -1152,7 +1152,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 
 (2) On the making of an application of that kind, the court may grant or refuse leave or grant leave on just terms.
 
-[HCR 4.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.8](../2016/225-high-court-rules-2016.md#DLM6951309)
 
 <a id="DLM4874116"></a>
 
@@ -1160,7 +1160,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 
 [Rules 4.10 to 4.17](#DLM4874117) apply, with all necessary modifications, to fourth and subsequent party notices.
 
-[HCR 4.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.9](../2016/225-high-court-rules-2016.md#DLM6951310)
 
 <a id="DLM4874117"></a>
 
@@ -1175,7 +1175,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 
 (2) A third party notice may be in [form 5](#DLM6117389).
 
-[HCR 4.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.10](../2016/225-high-court-rules-2016.md#DLM6951311)
 
 <a id="DLM4874118"></a>
 
@@ -1190,7 +1190,7 @@ The number of persons named or joined as parties to a proceeding must be limited
 - (c) state the nature and extent of any relief or remedy claimed against the third party; and
 - (d) be accompanied by a list of documents relied on by the defendant under [rule 8.4](#DLM4874453) (*see also* rule 8.4 for related requirements to provide copies).
 
-[HCR 4.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.11](../2016/225-high-court-rules-2016.md#DLM6951312)
 
 <a id="DLM4874119"></a>
 
@@ -1207,7 +1207,7 @@ A defendant must, within 25 working days after the date of the filing of the thi
   - (i) by the plaintiff on the defendant; or
   - (ii) by the defendant on the plaintiff.
 
-[HCR 4.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.12](../2016/225-high-court-rules-2016.md#DLM6951313)
 
 <a id="DLM4874120"></a>
 
@@ -1228,7 +1228,7 @@ A defendant must, within 25 working days after the date of the filing of the thi
 - (a) to the defendant; and
 - (b) if the third party has been served, to the third party.
 
-[HCR 4.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.13](../2016/225-high-court-rules-2016.md#DLM6951314)
 
 <a id="DLM4874121"></a>
 
@@ -1236,13 +1236,13 @@ A defendant must, within 25 working days after the date of the filing of the thi
 
 (1) A statement of defence by a third party must be filed and served within 25 working days after the date of service of the third party notice.
 
-(2) Subclause (1) is subject to [rule 6.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), which (unless the court otherwise orders) requires a defendant (as defined in section 4(1) of the Trans-Tasman Proceedings Act 2010) who has been served out of New Zealand to file a statement of defence within 30 working days from the date of service.
+(2) Subclause (1) is subject to [rule 6.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[rule 6.31](#DLM4874336), which (unless the court otherwise orders) requires a defendant (as defined in section 4(1)[section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010) who has been served out of New Zealand to file a statement of defence within 30 working days from the date of service.
 
 (3) The statement of defence must be accompanied by a list of documents relied on by the third party in [form 6](#DLM5018900) (*see* [rule 8.4](#DLM4874453) for related requirements to provide copies).
 
 (4) A third party must serve a copy of the third party’s statement of defence on the plaintiff and the defendant.
 
-[HCR 4.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.14](../2016/225-high-court-rules-2016.md#DLM6951315)
 
 <a id="DLM4874122"></a>
 
@@ -1250,7 +1250,7 @@ A defendant must, within 25 working days after the date of the filing of the thi
 
 If an application to the court for leave to issue a third party notice is required, it must be served on the other parties to the proceeding.
 
-[HCR 4.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.15](../2016/225-high-court-rules-2016.md#DLM6951317)
 
 <a id="DLM4874123"></a>
 
@@ -1267,7 +1267,7 @@ If an application to the court for leave to issue a third party notice is requir
   - (ii) without prejudice to the right of the defendant to pursue that claim against the third party in an independent proceeding; or
 - (b) give other directions.
 
-[HCR 4.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.16](../2016/225-high-court-rules-2016.md#DLM6951318)
 
 <a id="DLM4874124"></a>
 
@@ -1285,7 +1285,7 @@ If an application to the court for leave to issue a third party notice is requir
 - (a) an application is made to that effect and the court orders it; and
 - (b) the application was served on the Crown not less than 5 working days before the day for hearing the application.
 
-[HCR 4.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.17](../2016/225-high-court-rules-2016.md#DLM6951319)
 
 <a id="DLM4874125"></a>
 
@@ -1297,7 +1297,7 @@ If an application to the court for leave to issue a third party notice is requir
 
 If a defendant claims against another defendant in circumstances in which (had that other defendant not been a defendant) it would be permissible to issue and serve a third party notice on that other defendant, the claiming defendant may, at any time before the close of pleadings date for the proceeding, file and serve that other defendant and the plaintiff with a notice to that effect.
 
-[HCR 4.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.18](../2016/225-high-court-rules-2016.md#DLM6951321)
 
 <a id="DLM4874127"></a>
 
@@ -1311,7 +1311,7 @@ If a defendant claims against another defendant in circumstances in which (had t
 - (b) in particular, must state the nature of the question or issue sought to be determined and the nature and extent of any relief or remedy claimed against the other defendant; and
 - (c) must be accompanied by a list of documents relied on by the defendant under rule 8.4 in form 6 (*see also* [rule 8.4](#DLM4874453) for related requirements to provide copies).
 
-[HCR 4.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.19](../2016/225-high-court-rules-2016.md#DLM6951323)
 
 <a id="DLM4874128"></a>
 
@@ -1324,7 +1324,7 @@ If a defendant claims against another defendant in circumstances in which (had t
 - (a) on the defendant serving the notice; and
 - (b) on the plaintiff.
 
-[HCR 4.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.20](../2016/225-high-court-rules-2016.md#DLM6951324)
 
 <a id="DLM4874129"></a>
 
@@ -1334,7 +1334,7 @@ If a defendant claims against another defendant in circumstances in which (had t
 
 (2) Every such notice must be signed by the defendant or the defendant’s solicitor.
 
-[HCR 4.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.21](../2016/225-high-court-rules-2016.md#DLM6951325)
 
 <a id="DLM4874130"></a>
 
@@ -1342,7 +1342,7 @@ If a defendant claims against another defendant in circumstances in which (had t
 
 Even if a defendant has not given a notice under [rule 4.18](#DLM4874126), the court may give any judgment or grant any relief in favour of that defendant that might have been given or granted if such notice had been given.
 
-[HCR 4.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.22](../2016/225-high-court-rules-2016.md#DLM6951326)
 
 <a id="DLM4874131"></a>
 
@@ -1358,7 +1358,7 @@ Even if a defendant has not given a notice under [rule 4.18](#DLM4874126), the c
 
 (3) However, the court may, at any stage, order that a beneficially interested person be made a party, either in addition to or instead of the trustees, executors, or administrators.
 
-[HCR 4.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.23](../2016/225-high-court-rules-2016.md#DLM6951328)
 
 <a id="DLM4874133"></a>
 
@@ -1369,7 +1369,7 @@ One or more persons may sue or be sued on behalf of, or for the benefit of, all 
 - (a) with the consent of the other persons who have the same interest; or
 - (b) as directed by the court on an application made by a party or intending party to the proceeding.
 
-[HCR 4.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.24](../2016/225-high-court-rules-2016.md#DLM6951329)
 
 <a id="DLM4874134"></a>
 
@@ -1379,7 +1379,7 @@ One or more persons may sue or be sued on behalf of, or for the benefit of, all 
 
 (2) The opposite party may apply to the firm for the names of the persons who are partners in the firm and, until an affidavit has been filed stating the names and addresses of the partners, all further steps in the proceeding on the part of the partners are stayed.
 
-[HCR 4.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.25](../2016/225-high-court-rules-2016.md#DLM6951330)
 
 <a id="DLM4874135"></a>
 
@@ -1392,7 +1392,7 @@ One or more persons may sue or be sued on behalf of, or for the benefit of, all 
 - (a) directing that an affidavit be filed stating the name and address of the person carrying on the business; and
 - (b) staying any further step in the proceeding on the part of the person carrying on the business until the affidavit has been filed.
 
-[HCR 4.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.26](../2016/225-high-court-rules-2016.md#DLM6951331)
 
 <a id="DLM4874136"></a>
 
@@ -1409,7 +1409,7 @@ In respect of a proceeding or intended proceeding, the court may, on an applicat
 - (g) direct that a local authority, public body, or other representative body represent the inhabitants of a locality or any class of persons, unless their interests, or the interests of a considerable section of them, may be adverse to those of the local authority, public body, or other representative body:
 - (h) if a local authority, public body, or other representative body is a plaintiff or a party whose interests appear to be adverse to those of the inhabitants of a locality or any class of persons, or a considerable section of them, direct the manner in which the inhabitants, class, or section are to be represented.
 
-[HCR 4.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.27](../2016/225-high-court-rules-2016.md#DLM6951332)
 
 <a id="DLM4874137"></a>
 
@@ -1433,7 +1433,7 @@ In respect of a proceeding or intended proceeding, the court may, on an applicat
 - (b) signed by the proposed relator; and
 - (c) filed in the registry of the court in which the proceeding is to commence.
 
-[HCR 4.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.28](../2016/225-high-court-rules-2016.md#DLM6951333)
 
 <a id="DLM4874139"></a>
 
@@ -1459,7 +1459,7 @@ For the purposes of these rules,—
 
 **minor** means a person who has not attained the age of 18 years, and a person is of **full age** if he or she has attained the age of 18 years.
 
-[HCR 4.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.29](../2016/225-high-court-rules-2016.md#DLM6951336)
 
 <a id="DLM4874148"></a>
 
@@ -1469,7 +1469,7 @@ For the purposes of these rules,—
 
 (2) If a person becomes an incapacitated person during a proceeding, a party must not take any step in the proceeding without the permission of the court until the incapacitated person has a litigation guardian.
 
-[HCR 4.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.30](../2016/225-high-court-rules-2016.md#DLM6951344)
 
 <a id="DLM4874149"></a>
 
@@ -1483,7 +1483,7 @@ For the purposes of these rules,—
 - (b) is permitted by an enactment to conduct a proceeding without a litigation guardian and elects to do so; or
 - (c) is authorised under [rule 4.32](#DLM4874150) to conduct a proceeding without a litigation guardian.
 
-[HCR 4.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.31](../2016/225-high-court-rules-2016.md#DLM6951345)
 
 <a id="DLM4874150"></a>
 
@@ -1501,7 +1501,7 @@ For the purposes of these rules,—
 - (a) the minor is capable of making the decisions required or likely to be required in the proceeding; and
 - (b) no reason exists that would make it in the interests of the minor to be represented by a litigation guardian.
 
-[HCR 4.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.32](../2016/225-high-court-rules-2016.md#DLM6951346)
 
 <a id="DLM4874151"></a>
 
@@ -1509,7 +1509,7 @@ For the purposes of these rules,—
 
 [Rules 4.34 to 4.46](#DLM4874152) apply to a minor to whom [rule 4.31(1)](#DLM4874149) applies, and every reference in those rules to an incapacitated person must be read as if it were also a reference to a minor.
 
-[HCR 4.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.33](../2016/225-high-court-rules-2016.md#DLM6951347)
 
 <a id="DLM4874152"></a>
 
@@ -1517,7 +1517,7 @@ For the purposes of these rules,—
 
 The court may set aside a step in a proceeding if an incapacitated person did not have a litigation guardian when that step was taken and the court considers that the incapacitated person was unfairly prejudiced.
 
-[HCR 4.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.34](../2016/225-high-court-rules-2016.md#DLM6951348)
 
 <a id="DLM4874153"></a>
 
@@ -1540,7 +1540,7 @@ The court may set aside a step in a proceeding if an incapacitated person did no
 - (a) on its own initiative; or
 - (b) on the application of any person, including a person seeking to be appointed as litigation guardian.
 
-[HCR 4.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.35](../2016/225-high-court-rules-2016.md#DLM6951349)
 
 <a id="DLM4874154"></a>
 
@@ -1558,7 +1558,7 @@ The court may set aside a step in a proceeding if an incapacitated person did no
   - (i) the minor’s parent or guardian; or
   - (ii) if there is no parent or guardian, a person of full age who has the care of the minor or with whom the minor lives.
 
-[HCR 4.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.36](../2016/225-high-court-rules-2016.md#DLM6951350)
 
 <a id="DLM4874155"></a>
 
@@ -1568,7 +1568,7 @@ The court may set aside a step in a proceeding if an incapacitated person did no
 
 (2) A person appointed under [rule 4.35](#DLM4874153) as a litigation guardian of a party to a proceeding must give notice of the appointment to other parties in the proceeding as soon as practicable after the appointment.
 
-[HCR 4.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.37](../2016/225-high-court-rules-2016.md#DLM6951351)
 
 <a id="DLM4874156"></a>
 
@@ -1576,7 +1576,7 @@ The court may set aside a step in a proceeding if an incapacitated person did no
 
 A litigation guardian may do anything in relation to a proceeding that the incapacitated person could do if he or she were not incapacitated.
 
-[HCR 4.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.38](../2016/225-high-court-rules-2016.md#DLM6951352)
 
 <a id="DLM4874157"></a>
 
@@ -1587,7 +1587,7 @@ The heading of a document filed in a proceeding in which an incapacitated person
 - (a) the name of the incapacitated person followed by the words “by his (*or* her) litigation guardian”; and
 - (b) the litigation guardian’s name.
 
-HCR 4.39
+[HCR 4.39](../2016/225-high-court-rules-2016.md#DLM6951353)
 
 <a id="DLM4874158"></a>
 
@@ -1606,7 +1606,7 @@ HCR 4.39
 - (b) may apply for directions as to service; and
 - (c) must serve any documents in the proceeding in accordance with any directions as to service.
 
-[HCR 4.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.40](../2016/225-high-court-rules-2016.md#DLM6951354)
 
 <a id="DLM4874159"></a>
 
@@ -1614,7 +1614,7 @@ HCR 4.39
 
 The fact that an incapacitated person is, or has been, represented by a litigation guardian must be disregarded in making an award of costs under the rules in favour of or against the incapacitated person.
 
-[HCR 4.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.41](../2016/225-high-court-rules-2016.md#DLM6951355)
 
 <a id="DLM4874160"></a>
 
@@ -1628,7 +1628,7 @@ The fact that an incapacitated person is, or has been, represented by a litigati
 
 (2) Unless the court otherwise orders, a litigation guardian is entitled to be reimbursed out of the property of the incapacitated person for any costs paid under subclause (1)(b) or (c).
 
-[HCR 4.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.42](../2016/225-high-court-rules-2016.md#DLM6951356)
 
 <a id="DLM4874161"></a>
 
@@ -1641,7 +1641,7 @@ The court may make an order—
 - (c) directing the former litigation guardian to make a contribution to the costs referred to in paragraph (a) or (b):
 - (d) declaring that the former litigation guardian is not liable for any of the costs referred to in paragraph (a) or (b).
 
-[HCR 4.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 4.43](../2016/225-high-court-rules-2016.md#DLM6951357)
 
 <a id="DLM4874163"></a>
 
@@ -1651,7 +1651,7 @@ The court may make an order—
 
 (2) The court may, on the application of a former litigation guardian, declare that the former litigation guardian is not required to comply with that order if it is satisfied, having regard to circumstances occurring after the order was made, that it is no longer just that the former litigation guardian be required to comply with the order.
 
-[HCR 4.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.44](../2016/225-high-court-rules-2016.md#DLM6951359)
 
 <a id="DLM4874164"></a>
 
@@ -1659,7 +1659,7 @@ The court may make an order—
 
 Unless the court otherwise orders, a litigation guardian or former litigation guardian is entitled to be reimbursed out of the property of the incapacitated person for any costs (including solicitor and client costs) paid or incurred, or that are to be paid or incurred, by the litigation guardian or former litigation guardian on behalf of the incapacitated person.
 
-[HCR 4.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.45](../2016/225-high-court-rules-2016.md#DLM6951360)
 
 <a id="DLM4874165"></a>
 
@@ -1673,7 +1673,7 @@ Unless the court otherwise orders, a litigation guardian or former litigation gu
 
 (4) In the case of retirement, removal, or death of a litigation guardian, no further step may be taken in the proceeding without the leave of the court until the incapacitated person is represented by another litigation guardian.
 
-[HCR 4.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.46](../2016/225-high-court-rules-2016.md#DLM6951361)
 
 <a id="DLM4874166"></a>
 
@@ -1694,7 +1694,7 @@ Unless the court otherwise orders, a litigation guardian or former litigation gu
 - (a) all subsequent steps in the proceeding must be carried on by the person formerly represented by the litigation guardian; and
 - (b) the person formerly represented by the litigation guardian is liable for all the costs of the proceeding (including solicitor and client costs) in the same manner as if he or she had commenced the proceeding or had become a party to the proceeding when he or she was not an incapacitated person.
 
-[HCR 4.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.47](../2016/225-high-court-rules-2016.md#DLM6951362)
 
 <a id="DLM4874167"></a>
 
@@ -1708,7 +1708,7 @@ Unless the court otherwise orders, a litigation guardian or former litigation gu
 - (b) all subsequent steps in the proceeding must be carried on by that person; and
 - (c) that person is liable for all the costs of the proceeding (including solicitor and client costs) in the same manner as if he or she had commenced the proceeding or had become a party to the proceeding when he or she was not a minor.
 
-[HCR 4.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.48](../2016/225-high-court-rules-2016.md#DLM6951363)
 
 <a id="DLM4874168"></a>
 
@@ -1722,7 +1722,7 @@ Unless the court otherwise orders, a litigation guardian or former litigation gu
 
 (2) A proceeding does not become defective because of the assignment, creation, or devolution of an estate or a title when the proceeding is pending.
 
-[HCR 4.49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.49](../2016/225-high-court-rules-2016.md#DLM6951365)
 
 <a id="DLM4874170"></a>
 
@@ -1733,7 +1733,7 @@ In the case of death, bankruptcy, or devolution of an estate of a party to a pro
 - (a) must order that a personal representative, trustee, or other successor to the interest (if any) of that party be made a party to the proceeding, or be served with notice of it, in the prescribed manner and form on terms it thinks just; and
 - (b) may make orders it thinks just for the disposal of the proceeding.
 
-[HCR 4.50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.50](../2016/225-high-court-rules-2016.md#DLM6951366)
 
 <a id="DLM4874171"></a>
 
@@ -1741,7 +1741,7 @@ In the case of death, bankruptcy, or devolution of an estate of a party to a pro
 
 A proceeding may be continued by or against a person to or on whom an estate or title is assigned, created, or devolved if the assignment, creation, or devolution takes place when a proceeding is pending.
 
-[HCR 4.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.51](../2016/225-high-court-rules-2016.md#DLM6951367)
 
 <a id="DLM4874172"></a>
 
@@ -1763,7 +1763,7 @@ A proceeding may be continued by or against a person to or on whom an estate or 
 
 (5) A person who is not already a party who is served with a new parties order must file a statement of defence in the same time frame and manner as a person served with a statement of claim.
 
-[HCR 4.52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.52](../2016/225-high-court-rules-2016.md#DLM6951368)
 
 <a id="DLM4874174"></a>
 
@@ -1775,7 +1775,7 @@ A proceeding may be continued by or against a person to or on whom an estate or 
 
 (3) Until the period of 10 working days has expired, the new parties order has no force or effect on the incapacitated person.
 
-[HCR 4.53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.53](../2016/225-high-court-rules-2016.md#DLM6951370)
 
 <a id="DLM4874175"></a>
 
@@ -1787,7 +1787,7 @@ A proceeding may be continued by or against a person to or on whom an estate or 
 
 A party’s name that is incorrectly stated in pleadings or changed by marriage, civil union, deed poll, or other means, may be amended, without an application to the court, by a notice signed by the party and filed and served on all other parties.
 
-[HCR 4.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.54](../2016/225-high-court-rules-2016.md#DLM6951372)
 
 <a id="DLM4874177"></a>
 
@@ -1797,7 +1797,7 @@ A party’s name that is incorrectly stated in pleadings or changed by marriage,
 
 (2) Despite a misjoinder, the court may deal with a proceeding in accordance with the rights and interests of the parties.
 
-[HCR 4.55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.55](../2016/225-high-court-rules-2016.md#DLM6951373)
 
 <a id="DLM4874178"></a>
 
@@ -1814,7 +1814,7 @@ A party’s name that is incorrectly stated in pleadings or changed by marriage,
 
 (3) Despite subclause (1)(b), no person may be added as a plaintiff without that person’s consent.
 
-[HCR 4.56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.56](../2016/225-high-court-rules-2016.md#DLM6951374)
 
 <a id="DLM4874179"></a>
 
@@ -1834,7 +1834,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 **execution debtor** means a person against whose property an enforcement process has been issued under [Part 19](#DLM6117472).
 
-[HCR 4.57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.57](../2016/225-high-court-rules-2016.md#DLM6951376)
 
 <a id="DLM4874189"></a>
 
@@ -1849,7 +1849,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 - (a) whether or not there has been a return of the enforcement process; and
 - (b) whether or not a proceeding has been commenced against the officer in respect of the money or chattels.
 
-[HCR 4.58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.58](../2016/225-high-court-rules-2016.md#DLM6951385)
 
 <a id="DLM4874190"></a>
 
@@ -1861,7 +1861,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 (3) In other cases the application must be made by filing and serving a statement of claim and notice of proceeding under [Part 5](#DLM4874196).
 
-[HCR 4.59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.59](../2016/225-high-court-rules-2016.md#DLM6951386)
 
 <a id="DLM4874191"></a>
 
@@ -1876,7 +1876,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 (2) A copy of the affidavit must be served on each claimant when the application under [rule 4.58](#DLM4874189) is served.
 
-[HCR 4.60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.60](../2016/225-high-court-rules-2016.md#DLM6951387)
 
 <a id="DLM4874192"></a>
 
@@ -1886,7 +1886,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 (2) If no statement of defence has been filed by the applicant, it must be made before judgment has been entered against the applicant.
 
-[HCR 4.61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.61](../2016/225-high-court-rules-2016.md#DLM6951388)
 
 <a id="DLM4874193"></a>
 
@@ -1900,7 +1900,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 (4) An appearance filed and served under subclause (3), for all the purposes of [rules 4.63](#DLM4874194) and [4.64](#DLM4874195), has effect as though the claimant were a defendant in a proceeding brought by the applicant or by any other claimant referred to in the appearance.
 
-[HCR 4.62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.62](../2016/225-high-court-rules-2016.md#DLM6951389)
 
 <a id="DLM4874194"></a>
 
@@ -1927,7 +1927,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 (4) The court may make an order declaring that the claimant and all persons claiming under that claimant may not continue or subsequently prosecute that claim against the applicant and all persons claiming under the applicant, but that order does not affect the rights of the claimants as between themselves.
 
-[HCR 4.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.63](../2016/225-high-court-rules-2016.md#DLM6951390)
 
 <a id="DLM4874195"></a>
 
@@ -1939,7 +1939,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 (3) The court may charge any property in dispute, or the proceeds of the sale of it, or both, with payment of the costs of the applicant.
 
-[HCR 4.64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 4.64](../2016/225-high-court-rules-2016.md#DLM6951391)
 
 <a id="DLM4874196"></a>
 
@@ -1966,7 +1966,7 @@ In this rule and [rules 4.58 to 4.64](#DLM4874189), unless the context otherwise
 
 (3) If it appears to a Judge or Registrar, on application by either of the parties, that a different registry would be more convenient to the parties, he or she may direct that the statement of claim or all documents be transferred to that registry, and that registry becomes the proper registry.
 
-[HCR 5.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 5.1](../2016/225-high-court-rules-2016.md#DLM6951394); SR 2009/257 [r 3.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 ### Transfer from District Court to High Court
 
@@ -2024,7 +2024,7 @@ SR 2009/257 [r 3.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (4) Nothing in [subpart 2](#DLM4874200) or [3](#DLM4874211) of this Part or in [subpart 2](#DLM4890267) of Part 11 applies to a document to which any provision or [Part 19](#DLM6117472) of these rules (Enforcement) or [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act applies.
 
-[HCR 5.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.2](../2016/225-high-court-rules-2016.md#DLM6951397)
 
 <a id="DLM4874202"></a>
 
@@ -2034,7 +2034,7 @@ SR 2009/257 [r 3.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) Each sheet of paper must be of international size A4.
 
-[HCR 5.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.3](../2016/225-high-court-rules-2016.md#DLM6951398)
 
 <a id="DLM4874203"></a>
 
@@ -2046,7 +2046,7 @@ SR 2009/257 [r 3.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3) Subclause (1) does not apply to the signature on a document.
 
-[HCR 5.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.4](../2016/225-high-court-rules-2016.md#DLM6951399)
 
 <a id="DLM4874204"></a>
 
@@ -2056,7 +2056,7 @@ SR 2009/257 [r 3.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) If, however, the reverse side of a page is used, a margin of that width must be left on the right-hand side of that page.
 
-[HCR 5.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.5](../2016/225-high-court-rules-2016.md#DLM6951400)
 
 <a id="DLM4874205"></a>
 
@@ -2069,7 +2069,7 @@ If a document is signed,—
   - (i) legibly typed, printed, or stamped; or
   - (ii) legibly written in the style of printed matter.
 
-[HCR 5.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.6](../2016/225-high-court-rules-2016.md#DLM6951401)
 
 <a id="DLM4874206"></a>
 
@@ -2083,7 +2083,7 @@ If a document is signed,—
 
 (4) All sheets of a document must be securely fastened together.
 
-[HCR 5.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.7](../2016/225-high-court-rules-2016.md#DLM6951402)
 
 <a id="DLM4874207"></a>
 
@@ -2096,7 +2096,7 @@ If a document is signed,—
 - (a) words indicating the party by whom or on whose behalf the document is filed; and
 - (b) the words “application without notice” in the case of an application so made.
 
-[HCR 5.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.8](../2016/225-high-court-rules-2016.md#DLM6951403)
 
 <a id="DLM4874208"></a>
 
@@ -2104,7 +2104,7 @@ If a document is signed,—
 
 All documents presented for filing must have the proper heading of the proceeding.
 
-[HCR 5.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.9](../2016/225-high-court-rules-2016.md#DLM6951404)
 
 <a id="DLM4874209"></a>
 
@@ -2124,7 +2124,7 @@ All documents presented for filing must have the proper heading of the proceedin
 
 (3) In subclause (1)(a)(iii), **next event date** means, if allocated, the date and nature of a hearing or conference that is to be held next after the date on which the document is filed.
 
-[HCR 5.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.10](../2016/225-high-court-rules-2016.md#DLM6951405)
 
 <a id="DLM4874211"></a>
 
@@ -2147,7 +2147,7 @@ All documents presented for filing must have the proper heading of the proceedin
 
 (3) The names of parties in the heading of a statement of claim must not be repeated in the heading of a counterclaim, which may, for example, refer to the “Plaintiff and First Counterclaim Defendant”.
 
-[HCR 5.11](#DLM4874207)
+[HCR 5.11](../2016/225-high-court-rules-2016.md#DLM6951408)
 
 <a id="DLM4874213"></a>
 
@@ -2155,7 +2155,7 @@ All documents presented for filing must have the proper heading of the proceedin
 
 The heading of a judgment and of an order that is required to be registered under any enactment must be the same as the heading on the statement of claim or other document by which the proceeding was commenced.
 
-[HCR 5.12](#DLM4874208)
+[HCR 5.12](../2016/225-high-court-rules-2016.md#DLM6951409)
 
 <a id="DLM4874214"></a>
 
@@ -2170,7 +2170,7 @@ The heading of a judgment and of an order that is required to be registered unde
 
 (2) Despite subclause (1), a fuller title may be used upon change of parties or if any party considers that a person has in a previous document been wrongly named or described or for other sufficient reason.
 
-[HCR 5.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.13](../2016/225-high-court-rules-2016.md#DLM6951410)
 
 <a id="DLM4874215"></a>
 
@@ -2180,7 +2180,7 @@ The heading of a judgment and of an order that is required to be registered unde
 
 (2) Each paragraph must so far as possible be confined to a single topic.
 
-[HCR 5.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.14](../2016/225-high-court-rules-2016.md#DLM6951411)
 
 <a id="DLM4874216"></a>
 
@@ -2188,7 +2188,7 @@ The heading of a judgment and of an order that is required to be registered unde
 
 Numbers must be expressed in figures and not in words.
 
-[HCR 5.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.15](../2016/225-high-court-rules-2016.md#DLM6951412)
 
 <a id="DLM4874217"></a>
 
@@ -2204,7 +2204,7 @@ Numbers must be expressed in figures and not in words.
 
 (2) The fact that the name of a solicitor or firm of solicitors is subscribed on a document is prima facie evidence that the document was filed by that solicitor or firm of solicitors.
 
-[HCR 5.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.16](../2016/225-high-court-rules-2016.md#DLM6951413)
 
 <a id="DLM4874220"></a>
 
@@ -2220,7 +2220,7 @@ Numbers must be expressed in figures and not in words.
 
 (3) A state of mind includes a mental disorder or disability, malice, or fraudulent intention but does not include mere knowledge.
 
-[HCR 5.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.17](../2016/225-high-court-rules-2016.md#DLM6951417)
 
 <a id="DLM4874222"></a>
 
@@ -2228,7 +2228,7 @@ Numbers must be expressed in figures and not in words.
 
 A denial must be specific if a party wishes to deny the right of another party to claim as executor or administrator or as trustee, or in a representative or other alleged capacity, or the alleged constitution of a partnership firm.
 
-[HCR 5.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.18](../2016/225-high-court-rules-2016.md#DLM6951418)
 
 <a id="DLM4874223"></a>
 
@@ -2240,7 +2240,7 @@ A denial must be specific if a party wishes to deny the right of another party t
 
 (3) A party asserting that the interpretation of a contract advanced by another party is wrong must assert its own interpretation.
 
-[HCR 5.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.19](../2016/225-high-court-rules-2016.md#DLM6951419)
 
 <a id="DLM4874224"></a>
 
@@ -2248,7 +2248,7 @@ A denial must be specific if a party wishes to deny the right of another party t
 
 If a party relies upon any document in whole or in part, it is sufficient to state its effect as briefly as possible, without setting it out, unless the precise words are material.
 
-[HCR 5.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.20](../2016/225-high-court-rules-2016.md#DLM6951420)
 
 <a id="DLM4874225"></a>
 
@@ -2267,7 +2267,7 @@ If a party relies upon any document in whole or in part, it is sufficient to sta
 
 (4) Even if no notice has been given under this rule, the court may on its own initiative order a more explicit pleading to be filed and served.
 
-[HCR 5.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.21](../2016/225-high-court-rules-2016.md#DLM6951421)
 
 <a id="DLM4874226"></a>
 
@@ -2279,7 +2279,7 @@ If a party relies upon any document in whole or in part, it is sufficient to sta
 
 A notice of proceeding must be filed with every statement of claim.
 
-[HCR 5.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.22](../2016/225-high-court-rules-2016.md#DLM6951423)
 
 <a id="DLM4874228"></a>
 
@@ -2297,7 +2297,7 @@ A notice of proceeding must be filed with every statement of claim.
 
 (4) *\[Revoked\]*
 
-[HCR 5.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.23](../2016/225-high-court-rules-2016.md#DLM6951424)
 
 <details><summary>Amendment history</summary>
 
@@ -2317,7 +2317,7 @@ Despite [rule 5.25](#DLM4874227), a notice of proceeding need not be filed, unle
   - (ii) under these rules; or
   - (iii) by order of the court.
 
-[HCR 5.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.24](../2016/225-high-court-rules-2016.md#DLM6951426)
 
 <a id="DLM4874230"></a>
 
@@ -2339,7 +2339,7 @@ Despite [rule 5.25](#DLM4874227), a notice of proceeding need not be filed, unle
 
 (4) The statement of claim must be accompanied by a list of documents relied on by the plaintiff under rule 8.4 in [form 6](#DLM5018900) (*see also* [rule 8.4](#DLM4874453) for related requirements to provide copies).
 
-[HCR 5.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.25](../2016/225-high-court-rules-2016.md#DLM6951428)
 
 <a id="DLM4874232"></a>
 
@@ -2352,7 +2352,7 @@ The statement of claim—
 - (c) must state specifically the basis of any claim for interest and the rate at which interest is claimed; and
 - (d) in a proceeding against the Crown that is instituted against the Attorney-General, must give particulars of the government department or officer or employee of the Crown concerned.
 
-[HCR 5.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.26](../2016/225-high-court-rules-2016.md#DLM6951430)
 
 <a id="DLM4874233"></a>
 
@@ -2362,7 +2362,7 @@ The statement of claim—
 
 (2) If the statement of claim includes 2 or more causes of action, it must specify separately the relief or remedy sought on each cause of action immediately after the pleading of that cause of action.
 
-[HCR 5.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.27](../2016/225-high-court-rules-2016.md#DLM6951431)
 
 <a id="DLM4874234"></a>
 
@@ -2374,7 +2374,7 @@ The statement of claim—
 
 (3) Despite subclause (1), claims by or against an executor or administrator or trustee, in that capacity, must not be joined with claims by or against that person in a personal capacity unless those personal claims are alleged to arise with reference to the estate or trust in respect of which the person sues or is sued as executor or administrator or trustee.
 
-[HCR 5.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.28](../2016/225-high-court-rules-2016.md#DLM6951432)
 
 <a id="DLM4874235"></a>
 
@@ -2382,7 +2382,7 @@ The statement of claim—
 
 Claims by plaintiffs jointly may be joined with separate claims by them or any of them against the same defendant.
 
-[HCR 5.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.29](../2016/225-high-court-rules-2016.md#DLM6951433)
 
 <a id="DLM4874241"></a>
 
@@ -2390,7 +2390,7 @@ Claims by plaintiffs jointly may be joined with separate claims by them or any o
 
 A party to a proceeding who sues or is sued in a representative capacity must show in what capacity the party sues or is sued in the statement of claim.
 
-[HCR 5.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.35](../2016/225-high-court-rules-2016.md#DLM6951439)
 
 <a id="DLM4874237"></a>
 
@@ -2400,7 +2400,7 @@ A party to a proceeding who sues or is sued in a representative capacity must sh
 
 (2) Despite subclause (1), it is not necessary to ask for general or other relief but the court may, if it thinks just, grant any other relief to which the plaintiff is entitled, even though that relief has not been specifically claimed and there is no claim for general or other relief.
 
-[HCR 5.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.31](../2016/225-high-court-rules-2016.md#DLM6951435)
 
 <a id="DLM4874238"></a>
 
@@ -2408,7 +2408,7 @@ A party to a proceeding who sues or is sued in a representative capacity must sh
 
 A statement of claim seeking the recovery of a sum of money must state the amount as precisely as possible.
 
-[HCR 5.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.32](../2016/225-high-court-rules-2016.md#DLM6951436)
 
 <a id="DLM4874239"></a>
 
@@ -2416,7 +2416,7 @@ A statement of claim seeking the recovery of a sum of money must state the amoun
 
 A plaintiff seeking to recover special damages must state their nature, particulars, and amount in the statement of claim.
 
-[HCR 5.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.33](../2016/225-high-court-rules-2016.md#DLM6951437)
 
 <a id="DLM4874240"></a>
 
@@ -2424,7 +2424,7 @@ A plaintiff seeking to recover special damages must state their nature, particul
 
 A plaintiff who wishes to allow a set-off or to give up a portion of the plaintiff’s claim must show the amount allowed or given up in the statement of claim.
 
-[HCR 5.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.34](../2016/225-high-court-rules-2016.md#DLM6951438)
 
 <a id="DLM4874242"></a>
 
@@ -2449,7 +2449,7 @@ A plaintiff who wishes to allow a set-off or to give up a portion of the plainti
 - (a) [rule 5.39](#DLM6119682) (documents in certain trans-Tasman proceedings):
 - (b) [rule 9.53(1)(b)](#DLM6119684) (application to set aside New Zealand subpoena served on witness in Australia).
 
-[HCR 5.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.36](../2016/225-high-court-rules-2016.md#DLM6951441)
 
 <a id="DLM6119682"></a>
 
@@ -2477,7 +2477,7 @@ A plaintiff who wishes to allow a set-off or to give up a portion of the plainti
 
 (5) Subclause (4) does not enable the solicitor to appear remotely in a hearing relating to the proceeding without leave under [section 38](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576364) of the Trans-Tasman Proceedings Act 2010 or, as the case requires, without being entitled to do so under [section 23(4)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576344) of that Act.
 
-[HCR 5.36A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.36A](../2016/225-high-court-rules-2016.md#DLM6951444)
 
 <a id="DLM4874244"></a>
 
@@ -2485,7 +2485,7 @@ A plaintiff who wishes to allow a set-off or to give up a portion of the plainti
 
 A solicitor by whom, or on whose behalf, a document is filed in the court is to be treated as warranting to the court and to all parties to the proceeding that he or she is authorised, by the party on whose behalf the document purports to be filed, to file the document.
 
-[HCR 5.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.37](../2016/225-high-court-rules-2016.md#DLM6951446)
 
 <a id="DLM4874245"></a>
 
@@ -2495,7 +2495,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 (2) This rule is subject to [rules 5.39(4)](#DLM6119682) and [5.45](#DLM4874249).
 
-[HCR 5.38](#DLM4874243)
+[HCR 5.38](../2016/225-high-court-rules-2016.md#DLM6951447)
 
 <a id="DLM4874246"></a>
 
@@ -2505,7 +2505,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 (2) Subclause (1) does not limit the authority of counsel to sign documents.
 
-[HCR 5.39](#DLM6119682)
+[HCR 5.39](../2016/225-high-court-rules-2016.md#DLM6951449)
 
 <a id="DLM4874247"></a>
 
@@ -2538,7 +2538,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 (8) [Form 11](#DLM6119713) may be used.
 
-[HCR 5.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.40](../2016/225-high-court-rules-2016.md#DLM6951450)
 
 <a id="DLM4874248"></a>
 
@@ -2566,7 +2566,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 (6) An order made under subclause (1) does not affect the rights of the solicitor and the party for whom the solicitor acted as between themselves.
 
-[HCR 5.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.41](../2016/225-high-court-rules-2016.md#DLM6951452)
 
 <a id="DLM4874249"></a>
 
@@ -2582,7 +2582,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
   - (ii) serves on the solicitor who obtained the order under [rule 5.44(1)](#DLM4874248) and on every other party to the proceeding who has given an address for service a copy of that notice; and
   - (iii) files an affidavit proving that service and attaching and verifying a copy of the notice served.
 
-[HCR 5.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.42](../2016/225-high-court-rules-2016.md#DLM6951453)
 
 <a id="DLM4874250"></a>
 
@@ -2590,7 +2590,7 @@ A solicitor by whom, or on whose behalf, a document is filed in the court is to 
 
 The solicitor on the record for a party must notify the party of an order or direction that affects that party promptly after it is made.
 
-[HCR 5.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.43](../2016/225-high-court-rules-2016.md#DLM6951455)
 
 <a id="DLM4874251"></a>
 
@@ -2614,7 +2614,7 @@ The solicitor on the record for a party must notify the party of an order or dir
 
 (2) The memorandum may be in one of the paragraphs of [form 12](#DLM6119725).
 
-[HCR 5.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.44](../2016/225-high-court-rules-2016.md#DLM6951457)
 
 <a id="DLM4874253"></a>
 
@@ -2671,7 +2671,7 @@ SR 2009/257 [r 4.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (4) The statement of defence must be accompanied by the list of documents required under rule 8.4 in [form 6](#DLM5018900) (*see also* [rule 8.4](#DLM4874453) for related requirements to provide copies).
 
-[HCR 5.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.47](../2016/225-high-court-rules-2016.md#DLM6951465)
 
 <a id="DLM4874260"></a>
 
@@ -2687,7 +2687,7 @@ SR 2009/257 [r 4.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (5) The statement of defence must give particulars of time, place, amounts, names of persons, nature and dates of instruments, and other circumstances sufficient to inform the court, the plaintiff, and any other parties of the defendant’s defence.
 
-[HCR 5.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.48](../2016/225-high-court-rules-2016.md#DLM6951467)
 
 <a id="DLM4874261"></a>
 
@@ -2724,7 +2724,7 @@ SR 2009/257 [r 4.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
   - (ii) an affidavit by or on behalf of the defendant in answer to the affidavit by or on behalf of the plaintiff; and
 - (b) may, under subclause (9), give any other directions that appear necessary regarding any further steps in the proceeding.
 
-[HCR 5.49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.49](../2016/225-high-court-rules-2016.md#DLM6951468)
 
 <a id="DLM4874262"></a>
 
@@ -2732,7 +2732,7 @@ SR 2009/257 [r 4.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 A defendant who does not oppose the plaintiff’s claim but who wishes to be heard on any ancillary matter (including costs) may, without filing a statement of defence, file and serve an appearance stating those matters, which must not subsequently be determined without notice to that defendant.
 
-[HCR 5.50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.50](../2016/225-high-court-rules-2016.md#DLM6951471)
 
 <a id="DLM4874263"></a>
 
@@ -2750,7 +2750,7 @@ A defendant who does not oppose the plaintiff’s claim but who wishes to be hea
 
 (3) A defendant who has filed an appearance under subclause (2) may at any time, by leave of the court, file and serve a statement of defence and any other document within the time and upon any terms and conditions prescribed by the court when granting leave.
 
-[HCR 5.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.51](../2016/225-high-court-rules-2016.md#DLM6951472)
 
 <a id="DLM4874264"></a>
 
@@ -2758,7 +2758,7 @@ A defendant who does not oppose the plaintiff’s claim but who wishes to be hea
 
 [Forms 13 to 15](#DLM6119747) (whichever is appropriate) may be used for the purpose of entering an appearance under [rules 5.51 to 5.53](#DLM4874261).
 
-[HCR 5.52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.52](../2016/225-high-court-rules-2016.md#DLM6951473)
 
 <a id="DLM4874265"></a>
 
@@ -2772,7 +2772,7 @@ A defendant who does not oppose the plaintiff’s claim but who wishes to be hea
 
 (2) This rule is subject to [rule 5.56](#DLM4874267).
 
-[HCR 5.53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.53](../2016/225-high-court-rules-2016.md#DLM6951475)
 
 <a id="DLM4874267"></a>
 
@@ -2780,7 +2780,7 @@ A defendant who does not oppose the plaintiff’s claim but who wishes to be hea
 
 A counterclaim must be headed with the word “Counterclaim”, but in all other respects it must conform with [rule 5.14](#DLM4874212) and the rules applying to statements of claim.
 
-[HCR 5.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.54](../2016/225-high-court-rules-2016.md#DLM6951476)
 
 <a id="DLM4874268"></a>
 
@@ -2788,7 +2788,7 @@ A counterclaim must be headed with the word “Counterclaim”, but in all other
 
 A counterclaim must be filed in the court and a copy served on the plaintiff within the time stated in the notice of proceeding for filing a statement of defence or, if no such time is stated, within a time fixed by the court.
 
-[HCR 5.55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.55](../2016/225-high-court-rules-2016.md#DLM6951477)
 
 <a id="DLM4874269"></a>
 
@@ -2798,7 +2798,7 @@ A counterclaim must be filed in the court and a copy served on the plaintiff wit
 
 (2) The statement of defence must be headed with the words “Defence to Counterclaim”, but in all other respects it must conform with the rules applying to statements of defence.
 
-[HCR 5.56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.56](../2016/225-high-court-rules-2016.md#DLM6951478)
 
 <a id="DLM4874270"></a>
 
@@ -2820,7 +2820,7 @@ A counterclaim must be filed in the court and a copy served on the plaintiff wit
 - (b) that the trial (if a trial is necessary) is to be held at a place where it could not be held if a counterclaim defendant had been made defendant to an independent proceeding by the defendant in respect of the subject matter of the counterclaim; or
 - (c) that the relief sought in the counterclaim is not related to or connected with the original subject matter of the proceeding.
 
-[HCR 5.57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.57](../2016/225-high-court-rules-2016.md#DLM6951479)
 
 <a id="DLM4874271"></a>
 
@@ -2832,7 +2832,7 @@ A counterclaim must be filed in the court and a copy served on the plaintiff wit
 
 (3) Subject to subclauses (1) and (2), after a counterclaim has been served it must proceed in the same manner as if the defendant had commenced an independent proceeding against the plaintiff.
 
-[HCR 5.58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.58](../2016/225-high-court-rules-2016.md#DLM6951480)
 
 <a id="DLM4874272"></a>
 
@@ -2840,7 +2840,7 @@ A counterclaim must be filed in the court and a copy served on the plaintiff wit
 
 If a defendant sets up a counterclaim against the plaintiff, whether alone or along with any other person, and the proceeding of the plaintiff is stayed, discontinued, or dismissed, that defendant may nevertheless proceed with the counterclaim.
 
-[HCR 5.59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.59](../2016/225-high-court-rules-2016.md#DLM6951481)
 
 <a id="DLM4874273"></a>
 
@@ -2850,7 +2850,7 @@ If a defendant sets up a counterclaim against the plaintiff, whether alone or al
 
 (2) In a case referred to in subclause (1), the term **defendant** includes the counterclaim defendant and the term **plaintiff** includes the defendant who has joined the counterclaim defendant.
 
-[HCR 5.60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.60](../2016/225-high-court-rules-2016.md#DLM6951482)
 
 <a id="DLM4874276"></a>
 
@@ -2869,7 +2869,7 @@ If a defendant sets up a counterclaim against the plaintiff, whether alone or al
 
 (4) An application for leave under subclause (3) that is made by a defendant other than the Crown must be served on the Crown not less than 5 working days before the date specified for hearing the application.
 
-[HCR 5.61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.61](../2016/225-high-court-rules-2016.md#DLM6951485)
 
 <a id="DLM4874277"></a>
 
@@ -2881,7 +2881,7 @@ If a defendant sets up a counterclaim against the plaintiff, whether alone or al
 
 If a statement of defence asserts an affirmative defence or contains any positive allegation affecting any other party, the plaintiff or that other party must, within 10 working days after the day on which that statement of defence is served, file a reply and serve it on every party who has given an address for service.
 
-[HCR 5.62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.62](../2016/225-high-court-rules-2016.md#DLM6951487)
 
 <a id="DLM4874279"></a>
 
@@ -2891,7 +2891,7 @@ If a statement of defence asserts an affirmative defence or contains any positiv
 
 (2) An affirmative defence or positive allegation in a statement of defence that is not denied is treated as being admitted.
 
-[HCR 5.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.63](../2016/225-high-court-rules-2016.md#DLM6951488)
 
 <a id="DLM4874287"></a>
 
@@ -2910,7 +2910,7 @@ If a statement of defence asserts an affirmative defence or contains any positiv
 
 (3) The plaintiff's list of documents relied on in [form 6](#DLM5018900) must be served together with the statement of claim.
 
-[HCR 5.70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.70](../2016/225-high-court-rules-2016.md#DLM6951497)
 
 <a id="DLM4874289"></a>
 
@@ -2920,7 +2920,7 @@ If a statement of defence asserts an affirmative defence or contains any positiv
 
 (2) [Rule 5.69(2)](#DLM4874291) overrides subclause (1).
 
-[HCR 5.71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.71](../2016/225-high-court-rules-2016.md#DLM6951498)
 
 <a id="DLM4874290"></a>
 
@@ -2933,7 +2933,7 @@ If a statement of defence asserts an affirmative defence or contains any positiv
 
 (2) Unless service is effected within 12 months after the day on which the statement of claim and notice of proceeding are filed or within such further time as the court may allow, the proceeding must be treated as having been discontinued by the plaintiff against any defendant or other person directed to be served who has not been served.
 
-[HCR 5.72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.72](../2016/225-high-court-rules-2016.md#DLM6951499)
 
 <a id="DLM4874291"></a>
 
@@ -2943,7 +2943,7 @@ If a statement of defence asserts an affirmative defence or contains any positiv
 
 (2) The court or the Registrar, if satisfied that reasonable efforts have been made to effect service on that defendant or person, or for other good reason, may extend the period of service for 6 months from the date of the order and so on from time to time while the proceeding has not been disposed of.
 
-[HCR 5.73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.73](../2016/225-high-court-rules-2016.md#DLM6951500)
 
 <a id="DLM4896000"></a>
 
@@ -2953,7 +2953,7 @@ If a statement of defence asserts an affirmative defence or contains any positiv
 
 (2) Notification under subclause (1) must be made within 7 working days after service and in writing.
 
-[HCR 5.73A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 5.73A](../2016/225-high-court-rules-2016.md#DLM6951501)
 
 <a id="DLM4874292"></a>
 
@@ -2982,7 +2982,7 @@ If a statement of defence asserts an affirmative defence or contains any positiv
 
 (3) This rule does not apply if an Act or a rule requires a special and exclusive method of service.
 
-[HCR 6.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.1](../2016/225-high-court-rules-2016.md#DLM6951505)
 
 <a id="DLM4874296"></a>
 
@@ -2990,7 +2990,7 @@ If a statement of defence asserts an affirmative defence or contains any positiv
 
 Unless an Act or a rule expressly requires an original document to be served, service of a true copy is to be treated as service of the document.
 
-[HCR 6.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.2](../2016/225-high-court-rules-2016.md#DLM6951508)
 
 <a id="DLM4874297"></a>
 
@@ -2998,7 +2998,7 @@ Unless an Act or a rule expressly requires an original document to be served, se
 
 [Rules 6.1](#DLM4874294) and [6.2](#DLM4874296) and [rules 6.4 to 6.22](#DLM4874298) apply to any notice that by these rules, or by any order made under these rules, is required to be given to any person, whether or not that person is a party or the notice is required to be filed in the court.
 
-[HCR 6.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.3](../2016/225-high-court-rules-2016.md#DLM6951509)
 
 <a id="DLM4874298"></a>
 
@@ -3012,7 +3012,7 @@ Unless an Act or a rule expressly requires an original document to be served, se
 
 (2) Service on one spouse, civil union partner, or de facto partner is not to be treated as service on the other unless the court so orders.
 
-[HCR 6.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.4](../2016/225-high-court-rules-2016.md#DLM6951510)
 
 <a id="DLM4874299"></a>
 
@@ -3020,7 +3020,7 @@ Unless an Act or a rule expressly requires an original document to be served, se
 
 A document may be served at an address for service by leaving the document at that address at any time between 9 am and 5 pm.
 
-[HCR 6.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.5](../2016/225-high-court-rules-2016.md#DLM6951512)
 
 <a id="DLM4874300"></a>
 
@@ -3074,7 +3074,7 @@ A document may be served at an address for service by leaving the document at th
 
 (11) Despite subclause (3), when a document is, under [rule 6.1(1)(d)(iii)](#DLM4874294) transmitted electronically to the fax number or email address of a solicitor in a State or territory of Australia at a time later than 5 pm in that State or territory, it is to be treated as having been served on the first subsequent working day.
 
-[HCR 6.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.6](../2016/225-high-court-rules-2016.md#DLM6951513)
 
 <details><summary>Amendment history</summary>
 
@@ -3089,7 +3089,7 @@ A document may be served at an address for service by leaving the document at th
 
 Service by a method agreed to in writing by a party is sufficient service on that party.
 
-[HCR 6.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.7](../2016/225-high-court-rules-2016.md#DLM6951525)
 
 <a id="DLM4874303"></a>
 
@@ -3103,7 +3103,7 @@ If reasonable efforts have been made to serve a document by a method permitted o
 - (b) when steps have been taken for the purpose of bringing, or which have a tendency to bring, the document to the notice of the person on whom it is required to be served, direct that the document be treated as served on that person on a specified date:
 - (c) subject to any conditions that the court thinks just to impose, dispense with service of a document on a person and give to the party by whom the document is required to be served leave to proceed as if the document had been served.
 
-[HCR 6.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.8](../2016/225-high-court-rules-2016.md#DLM6951526)
 
 <a id="DLM4874304"></a>
 
@@ -3115,7 +3115,7 @@ When notice is required to be given by the Registrar to a person, whether a part
 - (b) if the person is not acting by a solicitor, by sending it by ordinary post addressed to that person at that person’s address for service (if given) or last known or usual place of residence or business in New Zealand:
 - (c) in any other manner the court directs.
 
-[HCR 6.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.9](../2016/225-high-court-rules-2016.md#DLM6951527)
 
 <a id="DLM4874305"></a>
 
@@ -3130,7 +3130,7 @@ When notice is required to be given by the Registrar to a person, whether a part
   - (i) is sufficient to enable the document to be identified; and
   - (ii) includes the date of the document (if the document is dated).
 
-[HCR 6.10](#DLM4874305)
+[HCR 6.10](../2016/225-high-court-rules-2016.md#DLM6951528)
 
 <a id="DLM4874306"></a>
 
@@ -3138,7 +3138,7 @@ When notice is required to be given by the Registrar to a person, whether a part
 
 A document may be personally served by leaving the document with the person to be served, or, if that person does not accept it, by putting it down and bringing it to the notice of that person.
 
-[HCR 6.11](#DLM4874306)
+[HCR 6.11](../2016/225-high-court-rules-2016.md#DLM6951529)
 
 <a id="DLM4874307"></a>
 
@@ -3159,7 +3159,7 @@ A document may be personally served by leaving the document with the person to b
 - (c) by serving the document on a member, officer, or employee of the corporation in any manner that the court directs; or
 - (d) by complying with any enactment that provides for service of a document on a corporation.
 
-[HCR 6.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.12](../2016/225-high-court-rules-2016.md#DLM6951531)
 
 <a id="DLM4874309"></a>
 
@@ -3172,7 +3172,7 @@ A document may be personally served by leaving the document with the person to b
 - (a) is incorporated outside New Zealand; and
 - (b) has a place or places of business in New Zealand.
 
-[HCR 6.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.13](../2016/225-high-court-rules-2016.md#DLM6951532)
 
 <a id="DLM6124517"></a>
 
@@ -3189,7 +3189,7 @@ A document in a proceeding in which an initiating document is to be or has been 
   - (i) to transact that person's affairs generally and to defend proceedings; or
   - (ii) to transact the person's affairs in respect of the subject matter of the proceeding and to defend the particular proceeding.
 
-[HCR 6.13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.13A](../2016/225-high-court-rules-2016.md#DLM6951533)
 
 <a id="DLM6124519"></a>
 
@@ -3214,7 +3214,7 @@ A document in a proceeding in which an initiating document is to be or has been 
 - (c) has a place of business in Australia; and
 - (d) does not have a place of business in New Zealand.
 
-[HCR 6.13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.13B](../2016/225-high-court-rules-2016.md#DLM6951535)
 
 <a id="DLM4874310"></a>
 
@@ -3222,7 +3222,7 @@ A document in a proceeding in which an initiating document is to be or has been 
 
 A document may be served on an unincorporated society by serving the president, chairperson, secretary, or any similar officer of the society under [rule 6.11](#DLM4874306).
 
-[HCR 6.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.14](../2016/225-high-court-rules-2016.md#DLM6951537)
 
 <a id="DLM4874311"></a>
 
@@ -3233,7 +3233,7 @@ A document may be served on a partnership or on a person carrying on business in
 - (a) on any partner or on that person; or
 - (b) at the principal place in New Zealand of the business of the partnership or apparent partnership, on any person appearing to have control of the business there.
 
-[HCR 6.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.15](../2016/225-high-court-rules-2016.md#DLM6951538)
 
 <a id="DLM4874312"></a>
 
@@ -3244,7 +3244,7 @@ A document may be served on a person who is out of New Zealand by serving, in ac
 - (a) to transact that person’s affairs generally and to defend proceedings; or
 - (b) to transact that person’s affairs in respect of the subject matter of the proceeding and to defend the particular proceeding.
 
-[HCR 6.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.16](../2016/225-high-court-rules-2016.md#DLM6951539)
 
 <a id="DLM4874313"></a>
 
@@ -3257,7 +3257,7 @@ A document may be served on a person who is out of New Zealand by serving, in ac
 
 (2) Service on the representative is to be treated as service on behalf of all persons whom the representative has been appointed to represent or on whose behalf the representative sues or defends.
 
-[HCR 6.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.17](../2016/225-high-court-rules-2016.md#DLM6951540)
 
 <a id="DLM4874315"></a>
 
@@ -3265,7 +3265,7 @@ A document may be served on a person who is out of New Zealand by serving, in ac
 
 A document is treated as served on a person on the date on which the solicitor for that person signs on a copy of the document a note accepting service of it, or a proved earlier date.
 
-[HCR 6.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.18](../2016/225-high-court-rules-2016.md#DLM6951542)
 
 <a id="DLM4874316"></a>
 
@@ -3273,7 +3273,7 @@ A document is treated as served on a person on the date on which the solicitor f
 
 A statement of claim must not be served on Christmas Day, New Year’s Day, or Good Friday.
 
-[HCR 6.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.19](../2016/225-high-court-rules-2016.md#DLM6951543)
 
 <a id="DLM4874317"></a>
 
@@ -3281,7 +3281,7 @@ A statement of claim must not be served on Christmas Day, New Year’s Day, or G
 
 A party to a contentious proceeding who has not given an address for service is not entitled to be served with notice of any step in the proceeding or with copies of any further documents filed in the proceeding or to address the court.
 
-[HCR 6.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.20](../2016/225-high-court-rules-2016.md#DLM6951544)
 
 <a id="DLM4874326"></a>
 
@@ -3319,7 +3319,7 @@ A party to a contentious proceeding who has not given an address for service is 
   - (iv) the enactment expressly confers jurisdiction on the court over persons outside New Zealand (in which case any requirements of the enactment relating to service must be complied with):
 - (i) when the person to be served has submitted to the jurisdiction of the court.
 
-[HCR 6.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.27](../2016/225-high-court-rules-2016.md#DLM6951554)
 
 <a id="DLM4874329"></a>
 
@@ -3340,7 +3340,7 @@ A party to a contentious proceeding who has not given an address for service is 
 - (c) New Zealand is the appropriate forum for the trial; and
 - (d) any other relevant circumstances support an assumption of jurisdiction.
 
-[HCR 6.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.28](../2016/225-high-court-rules-2016.md#DLM6951556)
 
 <a id="DLM4874330"></a>
 
@@ -3359,7 +3359,7 @@ A party to a contentious proceeding who has not given an address for service is 
 
 (3) When service of process has been validly effected within New Zealand, but New Zealand is not the appropriate forum for trial of the action, the defendant may apply for a stay, or for a dismissal of the proceeding under [rule 15.1](#DLM4890354).
 
-[HCR 6.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.29](../2016/225-high-court-rules-2016.md#DLM6951557)
 
 <a id="DLM4874331"></a>
 
@@ -3367,19 +3367,19 @@ A party to a contentious proceeding who has not given an address for service is 
 
 Any document other than an originating document required by any rule to be served personally may be served abroad with the leave of the court, which may be given with any directions that the court thinks just.
 
-[HCR 6.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.30](../2016/225-high-court-rules-2016.md#DLM6951558)
 
 <a id="DLM4874332"></a>
 
 #### 6.27 Notice to defendant served outside New Zealand
 
-If a defendant is to be served out of New Zealand, the memorandum required by [rule 5.26(4)](#DLM4874228) must also include a notice, which may be in [HCF G 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), informing the defendant of—
+If a defendant is to be served out of New Zealand, the memorandum required by [rule 5.26(4)](#DLM4874228)[rule 5.26(4)](#DLM4874228) must also include a notice, which may be in [HCF G 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCF G 6](../2016/225-high-court-rules-2016.md#DLM6953098), informing the defendant of—
 
 - (a) the scope of the jurisdiction of the court in respect of claims against persons who are not resident in New Zealand; and
 - (b) the grounds alleged by the plaintiff in relying on that jurisdiction; and
 - (c) the defendant’s right to enter an appearance and objection to the jurisdiction of the court under [rule 5.51](#DLM4874261).
 
-[HCR 6.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.31](../2016/225-high-court-rules-2016.md#DLM6951559)
 
 <a id="DLM4874333"></a>
 
@@ -3397,7 +3397,7 @@ If a defendant is to be served out of New Zealand, the memorandum required by [r
 
 (4) No service outside New Zealand is valid if effected contrary to the law of the country where service is effected.
 
-[HCR 6.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.32](../2016/225-high-court-rules-2016.md#DLM6951560)
 
 <a id="DLM4874334"></a>
 
@@ -3419,7 +3419,7 @@ If a defendant is to be served out of New Zealand, the memorandum required by [r
 
 (5) This rule is subject to any relevant convention that requires or permits any other method of service through official channels.
 
-[HCR 6.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.33](../2016/225-high-court-rules-2016.md#DLM6951561)
 
 <a id="DLM4874335"></a>
 
@@ -3430,7 +3430,7 @@ If a defendant is to be served out of New Zealand, the memorandum required by [r
 - (a) a convention is in force between New Zealand and any other country relating to the service of documents in proceedings in the courts of the respective countries; and
 - (b) a party to a proceeding in New Zealand desires to take advantage of any provision made in the convention for service in that other country by official means.
 
-(2) When this rule applies, the party seeking service may file a request in [HCF G 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) stating the official means of service desired and containing the undertaking set out in that form covering the payment of expenses.
+(2) When this rule applies, the party seeking service may file a request in [HCF G 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCF G 18](../2016/225-high-court-rules-2016.md#DLM6953121) stating the official means of service desired and containing the undertaking set out in that form covering the payment of expenses.
 
 (3) Subclause (2) is subject to the provisions of the convention.
 
@@ -3448,7 +3448,7 @@ If a defendant is to be served out of New Zealand, the memorandum required by [r
 
 (7) A certificate filed by the Registrar is equivalent to an affidavit of service of the documents referred to in the certificate.
 
-[HCR 6.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.34](../2016/225-high-court-rules-2016.md#DLM6951562)
 
 <a id="DLM4874336"></a>
 
@@ -3464,7 +3464,7 @@ HCR 6.35
 
 This subpart (which contains rules on service out of New Zealand) does not apply to service in Australia of an initiating document for, or of any other document to be served in or for, a proceeding an initiating document for which may be served in Australia under [subpart 1](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576331) of Part 2 of the Trans-Tasman Proceedings Act 2010.
 
-[HCR 6.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 6.36](../2016/225-high-court-rules-2016.md#DLM6951564)
 
 <a id="DLM6128443"></a>
 
@@ -3487,7 +3487,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 - (c) to decide how best to facilitate the conduct of the hearing or trial; and
 - (d) to ensure that the costs of the proceeding are proportionate to the subject matter of the proceeding.
 
-[HCR 7.1(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.1(1), (3)](../2016/225-high-court-rules-2016.md#DLM6951572)
 
 <a id="DLM6119980"></a>
 
@@ -3518,7 +3518,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (7) Any memorandum under this subpart may be filed by fax or email transmission.
 
-[HCR 7.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.3](../2016/225-high-court-rules-2016.md#DLM6951589)
 
 <details><summary>Amendment history</summary>
 
@@ -3606,7 +3606,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 - (b) a pleading or an affidavit that merely brings up to date the information before the court; or
 - (c) an application for an amendment under [rule 1.12](#DLM4891417).
 
-[HCR 7.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.7](../2016/225-high-court-rules-2016.md#DLM6951602)
 
 <a id="DLM6124926"></a>
 
@@ -3618,7 +3618,7 @@ A Judge may cancel a case management conference if, after reading the memoranda 
 - (b) completed all steps needed to prepare the proceeding for hearing or trial; and
 - (c) devised an efficient way of conducting the hearing or trial that is proportionate to the subject matter.
 
-[HCR 7.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.9](../2016/225-high-court-rules-2016.md#DLM6951606)
 
 <a id="DLM4980709"></a>
 
@@ -3628,7 +3628,7 @@ A Judge may cancel a case management conference if, after reading the memoranda 
 
 (2) Any agreement under subclause (1) may be recorded on the court file in any form the Judge directs.
 
-[HCR 7.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.10](../2016/225-high-court-rules-2016.md#DLM6951608)
 
 <a id="DLM4980710"></a>
 
@@ -3640,7 +3640,7 @@ The Registrar must—
 - (b) remind parties or their counsel of the timetable obligations associated with any case management or pretrial conference:
 - (c) communicate with parties or their counsel who have a duty to file a memorandum or other documents and remind them of that duty.
 
-[HCR 7.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.11](../2016/225-high-court-rules-2016.md#DLM6951610)
 
 <a id="DLM4980711"></a>
 
@@ -3651,7 +3651,7 @@ The Registrar must cause the following lists to be kept:
 - (a) a list of proceedings that have been allocated a hearing or trial date; and
 - (b) a list of proceedings that have had their first case management conference but have not been allocated a date for hearing or trial.
 
-[HCR 7.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.12](../2016/225-high-court-rules-2016.md#DLM6951612)
 
 <a id="DLM4980712"></a>
 
@@ -3665,7 +3665,7 @@ The Registrar must cause the following lists to be kept:
 
 (2) The performance of the Registrar's functions under this rule is subject to any direction by a Judge.
 
-[HCR 7.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.13](../2016/225-high-court-rules-2016.md#DLM6951614)
 
 <a id="DLM4980713"></a>
 
@@ -3688,7 +3688,7 @@ The Registrar must cause the following lists to be kept:
 
 (5) This subpart applies to the application.
 
-[HCR 7.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.19](../2016/225-high-court-rules-2016.md#DLM6951628)
 
 <a id="DLM4980715"></a>
 
@@ -3696,7 +3696,7 @@ The Registrar must cause the following lists to be kept:
 
 Any affidavit in support of the application must be filed at the same time as the application.
 
-[HCR 7.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.20](../2016/225-high-court-rules-2016.md#DLM6951629)
 
 <a id="DLM4980716"></a>
 
@@ -3710,7 +3710,7 @@ Any affidavit in support of the application must be filed at the same time as th
 
 (4) If the application is made without notice and does not require any attendance by or on behalf of the applicant, the Registrar must notify the applicant of the result of the application.
 
-[HCR 7.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.21](../2016/225-high-court-rules-2016.md#DLM6951630)
 
 <a id="DLM4980717"></a>
 
@@ -3722,7 +3722,7 @@ Any affidavit in support of the application must be filed at the same time as th
 
 (3) This rule does not apply to an application made without notice in accordance with [rule 7.16](#DLM4980718).
 
-[HCR 7.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.22](../2016/225-high-court-rules-2016.md#DLM6951631)
 
 <a id="DLM4980718"></a>
 
@@ -3745,7 +3745,7 @@ Any affidavit in support of the application must be filed at the same time as th
 
 (5) Despite subclause (2), a Judge may dispense with the certificate if the applicant is unrepresented and justice so requires, and if dispensation is sought, the applicant must state the reasons for the absence of a lawyer’s certificate.
 
-[HCR 7.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.23](../2016/225-high-court-rules-2016.md#DLM6951632)
 
 <a id="DLM4980720"></a>
 
@@ -3763,7 +3763,7 @@ Any affidavit in support of the application must be filed at the same time as th
 
 (3) The notice of opposition must be in [form 19](#DLM6120617).
 
-[HCR 7.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.24](../2016/225-high-court-rules-2016.md#DLM6951634)
 
 <a id="DLM4980721"></a>
 
@@ -3771,7 +3771,7 @@ Any affidavit in support of the application must be filed at the same time as th
 
 Any affidavit setting out evidence in opposition to the application must be filed and served at the same time as the notice of opposition.
 
-[HCR 7.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.25](../2016/225-high-court-rules-2016.md#DLM6951635)
 
 <a id="DLM4980722"></a>
 
@@ -3784,7 +3784,7 @@ Any affidavit setting out evidence in opposition to the application must be file
 
 (2) The affidavit in reply must be limited to new matters raised in the notice of opposition or in an affidavit filed by the respondent.
 
-[HCR 7.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.26](../2016/225-high-court-rules-2016.md#DLM6951636)
 
 <a id="DLM4980723"></a>
 
@@ -3794,7 +3794,7 @@ Any affidavit setting out evidence in opposition to the application must be file
 
 (2) Despite subclause (1), in special circumstances, a Judge may accept oral evidence.
 
-[HCR 7.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.27](../2016/225-high-court-rules-2016.md#DLM6951637)
 
 <a id="DLM4980724"></a>
 
@@ -3802,7 +3802,7 @@ Any affidavit setting out evidence in opposition to the application must be file
 
 A Judge may in special circumstances, on the application of a party, order the attendance for cross-examination of a person who has made an affidavit in support of, or in opposition to, an interlocutory application.
 
-[HCR 7.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.28](../2016/225-high-court-rules-2016.md#DLM6951638)
 
 <a id="DLM4980725"></a>
 
@@ -3810,7 +3810,7 @@ A Judge may in special circumstances, on the application of a party, order the a
 
 [Rules 9.65 to 9.78](#DLM4874644) apply, with all necessary modifications, to affidavits filed for interlocutory applications.
 
-[HCR 7.29](#DLM4980732)
+[HCR 7.29](../2016/225-high-court-rules-2016.md#DLM6951639)
 
 <a id="DLM4980726"></a>
 
@@ -3824,7 +3824,7 @@ A Judge may in special circumstances, on the application of a party, order the a
 
 (2) Subclause (1) overrides [rule 7.22](#DLM4980725).
 
-[HCR 7.30](#DLM4980733)
+[HCR 7.30](../2016/225-high-court-rules-2016.md#DLM6951640)
 
 <a id="DLM4980727"></a>
 
@@ -3832,7 +3832,7 @@ A Judge may in special circumstances, on the application of a party, order the a
 
 An admission of a fact expressly made only for the purpose of an application binds the party only for the application.
 
-[HCR 7.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.31](../2016/225-high-court-rules-2016.md#DLM6951641)
 
 <a id="DLM4980728"></a>
 
@@ -3845,7 +3845,7 @@ An admission of a fact expressly made only for the purpose of an application bin
 
 (2) Subclause (1) does not apply to an affidavit or to an agreed statement to the extent that the affidavit or statement contains any admission of the kind described in [rule 7.24](#DLM4980727).
 
-[HCR 7.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.32](../2016/225-high-court-rules-2016.md#DLM6951642)
 
 <a id="DLM4980729"></a>
 
@@ -3853,7 +3853,7 @@ An admission of a fact expressly made only for the purpose of an application bin
 
 On or following the filing of an application (other than an application without notice), the Registrar must allocate a hearing date for the application.
 
-[HCR 7.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.33](../2016/225-high-court-rules-2016.md#DLM6951643)
 
 <a id="DLM4980730"></a>
 
@@ -3863,7 +3863,7 @@ On or following the filing of an application (other than an application without 
 
 (2) On the Judge’s own initiative or on the application of 1 or more of the parties, the Judge may conduct a hearing in chambers by telephone or video link.
 
-[HCR 7.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.34](../2016/225-high-court-rules-2016.md#DLM6951644)
 
 <a id="DLM4980731"></a>
 
@@ -3871,7 +3871,7 @@ On or following the filing of an application (other than an application without 
 
 Particulars of the hearing in chambers of an interlocutory application or of the decision or both (including the reasons for the decision) may be published unless a Judge or Registrar, exercising jurisdiction in chambers, otherwise directs.
 
-[HCR 7.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.35](../2016/225-high-court-rules-2016.md#DLM6951645)
 
 <a id="DLM4980732"></a>
 
@@ -3879,7 +3879,7 @@ Particulars of the hearing in chambers of an interlocutory application or of the
 
 Despite [rule 7.27(1)](#DLM4980730), every application for summary judgment must be heard in open court.
 
-[HCR 7.36](#DLM4980740)
+[HCR 7.36](../2016/225-high-court-rules-2016.md#DLM6951646)
 
 <a id="DLM4980733"></a>
 
@@ -3894,7 +3894,7 @@ Despite [rule 7.27(1)](#DLM4980730), every application for summary judgment must
 
 (3) If the Judge makes the orders without holding a hearing, the Registrar must promptly advise the parties of the orders made and the cancellation of the hearing date.
 
-[HCR 7.37](#DLM4980741)
+[HCR 7.37](../2016/225-high-court-rules-2016.md#DLM6951647)
 
 <a id="DLM4980734"></a>
 
@@ -3904,7 +3904,7 @@ Despite [rule 7.27(1)](#DLM4980730), every application for summary judgment must
 
 (2) Subclause (1) does not apply if, on the hearing date allocated for the interlocutory application, a case management conference is also due to be held.
 
-[HCR 7.38](#DLM4980742)
+[HCR 7.38](../2016/225-high-court-rules-2016.md#DLM6951648)
 
 <a id="DLM4980735"></a>
 
@@ -3941,7 +3941,7 @@ Despite [rule 7.27(1)](#DLM4980730), every application for summary judgment must
 
 (7) The material required to be included in the respondent’s synopsis under subclause (6)(a) to (c) must not exceed 10 pages.
 
-[HCR 7.39](#DLM4980743)
+HCR 7.39[HCR 7.39](../2016/225-high-court-rules-2016.md#DLM6951649)
 
 <a id="DLM4980737"></a>
 
@@ -3964,7 +3964,7 @@ Despite [rule 7.27(1)](#DLM4980730), every application for summary judgment must
 - (a) if it is made by a party who was present or represented at the hearing, within 5 working days after the hearing:
 - (b) if it is made by a party who was neither present nor represented, within 5 working days after receipt by the party of notice of the decision given at the hearing.
 
-[HCR 7.40](#DLM4980744)
+[HCR 7.40](#DLM4980744)[HCR 7.40](../2016/225-high-court-rules-2016.md#DLM6951651)
 
 <a id="DLM4980738"></a>
 
@@ -3981,7 +3981,7 @@ Despite [rule 7.27(1)](#DLM4980730), every application for summary judgment must
 
 (3) This rule overrides [rule 7.12](#DLM4980714).
 
-[HCR 7.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.41](../2016/225-high-court-rules-2016.md#DLM6951652)
 
 <a id="DLM4980739"></a>
 
@@ -3989,7 +3989,7 @@ Despite [rule 7.27(1)](#DLM4980730), every application for summary judgment must
 
 The hearing of an application may, from time to time, be adjourned on any terms that the Judge thinks just.
 
-[HCR 7.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.42](../2016/225-high-court-rules-2016.md#DLM6951653)
 
 <a id="DLM4980740"></a>
 
@@ -4007,7 +4007,7 @@ The hearing of an application may, from time to time, be adjourned on any terms 
 
 (3) Before making an order under subclause (2)(b), the Judge must give the parties an opportunity to be heard.
 
-[HCR 7.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.43](../2016/225-high-court-rules-2016.md#DLM6951654)
 
 <a id="DLM4980741"></a>
 
@@ -4015,7 +4015,7 @@ The hearing of an application may, from time to time, be adjourned on any terms 
 
 A Judge may make any interlocutory order or grant any interlocutory relief the Judge thinks just, even though the order or relief has not been specifically claimed and there is no claim for general or other relief.
 
-[HCR 7.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.44](../2016/225-high-court-rules-2016.md#DLM6951657)
 
 <a id="DLM4980742"></a>
 
@@ -4026,7 +4026,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 - (a) a party give an undertaking:
 - (b) the order operate only for a specified period.
 
-[HCR 7.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.45](../2016/225-high-court-rules-2016.md#DLM6951658)
 
 <a id="DLM4980743"></a>
 
@@ -4055,7 +4055,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 - (a) give directions as to service and adjourn the determination of the application until the application has been served on persons who are affected by the application; or
 - (b) if the Judge considers that the application has no chance of success, dismiss the application.
 
-[HCR 7.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.46](../2016/225-high-court-rules-2016.md#DLM6951659)
 
 <a id="DLM4980744"></a>
 
@@ -4079,7 +4079,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 - (f) the Registrar must retain the original on the file:
 - (g) the party who submitted the order for sealing must promptly serve a sealed copy on every other party who has given an address for service and on any person affected by the order.
 
-[HCR 7.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.47](../2016/225-high-court-rules-2016.md#DLM6951660)
 
 <a id="DLM4980745"></a>
 
@@ -4099,7 +4099,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 (3) An order must not be enforced by committal unless the order has been served personally on the party in default or that party had notice or knowledge of the order within sufficient time for compliance with the order.
 
-[HCR 7.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.48](../2016/225-high-court-rules-2016.md#DLM6951662)
 
 <a id="DLM4980747"></a>
 
@@ -4112,7 +4112,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 (2) If there has been a change in circumstances affecting a party or the party’s solicitor or counsel since the making of a determination, a Judge may, on application, vary the determination.
 
-[HCR 7.50(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.50(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.50(1), (2)](../2016/225-high-court-rules-2016.md#DLM6951665)
 
 <a id="DLM4980749"></a>
 
@@ -4124,7 +4124,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 (3) This rule does not limit any other remedies of a party who has been adversely affected by an order that has been fraudulently or improperly obtained.
 
-[HCR 7.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.51](../2016/225-high-court-rules-2016.md#DLM6951667)
 
 <a id="DLM4980750"></a>
 
@@ -4134,7 +4134,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 (2) A Judge may grant leave only in special circumstances.
 
-[HCR 7.52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.52](../2016/225-high-court-rules-2016.md#DLM6951668)
 
 <a id="DLM4980751"></a>
 
@@ -4176,7 +4176,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 (5) This subpart does not affect the jurisdiction of the court under any enactment to make an order freezing assets.
 
-[HCR 7.53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [32.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [32.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [32.6(3) to (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [32.7–32.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.53](../2016/225-high-court-rules-2016.md#DLM6951670), [32.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[32.3](../2016/225-high-court-rules-2016.md#DLM6953044), [32.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[32.5](../2016/225-high-court-rules-2016.md#DLM6953047), [32.6(3) to (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[32.6(3) to (5)](../2016/225-high-court-rules-2016.md#DLM6953049), [32.7–32.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[32.7–32.10](../2016/225-high-court-rules-2016.md#DLM6953050)
 
 <a id="DLM4980753"></a>
 
@@ -4186,7 +4186,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 (2) The undertaking must be referred to in the order granting the interlocutory injunction and is part of it.
 
-[HCR 7.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.54](../2016/225-high-court-rules-2016.md#DLM6951671)
 
 <a id="DLM4980754"></a>
 
@@ -4200,7 +4200,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 (4) The Judge may treat an application under this rule as an application for directions and give directions accordingly.
 
-[HCR 7.55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.55](../2016/225-high-court-rules-2016.md#DLM6951672)
 
 <a id="DLM4980755"></a>
 
@@ -4215,7 +4215,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 (2) The Judge may treat an application under this rule as an application for directions and give directions accordingly.
 
-[HCR 7.56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.56](../2016/225-high-court-rules-2016.md#DLM6951674)
 
 <a id="DLM4980756"></a>
 
@@ -4230,7 +4230,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
   - (i) to exclude the part of the property from an injunction or other order; or
   - (ii) to protect the person who is to transfer or deliver the property.
 
-[HCR 7.57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.57](../2016/225-high-court-rules-2016.md#DLM6951676)
 
 <a id="DLM4980757"></a>
 
@@ -4245,7 +4245,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
   - (i) to exclude the income from a Mareva injunction or other order; or
   - (ii) to protect the person who is to pay the income.
 
-[HCR 7.58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.58](../2016/225-high-court-rules-2016.md#DLM6951677)
 
 <a id="DLM4980758"></a>
 
@@ -4257,7 +4257,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 [Rules 7.52 to 7.59](#DLM4980760) apply to a receiver appointed under an order of the court to the extent that the order does not expressly provide otherwise.
 
-[HCR 7.59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.59](../2016/225-high-court-rules-2016.md#DLM6951679)
 
 <a id="DLM4980760"></a>
 
@@ -4265,7 +4265,7 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 
 The receiver must, within 5 working days after appointment, file a notice specifying an address for service.
 
-[HCR 7.60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.60](../2016/225-high-court-rules-2016.md#DLM6951680)
 
 <a id="DLM4980761"></a>
 
@@ -4286,7 +4286,7 @@ The receiver must, within 5 working days after appointment, file a notice specif
 
 (6) Subclauses (1) and (2) are subject to any enactment.
 
-[HCR 7.61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.61](../2016/225-high-court-rules-2016.md#DLM6951681)
 
 <a id="DLM4980762"></a>
 
@@ -4300,7 +4300,7 @@ The receiver must, within 5 working days after appointment, file a notice specif
 
 (4) Subclause (3) does not affect subclause (2).
 
-[HCR 7.62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.62](../2016/225-high-court-rules-2016.md#DLM6951682)
 
 <a id="DLM4980763"></a>
 
@@ -4308,7 +4308,7 @@ The receiver must, within 5 working days after appointment, file a notice specif
 
 A receiver must file accounts at the intervals or on the dates specified in directions given by a Judge.
 
-[HCR 7.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.63](../2016/225-high-court-rules-2016.md#DLM6951683)
 
 <a id="DLM4980764"></a>
 
@@ -4323,7 +4323,7 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 
 (2) The receiver must, unless a Judge otherwise orders, attend at the examination of the accounts.
 
-[HCR 7.64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.64](../2016/225-high-court-rules-2016.md#DLM6951684)
 
 <a id="DLM4980765"></a>
 
@@ -4347,7 +4347,7 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 
 (5) Subclause (3) does not limit subclause (1) or (2).
 
-[HCR 7.65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.65](../2016/225-high-court-rules-2016.md#DLM6951685)
 
 <a id="DLM4980766"></a>
 
@@ -4362,7 +4362,7 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 
 (3) This rule does not limit the powers of a Judge to authorise a receiver to do any act or thing.
 
-[HCR 7.66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.66](../2016/225-high-court-rules-2016.md#DLM6951686)
 
 <a id="DLM4980767"></a>
 
@@ -4374,7 +4374,7 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 
 (3) Notice of the application may be served in any manner in which a statement of claim may be served.
 
-[HCR 7.67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.67](../2016/225-high-court-rules-2016.md#DLM6951687)
 
 <a id="DLM4980768"></a>
 
@@ -4386,7 +4386,7 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 
 In [rules 7.61 to 7.68](#DLM4980771), **interim payment** means a payment on account of any damages, debt, or other sum (excluding costs) that the defendant in a proceeding may be held liable to pay to, or for the benefit of, the plaintiff in that proceeding.
 
-[HCR 7.68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.68](../2016/225-high-court-rules-2016.md#DLM6951689)
 
 <a id="DLM4980771"></a>
 
@@ -4403,7 +4403,7 @@ In [rules 7.61 to 7.68](#DLM4980771), **interim payment** means a payment on acc
 
 (4) A second or subsequent application for an interim payment may be made if it is shown to be justified, even if such an order has previously been made or refused.
 
-[HCR 7.69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.69](../2016/225-high-court-rules-2016.md#DLM6951691)
 
 <a id="DLM4980772"></a>
 
@@ -4422,7 +4422,7 @@ In [rules 7.61 to 7.68](#DLM4980771), **interim payment** means a payment on acc
 - (a) any relevant contributory negligence; and
 - (b) any set-off, cross-claim, or counterclaim on which the defendant may be entitled to rely.
 
-[HCR 7.70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.70](../2016/225-high-court-rules-2016.md#DLM6951692)
 
 <a id="DLM4980773"></a>
 
@@ -4438,7 +4438,7 @@ In [rules 7.61 to 7.68](#DLM4980771), **interim payment** means a payment on acc
 
 (3) The order does not prejudice any contentions of the parties as to the nature or character of the sum to be paid by the defendant.
 
-[HCR 7.71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.71](../2016/225-high-court-rules-2016.md#DLM6951693)
 
 <a id="DLM4980774"></a>
 
@@ -4464,7 +4464,7 @@ In [rules 7.61 to 7.68](#DLM4980771), **interim payment** means a payment on acc
 
 (8) Subclause (1) is subject to subclause (3).
 
-[HCR 7.72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.72](../2016/225-high-court-rules-2016.md#DLM6951694)
 
 <a id="DLM4980775"></a>
 
@@ -4472,7 +4472,7 @@ In [rules 7.61 to 7.68](#DLM4980771), **interim payment** means a payment on acc
 
 When an application is made under [rule 7.61](#DLM4980771), a Judge may give any directions as to the further conduct of the proceeding that the Judge thinks just, and may, in particular, order an early trial of the proceeding.
 
-[HCR 7.73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.73](../2016/225-high-court-rules-2016.md#DLM6951695)
 
 <a id="DLM4980776"></a>
 
@@ -4487,7 +4487,7 @@ When an application is made under [rule 7.61](#DLM4980771), a Judge may give any
 - (a) to the extent that the defendant consents to, or a Judge directs, the disclosure; or
 - (b) after all questions of liability and amount have been determined.
 
-[HCR 7.74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.74](../2016/225-high-court-rules-2016.md#DLM6951696)
 
 <a id="DLM4980777"></a>
 
@@ -4509,7 +4509,7 @@ When an application is made under [rule 7.61](#DLM4980771), a Judge may give any
 - (b) when granting the plaintiff leave to discontinue the proceeding or to withdraw the claim in respect of which the interim payment has been made; or
 - (c) at any other stage of the proceeding.
 
-[HCR 7.75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.75](../2016/225-high-court-rules-2016.md#DLM6951697)
 
 <a id="DLM4980778"></a>
 
@@ -4517,7 +4517,7 @@ When an application is made under [rule 7.61](#DLM4980771), a Judge may give any
 
 [Rules 7.60 to 7.67](#DLM4980769) apply, with all necessary modifications, to any counterclaim or proceeding in which one party seeks an order for an interim payment from another.
 
-[HCR 7.76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.76](../2016/225-high-court-rules-2016.md#DLM6951698)
 
 <a id="DLM4980779"></a>
 
@@ -4550,7 +4550,7 @@ When an application is made under [rule 7.61](#DLM4980771), a Judge may give any
 
 (10) This rule is subject to [rule 7.6](#DLM6121111) (which prohibits steps after the close of pleadings date without leave).
 
-[HCR 7.77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.77](../2016/225-high-court-rules-2016.md#DLM6951700)
 
 <a id="DLM4980781"></a>
 
@@ -4568,7 +4568,7 @@ When an application is made under [rule 7.61](#DLM4980771), a Judge may give any
 
 (4) Subclause (1) is applicable as soon as the claim to retain the property appears from the statement of defence or otherwise.
 
-[HCR 7.78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.78](../2016/225-high-court-rules-2016.md#DLM6951705)
 
 <a id="DLM4980783"></a>
 
@@ -4590,7 +4590,7 @@ When an application is made under [rule 7.61](#DLM4980771), a Judge may give any
 
 (6) This rule does not affect [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
 
-[HCR 7.80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 7.80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 7.80](../2016/225-high-court-rules-2016.md#DLM6951708)
 
 <a id="DLM4874437"></a>
 
@@ -4612,7 +4612,7 @@ In this subpart,—
 
 **tailored discovery** means discovery that complies with [rule 8.8](#DLM4874461).
 
-[HCR 8.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.1](../2016/225-high-court-rules-2016.md#DLM6951717)
 
 <a id="DLM6129580"></a>
 
@@ -4630,7 +4630,7 @@ In this subpart,—
 - (c) ensure technology is used efficiently and effectively; and
 - (d) employ a format compatible with the subsequent preparation of an electronic bundle of documents for use at trial.
 
-[HCR 8.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.2](../2016/225-high-court-rules-2016.md#DLM6951725)
 
 <a id="DLM4874451"></a>
 
@@ -4640,7 +4640,7 @@ In this subpart,—
 
 (2) Without limiting the generality of subclause (1), documents in electronic form that are potentially discoverable must be preserved in readily retrievable form even if they would otherwise be deleted in the ordinary course of business.
 
-[HCR 8.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.3](../2016/225-high-court-rules-2016.md#DLM6951727)
 
 <a id="DLM4874453"></a>
 
@@ -4670,7 +4670,7 @@ In this subpart,—
 - (a) refers to documents not referred to in any earlier pleading filed by the party who files the amended pleading; or
 - (b) pleads additional facts.
 
-[HCR 8.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.4](../2016/225-high-court-rules-2016.md#DLM6951729)
 
 <a id="DLM4874455"></a>
 
@@ -4680,7 +4680,7 @@ In this subpart,—
 
 (2) An order under subclause (1) must be made at the second case management conference that is held for the proceeding, unless there is good reason for making the order later.
 
-[HCR 8.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.5](../2016/225-high-court-rules-2016.md#DLM6951731)
 
 <a id="DLM4874457"></a>
 
@@ -4691,7 +4691,7 @@ Discovery orders made under this subpart may direct either—
 - (a) standard discovery; or
 - (b) tailored discovery.
 
-[HCR 8.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.6](../2016/225-high-court-rules-2016.md#DLM6951735)
 
 <a id="DLM4874459"></a>
 
@@ -4704,7 +4704,7 @@ Standard discovery requires each party to disclose the documents that are or hav
 - (c) documents that adversely affect another party's case; and
 - (d) documents that support another party's case.
 
-[HCR 8.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.7](../2016/225-high-court-rules-2016.md#DLM6951737)
 
 <a id="DLM4874461"></a>
 
@@ -4712,7 +4712,7 @@ Standard discovery requires each party to disclose the documents that are or hav
 
 Tailored discovery must be ordered when the interests of justice require an order involving more or less discovery than standard discovery would involve.
 
-[HCR 8.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.8](../2016/225-high-court-rules-2016.md#DLM6951739)
 
 <a id="DLM4874463"></a>
 
@@ -4724,27 +4724,27 @@ It is to be presumed, unless the Judge is satisfied to the contrary, that the in
 - (b) that involve 1 or more allegations of fraud or dishonesty; or
 - (c) in which the parties agree that there should be tailored discovery.
 
-[HCR 8.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.9](../2016/225-high-court-rules-2016.md#DLM6951741)
 
 <a id="DLM4874465"></a>
 
 #### 8.10 Obligation of party ordered to make tailored discovery
 
-Tailored discovery requires a party against whom it is ordered to disclose the documents that are or have been in that party's control either in categories as indicated in [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 9 of the High Court Rules or under some other method of classification that facilitates the identification of particular documents.
+Tailored discovery requires a party against whom it is ordered to disclose the documents that are or have been in that party's control either in categories as indicated in [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[clause 3(2)](../2016/225-high-court-rules-2016.md#DLM6953350) of Schedule 9 of the High Court Rules or under some other method of classification that facilitates the identification of particular documents.
 
-[HCR 8.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.10](../2016/225-high-court-rules-2016.md#DLM6951744)
 
 <a id="DLM4874467"></a>
 
 #### 8.11 Preparation for second case management conference
 
-(1) The parties must, not less than 10 working days before the second case management conference, discuss and endeavour to agree on an appropriate discovery order, and the manner in which inspection will subsequently take place, having addressed the matters in the discovery checklist in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 9 of the High Court Rules.
+(1) The parties must, not less than 10 working days before the second case management conference, discuss and endeavour to agree on an appropriate discovery order, and the manner in which inspection will subsequently take place, having addressed the matters in the discovery checklist in accordance with [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[Part 1](../2016/225-high-court-rules-2016.md#DLM6953347) of Schedule 9 of the High Court Rules.
 
 (2) The joint memorandum, or separate memoranda, filed under [rule 7.4](#DLM6119971) must, in addition to the matters required to be addressed under rule 7.4(3), set out the terms of the discovery order that the Judge is requested to make and the reasons for a discovery order in those terms.
 
-(3) If the parties agree to vary the listing and exchange protocol set out in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 9 of the High Court Rules, they need advise the Judge only that variation has been agreed, not the details of that variation.
+(3) If the parties agree to vary the listing and exchange protocol set out in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[Part 2](../2016/225-high-court-rules-2016.md#DLM6953353) of Schedule 9 of the High Court Rules, they need advise the Judge only that variation has been agreed, not the details of that variation.
 
-[HCR 8.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.11](../2016/225-high-court-rules-2016.md#DLM6951746)
 
 <a id="DLM4874469"></a>
 
@@ -4758,7 +4758,7 @@ Tailored discovery requires a party against whom it is ordered to disclose the d
 
 (2) A discovery order may—
 
-- (a) incorporate the listing and exchange protocol set out in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 9 of the High Court Rules; or
+- (a) incorporate the listing and exchange protocol set out in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[Part 2](../2016/225-high-court-rules-2016.md#DLM6953353) of Schedule 9 of the High Court Rules; or
 - (b) vary that protocol; or
 - (c) contain other obligations that are considered appropriate.
 
@@ -4770,7 +4770,7 @@ Tailored discovery requires a party against whom it is ordered to disclose the d
 
 (6) For the purposes of this rule, **primary data** means active data and readily retrievable archival data.
 
-[HCR 8.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.12](../2016/225-high-court-rules-2016.md#DLM6951750)
 
 <a id="DLM4874472"></a>
 
@@ -4781,7 +4781,7 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 - (a) understands the party's obligations under the order; and
 - (b) fulfils those obligations.
 
-[HCR 8.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.13](../2016/225-high-court-rules-2016.md#DLM6951753)
 
 <a id="DLM4874474"></a>
 
@@ -4797,7 +4797,7 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 - (d) the significance of any document likely to be found; and
 - (e) the need for discovery to be proportionate to the subject matter of the proceeding.
 
-[HCR 8.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.14](../2016/225-high-court-rules-2016.md#DLM6951755)
 
 <a id="DLM4874476"></a>
 
@@ -4811,14 +4811,14 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 - (b) state that the party understands the party's obligations under the order; and
 - (c) give particulars of the steps taken to fulfil those obligations; and
 - (d) state the categories or classes of documents that have not been searched, and the reason or reasons for not searching them; and
-- (e) list or otherwise identify the documents required to be discovered under the order in a schedule that complies with [rule 8.16](#DLM4874478) and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 9 of the High Court Rules; and
+- (e) list or otherwise identify the documents required to be discovered under the order in a schedule that complies with [rule 8.16](#DLM4874478) and [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[Part 2](../2016/225-high-court-rules-2016.md#DLM6953353) of Schedule 9 of the High Court Rules; and
 - (f) state any restrictions proposed to protect the claimed confidentiality of any document.
 
 (3) The affidavit may be in [form 22](#DLM6121143).
 
 (4) Each party must file and serve the affidavit of documents within such time as the court directs or, if no direction is made, within 20 working days after the date on which the discovery order is made.
 
-[HCR 8.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.15](../2016/225-high-court-rules-2016.md#DLM6951757)
 
 <a id="DLM4874478"></a>
 
@@ -4832,7 +4832,7 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 - (d) has been, but is no longer, in the control of the party giving discovery, stating when the document ceased to be in that control, and what has become of it:
 - (e) has not been in the control of the party giving discovery but which that party knows would be discoverable if that party had control of them.
 
-(2) Subject to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 9 of the High Court Rules, documents of the same nature falling within subclause (1)(b), (d), or (e) may be described as a group or groups.
+(2) Subject to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[Part 2](../2016/225-high-court-rules-2016.md#DLM6953353) of Schedule 9 of the High Court Rules, documents of the same nature falling within subclause (1)(b), (d), or (e) may be described as a group or groups.
 
 (3) The description of documents for which privilege is claimed under subclause (1)(b) must be sufficient to inform the other parties of the basis on which each document is included in a group under subclause (2).
 
@@ -4843,7 +4843,7 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 - (a) documents filed in court; or
 - (b) correspondence that may reasonably be assumed to be in the possession of all parties.
 
-[HCR 8.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.16](../2016/225-high-court-rules-2016.md#DLM6951759)
 
 <a id="DLM4874480"></a>
 
@@ -4856,7 +4856,7 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 - (a) compliance or attempted compliance with the terms of the order has revealed a need for a variation; or
 - (b) there has been a change of circumstances that justifies reconsideration.
 
-[HCR 8.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.17](../2016/225-high-court-rules-2016.md#DLM6951761)
 
 <a id="DLM4874482"></a>
 
@@ -4870,7 +4870,7 @@ As soon as practicable after a party becomes bound to comply with a discovery or
 - (b) adversely affects another party's case; or
 - (c) supports another party's case.
 
-[HCR 8.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.18](../2016/225-high-court-rules-2016.md#DLM6951763)
 
 <a id="DLM4874484"></a>
 
@@ -4884,7 +4884,7 @@ If at any stage of the proceeding it appears to a Judge, from evidence or from t
 - (b) to serve the affidavit on the other party or parties; and
 - (c) if the documents are in the person's control, to make those documents available for inspection, in accordance with [rule 8.27](#DLM4874500), to the other party or parties.
 
-[HCR 8.19](#DLM4874484)
+[HCR 8.19](#DLM4874484)[HCR 8.19](../2016/225-high-court-rules-2016.md#DLM6951765)
 
 <a id="DLM4874486"></a>
 
@@ -4910,7 +4910,7 @@ If at any stage of the proceeding it appears to a Judge, from evidence or from t
 
 (4) The Judge may not make an order under this rule unless satisfied that the order is necessary at the time when the order is made.
 
-1947 No 16 [s 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); [HCR 8.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1947 No 16 [s 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); [HCR 8.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.20](../2016/225-high-court-rules-2016.md#DLM6951767)
 
 <a id="DLM4874488"></a>
 
@@ -4928,7 +4928,7 @@ If at any stage of the proceeding it appears to a Judge, from evidence or from t
 
 (3) An application for an order under subclause (2) must be made on notice to the person and to every other party who has filed an address for service.
 
-1947 No 16 [s 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); [HCR 8.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1947 No 16 [s 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); [HCR 8.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.21](../2016/225-high-court-rules-2016.md#DLM6951769)
 
 <a id="DLM4874490"></a>
 
@@ -4938,9 +4938,9 @@ If at any stage of the proceeding it appears to a Judge, from evidence or from t
 
 (2) Despite subclause (1), the court may subsequently discharge or vary an order made under that subclause if satisfied that a different allocation of those costs would be just.
 
-(3) If an order is made under [rule 8.20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [8.21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the Judge may, if the Judge thinks it just, order the applicant to pay to the person from whom discovery is sought the whole or part of that person's expenses (including solicitor and client costs) incurred in relation to the application and in complying with any order made on the application.
+(3) If an order is made under [rule 8.20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[rule 8.20(2)](#DLM4874486) or [8.21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[8.21(2)](#DLM4874488), the Judge may, if the Judge thinks it just, order the applicant to pay to the person from whom discovery is sought the whole or part of that person's expenses (including solicitor and client costs) incurred in relation to the application and in complying with any order made on the application.
 
-[HCR 8.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.22](../2016/225-high-court-rules-2016.md#DLM6951771)
 
 <a id="DLM4874492"></a>
 
@@ -4948,7 +4948,7 @@ If at any stage of the proceeding it appears to a Judge, from evidence or from t
 
 If, by reason of any change of circumstances or an error or omission, an affidavit of documents filed in response to a discovery order appears to the person making discovery to be defective or erroneous, the person must promptly file and serve an affidavit that corrects or supplements the affidavit of documents.
 
-[HCR 8.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.23](../2016/225-high-court-rules-2016.md#DLM6951773)
 
 <a id="DLM4874494"></a>
 
@@ -4965,7 +4965,7 @@ If, by reason of any change of circumstances or an error or omission, an affidav
 - (b) if the person required to make discovery is a corporation or a body of persons empowered by law to sue or be sued (whether in the name of the body or in the name of the holder of an office), by a person who meets the requirements of [rule 9.72](#DLM4874652):
 - (c) if the person required to make discovery is the Crown, or an officer of the Crown who sues or is sued in an official capacity, or as representing a government department, by an officer of the Crown.
 
-[HCR 8.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.24](../2016/225-high-court-rules-2016.md#DLM6951775)
 
 <a id="DLM4874496"></a>
 
@@ -4982,7 +4982,7 @@ If, by reason of any change of circumstances or an error or omission, an affidav
 - (c) dismiss the application; or
 - (d) make any other order with respect to the document under review that the Judge thinks just.
 
-[HCR 8.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.25](../2016/225-high-court-rules-2016.md#DLM6951777)
 
 <a id="DLM4874498"></a>
 
@@ -4995,7 +4995,7 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
   - (ii) any interest protected by [section 7](../../../act/public/1982/156-official-information-act-1982.md#DLM65368) of the Official Information Act 1982; or
 - (b) the Attorney-General certifies that the disclosure of the existence of that document would be likely to prejudice the prevention, investigation, or detection of offences.
 
-[HCR 8.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.26](../2016/225-high-court-rules-2016.md#DLM6951779)
 
 <a id="DLM4874500"></a>
 
@@ -5003,7 +5003,7 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 
 (1) As soon as a party who is required to make discovery has filed and served an affidavit of documents, that party must, subject to [rule 8.28](#DLM4874502), make the documents that are listed in the affidavit and that are in that party's control available for inspection by way of exchange.
 
-(2) Documents must be exchanged in accordance with the listing and exchange protocol in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Schedule 9 of the High Court Rules.
+(2) Documents must be exchanged in accordance with the listing and exchange protocol in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[Part 2](../2016/225-high-court-rules-2016.md#DLM6953353) of Schedule 9 of the High Court Rules.
 
 (3) If a discovery order exempts a party from giving discovery and inspection electronically, that party must make the documents listed in the affidavit of documents available for inspection in hard copy form and must promptly make those documents available for copying if requested.
 
@@ -5013,7 +5013,7 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 
 (6) This rule is subject to the terms of any discovery order made under [rule 8.5](#DLM4874455).
 
-[HCR 8.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.27](../2016/225-high-court-rules-2016.md#DLM6951781)
 
 <a id="DLM4874502"></a>
 
@@ -5025,7 +5025,7 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 
 (3) A party may limit inspection of confidential documents to the persons specified in the affidavit of documents, subject to the restrictions proposed in the affidavit.
 
-[HCR 8.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.28](../2016/225-high-court-rules-2016.md#DLM6951783)
 
 <a id="DLM4874504"></a>
 
@@ -5038,15 +5038,15 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 - (a) arrange the documents in a stated manner or order:
 - (b) assist the party inspecting the documents to locate and identify particular documents or groups of documents.
 
-[HCR 8.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.29](../2016/225-high-court-rules-2016.md#DLM6951785)
 
 <a id="DLM4874506"></a>
 
 #### 8.30 Use of documents
 
-(1) A party to whom a document has been made available electronically or is produced for inspection under [rule 8.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [8.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) may make copies of the document.
+(1) A party to whom a document has been made available electronically or is produced for inspection under [rule 8.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[rule 8.27](#DLM4874500) or [8.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[8.29](#DLM4874504) may make copies of the document.
 
-(2) On the application of a party to whom a document is produced for inspection under [rule 8.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [8.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), a Judge may order the person who has control of the document to give the applicant a legible copy.
+(2) On the application of a party to whom a document is produced for inspection under [rule 8.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[rule 8.27](#DLM4874500) or [8.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[8.29](#DLM4874504), a Judge may order the person who has control of the document to give the applicant a legible copy.
 
 (3) An order under subclause (2) may be made on any terms the Judge thinks just, and, in particular, the Judge may order that—
 
@@ -5058,7 +5058,7 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 - (a) may use that document or copy only for the purposes of the proceeding; and
 - (b) except for the purposes of the proceeding, must not make it available to any other person (unless it has been read out in open court).
 
-[HCR 8.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.30](../2016/225-high-court-rules-2016.md#DLM6951787)
 
 <a id="DLM4874508"></a>
 
@@ -5066,7 +5066,7 @@ An order made under [section 27(1)](../../../act/public/1950/54-crown-proceeding
 
 A document that should have been included in a party's affidavit of documents may be produced in evidence at the hearing only with the consent of the other party or parties or the leave of the court.
 
-[HCR 8.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.31](../2016/225-high-court-rules-2016.md#DLM6951789)
 
 <a id="DLM4874510"></a>
 
@@ -5078,7 +5078,7 @@ A document that should have been included in a party's affidavit of documents ma
 
 (3) The notice must be treated as an order of the court to produce the document or thing specified in the notice.
 
-[HCR 8.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.32](../2016/225-high-court-rules-2016.md#DLM6951791)
 
 <a id="DLM4874512"></a>
 
@@ -5088,7 +5088,7 @@ A document that should have been included in a party's affidavit of documents ma
 
 (2) This rule does not limit or affect any power or authority of the court to punish a person for contempt of court.
 
-[HCR 8.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.33](../2016/225-high-court-rules-2016.md#DLM6951793)
 
 <a id="DLM4874514"></a>
 
@@ -5104,7 +5104,7 @@ A document that should have been included in a party's affidavit of documents ma
 
 (3) The notice must be in [form 23](#DLM6121186).
 
-[HCR 8.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.34](../2016/225-high-court-rules-2016.md#DLM6951797)
 
 <a id="DLM4874518"></a>
 
@@ -5121,7 +5121,7 @@ A document that should have been included in a party's affidavit of documents ma
 
 (4) This rule is subject to [rule 8.36](#DLM4874520).
 
-[HCR 8.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.35](../2016/225-high-court-rules-2016.md#DLM6951799)
 
 <a id="DLM4874520"></a>
 
@@ -5136,7 +5136,7 @@ A document that should have been included in a party's affidavit of documents ma
 
 (3) In determining the application, the Judge must make any orders required to prevent unnecessary or oppressive interrogatories or unnecessary answers to interrogatories.
 
-[HCR 8.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.36](../2016/225-high-court-rules-2016.md#DLM6951801)
 
 <a id="DLM4874522"></a>
 
@@ -5144,7 +5144,7 @@ A document that should have been included in a party's affidavit of documents ma
 
 If there are more than 2 parties, a party who is required under [rule 8.34](#DLM4874516) to answer interrogatories must serve the documents required to be served under that rule on every party who has given an address for service.
 
-[HCR 8.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.37](../2016/225-high-court-rules-2016.md#DLM6951803)
 
 <a id="DLM4874524"></a>
 
@@ -5158,7 +5158,7 @@ If there are more than 2 parties, a party who is required under [rule 8.34](#DLM
 
 (4) The Judge must not make an order under subclause (1) unless satisfied that the order is necessary at the time when it is made.
 
-[HCR 8.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.38](../2016/225-high-court-rules-2016.md#DLM6951805)
 
 <a id="DLM4874526"></a>
 
@@ -5173,7 +5173,7 @@ If there are more than 2 parties, a party who is required under [rule 8.34](#DLM
 
 (3) The statement must set out above or opposite to each answer or objection the interrogatory to which it relates.
 
-[HCR 8.39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.39](../2016/225-high-court-rules-2016.md#DLM6951807)
 
 <a id="DLM4874528"></a>
 
@@ -5195,7 +5195,7 @@ If there are more than 2 parties, a party who is required under [rule 8.34](#DLM
 
 (4) If the Judge determines that the objection is not sufficient, the applicant is not entitled to object to answer the interrogatory.
 
-[HCR 8.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.40](../2016/225-high-court-rules-2016.md#DLM6951809)
 
 <a id="DLM4874530"></a>
 
@@ -5213,7 +5213,7 @@ If there are more than 2 parties, a party who is required under [rule 8.34](#DLM
 - (a) specify by name or otherwise the person who has to make the affidavit; or
 - (b) specify by description or otherwise a group or class of persons, any one of whom may make the affidavit.
 
-[HCR 8.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.41](../2016/225-high-court-rules-2016.md#DLM6951811)
 
 <a id="DLM4874532"></a>
 
@@ -5224,7 +5224,7 @@ If a party fails to answer an interrogatory sufficiently, a Judge may, in additi
 - (a) if the party has made an insufficient answer, order the party to make a further answer verified by affidavit in accordance with [rule 8.38](#DLM4874524); or
 - (b) order the party, or any of the persons mentioned in [rule 8.41(1)(b) to (d)](#DLM4874530), as the case requires, to attend to be orally examined.
 
-[HCR 8.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.42](../2016/225-high-court-rules-2016.md#DLM6951813)
 
 <a id="DLM4874534"></a>
 
@@ -5234,7 +5234,7 @@ If a party fails to answer an interrogatory sufficiently, a Judge may, in additi
 
 (2) If the original statement was verified, the further statement must also be verified.
 
-[HCR 8.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.43](../2016/225-high-court-rules-2016.md#DLM6951815)
 
 <a id="DLM4874536"></a>
 
@@ -5247,7 +5247,7 @@ If a party fails to answer an interrogatory sufficiently, a Judge may, in additi
 
 (2) If a party proposes to give in evidence an answer (or part of an answer) to an interrogatory (**answer A**), the Judge may look at the other answers, and if the Judge considers that answer A is so connected with another answer (**answer B**) that answer A ought not to be received without answer B, the Judge may refuse to receive answer A unless answer B is also given in evidence.
 
-[HCR 8.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.44](../2016/225-high-court-rules-2016.md#DLM6951817)
 
 <a id="DLM4874538"></a>
 
@@ -5255,7 +5255,7 @@ If a party fails to answer an interrogatory sufficiently, a Judge may, in additi
 
 The rules that relate to interrogatories do not affect any rule of law that authorises or requires the withholding of a matter on the ground that its disclosure would be injurious to the public interest.
 
-[HCR 8.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.45](../2016/225-high-court-rules-2016.md#DLM6951819)
 
 <a id="DLM4874540"></a>
 
@@ -5263,7 +5263,7 @@ The rules that relate to interrogatories do not affect any rule of law that auth
 
 If, in a proceeding for defamation, the defendant pleads that the words or matters complained of are honest opinion on a matter of public interest or were published on a privileged occasion, no interrogatories as to the defendant's sources of information or grounds of belief may be allowed unless the interrogatories are necessary in the interests of justice.
 
-[HCR 8.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.46](../2016/225-high-court-rules-2016.md#DLM6951821)
 
 <a id="DLM4874542"></a>
 
@@ -5284,7 +5284,7 @@ If, in a proceeding for defamation, the defendant pleads that the words or matte
 
 (4) If the party on whom a notice to admit facts has been served under subclause (1) refuses or neglects to admit the facts within 5 working days after the day of service or within any longer time allowed by a Judge, the costs of proving the facts must be paid by that party, unless a Judge otherwise orders.
 
-[HCR 8.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.47](../2016/225-high-court-rules-2016.md#DLM6951825)
 
 <a id="DLM4874546"></a>
 
@@ -5292,7 +5292,7 @@ If, in a proceeding for defamation, the defendant pleads that the words or matte
 
 A judgment or order may be made on an admission of facts under [rule 15.12](#DLM4890370).
 
-[HCR 8.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 8.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 8.48](../2016/225-high-court-rules-2016.md#DLM6951827)
 
 <a id="DLM4874548"></a>
 
@@ -5312,7 +5312,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (3) The documents to be produced at the trial or hearing and the evidence-in-chief of witnesses must be prepared, produced, and led in accordance with this subpart.
 
-[HCR 9.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.1](../2016/225-high-court-rules-2016.md#DLM6951832)
 
 <a id="DLM6121915"></a>
 
@@ -5330,7 +5330,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (4) Subclause (3) does not affect a party’s ongoing obligations in relation to discovery.
 
-[HCR 9.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.2](../2016/225-high-court-rules-2016.md#DLM6951834)
 
 <a id="DLM6129582"></a>
 
@@ -5340,7 +5340,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (2) The common bundle must be prepared by the plaintiff (or a different party, if the court so orders).
 
-[HCR 9.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.3](../2016/225-high-court-rules-2016.md#DLM6951837)
 
 <a id="DLM6129583"></a>
 
@@ -5373,7 +5373,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (7) Unless the court directs otherwise, the common bundle must be filed and served not later than 10 working days after the date when the last brief of any party is served under [rule 9.7](#DLM4896096).
 
-[HCR 9.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.4](../2016/225-high-court-rules-2016.md#DLM6951839)
 
 <a id="DLM6129585"></a>
 
@@ -5398,7 +5398,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (6) The court may direct that this rule or any part of it is not to apply to a particular document.
 
-[HCR 9.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.5](../2016/225-high-court-rules-2016.md#DLM6951843)
 
 <a id="DLM6121235"></a>
 
@@ -5408,7 +5408,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (2) The court may refuse leave to produce a document not so incorporated and not discovered if it is satisfied that the production of that document might cause an injustice.
 
-[HCR 9.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.6](../2016/225-high-court-rules-2016.md#DLM6951845)
 
 <a id="DLM4896096"></a>
 
@@ -5434,7 +5434,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (6) When a brief is served, the party serving it must as soon as practicable advise the Registrar what has been served, upon whom, and the date of service.
 
-[HCR 9.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.7](../2016/225-high-court-rules-2016.md#DLM6951847)
 
 <a id="DLM4896098"></a>
 
@@ -5444,7 +5444,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (2) The acceptance and use of the supplementary brief in court will be at the discretion of the trial Judge.
 
-[HCR 9.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.8](../2016/225-high-court-rules-2016.md#DLM6951850)
 
 <a id="DLM4896099"></a>
 
@@ -5470,7 +5470,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (5) The court may modify the requirements of this rule at a case management conference.
 
-[HCR 9.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.9](../2016/225-high-court-rules-2016.md#DLM6951852)
 
 <a id="DLM4896100"></a>
 
@@ -5482,7 +5482,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (3) The court may, before the giving of evidence, and either before or at the trial or hearing, direct that evidence be given orally (an **oral evidence direction**).
 
-[HCR 9.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.10](../2016/225-high-court-rules-2016.md#DLM6951854)
 
 <a id="DLM4896101"></a>
 
@@ -5492,7 +5492,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (2) If the issue is not resolved between counsel in a further 10 working days, notice that there is an admissibility issue must be given to the court by the challenging party.
 
-[HCR 9.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.11](../2016/225-high-court-rules-2016.md#DLM6951856)
 
 <a id="DLM4896102"></a>
 
@@ -5506,7 +5506,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (2) Any portion of the brief that is the subject of an oral evidence direction under [rule 9.10](#DLM4896100) becomes part of the evidence-in-chief of the witness only if and when it is given orally.
 
-[HCR 9.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.12](../2016/225-high-court-rules-2016.md#DLM6951858)
 
 <a id="DLM4896103"></a>
 
@@ -5516,7 +5516,7 @@ A judgment or order may be made on an admission of facts under [rule 15.12](#DLM
 
 (2) When any part of the evidence contained in a brief is not given in evidence at the trial by the person who signed the brief, any other party to the proceeding may, unless the trial Judge otherwise directs, put that part of the evidence to that person in cross-examination.
 
-[HCR 9.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.13](../2016/225-high-court-rules-2016.md#DLM6951860)
 
 <a id="DLM4896104"></a>
 
@@ -5530,7 +5530,7 @@ Nothing in this subpart—
 - (d) deprives any party of that party's right to cross-examine any party to a proceeding on a brief, served under these rules, that is inconsistent with a statement previously made by that party; or
 - (e) allows a brief, served under these rules, to be made available, before it is given in evidence, for use for another purpose or proceeding.
 
-[HCR 9.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.14](../2016/225-high-court-rules-2016.md#DLM6951862)
 
 <a id="DLM4896105"></a>
 
@@ -5538,7 +5538,7 @@ Nothing in this subpart—
 
 The exchange of briefs under this subpart does not affect the cross-examination duties referred to in [section 92](../../../act/public/2006/69-evidence-act-2006.md#DLM393923) of the Evidence Act 2006.
 
-[HCR 9.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.15](../2016/225-high-court-rules-2016.md#DLM6951864)
 
 <a id="DLM4896106"></a>
 
@@ -5546,7 +5546,7 @@ The exchange of briefs under this subpart does not affect the cross-examination 
 
 The plaintiff must, not later than 2 working days before the trial or hearing, file in the court and serve on every other party to the proceeding a copy of the plaintiff's opening.
 
-[HCR 9.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.16](../2016/225-high-court-rules-2016.md#DLM6951866)
 
 <a id="DLM4874570"></a>
 
@@ -5563,7 +5563,7 @@ The plaintiff must, not later than 2 working days before the trial or hearing, f
 
 (2) On the application of an opposite party, the court or a Registrar may, if it is satisfied that the party who obtained the order under subclause (1) is not implementing the order with due diligence, rescind the order and may make any other order justice requires.
 
-[HCR 9.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.17](../2016/225-high-court-rules-2016.md#DLM6951869)
 
 <a id="DLM4874573"></a>
 
@@ -5574,7 +5574,7 @@ The court or a Registrar may, as a condition of making an order under [rule 9.17
 - (a) the estimated fees and expenses of the examiner, or other person by or before whom the evidence is to be taken; and
 - (b) the costs of any opposite party of and incidental to the taking of the evidence, for the amount the court or Registrar thinks just, but not exceeding the estimated reasonable indemnity costs and disbursements of that opposite party.
 
-[HCR 9.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.18](../2016/225-high-court-rules-2016.md#DLM6951871)
 
 <a id="DLM4874574"></a>
 
@@ -5584,7 +5584,7 @@ The court or a Registrar may, as a condition of making an order under [rule 9.17
 
 (2) If the documents in the proceeding are not sufficient to inform the examiner of the matters to which the examination is to relate, the court must, in the order for examination or in a later order, state those matters.
 
-[HCR 9.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.19](../2016/225-high-court-rules-2016.md#DLM6951872)
 
 <a id="DLM4874575"></a>
 
@@ -5610,7 +5610,7 @@ The court or a Registrar may, as a condition of making an order under [rule 9.17
 
 (8) On application to the Registrar a party may inspect any depositions taken under this rule and make copies of them or extracts from them.
 
-[HCR 9.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.20](../2016/225-high-court-rules-2016.md#DLM6951873)
 
 <a id="DLM4874576"></a>
 
@@ -5620,7 +5620,7 @@ The court or a Registrar may, as a condition of making an order under [rule 9.17
 
 (2) The consent of each of the parties must be attached to the deposition of that person.
 
-[HCR 9.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.21](../2016/225-high-court-rules-2016.md#DLM6951874)
 
 <a id="DLM4874577"></a>
 
@@ -5632,7 +5632,7 @@ When objection is taken to a question to a person being examined before an exami
 - (b) the question, the ground for the objection, the opinion of the examiner, and the answer (if any) to the question must be set out in the deposition of the witness or in a statement attached to the deposition; and
 - (c) the court may, on application by a party, decide the validity of the objection.
 
-[HCR 9.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.22](../2016/225-high-court-rules-2016.md#DLM6951875)
 
 <a id="DLM4874578"></a>
 
@@ -5640,7 +5640,7 @@ When objection is taken to a question to a person being examined before an exami
 
 The report of the examiner may be in [form 26](#DLM6121271).
 
-[HCR 9.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.23](../2016/225-high-court-rules-2016.md#DLM6951876)
 
 <a id="DLM4874579"></a>
 
@@ -5648,7 +5648,7 @@ The report of the examiner may be in [form 26](#DLM6121271).
 
 Depositions taken in accordance with these rules under an order under [rule 9.17](#DLM4874571) may be produced as evidence at the trial of the proceeding and must be received subject to any objection on the ground of admissibility.
 
-[HCR 9.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.24](../2016/225-high-court-rules-2016.md#DLM6951877)
 
 <a id="DLM4874590"></a>
 
@@ -5671,7 +5671,7 @@ Depositions taken in accordance with these rules under an order under [rule 9.17
 
 (3) In this rule, **property** includes any land and any document or other chattel, whether in the control of a party or not.
 
-[HCR 9.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.34](../2016/225-high-court-rules-2016.md#DLM6951889)
 
 <a id="DLM4874593"></a>
 
@@ -5679,7 +5679,7 @@ Depositions taken in accordance with these rules under an order under [rule 9.17
 
 A party applying for an order under [rule 9.25](#DLM4874591) must, so far as practicable, serve notice of the application on each person who would be affected by the order if made.
 
-[HCR 9.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.35](../2016/225-high-court-rules-2016.md#DLM6951891)
 
 <a id="DLM4874594"></a>
 
@@ -5699,7 +5699,7 @@ A party applying for an order under [rule 9.25](#DLM4874591) must, so far as pra
 
 (5) In this rule, **expert**, in relation to a question arising in a proceeding, means a person who has the knowledge or experience of, or in connection with, that question that makes that person’s opinion on it admissible in evidence.
 
-[HCR 9.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.36](../2016/225-high-court-rules-2016.md#DLM6951893)
 
 <a id="DLM4874598"></a>
 
@@ -5707,7 +5707,7 @@ A party applying for an order under [rule 9.25](#DLM4874591) must, so far as pra
 
 The question to be submitted to the court expert and the instructions (if any) given to the court expert must, failing agreement between the parties, be settled by the court.
 
-[HCR 9.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.37](../2016/225-high-court-rules-2016.md#DLM6951896)
 
 <a id="DLM4874599"></a>
 
@@ -5721,7 +5721,7 @@ The question to be submitted to the court expert and the instructions (if any) g
 
 (4) Any part of the court expert’s report not accepted by all the parties must be treated as information furnished to the court and given appropriate weight.
 
-[HCR 9.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.38](../2016/225-high-court-rules-2016.md#DLM6951897)
 
 <a id="DLM4874600"></a>
 
@@ -5737,7 +5737,7 @@ The question to be submitted to the court expert and the instructions (if any) g
 
 (2) The court must settle any matters on which the parties or their solicitors are unable to agree.
 
-[HCR 9.39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.39](../2016/225-high-court-rules-2016.md#DLM6951898)
 
 <a id="DLM4874601"></a>
 
@@ -5750,7 +5750,7 @@ The question to be submitted to the court expert and the instructions (if any) g
 - (a) at the trial; or
 - (b) before an examiner at such time and place as may be specified in the order.
 
-[HCR 9.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.40](../2016/225-high-court-rules-2016.md#DLM6951899)
 
 <a id="DLM4874602"></a>
 
@@ -5770,7 +5770,7 @@ The question to be submitted to the court expert and the instructions (if any) g
 
 (4) Subclauses (2) and (3) do not affect the power of the court to make an order providing for the payment of the court expert’s remuneration as part of the costs of the proceeding.
 
-[HCR 9.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.41](../2016/225-high-court-rules-2016.md#DLM6951900)
 
 <a id="DLM4874603"></a>
 
@@ -5780,13 +5780,13 @@ The question to be submitted to the court expert and the instructions (if any) g
 
 (2) The court must not grant leave under subclause (1) unless the circumstances are exceptional.
 
-[HCR 9.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.42](../2016/225-high-court-rules-2016.md#DLM6951901)
 
 <a id="DLM4874604"></a>
 
 #### 9.34 Expert witness to comply with code of conduct
 
-(1) A party to a proceeding who engages an expert witness must give the expert witness a copy of the code of conduct set out in [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+(1) A party to a proceeding who engages an expert witness must give the expert witness a copy of the code of conduct set out in [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[Schedule 4](../2016/225-high-court-rules-2016.md#DLM6953324) of the High Court Rules.
 
 (2) An expert witness must—
 
@@ -5795,7 +5795,7 @@ The question to be submitted to the court expert and the instructions (if any) g
 
 (3) The evidence of an expert witness who has not complied with subclause (2)(a) may be offered only with the leave of the court.
 
-[HCR 9.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.43](../2016/225-high-court-rules-2016.md#DLM6951902)
 
 <a id="DLM4874605"></a>
 
@@ -5824,7 +5824,7 @@ The question to be submitted to the court expert and the instructions (if any) g
 
 (7) An independent expert appointed under subclause (3) may not give evidence at the hearing unless the parties agree.
 
-[HCR 9.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.44](../2016/225-high-court-rules-2016.md#DLM6951903)
 
 <a id="DLM4874606"></a>
 
@@ -5840,7 +5840,7 @@ The question to be submitted to the court expert and the instructions (if any) g
 
 (3) An expert witness is not precluded from giving evidence on any matter at the hearing simply because the expert witness has participated in the preparation of a joint witness statement under [rule 9.35](#DLM4874605).
 
-[HCR 9.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.45](../2016/225-high-court-rules-2016.md#DLM6951904)
 
 <a id="DLM4874607"></a>
 
@@ -5848,7 +5848,7 @@ The question to be submitted to the court expert and the instructions (if any) g
 
 The court may, at the hearing, direct that the evidence of expert witnesses is given after all or certain factual evidence is given or in a sequence the court thinks best suited to the circumstances of the proceeding.
 
-[HCR 9.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.46](../2016/225-high-court-rules-2016.md#DLM6951905)
 
 <a id="DLM4874608"></a>
 
@@ -5863,7 +5863,7 @@ A person may apply by originating application for an order for the examination o
 - (a) to any estate or interest in property, or to any other relief, to which the person would, in the circumstances alleged to exist, become entitled, on the happening of a future event; and
 - (b) that cannot be established before the happening of the future event.
 
-[HCR 9.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.47](../2016/225-high-court-rules-2016.md#DLM6951907)
 
 <a id="DLM4874610"></a>
 
@@ -5871,7 +5871,7 @@ A person may apply by originating application for an order for the examination o
 
 If the Crown may have an estate or interest in the property or in the right or claim, the applicant may join the Crown as a respondent.
 
-[HCR 9.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.48](../2016/225-high-court-rules-2016.md#DLM6951908)
 
 <a id="DLM4874611"></a>
 
@@ -5879,7 +5879,7 @@ If the Crown may have an estate or interest in the property or in the right or c
 
 An application under [rule 9.38](#DLM4874609) is not to be set down for hearing but the court may make an appropriate order under [rules 9.17 to 9.19](#DLM4874571) for the examination of a witness (whether offered by the applicant or another party).
 
-[HCR 9.49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.49](../2016/225-high-court-rules-2016.md#DLM6951909)
 
 <a id="DLM4874612"></a>
 
@@ -5887,7 +5887,7 @@ An application under [rule 9.38](#DLM4874609) is not to be set down for hearing 
 
 Evidence taken under [rule 9.40](#DLM4874611) may subsequently be offered at the trial of a proceeding to enforce the claim or interest to which it relates and is admissible unless it is inadmissible in whole or in part under the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462).
 
-[HCR 9.50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.50](../2016/225-high-court-rules-2016.md#DLM6951910)
 
 <a id="DLM4874613"></a>
 
@@ -5899,7 +5899,7 @@ Evidence taken under [rule 9.40](#DLM4874611) may subsequently be offered at the
 
 Unless otherwise directed by the court or required or authorised by these rules or by an Act, disputed questions of fact arising at the trial of any proceeding must be determined on evidence given by means of witnesses examined orally in open court.
 
-[HCR 9.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.51](../2016/225-high-court-rules-2016.md#DLM6951912)
 
 <a id="DLM4874615"></a>
 
@@ -5913,7 +5913,7 @@ Unless otherwise directed by the court or required or authorised by these rules 
 
 (4) Upon receiving a written request under this rule, the Registrar must issue the summons requested.
 
-[HCR 9.52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.52](../2016/225-high-court-rules-2016.md#DLM6951913)
 
 <a id="DLM4874617"></a>
 
@@ -5921,7 +5921,7 @@ Unless otherwise directed by the court or required or authorised by these rules 
 
 A witness summons must be served on the witness personally, by leaving a sealed copy of it with the witness, together with any allowances and travelling expenses under the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md).
 
-[HCR 9.53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.53](../2016/225-high-court-rules-2016.md#DLM6951915)
 
 <a id="DLM4874618"></a>
 
@@ -5929,7 +5929,7 @@ A witness summons must be served on the witness personally, by leaving a sealed 
 
 An application for an order under [section 65](../../../act/public/2004/50-corrections-act-2004.md#DLM295481) of the Corrections Act 2004 may be made without notice.
 
-[HCR 9.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.54](../2016/225-high-court-rules-2016.md#DLM6951916)
 
 <a id="DLM4874619"></a>
 
@@ -5939,7 +5939,7 @@ An application for an order under [section 65](../../../act/public/2004/50-corre
 
 (2) Despite an agreement filed under subclause (1), the court may direct that evidence of any disputed fact or issue be given in accordance with [rule 9.42](#DLM4874614).
 
-[HCR 9.55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.55](../2016/225-high-court-rules-2016.md#DLM6951917)
 
 <a id="DLM4874620"></a>
 
@@ -5957,7 +5957,7 @@ An application for an order under [section 65](../../../act/public/2004/50-corre
 
 (3) Subclause (2) is subject to any order made under these rules.
 
-[HCR 9.56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.56](../2016/225-high-court-rules-2016.md#DLM6951918)
 
 <a id="DLM4874621"></a>
 
@@ -5971,7 +5971,7 @@ An application for an order under [section 65](../../../act/public/2004/50-corre
 
 (4) The agreement must set out the facts agreed upon, and the court is entitled to draw any necessary inferences from the agreed facts.
 
-[HCR 9.57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.57](../2016/225-high-court-rules-2016.md#DLM6951920)
 
 <a id="DLM4874622"></a>
 
@@ -5983,7 +5983,7 @@ An application for an order under [section 65](../../../act/public/2004/50-corre
 
 In [rules 9.50 to 9.57](#DLM4874624), unless the context otherwise requires, terms that are defined in the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) have the meanings given to them by that Act.
 
-[HCR 9.58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.58](../2016/225-high-court-rules-2016.md#DLM6951922)
 
 <a id="DLM4874624"></a>
 
@@ -5997,7 +5997,7 @@ In [rules 9.50 to 9.57](#DLM4874624), unless the context otherwise requires, ter
 
 (4) Leave to issue a subpoena for service in Australia must be obtained from the relevant court as defined in [section 154](../../../act/public/2006/69-evidence-act-2006.md#DLM394243) of the Evidence Act 2006 and [rule 9.51](#DLM6117353).
 
-[HCR 9.59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.59](../2016/225-high-court-rules-2016.md#DLM6951923)
 
 <a id="DLM6117353"></a>
 
@@ -6024,15 +6024,15 @@ In [rules 9.50 to 9.57](#DLM4874624), unless the context otherwise requires, ter
 
 (5) As provided in [rule 3.8(4)](#DLM4891500), no document relating to an application under this rule may be searched, inspected, or copied without the leave of a Judge.
 
-[HCR 9.60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.60](../2016/225-high-court-rules-2016.md#DLM6951924)
 
 <a id="DLM4874627"></a>
 
 #### 9.52 Service of subpoena on witness in Australia
 
-Every statement that, in accordance with [section 156](../../../act/public/2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006, is required to accompany a subpoena that is served on a witness in Australia must be in [HCF G 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+Every statement that, in accordance with [section 156](../../../act/public/2006/69-evidence-act-2006.md#DLM394245) of the Evidence Act 2006, is required to accompany a subpoena that is served on a witness in Australia must be in [HCF G 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCF G 28](../2016/225-high-court-rules-2016.md#DLM6953142).
 
-[HCR 9.61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.61](../2016/225-high-court-rules-2016.md#DLM6951928)
 
 <a id="DLM6119684"></a>
 
@@ -6062,7 +6062,7 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 - (a) must send by fax or email to the applicant or the applicant's solicitor, as the case may be, an acknowledgement that the application has been received:
 - (b) may, if the application is not clear or legible, require the applicant or the applicant's solicitor, as the case may be, to transmit the application by fax or email again.
 
-[HCR 9.62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.62](../2016/225-high-court-rules-2016.md#DLM6951929)
 
 <a id="DLM6129586"></a>
 
@@ -6084,7 +6084,7 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 
 (5) A document sent to a fax number in Australia must, unless the contrary is proved, be treated as having been received in a complete and legible condition.
 
-[HCR 9.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.63](../2016/225-high-court-rules-2016.md#DLM6951933)
 
 <details><summary>Amendment history</summary>
 
@@ -6102,15 +6102,15 @@ Every statement that, in accordance with [section 156](../../../act/public/2006/
 
 (3) Subject to the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462), the court must hold a hearing by remote appearance medium if the applicant requests, either in the application or within a reasonable time after the filing of the application, that a hearing be held by remote appearance medium.
 
-[HCR 9.64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.64](../2016/225-high-court-rules-2016.md#DLM6951937)
 
 <a id="DLM4874631"></a>
 
 #### 9.56 Failure to comply with subpoena
 
-A certificate under section 161 of the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) must be in [HCF G 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+A certificate under section 161 of the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) must be in [HCF G 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCF G 29](../2016/225-high-court-rules-2016.md#DLM6953151).
 
-[HCR 9.65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.65](../2016/225-high-court-rules-2016.md#DLM6951940)
 
 <a id="DLM4874633"></a>
 
@@ -6138,7 +6138,7 @@ A certificate under section 161 of the [Evidence Act 2006](../../../act/public/2
 
 (4) In this rule, **evidence** includes the related examination of a person giving evidence.
 
-[HCR 9.67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.67](../2016/225-high-court-rules-2016.md#DLM6951942)
 
 <a id="DLM4874634"></a>
 
@@ -6152,7 +6152,7 @@ A certificate under section 161 of the [Evidence Act 2006](../../../act/public/2
 
 (2) In this subpart, **taker** means the person before whom an affidavit is sworn or an affirmation is made.
 
-[HCR 9.68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.68](../2016/225-high-court-rules-2016.md#DLM6951945)
 
 <a id="DLM4874637"></a>
 
@@ -6165,7 +6165,7 @@ A certificate under section 161 of the [Evidence Act 2006](../../../act/public/2
 
 (2) Within 10 working days after the prescribed date the plaintiff must, subject to [rule 1.9](#DLM4891399), file the plaintiff’s affidavits and serve copies on the other parties.
 
-[HCR 9.69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.69](../2016/225-high-court-rules-2016.md#DLM6951947)
 
 <a id="DLM4874639"></a>
 
@@ -6173,7 +6173,7 @@ A certificate under section 161 of the [Evidence Act 2006](../../../act/public/2
 
 The defendant must, within 10 working days after service of the plaintiff’s affidavits, file the defendant’s affidavits and serve copies of them on the plaintiff and on any other party.
 
-[HCR 9.70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.70](../2016/225-high-court-rules-2016.md#DLM6951950)
 
 <a id="DLM4874640"></a>
 
@@ -6181,7 +6181,7 @@ The defendant must, within 10 working days after service of the plaintiff’s af
 
 Within 10 working days after service on the plaintiff of the defendant’s affidavits, the plaintiff must file the plaintiff’s affidavits in reply and serve copies of them on the defendant and on any other party.
 
-[HCR 9.71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.71](../2016/225-high-court-rules-2016.md#DLM6951951)
 
 <a id="DLM4874641"></a>
 
@@ -6193,7 +6193,7 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 
 (3) An affidavit may not be taken off the file without the leave of the court.
 
-[HCR 9.72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.72](../2016/225-high-court-rules-2016.md#DLM6951952)
 
 <a id="DLM4874642"></a>
 
@@ -6208,7 +6208,7 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 
 (3) An affirmed affidavit must comply with the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552).
 
-[HCR 9.73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.73](../2016/225-high-court-rules-2016.md#DLM6951953)
 
 <a id="DLM4874643"></a>
 
@@ -6222,7 +6222,7 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 
 (4) The party to whom the notice is given is entitled to compel the attendance of the person who has sworn an affidavit for cross-examination in the same way as that party might compel the attendance of a witness to be examined.
 
-[HCR 9.74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.74](../2016/225-high-court-rules-2016.md#DLM6951954)
 
 <a id="DLM4874644"></a>
 
@@ -6235,7 +6235,7 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 - (a) make any orders the court thinks just for the attendance of that person before the court, or before the person named in the order, for the purpose of being examined, and for the production of any documents specified in the order; and
 - (b) impose any terms the court thinks just, as to the examination and the costs of and incidental to the application and examination.
 
-[HCR 9.75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.75](../2016/225-high-court-rules-2016.md#DLM6951955)
 
 <a id="DLM4874645"></a>
 
@@ -6268,7 +6268,7 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 
 (5) This rule does not limit the extent to which [subpart 2](#DLM4874200) of Part 5 applies in respect of affidavits.
 
-[HCR 9.76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.76](../2016/225-high-court-rules-2016.md#DLM6951956)
 
 <a id="DLM4874647"></a>
 
@@ -6289,7 +6289,7 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 
 (3) If the size, shape, or nature of an exhibit makes it impracticable to comply with subclause (1)(b) or (2), that exhibit must have firmly affixed to it a sheet bearing a proper heading, endorsement, and subscription.
 
-[HCR 9.77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.77](../2016/225-high-court-rules-2016.md#DLM6951958)
 
 <a id="DLM4874648"></a>
 
@@ -6302,7 +6302,7 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 - (a) the interlineation or alteration (other than by erasure) must be authenticated by the initials of the taker; or
 - (b) in the case of an erasure, where replacement words or figures are written over the erasure, those words must also be rewritten in the margin and signed or initialled by the taker.
 
-[HCR 9.78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.78](../2016/225-high-court-rules-2016.md#DLM6951959)
 
 <a id="DLM4874649"></a>
 
@@ -6310,7 +6310,7 @@ Within 10 working days after service on the plaintiff of the defendant’s affid
 
 The court may receive any affidavit sworn or affirmed for the purpose of being used in any proceeding, despite any defect by misdescription of parties in the title or statement by the taker, or any other irregularity in its form, and may direct that a note be made on the document that it has been so received.
 
-[HCR 9.79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.79](../2016/225-high-court-rules-2016.md#DLM6951960)
 
 <a id="DLM4874650"></a>
 
@@ -6318,7 +6318,7 @@ The court may receive any affidavit sworn or affirmed for the purpose of being u
 
 Every service copy of an affidavit must be legible and, when practicable, include legible copies of all exhibits.
 
-[HCR 9.80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.80](../2016/225-high-court-rules-2016.md#DLM6951961)
 
 <a id="DLM4874651"></a>
 
@@ -6326,7 +6326,7 @@ Every service copy of an affidavit must be legible and, when practicable, includ
 
 An affidavit may be sworn or affirmed on any day, including Sunday.
 
-[HCR 9.81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.81](../2016/225-high-court-rules-2016.md#DLM6951962)
 
 <a id="DLM4874652"></a>
 
@@ -6337,7 +6337,7 @@ A person may make an affidavit on behalf of a corporation or body of persons emp
 - (a) knows the relevant facts; and
 - (b) is authorised to make the affidavit.
 
-[HCR 9.82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.82](../2016/225-high-court-rules-2016.md#DLM6951963)
 
 <a id="DLM4874653"></a>
 
@@ -6345,7 +6345,7 @@ A person may make an affidavit on behalf of a corporation or body of persons emp
 
 In an affidavit made by 2 or more persons, the names of each of those persons must be inserted in the statement by the taker. If, however, the affidavit of those persons is sworn (or affirmed) at the same time before the same person, it is sufficient to state that it was sworn (or affirmed) by both (or all) of the “persons named above”.
 
-[HCR 9.83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.83](../2016/225-high-court-rules-2016.md#DLM6951964)
 
 <a id="DLM4874654"></a>
 
@@ -6357,7 +6357,7 @@ If it appears to the taker that the person making the affidavit is wholly or par
 - (b) that the person appeared perfectly to understand the affidavit; and
 - (c) that the person wrote his or her signature or made his or her mark in the presence of the taker.
 
-[HCR 9.84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.84](../2016/225-high-court-rules-2016.md#DLM6951965)
 
 <a id="DLM4874655"></a>
 
@@ -6384,7 +6384,7 @@ If it appears to the taker that the person making the affidavit is wholly or par
 
 **solicitor** means a person enrolled as a barrister and solicitor of the High Court.
 
-[HCR 9.85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.85](../2016/225-high-court-rules-2016.md#DLM6951966)
 
 <details><summary>Amendment history</summary>
 
@@ -6408,7 +6408,7 @@ If it appears to the taker that the person making the affidavit is wholly or par
 
 (4) Nothing in this rule affects the administering of oaths under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552).
 
-[HCR 9.86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.86](../2016/225-high-court-rules-2016.md#DLM6951971)
 
 <a id="DLM4874661"></a>
 
@@ -6423,7 +6423,7 @@ In [rules 9.78](#DLM4874663) and [9.79](#DLM4874664), **authenticated deposition
   - (ii) sealed with an official or public seal or with the seal of a Minister of State, or with the seal of a department or an official of the government exercising authority in the place in which the statement is made; or
   - (iii) endorsed with or accompanied by a certificate, given by a person having authority under the law in force in the place in which the statement is made to give the certificate, that the statement complies with the requirements of the law in force in that place and that, under that law, the maker of the statement is liable to punishment if the statement is false.
 
-[HCR 9.87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.87](../2016/225-high-court-rules-2016.md#DLM6951972)
 
 <a id="DLM4874663"></a>
 
@@ -6431,7 +6431,7 @@ In [rules 9.78](#DLM4874663) and [9.79](#DLM4874664), **authenticated deposition
 
 Evidence that may, under these rules, be given by affidavit, may be given in an authenticated deposition.
 
-[HCR 9.88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.88](../2016/225-high-court-rules-2016.md#DLM6951974)
 
 <a id="DLM4874664"></a>
 
@@ -6441,7 +6441,7 @@ Evidence that may, under these rules, be given by affidavit, may be given in an 
 
 (2) [Rule 9.78](#DLM4874663) and this rule do not affect [rules 9.17 to 9.24](#DLM4874571).
 
-[HCR 9.89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 9.89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 9.89](../2016/225-high-court-rules-2016.md#DLM6951975)
 
 <a id="DLM6115720"></a>
 
@@ -6632,7 +6632,7 @@ SR 2009/257 [r 2.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (3) When the court orders a change of venue, it may direct that all subsequent steps in the proceeding be taken at the place where the trial is to take place.
 
-[HCR 10.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.1](../2016/225-high-court-rules-2016.md#DLM6951978)
 
 <a id="DLM4890222"></a>
 
@@ -6644,7 +6644,7 @@ SR 2009/257 [r 2.54](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 The court may, before or at the trial, if it is in the interests of justice, postpone or adjourn the trial for any time, to any place, and upon any terms it thinks just.
 
-[HCR 10.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.2](../2016/225-high-court-rules-2016.md#DLM6951981)
 
 <a id="DLM4890224"></a>
 
@@ -6652,7 +6652,7 @@ The court may, before or at the trial, if it is in the interests of justice, pos
 
 A proceeding must be tried before a Judge alone.
 
-[HCR 10.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.3](../2016/225-high-court-rules-2016.md#DLM6951982)
 
 <a id="DLM4890225"></a>
 
@@ -6660,7 +6660,7 @@ A proceeding must be tried before a Judge alone.
 
 When justice requires, the court may order separate trials of causes of action, and it may also direct the sequence of the separate trials and make any supplementary order that is just.
 
-[HCR 10.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.4](../2016/225-high-court-rules-2016.md#DLM6951983)
 
 <a id="DLM4890227"></a>
 
@@ -6670,7 +6670,7 @@ When justice requires, the court may order separate trials of causes of action, 
 
 (2) The court may order the proceeding to be reinstated on good cause shown by either party and on any terms it thinks just.
 
-[HCR 10.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.6](../2016/225-high-court-rules-2016.md#DLM6951985)
 
 <a id="DLM4890228"></a>
 
@@ -6678,7 +6678,7 @@ When justice requires, the court may order separate trials of causes of action, 
 
 If the plaintiff appears and the defendant does not, the plaintiff must prove the cause of action so far as the burden of proof lies on the plaintiff.
 
-[HCR 10.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.7](../2016/225-high-court-rules-2016.md#DLM6951986)
 
 <a id="DLM4890229"></a>
 
@@ -6689,7 +6689,7 @@ If the defendant appears but the plaintiff does not, the defendant,—
 - (a) if the claim is not admitted, is entitled to judgment dismissing the proceeding; and
 - (b) if there is a counterclaim, must prove it so far as the burden of proof lies on the defendant.
 
-[HCR 10.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.8](../2016/225-high-court-rules-2016.md#DLM6951987)
 
 <a id="DLM4890230"></a>
 
@@ -6697,7 +6697,7 @@ If the defendant appears but the plaintiff does not, the defendant,—
 
 Any judgment obtained when one party does not appear at the trial may be set aside or varied by the court on any terms that are just if there has been, or may have been, a miscarriage of justice.
 
-[HCR 10.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.9](../2016/225-high-court-rules-2016.md#DLM6951988)
 
 <a id="DLM4890231"></a>
 
@@ -6716,7 +6716,7 @@ Any judgment obtained when one party does not appear at the trial may be set asi
 - (a) to any directions given under [rule 7.2](#DLM6119980), [7.4](#DLM6119971), or [7.5](#DLM6119613); and
 - (b) to the provisions of any Act.
 
-[HCR 10.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.10](../2016/225-high-court-rules-2016.md#DLM6951989)
 
 <a id="DLM4890233"></a>
 
@@ -6738,7 +6738,7 @@ The court may order that 2 or more proceedings be consolidated on terms it think
   - (vi) the same series of events and the same series of transactions; or
 - (c) that for some other reason it is desirable to make an order under this rule.
 
-[HCR 10.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.12](../2016/225-high-court-rules-2016.md#DLM6951993)
 
 <a id="DLM4890235"></a>
 
@@ -6751,7 +6751,7 @@ The court may order that 2 or more proceedings be consolidated on terms it think
   - (i) is pending in the court in the exercise of its admiralty jurisdiction; or
   - (ii) is brought under the provisions of an Act conferring special jurisdiction on the court.
 
-[HCR 10.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.13](../2016/225-high-court-rules-2016.md#DLM6951994)
 
 <a id="DLM4890236"></a>
 
@@ -6763,7 +6763,7 @@ The court may order that 2 or more proceedings be consolidated on terms it think
 
 In [rules 10.21 to 10.26](#DLM4890239), **question** includes any question or issue in any proceeding, whether of fact or of law or partly of fact and partly of law, and whether raised by pleadings, agreement of parties, or otherwise.
 
-[HCR 10.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.14](../2016/225-high-court-rules-2016.md#DLM6951996)
 
 <a id="DLM4890239"></a>
 
@@ -6774,7 +6774,7 @@ The court may, whether or not the decision will dispose of the proceeding, make 
 - (a) the decision of any question separately from any other question, before, at, or after any trial or further trial in the proceeding; and
 - (b) the formulation of the question for decision and, if thought necessary, the statement of a case.
 
-[HCR 10.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.15](../2016/225-high-court-rules-2016.md#DLM6951998)
 
 <a id="DLM4890241"></a>
 
@@ -6786,7 +6786,7 @@ The court may, whether or not the decision will dispose of the proceeding, make 
 
 (3) Where an agreement is made under subclause (1) before a case is stated, the terms of the agreement must be set out in the case stated.
 
-[HCR 10.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.17](../2016/225-high-court-rules-2016.md#DLM6952000)
 
 <a id="DLM4890242"></a>
 
@@ -6797,7 +6797,7 @@ When any question is decided under an order made under [rule 10.21](#DLM4890239)
 - (a) cause the decision to be recorded; or
 - (b) direct the entry of an appropriate declaratory judgment or order.
 
-[HCR 10.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.18](../2016/225-high-court-rules-2016.md#DLM6952001)
 
 <a id="DLM4890243"></a>
 
@@ -6814,7 +6814,7 @@ When any question is decided under an order made under [rule 10.21](#DLM4890239)
 - (b) direct the entry of any judgment; or
 - (c) make any other order.
 
-[HCR 10.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.19](../2016/225-high-court-rules-2016.md#DLM6952002)
 
 <a id="DLM4890244"></a>
 
@@ -6826,7 +6826,7 @@ A case stated under an order under [rule 10.21](#DLM4890239) must—
 - (b) state concisely any facts, and attach any documents that are necessary to enable the court to hear and decide the questions arising on the case stated; and
 - (c) state the questions and matters to be decided.
 
-[HCR 10.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.20](../2016/225-high-court-rules-2016.md#DLM6952003)
 
 <a id="DLM4890245"></a>
 
@@ -6837,7 +6837,7 @@ If a case stated does not state the facts and documents sufficiently to enable t
 - (a) with the consent of all parties interested, amend the case stated; or
 - (b) receive evidence, make findings of fact, and amend the case stated in accordance with the findings of fact of the court.
 
-[HCR 10.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)HCR 10.21
 
 <a id="DLM4890246"></a>
 
@@ -6849,7 +6849,7 @@ If a case stated does not state the facts and documents sufficiently to enable t
 
 At the request of the court, the Solicitor-General must appoint counsel to appear and be heard as counsel assisting the court.
 
-[HCR 10.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 10.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 10.22](../2016/225-high-court-rules-2016.md#DLM6952006)
 
 <a id="DLM4890248"></a>
 
@@ -6874,7 +6874,7 @@ In this Part,—
 - (a) the written reasons given by a Judge for his or her decision; or
 - (b) when the Judge gives reasons orally, a report, approved by the Judge, of those reasons.
 
-[HCR 11.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.1](../2016/225-high-court-rules-2016.md#DLM6952027)
 
 <a id="DLM4890257"></a>
 
@@ -6887,7 +6887,7 @@ A judgment may—
 - (c) deal with any question or issue; or
 - (d) order any accounts, inquiries, acts, or steps that the court considers necessary.
 
-[HCR 11.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.2](../2016/225-high-court-rules-2016.md#DLM6952034)
 
 <a id="DLM4890258"></a>
 
@@ -6905,7 +6905,7 @@ A judgment may—
 - (a) to be present when the judgment is given; or
 - (b) to hear the Judge give the judgment, for example, by telephone, telephone conference call, or video link.
 
-[HCR 11.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.3](../2016/225-high-court-rules-2016.md#DLM6952035)
 
 <a id="DLM4890259"></a>
 
@@ -6915,7 +6915,7 @@ A judgment may—
 
 (2) A written judgment is given at the delivery time directed or nominated under [rule 11.5](#DLM4890260).
 
-[HCR 11.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.4](../2016/225-high-court-rules-2016.md#DLM6952036)
 
 <a id="DLM4890260"></a>
 
@@ -6926,7 +6926,7 @@ The **delivery time** of a written judgment is—
 - (a) the date and time directed by the Judge responsible for it; or
 - (b) if no direction is given under paragraph (a), a date and time nominated by the Registrar under [rule 11.14](#DLM4890271).
 
-[HCR 11.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.5](../2016/225-high-court-rules-2016.md#DLM6952037)
 
 <a id="DLM4890262"></a>
 
@@ -6936,7 +6936,7 @@ The **delivery time** of a written judgment is—
 
 (2) [Forms 32 to 35](#DLM6121968) must be used, as appropriate.
 
-[HCR 11.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 12.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 11.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.6](../2016/225-high-court-rules-2016.md#DLM6952039); SR 2009/257 [r 12.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4890263"></a>
 
@@ -6944,7 +6944,7 @@ The **delivery time** of a written judgment is—
 
 Duplicates of a judgment, with the word duplicate on the front page, may be issued to any party.
 
-[HCR 11.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.7](../2016/225-high-court-rules-2016.md#DLM6952042)
 
 <a id="DLM4890264"></a>
 
@@ -6957,7 +6957,7 @@ Duplicates of a judgment, with the word duplicate on the front page, may be issu
 - (a) subclause (1) does not apply; and
 - (b) a Judge who is sitting on the trial of the proceeding or issue becomes incapable of giving judgment or dies.
 
-[HCR 11.8(1), (3)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.8(1), (3)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.8(1), (3)–(5)](../2016/225-high-court-rules-2016.md#DLM6952043)
 
 <a id="DLM4890265"></a>
 
@@ -6965,7 +6965,7 @@ Duplicates of a judgment, with the word duplicate on the front page, may be issu
 
 A Judge may recall a judgment given orally or in writing at any time before a formal record of it is drawn up and sealed.
 
-[HCR 11.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.9](../2016/225-high-court-rules-2016.md#DLM6952044)
 
 <a id="DLM4890266"></a>
 
@@ -6981,7 +6981,7 @@ A Judge may recall a judgment given orally or in writing at any time before a fo
 - (a) on its or his or her own initiative; or
 - (b) on an interlocutory application.
 
-[HCR 11.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.10](../2016/225-high-court-rules-2016.md#DLM6952045)
 
 <a id="DLM4890267"></a>
 
@@ -7007,7 +7007,7 @@ A Judge may recall a judgment given orally or in writing at any time before a fo
 - (a) every other party who has given an address for service; and
 - (b) any other person who, although not a party, is affected by the judgment.
 
-[HCR 11.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.11](../2016/225-high-court-rules-2016.md#DLM6952047)
 
 <a id="DLM4890269"></a>
 
@@ -7017,7 +7017,7 @@ A Judge may recall a judgment given orally or in writing at any time before a fo
 
 (2) [Rule 11.13](#DLM4890270) overrides subclause (1).
 
-[HCR 11.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.12](../2016/225-high-court-rules-2016.md#DLM6952049)
 
 <a id="DLM4890270"></a>
 
@@ -7025,7 +7025,7 @@ A Judge may recall a judgment given orally or in writing at any time before a fo
 
 A step may be taken on a judgment before it is sealed only with the leave of a Judge.
 
-[HCR 11.13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.13(1)](../2016/225-high-court-rules-2016.md#DLM6952050)
 
 <a id="DLM4890271"></a>
 
@@ -7049,7 +7049,7 @@ A step may be taken on a judgment before it is sealed only with the leave of a J
 
 (6) A failure by the Registrar to comply with any of subclauses (3) to (5) does not affect a judgment’s validity or its delivery time.
 
-[HCR 11.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.14](../2016/225-high-court-rules-2016.md#DLM6952051)
 
 <a id="DLM4890278"></a>
 
@@ -7061,7 +7061,7 @@ A step may be taken on a judgment before it is sealed only with the leave of a J
 
 The court may give the conduct of the proceeding after judgment to whichever party the court thinks proper, if the court makes an order under [rule 11.2(d)](#DLM4890257).
 
-[HCR 11.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.20](../2016/225-high-court-rules-2016.md#DLM6952059)
 
 <a id="DLM4890280"></a>
 
@@ -7078,7 +7078,7 @@ The court may give the conduct of the proceeding after judgment to whichever par
 - (b) an order for the dismissal of the proceeding:
 - (c) an order giving the conduct of the proceeding to another party.
 
-[HCR 11.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.21](../2016/225-high-court-rules-2016.md#DLM6952060)
 
 <a id="DLM4890281"></a>
 
@@ -7101,7 +7101,7 @@ The court may give the conduct of the proceeding after judgment to whichever par
 - (a) give all necessary directions, including directions in relation to the transfer or conveyance of the property sold; and
 - (b) appoint a person to sign any documents required to transfer or convey to the purchaser the property sold.
 
-[HCR 11.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.22](../2016/225-high-court-rules-2016.md#DLM6952061)
 
 <a id="DLM4890282"></a>
 
@@ -7109,7 +7109,7 @@ The court may give the conduct of the proceeding after judgment to whichever par
 
 The plaintiff is entitled to judgment on the cause of action for the balance of his or her claim, after deducting the amount of the counterclaim proved by the defendant, if a counterclaim is proved to an amount less than that recovered on the cause of action.
 
-[HCR 11.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.23](../2016/225-high-court-rules-2016.md#DLM6952062)
 
 <a id="DLM4890283"></a>
 
@@ -7117,7 +7117,7 @@ The plaintiff is entitled to judgment on the cause of action for the balance of 
 
 The defendant is entitled to judgment for the excess if a counterclaim is proved to an amount exceeding that recovered on the cause of action.
 
-[HCR 11.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.24](../2016/225-high-court-rules-2016.md#DLM6952063)
 
 <a id="DLM4890284"></a>
 
@@ -7132,7 +7132,7 @@ The defendant is entitled to judgment for the excess if a counterclaim is proved
 
 (2) Leave must not be granted under subclause (1) if the set-off would prejudice any solicitor’s lien for costs in the particular proceeding against which the set-off is sought.
 
-[HCR 11.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.25](../2016/225-high-court-rules-2016.md#DLM6952064)
 
 <a id="DLM4890285"></a>
 
@@ -7151,7 +7151,7 @@ The defendant is entitled to judgment for the excess if a counterclaim is proved
 
 (3) This rule applies, with all necessary modifications, whenever a fourth or subsequent party notice is issued.
 
-[HCR 11.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.26](../2016/225-high-court-rules-2016.md#DLM6952065)
 
 <a id="DLM4890286"></a>
 
@@ -7159,7 +7159,7 @@ The defendant is entitled to judgment for the excess if a counterclaim is proved
 
 A judgment debt carries interest as provided in [section 65A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
 
-[HCR 11.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.27](../2016/225-high-court-rules-2016.md#DLM6952066)
 
 <a id="DLM4890287"></a>
 
@@ -7171,7 +7171,7 @@ A judgment debt carries interest as provided in [section 65A](https://github.com
 
 (3) Despite subclause (2), the court may order satisfaction to be entered upon proof that the judgment has been satisfied.
 
-[HCR 11.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 11.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 11.28](../2016/225-high-court-rules-2016.md#DLM6952067)
 
 <a id="DLM6129112"></a>
 
@@ -7235,7 +7235,7 @@ SR 1992/109 [r 494](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 [Rules 12.2 to 12.16](#DLM4890290) apply to all proceedings except proceedings under [Part 17](#DLM6119659) or [18](#DLM6119661) (appeals) and except where otherwise provided in any enactment.
 
-[HCR 12.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.1](../2016/225-high-court-rules-2016.md#DLM6952069)
 
 <a id="DLM4890290"></a>
 
@@ -7245,7 +7245,7 @@ SR 1992/109 [r 494](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) The court may give judgment against a plaintiff if the defendant satisfies the court that none of the causes of action in the plaintiff’s statement of claim can succeed.
 
-[HCR 12.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.2](../2016/225-high-court-rules-2016.md#DLM6952070)
 
 <a id="DLM4890291"></a>
 
@@ -7253,13 +7253,13 @@ SR 1992/109 [r 494](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 The court may give judgment on the issue of liability, and direct a trial of the issue of amount (at the time and place it thinks just), if the party applying for summary judgment satisfies the court that the only issue to be tried is one about the amount claimed.
 
-[HCR 12.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.3](../2016/225-high-court-rules-2016.md#DLM6952072)
 
 <a id="DLM4890292"></a>
 
 #### 12.4 Interlocutory application for summary judgment
 
-(1) Application for judgment under [rule 12.2](#DLM4890290) or [12.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) must be made by interlocutory application.
+(1) Application for judgment under [rule 12.2](#DLM4890290) or [12.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[12.3](#DLM4890291) must be made by interlocutory application.
 
 (2) An application by a plaintiff may be made at or after the time when the statement of claim is served on the defendant until the expiry of 10 working days after the date on which the statement of defence is served on the plaintiff, or later by leave of the court.
 
@@ -7282,7 +7282,7 @@ The court may give judgment on the issue of liability, and direct a trial of the
 - (b) if given by or on behalf of the plaintiff, must verify the allegations in the statement of claim to which it is alleged that the defendant has no defence, and must depose to the belief of the person making the affidavit that the defendant has no defence to the allegations and set out the grounds of that belief:
 - (c) if given by or on behalf of the defendant, must show why none of the causes of action in the plaintiff’s statement of claim can succeed.
 
-[HCR 12.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.4](../2016/225-high-court-rules-2016.md#DLM6952073)
 
 <details><summary>Amendment history</summary>
 
@@ -7296,7 +7296,7 @@ The court may give judgment on the issue of liability, and direct a trial of the
 
 A plaintiff who makes an application under [rule 12.2](#DLM4890290) or [12.3](#DLM4890291) must serve the documents specified in [rule 12.4(5)](#DLM4890292) on a defendant who is overseas not less than 25 working days before the date for hearing the application.
 
-[HCR 12.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.5](../2016/225-high-court-rules-2016.md#DLM6952075)
 
 <a id="DLM4890294"></a>
 
@@ -7304,7 +7304,7 @@ A plaintiff who makes an application under [rule 12.2](#DLM4890290) or [12.3](#D
 
 [Rule 5.26](#DLM4874228) does not apply to a proceeding under [Part 12](#DLM4890288).
 
-[HCR 12.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.6](../2016/225-high-court-rules-2016.md#DLM6952078)
 
 <a id="DLM4890295"></a>
 
@@ -7314,7 +7314,7 @@ A plaintiff who makes an application under [rule 12.2](#DLM4890290) or [12.3](#D
 
 (2) [Rule 12.5](#DLM4890293) overrides this rule.
 
-[HCR 12.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.7](../2016/225-high-court-rules-2016.md#DLM6952079)
 
 <a id="DLM4890296"></a>
 
@@ -7326,7 +7326,7 @@ If the documents specified in [rule 12.4(5)](#DLM4890292) have not been served w
 - (b) inserting a new date; and
 - (c) initialling the new date in the margin opposite the alteration.
 
-[HCR 12.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.8](../2016/225-high-court-rules-2016.md#DLM6952081)
 
 <a id="DLM4890297"></a>
 
@@ -7346,7 +7346,7 @@ If the documents specified in [rule 12.4(5)](#DLM4890292) have not been served w
 
 (4) [Rule 7.17(2) and (3)](#DLM4980720) applies, with all necessary modifications, to a notice of opposition filed under subclause (1)(a).
 
-[HCR 12.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.9](../2016/225-high-court-rules-2016.md#DLM6952082)
 
 <a id="DLM4890299"></a>
 
@@ -7354,7 +7354,7 @@ If the documents specified in [rule 12.4(5)](#DLM4890292) have not been served w
 
 A defendant who has filed both a notice of opposition and an affidavit under [rule 12.9](#DLM4890297) may, in addition, file a statement of defence in the registry of the court in which the notice of opposition and the affidavit were filed.
 
-[HCR 12.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.10](../2016/225-high-court-rules-2016.md#DLM6952084)
 
 <a id="DLM4890300"></a>
 
@@ -7367,7 +7367,7 @@ A defendant who has filed both a notice of opposition and an affidavit under [ru
 - (a) must be limited to new matters in the affidavit filed by the party opposing the application; and
 - (b) must be filed in the court and served on the party opposing the application not later than 1 pm on the last working day before the date for hearing the application.
 
-[HCR 12.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.11](../2016/225-high-court-rules-2016.md#DLM6952085)
 
 <a id="DLM4890301"></a>
 
@@ -7380,7 +7380,7 @@ A defendant who has filed both a notice of opposition and an affidavit under [ru
 - (a) may give judgment for the amount that appears just on any terms it thinks just; or
 - (b) may dismiss the application and give directions under subclause (1).
 
-[HCR 12.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.12](../2016/225-high-court-rules-2016.md#DLM6952086)
 
 <a id="DLM4890302"></a>
 
@@ -7390,7 +7390,7 @@ A defendant who has filed both a notice of opposition and an affidavit under [ru
 
 (2) [Rule 12.12(1)](#DLM4890301) overrides this rule.
 
-[HCR 12.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.13](../2016/225-high-court-rules-2016.md#DLM6952087)
 
 <a id="DLM4890303"></a>
 
@@ -7398,7 +7398,7 @@ A defendant who has filed both a notice of opposition and an affidavit under [ru
 
 A judgment given against a party who does not appear at the hearing of an application for judgment under [rule 12.2](#DLM4890290) or [12.3](#DLM4890291) may be set aside or varied by the court on any terms it thinks just if it appears to the court that there has been, or may have been, a miscarriage of justice.
 
-[HCR 12.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.14](../2016/225-high-court-rules-2016.md#DLM6952088)
 
 <a id="DLM4890304"></a>
 
@@ -7411,7 +7411,7 @@ A judgment given against a party who does not appear at the hearing of an applic
 
 (2) The court may give directions about the future conduct of the proceeding after an application for judgment under [rule 12.2](#DLM4890290) or [12.3](#DLM4890291) is discontinued.
 
-[HCR 12.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.15](../2016/225-high-court-rules-2016.md#DLM6952089)
 
 <a id="DLM4890305"></a>
 
@@ -7419,7 +7419,7 @@ A judgment given against a party who does not appear at the hearing of an applic
 
 [Rules 12.1 to 12.15](#DLM4890289) apply, with all necessary modifications, to counterclaims and to claims against third parties.
 
-[HCR 12.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 12.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 12.16](../2016/225-high-court-rules-2016.md#DLM6952090)
 
 <a id="DLM4915600"></a>
 
@@ -7434,7 +7434,7 @@ In this Part, **unlawful occupier** means a person who—
 - (a) occupies or continues to occupy land of the plaintiff without the licence or consent of the plaintiff or the plaintiff’s predecessor in title or in any other circumstances where [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act applies; and
 - (b) is not a tenant or subtenant holding over after the termination of a tenancy or subtenancy.
 
-[HCR 13.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 13.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 13.1](../2016/225-high-court-rules-2016.md#DLM6952092)
 
 <a id="DLM4915603"></a>
 
@@ -7444,7 +7444,7 @@ In this Part, **unlawful occupier** means a person who—
 
 (2) This Part does not affect the application of [Part 12](#DLM4890288) (summary judgment) to a proceeding for the recovery of land.
 
-[HCR 13.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 13.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 13.2](../2016/225-high-court-rules-2016.md#DLM6952094)
 
 <a id="DLM4915604"></a>
 
@@ -7456,7 +7456,7 @@ In this Part, **unlawful occupier** means a person who—
 
 (3) Subclause (1) is subject to subclause (2).
 
-[HCR 13.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 13.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 13.3](../2016/225-high-court-rules-2016.md#DLM6952095)
 
 <a id="DLM4915605"></a>
 
@@ -7468,7 +7468,7 @@ The plaintiff must file with the statement of claim an affidavit that—
 - (b) states the circumstances in which the land has been occupied without licence or consent and in which the claim for recovery of the land arises; and
 - (c) if no person is named as defendant in the statement of claim, states that the plaintiff does not know the name of any of the unlawful occupiers.
 
-[HCR 13.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 13.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 13.4](../2016/225-high-court-rules-2016.md#DLM6952096)
 
 <a id="DLM4915606"></a>
 
@@ -7488,7 +7488,7 @@ The plaintiff must file with the statement of claim an affidavit that—
 - (a) by affixing to some conspicuous part of the land the documents required to be served under subclause (1); and
 - (b) if practicable, by leaving in the letterbox or other receptacle for mail on the land the documents required to be served under subclause (1) (those documents must be enclosed in a sealed envelope addressed to “The Occupiers”).
 
-[HCR 13.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 13.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 13.5](../2016/225-high-court-rules-2016.md#DLM6952097)
 
 <a id="DLM4915607"></a>
 
@@ -7496,7 +7496,7 @@ The plaintiff must file with the statement of claim an affidavit that—
 
 Despite [rule 5.49(2)(b)](#DLM4874259), if service is effected in accordance with [rule 13.5(3)](#DLM4915606), the statement of defence must be filed within 25 working days after the day on which that service is effected.
 
-[HCR 13.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 13.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 13.6](../2016/225-high-court-rules-2016.md#DLM6952098)
 
 <a id="DLM4915608"></a>
 
@@ -7504,7 +7504,7 @@ Despite [rule 5.49(2)(b)](#DLM4874259), if service is effected in accordance wit
 
 A Judge may order that an unlawful occupier who is not a defendant be made a defendant or be added as a defendant.
 
-[HCR 13.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 13.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 13.7](../2016/225-high-court-rules-2016.md#DLM6952099)
 
 <a id="DLM4915609"></a>
 
@@ -7512,7 +7512,7 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 
 [Rule 15.8](#DLM4896114) (which allows the plaintiff to seal judgment immediately upon certain defaults by the defendant) does not apply to proceedings to which this Part applies.
 
-[HCR 13.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 13.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 13.8](../2016/225-high-court-rules-2016.md#DLM6952100)
 
 <a id="DLM4915610"></a>
 
@@ -7522,7 +7522,7 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 
 (2) An application for leave under subclause (1) may be made without notice unless a Judge otherwise directs.
 
-[HCR 13.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 13.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 13.9](../2016/225-high-court-rules-2016.md#DLM6952101)
 
 <a id="DLM4908700"></a>
 
@@ -7542,7 +7542,7 @@ A Judge may order that an unlawful occupier who is not a defendant be made a def
 
 (3) The provisions of any Act override subclauses (1) and (2).
 
-[HCR 14.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.1](../2016/225-high-court-rules-2016.md#DLM6952104); SR 2009/257 [r 4.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908702"></a>
 
@@ -7558,7 +7558,7 @@ The following general principles apply to the determination of costs:
 - (f) an award of costs should not exceed the costs incurred by the party claiming costs:
 - (g) so far as possible the determination of costs should be predictable and expeditious.
 
-[HCR 14.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.2](../2016/225-high-court-rules-2016.md#DLM6952105); SR 2009/257 [r 4.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908703"></a>
 
@@ -7578,7 +7578,7 @@ The following general principles apply to the determination of costs:
 
 (4) Unless the court otherwise directs, subclause (3) applies to a proceeding even if the court has, under subclause (2), determined the category of the proceeding.
 
-[HCR 14.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.3](../2016/225-high-court-rules-2016.md#DLM6952106); SR 2009/257 [r 4.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908705"></a>
 
@@ -7589,7 +7589,7 @@ For the purposes of [rule 14.2(c)](#DLM4908702), the appropriate daily recovery 
 - (a) are the rates specified in [Schedule 5](#DLM6122259); and
 - (b) must be applied to those categories.
 
-[HCR 14.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.4](../2016/225-high-court-rules-2016.md#DLM6952108); SR 2009/257 [r 4.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908706"></a>
 
@@ -7607,7 +7607,7 @@ For the purposes of [rule 14.2(c)](#DLM4908702), the appropriate daily recovery 
 - (b) to band B, if a normal amount of time for the particular step is considered reasonable; or
 - (c) to band C, if a comparatively large amount of time is considered reasonable.
 
-[HCR 14.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.5](../2016/225-high-court-rules-2016.md#DLM6952109); SR 2009/257 [r 4.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908707"></a>
 
@@ -7641,7 +7641,7 @@ For the purposes of [rule 14.2(c)](#DLM4908702), the appropriate daily recovery 
 - (e) the party claiming costs is entitled to indemnity costs under a contract or deed; or
 - (f) some other reason exists that justifies the court making an order for indemnity costs despite the principle that the determination of costs should be predictable and expeditious.
 
-[HCR 14.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.6](../2016/225-high-court-rules-2016.md#DLM6952110); SR 2009/257 [r 4.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908711"></a>
 
@@ -7661,7 +7661,7 @@ Despite [rules 14.2 to 14.5](#DLM4908702), the court may refuse to make an order
   - (v) failing, without reasonable justification, to accept an offer of settlement, whether in the form of an offer under [rule 14.10](#DLM4908715) or some other offer to settle or dispose of the proceeding; or
 - (f) some other reason exists that justifies the court refusing costs or reducing costs despite the principle that the determination of costs should be predictable and expeditious.
 
-[HCR 14.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.7](../2016/225-high-court-rules-2016.md#DLM6952113); SR 2009/257 [r 4.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908713"></a>
 
@@ -7676,7 +7676,7 @@ Despite [rules 14.2 to 14.5](#DLM4908702), the court may refuse to make an order
 
 (3) This rule does not apply to an application for summary judgment.
 
-[HCR 14.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.8](../2016/225-high-court-rules-2016.md#DLM6952114); SR 2009/257 [r 4.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908714"></a>
 
@@ -7684,7 +7684,7 @@ Despite [rules 14.2 to 14.5](#DLM4908702), the court may refuse to make an order
 
 Costs may be determined by a Judge other than the Judge who heard the matter to which the costs relate, if the Judge who heard the matter to which the costs relate is not available conveniently to make the determination.
 
-[HCR 14.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.9](../2016/225-high-court-rules-2016.md#DLM6952115); SR 2009/257 [r 4.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908715"></a>
 
@@ -7697,7 +7697,7 @@ Costs may be determined by a Judge other than the Judge who heard the matter to 
 
 (2) The fact that the offer has been made must not be communicated to the court until the question of costs is to be decided.
 
-[HCR 14.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.10](../2016/225-high-court-rules-2016.md#DLM6952116); SR 2009/257 [r 4.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908716"></a>
 
@@ -7721,7 +7721,7 @@ Costs may be determined by a Judge other than the Judge who heard the matter to 
 - (a) does not fall within subclause (3)(a) or (b); and
 - (b) is close to the value or benefit of the judgment obtained by party B.
 
-[HCR 14.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.11](../2016/225-high-court-rules-2016.md#DLM6952117); SR 2009/257 [r 4.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908719"></a>
 
@@ -7749,7 +7749,7 @@ Costs may be determined by a Judge other than the Judge who heard the matter to 
 
 (3) A Judge may direct a Registrar to exercise the powers of the court under this rule.
 
-[HCR 14.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.12](../2016/225-high-court-rules-2016.md#DLM6952120); SR 2009/257 [r 4.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908721"></a>
 
@@ -7757,7 +7757,7 @@ Costs may be determined by a Judge other than the Judge who heard the matter to 
 
 The liability of each of 2 or more parties ordered to pay costs is joint and several, unless the court otherwise directs.
 
-[HCR 14.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.14](../2016/225-high-court-rules-2016.md#DLM6952126); SR 2009/257 [r 4.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908722"></a>
 
@@ -7768,7 +7768,7 @@ The court must not allow more than 1 set of costs, unless it appears to the cour
 - (a) several defendants defended a proceeding separately; and
 - (b) it appears to the court that all or some of them could have joined in their defence.
 
-[HCR 14.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.15](../2016/225-high-court-rules-2016.md#DLM6952127); SR 2009/257 [r 4.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908723"></a>
 
@@ -7779,7 +7779,7 @@ The court must award costs as if each party had succeeded in an independent proc
 - (a) the plaintiff succeeds in his or her proceeding; and
 - (b) the defendant succeeds in a counterclaim.
 
-[HCR 14.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.16](../2016/225-high-court-rules-2016.md#DLM6952128); SR 2009/257 [r 4.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908724"></a>
 
@@ -7787,7 +7787,7 @@ The court must award costs as if each party had succeeded in an independent proc
 
 If opposite parties are awarded costs against each other, their respective costs must be set off and the lesser sum must be deducted from the greater, unless the court otherwise directs.
 
-[HCR 14.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 4.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 14.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 14.17](../2016/225-high-court-rules-2016.md#DLM6952129); SR 2009/257 [r 4.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4908725"></a>
 
@@ -7838,7 +7838,7 @@ SR 2009/257 [r 4.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (3) Instead of striking out all or part of a pleading under subclause (1), the court may stay all or part of the proceeding on such conditions as it considers just.
 
-[HCR 15.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.1](../2016/225-high-court-rules-2016.md#DLM6952139)
 
 <a id="DLM4890355"></a>
 
@@ -7849,7 +7849,7 @@ Any opposite party may apply to have all or part of a proceeding or counterclaim
 - (a) the plaintiff fails to prosecute all or part of the plaintiff’s proceeding to trial and judgment; or
 - (b) the defendant fails to prosecute all or part of the defendant’s counterclaim to trial and judgment.
 
-[HCR 15.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.2](../2016/225-high-court-rules-2016.md#DLM6952140)
 
 <a id="DLM4896107"></a>
 
@@ -7863,7 +7863,7 @@ Any opposite party may apply to have all or part of a proceeding or counterclaim
 
 (2) If the defendant has filed an appearance under [rule 5.52](#DLM4874262) or [5.53](#DLM4874263), [rules 15.7](#DLM4896112) and [15.8](#DLM4896114) apply subject to that appearance.
 
-[HCR 15.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.3](../2016/225-high-court-rules-2016.md#DLM6952143)
 
 <a id="DLM4896109"></a>
 
@@ -7874,7 +7874,7 @@ Before judgment by default can be sealed, there must be filed—
 - (a) an affidavit of service of the statement of claim and notice of proceeding; and
 - (b) if the statement of claim and notice of proceeding have not been served personally on the defendant or on a solicitor accepting service on the defendant's behalf, an affidavit verifying the statement of claim.
 
-[HCR 15.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.4](../2016/225-high-court-rules-2016.md#DLM6952145)
 
 <a id="DLM4896110"></a>
 
@@ -7882,7 +7882,7 @@ Before judgment by default can be sealed, there must be filed—
 
 The plaintiff may proceed separately under [rule 15.7](#DLM4896112) or [15.8](#DLM4896114) in respect of each cause of action to which no pleading by way of defence in a statement of defence has been filed.
 
-[HCR 15.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.5](../2016/225-high-court-rules-2016.md#DLM6952147)
 
 <a id="DLM4896111"></a>
 
@@ -7890,7 +7890,7 @@ The plaintiff may proceed separately under [rule 15.7](#DLM4896112) or [15.8](#D
 
 The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DLM4896112) or [15.8](#DLM4896114) and may, despite any judgment given under those rules, continue the proceeding against any other defendant against whom the cause of action subsists.
 
-[HCR 15.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.6](../2016/225-high-court-rules-2016.md#DLM6952149)
 
 <a id="DLM4896112"></a>
 
@@ -7914,7 +7914,7 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 - (b) has been determined by agreement, mediation, arbitration, or previous litigation between the same parties; or
 - (c) is a reasonable price for goods supplied or services rendered (when no contract quantifies the price).
 
-[HCR 15.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.7](../2016/225-high-court-rules-2016.md#DLM6952151)
 
 <details><summary>Amendment history</summary>
 
@@ -7930,7 +7930,7 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 
 (2) A Registrar has the jurisdiction and powers of the court under these rules to fix costs and disbursements under subclause (1).
 
-[HCR 15.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.8](../2016/225-high-court-rules-2016.md#DLM6952155)
 
 <a id="DLM4896115"></a>
 
@@ -7946,7 +7946,7 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 
 (5) If the Judge before or at the formal proof hearing considers that any deponent of an affidavit filed under subclause (4) should attend to give additional evidence, the Judge may direct accordingly and adjourn the hearing for that purpose.
 
-[HCR 15.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.9](../2016/225-high-court-rules-2016.md#DLM6952157)
 
 <a id="DLM4896116"></a>
 
@@ -7954,7 +7954,7 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 
 Any judgment obtained by default under [rule 15.7](#DLM4896112), [15.8](#DLM4896114), or [15.9](#DLM4896115) may be set aside or varied by the court on such terms as it thinks just, if it appears to the court that there has been, or may have been, a miscarriage of justice.
 
-[HCR 15.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.10](../2016/225-high-court-rules-2016.md#DLM6952160)
 
 <a id="DLM4896117"></a>
 
@@ -7968,7 +7968,7 @@ Any judgment obtained by default under [rule 15.7](#DLM4896112), [15.8](#DLM4896
 - (b) there is no reason to believe that the service was effected, or may have been effected, contrary to the law of the country concerned relating to the method of serving documents in domestic actions on persons in that country; and
 - (c) the service was effected in sufficient time to enable that party to appear.
 
-[HCR 15.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.11](../2016/225-high-court-rules-2016.md#DLM6952163)
 
 <a id="DLM4890369"></a>
 
@@ -7982,7 +7982,7 @@ Any judgment obtained by default under [rule 15.7](#DLM4896112), [15.8](#DLM4896
 
 (2) This rule is not affected by [rules 15.13](#DLM4890371) and [15.14](#DLM4890372).
 
-[HCR 15.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.15](../2016/225-high-court-rules-2016.md#DLM6952172)
 
 <a id="DLM4890371"></a>
 
@@ -8005,7 +8005,7 @@ Any judgment obtained by default under [rule 15.7](#DLM4896112), [15.8](#DLM4896
 
 (7) This rule does not affect [rule 8.48](#DLM4874546).
 
-[HCR 15.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.16](../2016/225-high-court-rules-2016.md#DLM6952173)
 
 <a id="DLM4890372"></a>
 
@@ -8019,7 +8019,7 @@ Any judgment obtained by default under [rule 15.7](#DLM4896112), [15.8](#DLM4896
 
 (4) This rule does not affect [rule 8.48](#DLM4874546).
 
-[HCR 15.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.17](../2016/225-high-court-rules-2016.md#DLM6952175)
 
 <a id="DLM4890373"></a>
 
@@ -8031,7 +8031,7 @@ Any judgment obtained by default under [rule 15.7](#DLM4896112), [15.8](#DLM4896
 
 For the purposes of [rules 15.16 to 15.22](#DLM4890375), a reference to **discontinuing a proceeding** means discontinuing a proceeding against 1 or more defendants.
 
-[HCR 15.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.18](../2016/225-high-court-rules-2016.md#DLM6952178)
 
 <a id="DLM4890375"></a>
 
@@ -8046,7 +8046,7 @@ For the purposes of [rules 15.16 to 15.22](#DLM4890375), a reference to **discon
 
 (3) This rule is subject to [rule 15.17](#DLM4890376).
 
-[HCR 15.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.19](../2016/225-high-court-rules-2016.md#DLM6952179)
 
 <a id="DLM4890376"></a>
 
@@ -8060,7 +8060,7 @@ For the purposes of [rules 15.16 to 15.22](#DLM4890375), a reference to **discon
 
 (4) If there is more than 1 defendant in a proceeding, a plaintiff may discontinue a proceeding against a particular defendant only with the consent of every other defendant or with the leave of the court. If the plaintiff files a notice of discontinuance under [rule 15.16(1)(a)](#DLM4890375), the consent of every other defendant must be in writing.
 
-[HCR 15.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.20](../2016/225-high-court-rules-2016.md#DLM6952180)
 
 <a id="DLM4890377"></a>
 
@@ -8076,7 +8076,7 @@ For the purposes of [rules 15.16 to 15.22](#DLM4890375), a reference to **discon
 
 (3) [Rule 15.19](#DLM4890378) overrides this rule.
 
-[HCR 15.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.21](../2016/225-high-court-rules-2016.md#DLM6952181)
 
 <a id="DLM4890378"></a>
 
@@ -8086,7 +8086,7 @@ For the purposes of [rules 15.16 to 15.22](#DLM4890375), a reference to **discon
 
 (2) An application under subclause (1) must be made within 25 working days after discontinuance under [rule 15.16](#DLM4890375).
 
-[HCR 15.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.22](../2016/225-high-court-rules-2016.md#DLM6952182)
 
 <a id="DLM4890379"></a>
 
@@ -8094,7 +8094,7 @@ For the purposes of [rules 15.16 to 15.22](#DLM4890375), a reference to **discon
 
 Unless the defendant otherwise agrees or the court otherwise orders, a plaintiff who discontinues a proceeding against a defendant must pay costs to the defendant of and incidental to the proceeding up to and including the discontinuance.
 
-[HCR 15.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.23](../2016/225-high-court-rules-2016.md#DLM6952183)
 
 <a id="DLM4890380"></a>
 
@@ -8102,7 +8102,7 @@ Unless the defendant otherwise agrees or the court otherwise orders, a plaintiff
 
 A plaintiff who discontinues a proceeding (**proceeding A**) against a defendant may not commence another proceeding (**proceeding B**) against the defendant if proceeding B arises out of facts that are the same or substantially the same as those relating to proceeding A, unless the plaintiff has paid any costs ordered to be paid to the defendant under [rule 15.20](#DLM4890379) relating to proceeding A.
 
-[HCR 15.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.24](../2016/225-high-court-rules-2016.md#DLM6952184)
 
 <a id="DLM4890383"></a>
 
@@ -8110,7 +8110,7 @@ A plaintiff who discontinues a proceeding (**proceeding A**) against a defendant
 
 If a plaintiff discontinues a proceeding in which a defendant has issued a third party notice under [rules 4.4 to 4.17](#DLM4874108) or has filed a notice under [rules 4.18 to 4.21](#DLM4874126), the discontinuance does not affect the continuation of the proceeding in relation to the third party notice or the notice filed under [rules 4.18 to 4.21](#DLM4874126).
 
-[HCR 15.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 15.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 15.25](../2016/225-high-court-rules-2016.md#DLM6952187)
 
 <a id="DLM4890384"></a>
 
@@ -8129,7 +8129,7 @@ In this Part,—
 - (a) the party required by an order for the taking of an account to account to the other party; and
 - (b) in a case coming within [rule 16.5](#DLM4890393), each party.
 
-[HCR 16.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.1](../2016/225-high-court-rules-2016.md#DLM6952189)
 
 <a id="DLM4890390"></a>
 
@@ -8137,7 +8137,7 @@ In this Part,—
 
 The court may, on the application of any party, before, at, or after the trial of a proceeding, order an account or an inquiry, whether or not it has been claimed in that party’s pleading.
 
-[HCR 16.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.2](../2016/225-high-court-rules-2016.md#DLM6952194)
 
 <a id="DLM4890391"></a>
 
@@ -8151,7 +8151,7 @@ The court may, on the application of any party, before, at, or after the trial o
 
 (2) An order or direction under subclause (1) overrides [rules 16.6 to 16.20](#DLM4890394).
 
-[HCR 16.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.3](../2016/225-high-court-rules-2016.md#DLM6952195)
 
 <a id="DLM4890392"></a>
 
@@ -8167,7 +8167,7 @@ The court may, on the application of any party, before, at, or after the trial o
 - (a) if there is some preliminary question to be determined; or
 - (b) against a defendant who has not filed a statement of defence or an appearance, until the time for filing a statement of defence has expired.
 
-[HCR 16.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.4](../2016/225-high-court-rules-2016.md#DLM6952196)
 
 <a id="DLM4890393"></a>
 
@@ -8186,7 +8186,7 @@ The court may, on the application of any party, before, at, or after the trial o
 
 (3) An order under this rule overrides [rules 16.6 to 16.20](#DLM4890394).
 
-[HCR 16.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.5](../2016/225-high-court-rules-2016.md#DLM6952197)
 
 <a id="DLM4890394"></a>
 
@@ -8200,7 +8200,7 @@ The court may, on the application of any party, before, at, or after the trial o
 
 (2) Unless otherwise ordered, an accountant who takes an account must be a qualified statutory accountant (within the meaning of [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013).
 
-[HCR 16.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.6](../2016/225-high-court-rules-2016.md#DLM6952198)
 
 <details><summary>Amendment history</summary>
 
@@ -8214,7 +8214,7 @@ The court may, on the application of any party, before, at, or after the trial o
 
 The court may direct that any evidence relevant to the account be given to the account-taker, with any incidental order the court thinks just.
 
-[HCR 16.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.7](../2016/225-high-court-rules-2016.md#DLM6952201)
 
 <a id="DLM4890397"></a>
 
@@ -8227,7 +8227,7 @@ The court may direct that any evidence relevant to the account be given to the a
 
 (2) Subclause (1) does not limit the court’s power to make an order providing for the payment of the remuneration as part of the costs of the proceeding.
 
-[HCR 16.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.8](../2016/225-high-court-rules-2016.md#DLM6952202)
 
 <a id="DLM4890398"></a>
 
@@ -8237,7 +8237,7 @@ The court may direct that any evidence relevant to the account be given to the a
 
 (2) An accounting party must verify the account by affidavit, and must attach the account as an exhibit.
 
-[HCR 16.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.9](../2016/225-high-court-rules-2016.md#DLM6952203)
 
 <a id="DLM4890399"></a>
 
@@ -8248,7 +8248,7 @@ Within 10 working days after the order to account has been served on an accounti
 - (a) file the account and verifying affidavit; and
 - (b) serve a copy of the account and verifying affidavit on each other party.
 
-[HCR 16.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.10](../2016/225-high-court-rules-2016.md#DLM6952204)
 
 <a id="DLM4890400"></a>
 
@@ -8256,7 +8256,7 @@ Within 10 working days after the order to account has been served on an accounti
 
 A party who alleges an accounting party has received an amount that is not admitted in the accounting party’s account must, within 10 working days after being served with the account, notify the accounting party of the allegation, stating (as far as possible) the amount and brief particulars.
 
-[HCR 16.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.11](../2016/225-high-court-rules-2016.md#DLM6952205)
 
 <a id="DLM4890401"></a>
 
@@ -8264,7 +8264,7 @@ A party who alleges an accounting party has received an amount that is not admit
 
 A party who alleges that any item in an accounting party’s account is erroneous in amount or otherwise must, within 10 working days after being served with the account, notify the accounting party of the allegation, stating the grounds for alleging the error.
 
-[HCR 16.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.12](../2016/225-high-court-rules-2016.md#DLM6952206)
 
 <a id="DLM4890402"></a>
 
@@ -8272,7 +8272,7 @@ A party who alleges that any item in an accounting party’s account is erroneou
 
 Except to the extent shown in a notice given under [rule 16.11](#DLM4890400) or [16.12](#DLM4890401), all items in the account must be treated as correct.
 
-[HCR 16.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.13](../2016/225-high-court-rules-2016.md#DLM6952207)
 
 <a id="DLM4890403"></a>
 
@@ -8283,7 +8283,7 @@ As soon as possible after the accounting party has filed the account, the accoun
 - (a) appoint a time (no less than 15 working days after the filing date) and a place for taking the account (the **account hearing**); and
 - (b) give notice of that time and place to the parties no less than 5 working days before the account hearing date.
 
-[HCR 16.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.14](../2016/225-high-court-rules-2016.md#DLM6952208)
 
 <a id="DLM4890405"></a>
 
@@ -8293,7 +8293,7 @@ As soon as possible after the accounting party has filed the account, the accoun
 
 (2) If the account-taker is satisfied that notice of the time and place has been given and received, the account-taker may proceed with the account hearing, even if any party is absent.
 
-[HCR 16.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.15](../2016/225-high-court-rules-2016.md#DLM6952210)
 
 <a id="DLM4890406"></a>
 
@@ -8301,7 +8301,7 @@ As soon as possible after the accounting party has filed the account, the accoun
 
 The account-taker may adjourn the time and place of the account hearing as necessary or expedient.
 
-[HCR 16.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.16](../2016/225-high-court-rules-2016.md#DLM6952211)
 
 <a id="DLM4890407"></a>
 
@@ -8316,7 +8316,7 @@ The account-taker may adjourn the time and place of the account hearing as neces
   - (ii) the account-taker; and
 - (b) all items of account in respect of which the Registrar and an accountant disagree must be referred for the decision of the court.
 
-[HCR 16.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.17](../2016/225-high-court-rules-2016.md#DLM6952212)
 
 <a id="DLM4890408"></a>
 
@@ -8324,7 +8324,7 @@ The account-taker may adjourn the time and place of the account hearing as neces
 
 If an item has been referred to the court under [rule 16.17(2)](#DLM4890407), the court may, on the application of a party who has given a notice under [rule 16.11](#DLM4890400) or [16.12](#DLM4890401), order that the accounting party appear before the court to be examined orally about the disputed item of account.
 
-[HCR 16.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.18](../2016/225-high-court-rules-2016.md#DLM6952213)
 
 <a id="DLM4890409"></a>
 
@@ -8335,7 +8335,7 @@ The accounting party must, when required by written notice, produce all invoices
 - (a) the taking of the account; or
 - (b) the examination of the accounting party under [rule 16.18](#DLM4890408).
 
-[HCR 16.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.19](../2016/225-high-court-rules-2016.md#DLM6952214)
 
 <a id="DLM4890410"></a>
 
@@ -8349,7 +8349,7 @@ A court ordering an account of the debts of a deceased person may order—
   - (i) the rate prescribed by the instrument or instruments creating the debt or debts; or
   - (ii) if no rate is so prescribed, the rate prescribed by or under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
 
-[HCR 16.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.20](../2016/225-high-court-rules-2016.md#DLM6952215)
 
 <a id="DLM4890412"></a>
 
@@ -8359,7 +8359,7 @@ A court ordering an account of the debts of a deceased person may order—
 
 (2) If there is no material before the account-taker which enables an amount to be ascertained with certainty, the account-taker may estimate the amount which in all the circumstances should reasonably be included.
 
-[HCR 16.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.22](../2016/225-high-court-rules-2016.md#DLM6952217)
 
 <a id="DLM4890413"></a>
 
@@ -8372,7 +8372,7 @@ The court may direct the Registrar or any other person to make inquiries (in any
 - (c) other claimants:
 - (d) any other similar matters.
 
-[HCR 16.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.23](../2016/225-high-court-rules-2016.md#DLM6952218)
 
 <a id="DLM4890414"></a>
 
@@ -8386,7 +8386,7 @@ The account-taker or the person whom the court directs to make an inquiry may—
 - (d) receive affidavits and acknowledgments; and
 - (e) examine parties and witnesses either by interrogatories or by hearing them in person.
 
-[HCR 16.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.24](../2016/225-high-court-rules-2016.md#DLM6952219)
 
 <a id="DLM4890415"></a>
 
@@ -8399,7 +8399,7 @@ The account-taker or the person whom the court directs to make an inquiry may—
 
 (2) A person who fails to attend after being summoned is liable to the same extent as if he or she had disobeyed a court order.
 
-[HCR 16.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.25](../2016/225-high-court-rules-2016.md#DLM6952220)
 
 <a id="DLM4890416"></a>
 
@@ -8409,7 +8409,7 @@ The account-taker or the person whom the court directs to make an inquiry may—
 
 (2) The time must not be less than 25 working days after the date on which the advertisement is first published.
 
-[HCR 16.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.26](../2016/225-high-court-rules-2016.md#DLM6952221)
 
 <a id="DLM4890417"></a>
 
@@ -8417,7 +8417,7 @@ The account-taker or the person whom the court directs to make an inquiry may—
 
 A person claiming as a creditor, next of kin, or otherwise must file a statement of claim verified by an affidavit.
 
-[HCR 16.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.27](../2016/225-high-court-rules-2016.md#DLM6952222)
 
 <a id="DLM4890418"></a>
 
@@ -8427,7 +8427,7 @@ A person claiming as a creditor, next of kin, or otherwise must file a statement
 
 (2) Subclause (1) is subject to [sections 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), and [76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
 
-[HCR 16.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.28](../2016/225-high-court-rules-2016.md#DLM6952223)
 
 <a id="DLM4890419"></a>
 
@@ -8435,7 +8435,7 @@ A person claiming as a creditor, next of kin, or otherwise must file a statement
 
 The result of any account or inquiry must be stated in a short certificate to the court, unless the court orders the result to be recorded in a formal report.
 
-[HCR 16.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.29](../2016/225-high-court-rules-2016.md#DLM6952224)
 
 <a id="DLM4890420"></a>
 
@@ -8443,7 +8443,7 @@ The result of any account or inquiry must be stated in a short certificate to th
 
 At any time before the end of 10 working days after a certificate or report has been completed, but before it has been signed by a Judge, any party may ask for the court’s decision on any particular point or on the result.
 
-[HCR 16.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.30](../2016/225-high-court-rules-2016.md#DLM6952225)
 
 <a id="DLM4890421"></a>
 
@@ -8453,7 +8453,7 @@ At any time before the end of 10 working days after a certificate or report has 
 
 (2) The Registrar must file the signed certificate or report in the court.
 
-[HCR 16.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.31](../2016/225-high-court-rules-2016.md#DLM6952226)
 
 <a id="DLM4890422"></a>
 
@@ -8463,7 +8463,7 @@ At any time before the end of 10 working days after a certificate or report has 
 
 (2) Subclause (1) does not prevent the court from reopening a certificate or report at any time on the grounds of fraud, surprise, or mistake.
 
-[HCR 16.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.32](../2016/225-high-court-rules-2016.md#DLM6952227)
 
 <a id="DLM4890423"></a>
 
@@ -8474,7 +8474,7 @@ The court may order the immediate payment of a party’s share to that party—
 - (a) even if the other persons who are entitled to shares are not ascertained and there is likely to be difficulty or delay in ascertaining those others; and
 - (b) without reserving any part of the share to meet the subsequent costs of ascertaining those others.
 
-[HCR 16.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.33](../2016/225-high-court-rules-2016.md#DLM6952228)
 
 <a id="DLM4890424"></a>
 
@@ -8484,7 +8484,7 @@ The court may order the immediate payment of a party’s share to that party—
 
 (2) A party that becomes entitled to a share held in trust under subclause (1) may apply for payment of the share on notice to the other persons interested in the matter, and the court may order payment to that party.
 
-[HCR 16.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 16.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 16.34](../2016/225-high-court-rules-2016.md#DLM6952229)
 
 ### Section 62 or 62A reports
 
@@ -8557,7 +8557,7 @@ SR 2009/257 [r 13.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 This Part applies to appeals to the District Court in its civil jurisdiction.
 
-[HCR 20.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.1](../2016/225-high-court-rules-2016.md#DLM6952431)
 
 <a id="DLM6129706"></a>
 
@@ -8581,7 +8581,7 @@ In this Part,—
 - (a) at which an appeal is required to be filed under [rule 18.8(1)](#DLM6122816); or
 - (b) to which documents relating to an appeal are transferred under [rule 18.8(3)](#DLM6122816).
 
-[HCR 20.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.2](../2016/225-high-court-rules-2016.md#DLM6952434)
 
 <a id="DLM6129717"></a>
 
@@ -8631,7 +8631,7 @@ SR 2009/257 [r 14.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) must be made by an interlocutory application on notice to every other party affected by the appeal; and
 - (b) may be made before or after the expiry of the time for appealing.
 
-[HCR 20.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.4](../2016/225-high-court-rules-2016.md#DLM6952449)
 
 <a id="DLM6129719"></a>
 
@@ -8642,7 +8642,7 @@ For the purposes of [rule 18.4](#DLM6122821), a period begins when the decision 
 - (a) reasons for the decision are given then or later; or
 - (b) formal steps, such as entering or sealing the decision, are necessary or are taken after the decision is given.
 
-[HCR 20.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.5](../2016/225-high-court-rules-2016.md#DLM6952450)
 
 <a id="DLM6122823"></a>
 
@@ -8656,7 +8656,7 @@ For the purposes of [rule 18.4](#DLM6122821), a period begins when the decision 
 
 (2) Service at the address for service stated in the proceedings to which the appeal relates is sufficient service for the purposes of subclause (1).
 
-[HCR 20.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.6](../2016/225-high-court-rules-2016.md#DLM6952451)
 
 <a id="DLM6129720"></a>
 
@@ -8664,7 +8664,7 @@ For the purposes of [rule 18.4](#DLM6122821), a period begins when the decision 
 
 Despite [rule 18.6(1)(c)](#DLM6122823), the court may dispense with service on a party of a notice of appeal on any terms the court thinks just.
 
-[HCR 20.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.7](../2016/225-high-court-rules-2016.md#DLM6952452)
 
 <a id="DLM6122816"></a>
 
@@ -8690,7 +8690,7 @@ Despite [rule 18.6(1)(c)](#DLM6122823), the court may dispense with service on a
 
 (5) Filing a notice of appeal in the wrong registry of the court does not invalidate an appeal.
 
-[HCR 20.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.8](../2016/225-high-court-rules-2016.md#DLM6952453)
 
 <a id="DLM6125843"></a>
 
@@ -8731,7 +8731,7 @@ Despite [rule 18.6(1)(c)](#DLM6122823), the court may dispense with service on a
 - (a) relate to enforcement of the whole of an order or other decision or to a particular form of enforcement:
 - (b) be subject to any conditions for the giving of security the decision-maker or the court thinks just.
 
-[HCR 20.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.10](../2016/225-high-court-rules-2016.md#DLM6952456)
 
 <a id="DLM6129722"></a>
 
@@ -8759,7 +8759,7 @@ Despite [rule 18.6(1)(c)](#DLM6122823), the court may dispense with service on a
 
 (5) A respondent may amend a notice of cross-appeal at any time with the leave of the court.
 
-[HCR 20.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.11](../2016/225-high-court-rules-2016.md#DLM6952457)
 
 <a id="DLM6129723"></a>
 
@@ -8771,7 +8771,7 @@ Despite [rule 18.6(1)(c)](#DLM6122823), the court may dispense with service on a
 
 (3) The cross-appeal is taken to have been dismissed, subject to the appellant's right to apply for an order as to costs, if the respondent signs, files, and serves on every other party a statement to the effect that the respondent abandons the cross-appeal.
 
-[HCR 20.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.12](../2016/225-high-court-rules-2016.md#DLM6952458)
 
 <a id="DLM6129724"></a>
 
@@ -8803,7 +8803,7 @@ where—
 - (a) an appellant has applied for legal aid under the [Legal Services Act 2011](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702); and
 - (b) at the time of the case management conference, the application has not been determined.
 
-[HCR 20.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.13](../2016/225-high-court-rules-2016.md#DLM6952459)
 
 <a id="DLM6122834"></a>
 
@@ -8868,7 +8868,7 @@ SR 2009/257 [r 14.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (10) In subclause (9), **decision-maker** includes an administrative officer of the decision-maker.
 
-[HCR 20.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 14.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 20.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.14](../2016/225-high-court-rules-2016.md#DLM6952465); SR 2009/257 [r 14.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM6122828"></a>
 
@@ -8884,7 +8884,7 @@ SR 2009/257 [r 14.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (3) Every party to the appeal is entitled to be heard, and tender evidence, on any matter referred to in the report.
 
-[HCR 20.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.15](../2016/225-high-court-rules-2016.md#DLM6952466)
 
 <a id="DLM6129729"></a>
 
@@ -8898,7 +8898,7 @@ SR 2009/257 [r 14.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (4) Further evidence under this rule must be given by affidavit, unless the court otherwise directs.
 
-[HCR 20.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.16](../2016/225-high-court-rules-2016.md#DLM6952467)
 
 <a id="DLM6129730"></a>
 
@@ -8910,7 +8910,7 @@ SR 2009/257 [r 14.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 The decision-maker is entitled, after obtaining the leave of the court, to be represented and heard at the hearing of an appeal on all matters arising in it, unless the decision-maker is the Disputes Tribunal or a Tenancy Tribunal or a Registrar.
 
-[HCR 20.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.17](../2016/225-high-court-rules-2016.md#DLM6952469)
 
 <a id="DLM6129732"></a>
 
@@ -8918,7 +8918,7 @@ The decision-maker is entitled, after obtaining the leave of the court, to be re
 
 Appeals are by way of rehearing.
 
-[HCR 20.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.18](../2016/225-high-court-rules-2016.md#DLM6952470)
 
 <a id="DLM6129733"></a>
 
@@ -8999,7 +8999,7 @@ SR 2009/257 [r 14.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (6) The powers given by this rule may be exercised in favour of a respondent or party to the proceedings concerned, even if the respondent or party did not appeal against the decision concerned.
 
-[HCR 20.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.19](../2016/225-high-court-rules-2016.md#DLM6952471)
 
 <a id="DLM6129737"></a>
 
@@ -9026,7 +9026,7 @@ SR 2009/257 [r 14.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) may order party B to repay to party A some or all of the amount paid by party A; and
 - (b) may also order party B to pay to party A interest at a rate no greater than the rate prescribed by or under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 on the sum ordered to be repaid.
 
-[HCR 20.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 20.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 20.20](../2016/225-high-court-rules-2016.md#DLM6952472)
 
 <a id="DLM6129739"></a>
 
@@ -10684,7 +10684,7 @@ SR 2009/257 [r 5.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 The application of this Part to a proceeding brought under an Act is subject to any rules in force under that Act.
 
-[HCR 18.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 18.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 18.3](../2016/225-high-court-rules-2016.md#DLM6952374)
 
 <a id="DLM4909115"></a>
 
@@ -10699,7 +10699,7 @@ The application of this Part to a proceeding brought under an Act is subject to 
 
 (3) [Rule 1.9](#DLM4891399), with all necessary modifications, applies to a proceeding under this Part.
 
-[HCR 18.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 18.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 18.4](../2016/225-high-court-rules-2016.md#DLM6952375)
 
 ### Special provisions concerning pleadings, directions, and affidavits
 
@@ -10714,7 +10714,7 @@ The application of this Part to a proceeding brought under an Act is subject to 
 
 (2) The only defendant that may be named in the statement of claim is the personal representative or the trustee.
 
-[HCR 18.5(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 18.5(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 18.5(1), (2)](../2016/225-high-court-rules-2016.md#DLM6952379)
 
 <a id="DLM4909118"></a>
 
@@ -10722,7 +10722,7 @@ The application of this Part to a proceeding brought under an Act is subject to 
 
 A person who becomes a defendant to a proceeding by being served under a direction of the court made under [rule 20.8](#DLM4909120) need not be named as defendant.
 
-[HCR 18.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 18.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 18.6](../2016/225-high-court-rules-2016.md#DLM6952380)
 
 <a id="DLM4909119"></a>
 
@@ -10741,7 +10741,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 
 (4) The application must specify the directions sought and be accompanied by a memorandum by the plaintiff’s solicitor or counsel stating why the directions are sought.
 
-[HCR 18.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 18.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 18.7](../2016/225-high-court-rules-2016.md#DLM6952381)
 
 <a id="DLM4909120"></a>
 
@@ -10753,7 +10753,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 
 (3) Every order for directions as to service or for representation made under this rule must be set out in the notice of proceeding in accordance with [rule 5.26](#DLM4874228).
 
-[HCR 18.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 18.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 18.8](../2016/225-high-court-rules-2016.md#DLM6952383)
 
 <a id="DLM4909121"></a>
 
@@ -10765,7 +10765,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 
 (3) Despite subclause (2), the Judge may require any fact not within the personal knowledge of the person to be proved by the affidavit of a person who has such personal knowledge.
 
-[HCR 18.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 18.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 18.9](../2016/225-high-court-rules-2016.md#DLM6952384)
 
 <a id="DLM4909123"></a>
 
@@ -10775,7 +10775,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 
 (2) These rules apply to affidavits filed under subclause (1) as though they were affidavits filed by a plaintiff in support of a statement of claim.
 
-[HCR 18.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 18.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 18.11](../2016/225-high-court-rules-2016.md#DLM6952386)
 
 <a id="DLM4909124"></a>
 
@@ -10787,7 +10787,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 
 (3) Subclause (1) is subject to [rule 20.10](#DLM4909123).
 
-[HCR 18.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 18.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 18.12](../2016/225-high-court-rules-2016.md#DLM6952387)
 
 ### Evidentiary requirements
 
@@ -10804,7 +10804,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 
 (3) Subclause (1) applies to a proceeding in respect of which a direction has been given under subclause (2).
 
-[HCR 18.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 18.15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 18.15](../2016/225-high-court-rules-2016.md#DLM6952396)
 
 <a id="DLM6119663"></a>
 
@@ -10830,7 +10830,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 - (l) [sections 95D](../../../act/public/1993/87-electoral-act-1993.md#DLM309115), [96](../../../act/public/1993/87-electoral-act-1993.md#DLM309117), and [180](../../../act/public/1993/87-electoral-act-1993.md#DLM309898) of the Electoral Act 1993:
 - (m) [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md#DLM21806):
 - (n) [section 32](../../../act/public/1992/124-gas-act-1992.md#DLM285787) of the Gas Act 1992:
-- (o) [section 126](../../../act/public/1956/65-health-act-1956.md#DLM308473) of the Health Act 1956:
+- (o) [Part 3A](../../../act/public/1956/65-health-act-1956.md#DLM307296) and [section 126](../../../act/public/1956/65-health-act-1956.md#DLM308473) of the Health Act 1956:
 - (p) [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Land Transport Act 1998:
 - (q) [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971:
 - (r) [section 18(2)(c)](../../../act/public/1955/92-marriage-act-1955.md#DLM292097) of the Marriage Act 1955:
@@ -10839,7 +10839,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 - (u) [sections 313 to 318](../../../act/public/2007/91-property-law-act-2007.md#DLM969549), [332 to 343](../../../act/public/2007/91-property-law-act-2007.md#DLM969590), and [357](../../../act/public/2007/91-property-law-act-2007.md#DLM969630) of the Property Law Act 2007:
 - (v) [Secondhand Dealers and Pawnbrokers Act 2004](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111):
 - (w) [sections 153(1)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136865), [154(1)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136866), [157(1)(b)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136870), [158(1)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136871), [159(1)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136872), [160(2)(c)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136873), and [163(1)](../../../act/public/2012/24-search-and-surveillance-act-2012.md#DLM2136876) of the Search and Surveillance Act 2012:
-- (x) [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md) of the Tuberculosis Act 1948.
+- (x) *\[Revoked\]*
 
 (2) An application to the court under an enactment that expressly provides for the application to be made by originating application must be filed as an originating application under this subpart.
 
@@ -10850,6 +10850,13 @@ A person who becomes a defendant to a proceeding by being served under a directi
 (5) Despite subclause (1)(c), a second or subsequent application to the court under the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) concerning the same arbitration, whether brought by the plaintiff or the defendant, must be made by interlocutory application in the same proceeding as the first application.
 
 SR 2009/257 [r 6.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 20.13(1)(o): amended, on 4 January 2017, by [section 20(1)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Rule 20.13(1)(x): revoked, on 4 January 2017, by [section 20(2)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+
+</details>
 
 <a id="DLM4890442"></a>
 
@@ -10865,15 +10872,15 @@ SR 2009/257 [r 6.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) At the end of the originating application there must be a memorandum stating the matters set out in [rule 5.47](#DLM4874252).
 
-(2) The memorandum may be in the form of one of the paragraphs of the statements in HCF [G 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+(2) The memorandum may be in the form of one of the paragraphs of the statements in HCF[G 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCF G 10](../2016/225-high-court-rules-2016.md#DLM6953105).
 
-[HCR 19.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 19.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 19.8](../2016/225-high-court-rules-2016.md#DLM6952417)
 
 <a id="DLM4909101"></a>
 
 #### 20.16 Heading of documents
 
-(1) The heading of a document presented for filing in a proceeding commenced by originating application must be in HCF [G 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+(1) The heading of a document presented for filing in a proceeding commenced by originating application must be in HCF[G 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCF G 1](../2016/225-high-court-rules-2016.md#DLM6953087).
 
 (2) However, if there is neither a defendant nor a respondent to the proceeding, the heading must be in the following form:
 
@@ -10883,7 +10890,7 @@ SR 2009/257 [r 6.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 | and |
 | In the matter of \[*full name, place of residence, occupation*\] |
 
-[HCR 19.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 19.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 19.9](../2016/225-high-court-rules-2016.md#DLM6952418)
 
 <a id="DLM4909103"></a>
 
@@ -10911,7 +10918,7 @@ SR 2009/257 [r 6.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (3) Despite subclause (1), [rule 7.38](#DLM4980742), in its application to a proceeding commenced by originating application, is subject to the Act under which the originating application is made.
 
-[HCR 19.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 19.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 19.10](../2016/225-high-court-rules-2016.md#DLM6952420)
 
 <a id="DLM4909104"></a>
 
@@ -10919,7 +10926,7 @@ SR 2009/257 [r 6.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 [Rule 1.9](#DLM4891399) applies, with all necessary modifications, to an originating application.
 
-[HCR 19.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 19.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 19.11](../2016/225-high-court-rules-2016.md#DLM6952421)
 
 <a id="DLM4909106"></a>
 
@@ -10927,7 +10934,7 @@ SR 2009/257 [r 6.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 Despite [rules 7.13](#DLM4980715) and [7.18](#DLM4980721), in a proceeding commenced by originating application, evidence may be taken orally on oath if the court, on application before or at the hearing, so directs.
 
-[HCR 19.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 19.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 19.13](../2016/225-high-court-rules-2016.md#DLM6952427)
 
 <a id="DLM4909107"></a>
 
@@ -10935,7 +10942,7 @@ Despite [rules 7.13](#DLM4980715) and [7.18](#DLM4980721), in a proceeding comme
 
 [Rule 9.64](#DLM4874643) applies to a proceeding commenced by originating application.
 
-[HCR 19.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+[HCR 19.14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 19.14](../2016/225-high-court-rules-2016.md#DLM6952428)
 
 <a id="DLM4909108"></a>
 
@@ -12066,7 +12073,7 @@ SR 2009/257 [r 10.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 #### 20.97 Actions for limitation of liability
 
-(1) If, in any proceeding in the admiralty jurisdiction of the court, a party seeks relief under [Part 7](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335788) of the Maritime Transport Act 1994, that relief must be sought in the High Court under [subpart 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of Part 25 of the High Court Rules ([HCR 25.25 to 25.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)).
+(1) If, in any proceeding in the admiralty jurisdiction of the court, a party seeks relief under [Part 7](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM335788) of the Maritime Transport Act 1994, that relief must be sought in the High Court under [subpart 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[subpart 4](../2016/225-high-court-rules-2016.md#DLM6952756) of Part 25 of the High Court Rules ([HCR 25.25 to 25.28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 25.25 to 25.28](../2016/225-high-court-rules-2016.md#DLM6952757)).
 
 (2) The court may—
 
@@ -12104,7 +12111,7 @@ In this subpart, unless the context otherwise requires,—
 
 **Schedule 1** means [Schedule 1](../../../act/public/1996/99-arbitration-act-1996.md#DLM405711) of the Act.
 
-[HCR 26.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 11.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md);
+[HCR 26.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 26.1](../2016/225-high-court-rules-2016.md#DLM6952798); SR 2009/257 [r 11.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md);
 
 <a id="DLM4891243"></a>
 
@@ -12117,7 +12124,7 @@ In this subpart, unless the context otherwise requires,—
 - (a) if he or she is satisfied that all parties have agreed; and
 - (b) if he or she is satisfied with respect to the matters set out in [article 35(2)](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1.
 
-[HCR 26.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 11.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 26.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 26.20](../2016/225-high-court-rules-2016.md#DLM6952830); SR 2009/257 [r 11.2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891244"></a>
 
@@ -12132,7 +12139,7 @@ In this subpart, unless the context otherwise requires,—
 
 (3) A party electing the method set out in subclause (1)(b) must follow the procedure set out in [rules 20.102 to 20.107](#DLM4891245).
 
-[HCR 26.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 11.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 26.21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 26.21](../2016/225-high-court-rules-2016.md#DLM6952831); SR 2009/257 [r 11.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891245"></a>
 
@@ -12147,7 +12154,7 @@ In this subpart, unless the context otherwise requires,—
 
 (3) [Rule 5.47](#DLM4874252) applies to the originating application.
 
-[HCR 26.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 11.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 26.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 26.22](../2016/225-high-court-rules-2016.md#DLM6952832); SR 2009/257 [r 11.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891246"></a>
 
@@ -12155,7 +12162,7 @@ In this subpart, unless the context otherwise requires,—
 
 At the same time as the originating application is filed, the plaintiff must file an affidavit proving the matters set out in [article 35(2)](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1 of the Arbitration Act 1996.
 
-[HCR 26.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 11.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 26.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 26.23](../2016/225-high-court-rules-2016.md#DLM6952833); SR 2009/257 [r 11.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891247"></a>
 
@@ -12165,7 +12172,7 @@ At the same time as the originating application is filed, the plaintiff must fil
 
 (2) Subclause (1) does not apply if the plaintiff obtains an order under [rule 20.105](#DLM4891248).
 
-[HCR 26.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 11.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 26.24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 26.24](../2016/225-high-court-rules-2016.md#DLM6952834); SR 2009/257 [r 11.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891248"></a>
 
@@ -12179,7 +12186,7 @@ At the same time as the originating application is filed, the plaintiff must fil
 
 (4) If the court makes the order sought, the court may also direct that the award not be enforced before the order has been served on the defendant and a period specified by the court has expired after that service.
 
-[HCR 26.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 11.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 26.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 26.25](../2016/225-high-court-rules-2016.md#DLM6952835); SR 2009/257 [r 11.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891249"></a>
 
@@ -12206,7 +12213,7 @@ At the same time as the originating application is filed, the plaintiff must fil
 
 (6) Subclause (5) applies even if the originating application to which the order relates has already been served on the defendant, and in that case the previous service of the application ceases to have effect when the order is made.
 
-[HCR 26.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 11.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 26.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 26.26](../2016/225-high-court-rules-2016.md#DLM6952836); SR 2009/257 [r 11.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM4891250"></a>
 
@@ -12227,7 +12234,7 @@ At the same time as the originating application is filed, the plaintiff must fil
 
 (5) To avoid doubt, an application under this rule is concerned with the recognition or enforcement of an award and not with any question of law arising out of the award that may be determined by the High Court or Court of Appeal under [clause 5](../../../act/public/1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2 of the Act.
 
-[HCR 26.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 11.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+[HCR 26.27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)[HCR 26.27](../2016/225-high-court-rules-2016.md#DLM6952837); SR 2009/257 [r 11.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 <a id="DLM6129139"></a>
 
@@ -18552,7 +18559,7 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 
 - (5) The scope, terms, and timetable for any discovery additional to discovery previously agreed or ordered; and
 - (6) If any interlocutory applications have been filed or will be filed, whether they can be heard and disposed of at the case management conference; and
-- (7) Whether the listing and exchange protocol in Part 2 of [Schedule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules should apply.
+- (7) Whether the listing and exchange protocol in Part 2[Part 2](../2016/225-high-court-rules-2016.md#DLM6953353) of [Schedule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)Schedule 9 of the High Court Rules should apply.
 
 **Readiness for trial**
 
@@ -18727,6 +18734,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
+
+Health (Protection) Amendment Act 2016 (2016 No 35): [section 20](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
