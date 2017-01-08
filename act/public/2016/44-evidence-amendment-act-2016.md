@@ -9,11 +9,19 @@ assent: "2016-09-22"
 
 # Evidence Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/44-evidence-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/44-evidence-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/44-evidence-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/44/en/2016-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/44-evidence-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/44-evidence-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/44-evidence-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/44/en/2017-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 January 2017
 
 **Assent:** 22 September 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,6 +39,12 @@ This Act comes into force on the earlier of the following:
 
 - (a) a date appointed by the Governor-General by Order in Council (and 1 or more orders may be made bringing different provisions into force on different dates):
 - (b) 1 July 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(a): this Act brought into force, on 8 January 2017, by the [Evidence Amendment Act 2016 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/293-evidence-amendment-act-2016-commencement-order-2016.md#DLM7046170) (LI 2016/293).
+
+</details>
 
 <a id="DLM6488712"></a>
 
@@ -579,7 +593,7 @@ In [section 202(2)](../2006/69-evidence-act-2006.md#DLM394534), replace “1 yea
 
 #### 38 Consequential amendments and revocation
 
-(1) Amend the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) as specified in the Schedule.
+(1) Amend the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) as specified in the [Schedule](#DLM6665335).
 
 (2) The [Evidence (Recognition of Overseas Practitioners) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/202-evidence-recognition-of-overseas-practitioners-order-2008.md) (SR 2008/202) is revoked.
 
@@ -603,20 +617,20 @@ After [section 217(2)(j)](../2011/81-criminal-procedure-act-2011.md#DLM3360383),
 
 > - (ja) making or refusing to make a pre-trial witness anonymity order under section 110 of the Evidence Act 2006:
 
-**Legislative history**
+**Reprints notes**
 
-2015-05-27 Introduction (Bill 27–1)
+### 1 General
 
-2015-07-02 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Evidence Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-11-25 Reported from Justice and Electoral Committee (Bill 27–2)
+### 2 Legal status
 
-2016-06-09 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-08-23 Committee of the whole House (Bill 27–3)
+### 3 Editorial and format changes
 
-2016-09-20 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-09-22 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+[Evidence Amendment Act 2016 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/293-evidence-amendment-act-2016-commencement-order-2016.md#DLM7046170) (LI 2016/293)
