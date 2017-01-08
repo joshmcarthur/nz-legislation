@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2016-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2017-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 October 2016
+**Version as at:** 8 January 2017
 
 **Assent:** 17 October 2011
 
@@ -4001,9 +4001,16 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 - (h) refusing to make an order under [section 157](#DLM3360268) (to transfer proceeding to a court at another place):
 - (i) granting or refusing to grant permission under [section 44](../2006/69-evidence-act-2006.md#DLM393635) of the Evidence Act 2006 (relating to the cross-examination of a complainant):
 - (j) giving or refusing to give leave on an application under [section 109(1)(d)](../2006/69-evidence-act-2006.md#DLM393945) of the Evidence Act 2006 (relating to the identity of a witness):
+- (ja) making or refusing to make a pre-trial witness anonymity order under [section 110](../2006/69-evidence-act-2006.md#DLM393947) of the Evidence Act 2006:
 - (k) making or refusing to make a witness anonymity order under [section 112](../2006/69-evidence-act-2006.md#DLM393949) of the Evidence Act 2006.
 
 1961 No 43 [s 379A(1)](../1961/43-crimes-act-1961.md#DLM331903)
+
+<details><summary>Amendment history</summary>
+
+- Section 217(2)(ja): inserted, on 8 January 2017, by [section 38(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488765) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM3360384"></a>
 
@@ -16376,6 +16383,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Evidence Amendment Act 2016 (2016 No 44): [section 38(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488765)
 
 Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42): [sections 60](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6922408), [61](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6922409)
 
