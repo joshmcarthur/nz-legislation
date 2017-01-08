@@ -9,15 +9,15 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2017-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 October 2013
+**Version as at:** 8 January 2017
 
 **Assent:** 4 December 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -68,6 +68,8 @@ This Act binds the Crown.
 **child** means a person under the age of 18 years
 
 **child complainant**, in relation to any proceeding, means a complainant who is a child when the proceeding commences
+
+**child witness**, in relation to any proceeding, means a witness who is a child when the proceeding commences, and includes a child complainant but does not include a defendant who is a child
 
 **common bundle** means a compilation of documents that the parties to a civil proceeding wish to offer in evidence at the hearing of the proceeding, being a compilation that—
 
@@ -151,7 +153,7 @@ This Act binds the Crown.
 
 **Judge** includes a Justice of the Peace, a community magistrate, and any tribunal
 
-**lawyer** means a barrister or solicitor, as those terms are defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982
+**lawyer** means a barrister or solicitor, as those terms are defined in [section 6](1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **leading question** means a question that directly or indirectly suggests a particular answer to the question
 
@@ -196,9 +198,16 @@ This Act binds the Crown.
 - (a) a spoken or written assertion by a person of any matter; or
 - (b) non-verbal conduct of a person that is intended by that person as an assertion of any matter
 
+**veracity** has the meaning given in [section 37](#DLM393624)
+
 **veracity rules** means the rules described in [section 37](#DLM393624)
 
 **video record** means a recording on any medium from which a moving image may be produced by any means; and includes an accompanying sound track
+
+**violent case** means a criminal proceeding in which a person is charged with, or is waiting to be sentenced or otherwise dealt with for,—
+
+- (a) any of the offences listed in [section 87(5)(b)](../2002/9-sentencing-act-2002.md#DLM136454) of the Sentencing Act 2002; or
+- (b) any other offence of a violent nature against a person
 
 **visual identification evidence** means evidence that is—
 
@@ -210,6 +219,15 @@ This Act binds the Crown.
 **witness** means a person who gives evidence and is able to be cross-examined in a proceeding.
 
 (2) A hearing commences for the purposes of this Act when, at the substantive hearing of the issues that are the subject of proceedings, the party having the right to begin commences to state that party’s case or, having waived the right to make an opening address, calls that party’s first witness.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **child witness**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 4(1) **lawyer**: amended, on 8 January 2017, by [section 4(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 4(1) **veracity**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 4(1) **violent case**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393564"></a>
 
@@ -319,16 +337,13 @@ If there is no provision in this Act or any other enactment regulating the admis
 
 #### 12A Rules of common law relating to statements of co-conspirators, persons involved in joint criminal enterprises, and certain co-defendants preserved
 
-Nothing in this Act affects the rules of the common law relating to—
-
-- (a) the admissibility of statements of co-conspirators or persons involved in joint criminal enterprises; or
-- (b) the admissibility of a defendant’s statement against a co-defendant in circumstances where the defendant’s statement is accepted by the co-defendant.
-
 <details><summary>Amendment history</summary>
 
-- Section 12A: inserted, on 4 July 2007, by [section 5](../2007/24-evidence-amendment-act-2007.md#DLM410019) of the Evidence Amendment Act 2007 (2007 No 24).
+- Section 12A: repealed, on 8 January 2017, by [section 5](../2016/44-evidence-amendment-act-2016.md#DLM6488722) of the Evidence Amendment Act 2016 (2016 No 44).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM393576"></a>
 
@@ -370,12 +385,14 @@ Evidence given by a witness to prove the facts necessary for deciding whether so
 - (a) means any business, profession, trade, manufacture, occupation, or calling of any kind; and
 - (b) includes the activities of any department of State, local authority, public body, body corporate, organisation, or society
 
-**business record** means a document—
+**business record**—
 
-- (a) that is made—
-  - (i) to comply with a duty; or
-  - (ii) in the course of a business, and as a record or part of a record of that business; and
-- (b) that is made from information supplied directly or indirectly by a person who had, or may reasonably be supposed by the court to have had, personal knowledge of the matters dealt with in the information he or she supplied
+- (a) means a document—
+  - (i) that is made—
+    - (A) to comply with a duty; or
+    - (B) in the course of a business, and as a record or part of a record of that business; and
+  - (ii) that is made from information supplied directly or indirectly by a person who had, or may reasonably be supposed by the court to have had, personal knowledge of the matters dealt with in the information he or she supplied; but
+- (b) does not include a Police record that contains any statement or interview by or with an eyewitness, or a complainant, or any other person who purports to have knowledge or information about the circumstances of alleged offending or the issues in dispute in a civil proceeding
 
 **circumstances**, in relation to a statement by a person who is not a witness, include—
 
@@ -396,6 +413,12 @@ Evidence given by a witness to prove the facts necessary for deciding whether so
 - (e) is not compellable to give evidence.
 
 (3) Subsection (2) does not apply to a person whose statement is sought to be offered in evidence by a party who has caused the person to be unavailable in order to prevent the person from attending or giving evidence.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1) **business record**: replaced, on 8 January 2017, by [section 6](../2016/44-evidence-amendment-act-2016.md#DLM6488723) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393591"></a>
 
@@ -469,7 +492,9 @@ A hearsay statement is not admissible except—
 - (d) if [section 18(1)(a)](#DLM393592) is relied on, the circumstances relating to the statement that provide reasonable assurance that the statement is reliable; and
 - (e) if [section 19](#DLM393593) is relied on, why the document is a business record; and
 - (f) if [section 18(1)(b)(i)](#DLM393592) or [19(1)(a)](#DLM393593) is relied on, why the person is unavailable as a witness; and
-- (g) if [section 18(1)(b)(ii)](#DLM393592) or [19(1)(c)](#DLM393593) is relied on, why undue expense or delay would be caused if the person were required to be a witness.
+- (g) if [section 18(1)(b)(ii)](#DLM393592) or [19(1)(c)](#DLM393593) is relied on, why undue expense or delay would be caused if the person were required to be a witness; and
+- (h) if [section 19(1)(b)](#DLM393593) is relied on, why no useful purpose would be served by requiring the person to be a witness; and
+- (i) if [section 22A](#DLM7088121) is relied on, why the 3 matters comprising the required threshold in that section are satisfied.
 
 (3) If the hearsay statement was made in writing, the notice must be accompanied by a copy of the document in which the statement is contained.
 
@@ -480,6 +505,30 @@ A hearsay statement is not admissible except—
 - (a) having regard to the nature and contents of the statement, no party is substantially prejudiced by the failure to comply with the requirements; or
 - (b) compliance was not reasonably practicable in the circumstances; or
 - (c) the interests of justice so require.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(2)(g): amended, on 8 January 2017, by [section 7(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488727) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 22(2)(h): inserted, on 8 January 2017, by [section 7(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488727) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 22(2)(i): inserted, on 8 January 2017, by [section 7(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488727) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
+
+<a id="DLM7088121"></a>
+
+#### 22A Admissibility of hearsay statement against defendant
+
+In a criminal proceeding, a hearsay statement is admissible against a defendant if—
+
+- (a) there is reasonable evidence of a conspiracy or joint enterprise; and
+- (b) there is reasonable evidence that the defendant was a member of the conspiracy or joint enterprise; and
+- (c) the hearsay statement was made in furtherance of the conspiracy or joint enterprise.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 8 January 2017, by [section 8](../2016/44-evidence-amendment-act-2016.md#DLM6488728) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393597"></a>
 
@@ -535,17 +584,19 @@ A witness may state an opinion in evidence in a proceeding if that opinion is ne
 
 #### 27 Defendants’ statements offered by prosecution
 
-(1) Evidence offered by the prosecution in a criminal proceeding of a statement made by a defendant is admissible against that defendant, but not against a co-defendant in the proceeding.
+(1) Evidence offered by the prosecution in a criminal proceeding of a statement made by a defendant is admissible against that defendant, and is admissible against a co-defendant in the proceeding only if it is admitted under [section 22A](#DLM7088121).
 
 (2) However, evidence offered under subsection (1) is not admissible against that defendant if it is excluded under [section 28](#DLM393605), [29](#DLM393607), or [30](#DLM393610).
 
-(3) [Subpart 1](#DLM393580) (hearsay evidence), [subpart 2](#DLM393597) (opinion evidence and expert evidence), and [section 35](#DLM393619) (previous consistent statements rule) do not apply to evidence offered under subsection (1).
+(3) [Subpart 1](#DLM393580) (hearsay evidence) except [section 22A](#DLM7088121), [subpart 2](#DLM393597) (opinion evidence and expert evidence), and [section 35](#DLM393619) (previous consistent statements rule) do not apply to evidence offered under subsection (1).
 
-(4) To avoid doubt, this section is subject to [section 12A](#DLM393574).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 27(4): added, on 4 July 2007, by [section 6](../2007/24-evidence-amendment-act-2007.md#DLM410021) of the Evidence Amendment Act 2007 (2007 No 24).
+- Section 27(1): amended, on 8 January 2017, by [section 9(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488730) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 27(3): amended, on 8 January 2017, by [section 9(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488730) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 27(4): repealed, on 8 January 2017, by [section 9(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488730) of the Evidence Amendment Act 2016 (2016 No 44).
 
 </details>
 
@@ -618,7 +669,7 @@ A witness may state an opinion in evidence in a proceeding if that opinion is ne
 (2) The Judge must—
 
 - (a) find, on the balance of probabilities, whether or not the evidence was improperly obtained; and
-- (b) if the Judge finds that the evidence has been improperly obtained, determine whether or not the exclusion of the evidence is proportionate to the impropriety by means of a balancing process that gives appropriate weight to the impropriety but also takes proper account of the need for an effective and credible system of justice.
+- (b) if the Judge finds that the evidence has been improperly obtained, determine whether or not the exclusion of the evidence is proportionate to the impropriety by means of a balancing process that gives appropriate weight to the impropriety and takes proper account of the need for an effective and credible system of justice.
 
 (3) For the purposes of subsection (2), the court may, among any other matters, have regard to the following:
 
@@ -644,6 +695,7 @@ A witness may state an opinion in evidence in a proceeding if that opinion is ne
 <details><summary>Amendment history</summary>
 
 - Section 30(1)(a): amended, on 4 July 2007, by [section 9](../2007/24-evidence-amendment-act-2007.md#DLM410025) of the Evidence Amendment Act 2007 (2007 No 24).
+- Section 30(2)(b): amended, on 8 January 2017, by [section 10](../2016/44-evidence-amendment-act-2016.md#DLM6488731) of the Evidence Amendment Act 2016 (2016 No 44).
 
 </details>
 
@@ -702,14 +754,23 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 #### 35 Previous consistent statements rule
 
-(1) A previous statement of a witness that is consistent with the witness’s evidence is not admissible unless subsection (2) or subsection (3) applies to the statement.
+(1) A previous statement of a witness that is consistent with the witness’s evidence is not admissible unless subsection (2) applies to the statement.
 
-(2) A previous statement of a witness that is consistent with the witness’s evidence is admissible to the extent that the statement is necessary to respond to a challenge to the witness’s veracity or accuracy, based on a previous inconsistent statement of the witness or on a claim of recent invention on the part of the witness.
+(2) A previous statement of a witness that is consistent with the witness’s evidence is admissible if the statement—
 
-(3) A previous statement of a witness that is consistent with the witness’s evidence is admissible if—
+- (a) responds to a challenge that will be or has been made to the witness’s veracity or accuracy, based on a previous inconsistent statement of the witness or on a claim of invention on the part of the witness; or
+- (b) forms an integral part of the events before the court; or
+- (c) consists of the mere fact that a complaint has been made in a criminal case.
 
-- (a) the circumstances relating to the statement provide reasonable assurance that the statement is reliable; and
-- (b) the statement provides the court with information that the witness is unable to recall.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 8 January 2017, by [section 11(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488732) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 35(2): replaced, on 8 January 2017, by [section 11(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488732) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 35(3): repealed, on 8 January 2017, by [section 11(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488732) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393620"></a>
 
@@ -740,7 +801,7 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 (3) In deciding, for the purposes of subsection (1), whether or not evidence proposed to be offered about the veracity of a person is substantially helpful, the Judge may consider, among any other matters, whether the proposed evidence tends to show 1 or more of the following matters:
 
 - (a) lack of veracity on the part of the person when under a legal obligation to tell the truth (for example, in an earlier proceeding or in a signed declaration):
-- (b) that the person has been convicted of 1 or more offences that indicate a propensity for dishonesty or lack of veracity:
+- (b) that the person has been convicted of 1 or more offences that indicate a propensity for a lack of veracity:
 - (c) any previous inconsistent statements made by the person:
 - (d) bias on the part of the person:
 - (e) a motive on the part of the person to be untruthful.
@@ -750,7 +811,14 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 - (a) may not offer evidence to challenge that witness’s veracity unless the Judge determines the witness to be hostile; but
 - (b) may offer evidence as to the facts in issue contrary to the evidence of that witness.
 
-(5) For the purposes of this Act, **veracity** means the disposition of a person to refrain from lying, whether generally or in the proceeding.
+(5) For the purposes of this Act, **veracity** means the disposition of a person to refrain from lying.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(3)(b): replaced, on 8 January 2017, by [section 12(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488733) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 37(5): replaced, on 8 January 2017, by [section 12(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488733) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393626"></a>
 
@@ -760,7 +828,7 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 (2) The prosecution in a criminal proceeding may offer evidence about a defendant’s veracity only if—
 
-- (a) the defendant has offered evidence about his or her veracity or has challenged the veracity of a prosecution witness by reference to matters other than the facts in issue; and
+- (a) the defendant has, in court, given oral evidence about his or her veracity or challenged the veracity of a prosecution witness by reference to matters other than the facts in issue; and
 - (b) the Judge permits the prosecution to do so.
 
 (3) In determining whether to give permission under subsection (2)(b), the Judge may take into account any of the following matters:
@@ -768,6 +836,12 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 - (a) the extent to which the defendant’s veracity or the veracity of a prosecution witness has been put in issue in the defendant’s evidence:
 - (b) the time that has elapsed since any conviction about which the prosecution seeks to give evidence:
 - (c) whether any evidence given by the defendant about veracity was elicited by the prosecution.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(2)(a): replaced, on 8 January 2017, by [section 13](../2016/44-evidence-amendment-act-2016.md#DLM6488735) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393627"></a>
 
@@ -869,6 +943,8 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 
 (1) In a sexual case, no evidence can be given and no question can be put to a witness relating directly or indirectly to the sexual experience of the complainant with any person other than the defendant, except with the permission of the Judge.
 
+(1A) Subsection (1) is subject to the requirements in [section 44A](#DLM7088138).
+
 (2) In a sexual case, no evidence can be given and no question can be put to a witness that relates directly or indirectly to the reputation of the complainant in sexual matters.
 
 (3) In an application for permission under subsection (1), the Judge must not grant permission unless satisfied that the evidence or question is of such direct relevance to facts in issue in the proceeding, or the issue of the appropriate sentence, that it would be contrary to the interests of justice to exclude it.
@@ -878,6 +954,51 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 (5) In a sexual case in which the defendant is charged as a party and cannot be convicted unless it is shown that another person committed a sexual offence against the complainant, subsection (1) does not apply to any evidence given, or any question put, that relates directly or indirectly to the sexual experience of the complainant with that other person.
 
 (6) This section does not authorise evidence to be given or any question to be put that could not be given or put apart from this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1A): inserted, on 8 January 2017, by [section 14](../2016/44-evidence-amendment-act-2016.md#DLM6488736) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
+
+<a id="DLM7088138"></a>
+
+#### 44A Application to offer evidence or ask question about sexual experience of complainant in sexual cases
+
+(1) An application under [section 44(1)](#DLM393635) must comply with subsections (2) to (5) (as relevant) unless—
+
+- (a) every other party has waived those requirements; or
+- (b) the Judge dispenses with those requirements.
+
+(2) A party who proposes to offer evidence about the sexual experience of a complainant must make a written application and the application must include—
+
+- (a) the name of the person who will give the evidence; and
+- (b) the subject matter and scope of the evidence.
+
+(3) A party who proposes to ask any question about the sexual experience of a complainant must make a written application and the application must include—
+
+- (a) the name of the person who will be asked the question; and
+- (b) the question; and
+- (c) the scope of the questioning sought to flow from the initial question.
+
+(4) If any document is intended to be produced as evidence of the sexual experience of a complainant, the application required under subsection (2) must be accompanied by a copy of the document.
+
+(5) An application must be made and a copy of the application must be given to all other parties—
+
+- (a) as early as practicable before the case is to be tried so that all other parties are provided with a fair opportunity to respond to the evidence or question:
+- (b) unless a Judge otherwise permits under subsection (6), no later than when a case management memorandum (for a judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+(6) The Judge may dispense with any of the requirements in subsections (2) to (5) if,—
+
+- (a) having regard to the nature of the evidence or question proposed to be offered or asked, no party is substantially prejudiced by the failure to comply with a requirement; and
+- (b) compliance was not reasonably practicable in the circumstances; and
+- (c) it is in the interests of justice to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: inserted, on 8 January 2017, by [section 15](../2016/44-evidence-amendment-act-2016.md#DLM6488737) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393636"></a>
 
@@ -894,21 +1015,33 @@ In a criminal proceeding, no person other than the defendant or the defendant’
 (3) For the purposes of this section, a **formal procedure** is a procedure for obtaining visual identification evidence—
 
 - (a) that is observed as soon as practicable after the alleged offence is reported to an officer of an enforcement agency; and
-- (b) in which the person to be identified is compared to no fewer than 7 other persons who are similar in appearance to the person to be identified; and
-- (c) in which no indication is given to the person making the identification as to who among the persons in the procedure is the person to be identified; and
-- (d) in which the person making the identification is informed that the person to be identified may or may not be among the persons in the procedure; and
+- (b) in which the suspect is compared to no fewer than 7 other persons who are similar in appearance to the suspect; and
+- (c) in which no indication is given to the person making the identification as to who among the persons in the procedure is the suspect; and
+- (d) in which the person making the identification is informed that the suspect may or may not be among the persons in the procedure; and
 - (e) that is the subject of a written record of the procedure actually followed that is sworn to be true and complete by the officer who conducted the procedure and provided to the Judge and the defendant (but not the jury) at the hearing; and
 - (f) that is the subject of a pictorial record of what the witness looked at that is prepared and certified to be true and complete by the officer who conducted the procedure and provided to the Judge and the defendant (but not the jury) at the hearing; and
 - (g) that complies with any further requirements provided for in regulations made under [section 201](#DLM394532).
 
 (4) The circumstances referred to in the following paragraphs are **good reasons** for not following a formal procedure:
 
-- (a) a refusal of the person to be identified to take part in the procedure (that is, by refusing to take part in a parade or other procedure, or to permit a photograph or video record to be taken, where the enforcement agency does not already have a photo or a video record that shows a true likeness of that person):
-- (b) the singular appearance of the person to be identified (being of a nature that cannot be disguised so that the person is similar in appearance to those with whom the person is to be compared):
-- (c) a substantial change in the appearance of the person to be identified after the alleged offence occurred and before it was practical to hold a formal procedure:
+- (a) a refusal of the suspect to take part in the procedure (that is, by refusing to take part in a parade or other procedure, or to permit a photograph or video record to be taken, where the enforcement agency does not already have a photo or a video record that shows a true likeness of that person):
+- (b) the singular appearance of the suspect (being of a nature that cannot be disguised so that the person is similar in appearance to those with whom the person is to be compared):
+- (c) a substantial change in the appearance of the suspect after the alleged offence occurred and before it was practical to hold a formal procedure:
 - (d) no officer involved in the investigation or the prosecution of the alleged offence could reasonably anticipate that identification would be an issue at the trial of the defendant:
-- (e) if an identification of a person alleged to have committed an offence has been made to an officer of an enforcement agency soon after the offence was reported and in the course of that officer’s initial investigation:
+- (e) if an identification of a person alleged to have committed an offence has been made to an officer of an enforcement agency soon after the offence occurred and in the course of that officer’s initial investigation:
 - (f) if an identification of a person alleged to have committed an offence has been made to an officer of an enforcement agency after a chance meeting between the person who made the identification and the person alleged to have committed the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(3)(b): amended, on 8 January 2017, by [section 16(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488739) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 45(3)(c): amended, on 8 January 2017, by [section 16(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488739) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 45(3)(d): amended, on 8 January 2017, by [section 16(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488739) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 45(4)(a): amended, on 8 January 2017, by [section 16(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488739) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 45(4)(b): amended, on 8 January 2017, by [section 16(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488739) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 45(4)(c): amended, on 8 January 2017, by [section 16(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488739) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 45(4)(e): amended, on 8 January 2017, by [section 16(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488739) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393640"></a>
 
@@ -920,15 +1053,13 @@ Voice identification evidence offered by the prosecution in a criminal proceedin
 
 #### 46A Caution regarding reliance on identification evidence
 
-If evidence of identity is given against the defendant and the defendant disputes that evidence, the court must bear in mind the need for caution before convicting the defendant in reliance on the correctness of any such identification and, in particular, the possibility that the witness may be mistaken.
-
-1957 No 87 [s 67A](../1957/87-summary-proceedings-act-1957.md#DLM311801)
-
 <details><summary>Amendment history</summary>
 
-- Section 46A: inserted, on 1 July 2013, by [section 4](../2011/89-evidence-amendment-act-2011.md#DLM4058407) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 46A: repealed, on 8 January 2017, by [section 17](../2016/44-evidence-amendment-act-2016.md#DLM6488740) of the Evidence Amendment Act 2016 (2016 No 44).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM393641"></a>
 
@@ -983,11 +1114,19 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (1) Evidence of a judgment or a finding of fact in a civil proceeding is not admissible in a criminal proceeding or another civil proceeding to prove the existence of a fact that was in issue in the proceeding in which the judgment was given.
 
+(1A) Evidence of a decision or a finding of fact by a tribunal is not admissible in any proceeding to prove the existence of a fact that was in issue in the matter before the tribunal.
+
 (2) This section does not affect the operation of—
 
 - (a) a judgment *in rem*; or
 - (b) the law relating to *res judicata* or issue estoppel; or
 - (c) the law relating to an action on, or the enforcement of, a judgment.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(1A): inserted, on 8 January 2017, by [section 18](../2016/44-evidence-amendment-act-2016.md#DLM6488741) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393646"></a>
 
@@ -1013,11 +1152,11 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 - (a) a person who is entitled to practise as a barrister, or a solicitor, or both in the High Court of Australia or in a Supreme Court of a State or a territory of Australia; or
 - (b) a person who is entitled to practise in Australia as a registered patent attorney or as a registered trade marks attorney; or
-- (c) a person who is, under the laws of a country specified by an Order in Council made under this section, entitled to undertake work that, in New Zealand, is normally undertaken by a lawyer or a patent attorney.
+- (c) a person who is, under the laws of a country other than New Zealand or Australia, entitled to undertake work that, in New Zealand, is normally undertaken by a lawyer or a patent attorney.
 
 (2) A reference in this subpart to a communication or to any information includes a reference to a communication or to information contained in a document.
 
-(3) Despite subsection (2), in [sections 60 to 63](#DLM393672), **information** means a statement of fact or opinion given, or to be given,—
+(3) Despite subsection (2), in [sections 60 to 63](#DLM393672), **information** means a statement of fact or opinion to be given—
 
 - (a) orally; or
 - (b) in a document that is prepared or created—
@@ -1032,7 +1171,15 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (b) [section 59](#DLM393667) (privilege in criminal proceedings for information obtained by medical practitioners and clinical psychologists):
 - (c) [section 64](#DLM393676) (informers).
 
-(6) The Governor-General may, by Order in Council, for the purposes of the definition of overseas practitioner in subsection (1), specify any country other than New Zealand or Australia.
+(6) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1) **overseas practitioner** paragraph (c): replaced, on 8 January 2017, by [section 19(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488742) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 51(3): amended, on 8 January 2017, by [section 19(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488742) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 51(6): repealed, on 8 January 2017, by [section 19(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488742) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393656"></a>
 
@@ -1080,14 +1227,16 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 #### 54 Privilege for communications with legal advisers
 
-(1) A person who obtains professional legal services from a legal adviser has a privilege in respect of any communication between the person and the legal adviser if the communication was—
+(1) A person who requests or obtains professional legal services from a legal adviser has a privilege in respect of any communication between the person and the legal adviser if the communication was—
 
 - (a) intended to be confidential; and
 - (b) made in the course of and for the purpose of—
-  - (i) the person obtaining professional legal services from the legal adviser; or
+  - (i) the person requesting or obtaining professional legal services from the legal adviser; or
   - (ii) the legal adviser giving such services to the person.
 
-(2) In this section, **professional legal services** means, in the case of a registered patent attorney or an overseas practitioner whose functions wholly or partly correspond to those of a registered patent attorney, obtaining or giving information or advice concerning intellectual property.
+(1A) The privilege applies to a person who requests professional legal services from a legal adviser whether or not the person actually obtains such services.
+
+(2) In this section, **professional legal services** means, in the case of a registered patent attorney or an overseas practitioner whose functions wholly or partly correspond to those of a registered patent attorney, requesting or obtaining or giving information or advice concerning intellectual property.
 
 (3) In subsection (2), **intellectual property** means 1 or more of the following matters:
 
@@ -1101,6 +1250,15 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (h) circuit layouts and semiconductor chip products:
 - (i) confidential information:
 - (j) all other rights resulting from intellectual activity in the industrial, scientific, literary, or artistic fields.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1): amended, on 8 January 2017, by [section 20(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488744) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 54(1)(b)(i): amended, on 8 January 2017, by [section 20(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488744) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 54(1A): inserted, on 8 January 2017, by [section 20(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488744) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 54(2): amended, on 8 January 2017, by [section 20(4)](../2016/44-evidence-amendment-act-2016.md#DLM6488744) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393662"></a>
 
@@ -1136,7 +1294,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 <a id="DLM393664"></a>
 
-#### 57 Privilege for settlement negotiations or mediation
+#### 57 Privilege for settlement negotiations, mediation, or plea discussions
 
 (1) A person who is a party to, or a mediator in, a dispute of a kind for which relief may be given in a civil proceeding has a privilege in respect of any communication between that person and any other person who is a party to the dispute if the communication—
 
@@ -1145,15 +1303,34 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 (2) A person who is a party to a dispute of a kind for which relief may be given in a civil proceeding has a privilege in respect of a confidential document that the person has prepared, or caused to be prepared, in connection with an attempt to mediate the dispute or to negotiate a settlement of the dispute.
 
+(2A) A person who is a party to a criminal proceeding has a privilege in respect of any communication or document made or prepared in connection with plea discussions in the proceeding.
+
+(2B) However, the court may order the disclosure of the whole or any part of a communication or document privileged under subsection (2A) if the court considers that—
+
+- (a) the disclosure is necessary for a subsequent prosecution for perjury; or
+- (b) the disclosure is necessary to clarify the terms of an agreement reached, if the terms are later disputed or are ambiguous; or
+- (c) after due consideration of the importance of the privilege and of the rights of a defendant in a criminal proceeding, it would be contrary to justice not to disclose the communication or document or part of it.
+
 (3) This section does not apply to—
 
 - (a) the terms of an agreement settling the dispute; or
 - (b) evidence necessary to prove the existence of such an agreement in a proceeding in which the conclusion of such an agreement is in issue; or
 - (c) the use in a proceeding, solely for the purposes of an award of costs, of a written offer that—
   - (i) is expressly stated to be without prejudice except as to costs; and
-  - (ii) relates to an issue in the proceeding.
+  - (ii) relates to an issue in the proceeding; or
+- (d) the use in a proceeding of a communication or document made or prepared in connection with any settlement negotiations or mediation if the court considers that, in the interests of justice, the need for the communication or document to be disclosed in the proceeding outweighs the need for the privilege, taking into account the particular nature and benefit of the settlement negotiations or mediation.
 
 1908 No 89 Schedule 2 r 48G
+
+<details><summary>Amendment history</summary>
+
+- Section 57 heading: amended, on 8 January 2017, by [section 21(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488745) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 57(2A): inserted, on 8 January 2017, by [section 21(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488745) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 57(2B): inserted, on 8 January 2017, by [section 21(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488745) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 57(3)(c)(ii): amended, on 8 January 2017, by [section 21(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488745) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 57(3)(d): inserted, on 8 January 2017, by [section 21(4)](../2016/44-evidence-amendment-act-2016.md#DLM6488745) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393665"></a>
 
@@ -1178,6 +1355,8 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (a) applies to a person who consults or is examined by a medical practitioner or a clinical psychologist for drug dependency or any other condition or behaviour that may manifest itself in criminal conduct; but
 - (b) does not apply in the case of a person who has been required by an order of a Judge, or by other lawful authority, to submit himself or herself to the medical practitioner or clinical psychologist for any examination, test, or for any other purpose.
 
+(1A) For the purpose of applying subsection (1)(b), there is no privilege under this section in relation to any communication or information (other than any previous medical record or other previous medical information about the person) that is made or obtained for the purpose of the examination or test or for the other purpose concerned.
+
 (2) A person has a privilege in a criminal proceeding in respect of any communication made by the person to a medical practitioner or clinical psychologist that the person believes is necessary to enable the medical practitioner or clinical psychologist to examine, treat, or care for the person for drug dependency or any other condition or behaviour that may manifest itself in criminal conduct.
 
 (3) A person has a privilege in a criminal proceeding in respect of information obtained by a medical practitioner or clinical psychologist as a result of consulting with or examining the person to enable the medical practitioner or clinical psychologist to examine, treat, or care for the person for drug dependency or any other condition or behaviour that may manifest itself in criminal conduct.
@@ -1194,6 +1373,12 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (b) who is by his or her scope of practice permitted to diagnose and treat persons suffering from mental and emotional problems
 
 **drug dependency** means the state of periodic or chronic intoxication produced by the repeated consumption, smoking, or other use of a controlled drug (as defined in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975) detrimental to the user, and involving a compulsive desire to continue consuming, smoking, or otherwise using the drug or a tendency to increase the dose of the drug.
+
+<details><summary>Amendment history</summary>
+
+- Section 59(1A): inserted, on 8 January 2017, by [section 22](../2016/44-evidence-amendment-act-2016.md#DLM6488746) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393672"></a>
 
@@ -1310,7 +1495,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (b) is not restricted by any of [sections 54 to 60](#DLM393659) and [64](#DLM393676) from having access or seeking access to the privileged matter; and
 - (c) may, on the application of a person who has a legitimate interest in maintaining the privilege (including another holder of the privilege), be ordered by a Judge not to disclose the privileged matter in a proceeding.
 
-(2) If a person has a privilege conferred by any of [sections 54 to 57](#DLM393659) in respect of a communication, information, opinion, or document, the personal representative of the person or other successor in title to property of the person—
+(2) On or after the death of a person who has a privilege conferred by any of [sections 54 to 57](#DLM393659) in respect of a communication, information, opinion, or document, the personal representative of the deceased person or other successor in title to property of the deceased person—
 
 - (a) is entitled to assert the privilege against third parties; and
 - (b) is not restricted by any of [sections 54 to 57](#DLM393659) from having access or seeking access to the privileged matter.
@@ -1318,6 +1503,12 @@ In a proceeding for defamation that is based on a statement to the effect that a
 (3) However, subsection (2) applies only to the extent that a Judge is satisfied that the personal representative or other successor in title to property has a justifiable interest in maintaining the privilege in respect of the communication, information, opinion, or document.
 
 (4) A personal representative of a deceased person who has a privilege conferred by any of [sections 54 to 57](#DLM393659) in respect of a communication, information, opinion, or document and any other successor in title to property of a person who has such a privilege, may, on the application of a person who has a legitimate interest in maintaining the privilege (including another holder of the privilege), be ordered by a Judge not to disclose the privileged matter in a proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(2): replaced, on 8 January 2017, by [section 23](../2016/44-evidence-amendment-act-2016.md#DLM6488747) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393679"></a>
 
@@ -1545,16 +1736,29 @@ A person must either take an oath or make an affirmation before acting as an int
 
 (1) A complainant, when giving evidence in a criminal proceeding, is entitled to have 1 person, and may, with the permission of the Judge, have more than 1 person, near him or her to give support.
 
+(1A) A child witness, when giving evidence in a criminal proceeding, is entitled to have 1 person, and may, with the permission of the Judge, have more than 1 person, near him or her to give support.
+
 (2) Any other witness, when giving evidence in any proceeding, may with the permission of the Judge, have 1 or more support persons near him or her to give support.
 
-(3) Despite subsections (1) and (2), the Judge may, in the interest of justice, direct that support may not be provided to a complainant or to a witness by—
+(2A) Subsections (1), (1A), and (2) apply whether the witness or complainant gives evidence in an alternative way or in the ordinary way.
+
+(3) Despite subsections (1), (1A), and (2), the Judge may, in the interests of justice, direct that support may not be given to a complainant or a child witness or other witness by—
 
 - (a) any person; or
 - (b) a particular person.
 
-(4) A complainant or other witness who is to have a support person near him or her while giving evidence must, unless the Judge orders otherwise, disclose to all parties as soon as practicable the name of each person who is to provide that support.
+(4) A complainant or a child witness or other witness who is to have a support person near him or her while giving evidence must, unless the Judge orders otherwise, disclose to all parties as soon as practicable the name of each person who is to provide that support.
 
 (5) The Judge may give directions regulating the conduct of a person providing or receiving support under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 79(1A): inserted, on 8 January 2017, by [section 24(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488748) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 79(2A): inserted, on 8 January 2017, by [section 24(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488748) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 79(3): replaced, on 8 January 2017, by [section 24(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488748) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 79(4): amended, on 8 January 2017, by [section 24(4)](../2016/44-evidence-amendment-act-2016.md#DLM6488748) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393909"></a>
 
@@ -1710,9 +1914,9 @@ A person commits a contempt of court who prints or publishes,—
 
 #### 90 Use of documents in questioning witness or refreshing memory
 
-(1) A party must not, for the purpose of questioning a witness in a proceeding, use a document that has been excluded under [section 29](#DLM393607) or [30](#DLM393610).
+(1) A party must not, for the purpose of questioning a witness in a proceeding, use a document that has been excluded under [section 28](#DLM393605), [29](#DLM393607), or [30](#DLM393610).
 
-(2) A witness must not consult a document that has been excluded under [section 29](#DLM393607) or [30](#DLM393610) while giving evidence.
+(2) A witness must not consult a document that has been excluded under [section 28](#DLM393605), [29](#DLM393607), or [30](#DLM393610) while giving evidence.
 
 (3) If when questioning a witness a party proposes to use a document or to show a document to the witness, that document must be shown to every other party to the proceeding.
 
@@ -1726,6 +1930,19 @@ A person commits a contempt of court who prints or publishes,—
 (5) For the purposes of refreshing his or her memory while giving evidence, a witness may, with the prior leave of the Judge, consult a document made or adopted at a time when his or her memory was fresh.
 
 (6) Subsection (5) is subject to subsection (2).
+
+(7) A previous statement of a witness that is consistent with a witness’s evidence is admissible if—
+
+- (a) the circumstances relating to the statement provide reasonable assurance that the statement is reliable; and
+- (b) the statement provides the court with information that the witness is unable to recall.
+
+<details><summary>Amendment history</summary>
+
+- Section 90(1): amended, on 8 January 2017, by [section 25(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488749) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 90(2): amended, on 8 January 2017, by [section 25(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488749) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 90(7): inserted, on 8 January 2017, by [section 25(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488749) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393922"></a>
 
@@ -1764,9 +1981,9 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 #### 95 Restrictions on cross-examination by parties in person
 
-(1) A defendant in a criminal proceeding that is a sexual case or a proceeding concerning domestic violence or harassment is not entitled to personally cross-examine—
+(1) A defendant in a sexual case, or a defendant in or a party to criminal or civil proceedings concerning domestic violence or harassment, is not entitled to personally cross-examine—
 
-- (a) a complainant:
+- (a) a complainant, or a party who has made allegations of domestic violence or harassment:
 - (b) a child (other than a complainant) who is a witness, unless the Judge gives permission.
 
 (2) In a civil or criminal proceeding, a Judge may, on the application of a witness, or a party calling a witness, or on the Judge’s own initiative, order that a party to the proceeding must not personally cross-examine the witness.
@@ -1801,6 +2018,7 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 <details><summary>Amendment history</summary>
 
+- Section 95(1): replaced, on 8 January 2017, by [section 26](../2016/44-evidence-amendment-act-2016.md#DLM6488750) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 95(7): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 
 </details>
@@ -1905,9 +2123,15 @@ In any proceeding, the party who calls a witness may, if the Judge determines th
 
 [Sections 103 to 106](#DLM393936) (which provide for alternative ways of giving evidence) are subject to the following provisions (which deal with specific situations):
 
-- (a) [section 107](#DLM393941) (which relates to child complainants):
+- (a) [sections 107 to 107B](#DLM393941) (which relate to child witnesses in criminal proceedings):
 - (b) [sections 108](#DLM393943) and [109](#DLM393945) (which relate to undercover Police officers):
 - (c) [sections 110 to 119](#DLM393947) (which relate to anonymous witnesses).
+
+<details><summary>Amendment history</summary>
+
+- Section 102(a): replaced, on 8 January 2017, by [section 27](../2016/44-evidence-amendment-act-2016.md#DLM6488751) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM3096401"></a>
 
@@ -1957,6 +2181,14 @@ Nothing in the [Courts (Remote Participation) Act 2010](../2010/94-courts-remote
   - (ii) in a criminal proceeding, the need to promote the recovery of a complainant from the alleged offence; and
 - (c) any other factor that is relevant to the just determination of the proceeding.
 
+(5) This section is subject to [sections 107 to 107B](#DLM393941), which apply to child witnesses in criminal proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(5): inserted, on 8 January 2017, by [section 28](../2016/44-evidence-amendment-act-2016.md#DLM6488752) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
+
 <a id="DLM393937"></a>
 
 #### 104 Chambers hearing before directions for alternative ways of giving evidence
@@ -1990,53 +2222,135 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 (1) Without limiting [section 105(1)(a)(iii)](#DLM393938), in a criminal proceeding, the video record evidence of a witness that is to be offered as an alternative way of giving evidence at the trial must, if a video record of that witness's evidence was filed as a formal statement under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) or the witness gave oral evidence by way of a video record in accordance with an oral evidence order made under that Act, include that video record.
 
-(2) A video record offered as an alternative way of giving evidence must be recorded in compliance with any regulations made under this Act.
+(2) A video record offered by the prosecution as an alternative way of giving evidence must be recorded and dealt with in compliance with any regulations made under this Act.
 
-(3) A video record that is to be offered as an alternative way of giving evidence in a proceeding must be offered for viewing by all parties or their lawyers before it is offered in evidence, unless the Judge directs otherwise.
+(3) A video record that is to be offered by the prosecution as an alternative way of giving evidence must be offered for viewing by a defendant or his or her lawyer before it is offered in evidence (including prior to any pre-trial consideration of admissibility), unless the Judge directs otherwise.
 
-(4) A copy of any video record that is to be offered as an alternative method of giving evidence in a proceeding—
+(4) A copy of a video record that is to be offered by the prosecution as an alternative way of giving evidence must be given to a defendant’s lawyer unless subsection (4A) applies, or, if subsection (4A) does not apply, the Judge directs otherwise.
 
-- (a) must be given to the lawyer for each party before it is offered in evidence, unless the Judge directs otherwise; and
-- (b) must be dealt with in accordance with any requirements set out in regulations made under [section 201](#DLM394532) concerning the custody or return of copies of video records, or prohibiting or restricting their copying.
+(4A) Subject to subsections (4B) and (4C), a defendant’s lawyer is not entitled to be given a copy of a video record under subsection (4) of—
+
+- (a) any child complainant; or
+- (b) any witness (including an adult complainant) in a sexual case or a violent case.
+
+(4B) On the application of a defendant, a Judge may order that a copy of a video record or a part of a video record to which subsection (4A) applies be given to the defendant’s lawyer before it is offered in evidence.
+
+(4C) When considering an application under subsection (4B), the Judge must have regard to—
+
+- (a) whether the interests of justice require departure from the usual procedure under subsection (4A) in the particular case; and
+- (b) the nature of the evidence contained on the video record; and
+- (c) the ability of the defendant or his or her lawyer to view the video record under subsection (3) and to otherwise access the content of the video record, including by way of a transcript of the video record.
 
 (5) All parties must be given the opportunity to make submissions about the admissibility of all or any part of a video record that is to be offered as an alternative way of giving evidence.
 
-(6) If any party indicates that the party wishes to object to the admissibility of all or any part of a video record that is to be offered as an alternative way of giving evidence, that video record must be viewed by the Judge.
+(6) If the defendant indicates he or she wishes to object to the admissibility of all or any part of a video record that is to be offered as an alternative way of giving evidence, that video record must be viewed by the Judge.
 
 (7) The Judge may order to be excised from a video record offered as evidence any material that, if the evidence were given in the ordinary way, would or could be excluded in accordance with this Act.
 
 (8) The Judge may admit a video record that is recorded and offered as evidence substantially in accordance with the terms of any direction under this subpart and the terms of regulations referred to in subsection (2), despite a failure to observe strictly all of those terms.
 
+(9) To avoid doubt, subsections (3) to (4C) do not apply to any lawyer representing the Crown who may be given a copy of a video record (which may or may not be offered as an alternative way of giving evidence) at any time for the purpose of providing legal advice to the Police before a charging document is filed and for conducting the prosecution once proceedings have commenced.
+
 <details><summary>Amendment history</summary>
 
 - Section 106(1): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 106(2): replaced, on 8 January 2017, by [section 29(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(3): replaced, on 8 January 2017, by [section 29(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(4): replaced, on 8 January 2017, by [section 29(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(4A): inserted, on 8 January 2017, by [section 29(4)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(4B): inserted, on 8 January 2017, by [section 29(4)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(4C): inserted, on 8 January 2017, by [section 29(4)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(6): amended, on 8 January 2017, by [section 29(5)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 106(9): inserted, on 8 January 2017, by [section 29(6)](../2016/44-evidence-amendment-act-2016.md#DLM6488753) of the Evidence Amendment Act 2016 (2016 No 44).
 
 </details>
 
-### Directions about child complainants’ evidence
+### Giving of evidence by child witnesses
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 8 January 2017, by [section 30](../2016/44-evidence-amendment-act-2016.md#DLM6488754) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393941"></a>
 
-#### 107 Directions about way child complainants are to give evidence
+#### 107 Alternative ways of giving evidence by child witnesses in criminal proceedings
 
-(1) In a criminal proceeding in which there is a child complainant, the prosecution must apply to the court in which the case will be tried for directions about the way in which the complainant is to give evidence in chief and be cross-examined.
+(1) A child witness, when giving evidence in a criminal proceeding, is entitled to give evidence in 1 or more alternative ways so that—
 
-(2) An application for directions under subsection (1) must be made to the court as early as practicable before the case is to be tried, or at any later time permitted by the court.
+- (a) the witness gives evidence in 1 or more of the following ways:
+  - (i) by a video record made before the hearing of the proceeding:
+  - (ii) while in the courtroom but unable to see the defendant or some other specified person:
+  - (iii) from an appropriate place outside the courtroom, either in New Zealand or elsewhere:
+- (b) by use of any appropriate practical and technical means the Judge, the jury (if any), and any lawyers can see and hear the witness giving evidence, in accordance with any regulations made under [section 201](#DLM394532):
+- (c) the defendant can see and hear the witness, unless the Judge directs otherwise.
 
-(3) When an application is made for directions under subsection (1), before giving any directions about the way in which the complainant is to give evidence in chief and be cross-examined, the Judge—
+(2) If a video record is shown as a child witness’s evidence in chief, the witness is entitled to give the other parts of his or her evidence, including any further evidence in chief, in 1 or more other alternative ways.
+
+(3) To avoid doubt, [section 106](#DLM393939) applies to a video record offered as an alternative way of giving evidence under this section.
+
+(4) Any party intending to call a child witness must provide every other party and the court with a written notice stating the 1 or more alternative ways in which the witness will give his or her evidence.
+
+(5) Unless a Judge permits otherwise, the notice required under subsection (4) must be given no later than when a case management memorandum (for a judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+(6) If a party has given notice under subsection (4) and it is no longer possible or desirable for the witness to give evidence by the means stated in the notice, the party may file an amended notice but must do so as early as practicable before the case is to be tried.
+
+(7) This section is subject to [sections 107A](#DLM7088602) and [107B](#DLM7088603).
+
+<details><summary>Amendment history</summary>
+
+- Section 107: replaced, on 8 January 2017, by [section 31](../2016/44-evidence-amendment-act-2016.md#DLM6488756) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
+
+<a id="DLM7088602"></a>
+
+#### 107A Application by party calling child witness for witness to give evidence in ordinary way
+
+(1) Despite [section 107](#DLM393941), if a child witness indicates his or her wish to give evidence or any part of his or her evidence in the ordinary way under [section 83](#DLM393914), the party calling the witness may apply to a Judge for a direction that the witness be permitted to do so.
+
+(2) Unless a Judge permits otherwise, an application under subsection (1) must be made no later than when a case management memorandum (for a judge-alone trial) or a trial callover memorandum (for a jury trial) is filed under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+(3) The Judge—
+
+- (a) may direct that the witness give evidence or any part of his or her evidence in the ordinary way, if satisfied that the witness fully appreciates the likely effect on him or her of doing so; and
+- (b) before giving a direction, may call for and receive a report, from any person considered by the Judge to be qualified to advise, on the effect on the witness of giving evidence in the ordinary way or any alternative way.
+
+(4) When considering whether to give a direction under this section, the Judge must have regard to—
+
+- (a) whether the interests of justice require a departure from the usual procedure under [section 107](#DLM393941) in the particular case; and
+- (b) the matters in [section 103(3) and (4)](#DLM393936).
+
+<details><summary>Amendment history</summary>
+
+- Section 107A: inserted, on 8 January 2017, by [section 31](../2016/44-evidence-amendment-act-2016.md#DLM6488756) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
+
+<a id="DLM7088603"></a>
+
+#### 107B Application by any other party for child witness to give evidence in ordinary way or different alternative way
+
+(1) Despite [section 107](#DLM393941), if a party is calling a child witness to give evidence, any other party may apply to a Judge for a direction that the witness give evidence or any part of his or her evidence in the ordinary way under [section 83](#DLM393914) or in a different alternative way under section 107.
+
+(2) An application for a direction under subsection (1) must be made as early as practicable before the case is to be tried, or at a later time permitted by a Judge.
+
+(3) Before giving a direction under this section, the Judge—
 
 - (a) must give each party an opportunity to be heard in chambers; and
-- (b) may call for and receive a report, from any persons considered by the Judge to be qualified to advise, on the effect on the complainant of giving evidence in the ordinary way or any alternative way.
+- (b) may call for and receive a report, from any person considered by the Judge to be qualified to advise, on the effect on the witness of giving evidence in the ordinary way or any alternative way.
 
-(4) When considering an application under subsection (1), the Judge must have regard to—
+(4) When considering whether to give a direction under this section, the Judge must have regard to—
 
-- (a) the need to ensure—
-  - (i) the fairness of the proceeding; and
-  - (ii) that there is a fair trial; and
-- (b) the views of the complainant and—
-  - (i) the need to minimise the stress on the complainant; and
-  - (ii) the need to promote the recovery of the complainant from the alleged offence; and
-- (c) any other factor that is relevant to the just determination of the proceeding.
+- (a) whether the interests of justice require a departure from the usual procedure under [section 107](#DLM393941) in the particular case; and
+- (b) the matters in [section 103(3) and (4)](#DLM393936).
+
+<details><summary>Amendment history</summary>
+
+- Section 107B: inserted, on 8 January 2017, by [section 31](../2016/44-evidence-amendment-act-2016.md#DLM6488756) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 ### Giving of evidence by undercover Police officers
 
@@ -2331,9 +2645,32 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 1908 No 56 [s 13I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
 
+### Offences and requirements for disclosure of video records in proceedings other than under section 106 or in Family Court proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 January 2017, by [section 32](../2016/44-evidence-amendment-act-2016.md#DLM6665326) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
+
 <a id="DLM393956"></a>
 
 #### 119 Offences
+
+(1AA) A person who is in possession of a video record of any of the types specified in [section 106(4A)](#DLM393939), other than as permitted by an Act or any regulations, commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $2,000:
+- (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+(1AB) A person who is in possession of a video record of any of the types specified in [section 106(4A)](#DLM393939) with the intention of copying, supplying, or showing the video record, other than as permitted by an Act or any regulations, commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a term of imprisonment not exceeding 6 months:
+- (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+(1AC) A person who copies, supplies, or shows a video record of any of the types specified in [section 106(4A)](#DLM393939), other than as permitted by an Act or any regulations, commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a term of imprisonment not exceeding 6 months:
+- (b) in the case of a body corporate, to a fine not exceeding $10,000.
 
 (1) A person commits an offence and is liable on conviction to a term of imprisonment not exceeding 7 years who, with knowledge of a pre-trial witness anonymity order made under [section 110](#DLM393947), intentionally contravenes [section 111(b) or (d)](#DLM393948).
 
@@ -2350,9 +2687,69 @@ If, at any time after the events that are the subject of a charge, a witness und
 
 <details><summary>Amendment history</summary>
 
+- Section 119(1AA): inserted, on 8 January 2017, by [section 33](../2016/44-evidence-amendment-act-2016.md#DLM6488760) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 119(1AB): inserted, on 8 January 2017, by [section 33](../2016/44-evidence-amendment-act-2016.md#DLM6488760) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 119(1AC): inserted, on 8 January 2017, by [section 33](../2016/44-evidence-amendment-act-2016.md#DLM6488760) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 119(1): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 119(2): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 119(3): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+
+</details>
+
+<a id="DLM7089112"></a>
+
+#### 119A Requirements for disclosure of video records in proceedings other than under section 106 or in Family Court proceedings
+
+(1) Unless subsection (2) applies, the Police must not disclose a copy or a transcript of any video record to which this section applies to parties in any proceedings other than—
+
+- (a) criminal proceedings (disclosure of which is provided for in [section 106](#DLM393939)); or
+- (b) Family Court proceedings (disclosure of which is provided for in regulations made under [section 201](#DLM394532)).
+
+(2) A Judge or judicial officer may order disclosure of a video record to the parties, if he or she is satisfied that—
+
+- (a) the disclosure will not prejudice any criminal proceedings for which the video record may be offered as evidence; and
+- (b) it is in the interests of justice to do so after considering the matters in [section 119B](#DLM7089114).
+
+(3) If a Judge or judicial officer makes an order for disclosure, he or she must, subject to subsection (4), give directions for the way in which disclosure is to be made, which may include the Police providing the parties with—
+
+- (a) a copy, a transcript, or a summary of the video record:
+- (b) an opportunity to view the video record:
+- (c) access to 1 or more extracts or parts of the video record by any of the means in paragraphs (a) and (b).
+
+(4) A Judge or judicial officer may make a particular direction for the way in which disclosure is to be made, if he or she is satisfied that the direction is in the interests of justice after considering the matters in [section 119B](#DLM7089114).
+
+(5) A video record that is disclosed in proceedings under this section must be dealt with in compliance with any regulations made under [section 201](#DLM394532).
+
+(6) To avoid doubt, this section applies to the exercise of existing powers to order the production and disclosure of evidence, and does not create a new power to do so.
+
+(7) For the purposes of this section,—
+
+**proceedings** means proceedings in any court or tribunal, other than the proceedings listed in subsection (1)(a) and (b)
+
+**video record** means a video record of an interview with a witness it is intended may be offered by the prosecution as evidence in a criminal proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 119A: inserted, on 8 January 2017, by [section 34](../2016/44-evidence-amendment-act-2016.md#DLM6665328) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
+
+<a id="DLM7089114"></a>
+
+#### 119B Matters Judge or judicial officer must consider before ordering disclosure of video record or giving direction for disclosure
+
+The matters that a Judge or judicial officer must consider for the purposes of [section 119A(2)(b) and (4)](#DLM7089112) are—
+
+- (a) the extent to which the video record is relevant to the proceedings before them; and
+- (b) the likely extent of harm to the witness whose evidence is contained in the video record from disclosure of that record; and
+- (c) the nature of the criminal proceedings for which the video record may be or has been offered as evidence; and
+- (d) the availability of other means of obtaining the evidence; and
+- (e) the public interest in protecting the privacy of witnesses; and
+- (f) any other matter that the Judge or judicial officer considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 119B: inserted, on 8 January 2017, by [section 34](../2016/44-evidence-amendment-act-2016.md#DLM6665328) of the Evidence Amendment Act 2016 (2016 No 44).
 
 </details>
 
@@ -2473,6 +2870,14 @@ If, at any time after the events that are the subject of a charge, a witness und
 - (a) warn the jury that a mistaken identification can result in a serious miscarriage of justice; and
 - (b) alert the jury to the possibility that a mistaken witness may be convincing; and
 - (c) where there is more than 1 identification witness, refer to the possibility that all of them may be mistaken.
+
+(3) If evidence of identity is given against the defendant in any criminal proceeding and the defendant disputes that evidence, the court must bear in mind the need for caution before convicting the defendant in reliance on the correctness of any such identification and, in particular, must bear in mind the possibility that the witness may be mistaken.
+
+<details><summary>Amendment history</summary>
+
+- Section 126(3): inserted, on 8 January 2017, by [section 35](../2016/44-evidence-amendment-act-2016.md#DLM6488761) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 <a id="DLM393966"></a>
 
@@ -3978,14 +4383,29 @@ The Governor-General may, by Order in Council, make regulations—
 - (e) regulating the video recording of evidence:
 - (f) providing for the consent of persons to be video recorded and specifying who may give consent on behalf of children who are to be video recorded:
 - (g) prescribing the uses to which any video records may be put and prohibiting their use for other purposes:
+- (ga) prescribing the ways in which video records may be dealt with, including the custody or return of video records, or prohibiting or restricting their copying:
 - (h) providing for the safe custody of video records intended to be offered as evidence:
+- (ha) prescribing requirements for viewing video records of evidence by defendants, their lawyers, and expert witnesses, including where and when viewing can take place:
 - (i) providing for the preparation of transcripts of video records and for their uses and safe custody:
+- (ia) regulating the destruction of video records:
+- (ib) prescribing offences for non-compliance with regulations relating to the use of video records of evidence and any transcripts of such evidence, with a maximum penalty of,—
+  - (i) in the case of an individual, a fine not exceeding $2,000:
+  - (ii) in the case of a body corporate, a fine not exceeding $10,000:
 - (j) regulating the provision of communication assistance to defendants and witnesses:
 - (k) providing for requirements, in addition to those set out in [section 45(3)](#DLM393637), for formal procedures that are held to obtain visual identification evidence:
 - (l) providing for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by counsel appointed under [section 115](#DLM393952):
 - (m) regulating the form of warnings or information that can be given by a Judge in relation to evidence given by children under the age of 6 years in a proceeding tried by a jury:
 - (n) regulating the translation of documents into English or Māori:
 - (o) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 201(ga): inserted, on 8 January 2017, by [section 36(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488762) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 201(ha): inserted, on 8 January 2017, by [section 36(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488762) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 201(ia): inserted, on 8 January 2017, by [section 36(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488762) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 201(ib): inserted, on 8 January 2017, by [section 36(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488762) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 ### Periodic review of operation of Act
 
@@ -3999,12 +4419,18 @@ The Governor-General may, by Order in Council, make regulations—
 - (b) whether those provisions should be retained or repealed:
 - (c) if they should be retained, whether any amendments to this Act are necessary or desirable.
 
-(2) The Law Commission must report on those matters to the Minister within 1 year of the date on which the reference occurs.
+(2) The Law Commission must report on those matters to the Minister within 2 years of the date on which the reference occurs.
 
 (3) The Minister—
 
 - (a) may not set a date later than 1 December 2011 for the commencement of the initial periodic review of this Act under subsection (1) unless the Minister is satisfied that, because of the limited number of cases concerning the provisions of this Act decided by the superior courts of New Zealand or for any other reason, it is appropriate to defer the date of the initial periodic review; and
 - (b) must not set a date later than 1 December 2014 under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 202(2): amended, on 8 January 2017, by [section 37](../2016/44-evidence-amendment-act-2016.md#DLM6922300) of the Evidence Amendment Act 2016 (2016 No 44).
+
+</details>
 
 ### Transitional provisions
 
@@ -4039,8 +4465,6 @@ A notice under [section 42(2)](#DLM393632) may be given, before the commencement
 (1) Until the commencement of [section 6](1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006, [section 51(1)](#DLM393648) must be read as if for the definition of lawyer there were substituted the following definition:
 
 > **lawyer** means a barrister or solicitor, as those terms are defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982
-
-.
 
 (2) Until the commencement of [section 112](1-lawyers-and-conveyancers-act-2006.md#DLM366142) of the Lawyers and Conveyancers Act 2006, [section 55(1)(a)](#DLM393662) must be read as if the reference to section 112 of the Lawyers and Conveyancers Act 2006 were a reference to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md) of the Law Practitioners Act 1982.
 
@@ -4128,7 +4552,7 @@ The enactments specified in [Schedule 2](#DLM394558) are amended in the manner s
 
 #### Juries Act 1981 (1981 No 23)
 
-[Section 28](../1981/23-juries-act-1981.md#DLM44833).
+[Section 28](../1981/23-juries-act-1981.md#DLM44817).
 
 <a id="DLM1453303"></a>
 
@@ -4512,13 +4936,15 @@ This is a reprint of the Evidence Act 2006 that incorporates all the amendments 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Evidence Amendment Act 2016](../2016/44-evidence-amendment-act-2016.md#DLM6488702) (2016 No 44)
 
 [Evidence Amendment Act 2013](../2013/29-evidence-amendment-act-2013.md#DLM5189082) (2013 No 29)
 
