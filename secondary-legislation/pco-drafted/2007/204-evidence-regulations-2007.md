@@ -10,9 +10,9 @@ gazetted: "2007-07-26"
 
 # Evidence Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/204/en/2017-01-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 9 January 2017
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 23rd day of July 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -59,11 +59,19 @@ In these regulations, unless the context otherwise requires,—
 
 **Commissioner** means the Commissioner of Police
 
+**Crown lawyer** means a Crown prosecutor, any lawyer representing the Police or the Crown, or any lawyer employed or instructed by the Solicitor-General
+
+**Crown prosecutor** has the meaning given to it by [section 5](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011
+
 **interview** means an interview with a witness whose evidence is being video recorded
 
-**lawyer's copy**, in relation to a video record, has the meaning given to it by [regulation 30](#DLM443438)
+**lawyer's copy**, in relation to a video record referred to in [section 106](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act, means a copy of a video record supplied by the Police to a defendant’s lawyer or a Crown lawyer in accordance with [regulation 30](#DLM443438)
 
 **master copy**, in relation to a video record, has the meaning given to it by [regulation 15](#DLM443417)
+
+**party’s copy**, in relation to a video record referred to in [section 119A](../../../act/public/2006/69-evidence-act-2006.md#DLM7089112) of the Act, means a copy of a video record supplied by the Police in accordance with [regulation 24C](#DLM7088267)
+
+**Police employee** has the meaning given to it by [section 4](../../../act/public/2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
@@ -76,7 +84,32 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **Crown lawyer**: inserted, on 9 January 2017, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 3 **Crown prosecutor**: inserted, on 9 January 2017, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 - Regulation 3 **interview**: amended, on 12 September 2008, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 3 **lawyer’s copy**: replaced, on 9 January 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 3 **party’s copy**: inserted, on 9 January 2017, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 3 **Police employee**: inserted, on 9 January 2017, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088222"></a>
+
+#### 3A Application of regulations to certain military proceedings
+
+If the provisions of the Act relating to video record evidence are applied under the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062) or the [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001889) to proceedings under either of those Acts,—
+
+- (a) these regulations, apart from [regulation 4(b)](#DLM443401) and [Part 4](#DLM7088334), must be read as applying to those proceedings; and
+- (b) any reference to the Police is to be treated as including a reference to the Military Police of the New Zealand Defence Force; and
+- (c) any reference to a Crown lawyer is to be treated as including a reference to a lawyer who—
+  - (i) is a member of and serves as a legal officer in the New Zealand Defence Force; or
+  - (ii) has been instructed by the Director of Military Prosecutions—
+    - (A) to conduct a prosecution; or
+    - (B) to assist the Director in performing the Director’s functions under [section 101F](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM2096078) of the Armed Forces Discipline Act 1971.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 9 January 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 
 </details>
 
@@ -92,16 +125,18 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Application of subpart
 
-This subpart applies to the video recording of the evidence of a witness if—
+(1) This subpart applies to the video recording of the evidence of a witness if—
 
 - (a) it is intended that the video record may be offered later by the prosecution in a criminal proceeding as evidence in the proceeding; and
-- (b) the prosecutor in the proceeding is a constable.
+- (b) the proceeding is commenced by a Police employee.
+
+(2) To avoid doubt, this subpart does not apply to a video record of an interview of a defendant.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4: substituted, on 12 September 2008, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
-- Regulation 4(b): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Regulation 4(b): amended, on 1 October 2008, pursuant to [section 116(a)(i)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Regulation 4(1)(b): replaced, on 9 January 2017, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 4(2): inserted, on 9 January 2017, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 
 </details>
 
@@ -181,7 +216,7 @@ A video record of an interview must show the following:
   - (ii) subject to any contrary direction by a Judge, the witness making a promise to tell the truth (in any form, provided the overall effect is a promise to tell the truth); and
 - (e) any interpreter present promising to accurately and completely translate the words of the witness; and
 - (f) the entire interview; and
-- (g) a clearly visible analogue clock, with a second hand, correctly recording the time; and
+- (g) an accurate means for measuring and recording time in hours, minutes, and seconds; and
 - (h) the interviewer stating the time at which the interview finishes; and
 - (i) if any of [regulations 9 to 12](#DLM443409) apply, the matters required by those regulations.
 
@@ -194,6 +229,7 @@ SR 1990/164 r 5(1)(a)–(d), (g), (3)
 - Regulation 8(d)(i): amended, on 12 September 2008, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
 - Regulation 8(d)(ii): amended, on 12 September 2008, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
 - Regulation 8(e): substituted, on 12 September 2008, by [regulation 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 8(g): replaced, on 9 January 2017, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 
 </details>
 
@@ -363,33 +399,95 @@ This subpart applies to a video record that has been made of a witness's evidenc
 
 #### 20 Limited purposes for which Police may show working copy
 
-The Police may only show a working copy for the following purposes:
+(1) The Police may only show a working copy for the following purposes:
 
-- (a) to seek advice from a lawyer or any other person to determine whether—
-  - (i) any, and if so what, charges ought to be laid; or
+- (a) to seek advice from a Crown lawyer or any other person, for example, an expert, to determine whether—
+  - (i) any, and if so what, charges ought to be filed; or
   - (ii) any care or protection proceeding ought to be instituted:
 - (b) to allow any of the following persons to know the case against them:
   - (i) a person suspected of having committed an offence to which the video record relates:
-  - (ii) a defendant to any charge filed in relation to which the video record may be used in evidence:
-  - (iii) *\[Revoked\]*
-- (c) to allow any lawyer representing any person referred to in paragraph (b) to view it:
+  - (ii) a defendant to a charge in relation to which the video record may be used in evidence:
+- (c) to allow any lawyer representing a person referred to in paragraph (b)(i), a defendant’s lawyer, or an expert to view it:
 - (d) to allow the witness to view it:
 - (e) for the purpose of making a transcript:
-- (f) to allow any lawyer representing the witness or the Crown to view it:
+- (f) to allow any Crown lawyer or expert to view it:
 - (g) to enable any Judge to view it in order to—
   - (i) determine whether it is admissible in a proceeding; or
   - (ii) comply with any requirement in an enactment or imposed by a rule of law:
+- (ga) for training or reviewing the performance of any person who is training as, or is, an interviewer:
+- (gb) to comply with an order of a Judge or judicial officer under [section 119A](../../../act/public/2006/69-evidence-act-2006.md#DLM7089112) of the Act to give the parties in other proceedings and (if relevant) their lawyers or an expert an opportunity to view a video record:
 - (h) to enable the Commissioner or any other member of the Police to discharge his or her duties under an enactment:
 - (i) to assist the Police in any further investigations of suspected offences that may have been committed by any person referred to in paragraph (b).
+
+(2) Subclause (1)(b), (c), and (gb) is subject to [regulation 20B](#DLM7088254).
+
+(3) The Police must inform any expert who views a working copy that the expert must comply with [regulation 20A](#DLM7088253).
 
 SR 1990/164 r 10
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20(b)(ii): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Regulation 20(b)(iii): revoked, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Regulation 20(d): amended, on 12 September 2008, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
-- Regulation 20(f): amended, on 12 September 2008, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 20(1)(a): amended, on 9 January 2017, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 20(1)(a)(i): amended, on 9 January 2017, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 20(1)(b): replaced, on 9 January 2017, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 20(1)(c): replaced, on 9 January 2017, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 20(1)(d): amended, on 12 September 2008, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
+- Regulation 20(1)(f): replaced, on 9 January 2017, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 20(1)(ga): inserted, on 9 January 2017, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 20(1)(gb): inserted, on 9 January 2017, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 20(2): inserted, on 9 January 2017, by [regulation 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 20(3): inserted, on 9 January 2017, by [regulation 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088253"></a>
+
+#### 20A Requirements for experts viewing video records
+
+(1) An expert may view a video record only for the purpose of providing expert advice.
+
+(2) An expert who views a video record must not copy the video record.
+
+(3) An expert who is given possession of a video record—
+
+- (a) must not give or show the video record to any other person; and
+- (b) must keep the video record in safe custody; and
+- (c) must return the video record to the Police or the relevant lawyer on the earlier of the following:
+  - (i) when requested to do so by the Police or the relevant lawyer:
+  - (ii) when ordered to do so by a Judge or judicial officer:
+  - (iii) as soon as practicable after the proceedings to which it relates are finally determined or discontinued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20A: inserted, on 9 January 2017, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088254"></a>
+
+#### 20B Limited places where working copy of video record of evidence may be viewed
+
+A working copy to which [section 106(4A)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act applies may be viewed by the persons referred to in [regulation 20(b), (c), and (gb)](#DLM443423) only at the following places:
+
+- (a) premises under the control of the Police or a Crown lawyer:
+- (b) other premises agreed to by the Police or a Crown lawyer:
+- (c) other premises as directed by a Judge or judicial officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20B: inserted, on 9 January 2017, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088255"></a>
+
+#### 20C Judge or judicial officer may impose conditions
+
+A Judge or judicial officer may impose any conditions on a person to whom a defendant’s lawyer or a party in civil proceedings intends to provide access to a working copy, including restricting or prohibiting access to the working copy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20C: inserted, on 9 January 2017, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 
 </details>
 
@@ -502,6 +600,116 @@ SR 1990/164 r 11C(1), (2)
 
 SR 1990/164 r 11C(3)–(7)
 
+### Request for video record under section 119A of the Act by Judge or judicial officer in other proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 January 2017, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088265"></a>
+
+#### 24A Judge or judicial officer may request copy of video record
+
+(1) A Judge or judicial officer who receives an application under [section 119A](../../../act/public/2006/69-evidence-act-2006.md#DLM7089112) of the Act may request a copy of a video record of evidence to consider whether under section 119A(2)—
+
+- (a) a copy of the video record, or a transcript or a summary of the video record, will be disclosed to the lawyers acting for the parties or any party in person; or
+- (b) the parties will be given an opportunity to view the video record.
+
+(2) In response to a request, the Police must supply a copy of the video record and the transcript to the relevant Judge or judicial officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24A: inserted, on 9 January 2017, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088266"></a>
+
+#### 24B Safe custody, use of video record and transcript, prohibition on copying video record, and copying of transcript
+
+(1) The Judge or judicial officer must keep in safe custody (as relevant)—
+
+- (a) the copy of the video record; and
+- (b) the transcript (and any copies made under these regulations).
+
+(2) Except as otherwise provided in these regulations, the copy of the video record or the transcript may be used only—
+
+- (a) by a Judge or judicial officer to make the assessments under [section 119A(2) and (4)](../../../act/public/2006/69-evidence-act-2006.md#DLM7089112) of the Act; or
+- (b) in proceedings in a court or tribunal.
+
+(3) No person may make a copy of the copy of the video record supplied by the Police.
+
+(4) However, a Judge or judicial officer may copy a transcript only for the purposes in subclause (2).
+
+(5) The Judge or judicial officer must keep a record of every person—
+
+- (a) to whom the copy of the video record is shown; and
+- (b) to whom the transcript is shown or given.
+
+(6) Subject to any retention or destruction requirements specified in this Part, the copy of the video record must be returned to the Police as soon as practicable after the proceedings to which it relates are finally determined or discontinued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24B: inserted, on 9 January 2017, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088267"></a>
+
+#### 24C Disclosure of copy of video record, transcript, or summary
+
+(1) This regulation applies if a Judge or judicial officer orders that a copy, a transcript, or a summary of a video record be disclosed under [section 119A](../../../act/public/2006/69-evidence-act-2006.md#DLM7089112) of the Act to the parties.
+
+(2) The Police must make a copy of anything specified in the order and supply it to the lawyer acting for each party or to 1 or more of the parties in person, as is specified in the order.
+
+(3) If anything is supplied under this regulation to a lawyer acting for a party, [regulations 31](#DLM443439), [32](#DLM443440), [33](#DLM443441), and [34](#DLM443442) apply (with any necessary modifications).
+
+(4) If anything is supplied under this regulation to a party in person,—
+
+- (a) the party must place it in safe custody; and
+- (b) the party must not copy it without the permission of the Judge or judicial officer; and
+- (c) the party must not give it to any other person or show it to any other person without the permission of the Judge or judicial officer; and
+- (d) the party must return it to the Police on the earlier of the following:
+  - (i) when requested to do so by the Police (unless a Judge or judicial officer makes an order allowing the party to possess it for a longer period):
+  - (ii) when ordered to do so by a Judge or judicial officer:
+  - (iii) as soon as practicable after the proceedings to which it relates are finally determined or discontinued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24C: inserted, on 9 January 2017, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088268"></a>
+
+#### 24D Disclosure by viewing video record
+
+(1) This regulation applies if a Judge or judicial officer orders that a video record be disclosed under [section 119A](../../../act/public/2006/69-evidence-act-2006.md#DLM7089112) of the Act by giving the parties an opportunity to view it.
+
+(2) The Police must make arrangements for the parties and (if relevant) their lawyers or an expert to view the video record, as is specified in the order.
+
+(3) If the video record is of a type to which [section 106(4A)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act applies, the viewing of it is subject to [regulation 20B](#DLM7088254).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24D: inserted, on 9 January 2017, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088269"></a>
+
+#### 24E Admissibility
+
+[Regulations 24A to 24D](#DLM7088265) do not affect the admissibility of a video record as evidence in any proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24E: inserted, on 9 January 2017, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
 ### Request by authorised advisors
 
 <a id="DLM443431"></a>
@@ -573,24 +781,31 @@ SR 1990/164 r 13B
 
 SR 1990/164 r 13C
 
-### Prosecution to give transcript to defence before preliminary hearing
+### Prosecution to give transcript to defence following not guilty plea
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 9 January 2017, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
 
 <a id="DLM443435"></a>
 
-#### 28 Prosecutor to give transcript to defence after defendant pleads not guilty
+#### 28 Prosecutor to give transcript to defence following not guilty plea
 
 (1) The prosecutor must ensure a typed transcript of a working copy is given to the defendant or the defendant's lawyer as soon as practicable after the defendant has pleaded not guilty.
 
 (2) The typed transcript is to be prepared by the Police.
 
-(3) The court may adjourn the hearing to allow further time for the defendant to consider the transcript if satisfied that subclause (1) has not been complied with.
+(3) The court may adjourn a hearing to allow further time for the defendant to consider the transcript if satisfied that subclause (1) has not been complied with.
 
 SR 1990/164 r 13
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28 heading: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 28 heading: amended, on 9 January 2017, by [regulation 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 - Regulation 28(1): replaced, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 28(3): amended, on 9 January 2017, by [regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 
 </details>
 
@@ -602,43 +817,75 @@ SR 1990/164 r 13
 
 #### 29 Application of subpart
 
-This subpart applies if a copy of a video record of a witness's evidence to which [subpart 2](#DLM443421) applies is to be given to a lawyer for a party to a criminal proceeding under [section 106(4)(a)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act.
+This subpart applies if a copy of a video record of a witness's evidence to which [subpart 2](#DLM443421) applies is to be given to a lawyer under [section 106](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 29: amended, on 9 January 2017, by [regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 - Regulation 29: amended, on 12 September 2008, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/297-evidence-amendment-regulations-2008.md) of the Evidence Amendment Regulations 2008 (SR 2008/297).
 
 </details>
 
 <a id="DLM443438"></a>
 
-#### 30 Lawyer's copy
+#### 30 Lawyer’s copy
 
-(1) If this subpart applies, the Police must make a copy of the working copy and supply it to the lawyer (the **lawyer's copy**).
+(1) If this subpart applies in relation to a defendant’s lawyer, the Police must make a copy of the working copy and supply it to that lawyer.
 
-(2) A lawyer's copy must be identified as a lawyer's copy by a copy of the certificate in the form set out in the [Schedule](#DLM443470).
+(2) If this subpart applies in relation to a Crown lawyer, the Police may make a copy of the working copy and supply it to that lawyer.
+
+(3) A copy of a working copy supplied to a defendant’s lawyer or a Crown lawyer must be certified, in the form set out in the [Schedule](#DLM443470), as a lawyer’s copy.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30: replaced, on 9 January 2017, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
 
 <a id="DLM443439"></a>
 
 #### 31 Custody of lawyer's copy
 
-(1) A lawyer who has a lawyer's copy supplied to him or her under [regulation 30(1)](#DLM443438) must place it in safe custody.
+(1) A lawyer who has a lawyer's copy supplied to him or her under [regulation 30](#DLM443438) must place it in safe custody.
 
 (2) A lawyer who has a lawyer's copy must return it to the Police as soon as practicable after the criminal proceeding to which it relates is finally determined or discontinued.
 
 (3) Nothing in subclause (2) prevents a lawyer from returning a lawyer's copy to the Police at any earlier time.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 31(1): amended, on 9 January 2017, by [regulation 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
 <a id="DLM443440"></a>
 
-#### 32 Purposes for which lawyer's copy may be used by lawyer
+#### 32 Use of lawyer’s copy by defendant’s lawyer
 
-(1) A lawyer may only use a lawyer's copy for the following purposes:
+(1) A defendant’s lawyer may use a lawyer’s copy only for the following purposes:
 
-- (a) preparing a case for the person he or she is representing in the criminal proceeding to which the video record relates:
-- (b) showing the video to any expert from which the lawyer wished to seek advice in connection with the criminal proceeding:
-- (c) giving legal advice to the person he or she is representing in the criminal proceeding to which the video record relates.
+- (a) preparing a case for the person the defendant’s lawyer is representing in the criminal proceedings to which the video record relates:
+- (b) obtaining advice from an expert in connection with the criminal proceedings:
+- (c) giving legal advice to the person he or she is representing in the criminal proceedings to which the video record relates.
 
-(2) A person to whom a lawyer is authorised to show the lawyer's copy under subclause (1) may view the copy only in the presence of the lawyer.
+(2) If the lawyer’s copy has been given to the lawyer under [section 106(4)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act, the lawyer must not supply the lawyer’s copy to any other person (other than an expert) without the permission of a Judge.
+
+(3) If the lawyer’s copy has been given to the lawyer under [section 106(4B)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act, the lawyer must not supply the lawyer’s copy to any other person without the permission of a Judge.
+
+(4) The lawyer must inform any expert who views a lawyer’s copy that the expert must comply with [regulation 20A](#DLM7088253).
+
+(5) A defendant may view the lawyer’s copy only in the presence of a lawyer.
+
+(6) Nothing in this regulation prevents—
+
+- (a) the lawyer from returning the copy under [regulation 31](#DLM443439); or
+- (b) a Judge or judicial officer imposing conditions under [regulation 20C](#DLM7088255).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32: replaced, on 9 January 2017, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
 
 <a id="DLM443441"></a>
 
@@ -648,14 +895,21 @@ No person may make any copies of a lawyer's copy without the permission of a Jud
 
 <a id="DLM443442"></a>
 
-#### 34 Restriction on supply of lawyer's copy
+#### 34 Use of lawyer’s copy by Crown lawyer
 
-(1) A lawyer who has a lawyer's copy in his or her custody must not give it to any other person without the permission of a Judge.
+(1) A Crown lawyer may use a lawyer’s copy only—
 
-(2) Nothing in subclause (1) prevents—
+- (a) in connection with instructions from the Police; or
+- (b) in connection with a Crown prosecution (including allowing an expert to view it or supplying it to an expert for that purpose); or
+- (c) to discharge his or her duties under an enactment.
 
-- (a) the defendant or any expert from viewing a working copy under [regulation 20(b)](#DLM443423) or a lawyer's copy under [regulation 32](#DLM443440); or
-- (b) the lawyer from returning the copy under [regulation 31](#DLM443439).
+(2) The Crown lawyer must inform any expert who views a lawyer’s copy that the expert must comply with [regulation 20A](#DLM7088253).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34: replaced, on 9 January 2017, by [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
 
 <a id="DLM443443"></a>
 
@@ -698,16 +952,23 @@ SR 1990/164 r 14(8)
 
 #### 38 Producing and retaining master copy for criminal proceeding
 
-(1) The following must be produced at a criminal proceeding if a video record is to be offered as alternative evidence:
+(1) The following must be produced at a criminal proceeding if a video record is to be given in evidence, used as a formal statement, or produced as an exhibit:
 
 - (a) the master copy; and
 - (b) a typed transcript of the master copy prepared by the Police.
 
-(2) Once given in evidence at a criminal proceeding, the master copy must be retained in the custody of the court until destroyed or erased in accordance with [regulation 39](#DLM443451).
+(2) Once given in evidence at criminal proceedings, used as a formal statement, or produced as an exhibit, the master copy must be retained in the custody of the court until destroyed or erased in accordance with [regulation 39](#DLM443451).
 
 (3) Despite subclause (2), a master copy may be removed from court custody for the period necessary to make a copy or copies of it for the purpose of responding to a request under [regulation 25](#DLM443431) (which relates to a request by an authorised advisor).
 
 SR 1990/164 r 12
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(1): amended, on 9 January 2017, by [regulation 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+- Regulation 38(2): replaced, on 9 January 2017, by [regulation 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
 
 ### Court retention and destruction obligations
 
@@ -811,6 +1072,28 @@ SR 1990/164 r 14(5A), (6)(c)
 
 SR 1990/164 r 14(5A), (7)(c)
 
+### Retention and destruction obligations of other courts and tribunals
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 January 2017, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088320"></a>
+
+#### 46A Retention and destruction obligations of other courts and tribunals supplied with copy of video record and transcript under regulation 24A
+
+(1) This regulation applies if a Judge or judicial officer has custody of a copy of a video record supplied to him or her in response to a request under [regulation 24A](#DLM7088265) or created for the purpose of disclosure to parties in the proceedings.
+
+(2) [Regulations 36](#DLM443445), [37](#DLM443447), [38(1) and (2)](#DLM443449), [39](#DLM443451), [41](#DLM443454), [42](#DLM443455), [47](#DLM443462), and [48](#DLM443464) apply (with any necessary modifications).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46A: inserted, on 9 January 2017, by [regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
 ### Exception
 
 <a id="DLM443462"></a>
@@ -877,17 +1160,262 @@ A videotape made before the commencement of these regulations in accordance with
 - (a) is deemed to have been made in accordance with these regulations, for the purposes of any proceedings to which the Act applies; and
 - (b) may be kept, shown, given, returned, or destroyed in accordance with [subparts 2 to 4](#DLM443421) of Part 1, which apply with any necessary modifications.
 
+<a id="DLM7088334"></a>
+
+## Part 4 Mobile video record evidence in criminal proceedings concerning domestic violence
+
+<details><summary>Amendment history</summary>
+
+- Part 4: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088335"></a>
+
+#### 52 Application
+
+(1) This Part applies to mobile video records.
+
+(2) The provisions of [Part 1](#DLM443099) do not apply to mobile video records unless, and to the extent, specified in this Part.
+
+(3) If this Part applies, mobile video records may be offered as evidence in criminal proceedings if—
+
+- (a) a Police employee commences the proceedings; and
+- (b) the requirements of this Part are met.
+
+(4) This Part does not apply to any proceedings brought under the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062) or the [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001889).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088336"></a>
+
+#### 53 Interpretation
+
+In this Part,—
+
+**domestic violence** has the meaning giving to it by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995 but excludes sexual abuse
+
+**mobile video record** means a video record—
+
+- (a) that a Police employee has made on a mobile device with the intention that it be offered later as evidence in criminal proceedings; and
+- (b) that records the evidence of a complainant who is not a child; and
+- (c) that concerns allegations of domestic violence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088341"></a>
+
+#### 54 Requirements for recording mobile video records
+
+(1) A mobile video record must comply with [regulations 5 to 12](#DLM443403).
+
+(2) In addition, every mobile video record must include statements made by the complainant that indicate that the complainant—
+
+- (a) is aware that the mobile video record may be used as evidence in a court; and
+- (b) agrees to the use of the mobile video record for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088342"></a>
+
+#### 55 Storage of mobile video records
+
+(1) The Police must, as soon as practicable after a mobile video record is made, digitally transfer the mobile video record directly to a storage system or facility that the Commissioner of Police has approved.
+
+(2) Once the mobile video record is transferred, the Police must delete the mobile video record (or any copy of it) from the mobile device that made it.
+
+(3) In addition, the Police must ensure that any information about how to access the mobile video record is stored in a manner so that it cannot be accessed or used by an unauthorised person.
+
+(4) If the mobile video record is edited as a result of an order by a Judge under [section 106(7)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act,—
+
+- (a) the new version—
+  - (i) must be clearly marked as an edited version; and
+  - (ii) must be dealt with in accordance with these regulations as if it were the original mobile video record; and
+- (b) the original must be retained in accordance with [regulation 60](#DLM7088347).
+
+(5) Any backup copy of a mobile video record created automatically by a computer system or a storage system or facility must be treated as if it were the mobile video record from which the backup was made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088343"></a>
+
+#### 56 Application of regulations 20, 20A, 20B, 20C, 24A, 24B, 24C, 24D, 24E, and 28 to mobile video records
+
+(1) [Regulations 20](#DLM443423), [20A](#DLM7088253), [20B](#DLM7088254), [20C](#DLM7088255), [24A](#DLM7088265), [24B](#DLM7088266), [24C](#DLM7088267), [24D](#DLM7088268), [24E](#DLM7088269), and [28](#DLM443435) apply (with any necessary modifications) to mobile video records.
+
+(2) Any reference in [regulations 20](#DLM443423), [20A](#DLM7088253), [20B](#DLM7088254), [20C](#DLM7088255), and [28](#DLM443435) to—
+
+- (a) a working copy is to be treated as a reference to a mobile video record; and
+- (b) giving or showing a copy of a video record is to be treated as giving access to the mobile video record in the storage system or facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088344"></a>
+
+#### 57 Access to mobile video records
+
+(1) This regulation applies if a copy of a mobile video record must be given to—
+
+- (a) a defendant’s lawyer under [section 106(4) or (4B)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act; or
+- (b) a Crown lawyer under [section 106(9)](../../../act/public/2006/69-evidence-act-2006.md#DLM393939) of the Act.
+
+(2) If this regulation applies, unless a Judge directs otherwise, the Police must provide access to enable the lawyer to view the relevant mobile video record in the storage system or facility.
+
+(3) If this regulation applies,—
+
+- (a) [regulations 31](#DLM443439), [32](#DLM443440), [33](#DLM443441), and [34](#DLM443442) apply; and
+- (b) any reference in those regulations to a copy of a video record, a copy of a working copy, a lawyer’s copy, or supplying or disclosing a copy of a video record is to be treated,—
+  - (i) in case of the provision of access to the mobile video record in the storage system or facility, as a reference to the mobile video record in the storage system or facility:
+  - (ii) in the case of the provision of the mobile video record on a portable data storage device, as a reference to the mobile video record on the portable data storage device; and
+- (c) any reference in [regulations 31](#DLM443439) and [34](#DLM443442) to custody is to be treated as including custody of the means of access to the relevant mobile video record in the storage system or facility.
+
+(4) Any mobile video record provided to a defendant’s lawyer or a Crown lawyer on a portable data storage device must be certified as a lawyer’s copy in the form set out in the [Schedule](#DLM443470).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088345"></a>
+
+#### 58 Privacy in respect of mobile video records
+
+Until destroyed, a mobile video record, and any copy or transcript of the mobile video record, must be kept in a way that preserves the privacy of the persons recorded on it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088346"></a>
+
+#### 59 Producing and retaining copies of mobile video records for criminal proceedings concerning domestic violence
+
+(1) The following must be produced at criminal proceedings concerning domestic violence if a mobile video record is to be given in evidence:
+
+- (a) the means to access the relevant mobile video record in the system or facility in which it is stored; or
+- (b) the relevant mobile video record on a portable data storage device.
+
+(2) Once given in evidence at criminal proceedings concerning domestic violence, the means of access or the portable data storage device must be destroyed 10 years after the date on which the proceedings are finally determined or discontinued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088347"></a>
+
+#### 60 Obligations of Police to retain and destroy mobile video records
+
+(1) The Police must—
+
+- (a) retain custody of a mobile video record for 10 years after the date on which the proceedings are finally determined or discontinued; and
+- (b) destroy or erase the mobile video record, and all copies of it, when the period of retention comes to an end.
+
+(2) However, a mobile video record, and all copies of it, may be destroyed or erased earlier than specified in subclause (1) if—
+
+- (a) the Police decide not to bring proceedings; or
+- (b) the courts have finally determined that the mobile video record is of insufficient probative value.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088348"></a>
+
+#### 61 Destruction of transcripts
+
+Any transcript of a mobile video record in the custody of the Police or the court must be destroyed at the same time as the relevant mobile video record is destroyed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088349"></a>
+
+#### 62 Records to be kept of dealings with mobile video records
+
+The Police must keep records of—
+
+- (a) the transfer of a mobile video record from its mobile device to its approved storage system or facility, including the name of the person who made the transfer and the date that the transfer occurred; and
+- (b) the transfer of a mobile video record from its storage system or facility to a portable data storage device, including the name of the person who made the transfer and the date that the transfer occurred; and
+- (c) each instance of access made to the mobile video record in the storage system or facility.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088350"></a>
+
+## Part 5 Offences
+
+<details><summary>Amendment history</summary>
+
+- Part 5: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
+<a id="DLM7088351"></a>
+
+#### 63 Failure to comply with requirements
+
+A person who fails to comply with any requirements or restrictions on the use of, the supply of, or access to video records (including mobile video records) specified under these regulations commits an offence and is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $2,000:
+- (b) in the case of a body corporate, to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63: inserted, on 9 January 2017, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
+
 <a id="DLM443470"></a>
 
 ## Schedule Form
 
-[rr 17(1)(a)](#DLM443419), [18(1)(a)](#DLM443420), [30(2)](#DLM443438)
+[rr 17(1)(a)](#DLM443419), [18(1)(a)](#DLM443420), [30(3)](#DLM443438)
+
+<details><summary>Amendment history</summary>
+
+- Schedule heading: amended, on 9 January 2017, by [regulation 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
+
+</details>
 
 <a id="DLM443471"></a>
 
 ### Form Certificate for video record of interview
 
-Type of copy: \[*specify whether master copy, working copy, lawyer's copy, or other*\]
+Type of copy: \[*specify whether master copy, working copy, lawyer's copy, party’s copy, or other*\]
 
 Type of electronic record: \[*specify whether videotape, DVD, or other*\]
 
@@ -943,6 +1471,7 @@ Signed:
 
 <details><summary>Amendment history</summary>
 
+- Schedule form: amended, on 9 January 2017, by [regulation 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) of the Evidence Amendment Regulations 2016 (LI 2016/292).
 - Schedule form: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule form: amended, on 1 October 2008, by [section 130(3)](../../../act/public/2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
@@ -950,54 +1479,27 @@ Signed:
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 July 2007.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Evidence Regulations 2007. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Evidence Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Evidence Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/292-evidence-amendment-regulations-2016.md) (LI 2016/292)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
