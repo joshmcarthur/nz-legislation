@@ -10,7 +10,7 @@ gazetted: "2014-12-04"
 
 # Building (Residential Consumer Rights and Remedies) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/361/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/361-building-residential-consumer-rights-and-remedies-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/361/en/2017-01-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +20,7 @@ At Wellington this 1st day of December 2014
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to sections 362D, 362F, 362G, 362T, and [402](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building and Housing, makes the following regulations.
+Pursuant to [sections 362D](../../../act/public/2004/72-building-act-2004.md#DLM6371121), [362F](../../../act/public/2004/72-building-act-2004.md#DLM6371124), [362G](../../../act/public/2004/72-building-act-2004.md#DLM6371125), [362T](../../../act/public/2004/72-building-act-2004.md#DLM6371148), and [402](../../../act/public/2004/72-building-act-2004.md#DLM309069) of the Building Act 2004, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Building and Housing, makes the following regulations.
 
 **Regulations**
 
@@ -44,7 +44,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035)
 
-**prescribed minimum price** means the amount specified in regulation 4.
+**prescribed minimum price** means the amount specified in [regulation 4](#DLM6322575).
 
 ### Residential building contracts
 
@@ -52,7 +52,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Prescribed minimum price
 
-(1) For the purposes of sections 362D and 362F of the Act, the prescribed minimum price is $30,000 inclusive of goods and services tax.
+(1) For the purposes of [sections 362D](../../../act/public/2004/72-building-act-2004.md#DLM6371121) and [362F](../../../act/public/2004/72-building-act-2004.md#DLM6371124) of the Act, the prescribed minimum price is $30,000 inclusive of goods and services tax.
 
 (2) For the purpose of determining whether the price of building work will be for less than or not less than the prescribed minimum price, the estimated price must be calculated in accordance with [section 10(2)](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM82442) of the Goods and Services Tax Act 1985.
 
@@ -60,7 +60,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 5 Prescribed disclosure information and prescribed checklist
 
-(1) For the purposes of sections 362D and 362F of the Act,—
+(1) For the purposes of [sections 362D](../../../act/public/2004/72-building-act-2004.md#DLM6371121) and [362F](../../../act/public/2004/72-building-act-2004.md#DLM6371124) of the Act,—
 
 - (a) the prescribed disclosure information is the information in the form set out in [Schedule 1](#DLM6322521):
 - (b) the prescribed checklist is the checklist in the form set out in [Schedule 2](#DLM6322523).
@@ -106,7 +106,7 @@ In these regulations, unless the context otherwise requires,—
 - (k) terms prescribing how notices are to be given under the contract; and
 - (l) mechanisms for negotiating and agreeing on variations to the building work; and
 - (m) terms prescribing how possible delays will be dealt with (for example, delays as a result of *force majeure* events); and
-- (n) terms prescribing how any defects in the building work will be remedied, including a reference to the existence and application of the implied warranties in sections 362I to 362K of the Act; and
+- (n) terms prescribing how any defects in the building work will be remedied, including a reference to the existence and application of the implied warranties in [sections 362I to 362K](../../../act/public/2004/72-building-act-2004.md#DLM6371129) of the Act; and
 - (o) dispute resolution procedures; and
 - (p) an acknowledgement that the building contractor has supplied, and the client has received, the disclosure information and checklist prescribed in [regulation 5](#DLM6322528).
 
@@ -114,7 +114,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 7 Prescribed clauses deemed to be included in oral residential building contracts for prescribed minimum price or more
 
-(1) This regulation applies to a residential building contract where the price for the building work is not less than the prescribed minimum price if there is no written contract as required under section 362F of the Act.
+(1) This regulation applies to a residential building contract where the price for the building work is not less than the prescribed minimum price if there is no written contract as required under [section 362F](../../../act/public/2004/72-building-act-2004.md#DLM6371124) of the Act.
 
 (2) The contract is deemed to include the terms prescribed in [Schedule 3](#DLM6322530).
 
@@ -137,7 +137,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 9 Prescribed information and documentation to be supplied on completion of building work
 
-For the purposes of section 362T of the Act, the following information and documentation is the prescribed information and documentation that a building contractor must provide to a client on the completion of building work:
+For the purposes of [section 362T](../../../act/public/2004/72-building-act-2004.md#DLM6371148) of the Act, the following information and documentation is the prescribed information and documentation that a building contractor must provide to a client on the completion of building work:
 
 - (a) a copy of every policy of insurance—
   - (i) that the building contractor holds in relation to the building work; and
@@ -160,7 +160,7 @@ For the purposes of section 362T of the Act, the following information and docum
 
 ### Form Prescribed disclosure information
 
-Section 362D, Building Act 2004
+[Section 362D](../../../act/public/2004/72-building-act-2004.md#DLM6371121), Building Act 2004
 
 ###### Information about the building contractor
 
@@ -255,7 +255,7 @@ The building contractor may not be an actual builder. The building contractor co
 
 ###### Step 1—Become informed
 
-*All building work must comply with the provisions of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035). You can find a copy of the Building Act 2004 on the New Zealand Legislation website: www.legislation.govt.nz*
+*All building work must comply with the provisions of the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035). You can find a copy of the Building Act 2004 on the New Zealand Legislation website: http://www.legislation.govt.nz*
 
 Building work is any work done in relation to the construction or alteration of a building. This includes any work done on your home or other structure, such as a garage, retaining walls, and fences. It also includes work like painting, decorating, and landscaping if it is part of the construction or alteration of a building.
 
@@ -263,9 +263,9 @@ However, if the only work you are getting done is redecorating and there is no c
 
 ###### All building work requires a building consent unless it is exempt under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035).
 
-Generally, only simple or low-risk work is exempt from the requirement to have a building consent. Certain gas and electrical work is also exempt. For more information, go to www.mbie.govt.nz
+Generally, only simple or low-risk work is exempt from the requirement to have a building consent. Certain gas and electrical work is also exempt. For more information, go to http://www.building.govt.nz
 
-Building work that is significant or of higher risk (such as structural alterations) requires a building consent and must be carried out or supervised by a licensed building practitioner. For more information on these requirements, go to www.mbie.govt.nz
+Building work that is significant or of higher risk (such as structural alterations) requires a building consent and must be carried out or supervised by a licensed building practitioner. For more information on these requirements, go to http://www.building.govt.nz
 
 ###### Step 2—Agree on project structure and management
 
@@ -291,7 +291,7 @@ Be clear with your building contractor about who is doing the building work and 
 You should—
 
 - ask around about the building contractor and get references for other work that the building contractor has done:
-- find out if the building contractor is a licensed building practitioner or has other appropriate qualifications. For more information about licensed building practitioners, go to www.mbie.govt.nz
+- find out if the building contractor is a licensed building practitioner or has other appropriate qualifications. For more information about licensed building practitioners, go to http://www.building.govt.nz
 - determine whether the building contractor has sufficient insurance to cover the work while it is being carried out:
 - ask about the building contractor’s employees and what sub-contractors the building contractor will use on the project:
 - if the building contractor is a company, look up its company records on the Companies Office’s Internet site. If your search raises concerns, ask the building contractor to explain.
@@ -319,11 +319,11 @@ You should have a written contract. The contract should include items such as—
 
 You should obtain legal advice to ensure that you understand your rights and obligations and that the contract complies with all legal requirements.
 
-**Note:** The [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) requires that there must be a written contract for residential building work with a value of $30,000 or more (including GST), and the Building (Residential Consumer Rights and Remedies) Regulations 2014 prescribe matters that must be included in every contract for residential building work with a value of $30,000 or more. You can find a copy of the Building Act 2004 and the Building (Residential Consumer Rights and Remedies) Regulations 2014 on the New Zealand Legislation website: www.legislation.govt.nz
+**Note:** The [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) requires that there must be a written contract for residential building work with a value of $30,000 or more (including GST), and the Building (Residential Consumer Rights and Remedies) Regulations 2014 prescribe matters that must be included in every contract for residential building work with a value of $30,000 or more. You can find a copy of the Building Act 2004 and the Building (Residential Consumer Rights and Remedies) Regulations 2014 on the New Zealand Legislation website: http://www.legislation.govt.nz
 
 ###### Step 6—Take control
 
-All residential building work is covered by implied warranties prescribed by the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) that address matters such as workmanship and building work being fit for purpose. For more information, go to www.mbie.govt.nz
+All residential building work is covered by implied warranties prescribed by the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) that address matters such as workmanship and building work being fit for purpose. For more information, go to http://www.building.govt.nz
 
 You should—
 
@@ -336,7 +336,7 @@ You should—
 
 If you have concerns about the building project, raise them with the building contractor (or the key contact person) as soon as possible.
 
-Raise your concerns in good faith and use the dispute resolution processes agreed to in your contract. For information on your options, go to www.mbie.govt.nz
+Raise your concerns in good faith and use the dispute resolution processes agreed to in your contract. For information on your options, go to http://www.building.govt.nz
 
 If you have received an invoice that you have concerns about, clearly outline your concerns to the building contractor in writing.
 
@@ -344,7 +344,7 @@ If you fail to make a payment when it is due, the building contractor might star
 
 ###### Further information
 
-For more information, go to www.mbie.govt.nz or call the Ministry of Business, Innovation, and Employment on 0800 242 243.
+For more information, go to http://www.building.govt.nz or call the Ministry of Business, Innovation, and Employment on 0800 242 243.
 
 <a id="DLM6322530"></a>
 
@@ -481,7 +481,7 @@ Michael Webster,<br>Clerk of the Executive Council.
 
 *This note is not part of the regulations, but is intended to indicate their general effect.*
 
-These regulations, which come into force on 1 January 2015, are the Building (Residential Consumer Rights and Remedies) Regulations 2014. For the purposes of Part 4A of the Building Act 2004 (the **Act**), which concerns consumer rights and remedies in relation to residential building work, these regulations prescribe—
+These regulations, which come into force on 1 January 2015, are the Building (Residential Consumer Rights and Remedies) Regulations 2014. For the purposes of [Part 4A](../../../act/public/2004/72-building-act-2004.md#DLM6371106) of the Building Act 2004 (the **Act**), which concerns consumer rights and remedies in relation to residential building work, these regulations prescribe—
 
 - the minimum price for residential building contracts for building work that must be in writing, must be dated, and must contain certain minimum content:
 - a checklist and certain disclosure information that must be provided by a building contractor to a client—
@@ -497,8 +497,10 @@ The Ministry of Business, Innovation, and Employment produced regulatory impact 
 
 Copies of these regulatory impact statements can be found at—
 
-- http://www.dbh.govt.nz/ris-building-act-review
-- http://www.dbh.govt.nz/ris-bar-consumer-protection
+- http://www.mbie.govt.nz/publications-research/publications/building-and-construction/ris-bar-proposals-for-reform-agency.pdf
+- http://www.mbie.govt.nz/publications-research/publications/building-and-construction/ris-dbh-bar-ensuring-complaince-consumer-protection-nov10.pdf
+- http://www.treasury.govt.nz/publications/informationreleases/ris/pdfs/ris-dbh-bar2-jul10.pdf
+- http://www.treasury.govt.nz/publications/informationreleases/ris/pdfs/ris-dbh-barcp2-nov10.pdf
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
