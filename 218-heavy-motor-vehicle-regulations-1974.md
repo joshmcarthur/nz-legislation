@@ -10,9 +10,9 @@ gazetted: "1974-08-29"
 
 # Heavy Motor Vehicle Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/218/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/218/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 February 2017
 
 Denis Blundell, Governor-General
 
@@ -22,9 +22,9 @@ At the Government House at Wellington this 26th day of August 1974
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -201,7 +201,7 @@ provided that in the case of a heavy motor vehicle used for the carriage of scho
 
 #### 5 Use of roads and general weight limitations
 
-(1) A person may not operate a motor vehicle if the weight of the vehicle on its axles exceeds the weight prescribed for its axles by section 4.3 or section 4.4 or section 4.5 of Land Transport Rule: Vehicle Dimensions and Mass 2002.
+(1) *\[Revoked\]*
 
 (2) *\[Revoked\]*
 
@@ -214,7 +214,7 @@ provided that in the case of a heavy motor vehicle used for the carriage of scho
 <details><summary>Amendment history</summary>
 
 - Regulation 5: replaced, on 1 February 1989, by regulation 5(1) of the Heavy Motor Vehicle Regulations 1974, Amendment No 5 (SR 1988/325).
-- Regulation 5(1): replaced, on 1 July 2002, by [regulation 3](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM127899) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
+- Regulation 5(1): revoked, on 1 February 2017, by [regulation 4](../2016/280-heavy-motor-vehicle-amendment-regulations-2016.md#DLM7037909) of the Heavy Motor Vehicle Amendment Regulations 2016 (LI 2016/280).
 - Regulation 5(2): revoked, on 1 July 2002, by [regulation 3](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM127899) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
 - Regulation 5(3): revoked, on 1 July 2002, by [regulation 3](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM127899) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
 - Regulation 5(4): revoked, on 1 July 2002, by [regulation 3](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM127899) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
@@ -237,41 +237,13 @@ provided that in the case of a heavy motor vehicle used for the carriage of scho
 
 #### 7 Permits to exceed weight limits
 
-(1) *\[Revoked\]*
-
-(1A) The fee for the issue of a permit under subclause (1), or by a road controlling authority under section 5 of Land Transport Rule: Vehicle Dimensions and Mass 2002, shall be that specified in [Schedule 4A](#DLM44791).
-
-(1B) *\[Revoked\]*
-
-(2) *\[Revoked\]*
-
-(3) *\[Revoked\]*
-
-(4) *\[Revoked\]*
-
-(5) *\[Revoked\]*
-
-(6) *\[Revoked\]*
-
-(7) *\[Revoked\]*
-
-(8) *\[Revoked\]*
-
 <details><summary>Amendment history</summary>
 
-- Regulation 7(1): revoked, on 1 July 2002, by [regulation 6(1)(a)](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128502) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
-- Regulation 7(1A): inserted, on 1 August 1987, by regulation 4(2) of the Heavy Motor Vehicle Regulations 1974, Amendment No 4 (SR 1987/206).
-- Regulation 7(1A): amended, on 1 July 2002, by [regulation 4](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128500) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
-- Regulation 7(1B): revoked, on 1 July 2002, by [regulation 6(1)(a)](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128502) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
-- Regulation 7(2): revoked, on 1 July 2002, by [regulation 6(1)(a)](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128502) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
-- Regulation 7(3): revoked, on 1 July 2002, by [regulation 6(1)(a)](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128502) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
-- Regulation 7(4): revoked, on 1 July 2002, by [regulation 6(1)(a)](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128502) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
-- Regulation 7(5): revoked, on 1 July 2002, by [regulation 6(1)(a)](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128502) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
-- Regulation 7(6): revoked, on 1 July 2002, by [regulation 6(1)(a)](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128502) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
-- Regulation 7(7): revoked, on 1 July 2002, by [regulation 6(1)(a)](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128502) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
-- Regulation 7(8): revoked, on 1 July 2002, by [regulation 6(1)(a)](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128502) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
+- Regulation 7: revoked, on 1 February 2017, pursuant to [regulation 5](../2016/280-heavy-motor-vehicle-amendment-regulations-2016.md#DLM7037913) of the Heavy Motor Vehicle Amendment Regulations 2016 (LI 2016/280).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM44396"></a>
 
@@ -428,7 +400,7 @@ provided that in special circumstances, such as an emergency arising from rain, 
 
 (3) *\[Revoked\]*
 
-(4) While any notice under subclause (1) continues in force and the signs prescribed by Land Transport Rule: Traffic Control Devices 2004 (54002) are erected, the provisions of Land Transport Rule: Vehicle Dimensions and Mass 2002, and [regulation 8](#DLM44396), subclause (5) of regulation 9, and [regulation 10](#DLM44710) shall not apply to any heavy motor vehicle to which subparagraph (ii) of paragraph (c) of subclause (2) applies which is operated in the road construction zone and complies with any limits as to vehicle size, speed, weight, tyres, and tyre pressure specified in the notice.
+(4) While any notice under subclause (1) continues in force and the signs prescribed by Land Transport Rule: Traffic Control Devices 2004 (54002) are erected, the provisions of Land Transport Rule: Vehicle Dimensions and Mass 2016, and [regulation 8](#DLM44396), subclause (5) of regulation 9, and [regulation 10](#DLM44710) shall not apply to any heavy motor vehicle to which subparagraph (ii) of paragraph (c) of subclause (2) applies which is operated in the road construction zone and complies with any limits as to vehicle size, speed, weight, tyres, and tyre pressure specified in the notice.
 
 (5) If in the opinion of the National Roads Board the existence of any road construction zone is no longer warranted, the Board may, by notice to the controlling authority, require that the zone be abolished, and the zone shall thereupon be deemed to be abolished, and the controlling authority shall forthwith remove all signs erected therein pursuant to Land Transport Rule: Traffic Control Devices 2004 (54002) and give notice of the abolition of the zone to the nearest office of the Agency.
 
@@ -440,6 +412,7 @@ provided that in special circumstances, such as an emergency arising from rain, 
 - Regulation 12(2)(d): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Regulation 12(2)(d): amended, on 1 July 1992, by regulation 3(2)(a) of the Heavy Motor Vehicle Regulations 1974, Amendment No 8 (SR 1992/182).
 - Regulation 12(3): revoked, on 27 February 2005, by [regulation 8(a)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305390) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
+- Regulation 12(4): amended, on 1 February 2017, by [regulation 6](../2016/280-heavy-motor-vehicle-amendment-regulations-2016.md#DLM7037911) of the Heavy Motor Vehicle Amendment Regulations 2016 (LI 2016/280).
 - Regulation 12(4): amended, on 27 February 2005, by [regulation 7(1)](../2004/445-heavy-motor-vehicle-amendment-regulations-no-3-2004.md#DLM305389) of the Heavy Motor Vehicle Amendment Regulations (No 3) 2004 (SR 2004/445).
 - Regulation 12(4): amended, on 1 July 2002, by [regulation 5](../2002/141-heavy-motor-vehicle-amendment-regulations-2002.md#DLM128501) of the Heavy Motor Vehicle Amendment Regulations 2002 (SR 2002/141).
 - Regulation 12(5): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -774,30 +747,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4A: inserted, on 1 August 1987, by regulation 10 of the Heavy Motor Vehicle Regulations 1974, Amendment No 4 (SR 1987/206).
-
-</details>
-
-|  | **$** |
-| --- | --- |
-| Application for each single, multiple trip, or linked permit where 3 or more working days available for processing | 18.18 |
-| Application for each single, multiple trip, or linked permit where less than 3 working days available for processing | 27.27 |
-| Application for each continuous or high-productivity motor vehicle permit where 3 or more working days available for processing | 54.55 |
-| Application for each continuous or high-productivity motor vehicle permit where less than 3 working days available for processing | 63.64 |
-| Application for renewal of each continuous permit where 3 or more working days available for processing | 9.09 |
-| Application for renewal of each continuous permit where less than 3 working days available for processing | 18.18 |
-
-<a id="DLM4160355"></a>
-
-###### Notes
-
-- (1) A linked permit is a permit that applies to any vehicle only when used in conjunction with another vehicle for which a permit is also required.
-- (2) A continuous permit is a permit relating to a vehicle that is used frequently and does not have a divisible load.
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4A: amended, on 1 May 2010, by [regulation 4(a)](../2010/80-heavy-motor-vehicle-amendment-regulations-2010.md#DLM2756413) of the Heavy Motor Vehicle Amendment Regulations 2010 (SR 2010/80).
-- Schedule 4A: amended, on 1 May 2010, by [regulation 4(b)](../2010/80-heavy-motor-vehicle-amendment-regulations-2010.md#DLM2756413) of the Heavy Motor Vehicle Amendment Regulations 2010 (SR 2010/80).
+- Schedule 4A: revoked, on 1 February 2017, by [regulation 7](../2016/280-heavy-motor-vehicle-amendment-regulations-2016.md#DLM7037915) of the Heavy Motor Vehicle Amendment Regulations 2016 (LI 2016/280).
 
 </details>
 
@@ -821,7 +771,7 @@ Signature:
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 August 1974.
 
@@ -866,56 +816,27 @@ Diane Wilderspin,<br>Acting for Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 30 May 2002.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Heavy Motor Vehicle Regulations 1974. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Heavy Motor Vehicle Regulations 1974 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Heavy Motor Vehicle Amendment Regulations 2016](../2016/280-heavy-motor-vehicle-amendment-regulations-2016.md#DLM7037918) (LI 2016/280)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
-
-[Heavy Motor Vehicle Amendment Regulations 2010](../2010/80-heavy-motor-vehicle-amendment-regulations-2010.md#DLM2756406) (SR 2010/80)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622)
 
