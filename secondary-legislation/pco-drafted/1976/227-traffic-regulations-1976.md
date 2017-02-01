@@ -10,9 +10,9 @@ gazetted: "1976-08-12"
 
 # Traffic Regulations 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2011-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1976/227/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2011
+**Version as at:** 1 February 2017
 
 Edward Denis Blundell, Governor-General<br>By his Deputy, Richard Wild
 
@@ -22,7 +22,7 @@ At the Government House at Wellington this 9th day of August 1976
 
 Present:<br>His Excellency the Governor-General by his Deputy in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -3258,10 +3258,8 @@ SR 1956/217 r 132; SR 1970/272 r 6
 
 | **Matter in respect of which fee payable** |  | **Fee (inclusive of goods and services tax)**<br>**($)** |
 | --- | --- | --- |
-| 1 | Fee payable under [regulation 49A](#DLM51199) to Agency for— |  |
-|  | - (a) application for a specific approval | 22.50 |
-|  | - (b) the issue of a specific approval | 9.00 |
-| 2 | Fee payable under [regulation 49A](#DLM51199) to road controlling authority for specific approval | 33.75 |
+| 1 | *\[Revoked\]* |  |
+| 2 | *\[Revoked\]* |  |
 | 3 | *\[Revoked\]* |  |
 | 4 | *\[Revoked\]* |  |
 | 5 | *\[Revoked\]* |  |
@@ -3274,7 +3272,8 @@ SR 1956/217 r 132; SR 1970/272 r 6
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A item 1: amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 1A item 1: revoked, on 1 February 2017, by [regulation 4](../2016/279-traffic-amendment-regulations-2016.md#DLM7037516) of the Traffic Amendment Regulations 2016 (LI 2016/279).
+- Schedule 1A item 2: revoked, on 1 February 2017, by [regulation 4](../2016/279-traffic-amendment-regulations-2016.md#DLM7037516) of the Traffic Amendment Regulations 2016 (LI 2016/279).
 - Schedule 1A item 3: revoked, on 1 March 1999, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) of the Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27).
 - Schedule 1A item 4: revoked, on 1 March 1999, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) of the Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27).
 - Schedule 1A item 5: revoked, on 1 March 1999, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) of the Land Transport (Certification and Other Fees) Regulations 1999 (SR 1999/27).
@@ -3510,13 +3509,15 @@ This is a reprint of the Traffic Regulations 1976 that incorporates all the amen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Traffic Amendment Regulations 2016](../2016/279-traffic-amendment-regulations-2016.md#DLM7037508) (LI 2016/279)
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
