@@ -10,9 +10,9 @@ gazetted: "2001-07-26"
 
 # Fisheries (Reporting) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/188/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2016
+**Version as at:** 1 February 2017
 
 Silvia Cartwright, Governor-General
 
@@ -2900,54 +2900,51 @@ The quota management areas referred to by name and reference number in this tabl
 
 ###### Notes:
 
-- 1 Different codes must be used on different reporting forms.
-- 2 In this table,—
-
-  **CELR** means the catch, effort, and landing returns required to be in [form 1](#DLM62925) of Schedule 2:
-
-  **CLR** means the catch landing returns required to be in [form 2](#DLM62930) of Schedule 2
-
-  **ECLR** means the freshwater eel catch landing returns required to be in [form 9](#DLM62952) of Schedule 2
-
-  **MHR** means the monthly harvest returns required to be in [form 3](#DLM62932) of Schedule 2.
-
+- 1 *\[Revoked\]*
+- 2 *\[Revoked\]*
 - 3 In this table, the quota management areas are those defined in—
   - (a) [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996:
   - (b) [Schedule 1](../2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM166063) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2002:
   - (c) [Schedule 2](../2003/277-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md#DLM216831) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2003.
 
-| **Species of eel** | **Quota management area name** | **Quota management area** | **Fishstock code for use in CELR, CLR, and ECLR** | **Fishstock code for use in MHR** |
-| --- | --- | --- | --- | --- |
-| Long-finned freshwater eel | Nelson/Marlborough | LFE11 | LFE11 | LFE11 |
-| North Canterbury | LFE12 | LFE12 | LFE12 |  |
-|  | Lake Ellesmere | ANG13 | LFE13 | ANG13 |
-|  | South Canterbury/Waitaki | LFE14 | LFE14 | LFE14 |
-|  | Otago/Southland | LFE15 | LFE15 | LFE15 |
-|  | West Coast | LFE16 | LFE16 | LFE16 |
-|  | South-East (Chatham Rise) | LFE17 | LFE17 | LFE17 |
-|  | Northland/Auckland | LFE20 | LFE20 | LFE20 |
-|  | Waikato/Poverty Bay | LFE21 | LFE21 | LFE21 |
-|  | Hawke Bay/Wellington | LFE22 | LFE22 | LFE22 |
-|  | Taranaki/Rangitikei | LFE23 | LFE23 | LFE23 |
-| Short-finned freshwater eel | Nelson/Marlborough | SFE11 | SFE11 | SFE11 |
-| North Canterbury | SFE12 | SFE12 | SFE12 |  |
-|  | Lake Ellesmere | ANG13 | SFE13 | ANG13 |
-|  | South Canterbury/Waitaki | SFE14 | SFE14 | SFE14 |
-|  | Otago/Southland | SFE15 | SFE15 | SFE15 |
-|  | West Coast | SFE16 | SFE16 | SFE16 |
-|  | South-East (Chatham Rise) | SFE17 | SFE17 | SFE17 |
-|  | Northland/Auckland | SFE20 | SFE20 | SFE20 |
-|  | Waikato/Poverty Bay | SFE21 | SFE21 | SFE21 |
-|  | Hawke Bay/Wellington | SFE22 | SFE22 | SFE22 |
-|  | Taranaki/Rangitikei | SFE23 | SFE23 | SFE23 |
+| **Species of eel** | **Quota management area name** | **Quota management area** | **Fishstock code** |
+| --- | --- | --- | --- |
+| Long-finned freshwater eel | Nelson/Marlborough | LFE11 | LFE11 |
+| North Canterbury | LFE12 | LFE12 |  |
+|  | Lake Ellesmere | LFE13 | LFE13 |
+|  | South Canterbury/Waitaki | LFE14 | LFE14 |
+|  | Otago/Southland | LFE15 | LFE15 |
+|  | West Coast | LFE16 | LFE16 |
+|  | South-East (Chatham Rise) | LFE17 | LFE17 |
+|  | Northland/Auckland | LFE20 | LFE20 |
+|  | Waikato/Poverty Bay | LFE21 | LFE21 |
+|  | Hawke Bay/Wellington | LFE22 | LFE22 |
+|  | Taranaki/Rangitikei | LFE23 | LFE23 |
+| Short-finned freshwater eel | Nelson/Marlborough | SFE11 | SFE11 |
+| North Canterbury | SFE12 | SFE12 |  |
+|  | Lake Ellesmere | SFE13 | SFE13 |
+|  | South Canterbury/Waitaki | SFE14 | SFE14 |
+|  | Otago/Southland | SFE15 | SFE15 |
+|  | West Coast | SFE16 | SFE16 |
+|  | South-East (Chatham Rise) | SFE17 | SFE17 |
+|  | Northland/Auckland | SFE20 | SFE20 |
+|  | Waikato/Poverty Bay | SFE21 | SFE21 |
+|  | Hawke Bay/Wellington | SFE22 | SFE22 |
+|  | Taranaki/Rangitikei | SFE23 | SFE23 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 Part 1 table 11: substituted, on 1 October 2004, by [regulation 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
-- Schedule 3 Part 1 table 11: amended, on 1 October 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
-- Schedule 3 Part 1 table 11: amended, on 1 October 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
-- Schedule 3 Part 1 table 11: amended, on 1 October 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
-- Schedule 3 Part 1 table 11: amended, on 1 October 2016, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 1 table 11 note 1: revoked, on 1 February 2017, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 1 table 11 note 2: revoked, on 1 February 2017, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 1 table 11 column 4 heading: amended, on 1 February 2017, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 1 table 11 column 5: revoked, on 1 February 2017, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 1 table 11 long-finned freshwater eel: amended, on 1 February 2017, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 1 table 11 long-finned freshwater eel: amended, on 1 October 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 1 table 11 long-finned freshwater eel: amended, on 1 October 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 1 table 11 short-finned freshwater eel: amended, on 1 February 2017, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 1 table 11 short-finned freshwater eel: amended, on 1 October 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 1 table 11 short-finned freshwater eel: amended, on 1 October 2016, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
 
 </details>
 
@@ -3460,7 +3457,7 @@ The areas referred to by name in this table are the quota management areas descr
 | Lessonia |  | LES | *Lessonia* *variegata* |
 | Ling |  | LIN | *Genypterus blacodes* |
 | Long-finned boarfish |  | LFB | *Zanclistius elevatus* |
-| Long-finned freshwater eel\*\* |  | LFE | *Anguilla dieffenbachii* |
+| Long-finned freshwater eel |  | LFE | *Anguilla dieffenbachii* |
 | Long-nosed chimaera |  | LCH | *Harriotta raleighana* |
 | Lookdown dory |  | LDO | *Cyttus traversi* |
 | Mako shark |  | MAK | *Isurus oxyrinchus* |
@@ -3546,7 +3543,7 @@ The areas referred to by name in this table are the quota management areas descr
 | Seaweed |  | SEO |  |
 | Sharks and dogfish not otherwise specified |  | OSD | Selachii (Order) |
 | Shortbill spearfish |  | SSF | *Tetrapturus angustirostris* |
-| Short-finned freshwater eel\*\* |  | SFE | *Anguilla australis*, *A. reinhardtii* |
+| Short-finned freshwater eel |  | SFE | *Anguilla australis*, *A. reinhardtii* |
 | Short-jawed kokopu |  | SKO | *Galaxias postvectis* |
 | Short-tailed black ray |  | BRA | *Dasyatis brevicaudata* |
 | Shovelnose dogfish |  | SND | *Deania calcea* |
@@ -3610,7 +3607,6 @@ The areas referred to by name in this table are the quota management areas descr
 | Yellow-eyed mullet |  | YEM | *Aldrichetta forsteri* |
 | Yellowfin tuna |  | YFN | *Thunnus albacares* |
 | \*The species code letters for these fish differ from the letters of the fishstock codes set out in [Part 1](#DLM62961). |  |  |  |
-| \*\*For South Island freshwater eels in quota management area ANG13, the species code letters are the same as the letters of the fishstock codes that are recorded on freshwater eel catch landing returns. On monthly harvest returns, however, the code ANG13 must be used. |  |  |  |
 | \*\*\*On monthly harvest returns, the code GLM must be used in conjunction with the appropriate quota management area. |  |  |  |
 | \*\*\*\*On monthly harvest returns, the code OEO must be used in conjunction with the appropriate quota management area. |  |  |  |
 
@@ -3704,9 +3700,9 @@ The areas referred to by name in this table are the quota management areas descr
 - Schedule 3 Part 2 Upland longjaw galaxias (Longjaw galaxias): inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
 - Schedule 3 Part 2 Wahoo: amended, on 1 October 2005, by [regulation 10(21)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/188-fisheries-reporting-amendment-regulations-2005.md) of the Fisheries (Reporting) Amendment Regulations 2005 (SR 2005/188).
 - Schedule 3 Part 2 Watercress: inserted, on 1 June 2009, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/96-fisheries-reporting-amendment-regulations-2009.md) of the Fisheries (Reporting) Amendment Regulations 2009 (SR 2009/96).
-- Schedule 3 Part 2 footnote \*\*: replaced, on 1 October 2016, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
+- Schedule 3 Part 2: amended, on 1 February 2017, by [regulation 5(6) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/146-fisheries-reporting-amendment-regulations-2016.md) of the Fisheries (Reporting) Amendment Regulations 2016 (LI 2016/146).
 - Schedule 3 Part 2 footnote \*\*\*: added, on 1 October 2004, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/277-fisheries-reporting-amendment-regulations-no-2-2004.md) of the Fisheries (Reporting) Amendment Regulations (No 2) 2004 (SR 2004/277).
-- Schedule 3 Part 2 footnote\*\*\*\*: added, on 1 April 2007, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) of the Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34).
+- Schedule 3 Part 2 footnote \*\*\*\*: added, on 1 April 2007, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/34-fisheries-reporting-amendment-regulations-2007.md) of the Fisheries (Reporting) Amendment Regulations 2007 (SR 2007/34).
 
 </details>
 
