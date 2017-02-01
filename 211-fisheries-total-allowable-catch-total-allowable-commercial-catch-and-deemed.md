@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2016
+**Version as at:** 1 February 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -175,8 +175,6 @@ See cl 9(2)
 | ANC7 | 115 | 100 | 0.03 | 0.06 | Standard |
 | ANC8 | 115 | 100 | 0.03 | 0.06 | Standard |
 | ANC10 | 0 | 0 | 0.03 | 0.06 | Standard |
-| **Freshwater eel** |  |  |  |  |  |
-| ANG13 | 156.32 | 121.93 | 5.00 | 10.00 | Standard |
 | **Barracouta** |  |  |  |  |  |
 | BAR1 |  | 11 000 | 0.12 | 0.25 | Special |
 | BAR4 |  | 3 010 | 0.12 | 0.25 | Special |
@@ -475,6 +473,7 @@ See cl 9(2)
 | **Long-finned freshwater eel** |  |  |  |  |  |
 | LFE11 | 3 | 1 | 9.00 | 10.00 | Standard |
 | LFE12 | 3 | 1 | 9.00 | 10.00 | Standard |
+| LFE13 | 3 | 1 | 9.00 | 10.00 | Standard |
 | LFE14 | 3 | 1 | 9.00 | 10.00 | Standard |
 | LFE15 | 66.54 | 52 | 9.00 | 10.00 | Standard |
 | LFE16 | 32.41 | 25 | 9.00 | 10.00 | Standard |
@@ -755,6 +754,7 @@ See cl 9(2)
 | **Short-finned freshwater eel** |  |  |  |  |  |
 | SFE11 | 24.87 | 19 | 7.20 | 8.00 | Standard |
 | SFE12 | 26.1 | 20 | 7.20 | 8.00 | Standard |
+| SFE13 | 171.94 | 134.12 | 7.20 | 8.00 | Standard |
 | SFE14 | 13.57 | 10.00 | 7.20 | 8.00 | Standard |
 | SFE15 | 37.42 | 29 | 7.20 | 8.00 | Standard |
 | SFE16 | 38.69 | 30 | 7.20 | 8.00 | Standard |
@@ -924,10 +924,14 @@ See cl 9(2)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 1 October 2016, by [clause 5(1)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956710) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
-- Schedule 1: amended, on 1 October 2016, by [clause 5(2)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956710) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
-- Schedule 1: amended, on 1 October 2016, by [clause 5(3)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956710) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
-- Schedule 1: amended, on 1 October 2016, by [clause 5(4)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956710) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
+- Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 7(1)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956713) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
+- Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 7(2)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956713) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
+- Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 7(3)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956713) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
+- Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 7(4)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956713) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
+- Schedule 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 5(1)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956710) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
+- Schedule 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 5(2)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956710) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
+- Schedule 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 5(3)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956710) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
+- Schedule 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 5(4)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956710) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
 - Schedule 1: amended, on 31 March 2016 (applying on and from the first day of the fishing year starting on 1 April 2016), by [clause 5](../2016/59-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6778460) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2016 (LI 2016/59).
 - Schedule 1: amended, on 30 September 2015 (applying on and from the first day of the fishing year starting on 1 October 2015), by [clause 5](212-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581909) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2015 (LI 2015/212).
 
@@ -1139,8 +1143,8 @@ See cl 9(2)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 October 2016, by [clause 6(1)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956711) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
-- Schedule 2: amended, on 1 October 2016, by [clause 6(2)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956711) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
+- Schedule 2: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 6(1)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956711) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
+- Schedule 2: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 6(2)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956711) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
 - Schedule 2: amended, on 31 March 2016 (applying on and from the first day of the fishing year starting on 1 April 2016), by [clause 6(1)](../2016/59-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6778461) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2016 (LI 2016/59).
 - Schedule 2: amended, on 31 March 2016 (applying on and from the first day of the fishing year starting on 1 April 2016), by [clause 6(2)](../2016/59-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6778461) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2016 (LI 2016/59).
 - Schedule 2: amended, on 31 March 2016 (applying on and from the first day of the fishing year starting on 1 April 2016), by [clause 6(3)](../2016/59-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6778461) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2016 (LI 2016/59).
