@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2017
+**Version as at:** 1 February 2017
 
 Michael Hardie Boys, Governor General
 
@@ -48,11 +48,17 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 **Act** means the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+**biofuel or biofuel blends** means biofuel or biofuel blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
+
 **certificate of identity** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
+
+**ethanol and petrol blends** means ethanol and petrol blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
 
 **exclusive economic zone** has the same meaning as in [section 2(1)](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
-**Harmonised System** means the Harmonized Commodity Description and Coding System set out in the Annex to the International Convention on the Harmonized Commodity Description and Coding System (the **Convention**), signed at Brussels on 14 June 1983, as amended from time to time by any amendment to the Convention that is accepted and in force in respect of New Zealand in accordance with Article 16 of the Convention.
+**Harmonised System** means the Harmonized Commodity Description and Coding System set out in the Annex to the International Convention on the Harmonized Commodity Description and Coding System (the **Convention**), signed at Brussels on 14 June 1983, as amended from time to time by any amendment to the Convention that is accepted and in force in respect of New Zealand in accordance with Article 16 of the Convention
+
+**specified alcoholic products** means goods specified in items 99.10 to 99.50 of Part A of the Excise and Excise-equivalent Duties Table.
 
 (2) Expressions not defined in these regulations but defined in the Act have, in these regulations, the meanings so defined.
 
@@ -60,9 +66,24 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **biofuel or biofuel blends**: inserted, on 1 February 2017, by [regulation 4](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044908) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 2(1) **certificate of identity**: substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Regulation 2(1) **ethanol and petrol blends**: inserted, on 1 February 2017, by [regulation 4](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044908) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 2(1) **exclusive economic zone**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Regulation 2(1) **Harmonised System**: added, on 1 January 2011, by [regulation 4](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369641) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
+- Regulation 2(1) **specified alcoholic products**: inserted, on 1 February 2017, by [regulation 4](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044908) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+
+</details>
+
+<a id="DLM7093758"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7093929) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2A: inserted, on 1 February 2017, by [regulation 5](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044915) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
 
@@ -135,16 +156,16 @@ in respect of whom or in respect of whose business such attendance is, in the op
 
 Areas used for the following purposes are required pursuant to [section 10(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to be licensed as Customs controlled areas:
 
-- (a) the storage, by or for one of the following, of wine manufactured in New Zealand, where that wine cannot be physically accommodated within the manufacturing area in which it was manufactured:
-  - (i) the manufacturer of the wine:
-  - (ii) the first owner of the wine, if that person is not also the manufacturer of the wine:
+- (a) the storage, by or for 1 of the following, of specified alcoholic products manufactured in a manufacturing area, where the specified alcoholic products cannot be physically accommodated within the manufacturing area:
+  - (i) the manufacturer of the specified alcoholic products:
+  - (ii) the first owner of the specified alcoholic products, if that person is not also the manufacturer of the specified alcoholic products:
 - (b) the storage of imported goods, or goods manufactured in a manufacturing area, of a kind that are subject to duty, and on which such duty has not been paid, pending the sale of those goods to—
   - (i) persons departing to or arriving from a country outside New Zealand; or
   - (ii) persons exercising an entitlement to the supply of goods free of duty under the Act, or any other Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(a): substituted, on 20 May 2004, by [regulation 3](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254831) of the Customs and Excise Amendment Regulations 2004 (SR 2004/96).
+- Regulation 6(a): replaced, on 1 February 2017, by [regulation 6](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044917) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
 
@@ -3549,28 +3570,19 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 
 (1) The time within which goods to which [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be entered (by the licensee or owner specified in section 70(1A)(a) or (b) of the Act) is 15 working days from the end of the month in which the goods are removed from the Customs controlled area, unless those goods are—
 
-- (a) specified alcoholic products required to be entered in accordance with subclause (3) or (4); or
-- (b) biofuel, or biofuel blends, required to be entered in accordance with subclause (5) or (6); or
+- (a) specified alcoholic products required to be entered in accordance with [regulation 57A](#DLM7093900); or
+- (b) biofuel or biofuel blends required to be entered in accordance with subclause (5) or (6); or
 - (c) ethanol and petrol blends required to be entered in accordance with subclause (7) or (8).
 
 **Definitions**
 
-(2) In this regulation,—
-
-**biofuel or biofuel blends** means biofuel or biofuel blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
-
-**ethanol and petrol blends** means ethanol and petrol blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
-
-**specified alcoholic products** means goods specified in items 99.10 to 99.50 of Part A of the Excise and Excise-equivalent Duties Table.
+(2) *\[Revoked\]*
 
 **Specified alcoholic products: estimated liability levels**
 
-(3) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, any specified alcoholic products removed from the Customs controlled area concerned in that year must be entered by the 15th working day of July immediately following that year.
+(3) *\[Revoked\]*
 
-(4) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $50,000 but less than $100,000,—
-
-- (a) any specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December must be entered by the 15th working day of January immediately following that period:
-- (b) any specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June must be entered by the 15th working day of July immediately following that period.
+(4) *\[Revoked\]*
 
 **Biofuel or biofuel blends: estimated liability levels**
 
@@ -3593,6 +3605,13 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 <details><summary>Amendment history</summary>
 
 - Regulation 52: replaced, on 1 July 2012, by [regulation 4](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489008) of the Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012 (SR 2012/148).
+- Regulation 52(1)(a): amended, on 1 February 2017, by [regulation 7(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52(1)(b): amended, on 1 February 2017, by [regulation 7(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52(2) heading: revoked, on 1 February 2017, by [regulation 7(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52(2): revoked, on 1 February 2017, by [regulation 7(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52(3) heading: revoked, on 1 February 2017, by [regulation 7(4)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52(3): revoked, on 1 February 2017, by [regulation 7(4)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52(4): revoked, on 1 February 2017, by [regulation 7(4)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
 
@@ -3602,19 +3621,22 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 
 (1) This regulation applies if—
 
-- (a) wine is removed from a Customs controlled area that is required to be licensed solely because of [regulation 6(a)](#DLM220047); and
-- (b) the wine was manufactured in New Zealand; and
-- (c) as permitted by [regulation 56](#DLM221248), no entry was made in respect of the wine when it was taken into that Customs controlled area; and
-- (d) at the time of its removal from that Customs controlled area, the wine is owned by a licensee of an area licensed for the purpose described in [section 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+- (a) specified alcoholic products are removed from a Customs controlled area that is required to be licensed solely because of [regulation 6(a)](#DLM220047); and
+- (b) the specified alcoholic products were manufactured in New Zealand; and
+- (c) as permitted by [regulation 56](#DLM221248), no entry was made in respect of the specified alcoholic products when they were taken into that Customs controlled area; and
+- (d) at the time of their removal from that Customs controlled area, the specified alcoholic products are owned by a licensee of an area licensed for the purpose described in [section 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
 
-(2) If this regulation applies, any entry that is required to be made in respect of the removal of the wine—
+(2) If this regulation applies, any entry that is required to be made in respect of the removal of the specified alcoholic products—
 
 - (a) does not have to be made by the licensee of the Customs controlled area; and
-- (b) must, instead, be made by the owner of the wine.
+- (b) must, instead, be made by the owner of the specified alcoholic products.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 52A: substituted, on 9 January 2003, by [regulation 4](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166764) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
+- Regulation 52A(1): replaced, on 1 February 2017, by [regulation 8(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044919) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52A(2): amended, on 1 February 2017, by [regulation 8(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044919) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52A(2)(b): amended, on 1 February 2017, by [regulation 8(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044919) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
 
@@ -3650,12 +3672,10 @@ An entry of excisable goods is deemed to have been passed on the date it is sign
 
 (1) For the purposes of [section 76(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the time within which excise duty must be paid is,—
 
-**Specified alcoholic products: estimated liability levels**
+**Specified alcoholic products**
 
-- (a) in any case where the total excise duty liability of a licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, in respect of specified alcoholic products removed from the Customs controlled area concerned in that year, the last working day of July immediately following that year:
-- (b) in any case where the total excise duty liability of a licensee for any year commencing on 1 July is estimated by the licensee to be more than $50,000 but less than $100,000,—
-  - (i) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
-  - (ii) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period:
+- (a) in respect of any specified alcoholic products that are removed from a Customs controlled area, the time specified in [regulation 57B](#DLM7093901):
+- (b) *\[Revoked\]*
 
 **Biofuel or biofuel blends: estimated liability levels**
 
@@ -3673,7 +3693,7 @@ An entry of excisable goods is deemed to have been passed on the date it is sign
 
 **Specified goods: other cases**
 
-- (g) in respect of specified alcoholic products, biofuel or biofuel blends, or ethanol and petrol blends, to which none of paragraphs (a) to (f) applies, and that are removed from a manufacturing area or any area licensed for a purpose specified in regulation 6, the last working day of the month following the month in which those products are removed from the Customs controlled area:
+- (g) in respect of biofuel or biofuel blends, or ethanol and petrol blends, to which none of paragraphs (c) to (f) applies, and that are removed from a manufacturing area, the last working day of the month following the month in which those products are removed from the Customs controlled area:
 
 **Goods other than specified goods**
 
@@ -3681,17 +3701,95 @@ An entry of excisable goods is deemed to have been passed on the date it is sign
 - (i) in respect of goods that are personal effects accompanying a person arriving from a point outside New Zealand, immediately on the presentation of a declaration required by [regulation 26](#DLM220504):
 - (j) in respect of any other goods, immediately on removal from a Customs controlled area.
 
-(2) In this regulation,—
-
-**biofuel or biofuel blends** means biofuel or biofuel blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
-
-**ethanol and petrol blends** means ethanol and petrol blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
-
-**specified alcoholic products** means goods specified in items 99.10 to 99.50 of Part A of the Excise and Excise-equivalent Duties Table.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 57: replaced, on 1 July 2012, by [regulation 5](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489017) of the Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012 (SR 2012/148).
+- Regulation 57(1)(a) heading: amended, on 1 February 2017, by [regulation 9(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57(1)(a): replaced, on 1 February 2017, by [regulation 9(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57(1)(b): revoked, on 1 February 2017, by [regulation 9(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57(1)(g): amended, on 1 February 2017, by [regulation 9(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57(1)(g): amended, on 1 February 2017, by [regulation 9(4)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57(1)(g): amended, on 1 February 2017, by [regulation 9(5)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57(2): revoked, on 1 February 2017, by [regulation 9(6)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+
+</details>
+
+<a id="DLM7093900"></a>
+
+#### 57A Specified alcoholic products: time for lodgement of entry
+
+(1) The time within which specified alcoholic products that are removed from a Customs controlled area must be entered is—
+
+- (a) 15 working days from the end of the month in which those products are removed; or
+- (b) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, in respect of specified alcoholic products removed from the Customs controlled area concerned in that year, the 15th working day of July immediately following that year; or
+- (c) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $50,000 but less than $100,000,—
+  - (i) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the 15th working day of January immediately following that period:
+  - (ii) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the 15th working day of July immediately following that period.
+
+(2) This regulation is subject to [regulation 57C](#DLM7093902).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57A: inserted, on 1 February 2017, by [regulation 10](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044921) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+
+</details>
+
+<a id="DLM7093901"></a>
+
+#### 57B Specified alcoholic products: time for payment of excise duty
+
+(1) The time within which excise duty must be paid in respect of specified alcoholic products that are removed from a Customs controlled area is—
+
+- (a) the last working day of the month following the month in which those products are removed; or
+- (b) in any case where the total excise duty liability of a licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, in respect of specified alcoholic products removed from the Customs controlled area concerned in that year, the last working day of July immediately following that year; or
+- (c) in any case where the total excise duty liability of a licensee for any year commencing on 1 July is estimated by the licensee to be more than $50,000 but less than $100,000,—
+  - (i) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
+  - (ii) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period.
+
+(2) This regulation is subject to [regulation 57C](#DLM7093902).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57B: inserted, on 1 February 2017, by [regulation 10](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044921) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+
+</details>
+
+<a id="DLM7093902"></a>
+
+#### 57C Specified alcoholic products: conditions for extension of time for lodgement of entry and payment of excise duty
+
+(1) A licensee (**A**) may use the time periods in [regulations 57A(1)(b) or (c)](#DLM7093900) and [57B(1)(b) or (c)](#DLM7093901) for a year commencing on 1 July only if,—
+
+- (a) as at the beginning of that year, A has—
+  - (i) held A’s Customs controlled area licence for at least 6 months; and
+  - (ii) not been suspended under subclause (2) from using the time periods in [regulations 57A(1)(b) or (c)](#DLM7093900) and [57B(1)(b) or (c)](#DLM7093901) at any time during the previous 6 months; and
+- (b) as at 1 August in that year, A has, within the time prescribed by these regulations,—
+  - (i) made all entries required to be made by A in the previous 12 months in respect of specified alcoholic products that have been removed from A’s Customs controlled area at any time; and
+  - (ii) paid all excise duty required to be paid by A in the previous 12 months in respect of specified alcoholic products that have been removed from A’s Customs controlled area at any time; and
+- (c) A has provided specified evidence to the chief executive at any time before the beginning of that year.
+
+(2) Despite subclause (1), A’s right to use the time periods in [regulations 57A(1)(b) or (c)](#DLM7093900) and [57B(1)(b) or (c)](#DLM7093901) is suspended if—
+
+- (a) the chief executive requests A to provide specified evidence; and
+- (b) A fails to provide the specified evidence to the chief executive within the time specified in the request (which must be at least 20 working days after the date of the request).
+
+(3) Any suspension under subclause (2) lasts until A provides specified evidence to the chief executive.
+
+(4) If A has the right to use the time periods in [regulations 57A(1)(b) or (c)](#DLM7093900) and [57B(1)(b) or (c)](#DLM7093901) for a year commencing on 1 July but, at any point during that year, is suspended from doing so under subclause (2),—
+
+- (a) any specified alcoholic products removed in that year (or, if [regulations 57A(1)(c)](#DLM7093900) and [57B(1)(c)](#DLM7093901) apply, in the relevant time period of that year) up until the suspension must be entered within 15 working days from the end of the month in which the suspension took effect; and
+- (b) the time within which excise duty must be paid, in respect of any specified alcoholic products removed in that year (or, if [regulations 57A(1)(c)](#DLM7093900) and [57B(1)(c)](#DLM7093901) apply, in the relevant time period of that year) up until the suspension, is the last working day of the month following the month in which the suspension took effect.
+
+(5) In this regulation, **specified evidence** means reasonable evidence that A has adequate and effective systems that provide reasonable assurance that—
+
+- (a) all entries required to be made in respect of specified alcoholic products removed from A’s Customs controlled area will be made within the time prescribed by these regulations; and
+- (b) all excise duty payable in respect of specified alcoholic products removed from A’s Customs controlled area will be paid within the time prescribed by these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57C: inserted, on 1 February 2017, by [regulation 10](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044921) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
 
@@ -3723,6 +3821,8 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 - (a) any entry required to be made under the Act; or
 - (b) the importation or exportation of any goods; or
 - (c) the custody or movement of any goods subject to the control of the Customs; or
+- (ca) that any goods have been damaged, destroyed, pillaged, or lost, or have diminished in value or deteriorated in condition, prior to their release from the control of the Customs; or
+- (cb) that any goods are of faulty manufacture; or
 - (d) the manufacture of any goods subject to excise duty.
 
 (2) Without limiting the generality of subclause (1) and subject to subclauses (3) to (5), the following records are required to be kept:
@@ -3756,6 +3856,8 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
   - (iv) receipts journal:
   - (v) costing records:
   - (vi) production records:
+  - (vii) evidence that any goods have been damaged, destroyed, pillaged, or lost, or have diminished in value or deteriorated in condition:
+  - (viii) evidence that any goods are of faulty manufacture:
 - (d) banking and accounting information including the following:
   - (i) letters of credit, applications for letters of credit, bank drafts:
   - (ii) remittance advice:
@@ -3776,15 +3878,54 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 
 (6) The records required to be kept by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be kept for a period of 7 years.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 59(1)(ca): inserted, on 1 February 2017, by [regulation 11(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044926) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 59(1)(cb): inserted, on 1 February 2017, by [regulation 11(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044926) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 59(2)(c)(vii): inserted, on 1 February 2017, by [regulation 11(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044926) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 59(2)(c)(viii): inserted, on 1 February 2017, by [regulation 11(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044926) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+
+</details>
+
 <a id="DLM221254"></a>
 
 #### 60 Goods damaged or deteriorated in condition
 
-The authority of the chief executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods that are damaged or have deteriorated in condition prior to their release from the control of the Customs shall be subject to the following conditions:
+(1) The authority of the chief executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods that are damaged or have deteriorated in condition prior to their release from the control of the Customs shall be subject to the following conditions:
 
 - (a) the chief executive must be satisfied that the damage or deterioration was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee:
-- (b) the amount of the refund or remission of duty on any goods shall be in proportion to the extent to which the chief executive is satisfied that the goods are damaged or deteriorated in condition:
-- (c) notwithstanding paragraph (b), duty shall not be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the chief executive, or have been exported.
+- (b) the amount of the refund or remission of duty on any goods shall be in proportion to the extent to which the chief executive is satisfied that the goods are damaged or deteriorated in condition.
+- (c) *\[Revoked\]*
+
+(2) Despite subclause (1)(b), duty on any goods must not be refunded or remitted in full unless—
+
+- (a) the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the chief executive; or
+- (b) the goods have been exported; or
+- (c) subclause (3) applies.
+
+(3) This subclause applies if—
+
+- (a) the goods are specified goods; and
+- (b) the goods were manufactured in a manufacturing area; and
+- (c) the goods have never been released from the control of the Customs; and
+- (d) the chief executive is satisfied that the licensee of the manufacturing area—
+  - (i) has adequate and effective systems for recording and verifying whether specified goods have been damaged or have deteriorated in condition; and
+  - (ii) has adequate and effective systems for recording whether specified goods have been destroyed; and
+  - (iii) has records that reasonably verify that, following the deterioration or damage, the goods were destroyed prior to their release from the control of the Customs.
+
+(4) In this regulation, **specified goods** means—
+
+- (a) any goods specified in item 99.60 or 99.65 of Part A of the Excise and Excise-equivalent Duties Table (tobacco products); or
+- (b) any specified alcoholic products.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60(1)(c): revoked, on 1 February 2017, by [regulation 12(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044927) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 60(2): inserted, on 1 February 2017, by [regulation 12(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044927) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 60(3): inserted, on 1 February 2017, by [regulation 12(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044927) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 60(4): inserted, on 1 February 2017, by [regulation 12(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044927) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+
+</details>
 
 <a id="DLM221255"></a>
 
@@ -3821,16 +3962,64 @@ The authority of the chief executive under [section 113(1)(a)](https://github.co
 
 #### 63 Goods of faulty manufacture
 
-The authority of the chief executive under [section 113(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on any goods that are of faulty manufacture shall be subject to the following conditions:
+(1) The authority of the chief executive under [section 113(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on any goods that are of faulty manufacture shall be subject to the following condition:
 
-- (a) the amount of the refund or remission on any goods shall be in proportion to the extent to which the chief executive is satisfied that the goods have diminished in value by reason of the fault in manufacture:
-- (b) notwithstanding paragraph (a), duty shall not be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the chief executive, or have been exported.
+- (a) the amount of the refund or remission on any goods shall be in proportion to the extent to which the chief executive is satisfied that the goods have diminished in value by reason of the fault in manufacture.
+- (b) *\[Revoked\]*
+
+(2) Despite subclause (1), duty on any goods must not be refunded or remitted in full unless—
+
+- (a) the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the chief executive; or
+- (b) the goods have been exported; or
+- (c) subclause (3) applies.
+
+(3) This subclause applies if—
+
+- (a) the goods are specified goods; and
+- (b) the goods were manufactured in a manufacturing area; and
+- (c) the goods have never been released from the control of the Customs; and
+- (d) the chief executive is satisfied that the licensee of the manufacturing area—
+  - (i) has adequate and effective systems for recording and verifying whether specified goods are of faulty manufacture; and
+  - (ii) has adequate and effective systems for recording whether specified goods have been destroyed; and
+  - (iii) has records that reasonably verify that the goods were destroyed prior to their release from the control of the Customs.
+
+(4) In this regulation, **specified goods** means—
+
+- (a) any goods specified in item 99.60 or 99.65 of Part A of the Excise and Excise-equivalent Duties Table (tobacco products); or
+- (b) any specified alcoholic products.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63(1): amended, on 1 February 2017, by [regulation 13(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044929) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 63(1)(b): revoked, on 1 February 2017, by [regulation 13(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044929) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 63(2): inserted, on 1 February 2017, by [regulation 13(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044929) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 63(3): inserted, on 1 February 2017, by [regulation 13(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044929) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 63(4): inserted, on 1 February 2017, by [regulation 13(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044929) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+
+</details>
 
 <a id="DLM221258"></a>
 
 #### 64 Goods abandoned to the Crown
 
 The authority of the chief executive under [section 113(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods abandoned to the Crown shall be exercised subject to the condition that the goods be disposed of or destroyed under the supervision of the Customs, in accordance with any directions issued by the chief executive (including any direction that the disposal or destruction be undertaken at the expense of the importer or owner of the goods).
+
+<a id="DLM7093925"></a>
+
+#### 64A Refunds and remissions of excise-equivalent duty
+
+(1) The chief executive must not refund or remit any excise-equivalent duty under [section 113(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to any specified goods if, prior to their importation, the goods were exported from New Zealand under drawback (*see* [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act).
+
+(2) In this regulation, **specified goods** means—
+
+- (a) any goods specified in item 24.02 or 24.03 of Part B of the Excise and Excise-equivalent Duties Table (tobacco products); or
+- (b) any goods specified in items 22.03 to 22.08 of Part B of the Excise and Excise-equivalent Duties Table (alcoholic products).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64A: inserted, on 1 February 2017, by [regulation 14](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044931) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+
+</details>
 
 <a id="DLM221259"></a>
 
@@ -4231,6 +4420,52 @@ in the circumstances set out in, and in accordance with the provisions of, those
 
 (9) The commanding officer of a craft under the control of the Defence Force shall only withhold permission under subclause (8) where, in the opinion of that commanding officer, the exercise of the power of search will prejudice the safety or security of the craft or any person on or in that craft.
 
+<a id="DLM7093929"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 2A](#DLM7093758)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 February 2017, by [regulation 15](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044934) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+
+</details>
+
+<a id="DLM7093930"></a>
+
+## Part 1 Provisions relating to Customs and Excise Amendment Regulations 2016
+
+<a id="DLM7093931"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**existing licence** means a Customs controlled area licence or (as the case requires) a CASE licence granted by the chief executive before 1 February 2017
+
+**new licence** means a Customs controlled area licence or (as the case requires) a CASE licence granted by the chief executive on or after 1 February 2017.
+
+<a id="DLM7093936"></a>
+
+#### 2 Application of regulation 57C (specified alcoholic products: conditions for extension of time for lodgement of entry and payment of excise duty)
+
+[Regulation 57C](#DLM7093902) applies in respect of the year commencing 1 July 2017 and later years.
+
+<a id="DLM7093937"></a>
+
+#### 3 Specified alcoholic products: time for lodgement of entry and payment of excise duty
+
+A licensee who holds an existing licence is deemed, for the purposes of [regulation 57C(1)(c)](#DLM7093902), to have provided specified evidence to the chief executive.
+
+<a id="DLM7093938"></a>
+
+#### 4 Form of licence
+
+(1) [Forms 2](#DLM221614) and [2B](#DLM221620), as amended by [regulation 16](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044935) of the Customs and Excise Amendment Regulations 2016, apply only in respect of new licences.
+
+(2) However, [regulations 9](#DLM220052) and [11B](#DLM220059) do not prevent the chief executive from revoking a procedure statement in an existing licence and imposing new terms, conditions, or restrictions otherwise than in a procedure statement.
+
 <a id="DLM221604"></a>
 
 ## Schedule 1 Annual licence fees for Customs controlled areas
@@ -4300,13 +4535,19 @@ in the circumstances set out in, and in accordance with the provisions of, those
 
 Pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, I hereby grant to \[*name of licensee*\] a Customs controlled area licence for the purposes of \[*specify purpose or purposes specified in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 or [regulation 6](#DLM220047) of the Customs and Excise Regulations 1996 for which licence is granted*\] for the area located at \[*specify area in respect of which licence granted*\].
 
-This licence is granted subject to the terms, conditions, and restrictions set out in the Procedure Statement issued with this licence.
+This licence is granted subject to the terms, conditions, and restrictions issued with this licence.
 
 Date:
 
 Signature:<br>Chief executive of the New Zealand Customs Service
 
 - (Note:) [Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 provides that the chief executive of the New Zealand Customs Service may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: amended, on 1 February 2017, by [regulation 16(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044935) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+
+</details>
 
 <a id="DLM221616"></a>
 
@@ -4332,7 +4573,7 @@ Pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 This licence enables the area specified above to be used for the purpose of storing goods for export (temporarily or otherwise) until they are transported (either directly or via another area or areas) to the place of shipment, and shipped.
 
-This licence is granted subject to the terms, conditions, and restrictions set out in the procedure statement issued with this licence.
+This licence is granted subject to the terms, conditions, and restrictions issued with this licence.
 
 Date:
 
@@ -4345,6 +4586,7 @@ Signature:<br>Chief executive of the New Zealand Customs Service
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 2B: inserted, on 1 December 2004, by [regulation 12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Schedule 2 form 2B: amended, on 1 February 2017, by [regulation 16(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044935) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
 
@@ -5245,6 +5487,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Customs and Excise Amendment Regulations 2016](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044900) (LI 2016/297)
+
 [Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031644) (LI 2016/283)
 
 [Customs and Excise (Rules of Origin for Republic of Korea FTA Goods) Amendment Regulations 2015](../2015/319-customs-and-excise-rules-of-origin-for-republic-of-korea-fta-goods-amendment.md#DLM6688500) (LI 2015/319)
@@ -5316,8 +5560,6 @@ New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42)
 [Customs and Excise Amendment Regulations (No 3) 2004](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295669) (SR 2004/379)
 
 [Customs and Excise (Fees) Regulations 2004](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294098) (SR 2004/367)
-
-[Customs and Excise Amendment Regulations 2004](../2004/96-customs-and-excise-amendment-regulations-2004.md#DLM254824) (SR 2004/96)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
