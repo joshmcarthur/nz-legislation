@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 February 2017
 
 **Assent:** 13 August 1996
 
@@ -15604,11 +15604,11 @@ All New Zealand fisheries waters enclosed by a line—
 - (30) proceeding south by right line to a point at 46°00.0′S and 176°00.0′E; then
 - (31) proceeding north-west by right line to the point of commencement.
 
-This quota management area does not include the area contained within quota management area ANG13.
+This quota management area does not include the area contained within quota management area ANG13, LFE13, or SFE13.
 
 <a id="DLM401422"></a>
 
-##### Quota management area ANG13—Lake Ellesmere
+##### Quota management area ANG13, LFE13, or SFE13—Lake Ellesmere
 
 All New Zealand fisheries waters enclosed by a line—
 
@@ -16156,12 +16156,14 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 3: amended, on 1 October 2016, by [clause 6(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Schedule 1 Part 3: amended, on 1 October 2016, by [clause 6(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Schedule 1 Part 3: amended, on 1 October 2016, by [clause 6(4)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Schedule 1 Part 3: amended, on 1 October 2016, by [clause 6(5)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Schedule 1 Part 3: amended, on 1 October 2016, by [clause 6(6)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Schedule 1 Part 3: amended, on 1 October 2016, by [clause 6(7)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1 Part 3: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 11(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872259) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1 Part 3: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 11(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872259) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1 Part 3: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 6(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1 Part 3: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 6(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1 Part 3: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 6(4)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1 Part 3: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 6(5)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1 Part 3: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 6(6)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1 Part 3: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 6(7)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 1 Part 3: amended, on 1 October 2007, by [clause 4](../../../secondary-legislation/pco-drafted/2007/175-fisheries-amalgamation-of-quota-management-areas-order-2007.md#DLM441528) of the Fisheries (Amalgamation of Quota Management Areas) Order 2007 (SR 2007/175).
 - Schedule 1 Part 3: amended, on 1 July 2000, by [section 17(1)](../2000/20-fisheries-amendment-act-2000.md#DLM56933) of the Fisheries Amendment Act 2000 (2000 No 20).
 - Schedule 1 Part 3: amended, on 9 September 1999, by [section 88(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41013) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -16183,16 +16185,17 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 |  |  |
 | --- | --- |
 | Flatfishes (*Rhombosolea plebeia*; *Pelotretis flavilatus*; *Peltorhamphus novaezeelandiae*; *Rhombosolea leporina*; *Colistium guntheri*; *Colistium nudipinnis*; *Rhombosolea retiaria*; *Rhombosolea tapirina*) | All quota management areas |
-| Freshwater eel | ANG13 |
+| Long-finned freshwater eel (*Anguilla dieffenbachii*) | LFE13 |
 | Red cod (*Pseudophycis bachus*) | All quota management areas |
 | Scallop (*Pecten novaezelandiae*) | All quota management areas other than SCA7 |
+| Short-finned freshwater eel (*Anguilla australis* and *Anguilla reinhardtii*) | SFE13 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 April 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426775) of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
+- Schedule 2: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 12(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872260) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 2: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 12(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872260) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 2: amended, on 5 January 2006, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360073) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
 - Schedule 2: amended, on 5 January 2006, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2005/317-fisheries-schedules-2-and-6-order-2005.md#DLM360073) of the Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317).
-- Schedule 2: amended, on 1 July 2000, by [section 17(2)](../2000/20-fisheries-amendment-act-2000.md#DLM56933) of the Fisheries Amendment Act 2000 (2000 No 20).
 
 </details>
 
@@ -16206,15 +16209,14 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 | --- | --- |
 | Bigeye tuna (*Thunnus obesus*) | All quota management areas |
 | Blue shark (*Prionace glauca*) | All quota management areas |
-| Freshwater eel | ANG13 |
 | Green-lipped mussel (*Perna canaliculus*) | GLM7A and GLM9 |
-| Long-finned freshwater eel (*Anguilla dieffenbachii*) | LFE11, LFE12, LFE14, LFE15, LFE16, LFE20, LFE21, LFE22, LFE23 |
+| Long-finned freshwater eel (*Anguilla dieffenbachii*) | LFE11, LFE12, LFE13, LFE14, LFE15, LFE16, LFE20, LFE21, LFE22, LFE23 |
 | Mako shark (*Isurus oxyrinchus*) | All quota management areas |
 | Moonfish (*Lampris guttatus*) | All quota management areas |
 | Pacific bluefin tuna (*Thunnus orientalis*) | All quota management areas |
 | Porbeagle shark (*Lamna nasus*) | All quota management areas |
 | Ray's bream (*Brama brama*) | All quota management areas |
-| Short-finned freshwater eel (*Anguilla australis* and *Anguilla reinhardtii*) | SFE11, SFE12, SFE14, SFE15, SFE16, SFE20, SFE21, SFE22, SFE23 |
+| Short-finned freshwater eel (*Anguilla australis* and *Anguilla reinhardtii*) | SFE11, SFE12, SFE13, SFE14, SFE15, SFE16, SFE20, SFE21, SFE22, SFE23 |
 | Southern bluefin tuna (*Thunnus maccoyii*) | All quota management areas |
 | Southern scallops (*Pecten novaezelandiae*) | Southern scallop fishery |
 | Squid (*Nototodarus sloani*; *Nototodarus gouldi*) | All quota management areas |
@@ -16223,12 +16225,13 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: amended, on 1 October 2016, by [clause 7(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872250) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Schedule 3: amended, on 1 October 2016, by [clause 7(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872250) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Schedule 3: amended, on 1 October 2016, by [clause 7(4)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872250) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 3: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 13(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872262) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 3: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 13(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872262) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 3: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 13(4)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872262) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 3: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 7(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872250) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 3: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 7(4)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872250) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 3: amended, on 1 October 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2004/337-fisheries-schedules-3-and-6-order-2004.md#DLM290893) of the Fisheries (Schedules 3 and 6) Order 2004 (SR 2004/337).
 - Schedule 3: amended, on 1 October 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2004/278-fisheries-schedules-3-5a-and-6-order-2004.md#DLM284601) of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
-- Schedule 3: amended, on 1 July 2000, by [section 17(3)](../2000/20-fisheries-amendment-act-2000.md#DLM56933) of the Fisheries Amendment Act 2000 (2000 No 20).
 
 </details>
 
@@ -16521,8 +16524,6 @@ White warehou (*Seriolella caerulea*)
 
 </details>
 
-ANG13
-
 COC1A
 
 COC7A
@@ -16552,6 +16553,8 @@ CRA10
 LFE11
 
 LFE12
+
+LFE13
 
 LFE14
 
@@ -16583,6 +16586,8 @@ SFE11
 
 SFE12
 
+SFE13
+
 SFE14
 
 SFE15
@@ -16593,18 +16598,18 @@ SFE17
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5A: amended, on 1 October 2016, by [clause 8(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872251) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Schedule 5A: amended, on 1 October 2016, by [clause 8(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872251) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 5A: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 14(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872263) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 5A: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 14(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872263) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 5A: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 8(2)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872251) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 5A: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 8(3)](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872251) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 5A: amended, on 1 October 2013, by [clause 3](../../../secondary-legislation/pco-drafted/2012/353-fisheries-schedules-5a-and-6-order-2012.md#DLM4896353) of the Fisheries (Schedules 5A and 6) Order 2012 (SR 2012/353).
 - Schedule 5A: amended, on 1 October 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/293-fisheries-schedule-5a-order-2011.md#DLM3941111) of the Fisheries (Schedule 5A) Order 2011 (SR 2011/293).
-- Schedule 5A: amended, on 1 October 2011, by [clause 4](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md#DLM3188919) of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
 - Schedule 5A: amended, on 1 October 2004, by [clause 4](../../../secondary-legislation/pco-drafted/2004/278-fisheries-schedules-3-5a-and-6-order-2004.md#DLM284602) of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
 - Schedule 5A: amended, on 1 October 2003, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2003/231-fisheries-schedules-5a-and-6-order-2003.md#DLM210137) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
 - Schedule 5A: amended, on 1 October 2003, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2003/231-fisheries-schedules-5a-and-6-order-2003.md#DLM210137) of the Fisheries (Schedules 5A and 6) Order 2003 (SR 2003/231).
 - Schedule 5A: amended, on 1 April 2003, by [clause 4](../../../secondary-legislation/pco-drafted/2003/48-fisheries-schedules-2-5a-and-6-order-2003.md#DLM186337) of the Fisheries (Schedules 2, 5A, and 6) Order 2003 (SR 2003/48).
 - Schedule 5A: amended, on 1 April 2003, by [clause 4](../../../secondary-legislation/pco-drafted/2002/154-fisheries-schedules-2-5a-and-6-order-2002.md#DLM129941) of the Fisheries (Schedules 2, 5A, and 6) Order 2002 (SR 2002/154).
 - Schedule 5A: amended, on 1 October 2002, by [clause 3](../../../secondary-legislation/pco-drafted/2002/279-fisheries-schedules-5a-and-6-order-2002.md#DLM157519) of the Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279).
-- Schedule 5A: amended, on 1 October 2001, by [clause 3](../../../secondary-legislation/pco-drafted/2001/252-fisheries-schedule-5a-order-2001.md#DLM76403) of the Fisheries (Schedule 5A) Order 2001 (SR 2001/252).
 
 </details>
 
@@ -16713,7 +16718,6 @@ SFE17
 
 | **Stock** | **Minimum holding** <br>**(tonnes)** |
 | --- | --- |
-| ANG13 | 4 |
 | CRA1 | 3 |
 | CRA2 | 3 |
 | CRA3 | 3 |
@@ -16726,6 +16730,7 @@ SFE17
 | CRA10 | 3 |
 | LFE11 | 2 |
 | LFE12 | 2 |
+| LFE13 | 2 |
 | LFE14 | 2 |
 | LFE15 | 2 |
 | LFE16 | 2 |
@@ -16745,17 +16750,19 @@ SFE17
 | SCA7 | 3 |
 | SFE11 | 2 |
 | SFE12 | 2 |
+| SFE13 | 2 |
 | SFE14 | 2 |
 | SFE15 | 2 |
 | SFE16 | 2 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8 Part 1: amended, on 1 October 2016, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
-- Schedule 8 Part 1: amended, on 1 October 2016, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
+- Schedule 8 Part 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 5(2)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872401) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
+- Schedule 8 Part 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 5(3)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872401) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
+- Schedule 8 Part 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 4(2)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
+- Schedule 8 Part 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 4(3)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
 - Schedule 8 Part 1: amended, on 1 October 2007, by [clause 6](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426778) of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
 - Schedule 8 Part 1: amended, on 31 March 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2003/28-fisheries-removal-of-packhorse-rock-lobster-from-eighth-schedule-order-2003.md#DLM183457) of the Fisheries (Removal of Packhorse Rock Lobster from Eighth Schedule) Order 2003 (SR 2003/28).
-- Schedule 8 Part 1: amended, on 1 July 2000, by [section 17(5)](../2000/20-fisheries-amendment-act-2000.md#DLM56933) of the Fisheries Amendment Act 2000 (2000 No 20).
 
 </details>
 
@@ -18944,9 +18951,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 12](../2016/104-statutes-amendment-act-2016.md#DLM6623803)
 
-Fisheries (Schedule 8) Order 2016 (LI 2016/145): [clause 4](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418)
+Fisheries (Schedule 8) Order 2016 (LI 2016/145): [clauses 4](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418), [5](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872401)
 
-Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144): [clauses 6–8](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249)
+Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144): [clauses 6–8](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249), [11–14](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872259)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
