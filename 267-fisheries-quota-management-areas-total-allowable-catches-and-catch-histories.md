@@ -10,9 +10,9 @@ gazetted: "1986-09-19"
 
 # Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2016
+**Version as at:** 1 February 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -50,7 +50,7 @@ In this notice, unless the context otherwise requires, all references to named f
 
 (2A) *\[Revoked\]*
 
-(2B) The quota management areas referred to by name and reference number in [Schedule 1](#DLM116150) in relation to freshwater eel, long-finned freshwater eel, and short-finned freshwater eel are the quota management areas described in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996 .
+(2B) The quota management areas referred to by name and reference number in [Schedule 1](#DLM116150) in relation to long-finned freshwater eel and short-finned freshwater eel are the quota management areas described in [Part 3](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209655) of Schedule 1 of the Fisheries Act 1996 .
 
 (3) Where 2 or more quota management areas are shown as combined in [Schedule 1](#DLM116150) in respect of any species or class of fish the combined areas shall together comprise 1 quota management area for that species or class of fish.
 
@@ -58,8 +58,9 @@ In this notice, unless the context otherwise requires, all references to named f
 
 - Clause 3(2): substituted, on 1 October 2001, by [section 319(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399980) of the Fisheries Act 1996 (1996 No 88).
 - First clause 3(2A): inserted, on 1 October 2001, by [section 319(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM399980) of the Fisheries Act 1996 (1996 No 88).
-- Second clause 3(2A): revoked, on 1 October 2016, by [clause 5(2)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Clause 3(2B): inserted, on 1 October 2016, by [clause 5(2)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Second clause 3(2A): revoked, on 1 October 2016 (applies on and from 1 October 2016), by [clause 5(2)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Clause 3(2B): inserted, on 1 October 2016 (applies on and from 1 October 2016), by [clause 5(2)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Clause 3(2B): amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 10(2)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872256) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 
 </details>
 
@@ -157,7 +158,6 @@ In this notice, unless the context otherwise requires, all references to named f
 |  |  | C | Challenger/Central (Plateau) |  | 7 |
 |  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
 |  |  | E | Kermadec |  | 10 |
-| Freshwater eel |  |  | Lake Ellesmere |  | ANG13 |
 | Frostfish (*Lepidopus caudatus*) |  | A | Auckland (East) |  | 1 |
 |  |  | B | Central (East) |  | 2 |
 |  |  | C | South-East (Coast) |  | 3 |
@@ -226,6 +226,7 @@ In this notice, unless the context otherwise requires, all references to named f
 |  |  | H | Kermadec |  | 10 |
 | Long-finned freshwater eel (*Anguilla dieffenbachii*) |  |  | Nelson/Marlborough |  | LFE11 |
 |  |  |  | North Canterbury |  | LFE12 |
+|  |  |  | Lake Ellesmere |  | LFE13 |
 |  |  |  | South Canterbury/Waitaki |  | LFE14 |
 |  |  |  | Otago/Southland |  | LFE15 |
 |  |  |  | West Coast |  | LFE16 |
@@ -303,6 +304,7 @@ In this notice, unless the context otherwise requires, all references to named f
 |  |  | J | Kermadec |  | 10 |
 | Short-finned freshwater eel (*Anguilla australis* and *Anguilla reinhardtii*) |  |  | Nelson/Marlborough |  | SFE11 |
 |  | North Canterbury |  | SFE12 |  |  |
+|  |  |  | Lake Ellesmere |  | SFE13 |
 |  |  |  | South Canterbury/Waitaki |  | SFE14 |
 |  |  |  | Otago/Southland |  | SFE15 |
 |  |  |  | West Coast |  | SFE16 |
@@ -375,9 +377,11 @@ In this notice, unless the context otherwise requires, all references to named f
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 1 October 2016, by [clause 5(3)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Schedule 1: amended, on 1 October 2016, by [clause 5(4)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
-- Schedule 1: amended, on 1 October 2016, by [clause 5(5)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 10(3)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872256) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 10(4)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872256) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 10(5)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872256) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 5(4)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
+- Schedule 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 5(5)](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245) of the Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144).
 - Schedule 1: amended, on 29 September 2015, by [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211).
 - Schedule 1: amended, on 30 September 2007, by[clause 4(a)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - Schedule 1: amended, on 30 September 2007, by [clause 4(c)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
@@ -513,7 +517,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144): [clause 5](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245)
+Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144): [clauses 5](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872245), [10](../2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872256)
 
 Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211): [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958)
 
