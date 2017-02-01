@@ -10,7 +10,9 @@ gazetted: "2014-09-04"
 
 # Land Transport (Certification and Other Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/291/en/2014-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/291/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 February 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 1st day of September 2014
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Transport.
 
 Pursuant to [sections 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the Land Transport Act 1998, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -169,6 +177,32 @@ A vehicle inspector or inspecting organisation must pay to the Agency, in respec
 
 The fee payable for an application for a Category A Left-hand Drive Vehicle Permit under paragraph 1 of Part 2 of the Schedule of Land Transport Rule: Steering Systems 2001 is $160.
 
+<a id="DLM7097601"></a>
+
+#### 12A Fees for permits to exceed mass limits
+
+The fee payable for the issue of a permit by a road controlling authority under section 5 of the Land Transport Rule: Vehicle Dimensions and Mass 2016 is the relevant fee specified in the [Schedule](#DLM7097603).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 1 February 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/278-land-transport-certification-and-other-fees-amendment-regulations-2016.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2016 (LI 2016/278).
+
+</details>
+
+<a id="DLM7097602"></a>
+
+#### 12B Fees for permits to exceed dimension limits
+
+(1) The fee payable to the Agency for an application for a permit under clause 6.49 of the Land Transport Rule: Vehicle Dimensions and Mass 2016 is $20.
+
+(2) The fee payable to the Agency for the issue of a permit under clause 6.49 of the Land Transport Rule: Vehicle Dimensions and Mass 2016 is $8.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12B: inserted, on 1 February 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/278-land-transport-certification-and-other-fees-amendment-regulations-2016.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2016 (LI 2016/278).
+
+</details>
+
 <a id="DLM6235734"></a>
 
 #### 13 Fees to be exclusive of GST
@@ -185,58 +219,54 @@ The [Land Transport (Certification and Other Fees) Regulations 1999](https://git
 
 [Land Transport (Certification and Other Fees) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md)
 
+<a id="DLM7097603"></a>
+
+## Schedule Fees for permits to exceed mass limits
+
+[r 12A](#DLM7097601)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 1 February 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/278-land-transport-certification-and-other-fees-amendment-regulations-2016.md) of the Land Transport (Certification and Other Fees) Amendment Regulations 2016 (LI 2016/278).
+
+</details>
+
+|  | **Fee ($)** |
+| --- | --- |
+| Application for each single, multiple trip, or linked permit where 3 or more working days available for processing | 18.18 |
+| Application for each single, multiple trip, or linked permit where less than 3 working days available for processing | 27.27 |
+| Application for each continuous, high-productivity motor vehicle, or specialist vehicle permit where 3 or more working days available for processing | 54.55 |
+| Application for each continuous, high-productivity motor vehicle, or specialist vehicle permit where less than 3 working days available for processing | 63.64 |
+| Application for renewal of each continuous permit where 3 or more working days available for processing | 9.09 |
+| Application for renewal of each continuous permit where less than 3 working days available for processing | 18.18 |
+
+<a id="DLM7097605"></a>
+
+###### Notes
+
+- (1) A linked permit is a permit that applies to any vehicle only when used in conjunction with another vehicle for which a permit is also required.
+- (2) A continuous permit is a permit relating to a vehicle that is used frequently and does not have a divisible load.
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6235777"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 November 2014, revoke and replace the [Land Transport (Certification and Other Fees) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/27-land-transport-certification-and-other-fees-regulations-1999.md) (the **1999 regulations**).
-
-*[Regulation 3](#DLM6235723)* defines terms used in the regulations. The terms “certifying organisation” and “certifier” used in the 1999 regulations are replaced with “inspecting organisation” and “vehicle inspector”.
-
-*[Regulation 4](#DLM6235725)* specifies the fees for an application for appointment as an inspecting organisation or a vehicle inspector. The various fees in the 1999 regulations are replaced by—
-
-- a single fee for an application for appointment as an inspecting organisation for 1 activity and 1 site, plus an hourly rate if the application involves second or subsequent activities or sites; and
-- for an application for appointment as a vehicle inspector for 1 activity, a single fee.
-
-The fit and proper person fee in the 1999 regulations is not carried forward because the cost of this check is included in the fee for appointment.
-
-*[Regulation 5](#DLM6235727)* prescribes hourly rates for certain services performed by the New Zealand Transport Agency.
-
-*[Regulation 6](#DLM6235729)* specifies the circumstances in which the Agency may waive or refund fees payable under the regulations. There are a number of new powers to waive or refund fees.
-
-*[Regulation 7](#DLM6235718)* prescribes the fees to be paid by an inspecting organisation or vehicle inspector for each record of certification issued.
-
-The planned review fee in the 1999 regulations is not carried forward. The cost of routine reviews of inspecting organisations and vehicle inspectors is included in the certification fees.
-
-*[Regulation 8](#DLM6235732)* prescribes the standards development fee. The amount of the fee payable is not changing, but is now expressed as a GST exclusive amount (*see also [regulation 13](#DLM6235734)*).
-
-*[Regulation 9](#DLM6235736)* prescribes the fees that may be charged for an application for certification of in-service fitness or registration which are (as under the 1999 regulations) fixed by the inspecting organisation or vehicle inspector. *Subclause (2)* provides that an inspecting organisation or a vehicle inspector may charge a reasonable fee for providing a duplicate of an evidence of vehicle inspection. This replaces the set fees in the 1999 regulations.
-
-*[Regulation 10](#DLM6235715)* prescribes the fee for collection of information about a vehicle while it is in the control of Customs for the purposes of the Vehicle Standards Compliance rule. The fee is reduced. The power to waive or refund the fee is carried over, but is now in *new [regulation 6](#DLM6235729)*.
-
-*[Regulation 11](#DLM6235740)* prescribes (and increases) the fees payable for the purposes of Land Transport Rule: Frontal Impact 2001.
-
-*[Regulation 12](#DLM6235742)* prescribes (and reduces) the fee payable for a Category A Left-hand Drive Vehicle Permit application.
-
-*[Regulation 13](#DLM6235734)* provides that the fees prescribed by these regulations are exclusive of goods and services tax.
-
-*[Regulation 14](#DLM6235745)* revokes the 1999 regulations.
-
-**Regulatory impact statement**
-
-The New Zealand Transport Agency, with the assistance of the Ministry of Transport, produced a regulatory impact statement on 9 May 2014 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.transport.govt.nz/assets/Uploads/About/Documents/RIS-VLR-amendment-certification-fees.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 September 2014.
 
-These regulations are administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Land Transport (Certification and Other Fees) Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Land Transport (Certification and Other Fees) Amendment Regulations 2016 (LI 2016/278)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/278-land-transport-certification-and-other-fees-amendment-regulations-2016.md)
