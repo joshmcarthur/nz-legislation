@@ -10,9 +10,9 @@ gazetted: "2000-09-14"
 
 # Medicines (Approved Laboratories and Analysts in Charge) Notice 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/173/en/2014-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/173/en/2017-02-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2014
+**Version as at:** 10 February 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -50,7 +50,7 @@ The following laboratories are approved for the purposes of the [Medicines Act 1
 
 #### 4 Analysts in charge
 
-(1) Dr Keith Richard Bedford, MSc (Hons), PhD, is designated as the analyst in charge of the approved laboratory referred to in [clause 3(a)](#DLM7337).
+(1) Kevan Arthur John Walsh, MSc (Hons), is designated as the analyst in charge of the approved laboratory referred to in [clause 3(a)](#DLM7337).
 
 (2) Dr Stephen John Cordiner, BSc (Hons), PhD, is designated as the analyst in charge of the approved laboratory referred to in [clause 3(b)](#DLM7337).
 
@@ -58,6 +58,7 @@ The following laboratories are approved for the purposes of the [Medicines Act 1
 
 <details><summary>Amendment history</summary>
 
+- Clause 4(1): amended, on 10 February 2017, by [clause 4](../2017/7-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2017.md#DLM7081508) of the Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2017 (LI 2017/7).
 - Clause 4(2): amended, on 20 March 2014, by [clause 4](../2014/23-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2014.md#DLM5894012) of the Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2014 (LI 2014/23).
 
 </details>
@@ -101,5 +102,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2017](../2017/7-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2017.md#DLM7081500) (LI 2017/7)
 
 [Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2014](../2014/23-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2014.md#DLM5894004) (LI 2014/23)
