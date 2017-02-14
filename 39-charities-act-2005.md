@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2017-02-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 14 February 2017
 
 **Assent:** 20 April 2005
 
@@ -496,7 +496,9 @@ The name of an entity complies with this section if—
 
 - (a) an individual who is an undischarged bankrupt:
 - (b) an individual who is under the age of 16 years:
-- (c) an individual who, or a body corporate that, has been convicted of a crime involving dishonesty (within the meaning of [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961) and has been sentenced for that crime within the last 7 years:
+- (c) an individual who, or a body corporate that, has been convicted of either of the following and has been sentenced for the offence within the last 7 years:
+  - (i) a crime involving dishonesty (within the meaning of [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961):
+  - (ii) an offence under [section 143B](../1994/166-tax-administration-act-1994.md#DLM356698) of the Tax Administration Act 1994:
 - (d) an individual who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
 - (e) an individual who, or a body corporate that, is disqualified from being an officer of a charitable entity under [section 31(4)](#DLM345049):
 - (f) an individual who is subject to a property order made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), or whose property is managed by a trustee corporation under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) of that Act:
@@ -519,6 +521,7 @@ The name of an entity complies with this section if—
 
 <details><summary>Amendment history</summary>
 
+- Section 16(2)(c): replaced, on 14 February 2017, by [section 4](../2017/1-charities-amendment-act-2017.md#DLM6873208) of the Charities Amendment Act 2017 (2017 No 1).
 - Section 16(2)(d): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 16(2)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 16(4): replaced, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
@@ -565,7 +568,7 @@ The name of an entity complies with this section if—
 
 (1) The chief executive must, as soon as practicable after receiving a properly completed application for registration of an entity as a charitable entity, consider whether the entity qualifies for registration as a charitable entity.
 
-(2) In considering the application, the chief executive may request that the applicant supply further information or documentation.
+(2) In considering the application, the chief executive may request that the applicant supply further information or documentation within 20 working days after the date of the request.
 
 (3) In considering an application, the chief executive must—
 
@@ -576,7 +579,12 @@ The name of an entity complies with this section if—
 - (b) observe the rules of natural justice; and
 - (c) give the applicant—
   - (i) notice of any matter that might result in its application being declined; and
-  - (ii) a reasonable opportunity to make submissions to the chief executive on the matter.
+  - (ii) 20 working days after the date of that notice to make submissions to the chief executive on the matter.
+
+(3A) An application is to be treated as withdrawn if an applicant fails to adequately respond to a request under subsection (2) or to make submissions to the chief executive on a matter in a notice given under subsection (3)(c) within—
+
+- (a) 20 working days after the date of the request or notice; or
+- (b) a longer period that the chief executive allows at the request of the applicant.
 
 (4) Despite subsection (1), the chief executive is not required to consider an application that has been made in breach of [section 31(4)](#DLM345049).
 
@@ -584,9 +592,12 @@ The name of an entity complies with this section if—
 
 - Section 18 heading: amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 18(1): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 18(2): amended, on 14 February 2017, by [section 5(1)](../2017/1-charities-amendment-act-2017.md#DLM6873209) of the Charities Amendment Act 2017 (2017 No 1).
 - Section 18(2): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 18(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 18(3)(c)(ii): amended, on 14 February 2017, by [section 5(2)](../2017/1-charities-amendment-act-2017.md#DLM6873209) of the Charities Amendment Act 2017 (2017 No 1).
 - Section 18(3)(c)(ii): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 18(3A): inserted, on 14 February 2017, by [section 5(3)](../2017/1-charities-amendment-act-2017.md#DLM6873209) of the Charities Amendment Act 2017 (2017 No 1).
 - Section 18(4): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
@@ -1758,7 +1769,7 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 (2) The specified date may be a date that is before or after the order is made.
 
-(3) At any time before the final determination of an appeal relating to a decision under [section 55](#DLM345084), the High Court may make an interim order preventing or restricting the exercise of a power by the chief executive under that section.
+(3) At any time before the final determination of an appeal relating to a decision under [section 55](#DLM345084), the High Court may make an interim order preventing or restricting the exercise of a power by the Board under that section.
 
 (4) An interim order may be subject to any terms or conditions that the High Court thinks fit.
 
@@ -1773,7 +1784,7 @@ In considering whether to revoke an entity's status as forming part of a single 
 
 <details><summary>Amendment history</summary>
 
-- Section 60(3): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 60(3): amended, on 14 February 2017, by [section 6](../2017/1-charities-amendment-act-2017.md#DLM6966901) of the Charities Amendment Act 2017 (2017 No 1).
 - Section 60(6): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 60(7): amended, on 1 July 2012, by [section 16(1)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
@@ -2693,6 +2704,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Charities Amendment Act 2017](../2017/1-charities-amendment-act-2017.md#DLM6873200) (2017 No 1)
 
 [Charities Amendment Act 2014](../2014/63-charities-amendment-act-2014.md#DLM6187700) (2014 No 63)
 
