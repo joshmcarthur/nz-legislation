@@ -10,9 +10,9 @@ gazetted: "2001-06-29"
 
 # Takeovers Code (Class Exemptions) Notice (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2015-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2017-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2015
+**Version as at:** 17 February 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -46,10 +46,14 @@ This notice comes into force on 1 July 2001.
 
 **additional voting rights**, in relation to any person who has increased voting control, means the portion of the voting rights in a code company held or controlled by the person that corresponds to the person's increase in voting control
 
-**aggregate associate increase**, in respect of any person whose control percentage has decreased in the manner referred to in [clause 6(1)](#DLM59513) or [clause 9(1)](#DLM59519) or [clause 10(1)](#DLM59520) (the **relevant decrease**) and whose voting control is subsequently increased (the **relevant increase**), means,—
+**aggregate associate increase**, in respect of any person whose control percentage has decreased in the manner referred to in [clause 6(1)](#DLM59513), [9(2)](#DLM59519), or [10(2)](#DLM59520) (the **relevant decrease**) and whose voting control is subsequently increased (the **relevant increase**), means,—
 
-- (a) if the aggregate of the control percentages of the person and the person's associates after the relevant decrease was less than 20%, the increase (if any) in the aggregate of the control percentages of the person's associates after the relevant decrease and before the relevant increase; and
-- (b) if the aggregate of the control percentages of the person and the person's associates after the relevant decrease was equal to or greater than 20%, zero
+- (a) in [clauses 6](#DLM59513), [9(3)(b)(i)](#DLM59519), and [10](#DLM59520),—
+  - (i) if the aggregate of the control percentages of the person and the person’s associates after the relevant decrease was less than 20%, the increase (if any) in the aggregate of the control percentages of the person’s associates after the relevant decrease and before the relevant increase; and
+  - (ii) if the aggregate of the control percentages of the person and the person’s associates after the relevant decrease was equal to or greater than 20%, zero; and
+- (b) in [clause 9(3)(b)(ii)](#DLM59519),—
+  - (i) if the aggregate of the control percentages of the person and the person’s associates immediately before the first allotment made under the offer was less than 20%, the increase (if any) in the aggregate of the control percentages of the person’s associates after the first allotment and before the relevant increase; and
+  - (ii) if the aggregate of the control percentages of the person and the person’s associates immediately before the first allotment was equal to or greater than 20%, zero
 
 **allotment** includes the issue of voting securities by a code company and the sale, transfer, or other disposal of treasury stock by a code company
 
@@ -75,6 +79,8 @@ This notice comes into force on 1 July 2001.
 
 **non-associate**, in relation to a person, means any other person who is not an associate of the person
 
+**overseas shareholder** means a shareholder whose last known address, as recorded in the code company’s financial products register, is an address outside New Zealand
+
 **receiver** has the same meaning as in [section 2(1)](../../../act/public/1993/122-receiverships-act-1993.md#DLM327646) of the Receiverships Act 1993
 
 **security interest** has the same meaning as in [section 17(1)(a)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999
@@ -89,8 +95,10 @@ This notice comes into force on 1 July 2001.
 
 <details><summary>Amendment history</summary>
 
+- Clause 3(1) **aggregate associate increase**: replaced, on 17 February 2017, by [clause 4(1)](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099520) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
 - Clause 3(1) **beneficiary** paragraph (c): substituted, on 29 July 2011, by [clause 4(1)](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893624) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
 - Clause 3(1) **broker**: inserted, on 29 July 2011, by [clause 4(2)](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893624) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
+- Clause 3(1) **overseas shareholder**: inserted, on 17 February 2017, by [clause 4(2)](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099520) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
 - Clause 3(1) **sharebroker**: revoked, on 29 July 2011, by [clause 4(3)](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893624) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
 - Clause 3(1) **underwriter**: revoked, on 27 May 2004, by [clause 6(a)](../2004/138-takeovers-code-professional-underwriters-exemption-notice-2004.md#DLM259029) of the Takeovers Code (Professional Underwriters) Exemption Notice 2004 (SR 2004/138).
 
@@ -161,59 +169,177 @@ This notice comes into force on 1 July 2001.
 
 <a id="DLM59517"></a>
 
-#### 8 Exemption for allotments pursuant to pro rata offer: increased voting control eliminated within 6 months after increase
+#### 8 Exemption for allotments pursuant to pro rata offer or scheme: increased voting control eliminated within 6 months after increase
 
-(1) Every person who increases voting control as a result of an allotment of voting securities by a code company is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of that increase in voting control.
+(1) This clause applies if a code company makes an allotment of voting securities pursuant to—
 
-(2) The exemption is subject to the condition that—
+- (a) an offer of voting securities that is made pro rata to all holders of a class of voting securities in the code company; or
+- (b) a scheme for the reinvestment of dividends in return for voting securities or the issue of voting securities instead of dividends that is available on the same terms to all holders of the relevant class of voting securities in the code company.
 
-- (a) the allotment is made pursuant to—
-  - (i) an offer of voting securities that is made pro rata to all holders of a class of voting securities in the code company, and in respect of which each person, the allotment to whom of voting securities resulted in the increase, or part of the increase, in voting control (an **allottee**),—
-    - (A) acquired no more than the allottee's pro rata share of the securities offered; or
-    - (B) if the allottee is a nominee company, bare trustee of a trust, or broker, acting for a beneficiary whose increase in voting control resulted in the person's increase (or part of the person's increase) in voting control, acquired on behalf of the beneficiary no more than the beneficiary's pro rata share of the securities offered to the allottee; or
-  - (ii) a scheme for the reinvestment of dividends in return for voting securities or the issue of voting securities instead of dividends that is available on the same terms to all holders of the relevant class of voting securities in the code company; and
-- (b) the control percentage of the person is decreased within 6 months after the increase in the person's voting control to, or below, either—
-  - (i) the control percentage of the person immediately before the increase in the person's voting control; or
-  - (ii) if—
-    - (A) the control percentage of the person immediately before the increase in the person's voting control was more than 50%, the maximum control percentage to which the person would have been entitled under [rule 7(e)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code at the time of the decrease had the increase not occurred; or
-    - (B) the aggregate of the control percentages of the person and the person's associates immediately before that increase was less than 20%, 20% less the aggregate of the control percentages of the person's associates at the time of the decrease; and
-- (c) the additional voting rights of the person are not exercised before that decrease.
+(2) Every person who increases voting control as a result of the allotment is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of that increase in voting control.
+
+(3) The exemption is subject to—
+
+- (a) conditions A, B, and C, if the allotment is pursuant to an offer of the kind described in subclause (1)(a); or
+- (b) conditions B and C, if the allotment is pursuant to a scheme of the kind described in subclause (1)(b).
+
+(4) Condition A is that each person, the allotment to whom of voting securities resulted in the increase, or part of the increase, in voting control (an **allottee**),—
+
+- (a) acquired no more than the allottee’s pro rata share of the securities offered; or
+- (b) if the allottee is a nominee company, bare trustee of a trust, or broker, acting for a beneficiary whose increase in voting control resulted in the person’s increase (or part of the person’s increase) in voting control, acquired on behalf of the beneficiary no more than the beneficiary’s pro rata share of the securities offered to the allottee.
+
+(5) Condition B is that the control percentage of the person is decreased within 6 months after the increase in the person’s voting control to, or below, either—
+
+- (a) the control percentage of the person immediately before the increase in the person’s voting control; or
+- (b) if—
+  - (i) the control percentage of the person immediately before the increase in the person’s voting control was more than 50%, the maximum control percentage to which the person would have been entitled under [rule 7(e)](../2000/210-takeovers-code-approval-order-2000.md#DLM10311) of the Code at the time of the decrease had the increase not occurred; or
+  - (ii) the aggregate of the control percentages of the person and the person’s associates immediately before that increase was less than 20%, 20% less the aggregate of the control percentages of the person’s associates at the time of the decrease.
+
+(6) Condition C is that the additional voting rights of the person are not exercised before the condition B decrease.
 
 <details><summary>Amendment history</summary>
 
-- Clause 8(2)(a)(i)(B): amended, on 29 July 2011, by [clause 5](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893630) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
+- Clause 8: replaced, on 17 February 2017, by [clause 5](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099528) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+
+</details>
+
+<a id="DLM7119418"></a>
+
+#### 8A Exemption for allotments pursuant to offer with accelerated features but otherwise pro rata: increased voting control eliminated within 6 months after increase
+
+(1) This clause applies if a code company makes an allotment of voting securities pursuant to an offer that is—
+
+- (a) made by a series of offers with accelerated features; but
+- (b) in all other respects, made pro rata to all holders of a class of voting securities.
+
+(2) Every person who increases voting control as a result of the allotment is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of that increase in voting control.
+
+(3) The exemption is subject to conditions A, B, and C in [clause 8(4) to (6)](#DLM59517) (but *see* subclause (4) of this clause in applying condition B).
+
+(4) If, under the terms of the offer, 1 or more persons are allotted voting securities up to 2 months earlier than other persons, references in condition B to a control percentage or percentages immediately before the increase in voting control must be read as references to a control percentage or percentages immediately before the first allotment is made under the offer.
+
+(5) In this clause, **accelerated features** means 1 or more of the following is a feature of the offer that is made by the series of offers:
+
+- (a) it is made to 1 or more persons (**earlier recipients**) before it is made to other persons (**later recipients**):
+- (b) earlier recipients are given less time to accept the offer than is given to later recipients:
+- (c) its terms provide for 1 or more earlier recipients to be allotted voting securities on a date or dates up to 2 months earlier than the date for allotment of all other securities under the offer:
+- (d) under its terms, 1 or more (but not all) recipients may trade rights to be allotted the voting securities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8A: inserted, on 17 February 2017, by [clause 6](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099531) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+
+</details>
+
+<a id="DLM7119422"></a>
+
+#### 8B Exemption for allotments pursuant to certain offers with excluded overseas shareholders: increased voting control eliminated within 6 months after increase
+
+(1) This clause applies if a code company makes an allotment of voting securities pursuant to an offer that would be of the kind described in [clause 8(1)(a)](#DLM59517) or [8A(1)](#DLM7119418) except that—
+
+- (a) the offer is not made to, or its terms prevent acceptance by, 1 or more overseas shareholders (the **excluded overseas shareholders**); and
+- (b) an NZX trading and advising firm will instead be issued the excluded overseas shareholders’ aggregate pro rata share of the rights offered.
+
+(2) Every person who increases voting control as a result of the allotment is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of that increase in voting control.
+
+(3) However, the exemption does not apply to an increase in voting control acquired pursuant to rights sold by the NZX trading and advising firm.
+
+(4) The exemption is subject to—
+
+- (a) the condition that the terms of the offer comply with subclause (5); and
+- (b) conditions A, B, and C in [clause 8(4) to (6)](#DLM59517) (but *see* subclause (6) of this clause in applying condition B).
+
+(5) The terms of the offer must—
+
+- (a) include statements to the effect that—
+  - (i) the code company has appointed a registered financial service provider on behalf of the excluded overseas shareholders; and
+  - (ii) the code company has appointed an NZX trading and advising firm to sell the rights issued to the registered financial service provider; and
+  - (iii) to the best of the code company’s knowledge, neither the registered financial service provider nor the NZX trading and advising firm appointed is the subject of a complaint or action that is being investigated or prosecuted by the FMA or NZX Limited; and
+- (b) require the code company to issue to the registered financial services provider, on behalf of the excluded overseas shareholders and consistent with the terms of the offer, the excluded overseas shareholders’ aggregate pro rata share of the rights offered; and
+- (c) require the code company to use its best endeavours to ensure that—
+  - (i) the NZX trading and advising firm, as soon as practicable and consistent with the terms of the offer, sells the rights that are issued to the registered financial service provider; and
+  - (ii) the registered financial service provider pays the excluded overseas shareholders their pro rata share of the sale proceeds, net of brokerage costs and taxes.
+
+(6) In applying condition B, if, under the terms of the offer, 1 or more persons are allotted voting securities up to 2 months earlier than other persons, references in condition B to a control percentage or percentages immediately before the increase in voting control must be read as references to a control percentage or percentages immediately before the first allotment is made under the offer.
+
+(7) In this clause,—
+
+**NZX trading and advising firm** means an NZX Trading and Advising Firm within the meaning of the NZX Participant Rules made by NZX Limited
+
+**registered financial service provider** means a person registered under [Part 2](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109503) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
+
+**rights** means rights to acquire voting securities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8B: inserted, on 17 February 2017, by [clause 6](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099531) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+
+</details>
+
+<a id="DLM7119430"></a>
+
+#### 8C Exemption for allotments pursuant to certain scheme with excluded overseas shareholders: increased voting control eliminated within 6 months after increase
+
+(1) This clause applies if a code company makes an allotment of voting securities pursuant to a scheme that would be of the kind described in [clause 8(1)(b)](#DLM59517) except that the terms of the scheme exclude 1 or more overseas shareholders from participating in the scheme.
+
+(2) Every person who increases voting control as a result of the allotment is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of that increase in voting control.
+
+(3) The exemption is subject to conditions B and C in [clause 8(5) and (6)](#DLM59517).
+
+<details><summary>Amendment history</summary>
+
+- Clause 8C: inserted, on 17 February 2017, by [clause 6](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099531) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
 
 </details>
 
 <a id="DLM59519"></a>
 
-#### 9 Exemption for increased voting control within 6 months after allotments pursuant to pro rata offer reduced control percentage
+#### 9 Exemption for increased voting control within 6 months after allotments pursuant to clauses 8 to 8C offer or scheme result in reduced control percentage
 
-(1) Every person whose control percentage is, or has been, decreased as a result of an allotment of voting securities by a code company is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in the person's voting control after the decrease.
+(1) This clause applies if a code company makes an allotment of voting securities pursuant to—
 
-(2) The exemption is subject to the condition that—
+- (a) an offer or a scheme of the kind described in [clause 8(1)](#DLM59517); or
+- (b) an offer of the kind described in [clause 8A(1)](#DLM7119418); or
+- (c) an offer of the kind described in [clause 8B(1)](#DLM7119422) (including an allotment of voting securities pursuant to rights sold by the NZX trading and advising firm); or
+- (d) a scheme of the kind described in [clause 8C(1)](#DLM7119430).
 
-- (a) the allotment was made pursuant to—
-  - (i) an offer of voting securities made pro rata to all holders of a class of voting securities in the code company; or
-  - (ii) a scheme for the reinvestment of dividends in return for voting securities or the issue of voting securities instead of dividends that is available on the same terms to all holders of the relevant class of voting securities in the code company; and
-- (b) the increase in the person's voting control occurs within 6 months after the decrease of the person's control percentage; and
-- (c) the increase in the person's voting control does not result in the person's control percentage exceeding the control percentage of the person immediately before its decrease, less any aggregate associate increase.
+(2) Every person whose control percentage is, or has been, decreased as a result of the allotment is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in the person’s voting control after the decrease.
+
+(3) The exemption is subject to the condition that—
+
+- (a) the increase in the person’s voting control occurs within 6 months after the decrease of the person’s control percentage; and
+- (b) either—
+  - (i) the increase in the person’s voting control does not result in the person’s control percentage exceeding the control percentage of the person immediately before its decrease, less any aggregate associate increase; or
+  - (ii) in the case of an offer with accelerated features, if, pursuant to the terms of that offer, some voting securities are allotted on a date or dates up to 2 months earlier than the date for allotment of all other voting securities under the offer, the increase in the person’s voting control does not result in the person’s control percentage exceeding the control percentage of the person immediately before the first allotment made under the offer, less any aggregate associate increase.
+
+(4) In subclause (3)(b)(ii), **accelerated features** has the same meaning as in [clause 8A(5)](#DLM7119418) (*see*, in particular, clause 8A(5)(c)).
+
+<details><summary>Amendment history</summary>
+
+- Clause 9: replaced, on 17 February 2017, by [clause 7](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099545) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+
+</details>
 
 <a id="DLM59520"></a>
 
-#### 10 Exemption for increased voting control within 6 months after allotments pursuant to non-pro rata offer reduced control percentage
+#### 10 Exemption for increased voting control within 6 months after allotments pursuant to other kind of offer or scheme result in reduced control percentage
 
-(1) Every person whose control percentage is, or has been, decreased as a result of an allotment of voting securities by a code company is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in the person's voting control after the decrease.
+(1) This clause applies if a code company makes an allotment of voting securities other than an allotment pursuant to an offer or a scheme of one of the kinds described in [clause 9(1)(a) to (d)](#DLM59519).
 
-(2) The exemption is subject to the condition that—
+(2) Every person whose control percentage is, or has been, decreased as a result of the allotment is exempted from [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Code in respect of any increase in the person’s voting control after the decrease.
 
-- (a) the allotment was not made pursuant to—
-  - (i) an offer of the kind described in [clause 9(2)(a)(i)](#DLM59519); or
-  - (ii) a scheme of the kind described in [clause 9(2)(a)(ii)](#DLM59519); and
-- (b) the increase in the person's voting control occurs within 6 months after the decrease of the person's control percentage; and
-- (c) the increase in the person's voting control does not result in the person's control percentage exceeding the lesser of—
-  - (i) the percentage that exceeds by 5 the control percentage of the person immediately before the increase in the person's voting control, less any aggregate associate increase; or
+(3) The exemption is subject to the condition that—
+
+- (a) the increase in the person’s voting control occurs within 6 months after the decrease of the person’s control percentage; and
+- (b) the increase in the person’s voting control does not result in the person’s control percentage exceeding the lesser of—
+  - (i) the percentage that exceeds by 5 the control percentage of the person immediately before the increase in the person’s voting control, less any aggregate associate increase; or
   - (ii) the control percentage of the person immediately before its decrease, less any aggregate associate increase.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10: replaced, on 17 February 2017, by [clause 7](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099545) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
+
+</details>
 
 <a id="DLM3463383"></a>
 
@@ -726,7 +852,8 @@ J C King,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619208)
+- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017
+- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015
 - Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015
 - Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011
 - Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011
@@ -783,7 +910,8 @@ The exemption in *[clause 26](#DLM59538)* is appropriate and is consistent with 
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619208)
+- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017
+- Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015
 - Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015
 - Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011
 - Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011
@@ -809,6 +937,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099512) (LI 2017/17)
 
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619208) (LI 2015/237)
 
