@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2017-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 June 2016
+**Version as at:** 21 February 2017
 
 **Assent:** 29 August 2011
 
@@ -788,6 +788,8 @@ For the purposes of [sections 22](#DLM3180084) and [23](#DLM3180085), if a borro
 - (g) the borrower is undertaking study that meets the requirements of [clause 7 of Schedule 1](#DLM3180459); or
 - (h) the borrower is undertaking study that meets the requirements of [clause 8 of Schedule 1](#DLM3180461); or
 - (i) the borrower is undertaking study that meets the requirements of [clause 9 of Schedule 1](#DLM3180463); or
+- (ia) the borrower is undertaking study that meets the requirements of [clause 9A](#DLM7126810) of Schedule 1; or
+- (ib) the borrower is undertaking an internship that meets the requirements of [clause 9B](#DLM7126811) of Schedule 1; or
 - (j) the borrower is in 1 or more of Niue, the Cook Islands, Tokelau, or the Ross Dependency.
 
 (2) Subsection (1)(b) to (j) are subject to the conditions set out in, as applicable, [clauses 2 to 11 of Schedule 1](#DLM3180453).
@@ -796,6 +798,8 @@ For the purposes of [sections 22](#DLM3180084) and [23](#DLM3180085), if a borro
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1)(ia): inserted, on 21 February 2017, by [section 131](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034437) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 25(1)(ib): inserted, on 21 February 2017, by [section 131](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034437) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 25(2): amended (with effect on 1 April 2012), on 12 April 2012, by [section 8](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337301) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 </details>
@@ -922,13 +926,14 @@ If the Commissioner treats a borrower as being physically in New Zealand under [
 - (a) notify the entity in writing of—
   - (i) the Commissioner’s reasons for the proposed decision; and
   - (ii) the period within which arguments against the proposed decision may be provided (which must be a period of at least 30 days after the date of the notice); and
-- (b) consider any arguments against the proposed decision that the applicant provides within that period.
+- (b) consider any arguments against the proposed decision that the entity provides within that period.
 
 (4) The Commissioner must notify the entity in writing of the final decision under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 27E: inserted, on 14 May 2016, by [section 7](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656145) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 27E(3)(b): amended (with effect on 14 May 2016), on 21 February 2017, by [section 132](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912670) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -5087,11 +5092,28 @@ The [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM3180451"></a>
 
-#### 1 Definition
+#### 1 Definitions
 
-In this schedule, **NZQA** means the New Zealand Qualifications Authority established under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+In this schedule,—
 
-1992 No 141 [ss 38AJ(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJA(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+**Crown agent** means a statutory entity named in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1 of the Crown Entities Act 2004
+
+**ENZ** means Education New Zealand established under [Part 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+
+**government department** means a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+
+**NZQA** means the New Zealand Qualifications Authority continued under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+
+**qualifying government-funded scholarship** means a scholarship, in respect of study or an internship,—
+
+- (a) that is partially or fully funded by a government department or a Crown agent; and
+- (b) that is assessed by ENZ as being a qualifying scholarship for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: replaced, on 21 February 2017, by [section 133(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6981100) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM3180453"></a>
 
@@ -5177,11 +5199,17 @@ A borrower who makes an application under [section 25(1)(e)](#DLM3180088) must�
 - (c) provide evidence that the borrower's personal absence from New Zealand is because the borrower is accompanying his or her partner overseas; and
 - (d) provide evidence that the borrower's partner—
   - (i) is physically absent from New Zealand in the service in any capacity of the Government of New Zealand; or
-  - (ii) satisfies the conditions in [clause 2](#DLM3180453), [5](#DLM3180456), [7](#DLM3180459), [8](#DLM3180461), or [9](#DLM3180463).
+  - (ii) satisfies the conditions in [clause 2](#DLM3180453), [5](#DLM3180456), [7](#DLM3180459), [8](#DLM3180461), [9](#DLM3180463), [9A](#DLM7126810), or [9B](#DLM7126811).
 
 (2) The Commissioner may treat a borrower whose partner satisfies the conditions in [clause 2](#DLM3180453) (working as a volunteer or for token payment for a charity) as being physically in New Zealand under [section 25(1)(f)](#DLM3180088) for a maximum aggregate period of up to 24 months.
 
 1992 No 141 [ss 38AE(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6(1)(d)(ii): amended, on 21 February 2017, by [section 133(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6981100) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM3180459"></a>
 
@@ -5237,6 +5265,43 @@ A borrower who makes an application under [section 25(1)(i)](#DLM3180088) must�
 
 1992 No 141 [s 38AJA(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<a id="DLM7126810"></a>
+
+#### 9A Condition to government-funded full-time overseas study application
+
+A borrower who makes an application under [section 25(1)(ia)](#DLM3180088) must—
+
+- (a) be undertaking study that—
+  - (i) the borrower is receiving a qualifying government-funded scholarship in respect of; and
+  - (ii) is full-time and undertaken overseas; and
+- (b) provide the Commissioner with evidence from ENZ verifying that the borrower is receiving a qualifying government-funded scholarship in respect of the study.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9A: inserted, on 21 February 2017, by [section 133(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6981100) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7126811"></a>
+
+#### 9B Condition to government-funded overseas internship application
+
+A borrower who makes an application under [section 25(1)(ib)](#DLM3180088) must—
+
+- (a) be undertaking an internship that—
+  - (i) the borrower is receiving a qualifying government-funded scholarship in respect of; and
+  - (ii) is—
+    - (A) full-time; or
+    - (B) if undertaken with part-time study, part-time; and
+  - (iii) is undertaken overseas; and
+- (b) provide the Commissioner with evidence from ENZ verifying that the borrower is receiving a qualifying government-funded scholarship in respect of the internship.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9B: inserted, on 21 February 2017, by [section 133(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6981100) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
 <a id="DLM3180464"></a>
 
 #### 10 Conditions to Niue, Cook Islands, Tokelau, and Ross Dependency application
@@ -5252,13 +5317,14 @@ A borrower who makes an application under [section 25(1)(j)](#DLM3180088) must�
 
 #### 11 Certain exempt borrowers must notify Commissioner of their worldwide income
 
-(1) This clause applies to a borrower who is treated as being physically in New Zealand under any of paragraphs (b), (g), (h), (i), and (j) of [section 25(1)](#DLM3180088).
+(1) This clause applies to a borrower who is treated as being physically in New Zealand under any of paragraphs (b), (g), (h), (i), (ia), (ib), and (j) of [section 25(1)](#DLM3180088).
 
 (2) The borrower must notify the Commissioner of the borrower's adjusted net income in accordance with [section 114(2)](#DLM3180260), and sections 114(3) and (4) and [114A](#DLM4425766) apply accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 11: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 53](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337328) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Schedule 1 clause 11(1): amended, on 21 February 2017, by [section 133(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6981100) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Schedule 1 clause 11(2): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
@@ -6528,6 +6594,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [sections 131–133](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034437)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 224](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516290), [225](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516291)
 
