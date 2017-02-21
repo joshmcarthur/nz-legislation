@@ -9,7 +9,7 @@ assent: "2017-02-21"
 
 # Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/3/en/2017-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/3/en/2017-02-21B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 21 February 2017
 
@@ -162,12 +162,12 @@ see section 2(8) for sections that come into force 1 July 2017
 
 > **CRS applied standard** means the CRS standard as modified by section 185O for the determination of requirements under this Act
 >
-> **CRS publication** means the *Standard for Automatic Exchange of Financial Account Information in Tax Matters*, published by the Organisation for Economic and Cultural Development
+> **CRS publication** means the *Standard for Automatic Exchange of Financial Account Information in Tax Matters*, published by the Organisation for Economic Co-operation and Development
 >
 > **CRS standard** means the *Common Standard on Reporting and Due Diligence for Financial Account Information*, as amended from time to time, which is a standard—
 >
-> - (a) developed by the Organisation for Economic and Cultural Development and the Group of Twenty countries; and
-> - (b) agreed by the Council for the Organisation for Economic and Cultural Development on 15 July 2014; and
+> - (a) developed by the Organisation for Economic Co-operation and Development and the Group of Twenty countries; and
+> - (b) agreed by the Council for the Organisation for Economic Co-operation and Development on 15 July 2014; and
 > - (c) contained in Part IIB of the CRS publication
 
 (4) Insert, in appropriate alphabetical order:
