@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2016
+**Version as at:** 21 February 2017
 
 **Assent:** 1 November 2007
 
@@ -633,7 +633,7 @@ Commissioner, income tax, tax avoidance arrangement
 
 - (a) has been negotiated for 1 or more of the purposes set out in subsection (2); and
 - (b) has been agreed between—
-  - (i) the government of any territory outside New Zealand and the government of New Zealand; or
+  - (i) 1 or more governments of territories outside New Zealand and the government of New Zealand; or
   - (ii) the Taipei Economic and Cultural Office in New Zealand and the New Zealand Commerce and Industry Office; and
 - (c) has entered into force as a result of a declaration by the Governor-General by Order in Council under subsection (3).
 
@@ -684,6 +684,7 @@ associated, business, double tax agreement, income, income tax, Inland Revenue A
 
 <details><summary>Amendment history</summary>
 
+- Section BH 1(1)(b)(i): amended (with effect on 21 October 2013), on 21 February 2017, by [section 4](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section BH 1(4): amended, on 1 July 2014, by [section 6(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735815) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section BH 1(5B) heading: inserted, on 1 July 2014, by [section 6(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735815) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section BH 1(5B): inserted, on 1 July 2014, by [section 6(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735815) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -863,6 +864,17 @@ amount, business, income, personal property
 
 (4) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the freehold estate is within 2 years of the person acquiring an interest, in relation to the land, that is contingent upon the completion of the land development or subdivision.
 
+**Start of 2-year period for transfers by registration if trustees change**
+
+(4B) If the person referred to in subsection (1)(a) or (2)(a) is a trustee of a trust who has been transferred the land or undivided land from a trustee of the trust, the date on which the instrument was registered is treated as occurring on—
+
+- (a) for subsection (1)(a)—
+  - (i) the earliest date (**first date**) on which an instrument to transfer the land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
+  - (ii) the first date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee:
+- (b) for subsection (2)(a)—
+  - (i) the earliest date (the **undivided date**) on which an instrument to transfer the undivided land to a trustee of the trust was registered under the relevant law referred to in the subsection, if there has been no intervening transfer to a person who is not a trustee; or
+  - (ii) the undivided date following the intervening transfer, if there has been an intervening transfer to a person who is not a trustee.
+
 **Exception: disposal of land by executor, administrator, or beneficiary**
 
 (5) This section does not apply to an amount that an executor or administrator described in [section FC 1(1)(a)](#DLM1516374) (What this subpart does), or a beneficiary described in section FC 1(1)(b), derives from disposing of residential land that was transferred to them on the death of a person.
@@ -886,13 +898,16 @@ amount, business, income, personal property
 
 **date of acquisition** means the latest date on which the person acquires the estate or interest in the residential land.
 
-amount, bright-line date, date of acquisition, dispose, estate, income, interest, land, mortgage, person, residential land, year
+amount, bright-line date, date of acquisition, dispose, estate, income, interest, land, mortgage, person, residential land, trustee, year
 
 <details><summary>Amendment history</summary>
 
 - Section CB 6A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 4(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567212) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 6A(3): amended (with effect on 1 October 2015), on 13 May 2016, by [section 40(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656225) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section CB 6A(4): amended (with effect on 1 October 2015), on 13 May 2016, by [section 40(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656225) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section CB 6A(4B) heading: inserted (with effect on 1 October 2015), on 21 February 2017, by [section 62(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034420) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 6A(4B): inserted (with effect on 1 October 2015), on 21 February 2017, by [section 62(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034420) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 6A list of defined terms **trustee**: inserted (with effect on 1 October 2015), on 21 February 2017, by [section 62(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034420) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -1213,8 +1228,10 @@ company, estate, interest, land
 
 - Section CB 15B: inserted (with effect on 22 November 2013 and applying for disposals of land occurring on or after that date), on 30 June 2014, by [section 7(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047301) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CB 15B(1): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 7(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567219) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section CB 15B(3) heading: replaced (with effect on 22 November 2013), on 13 May 2016, by [section 41](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786604) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section CB 15B(3): replaced (with effect on 22 November 2013), on 13 May 2016, by [section 41](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786604) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section CB 15B(3) heading: replaced (with effect on 22 November 2013), on 21 February 2017, by [section 63](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034421) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 15B(3): replaced (with effect on 22 November 2013), on 21 February 2017, by [section 63](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034421) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 15B(3) heading: replaced (with effect on 14 May 2016), on 21 February 2017, by [section 64](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034422) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CB 15B(3): replaced (with effect on 14 May 2016), on 21 February 2017, by [section 64](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034422) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -58453,14 +58470,21 @@ amount, complying trust, distribution, exempt income, foreign-sourced amount, fo
 
 #### HC 11 Foreign trusts
 
-A trust is a **foreign trust** in relation to a distribution if no settlor is resident in New Zealand at any time in the period that—
+A trust is a **foreign trust** at a moment in time if no settlor is resident in New Zealand at any time in the period that—
 
 - (a) starts on the later of 17 December 1987 and the date on which a settlement was first made on the trust; and
-- (b) ends on the date of distribution.
+- (b) ends with the moment in time.
 
 distribution, foreign trust, resident in New Zealand, settlement, settlor
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “foreign trust”
+
+<details><summary>Amendment history</summary>
+
+- Section HC 11: amended, on 21 February 2017, by [section 5(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034401) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 11(b): amended, on 21 February 2017, by [section 5(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034401) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1517280"></a>
 
@@ -58915,23 +58939,37 @@ amount, assessable income, complying trust, foreign-sourced amount, income, inco
 - (a) no settlor of the trust is at any time in the income year a New Zealand resident who is not a transitional resident; and
 - (b) the trust is not—
   - (i) a superannuation fund; or
-  - (ii) a testamentary trust or an inter vivos trust of which a settlor died resident in New Zealand (whether or not they died in the income year).
+  - (ii) a testamentary trust or an inter vivos trust of which a settlor died resident in New Zealand (whether or not they died in the income year); and
+- (c) for a foreign trust for which a resident trustee applies for registration within the period (the **application period**) given by [section 59C](../1994/166-tax-administration-act-1994.md#DLM7127020) of the Tax Administration Act 1994 and that is registered by the end of the income year (the **post-deadline year**) beginning next after the end of the application period,—
+  - (i) the trust has a trust deed; and
+  - (ii) the income year ends after the day on which the [Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912402) receives the Royal assent; and
+  - (iii) for an income year that includes part of the application period or is the post-deadline year, the trust is registered before the end of the post-deadline year and is not deregistered before the foreign-sourced amount is derived; and
+  - (iv) for an income year beginning after the end of the post-deadline year, the trust is registered when the foreign-sourced amount is derived; and
+  - (v) the trustee complies with the requirements under [sections 22](../1994/166-tax-administration-act-1994.md#DLM350462), [59B](../1994/166-tax-administration-act-1994.md#DLM351802), [59C](../1994/166-tax-administration-act-1994.md#DLM7127020), and [59D](../1994/166-tax-administration-act-1994.md#DLM7127021) of the Tax Administration Act 1994 that the trustee must meet during the income year; and
+- (d) for a foreign trust to which paragraph (c) does not apply,—
+  - (i) the trust has a trust deed; and
+  - (ii) the trust is registered at the beginning of the income year; and
+  - (iii) the trust is registered when the foreign-sourced amount is derived; and
+  - (iv) the trustee complies with the requirements under [sections 22](../1994/166-tax-administration-act-1994.md#DLM350462), [59B](../1994/166-tax-administration-act-1994.md#DLM351802), [59C](../1994/166-tax-administration-act-1994.md#DLM7127020), and [59D](../1994/166-tax-administration-act-1994.md#DLM7127021) of the Tax Administration Act 1994 that the trustee must meet during the income year.
+
+**Time for compliance with requirements**
+
+(1B) For a trustee to satisfy subsection (1)(c)(v) or (d)(iv) for an income year, the trustee must—
+
+- (a) comply in the income year with the requirements referred to in the subparagraph:
+- (b) satisfy the Commissioner that the trustee made reasonable efforts in the income year to comply with the requirements referred to in the subparagraph and corrected the failure to comply within a reasonable period of time after the trustee became aware of the failure.
 
 **When subsection (3) applies**
 
-(2) Subsection (3) applies for an income year to a resident foreign trustee of a foreign trust to which [sections 22(2)(fb) and (m)](../1994/166-tax-administration-act-1994.md#DLM350462), and [59B](../1994/166-tax-administration-act-1994.md#DLM351802) of the Tax Administration Act 1994 applies.
+(2) *\[Repealed\]*
 
 **When knowledge offence committed**
 
-(3) Subsection (1) does not apply if the trustee—
-
-- (a) is not a qualifying resident foreign trustee for the income year; and
-- (b) is convicted of an offence under [section 143A](../1994/166-tax-administration-act-1994.md#DLM356691) of the Tax Administration Act 1994; and
-- (c) has committed the offence in connection with information relating to the income year.
+(3) *\[Repealed\]*
 
 **Exception**
 
-(4) Subsection (3) does not apply to an offence under [section 143A(1)(b)](../1994/166-tax-administration-act-1994.md#DLM356691) of that Act if the information is supplied to the Commissioner after the conviction is entered.
+(4) *\[Repealed\]*
 
 Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, qualifying resident foreign trustee, resident foreign trustee, settlor, superannuation fund, transitional resident, trustee
 
@@ -58939,7 +58977,17 @@ Commissioner, exempt income, foreign-sourced amount, foreign trust, income year,
 
 <details><summary>Amendment history</summary>
 
-- Section HC 26(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HC 26(1)(b)(ii): amended, on 21 February 2017, by [section 6(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1)(c): inserted, on 21 February 2017, by [section 6(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1)(d): inserted, on 21 February 2017, by [section 6(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1B) heading: inserted, on 21 February 2017, by [section 6(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(1B): inserted, on 21 February 2017, by [section 6(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(2) heading: repealed, on 21 February 2017, pursuant to [section 6(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(2): repealed, on 21 February 2017, by [section 6(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(3) heading: repealed, on 21 February 2017, pursuant to [section 6(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(3): repealed, on 21 February 2017, by [section 6(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(4) heading: repealed, on 21 February 2017, pursuant to [section 6(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HC 26(4): repealed, on 21 February 2017, by [section 6(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -59509,7 +59557,7 @@ agent, assessment, Commissioner, tax
 
 **When this section applies**
 
-(1) This section applies for the purposes of [sections HD 8 to HD 27](#DLM1517395) in relation to all income derived by a principal through a business carried on in New Zealand by an agent.
+(1) This section applies for the purposes of [sections HD 8 to HD 27](#DLM1517395) in relation to all income derived by a principal through an agent.
 
 **Assessments, returns, and payment of tax**
 
@@ -59527,9 +59575,17 @@ agent, assessment, Commissioner, tax
 
 (4) The agent is treated in that capacity as a separate person, and may claim in relation to the agency income only those tax credits or exemptions to which the principal is entitled.
 
-agent, assessment, business, income, income tax liability, New Zealand, return of income, tax, tax credit
+agent, assessment, income, income tax liability, return of income, tax, tax credit
 
 2004 No 35 ss [HK 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HK 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HK 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HD 3(1): amended, on 21 February 2017, by [section 81(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HD 3 list of defined terms **business**: repealed, on 21 February 2017, by [section 81(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section HD 3 list of defined terms **New Zealand**: repealed, on 21 February 2017, by [section 81(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1517386"></a>
 
@@ -93456,6 +93512,10 @@ amount, amount of tax, retirement savings scheme, retirement scheme contribution
 
 (4) This subpart does not apply if the vendor holds an RLWT certificate of exemption that applies for the disposal of the relevant residential land. [Section 54E](../1994/166-tax-administration-act-1994.md#DLM6890407) of the Tax Administration Act 1994 provides for the issue of RLWT certificates of exemption to vendors.
 
+**When this subpart does not apply: relationship property**
+
+(4B) This subpart does not apply if [section FB 3A(2)](#DLM6663126) (Residential land) applies for the disposal of the relevant residential land.
+
 **Specific rules**
 
 (5) In this subpart,—
@@ -93475,6 +93535,8 @@ dispose, land, offshore RLWT person, residential land, residential land purchase
 <details><summary>Amendment history</summary>
 
 - Section RL 1: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RL 1(4B) heading: inserted, (with effect on 1 July 2016), on 21 February 2017, by [section 95](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RL 1(4B): inserted, (with effect on 1 July 2016), on 21 February 2017, by [section 95](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034424) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -93506,8 +93568,8 @@ dispose, land, offshore RLWT person, residential land, residential land purchase
 
 (6) Despite subsection (5), if the paying agent fails to satisfy the vendor’s liability, then,—
 
-- (a) for the purposes of [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994, the paying agent is treated as failing to pay an amount of withholding tax equal to the amount of RLWT liability they failed to satisfy, if the paying agent has subtracted or retained an amount from a residential land purchase; or
-- (b) for the purposes of [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994 other than [section 139B](../1994/166-tax-administration-act-1994.md#DLM356138), the paying agent is treated as failing to pay an amount of withholding tax equal to the amount of RLWT liability they failed to satisfy, if the paying agent has not subtracted or retained an amount from a residential land purchase.
+- (a) for the purposes of [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994, the paying agent is treated as failing to pay an amount of withholding tax equal to the amount of RLWT liability they failed to satisfy, if the paying agent has subtracted or retained an amount from a residential land purchase amount; or
+- (b) for the purposes of [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994 other than [section 139B](../1994/166-tax-administration-act-1994.md#DLM356138), the paying agent is treated as failing to pay an amount of withholding tax equal to the amount of RLWT liability they failed to satisfy, if the paying agent has not subtracted or retained an amount from a residential land purchase amount.
 
 **Liability of conveyancers: reasonable reliance**
 
@@ -93518,7 +93580,7 @@ dispose, land, offshore RLWT person, residential land, residential land purchase
 
 **Treatment of amount**
 
-(8) An amount subtracted or retained from a residential land purchase by a paying agent to satisfy the vendor’s RLWT liability—
+(8) An amount subtracted or retained from a residential land purchase amount by a paying agent to satisfy the vendor’s RLWT liability—
 
 - (a) is treated as received—
   - (i) by the vendor; and
@@ -93530,6 +93592,9 @@ agent, amount, amount of tax, Commissioner, conveyancer, pay, residential land p
 <details><summary>Amendment history</summary>
 
 - Section RL 2: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RL 2(6)(a): amended, (with effect on 1 July 2016), on 21 February 2017, by [section 96(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034425) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RL 2(6)(b): amended, (with effect on 1 July 2016), on 21 February 2017, by [section 96(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034425) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RL 2(8): amended, (with effect on 1 July 2016), on 21 February 2017, by [section 96(c)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034425) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -93556,7 +93621,7 @@ amount, associated person, RLWT, RLWT rules
 
 **How much tax?**
 
-(1) The total amount (**RLWT**) that the relevant person described in [section RL 2](#DLM6890114) or [RL 3](#DLM6890110) must pay or withhold for residential land purchase amounts is equal to the lesser of the amounts described in subsections (2), (4), and (6). The RLWT is paid or withheld for each residential land purchase amount, up to the maximum of the relevant residential land purchase amount.
+(1) The total amount (**RLWT**) that the relevant person described in [section RL 2](#DLM6890114) or [RL 3](#DLM6890110) must pay or withhold for residential land purchase amounts is equal to the lesser of the amounts described in subsections (2), (4), and (6). The RLWT is paid or withheld for each residential land purchase amount, up to the maximum of the relevant residential land purchase amount. All amounts in this section are GST exclusive.
 
 **Calculation of amount**
 
@@ -93610,6 +93675,7 @@ amount, amount of tax, company, dispose, licensed security holder, registered ba
 <details><summary>Amendment history</summary>
 
 - Section RL 4: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RL 4(1): amended (with effect on 1 July 2016), on 21 February 2017, by [section 97](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034426) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -99145,9 +99211,9 @@ In this Act, unless the context requires otherwise,—
   - (i) the person is incorporated outside New Zealand:
   - (ii) the person is not a natural person and is registered outside New Zealand:
   - (iii) the person is constituted under foreign law:
-  - (iv) the person is a company or a partner in a limited partnership and more than 25% of the company’s directors or of the limited partnership’s general partners are offshore RLWT persons:
+  - (iv) the person is a company or a limited partnership and more than 25% of the company’s directors or of the limited partnership’s general partners are offshore RLWT persons:
   - (v) the person is a company and more than 25% of the company’s shareholder decision-making rights are held directly or indirectly by offshore RLWT persons:
-  - (vi) the person is a partner in a limited partnership or an owner of an effective look-through interest in a look-through company (**LTC**), and more than 25% of the partnership’s partnership shares or of the LTC’s effective look-through interests are held directly or indirectly by offshore RLWT persons
+  - (vi) the person is a limited partnership or a look-through company (**LTC**), and more than 25% of the partnership’s partnership shares or of the LTC’s effective look-through interests are held directly or indirectly by offshore RLWT persons
 
 **old company tax rate** means a 30% or 33% basic tax rate applying before the 2011–12 income year
 
@@ -101701,6 +101767,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **NZIAS 41**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **offshore development**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(138)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **offshore RLWT person**: inserted, on 1 July 2016, by [section 50(8)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 **offshore RLWT person** paragraph (c)(iv): amended (with effect on 1 July 2016), on 21 February 2017, by [section 98(7)(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section YA 1 **offshore RLWT person** paragraph (c)(vi): amended (with effect on 1 July 2016), on 21 February 2017, by [section 98(7)(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **old company tax rate**: inserted, on 1 April 2008, by [section 550(36)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **old company tax rate**: amended (with effect on 1 October 2010), on 7 May 2012, by [section 132(30)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **old company tax rate**: amended (with effect on 1 October 2010), on 7 May 2012, by [section 132(30)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -122696,6 +122764,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912421) of Part 1, [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912487) of Part 2, [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912550) of Part 3
 
 [Taxation (Thresholds for Community Housing Entities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md#DLM6958714) (LI 2016/220)
 
