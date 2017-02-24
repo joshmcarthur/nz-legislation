@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 24 February 2017
 
 **Assent:** 20 March 2006
 
@@ -292,7 +292,7 @@ whether of New Zealand or any other country
 
 **Office of Parliament** has the meaning given to it by [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**patent attorney** means a person registered as a patent attorney under [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953
+**patent attorney** has the same meaning as **registered patent attorney** in [Part 6](../2013/68-patents-act-2013.md#DLM7123300) of the Patents Act 2013
 
 **postal operator** means a person for the time being registered as a postal operator under the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257)
 
@@ -436,6 +436,7 @@ whether of New Zealand or any other country
 - Section 6 **health professional organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 **incorporated conveyancing firm** paragraph (d)(i): amended, on 20 November 2012, by [section 8(1)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765227) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 **incorporated law firm** paragraph (d)(i): amended, on 20 November 2012, by [section 8(2)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765227) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
+- Section 6 **patent attorney**: replaced, on 24 February 2017, by [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Section 6 **qualifying trust**: inserted, on 20 November 2012, by [section 8(3)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765227) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 **relative** paragraph (e): amended, on 20 November 2012, by [section 8(4)](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765227) of the Lawyers and Conveyancers Amendment Act 2012 (2012 No 92).
 - Section 6 **union**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
@@ -1077,17 +1078,24 @@ that lawyer is not entitled to practise on his or her own account as a barrister
 - (b) it is reasonable to expect that the form could be properly completed by persons who were not authorised persons within the meaning of [section 35(2)](#DLM365745); and
 - (c) no charge is made, directly or indirectly, for the filling in of the form or any service in relation to the filling in of the form.
 
+(4A) A patent attorney does not commit an offence against any provision of [sections 32](#DLM365742), [33](#DLM365743), and [35](#DLM365745) by reason only of—
+
+- (a) preparing documents, transacting business, and conducting proceedings for the purposes of the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000):
+- (b) exercising any other rights and privileges as may be prescribed under the joint registration regime provided for in [Part 6](../2013/68-patents-act-2013.md#DLM7123300) of the Patents Act 2013.
+
 (5) [Section 35](#DLM365745) does not prevent a statutory officer or Crown organisation, or any employee of a statutory officer or Crown organisation,—
 
 - (a) from discharging any of his, her, or its duties, or exercising any of his, her, or its powers, under any enactment; or
 - (b) from doing any thing that is intended to facilitate, or is conducive or incidental to, the discharge of the functions conferred on the statutory officer or Crown organisation by any enactment.
 
-1982 No 123 [s 65(1)(c), (2)(a), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+1982 No 123 [s 65(1)(c), (2)(a), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md); 1953 No 64 [s 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 36(2): amended, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 36(2A): inserted, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
+- Section 36(4A): inserted, on 24 February 2017, by [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+- Section 36 compare note: amended, on 24 February 2017, by [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 
 </details>
 
@@ -1292,13 +1300,14 @@ This Part does not limit or affect—
 - (g) [section 38](../1988/110-disputes-tribunals-act-1988.md#DLM133688) of the Disputes Tribunals Act 1988; or
 - (h) [section 236](../2000/24-employment-relations-act-2000.md#DLM61477) of the Employment Relations Act 2000; or
 - (i) [section 108(3)](../1993/82-human-rights-act-1993.md#DLM305414) of the Human Rights Act 1993; or
-- (j) [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953; or
+- (j) the provisions of the joint registration regime for patent attorneys in [Part 6](../2013/68-patents-act-2013.md#DLM7123300) of the Patents Act 2013; or
 - (k) [section 10](../2011/81-criminal-procedure-act-2011.md#DLM3360053) of the Criminal Procedure Act 2011; or
 - (l) [section 190](../2002/49-trade-marks-act-2002.md#DLM165237) of the Trade Marks Act 2002.
 
 <details><summary>Amendment history</summary>
 
 - Section 47(b): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 47(j): replaced, on 24 February 2017, by [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Section 47(k): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -8665,6 +8674,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
