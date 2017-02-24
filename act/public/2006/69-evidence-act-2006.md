@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2017-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 January 2017
+**Version as at:** 24 February 2017
 
 **Assent:** 4 December 2006
 
@@ -1151,8 +1151,10 @@ In a proceeding for defamation that is based on a statement to the effect that a
 **overseas practitioner** means—
 
 - (a) a person who is entitled to practise as a barrister, or a solicitor, or both in the High Court of Australia or in a Supreme Court of a State or a territory of Australia; or
-- (b) a person who is entitled to practise in Australia as a registered patent attorney or as a registered trade marks attorney; or
-- (c) a person who is, under the laws of a country other than New Zealand or Australia, entitled to undertake work that, in New Zealand, is normally undertaken by a lawyer or a patent attorney.
+- (b) a person who is entitled to practise in Australia as a registered trade marks attorney; or
+- (c) a person who is, under the laws of a country other than New Zealand or Australia, entitled to undertake work that, in New Zealand, is normally undertaken by a lawyer or a patent attorney
+
+**registered patent attorney** has the meaning given to it by Part 6 of the Patents Act 2013.
 
 (2) A reference in this subpart to a communication or to any information includes a reference to a communication or to information contained in a document.
 
@@ -1175,7 +1177,9 @@ In a proceeding for defamation that is based on a statement to the effect that a
 
 <details><summary>Amendment history</summary>
 
+- Section 51(1) **overseas practitioner** paragraph (b): replaced, on 24 February 2017, by [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Section 51(1) **overseas practitioner** paragraph (c): replaced, on 8 January 2017, by [section 19(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488742) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 51(1) **registered patent attorney**: inserted, on 24 February 2017, by [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Section 51(3): amended, on 8 January 2017, by [section 19(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488742) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 51(6): repealed, on 8 January 2017, by [section 19(3)](../2016/44-evidence-amendment-act-2016.md#DLM6488742) of the Evidence Amendment Act 2016 (2016 No 44).
 
@@ -4943,6 +4947,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
 
 [Evidence Amendment Act 2016](../2016/44-evidence-amendment-act-2016.md#DLM6488702) (2016 No 44)
 
