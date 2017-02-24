@@ -10,9 +10,9 @@ gazetted: "2003-08-07"
 
 # Trade Marks Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 24 February 2017
 
 Silvia Cartwright, Governor-General
 
@@ -52,7 +52,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239)
 
-**address for service** means––
+**address for service** means—
 
 - (a) a postal address in New Zealand; or
 - (b) a post office box or document exchange box in New Zealand
@@ -450,7 +450,7 @@ In these regulations, unless the context otherwise requires, **agent** means a p
 The Commissioner may refuse to recognise a person as an agent—
 
 - (a) who is suspended from practice before the Intellectual Property Office of New Zealand; or
-- (b) *\[Revoked\]*
+- (b) whose registration as a patent attorney is suspended or cancelled for the purposes of [Part 6](../../../act/public/2013/68-patents-act-2013.md#DLM7123300) of the Patents Act 2013; or
 - (c) whose name has been removed from or struck off the roll of barristers and solicitors under the provisions of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), and has not been restored to the roll; or
 - (d) who is suspended from practice as a barrister or solicitor; or
 - (e) who has been convicted of an offence specified in [Part 10](../../../act/public/1961/43-crimes-act-1961.md#DLM329883) (except [sections 293 to 305](../../../act/public/1961/43-crimes-act-1961.md#DLM330754)) of the Crimes Act 1961 or who has been convicted of an equivalent offence in another country.
@@ -458,7 +458,7 @@ The Commissioner may refuse to recognise a person as an agent—
 <details><summary>Amendment history</summary>
 
 - Regulation 23(a): replaced, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
-- Regulation 23(b): revoked, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Regulation 23(b): replaced, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Regulation 23(c): amended, on 10 December 2012, by [regulation 14](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860337) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 
 </details>
@@ -3678,6 +3678,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
 
 Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
 
