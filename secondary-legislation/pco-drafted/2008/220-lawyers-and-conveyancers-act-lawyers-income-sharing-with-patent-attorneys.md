@@ -10,7 +10,9 @@ gazetted: "2008-07-31"
 
 # Lawyers and Conveyancers Act (Lawyers: Income Sharing With Patent Attorneys) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/220-lawyers-and-conveyancers-act-lawyers-income-sharing-with-patent-attorneys.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/220-lawyers-and-conveyancers-act-lawyers-income-sharing-with-patent-attorneys.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/220-lawyers-and-conveyancers-act-lawyers-income-sharing-with-patent-attorneys.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/220/en/2008-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/220-lawyers-and-conveyancers-act-lawyers-income-sharing-with-patent-attorneys.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/220-lawyers-and-conveyancers-act-lawyers-income-sharing-with-patent-attorneys.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/220-lawyers-and-conveyancers-act-lawyers-income-sharing-with-patent-attorneys.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/220/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 February 2017
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 28th day of July 2008
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) and [108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136) of the Lawyers and Conveyancers Act 2006, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -50,15 +58,25 @@ These regulations come into force on 1 August 2008.
 
 **mixed practice** means a firm conducted by 1 or more patent attorneys and where all the partners in the firm are patent attorneys and 1 or more partners in the firm are lawyers
 
-**patent attorney** means a person who is registered as a patent attorney under [section 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953
+**patent attorney** has the same meaning as **registered patent attorney** in [Part 6](../../../act/public/2013/68-patents-act-2013.md#DLM7123300) of the Patents Act 2013
 
-**patent attorney firm** means a patent attorney firm whether conducted by 1 patent attorney or a partnership of patent attorneys or a company carrying on business as a patent attorney pursuant to [section 103(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953
+**patent attorney firm** means either of the following:
+
+- (a) an incorporated patent attorney within the meaning of [Part 6](../../../act/public/2013/68-patents-act-2013.md#DLM7123300) of the Patents Act 2013:
+- (b) a partnership (other than a limited partnership) of which at least 1 member is a registered patent attorney within the meaning of that Part
 
 **practice** means a law practice, whether conducted by 1 lawyer, a partnership of lawyers, or an incorporated law firm
 
 **rules of conduct and client care for lawyers** are the rules of conduct and client care for lawyers set out in the [Schedule](214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437811) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008.
 
 (2) Any term that is defined in the Act and used, but not defined, in these regulations has the meaning given in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1) **patent attorney**: replaced, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+- Section 3(1) **patent attorney firm**: replaced, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+
+</details>
 
 <a id="DLM1445702"></a>
 
@@ -70,7 +88,13 @@ Income may be shared between the following:
 - (b) a mixed practice and a practice:
 - (c) a patent attorney firm and a mixed practice:
 - (d) lawyers and patent attorneys in the same mixed practice:
-- (e) lawyers and patent attorneys in a company carrying on business as a patent attorney pursuant to [section 103(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953.
+- (e) lawyers and patent attorneys in an incorporated patent attorney within the meaning of [Part 6](../../../act/public/2013/68-patents-act-2013.md#DLM7123300) of the Patents Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(e): amended, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+
+</details>
 
 <a id="DLM1445709"></a>
 
@@ -125,32 +149,24 @@ Every practice or mixed practice that, before or on the commencement of these re
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM1445740"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 2008, set out the circumstances in which lawyers and patent attorneys may share income. Income may be shared between—
-
-- a practice and a patent attorney firm:
-- a mixed practice and a practice:
-- a patent attorney firm and a mixed practice:
-- lawyers and patent attorneys in the same mixed practice:
-- lawyers and patent attorneys in a company carrying on business as a patent attorney pursuant to [section 103(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953.
-
-The term mixed practice covers a firm that includes both lawyers and patent attorneys within a partnership.
-
-*Regulation 5* requires practices and mixed practices to give notice of certain matters relating to income-sharing arrangements to the New Zealand Law Society.
-
-*Regulation 6* is a transitional provision relating to notices.
-
-*Regulation 7* ensures that information provided by lawyers in mixed practices informs consumers, potential clients, and existing clients whether they are dealing with a lawyer or a non-lawyer.
-
-*Regulation 8* provides that certain rules set out in the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008 do not apply to lawyers providing services under an income sharing-arrangement.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 July 2008.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Lawyers and Conveyancers Act (Lawyers: Income Sharing with Patent Attorneys) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
