@@ -10,9 +10,9 @@ gazetted: "1954-12-09"
 
 # Patents Regulations 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/211/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/211/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 24 February 2017
 
 C W M Norrie, Governor-General
 
@@ -1417,43 +1417,37 @@ Where any order has been made by the court under the Act revoking a patent or ex
 
 #### 152 Register of patent attorneys
 
-A register of patent attorneys shall be kept by the Commissioner subject to the provisions of the Act and these regulations and shall contain the full names of all patent attorneys who are registered under the Act, and in respect of each patent attorney so registered shall, in addition, record—
+<details><summary>Amendment history</summary>
 
-- (a) his business address;
-- (b) the date of registration;
-- (c) any honours, degrees, memberships, or other additions which the Commissioner may consider worthy of mention; and
-- (d) the payment of the prescribed annual practising fees.
+- Regulation 152: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7711"></a>
 
 #### 153 Publication of entries
 
-The Commissioner shall publish in the *Journal* at least once in each year a list of all patent attorneys who have paid for that year the prescribed annual renewal fee, together with their business addresses.
+<details><summary>Amendment history</summary>
+
+- Regulation 153: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7713"></a>
 
 #### 154 Qualification for registration
 
-(1) Any person shall be entitled to be registered as a patent attorney who,—
-
-- (a) is a British subject or a citizen of the Republic of Ireland;
-- (b) is not less than 21 years of age;
-- (c) is of good character;
-- (d) has passed the Patent Attorneys Examination as hereinafter prescribed; and
-- (e) not being a solicitor of the High Court of New Zealand or a patent agent or patent attorney registered in the United Kingdom or in the Commonwealth of Australia, has been employed for a period or periods totalling not less than 3 years—
-  - (i) by a patent attorney in New Zealand; or
-  - (ii) in the Patent Office; or
-  - (iii) in some other employment which, in any particular case in the opinion of the Commissioner and the Council of the New Zealand Institute of Patent Attorneys Incorporated, affords substantially similar practical experience to that given by either of the last 2 mentioned forms of employment:
-
-    provided that if the Commissioner and the Council are unable to agree, the Minister shall decide as to the adequacy of the employment.
-
-(2) On being satisfied that an applicant for registration possesses the required qualifications and on payment of the prescribed registration fee, the Commissioner shall enter the name of the applicant in the register of patent attorneys with other appropriate entries, and shall issue to the applicant a certificate of his registration as a patent attorney.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 154(1)(e): amended, on 1 January 2004, by [section 48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Regulation 154: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7716"></a>
 
@@ -1539,28 +1533,37 @@ To pass in a subject having only 1 paper a candidate must obtain not less than 5
 
 #### 161 Renewal of registration
 
-Every patent attorney shall on 1 January in each year pay to the Commissioner the prescribed fee for the renewal of his registration. If the fee is not paid within 1 month from the date aforesaid, the Commissioner may send to the patent attorney at his registered address a notice requiring him, on or before a day to be named in the notice, to pay his annual renewal fee; and, if the patent attorney does not within 1 month from the day named in the notice pay the renewal fee so due from him, the Commissioner may delete his name from the register of patent attorneys:
+<details><summary>Amendment history</summary>
 
-provided that the name of the person deleted from the register of patent attorneys under this regulation may be restored to the register on payment of the fee due from him together with the additional fee prescribed in [Schedule 1](#DLM7755).
+- Regulation 161: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7731"></a>
 
 #### 162 Amendment of entries in register of patent attorneys
 
-The Commissioner may from time to time amend the register of patent attorneys by—
+<details><summary>Amendment history</summary>
 
-- (a) deleting the name of any person who is dead:
-- (b) inserting any alteration in the name or address of any person:
-- (c) deleting any entry which is proved to his satisfaction to have been incorrectly or fraudulently inserted therein:
-- (d) deleting the name of any person who has ceased to practice as a patent attorney, upon request by that person:
+- Regulation 162: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 
-  provided that the name of any person deleted from the register of patent attorneys pursuant to this paragraph may be restored to that register, subject to the payment of the prescribed registration fee, when that person satisfies the Commissioner that he has resumed the practice of a patent attorney.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7733"></a>
 
 #### 163 Evidence
 
-In the execution of his duties with reference to the registration of patent attorneys the Commissioner shall, subject to these regulations, in each case act on such evidence as appears to him sufficient.
+<details><summary>Amendment history</summary>
+
+- Regulation 163: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM7734"></a>
 
@@ -1676,15 +1679,23 @@ The times prescribed by these regulations for doing any act, or taking any proce
 | 7 | Application to renew patent: tenth year |  | 540.00 |
 | 8 | Application to renew patent: 13th year |  | 1,000.00 |
 | 9 | Sealing of further patent under [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of Act |  | 30.00 |
-| 10 | Registration as patent attorney |  | 65.00 |
-| 11 | Annual renewal of registration as patent attorney |  | 65.00 |
-| 12 | Restoration of registration as patent attorney |  | 65.00 |
+| 10 | *\[Revoked\]* |  |  |
+| 11 | *\[Revoked\]* |  |  |
+| 12 | *\[Revoked\]* |  |  |
 | 13 | Examination for registration as patent attorney—per paper |  | 25.00 |
 | 14 | On all notices of opposition, by opponent |  | 300.00 |
 | 15 | On hearing by Commissioner, for each party |  | 750.00 |
 | 16 | For all certificates, certified copies or extracts from the register |  | 30.00 |
 | 17 | Photocopying—per page (copy by office) |  | 0.89 |
 |  |  | —per page (self service) | 0.18 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 item 10: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+- Schedule 1 item 11: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+- Schedule 1 item 12: revoked, on 24 February 2017, by [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+
+</details>
 
 <a id="DLM7760"></a>
 
@@ -3192,13 +3203,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
+
 Patents Regulations 2014 (LI 2014/275): [regulation 176](../2014/275-patents-regulations-2014.md#DLM6231710)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Evidence Act 2006 (2006 No 69): [section 216](../../../act/public/2006/69-evidence-act-2006.md#DLM394552)
-
-Supreme Court Act 2003 (2003 No 53): [section 48(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
 Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
