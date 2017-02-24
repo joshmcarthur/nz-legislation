@@ -9,11 +9,21 @@ assent: "1992-08-18"
 
 # Patents Amendment Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/81-patents-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/81-patents-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/81-patents-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/81/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/81-patents-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/81-patents-amendment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/81-patents-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/81/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 February 2017
 
 **Assent:** 18 August 1992
 
-This Act is administered in the Ministry of Commerce
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Patents Amendment Act 1992: repealed, on 24 February 2017, pursuant to [section 7(1)](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636734) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+
+</details>
 
 An Act to amend the [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
@@ -98,11 +108,11 @@ Done at Washington on June 19, 1970, amended on October 2, 1979, and modified on
 
 **TABLE OF CONTENTS**
 
-![Image](81-patents-amendment-act-1992/act_nzl_pub.1992_081_end_sch.first_treaty_ltitle_fig.1_gph.2_v1.jpg)
+![Table of contents 1](81-patents-amendment-act-1992/act_nzl_pub.1992_081_end_sch.first_treaty_ltitle_fig.1_gph.2_v1.jpg)
 
-![Image](81-patents-amendment-act-1992/act_nzl_pub.1992_081_end_sch.first_treaty_ltitle_fig.1_gph.221_v1.jpg)
+![Table of contents 2](81-patents-amendment-act-1992/act_nzl_pub.1992_081_end_sch.first_treaty_ltitle_fig.1_gph.221_v1.jpg)
 
-![Image](81-patents-amendment-act-1992/act_nzl_pub.1992_081_end_sch.first_treaty_ltitle_fig.1_gph.222_v1.jpg)
+![Table of contents 3](81-patents-amendment-act-1992/act_nzl_pub.1992_081_end_sch.first_treaty_ltitle_fig.1_gph.222_v1.jpg)
 
 <a id="DLM271114"></a>
 
@@ -4084,3 +4094,17 @@ Section [2](#DLM270397)
 |  | (b) for designations made under Rule [4.9(b)](#DLM271534) and confirmed under Rule [4.9(c)](#DLM271534) | 185 Swiss francs per designation |
 | 3. | Confirmation Fee: (Rule [15.5(a)](#DLM271551)) | 50% of the sum of the designation fees payable under item 2(b) |
 | 4. | Handling Fee: (Rule [57.2(a)](#DLM271599)) | 233 Swiss francs. |
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Patents Amendment Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 7(1)](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636734)
