@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 13 October 2003
 
@@ -504,7 +504,7 @@ This Act binds the Crown.
 - (a) the court to make compensation and other orders, or to grant an injunction, in respect of a breach of the principles (*see* [sections 93(aa) and 96(1)(aa)](#DLM213172)):
 - (b) creditors to make decisions on hardship applications under [section 55](#DLM213108) in compliance with the principles (*see* [section 57A](#DLM6502097)):
 - (c) creditors to comply with the principles in relation to a repossession of consumer goods (*see* [sections 83E(1)(c)](#DLM6501341) and [83Q](#DLM6501366)):
-- (d) a District Court to order persons not to act as creditors, lessors, or transferees if those persons have failed, more than once, to comply with the principles (*see* [section 108(1)(a)(v)](#DLM213193)):
+- (d) the District Court to order persons not to act as creditors, lessors, or transferees if those persons have failed, more than once, to comply with the principles (*see* [section 108(1)(a)(v)](#DLM213193)):
 - (e) the court to have regard to compliance with the principles when deciding whether to reopen an agreement under [Part 5](#DLM213506) (*see* [section 124(1)(b)](#DLM213514)).
 
 (3) This Part also provides for requirements to make publicly available standard form contract terms and information about the costs of borrowing.
@@ -512,6 +512,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 9A(2)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2097,11 +2098,12 @@ A consumer credit insurance contract financed under a consumer credit contract i
 
 (3) The court may, if it thinks it appropriate in the circumstances, stay any enforcement proceedings under the consumer credit contract, and make any other orders it thinks fit, until the application has been determined.
 
-(4) Subsection (3) does not apply to a Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988.
+(4) Subsection (3) does not apply to the Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988.
 
 <details><summary>Amendment history</summary>
 
 - Section 58(1): replaced, on 6 June 2015, by [section 40](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109054) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 58(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3672,74 +3674,83 @@ For the purposes of this Part, a creditor or lessor has a **compliance programme
 
 The High Court may hear and determine the following matters:
 
-- (a) appeals from any proceedings in a District Court under this Act:
+- (a) appeals from any proceedings in the District Court under this Act:
 - (b) applications for injunctions under [section 96](#DLM213176):
 - (c) applications for orders under any of the provisions of this Act (except [sections 108](#DLM213193) and [115](#DLM213504)).
 
 1986 No 121 s 37
 
+<details><summary>Amendment history</summary>
+
+- Section 85(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM213162"></a>
 
-#### 86 Jurisdiction of District Courts
+#### 86 Jurisdiction of District Court
 
-(1) A District Court may hear and determine proceedings for offences against any of the provisions of this Act.
+(1) The District Court may hear and determine proceedings for offences against any of the provisions of this Act.
 
-(2) A District Court may hear and determine applications for orders under any of the provisions of this Act if—
+(2) The District Court may hear and determine applications for orders under any of the provisions of this Act if—
 
 - (a) the occasion for the exercise of the power arises in the course of civil proceedings properly before the court; or
 - (b) in the case of—
-  - (i) a revolving credit contract that has a credit limit, the credit limit does not exceed $200,000; or
-  - (ii) any other credit contract, the total of all advances made and agreed to be made under the credit contract does not exceed $200,000; or
-  - (iii) a consumer lease, the cash price of the goods hired does not exceed $200,000; or
-  - (iv) a buy-back transaction, the amount of the consideration paid by the transferee under the transaction does not exceed $200,000; or
-- (ba) in the case of an application for an order under any of the provisions of this Act, the relief claimed does not exceed $200,000; or
-- (c) the parties agree, in accordance with [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, that a District Court has jurisdiction to hear and determine the application.
+  - (i) a revolving credit contract that has a credit limit, the credit limit does not exceed $350,000; or
+  - (ii) any other credit contract, the total of all advances made and agreed to be made under the credit contract does not exceed $350,000; or
+  - (iii) a consumer lease, the cash price of the goods hired does not exceed $350,000; or
+  - (iv) a buy-back transaction, the amount of the consideration paid by the transferee under the transaction does not exceed $350,000; or
+- (c) in the case of an application for an order under any of the provisions of this Act, the relief claimed does not exceed $350,000; or
+- (d) the parties agree, in accordance with [section 81](../2016/49-district-court-act-2016.md#DLM6942378) of the District Court Act 2016, that the District Court has jurisdiction to hear and determine the application.
 
-(2A) Subsection (2)(b) does not limit subsection (2)(a), (ba), or (c).
+(3) Subsection (2)(b) does not limit subsection (2)(a), (c), or (d).
 
-(3) A District Court does not have jurisdiction to hear and determine applications for injunctions under [section 96](#DLM213176).
+(4) The District Court does not have jurisdiction to hear and determine applications for injunctions under [section 96](#DLM213176).
 
-(4) For the purposes of [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, an application made to a District Court for an order under this Act is to be treated as a proceeding.
-
-1981 No 27 s 45
+(5) For the purposes of [sections 86 to 88](../2016/49-district-court-act-2016.md#DLM6942384) of the District Court Act 2016, an application made to the District Court for an order under this Act is to be treated as a proceeding.
 
 <details><summary>Amendment history</summary>
 
-- Section 86(2)(ba): inserted, on 6 June 2015, by [section 52(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109149) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 86(2A): inserted, on 6 June 2015, by [section 52(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109149) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 86: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
 <a id="DLM213163"></a>
 
-#### 87 Jurisdiction of Disputes Tribunals
+#### 87 Jurisdiction of Disputes Tribunal
 
-(1) A Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988 has jurisdiction to hear and determine applications for orders under [sections 90](#DLM213167), [93](#DLM213172), [94A](#DLM6503174), [120](#DLM213510), and [122](#DLM213512) if the total amount in respect of which an order of the Tribunal is sought is not more than $15,000.
+(1) The Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 has jurisdiction to hear and determine applications for orders under [sections 90](#DLM213167), [93](#DLM213172), [94A](#DLM6503174), [120](#DLM213510), and [122](#DLM213512) if the total amount in respect of which an order of the Tribunal is sought is not more than $15,000.
 
-(2) A Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988 has jurisdiction to hear and determine applications for orders under [sections 58](#DLM213122) and [59](#DLM213123) if, at the date that the claim is lodged with the appropriate Tribunal, the unpaid balance under the consumer credit contract does not exceed $15,000.
+(2) The Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 has jurisdiction to hear and determine applications for orders under [sections 58](#DLM213122) and [59](#DLM213123) if, at the date that the claim is lodged with the Tribunal, the unpaid balance under the consumer credit contract does not exceed $15,000.
 
-(3) An order of a Disputes Tribunal under this Act must not—
+(3) An order of the Disputes Tribunal under this Act must not—
 
 - (a) require a person to pay an amount exceeding $15,000:
 - (b) declare a person not liable to another person for an amount exceeding $15,000:
 - (c) vest any property exceeding $15,000 in value in any person:
 - (d) direct the transfer or assignment or delivery of possession of any property exceeding $15,000 in value.
 
-(4) An order of a Tribunal that exceeds any restriction specified in subsection (3) is entirely of no effect.
+(4) An order of the Tribunal that exceeds any restriction specified in subsection (3) is entirely of no effect.
 
-(5) If, in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made under [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunals Act 1988, subsections (1) to (3) are to be read as if every reference in those subsections to $15,000 were a reference to $20,000.
+(5) If, in respect of any proceedings properly before the Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made under [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunal Act 1988, subsections (1) to (3) are to be read as if every reference in those subsections to $15,000 were a reference to $20,000.
 
 1981 No 27 s 45A
 
 <details><summary>Amendment history</summary>
 
+- Section 87 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 87(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 87(1): amended, on 6 June 2015, by [section 53](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109150) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 87(1): amended, on  1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 87(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 87(2): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 87(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 87(3)(a): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 87(3)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 87(3)(c): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 87(3)(d): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 87(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 87(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 87(5): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
@@ -4477,7 +4488,7 @@ The court must, in determining whether the breach is due to a reasonable mistake
 
 #### 108 Power to order certain persons not to act as creditors, lessors, transferees, or buy-back promoters
 
-(1) A District Court may make an order prohibiting or restricting a person from doing all or any of the matters set out in subsection (2) if—
+(1) The District Court may make an order prohibiting or restricting a person from doing all or any of the matters set out in subsection (2) if—
 
 - (a) the person—
   - (i) has been convicted of an offence against this Act, or of a crime involving dishonesty (as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961); or
@@ -4492,7 +4503,7 @@ The court must, in determining whether the breach is due to a reasonable mistake
   - (iii) enter into buy-back transactions as a transferee; or
   - (iv) act as a buy-back promoter in connection with a buy-back transaction.
 
-(1A) However, a District Court may not make an order under subsection (1) on the basis of—
+(1A) However, the District Court may not make an order under subsection (1) on the basis of—
 
 - (a) a conviction referred to in subsection (1)(a)(i) if—
   - (i) the court is satisfied that the direct and indirect consequences of the order would be out of all proportion to the gravity of the offence for which the person was convicted; and
@@ -4514,8 +4525,10 @@ The court must, in determining whether the breach is due to a reasonable mistake
 
 <details><summary>Amendment history</summary>
 
+- Section 108(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 108(1)(a)(v): replaced, on 6 June 2015, by [section 71(1)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109192) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 108(1A): inserted, on 6 June 2015, by [section 71(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109192) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 108(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4523,7 +4536,7 @@ The court must, in determining whether the breach is due to a reasonable mistake
 
 #### 109 Who may apply and nature of order
 
-(1) Any person (including the Commission) may apply to a District Court for an order under [section 108](#DLM213193).
+(1) Any person (including the Commission) may apply to the District Court for an order under [section 108](#DLM213193).
 
 (2) An order under [section 108](#DLM213193)—
 
@@ -4531,6 +4544,12 @@ The court must, in determining whether the breach is due to a reasonable mistake
 - (b) may be cancelled or varied at any time by the District Court.
 
 1981 No 27 s 39(2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 109(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM213195"></a>
 
@@ -4575,7 +4594,7 @@ The court must, in determining whether the breach is due to a reasonable mistake
 
 #### 112 Commission's rights to appear and adduce evidence
 
-(1) The Commission may appear and be heard, in person or by a barrister or solicitor, in any proceedings brought (in whole or in part) under this Act in a District Court, the High Court, the Court of Appeal, or the Supreme Court.
+(1) The Commission may appear and be heard, in person or by a barrister or solicitor, in any proceedings brought (in whole or in part) under this Act in the District Court, the High Court, the Court of Appeal, or the Supreme Court.
 
 (2) That right applies whether or not the Commission was a party to the proceeding at any earlier stage in the proceedings.
 
@@ -4585,6 +4604,7 @@ The court must, in determining whether the breach is due to a reasonable mistake
 
 <details><summary>Amendment history</summary>
 
+- Section 112(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 112(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -5108,7 +5128,7 @@ The application, savings, and transitional provisions set out in [Schedule 1AA](
 
 (1) If this Act does not apply to a credit contract, hire purchase agreement, or guarantee made before the commencement of this section, or to any act, omission, right, interest, title, immunity, or duty in connection with that contract, agreement, or guarantee, then the Credit Contracts Act 1981 and the Hire Purchase Act 1971 continue to apply to the contract, agreement, or guarantee or to the act, omission, right, interest, title, immunity, or duty as if they were still in force.
 
-(2) For the purposes of subsection (1), Part 2 of [Schedule 1](../1988/110-disputes-tribunals-act-1988.md#DLM134172) of the Disputes Tribunals Act 1988 is to be read as if it includes references to the Credit Contracts Act 1981 and the Hire Purchase Act 1971.
+(2) For the purposes of subsection (1), Part 2 of [Schedule 1](../1988/110-disputes-tribunals-act-1988.md#DLM134172) of the Disputes Tribunal Act 1988 is to be read as if it includes references to the Credit Contracts Act 1981 and the Hire Purchase Act 1971.
 
 (2A) The references in subsection (1) to the Credit Contracts Act 1981 and the Hire Purchase Act 1971 are references to those Acts as in force immediately before the commencement of this section, except that references in section 45A of the Credit Contracts Act 1981 and section 47A of the Hire Purchase Act 1971 to $7,500 and $12,000 must be treated as references to $15,000 and $20,000 respectively.
 
@@ -5121,6 +5141,7 @@ The application, savings, and transitional provisions set out in [Schedule 1AA](
 <details><summary>Amendment history</summary>
 
 - Section 143(1): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 143(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 143(2A): inserted, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
@@ -5709,6 +5730,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Credit Contracts and Consumer Finance Amendment Act 2014](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146302) (2014 No 33)
 
