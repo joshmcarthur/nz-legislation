@@ -2,16 +2,16 @@
 title: "Misuse of Drugs Amendment Act 1978"
 work: "act/public/1978/65"
 number: "1978 No 65"
-assent: "1978-10-16"
+assent: "1978-10-15"
 ---
 
 <a id="DLM23069"></a>
 
 # Misuse of Drugs Amendment Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/65/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/65/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 16 October 1978
 
@@ -1239,11 +1239,11 @@ the Court may, having regard to the amount of such money or the value of such as
 - (a) In respect of any conduct in relation to which the defendant has been charged with a drug dealing offence but acquitted of that charge:
 - (b) In respect of any money or assets in relation to which the power has been previously exercised by any Court.
 
-(2) The powers conferred by sections [38](#DLM24018) and [39(1)](#DLM24019) of this Act shall not be exercised by any District Court so as to impose a fine greater than the maximum prescribed by section [6(3)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the principal Act.
+(2) The powers conferred by sections [38](#DLM24018) and [39(1)](#DLM24019) of this Act shall not be exercised by the District Court so as to impose a fine greater than the maximum prescribed by section [6(3)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) of the principal Act.
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court” were substituted, as from 1 April 1980, for the words “Magistrate's Court” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 40(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1273,13 +1273,14 @@ Where, in any case to which section [38](#DLM24018) or section [39](#DLM24019) o
 
 (3) In subsection (2), **Registrar**—
 
-- (a) means any Registrar of the High Court or a District Court; and
+- (a) means any Registrar of the High Court or the District Court; and
 - (b) includes any Deputy Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 13 February 2012, by [section 4](../2011/41-misuse-of-drugs-amendment-act-1978-amendment-act-2011.md#DLM3557703) of the Misuse of Drugs Amendment Act 1978 Amendment Act 2011 (2011 No 41).
 - Section 43(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1299,11 +1300,11 @@ Where, in any case to which section [38](#DLM24018) or section [39](#DLM24019) o
 
 #### 45 Fine imposed in District Court may be enforced in High Court
 
-Where any District Court sentences an offender on conviction of a drug dealing offence to pay a fine and the Registrar of that Court is satisfied that payment of that fine may be more effectively enforced in the High Court, he may file a certificate to that effect under his hand in that Court, containing full particulars of the conviction and the amount of the fine, and thereafter payment of the fine shall be enforced as if the fine had been imposed in the High Court.
+Where the District Court sentences an offender on conviction of a drug dealing offence to pay a fine and the Registrar of that Court is satisfied that payment of that fine may be more effectively enforced in the High Court, he may file a certificate to that effect under his hand in that Court, containing full particulars of the conviction and the amount of the fine, and thereafter payment of the fine shall be enforced as if the fine had been imposed in the High Court.
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court” were substituted, as from 1 April 1980, for the words “Magistrate's Court” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 45: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1473,6 +1474,8 @@ This is an eprint of the Misuse of Drugs Amendment Act 1978 that incorporates al
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Misuse of Drugs Amendment Act 1978 Amendment Act 2015](../2015/25-misuse-of-drugs-amendment-act-1978-amendment-act-2015.md#DLM6403833) (2015 No 25)
 
