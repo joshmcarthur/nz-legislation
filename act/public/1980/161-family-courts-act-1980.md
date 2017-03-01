@@ -1,5 +1,5 @@
 ---
-title: "Family Courts Act 1980"
+title: "Family Court Act 1980"
 work: "act/public/1980/161"
 number: "1980 No 161"
 assent: "1981-01-21"
@@ -7,11 +7,13 @@ assent: "1981-01-21"
 
 <a id="DLM42253"></a>
 
-# Family Courts Act 1980
+# Family Court Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 1 March 2017
+
+**Former title:** Family Courts Act 1980
 
 **Assent:** 21 January 1981
 
@@ -23,17 +25,51 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by the Ministry of Justice.
 
-An Act to establish Family Courts as divisions of District Courts, and to provide for the constitution, jurisdiction, powers, and procedures of Family Courts
+<details><summary>Amendment history</summary>
+
+- Act title: replaced, on 1 March 2017, by [section 249(a)](../2016/49-district-court-act-2016.md#DLM6942661) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+Title
+
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 1 March 2017, by section 250 of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM42258"></a>
 
-#### 1 Short Title and commencement
+#### 1 Title and commencement
 
-(1) This Act may be cited as the Family Courts Act 1980.
+(1) This Act is the Family Court Act 1980.
 
 (2) Except as provided in subsection (3), this Act shall come into force on 1 October 1981.
 
 (3) [Section 6](#DLM42270) shall come into force on the date on which this Act receives the Governor-General's assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 1 heading: amended, on 1 March 2017, by [section 251(1)](../2016/49-district-court-act-2016.md#DLM6942663) of the District Court Act 2016 (2016 No 49).
+- Section 1(1): amended, on 1 March 2017, by [section 251(2)](../2016/49-district-court-act-2016.md#DLM6942663) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="DLM7138205"></a>
+
+#### 1A Purpose
+
+The purpose of this Act is to—
+
+- (a) establish a Family Court as a division of the District Court; and
+- (b) provide for the constitution, jurisdiction, powers, and procedures of the Family Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 1A: inserted, on 1 March 2017, by [section 252](../2016/49-district-court-act-2016.md#DLM6942664) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM42259"></a>
 
@@ -41,15 +77,19 @@ An Act to establish Family Courts as divisions of District Courts, and to provid
 
 In this Act, unless the context otherwise requires,—
 
-**District Courts Rules** means the rules made under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947
+**District Court Rules** means the rules made under [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016
 
 **Family Court Judge** includes the Principal Family Court Judge
 
-**Family Courts Rules** means the rules made under [section 16A](#DLM42296).
+**Family Court Rules** means the rules made under [section 16A](#DLM42296).
 
 <details><summary>Amendment history</summary>
 
 - Section 2: replaced, on 13 September 2002, by [section 3](../2000/65-family-courts-amendment-act-2000.md#DLM76819) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 2 **District Court Rules**: inserted, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **District Courts Rules**: repealed, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **Family Court Rules**: inserted, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **Family Courts Rules**: repealed, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -61,15 +101,21 @@ This Act shall bind the Crown.
 
 <a id="DLM42268"></a>
 
-#### 4 Establishment of Family Courts
+#### 4 Establishment of Family Court
 
-Every District Court shall have a division, to be known as the Family Court.
+The District Court has a division known as the Family Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM42269"></a>
 
 #### 5 Appointment of Family Court Judges
 
-(1) The Governor-General shall from time to time, by warrant under his hand, appoint sufficient Family Court Judges to exercise the jurisdiction of Family Courts.
+(1) The Governor-General shall from time to time, by warrant under his hand, appoint sufficient Family Court Judges to exercise the jurisdiction of the Family Court.
 
 (2) A person shall not be appointed to be a Family Court Judge unless—
 
@@ -83,6 +129,12 @@ Every District Court shall have a division, to be known as the Family Court.
 (5) Subject to subsection (6), every Family Court Judge shall hold that office so long as he holds office as a District Court Judge.
 
 (6) With the prior approval of the Governor-General, any Family Court Judge may resign that office without resigning his office as a District Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM42270"></a>
 
@@ -112,26 +164,39 @@ Every District Court shall have a division, to be known as the Family Court.
 
 #### 7 Acting Family Court Judges
 
-(1) Whenever by reason of illness, absence from New Zealand, or any other cause the Principal Family Court Judge is prevented from exercising the duties of his office, the Governor-General may, by writing under his hand, appoint one of the Family Court Judges to act as the Principal Family Court Judge until the Principal Family Court Judge resumes his duties.
+(1) The Chief District Court Judge may authorise a Family Court Judge to act in place of the Principal Family Court Judge if—
 
-(2) The Governor-General may at any time during the illness or absence of any Family Court Judge, or for any other temporary purpose, by warrant under his hand, appoint 1 or more District Court Judges (including any Judge appointed pursuant to [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 and also including any acting District Court Judge appointed pursuant to [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act) to be a Family Court Judge or Family Court Judges to hold office for such time as is specified in the warrant.
+- (a) the Principal Family Court Judge is absent for any reason; or
+- (b) the office of the Principal Family Court Judge is vacant.
+
+(2) The Governor-General may at any time during the illness or absence of any Family Court Judge, or for any other temporary purpose, by warrant under his hand, appoint 1 or more District Court Judges (including any Judge appointed under [section 31](../2016/49-district-court-act-2016.md#DLM6942313) of the District Court Act 2016) to be a Family Court Judge or Family Court Judges to hold office for such time as is specified in the warrant.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): replaced, on 1 March 2017, by [section 4](../2016/63-family-courts-amendment-act-2016.md#DLM6944508) of the Family Courts Amendment Act 2016 (2016 No 63).
+- Section 7(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM42273"></a>
 
 #### 8 Counselling supervisors, counsellors, and other officers
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), as an officer of the Ministry of Justice, a person whose principal responsibility shall be to perform such duties as the chief executive of the Ministry of Justice may direct to facilitate the proper functioning of the Family Courts and of counselling and related services.
+(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), as an officer of the Ministry of Justice, a person whose principal responsibility shall be to perform such duties as the chief executive of the Ministry of Justice may direct to facilitate the proper functioning of the Family Court and of counselling and related services.
 
-(2) Without limiting subsection (1), there may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such counselling supervisors, counsellors, and other officers as may be necessary to enable Family Courts to perform any function conferred on them by any enactment.
+(2) Without limiting subsection (1), there may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such counselling supervisors, counsellors, and other officers as may be necessary to enable the Family Court to perform any function conferred on it by any enactment.
 
-(3) Every such counselling supervisor, counsellor, and other officer, while performing any duty under the auspices of a Family Court, shall for the purposes of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) be an officer of that court.
+(3) Every such counselling supervisor, counsellor, and other officer, while performing any duty under the auspices of the Family Court, is for the purposes of the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) an officer of that court.
 
 <details><summary>Amendment history</summary>
 
+- Section 8(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8(1): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 8(1): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 8(1): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 8(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8(2): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 8(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -143,17 +208,19 @@ Every District Court shall have a division, to be known as the Family Court.
 
 (2) Notwithstanding anything in subsection (1), the fact that a Family Court Judge sits in any particular court shall be conclusive evidence of his authority to do so, and no exercise of any jurisdiction or power by a Family Court Judge shall be questioned on the ground that he was not stationed in the town or authorised to sit in the court where he exercised the jurisdiction or power.
 
-(3) Subject to subsection (4), sittings of a Family Court for the dispatch of its business shall be held on such days and at such times as may be appointed by the Judge exercising the jurisdiction of the court at the place at which the sittings are held.
+(3) Subject to subsection (4), sessions of the Family Court for the dispatch of its business shall be held on such days and at such times as may be appointed by the Judge exercising the jurisdiction of the court at the place at which the sessions are held.
 
-(4) The days appointed for regular sittings of a Family Court shall be subject to the approval of the Principal Family Court Judge.
+(4) The days appointed for regular sessions of the Family Court are subject to the approval of the Principal Family Court Judge.
 
 (5) In exercising his powers under this section, the Principal Family Court Judge shall consult with the Chief District Court Judge.
 
-(6) This section shall be read subject to [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(6) This section is subject to [section 24](../2016/49-district-court-act-2016.md#DLM6942302) of the District Court Act 2016.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(6): inserted, on 2 September 1996, by section 3(2) of the District Courts Amendment Act 1996 (1996 No 119).
+- Section 9(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 9(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 9(6): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -227,22 +294,24 @@ Every District Court shall have a division, to be known as the Family Court.
 
 (1) Family Court proceedings shall be conducted in such a way as to avoid unnecessary formality.
 
-(2) A Judge sitting in a Family Court may wear a gown, but must not wear a wig.
+(2) A Judge sitting in the Family Court may wear a gown, but must not wear a wig.
 
-(3) A lawyer appearing in a Family Court must not wear a gown or a wig.
+(3) A lawyer appearing in the Family Court must not wear a gown or a wig.
 
 <details><summary>Amendment history</summary>
 
 - Section 10(2): replaced, on 18 May 2009, by [section 6](../2008/78-family-courts-amendment-act-2008.md#DLM1302211) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 10(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(3): inserted, on 18 May 2009, by [section 6](../2008/78-family-courts-amendment-act-2008.md#DLM1302211) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 10(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
 <a id="DLM42279"></a>
 
-#### 11 Jurisdiction of Family Courts
+#### 11 Jurisdiction of Family Court
 
-(1) A Family Court shall hear and determine all such proceedings as are to be heard and determined by such a court under or by virtue of any of the provisions of—
+(1) The Family Court must hear and determine all the proceedings that are to be heard and determined by the court under or by virtue of any of the provisions of—
 
 - (a) the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027):
 - (b) the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660):
@@ -260,12 +329,14 @@ Every District Court shall have a division, to be known as the Family Court.
 
 (1A) *\[Repealed\]*
 
-(2) Subject to subsection (3), any jurisdiction or power conferred on a Family Court under or by virtue of any enactment shall be exercised by a Family Court Judge.
+(2) Subject to subsection (3), any jurisdiction or power conferred on the Family Court under or by virtue of any enactment shall be exercised by a Family Court Judge.
 
-(3) Nothing in this section shall prevent a District Court, or a District Court Judge who is not a Family Court Judge, from exercising any jurisdiction or power that is vested in it or him under or by virtue of any enactment to the extent and in the manner specified in that enactment.
+(3) Nothing in this section shall prevent the District Court, or a District Court Judge who is not a Family Court Judge, from exercising any jurisdiction or power that is vested in it or him under or by virtue of any enactment to the extent and in the manner specified in that enactment.
 
 <details><summary>Amendment history</summary>
 
+- Section 11 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 11(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 11(1)(c): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 11(1)(e): replaced, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 11(1)(g): replaced, on 1 July 1992, by [section 247](../1991/142-child-support-act-1991.md#DLM257709) of the Child Support Act 1991 (1991 No 142).
@@ -275,6 +346,8 @@ Every District Court shall have a division, to be known as the Family Court.
 - Section 11(1) first paragraph (gd): inserted, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
 - Section 11(1) second paragraph (gd): inserted, on 20 September 2007, by [section 4](../2007/56-family-courts-amendment-act-2007.md#DLM968268) of the Family Courts Amendment Act 2007 (2007 No 56).
 - Section 11(1A): repealed, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 11(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 11(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -282,7 +355,7 @@ Every District Court shall have a division, to be known as the Family Court.
 
 #### 11A Attendance at hearings
 
-(1) Unless the Act under which proceedings are brought provides otherwise, the only persons who may attend a hearing of proceedings in a Family Court are as follows:
+(1) Unless the Act under which proceedings are brought provides otherwise, the only persons who may attend a hearing of proceedings in the Family Court are as follows:
 
 - (a) officers of the court:
 - (b) parties to the proceedings:
@@ -311,6 +384,7 @@ Every District Court shall have a division, to be known as the Family Court.
 <details><summary>Amendment history</summary>
 
 - Section 11A: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -318,11 +392,11 @@ Every District Court shall have a division, to be known as the Family Court.
 
 #### 11B Publication of reports of proceedings
 
-(1) Any person may publish a report of proceedings in a Family Court.
+(1) Any person may publish a report of proceedings in the Family Court.
 
 (2) Subsection (1) is subject to subsection (3).
 
-(3) A person may not, without the leave of the court, publish a report of proceedings in a Family Court that includes identifying information where—
+(3) A person may not, without the leave of the court, publish a report of proceedings in the Family Court that includes identifying information where—
 
 - (a) a person under the age of 18 years—
   - (i) is the subject of the proceedings; or
@@ -359,6 +433,8 @@ Every District Court shall have a division, to be known as the Family Court.
 <details><summary>Amendment history</summary>
 
 - Section 11B: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 11B(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 11B(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -388,12 +464,12 @@ Every District Court shall have a division, to be known as the Family Court.
 
 For the purposes of [section 11B](#DLM2061203), **vulnerable person** means—
 
-- (a) a person in respect of whom a Family Court has jurisdiction under [Part 1](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126575) or [3](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127002) of the Protection of Personal and Property Rights Act 1988:
+- (a) a person in respect of whom the Family Court has jurisdiction under [Part 1](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126575) or [3](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127002) of the Protection of Personal and Property Rights Act 1988:
 - (b) a person in respect of whom a personal order has been made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
 - (c) a person subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
 - (d) a donor of an enduring power of attorney who is involved in proceedings under [Part 9](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988:
 - (e) a person who is a proposed patient, patient, or restricted patient within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
-- (f) a person who has applied to a Family Court for the issue of a declaration under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995:
+- (f) a person who has applied to the Family Court for the issue of a declaration under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995:
 - (g) a person who is a proposed care recipient or care recipient within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577):
 - (h) a person who has applied for a protection order under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), or in respect of whom a protection order has been made under that Act:
 - (i) a person whom the court considers likely for any other reason to be particularly susceptible to any adverse consequences associated with the publication of a report of the proceedings that contains identifying information.
@@ -401,18 +477,22 @@ For the purposes of [section 11B](#DLM2061203), **vulnerable person** means—
 <details><summary>Amendment history</summary>
 
 - Section 11D: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11D(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 11D(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
 <a id="DLM42287"></a>
 
-#### 12 Proceedings to be brought and dealt with under Family Courts Rules
+#### 12 Proceedings to be brought and dealt with under Family Court Rules
 
-While any Family Courts Rules are in force, all proceedings in a Family Court (and all proceedings in a District Court under [section 15](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149467) of this Act or [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989) must be brought and dealt with under those rules, except to the extent that the Act under which the proceedings are brought provides for them to be brought or dealt with under some other enactment.
+While any Family Court Rules are in force, all proceedings in the Family Court (and all proceedings in the District Court under [section 15](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149467) of this Act or [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989) must be brought and dealt with under those rules, except to the extent that the Act under which the proceedings are brought provides for them to be brought or dealt with under some other enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 12: replaced, on 13 September 2002, by [section 4](../2000/65-family-courts-amendment-act-2000.md#DLM76827) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 12 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 12: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -438,10 +518,10 @@ While any Family Courts Rules are in force, all proceedings in a Family Court (a
 
 (3) The courts referred to in subsection (1)(b) are as follows:
 
-- (a) a Family Court:
-- (b) a District Court that has concurrent jurisdiction with a Family Court:
-- (c) a District Court acting under [section 15](#DLM42292):
-- (d) a District Court hearing a proceeding under [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989:
+- (a) the Family Court:
+- (b) the District Court having concurrent jurisdiction with the Family Court:
+- (c) the District Court acting under [section 15](#DLM42292):
+- (d) the District Court hearing a proceeding under [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Children, Young Persons, and Their Families Act 1989:
 - (e) any other court hearing a proceeding that is—
   - (i) under an Act specified in subsection (2); and
   - (ii) not a criminal proceeding; and
@@ -452,6 +532,7 @@ While any Family Courts Rules are in force, all proceedings in a Family Court (a
 <details><summary>Amendment history</summary>
 
 - Section 12A: inserted, on 31 March 2014, by [section 5](../2013/78-family-courts-amendment-act-2013.md#DLM5616612) of the Family Courts Amendment Act 2013 (2013 No 78).
+- Section 12A(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -459,63 +540,82 @@ While any Family Courts Rules are in force, all proceedings in a Family Court (a
 
 #### 13 Court may state case for High Court
 
-A Family Court may, on the application of any party to any proceedings before the court, or of its own motion, state a case for the opinion of the High Court on any question of law arising in any matter before the court.
+The Family Court may, on the application of any party to any proceedings before the court, or of its own motion, state a case for the opinion of the High Court on any question of law arising in any matter before the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM42291"></a>
 
 #### 14 Transfer of proceedings to High Court
 
-Subject to the Act under which any proceedings are brought, a Family Court may, on the application of any party to the proceedings, or of its own motion, order that the proceedings be transferred to the High Court if it is satisfied that, because of the complexity of the proceedings or of any question in issue in the proceedings, it is expedient that the proceedings be dealt with by the High Court; and in any such case the High Court shall have the same power to adjudicate on the proceedings as the Family Court had.
-
-<a id="DLM42292"></a>
-
-#### 15 District Courts may exercise certain jurisdiction
-
-Notwithstanding anything in [section 11](#DLM42279), a District Court may—
-
-- (a) deal with any interlocutory matter relating to any proceedings that are being or are to be heard by a Family Court:
-- (b) hear and determine any *ex parte* applications relating to any such proceedings:
-- (c) by the consent of all the parties to the proceedings, make any order or exercise any power—
-  - (i) that, by virtue of any enactment or rule of law, may be made or exercised by the consent of all the parties; and
-  - (ii) that could have been made or exercised by a Family Court.
-
-<a id="DLM42293"></a>
-
-#### 16 Application of District Courts Act 1947
-
-(1) Subject to the succeeding provisions of this section, the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) shall apply, with any necessary modifications, to Family Courts and Family Court Judges in the same manner and to the same extent as it applies to District Courts and District Court Judges.
-
-(2) Where any of the provisions of this Act conflict with any of the provisions of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the provisions of this Act shall prevail.
-
-(3) Nothing in [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall apply in respect of Family Court Judges or the business of Family Courts.
-
-(4) Nothing in [sections 73 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 applies to Family Courts, Family Court Judges, or the business of Family Courts, except to the extent that some enactment other than that Act provides.
+Subject to the Act under which any proceedings are brought, the Family Court may, on the application of any party to the proceedings, or of its own motion, order that the proceedings be transferred to the High Court if it is satisfied that, because of the complexity of the proceedings or of any question in issue in the proceedings, it is expedient that the proceedings be dealt with by the High Court; and in any such case the High Court shall have the same power to adjudicate on the proceedings as the Family Court had.
 
 <details><summary>Amendment history</summary>
 
-- Section 16(3): amended, on 2 September 1996, by section 3(3) of the District Courts Amendment Act 1996 (1996 No 119).
-- Section 16(4): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 16(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 14: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="DLM42292"></a>
+
+#### 15 District Court may exercise certain jurisdiction
+
+Notwithstanding anything in [section 11](#DLM42279), the District Court may—
+
+- (a) deal with any interlocutory matter relating to any proceedings that are being or are to be heard by the Family Court:
+- (b) hear and determine any *ex parte* applications relating to any such proceedings:
+- (c) by the consent of all the parties to the proceedings, make any order or exercise any power—
+  - (i) that, by virtue of any enactment or rule of law, may be made or exercised by the consent of all the parties; and
+  - (ii) that could have been made or exercised by the Family Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 15 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 15: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 15(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 15(c)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="DLM42293"></a>
+
+#### 16 Application of District Court Act 2016
+
+(1) Subject to subsections (2) to (4), the [District Court Act 2016](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) applies, with any necessary modifications, to the Family Court and Family Court Judges in the same manner and to the same extent as it applies to the District Court and District Court Judges.
+
+(2) Where any of the provisions of this Act conflict with any of the provisions of the [District Court Act 2016](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), the provisions of this Act prevail.
+
+(3) Nothing in [sections 24](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149484) and [72](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150060) of the District Court Act 2016 applies in respect of Family Court Judges or the business of the Family Court.
+
+(4) Nothing in [sections 125 to 130](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the District Court Act 2016 applies to the Family Court, Family Court Judges, or the business of the Family Court, except to the extent that an enactment other than that Act provides.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
 <a id="DLM42296"></a>
 
-#### 16A Family Courts Rules
+#### 16A Family Court Rules
 
-(1) The Governor-General may from time to time, by Order in Council, make rules regulating the practice and procedure of Family Courts in proceedings that the Family Court has jurisdiction to hear and determine.
+(1) The Governor-General may from time to time, by Order in Council, make rules regulating the practice and procedure of the Family Court in proceedings that the Family Court has jurisdiction to hear and determine.
 
 (2) Rules made under subsection (1) may—
 
-- (a) apply (with or without modification) specified District Courts rules to proceedings in a Family Court, or proceedings of a particular kind or description in a Family Court:
+- (a) apply (with or without modification) specified District Court rules to proceedings in the Family Court, or proceedings of a particular kind or description in the Family Court:
 - (b) *\[Repealed\]*
 - (c) prescribe the form and contents of documents:
 - (d) prescribe any forms that are necessary for the purposes of this Act or any specified Act, or authorise any specified person or persons to prescribe or approve forms, and require the use of such forms:
 - (e) prescribe 1 or more methods for serving documents:
 - (f) prescribe 1 or more methods for giving notice:
-- (g) provide for the transfer of proceedings between Family Courts, or between a Family Court and any other court:
+- (g) provide for the transfer of proceedings between the Family Court and any other court:
 - (h) provide for the keeping, searching, and transfer of records:
-- (i) provide for any other matters in respect of which rules regulating the practice or procedure of Family Courts are contemplated or specifically authorised by this Act or a specified Act.
+- (i) provide for any other matters in respect of which rules regulating the practice or procedure of the Family Court are contemplated or specifically authorised by this Act or a specified Act.
 
 (3) Subsection (2) does not limit the powers conferred by subsection (1).
 
@@ -539,7 +639,12 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 13 September 2002, by [section 5](../2000/65-family-courts-amendment-act-2000.md#DLM76829) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 16A heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 16A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 16A(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 16A(2)(b): repealed, on 18 May 2009, by [section 8](../2008/78-family-courts-amendment-act-2008.md#DLM1302220) of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 16A(2)(g): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 16A(2)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 16A(4)(b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 16A(4)(da): inserted, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 16A(4)(i): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
@@ -553,14 +658,14 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 
 (1) The Governor-General may, from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing fees payable in respect of proceedings, or intended proceedings, in a Family Court:
-- (b) in order to promote access to justice, empowering Registrars or Deputy Registrars of Family Courts to waive, reduce, or postpone the payment of a fee required in connection with a proceeding or an intended proceeding, or to refund, in whole or in part, such a fee that has already been paid, if satisfied on the basis of criteria specified under paragraph (c) that—
+- (a) prescribing fees payable in respect of proceedings, or intended proceedings, in the Family Court:
+- (b) in order to promote access to justice, empowering Registrars or Deputy Registrars of the Family Court to waive, reduce, or postpone the payment of a fee required in connection with a proceeding or an intended proceeding, or to refund, in whole or in part, such a fee that has already been paid, if satisfied on the basis of criteria specified under paragraph (c) that—
   - (i) the person otherwise responsible for payment of the fee is unable to pay or absorb the fee in whole or in part; or
   - (ii) unless 1 or more of those powers are exercised in respect of a proceeding that concerns a matter of genuine public interest, the proceeding is unlikely to be commenced or continued:
 - (c) prescribing, for the purposes of the exercise of a power under paragraph (b), the criteria—
   - (i) for assessing a person’s ability to pay a fee; and
   - (ii) for identifying proceedings that concern matters of genuine public interest:
-- (d) empowering Registrars or Deputy Registrars of Family Courts to postpone the payment of a fee pending the determination of—
+- (d) empowering Registrars or Deputy Registrars of the Family Court to postpone the payment of a fee pending the determination of—
   - (i) an application for the exercise of a power specified in paragraph (b); or
   - (ii) an application for review under [section 16C](#DLM2061228):
 - (e) providing for the postponement of the payment of a fee, including (without limitation) providing—
@@ -575,6 +680,9 @@ Notwithstanding anything in [section 11](#DLM42279), a District Court may—
 
 - Section 16B: inserted, on 18 May 2009, by [section 9](../2008/78-family-courts-amendment-act-2008.md#DLM1302221) of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 16B heading: amended, on 31 March 2014, by [section 6(1)](../2013/78-family-courts-amendment-act-2013.md#DLM5616614) of the Family Courts Amendment Act 2013 (2013 No 78).
+- Section 16B(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 16B(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 16B(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 16B(1)(g): repealed, on 31 March 2014, by [section 6(2)](../2013/78-family-courts-amendment-act-2013.md#DLM5616614) of the Family Courts Amendment Act 2013 (2013 No 78).
 
 </details>
@@ -807,6 +915,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Family Courts Amendment Act 2016](../2016/63-family-courts-amendment-act-2016.md#DLM6944500) (2016 No 63)
+
+District Court Act 2016 (2016 No 49): [sections 249–252](../2016/49-district-court-act-2016.md#DLM6942661), [261](../2016/49-district-court-act-2016.md#DLM6942680)
+
 [Family Courts Amendment Act 2013](../2013/78-family-courts-amendment-act-2013.md#DLM5616600) (2013 No 78)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -827,13 +939,9 @@ Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-childre
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
-District Courts Amendment Act 2002 (2002 No 63): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md)
-
 Property (Relationships) Amendment Act 2001 (2001 No 5): [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570)
 
 [Family Courts Amendment Act 2000](../2000/65-family-courts-amendment-act-2000.md#DLM76812) (2000 No 65)
-
-District Courts Amendment Act 1996 (1996 No 119): section 3(2), (3)
 
 Child Support Act 1991 (1991 No 142): [section 247](../1991/142-child-support-act-1991.md#DLM257709)
 
