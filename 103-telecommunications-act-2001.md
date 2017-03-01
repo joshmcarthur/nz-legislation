@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 19 December 2001
 
@@ -2251,10 +2251,10 @@ The purpose of this Part is to provide for matters relating to the structural se
 
 In this Part, unless the context otherwise requires,—
 
-**asset**––
+**asset**—
 
 - (a) means property of any kind, whether or not situated in New Zealand, whether tangible or intangible, real or personal, corporeal or incorporeal, and whether or not subject to rights; and
-- (b) includes––
+- (b) includes—
   - (i) estates or interests in any land, including rights of occupation of land or buildings:
   - (ii) buildings, vehicles, plant, equipment, machinery, fixtures and fittings, and rights in them:
   - (iii) choses in action and money:
@@ -3084,19 +3084,19 @@ Chorus must give undertakings that—
 
 #### 69XM Interpretation in this subpart
 
-In this subpart, unless the context requires otherwise,––
+In this subpart, unless the context requires otherwise,—
 
-**appointed day** means,––
+**appointed day** means,—
 
 - (a) for a purpose specified in a proposal approved by Order in Council made under [section 46](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729219) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, a day specified in that proposal for that purpose:
 - (b) if there is no relevant day under paragraph (a), the day on which the vesting of the designated assets and liabilities, and the demerger distribution, take effect
 
 **Chorus company** means a member of the group of companies comprising ChorusCo and the companies that are, or will be, its subsidiaries immediately following the demerger distribution and the vesting of the designated assets and liabilities
 
-**demerger distribution** means a distribution, or an entitlement to a distribution, to each holder of ordinary shares in Telecom Corporation of New Zealand Limited, where the distribution or entitlement––
+**demerger distribution** means a distribution, or an entitlement to a distribution, to each holder of ordinary shares in Telecom Corporation of New Zealand Limited, where the distribution or entitlement—
 
 - (a) arises under the demerger arrangement; and
-- (b) comprises––
+- (b) comprises—
   - (i) an amount determined by reference to the value of a holder's entitlement to ordinary shares in ChorusCo:
   - (ii) ordinary shares in ChorusCo to which the holder is entitled, or proceeds from the disposal of that holder's entitlement to ordinary shares in ChorusCo
 
@@ -3122,7 +3122,7 @@ In this subpart, unless the context requires otherwise,––
 
 #### 69XN Purpose
 
-The purpose of this subpart is to ensure that––
+The purpose of this subpart is to ensure that—
 
 - (a) the vesting of the designated assets and liabilities in Chorus does not give rise to tax consequences under the Inland Revenue Acts for Telecom or Chorus that would not have arisen if they were the same person:
 - (b) no tax consequences arise under the Inland Revenue Acts on the appointed day for any shareholder of Telecom Corporation of New Zealand Limited or Chorus from the demerger distribution that would not have arisen if the vesting of the designated assets and liabilities and the demerger distribution had not occurred.
@@ -3161,13 +3161,13 @@ The purpose of this subpart is to ensure that––
 - (b) the demerger distribution:
 - (c) a transaction necessary for carrying into effect the vesting of the designated assets and liabilities, or the demerger distribution, if, for that transaction, there is no party other than Chorus companies and Telecom companies.
 
-(2) The demerger distribution on the appointed day––
+(2) The demerger distribution on the appointed day—
 
 - (a) is not a dividend or other kind of assessable income for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
 - (b) is not a dutiable gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591):
 - (c) is, for any relevant Telecom company, a disposition for the cost price of the share, for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
-(3) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), a person who receives a demerger distribution by virtue of holding a Telecom Corporation of New Zealand Limited share or shares is treated as––
+(3) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), a person who receives a demerger distribution by virtue of holding a Telecom Corporation of New Zealand Limited share or shares is treated as—
 
 - (a) acquiring the relevant ChorusCo share or shares at the same time and for the same purposes as the Telecom Corporation of New Zealand Limited share or shares that give rise to that person's entitlement to the demerger distribution:
 - (b) having paid the amount given by subsection (4) for the acquisition of the ChorusCo share or shares:
@@ -3187,19 +3187,19 @@ The purpose of this subpart is to ensure that––
 | pre-calculation amount paid | × Telecom mv |
 | combined mv |  |
 
-(6) In the formulas in subsections (4) and (5),––
+(6) In the formulas in subsections (4) and (5),—
 
 - (a) **pre-calculation amount paid** is the person's expenditure or loss incurred in acquiring the relevant Telecom Corporation of New Zealand Limited share or shares, ignoring this section:
 - (b) **Chorus mv** is the market capitalisation of ChorusCo calculated in the manner prescribed in a proposal approved by Order in Council under [section 46](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729219) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, or, if none is prescribed, the number of ChorusCo shares on issue immediately following the demerger distribution multiplied by the volume weighted average price of ChorusCo shares as traded on the NZSX over the first 5 trading days commencing on the date of listing of ChorusCo:
 - (c) **Telecom mv** is the market capitalisation of Telecom Corporation of New Zealand Limited calculated in the manner prescribed in a proposal approved by Order in Council under [section 46](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729219) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, or, if none is prescribed, the number of Telecom Corporation of New Zealand Limited shares on issue immediately following the demerger distribution multiplied by the volume weighted average price of Telecom Corporation of New Zealand Limited shares as traded on the NZSX over the first 5 trading days commencing on the date of listing of ChorusCo:
 - (d) **combined mv** is the total market capitalisation of ChorusCo and of Telecom Corporation of New Zealand Limited calculated in the manner prescribed in a proposal approved by Order in Council under [section 46](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729219) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011, or, if none is prescribed, the total of the market capitalisation of ChorusCo and of Telecom Corporation of New Zealand Limited determined in accordance with paragraphs (b) and (c).
 
-(7) Subsection (8) applies where––
+(7) Subsection (8) applies where—
 
 - (a) an arrangement entered into on or before the appointed day would, but for the demerger distribution, be a returning share transfer or share-lending arrangement in respect of which the original share is a Telecom Corporation of New Zealand Limited share; and
 - (b) if, under the relevant arrangement in respect of the Telecom Corporation of New Zealand Limited share, the share user is required to transfer a Telecom Corporation of New Zealand Limited share or shares and a ChorusCo share or shares to the share supplier.
 
-(8) If subsection (7) applies,––
+(8) If subsection (7) applies,—
 
 - (a) the relevant ChorusCo share or shares are treated as part of the relevant Telecom Corporation of New Zealand Limited share or shares for the purposes of the definitions of identical share, original share, returning share transfer, and share-lending arrangement in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
 - (b) subsection (3) applies to the share supplier as if the share supplier were the person referred to in that subsection.
@@ -3234,7 +3234,7 @@ The purpose of this subpart is to ensure that––
 
 #### 69XR Prepayments
 
-(1) For the purposes of the Income Tax Act 2007,––
+(1) For the purposes of the Income Tax Act 2007,—
 
 - (a) for the vesting year, the relevant Telecom company is treated as having an unexpired amount of expenditure under [section EA 3](../2007/97-income-tax-act-2007.md#DLM1514272) of that Act (the **unexpired portion**) for expenditure connected with the designated assets and liabilities, calculated by applying [section EA 3(4) to (7)](../2007/97-income-tax-act-2007.md#DLM1514272) of that Act as if the day before the appointed day were the end of an income year:
 - (b) the relevant Telecom company has, for the vesting year, income under section CH 2 of that Act for the unexpired portion described in paragraph (a):
@@ -3313,7 +3313,7 @@ The vesting of the designated assets and liabilities in a Chorus company—
 
 (1) For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), for a designated asset or liability that is revenue account property (the **property**), the property is treated as being disposed of by the relevant Telecom company and acquired by the relevant Chorus company for an amount equal to the property's tax book value.
 
-(2) In this section, **tax book value** means,––
+(2) In this section, **tax book value** means,—
 
 - (a) for the property, if it is trading stock or an excepted financial arrangement acquired by the relevant Telecom company before the vesting year, the opening value of the property under [section DB 49](../2007/97-income-tax-act-2007.md#DLM1513726) of the Income Tax Act 2007 for that Telecom company for the vesting year:
 - (b) for the property, if paragraph (a) does not apply, the amount of expenditure or loss for which the relevant Telecom company is allowed a deduction in the vesting year as a result of the disposal.
@@ -3346,7 +3346,7 @@ For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#
 
 #### 69XY Finance leases: financial arrangements rules
 
-(1) For the purposes of the financial arrangements rules as defined in [section EW 1(2)](../2007/97-income-tax-act-2007.md#DLM1515231) of the Income Tax Act 2007, for a finance lease that a Telecom company is party to immediately before the appointed day and vests in a Chorus company on the appointed day,––
+(1) For the purposes of the financial arrangements rules as defined in [section EW 1(2)](../2007/97-income-tax-act-2007.md#DLM1515231) of the Income Tax Act 2007, for a finance lease that a Telecom company is party to immediately before the appointed day and vests in a Chorus company on the appointed day,—
 
 - (a) if the finance lease is an asset of the Telecom company, the Chorus company is treated as paying to the Telecom company an amount of consideration for the finance lease that is equal to the tax book value of the finance lease on the relevant day:
 - (b) if the finance lease is a liability of the Telecom company, the Telecom company is treated as paying to the Chorus company an amount of consideration for the finance lease that is equal to the tax book value of the finance lease on the relevant day:
@@ -3354,7 +3354,7 @@ For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#
 - (d) if the Chorus company calculates, on or after the relevant day, a base price adjustment under [section EW 31](../2007/97-income-tax-act-2007.md#DLM1515304) of that Act, that base price adjustment must be calculated as if, in respect of the period up to and including the relevant day, it and the Telecom company were the same person:
 - (e) [sections EW 38](../2007/97-income-tax-act-2007.md#DLM1515326), [EW 42](../2007/97-income-tax-act-2007.md#DLM1515335), and [GB 21](../2007/97-income-tax-act-2007.md#DLM1516953) of that Act do not apply for the vesting.
 
-(2) In this section,––
+(2) In this section,—
 
 - (a) **finance lease** has the same meaning as in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
 - (b) **tax book value** means, for the relevant day and a finance lease, the value for tax purposes of the finance lease on the relevant day determined consistently with the method used in [subpart EW](../2007/97-income-tax-act-2007.md#DLM1515229) of the Income Tax Act 2007 to calculate and allocate income and expenditure under the finance lease as if the day immediately preceding the relevant day were the last day of an income year.
@@ -3373,7 +3373,7 @@ For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#
 
 (2) The relevant Telecom company and the relevant Chorus company are treated as the same person, for the period prior to and including the appointed day, for the purposes of the making, giving, or receiving of any election, notice, certificate, and filing provided for under the Inland Revenue Acts.
 
-(3) A Telecom company and the relevant Chorus company are treated as the same person for the purposes of receiving the benefit of––
+(3) A Telecom company and the relevant Chorus company are treated as the same person for the purposes of receiving the benefit of—
 
 - (a) a provisional rate, as defined in [section EE 67](../2007/97-income-tax-act-2007.md#DLM1514741) of the Income Tax Act 2007:
 - (b) a special rate, as defined in [section EE 67](../2007/97-income-tax-act-2007.md#DLM1514741) of that Act.
@@ -5214,11 +5214,17 @@ In this subpart, **evidence of authority**, in relation to an officer, employee,
 
 #### 120 Application to District Court
 
-(1) If a network operator wishes to enter land for the purpose of constructing, erecting, laying, or maintaining any line, the network operator may apply to a District Court for an order under [section 121](#DLM127426).
+(1) If a network operator wishes to enter land for the purpose of constructing, erecting, laying, or maintaining any line, the network operator may apply to the District Court for an order under [section 121](#DLM127426).
 
 (2) The network operator must give the owner and the occupier of the land at least 10 working days' notice of the operator's intention to apply to the District Court under subsection (1).
 
 1987 No 116 [s 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 120(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM127426"></a>
 
@@ -5491,15 +5497,23 @@ If work is urgent and necessary because of any defective equipment, or other eme
 
 #### 141 Appeals by network operators to District Court
 
-(1) A network operator may appeal to a District Court against all or any of the conditions imposed under [section 135(2)](#DLM127443) by the local authority or other person who has jurisdiction over the road.
+(1) A network operator may appeal to the District Court against all or any of the conditions imposed under [section 135(2)](#DLM127443) by the local authority or other person who has jurisdiction over the road.
 
 (2) An appeal must be made not later than 45 working days after the date of notification of the conditions imposed or within any further time that the District Court may allow.
 
-(3) In its determination of any appeal, a District Court may confirm, modify, or cancel any or all of the conditions imposed.
+(3) In its determination of any appeal, the District Court may confirm, modify, or cancel any or all of the conditions imposed.
 
-(4) The decision of a District Court in the determination of an appeal under this section is final.
+(4) The decision of the District Court in the determination of an appeal under this section is final.
 
 1987 No 116 [ss 15C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md), [15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 141(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 141(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 141(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Telephone cabinets, etc, on roads
 
@@ -5578,13 +5592,21 @@ If the telephone cabinet or appliance must be placed on a road urgently and it i
 
 #### 147 Appeals by network operators to District Court
 
-(1) A network operator may appeal to a District Court against all or any of the conditions imposed under [section 142(2)(b)](#DLM127451) by the local authority or other person who has jurisdiction over the road.
+(1) A network operator may appeal to the District Court against all or any of the conditions imposed under [section 142(2)(b)](#DLM127451) by the local authority or other person who has jurisdiction over the road.
 
 (2) An appeal must be made not later than 45 working days after the date of notification of the conditions imposed or within any further time that the District Court may allow.
 
-(3) In its determination of any appeal, a District Court may confirm, modify, or cancel any or all of the conditions imposed.
+(3) In its determination of any appeal, the District Court may confirm, modify, or cancel any or all of the conditions imposed.
 
-(4) The decision of a District Court in the determination of an appeal under this section is final.
+(4) The decision of the District Court in the determination of an appeal under this section is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 147(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 147(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 147(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Local authority, etc, requiring work to be done
 
@@ -6102,20 +6124,23 @@ Before an FTTP service provider enters, or performs work in, any part of a multi
 
 (1) A service provider who is a member of a consumer complaints system must comply with the rules of that system that relate to complaints about access to multi-unit complexes.
 
-(2) On the application of the consumer complaints adjudicator or other person responsible for a consumer complaints system, a District Court may require a member of the system to do either or both of the following:
+(2) On the application of the consumer complaints adjudicator or other person responsible for a consumer complaints system, the District Court may require a member of the system to do either or both of the following:
 
 - (a) comply with the rules of the system that relate to complaints about access to multi-unit complexes:
 - (b) comply with a binding settlement determined by the system in response to a complaint about access to multi-unit complexes.
 
-(3) If a District Court is satisfied that the terms of a binding settlement are manifestly unreasonable, the court's order under subsection (2)(b) may modify the terms of the binding settlement, but only to the extent that the modification results in a binding settlement that could have been made under the consumer complaints system.
+(3) If the District Court is satisfied that the terms of a binding settlement are manifestly unreasonable, the court's order under subsection (2)(b) may modify the terms of the binding settlement, but only to the extent that the modification results in a binding settlement that could have been made under the consumer complaints system.
 
-(4) If an order requiring a member to comply with a binding settlement includes a requirement that the member pay an amount of money to a person, that order (or part of the order) may be enforced as if it were a judgment by a District Court for the payment of a sum of money.
+(4) If an order requiring a member to comply with a binding settlement includes a requirement that the member pay an amount of money to a person, that order (or part of the order) may be enforced as if it were a judgment by the District Court for the payment of a sum of money.
 
 (5) A reference in this section to a member includes a reference to a person who was a member of the consumer complaints system at the relevant time but is no longer a member at the time of the application or order.
 
 <details><summary>Amendment history</summary>
 
 - Section 155L: inserted, on 1 July 2011, by [section 23](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729207) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 155L(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 155L(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 155L(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6125,12 +6150,13 @@ Before an FTTP service provider enters, or performs work in, any part of a multi
 
 (1) A member or former member of a consumer complaints system who, knowing that the member or former member is subject to an order made under [section 155L](#DLM3874955), fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on conviction to a fine not exceeding $100,000.
 
-(2) Nothing in this section applies to an order or part of an order of a District Court referred to in [section 155L(4)](#DLM3874955).
+(2) Nothing in this section applies to an order or part of an order of the District Court referred to in [section 155L(4)](#DLM3874955).
 
 <details><summary>Amendment history</summary>
 
 - Section 155M: inserted, on 1 July 2011, by [section 23](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3729207) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 155M(1): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 155M(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7127,7 +7153,7 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 - (a) is served with a civil infringement notice; and
 - (b) fails to pay the whole, or any part, of the pecuniary penalty on or before the later of the time specified in that notice or in the notice under [section 156F(1)(c)](#DLM127482).
 
-(2) The consequence is that the Commission may recover from the person, as a debt due to the Commission, in a District Court,—
+(2) The consequence is that the Commission may recover from the person, as a debt due to the Commission, in the District Court,—
 
 - (a) the unpaid portion of the pecuniary penalty; and
 - (b) the actual and reasonable costs of recovery awarded against the person by that court.
@@ -7137,6 +7163,7 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 <details><summary>Amendment history</summary>
 
 - Section 156H: inserted, on 22 December 2006, by [section 54](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402967) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156H(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7144,7 +7171,7 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 
 #### 156I Right to appeal
 
-(1) A person may appeal to a District Court if the person is dissatisfied with a decision of the Commission to refuse the person's objection to a civil infringement notice.
+(1) A person may appeal to the District Court if the person is dissatisfied with a decision of the Commission to refuse the person's objection to a civil infringement notice.
 
 (2) An appeal under subsection (1) must be brought within 20 working days after the date on which the notice under [section 156F(1)(c)](#DLM127482) is given.
 
@@ -7153,6 +7180,7 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 <details><summary>Amendment history</summary>
 
 - Section 156I: inserted, on 22 December 2006, by [section 54](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402967) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156I(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7160,7 +7188,7 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 
 #### 156J Decision on appeal
 
-(1) A District Court must determine an appeal under [section 156I](#DLM127488) by dismissing or allowing the appeal.
+(1) The District Court must determine an appeal under [section 156I](#DLM127488) by dismissing or allowing the appeal.
 
 (2) If the District Court dismisses an appeal, the dismissal must be taken to be an order for the payment of the pecuniary penalty specified in the civil infringement notice to which the decision under appeal relates.
 
@@ -7172,6 +7200,7 @@ In making a decision about what action to take under [section 156B](#DLM127473),
 <details><summary>Amendment history</summary>
 
 - Section 156J: inserted, on 22 December 2006, by [section 54](../2006/83-telecommunications-amendment-act-no-2-2006.md#DLM402967) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156J(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -9450,6 +9479,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Telecommunications (Development Levy) Amendment Act 2015](../2015/54-telecommunications-development-levy-amendment-act-2015.md#DLM6480302) (2015 No 54)
 
