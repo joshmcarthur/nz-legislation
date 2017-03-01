@@ -9,15 +9,13 @@ assent: "1908-08-04"
 
 # Land Drainage Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 4 August 1908
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -919,7 +917,7 @@ Every order, summons, notice, or other such document requiring authentication by
 
 (1) If any person against whom the Board has any claim or demand becomes bankrupt, the Chairman or Secretary of the Board or any other person from time to time appointed by the Board for the purpose may represent the Board in all proceedings against the estate of such bankrupt, and act in its behalf in all respects as if such claim or demand had been the claim or demand of such Chairman or Secretary or other appointed person and not of the Board.
 
-(2) In all proceedings under this Act in any District Court, or before any Justice or Community Magistrate, in which the Board is concerned, the Chairman or the Secretary of the Board or any other person from time to time appointed by the Board for the purpose may represent the Board and act in its behalf in all respects as though he, and not the said Board, had been the party concerned.
+(2) In all proceedings under this Act in the District Court, or before any Justice or Community Magistrate, in which the Board is concerned, the Chairman or the Secretary of the Board or any other person from time to time appointed by the Board for the purpose may represent the Board and act in its behalf in all respects as though he, and not the said Board, had been the party concerned.
 
 (3) The Chairman or Secretary or other appointed person shall be reimbursed all damages, costs, charges, and expenses to which he is put, or with which he may become chargeable, by reason of anything in this section.
 
@@ -928,8 +926,8 @@ Every order, summons, notice, or other such document requiring authentication by
 - Section 53(1): amended, on 22 October 1952, by [section 3(2)(c)](../1952/47-land-drainage-amendment-act-1952.md#DLM266599) of the Land Drainage Amendment Act 1952 (1952 No 47)
 - Section 53(1): amended, on 22 October 1952, by [section 5(a)](../1952/47-land-drainage-amendment-act-1952.md#DLM267001) of the Land Drainage Amendment Act 1952 (1952 No 47)
 - Section 53(1): amended, on 22 October 1952, by [section 5(b)](../1952/47-land-drainage-amendment-act-1952.md#DLM267001) of the Land Drainage Amendment Act 1952 (1952 No 47)
+- Section 53(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 53(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 53(2): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 53(2): amended, on 22 October 1952, by [section 3(2)(c)](../1952/47-land-drainage-amendment-act-1952.md#DLM266599) of the Land Drainage Amendment Act 1952 (1952 No 47)
 - Section 53(2): amended, on 22 October 1952, by [section 5(c)](../1952/47-land-drainage-amendment-act-1952.md#DLM267001) of the Land Drainage Amendment Act 1952 (1952 No 47)
 - Section 53(3): amended, on 22 October 1952, by [section 3(2)(c)](../1952/47-land-drainage-amendment-act-1952.md#DLM266599) of the Land Drainage Amendment Act 1952 (1952 No 47)
@@ -1072,7 +1070,7 @@ provided that any such occupier or owner may appeal to a District Court Judge ag
 
 (1) Where any ratepayer within the district of a local authority, by notice in writing, requests the local authority to exercise the powers conferred by the last preceding section by ordering any specified occupier or owner of land to remove from any specified watercourse or drain all weeds and other growth or refuse and obstructions of any kind, and for the space of 28 days after receipt of the notice the local authority fails to comply therewith, then the following provisions shall apply:
 
-- (a) the ratepayer may apply to a District Court for an order requiring the council to comply with the notice:
+- (a) the ratepayer may apply to the District Court for an order requiring the council to comply with the notice:
 - (b) on the hearing of the application the District Court has jurisdiction to determine whether and to what extent the notice should be complied with by the local authority, and the decision of the District Court is final.
 
 (2) Any order made by the local authority pursuant to the District Court's decision is subject to appeal as provided in [section 62](#DLM167309).
@@ -1080,6 +1078,7 @@ provided that any such occupier or owner may appeal to a District Court Judge ag
 <details><summary>Amendment history</summary>
 
 - Section 63(1)(a): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 63(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 63(1)(b): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 63(2): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1457,18 +1456,18 @@ Section [1(2)](#DLM160981)
 
 1904, No 13—The Land Drainage Act 1904.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Land Drainage Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Land Drainage Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
