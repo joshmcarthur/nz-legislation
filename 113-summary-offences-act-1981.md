@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Summary Offences Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2014-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/113-summary-offences-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/113-summary-offences-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/113-summary-offences-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/113/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 23 October 1981
 
@@ -1231,9 +1231,9 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 40 Jurisdiction
 
-(1) Every offence against this Act shall be punishable on  conviction by a District Court presided over by a Judge.
+(1) Every offence against this Act shall be punishable on  conviction by the District Court presided over by a Judge.
 
-(2) Notwithstanding subsection (1), a District Court presided over by 2 or more Justices or 1 or more Community Magistrates shall have jurisdiction in respect of offences against [sections 4](#DLM53500), [7](#DLM53522), [17 to 20](#DLM53554), [22](#DLM53571), [25](#DLM53582), [26](#DLM53585), and [30 to 38](#DLM53594).
+(2) Notwithstanding subsection (1), the District Court presided over by 2 or more Justices or 1 or more Community Magistrates shall have jurisdiction in respect of offences against [sections 4](#DLM53500), [7](#DLM53522), [17 to 20](#DLM53554), [22](#DLM53571), [25](#DLM53582), [26](#DLM53585), and [30 to 38](#DLM53594).
 
 (3) *\[Repealed\]*
 
@@ -1241,7 +1241,9 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 40(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 40(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 40(2): amended, on 30 June 1998, by [section 3](../1998/80-summary-offences-amendment-act-1998.md#DLM428135) of the Summary Offences Amendment Act 1998 (1998 No 80).
 - Section 40(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1697,6 +1699,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Summary Offences (Possession of High-power Laser Pointers) Amendment Act 2014](../2014/49-summary-offences-possession-of-high-power-laser-pointers-amendment-act-2014.md#DLM4270900) (2014 No 49)
 
