@@ -2,16 +2,16 @@
 title: "Justices of the Peace Act 1957"
 work: "act/public/1957/89"
 number: "1957 No 89"
-assent: "1957-10-24"
+assent: "1957-10-23"
 ---
 
 <a id="DLM316191"></a>
 
 # Justices of the Peace Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/89-justices-of-the-peace-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/89-justices-of-the-peace-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/89-justices-of-the-peace-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/89/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/89-justices-of-the-peace-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/89-justices-of-the-peace-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/89-justices-of-the-peace-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/89/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 24 October 1957
 
@@ -209,13 +209,14 @@ The functions and powers of Justices shall be—
 
 #### 4C No proceeding against Justice to be commenced in District Court
 
-No proceeding against any Justice by any person claiming to have been injured by an act done by the Justice in excess of jurisdiction or without jurisdiction may be commenced in a District Court.
+No proceeding against any Justice by any person claiming to have been injured by an act done by the Justice in excess of jurisdiction or without jurisdiction may be commenced in the District Court.
 
 1927 No 37 s 353; 1957 No 87 [s 194](87-summary-proceedings-act-1957.md#DLM313791)
 
 <details><summary>Amendment history</summary>
 
 - Section 4C: inserted, on 1 July 2013, by [section 5](../2011/91-justices-of-the-peace-amendment-act-2011.md#DLM4058608) of the Justices of the Peace Amendment Act 2011 (2011 No 91).
+- Section 4C: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -426,12 +427,13 @@ In any proceeding commenced against a Justice by a person claiming to have been 
 
 For the purposes of [section 5](#DLM316520),—
 
-- (a) a Registrar of the High Court or a District Court must notify the Secretary whenever a person whom the Registrar knows to be a Justice is convicted of an offence punishable by imprisonment:
+- (a) a Registrar of the High Court or the District Court must notify the Secretary whenever a person whom the Registrar knows to be a Justice is convicted of an offence punishable by imprisonment:
 - (b) an Official Assignee (within the meaning of the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)) must notify the Secretary whenever a person whom the Official Assignee knows to be a Justice is adjudged bankrupt.
 
 <details><summary>Amendment history</summary>
 
 - Section 5F: inserted, on 15 April 2007, by [section 5](../2007/14-justices-of-the-peace-amendment-act-2007.md#DLM406929) of the Justices of the Peace Amendment Act 2007 (2007 No 14).
+- Section 5F(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -439,7 +441,7 @@ For the purposes of [section 5](#DLM316520),—
 
 #### 6 Attendance of Justices at court
 
-(1) The Registrar of every District Court must keep and maintain a list of Justices (excluding any person who is a Justice by virtue of being a District Court Judge or a Judge of the Maori Land Court) who reside within 20 kilometres of the courthouse and are not exempted from attendance under [section 7](#DLM316540).
+(1) Every Registrar of the District Court must keep and maintain a list of Justices (excluding any person who is a Justice by virtue of being a District Court Judge or a Judge of the Maori Land Court) who reside within 20 kilometres of the courthouse and are not exempted from attendance under [section 7](#DLM316540).
 
 (2) When the attendance of Justices is required at any such court, the Registrar shall summon as many Justices as he thinks necessary to attend:
 
@@ -450,6 +452,7 @@ provided that no Justice whose name is not on the list may be so summoned withou
 <details><summary>Amendment history</summary>
 
 - Section 6(1): replaced, on 15 April 2007, by [section 6](../2007/14-justices-of-the-peace-amendment-act-2007.md#DLM406937) of the Justices of the Peace Amendment Act 2007 (2007 No 14).
+- Section 6(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -457,7 +460,7 @@ provided that no Justice whose name is not on the list may be so summoned withou
 
 #### 7 Justices exempt from attendance
 
-(1) The following persons who are Justices shall be exempt from attendance at a District Court, namely:
+(1) The following persons who are Justices shall be exempt from attendance at the District Court, namely:
 
 - (a) any Justice who has notified the Registrar in writing that he has attained the age of 70 years and does not wish to attend:
 - (b) any member of the House of Representatives:
@@ -470,7 +473,7 @@ provided that no Justice whose name is not on the list may be so summoned withou
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 7(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(1)(a): amended, on 15 April 2007, by [section 7](../2007/14-justices-of-the-peace-amendment-act-2007.md#DLM406938) of the Justices of the Peace Amendment Act 2007 (2007 No 14).
 - Section 7(2): inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -480,7 +483,7 @@ provided that no Justice whose name is not on the list may be so summoned withou
 
 #### 8 Failure to attend
 
-(1) If a Justice fails to attend a District Court on 2 successive occasions when summoned under [section 6(2)](#DLM316537),—
+(1) If a Justice fails to attend the District Court on 2 successive occasions when summoned under [section 6(2)](#DLM316537),—
 
 - (a) the Registrar concerned must notify the Secretary of the second failure; and
 - (b) unless within 20 working days after the date of the second failure the Justice (or some other person on the Justice's behalf) satisfies the Minister that the Justice had reasonable cause for the failures, the Justice ceases to be a Justice on a date fixed for the purpose by the Minister and notified in the *Gazette*.
@@ -492,6 +495,7 @@ provided that no Justice whose name is not on the list may be so summoned withou
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 15 April 2007, by [section 8](../2007/14-justices-of-the-peace-amendment-act-2007.md#DLM406939) of the Justices of the Peace Amendment Act 2007 (2007 No 14).
+- Section 8(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -523,6 +527,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
 [Justices of the Peace Amendment Act 2011](../2011/91-justices-of-the-peace-amendment-act-2011.md#DLM4058603) (2011 No 91)
@@ -532,5 +538,3 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
 Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
-
-District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
