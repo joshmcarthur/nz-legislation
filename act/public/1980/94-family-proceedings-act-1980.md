@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 21 January 1981
 
@@ -103,9 +103,9 @@ In this Act, unless the context otherwise requires,—
   - (ii) a benefit which is granted under [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 and which corresponds to a benefit granted under [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [section 27C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
 - (b) includes a benefit described in paragraph (a)(i) or (ii) as increased by a child supplement under [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
 
-**Family Court** means the division of a District Court known, in accordance with [section 4](161-family-courts-act-1980.md#DLM42268) of the Family Courts Act 1980, as a Family Court
+**Family Court** means the division of the District Court known, in accordance with [section 4](161-family-courts-act-1980.md#DLM42268) of the Family Court Act 1980, as the Family Court
 
-**Family Court Judge** means a Family Court Judge appointed under [section 5](161-family-courts-act-1980.md#DLM42269) of the Family Courts Act 1980; and includes the Principal Family Court Judge
+**Family Court Judge** means a Family Court Judge appointed under [section 5](161-family-courts-act-1980.md#DLM42269) of the Family Court Act 1980; and includes the Principal Family Court Judge
 
 **interim order**, in relation to maintenance, means an order made under [section 82](#DLM40883)
 
@@ -181,6 +181,8 @@ where the law of the country in which each of the parties is domiciled at the ti
 - Section 2 **DNA profile**: inserted, on 1 July 2005, by [section 150](../2004/90-care-of-children-act-2004.md#DLM317986) of the Care of Children Act 2004 (2004 No 90).
 - Section 2 **employer**: repealed, on 31 March 2014, by [section 4(f)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **family chattels**: repealed, on 31 March 2014, by [section 4(g)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 2 **Family Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **Family Court Judge**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **family home**: repealed, on 31 March 2014, by [section 4(h)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617008) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 2 **maintenance agreement**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 2 **maintenance agreement**: amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
@@ -222,7 +224,7 @@ Subject to [sections 117](#DLM41279) and [120](#DLM41285), this Act shall bind t
 
 #### 4 Jurisdiction of courts
 
-Subject to [sections 27](#DLM40263), [29](#DLM40270), [32](#DLM40283), [37](#DLM40295), and [48](#DLM40443), the High Court, District Courts, and Family Courts shall have jurisdiction in proceedings under this Act, only—
+Subject to [sections 27](#DLM40263), [29](#DLM40270), [32](#DLM40283), [37](#DLM40295), and [48](#DLM40443), the High Court, the District Court, and the Family Court shall have jurisdiction in proceedings under this Act, only—
 
 - (a) where at the commencement of the proceedings, any party to the proceedings resides or is domiciled in New Zealand:
 - (b) in the case of proceedings relating to a child, where at the commencement of the proceedings—
@@ -230,6 +232,12 @@ Subject to [sections 27](#DLM40263), [29](#DLM40270), [32](#DLM40283), [37](#DLM
   - (ii) the child resides in New Zealand.
 
 1968 No 62 s 5
+
+<details><summary>Amendment history</summary>
+
+- Section 4: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM40059"></a>
 
@@ -507,20 +515,27 @@ Either party to a marriage or civil union may apply for a separation order.
 
 #### 21 Power of Family Court to make separation order
 
-Every application for a separation order shall be heard and determined in a Family Court.
+Every application for a separation order shall be heard and determined in the Family Court.
 
 1968 No 62 s 19(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 21: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM40246"></a>
 
 #### 22 Grounds for separation order
 
-In proceedings for a separation order, a Family Court shall make the order if it is satisfied that there is a state of disharmony between the parties to the marriage or civil union of such a nature that it is unreasonable to require the parties to continue, or, as the case may be, to resume, cohabitation with each other.
+In proceedings for a separation order, the Family Court shall make the order if it is satisfied that there is a state of disharmony between the parties to the marriage or civil union of such a nature that it is unreasonable to require the parties to continue, or, as the case may be, to resume, cohabitation with each other.
 
 1968 No 62 s 19(1)(a); 1971 No 59 s 2
 
 <details><summary>Amendment history</summary>
 
+- Section 22: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 22: amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -548,7 +563,7 @@ So long as a separation order remains in force, neither party to the marriage or
 - (a) the married couple, or the civil union partners, with the free consent of both parties, have resumed cohabitation as a married couple or as civil union partners; or
 - (b) the order is discharged by the court under [section 25](#DLM40254).
 
-(2) Without limiting the provisions of paragraph (a) of subsection (1), either spouse, or either civil union partner, may apply to a Family Court for the discharge of the separation order on the ground that it has ceased to have effect under that paragraph, and, on proof that the order has ceased to have effect as aforesaid, the court shall discharge the order.
+(2) Without limiting the provisions of paragraph (a) of subsection (1), either spouse, or either civil union partner, may apply to the Family Court for the discharge of the separation order on the ground that it has ceased to have effect under that paragraph, and, on proof that the order has ceased to have effect as aforesaid, the court shall discharge the order.
 
 1968 No 62 s 21
 
@@ -556,6 +571,7 @@ So long as a separation order remains in force, neither party to the marriage or
 
 - Section 24(1)(a): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 24(1)(a): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 24(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 24(2): amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 24(2): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
@@ -565,7 +581,7 @@ So long as a separation order remains in force, neither party to the marriage or
 
 #### 25 Discharge of separation order by court
 
-(1) Subject to subsection (2), a Family Court may, on the application of either party, discharge any separation order if the court is satisfied that the circumstances have so changed since the making of the order that it is reasonable that the order should be discharged.
+(1) Subject to subsection (2), the Family Court may, on the application of either party, discharge any separation order if the court is satisfied that the circumstances have so changed since the making of the order that it is reasonable that the order should be discharged.
 
 (2) The court shall not discharge the order if an application for dissolution of marriage or dissolution of civil union has been filed by either party, and is pending.
 
@@ -573,6 +589,7 @@ So long as a separation order remains in force, neither party to the marriage or
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 25(2): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -643,9 +660,9 @@ may be made by any person, whether or not that person is a party to the marriage
 
 #### 28 Power of Family Court to make declaration as to validity of marriage or civil union
 
-(1) Subject to subsection (2), every application under [section 27](#DLM40263) shall be heard and determined in a Family Court.
+(1) Subject to subsection (2), every application under [section 27](#DLM40263) shall be heard and determined in the Family Court.
 
-(2) The jurisdiction to make a declaration on an application under [section 27](#DLM40263) is discretionary, and a Family Court may, on any grounds which it considers sufficient, refuse to make such a declaration.
+(2) The jurisdiction to make a declaration on an application under [section 27](#DLM40263) is discretionary, and the Family Court may, on any grounds which it considers sufficient, refuse to make such a declaration.
 
 (3) [Section 4](../1908/220-declaratory-judgments-act-1908.md#DLM176501) of the Declaratory Judgments Act 1908 shall apply, with the necessary modifications, to every declaration made on an application under [section 27](#DLM40263).
 
@@ -654,6 +671,8 @@ may be made by any person, whether or not that person is a party to the marriage
 <details><summary>Amendment history</summary>
 
 - Section 28 heading: amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 28(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -688,13 +707,14 @@ An application for an order declaring a marriage or civil union to be void *ab i
 
 #### 30 Power of Family Court to make order declaring marriage or civil union void
 
-Every application under [section 29](#DLM40270) shall be heard and determined in a Family Court.
+Every application under [section 29](#DLM40270) shall be heard and determined in the Family Court.
 
 1963 No 71 s 6
 
 <details><summary>Amendment history</summary>
 
 - Section 30 heading: amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 30: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -712,7 +732,7 @@ Every application under [section 29](#DLM40270) shall be heard and determined in
 - (b) in the case of a marriage or civil union that is governed by New Zealand law so far as it relates to the formalities of marriage or civil union, the parties knowingly and wilfully married without a marriage or civil union licence, or in the absence of a marriage or civil union celebrant or Registrar of Marriages, in contravention of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027); or
 - (c) in the case of a civil union that is governed by New Zealand law so far as it relates to the formalities of civil union, the parties knowingly and wilfully entered into a civil union without a licence, or in the absence of a Registrar (as defined in [section 3](../2004/102-civil-union-act-2004.md#DLM323391) of the Civil Union Act 2004) or civil union celebrant, or otherwise than in accordance with the rules and procedures of an exempt body (as also defined in section 3 of that Act).
 
-(2) Nothing in subsection (1) shall affect the law as to the validity in New Zealand of a marriage or civil union that is not governed by the law of New Zealand, or the jurisdiction of a Family Court to make an order declaring any such marriage or civil union to be void *ab initio*.
+(2) Nothing in subsection (1) shall affect the law as to the validity in New Zealand of a marriage or civil union that is not governed by the law of New Zealand, or the jurisdiction of the Family Court to make an order declaring any such marriage or civil union to be void *ab initio*.
 
 1963 No 71 s 7(1)–(2)
 
@@ -727,6 +747,7 @@ Every application under [section 29](#DLM40270) shall be heard and determined in
 - Section 31(1)(b): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 31(1)(b): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 31(1)(c): inserted, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 31(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 31(2): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -752,20 +773,27 @@ Any married person, or party to a civil union, who is domiciled in New Zealand m
 
 #### 33 Power of Family Court to make declaration of presumption of death
 
-Every application under [section 32](#DLM40283) shall be heard and determined in a Family Court.
+Every application under [section 32](#DLM40283) shall be heard and determined in the Family Court.
 
 1963 No 71 s 19(1)–(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 33: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM40287"></a>
 
 #### 34 Grounds for making declaration of presumption of death
 
-In proceedings on an application under [section 32](#DLM40283), a Family Court, on being satisfied that reasonable grounds exist for presuming that the party to the marriage or civil union in respect of whom the application has been made is dead, may make an order declaring that that party is presumed to be dead and that the marriage or civil union is dissolved.
+In proceedings on an application under [section 32](#DLM40283), the Family Court, on being satisfied that reasonable grounds exist for presuming that the party to the marriage or civil union in respect of whom the application has been made is dead, may make an order declaring that that party is presumed to be dead and that the marriage or civil union is dissolved.
 
 1963 No 71 s 19(2)
 
 <details><summary>Amendment history</summary>
 
+- Section 34: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 34: amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -837,7 +865,7 @@ The rules of law relating to an application for an order dissolving a marriage o
 
 #### 38 Power to make order for dissolution
 
-(1) Subject to subsection (2), every application for an order dissolving a marriage or civil union shall be heard and determined by a Family Court.
+(1) Subject to subsection (2), every application for an order dissolving a marriage or civil union shall be heard and determined by the Family Court.
 
 (2) A Registrar may make an order dissolving a marriage or civil union where—
 
@@ -854,6 +882,7 @@ The rules of law relating to an application for an order dissolving a marriage o
 
 - Section 38 heading: amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 38: replaced, on 1 July 1994, by section 6 of the Family Proceedings Amendment Act 1994 (1994 No 32).
+- Section 38(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 38(1): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 38(2): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
@@ -1012,7 +1041,7 @@ For the purposes of [section 39](#DLM40403), there shall be no presumption that 
 
 #### 45 Arrangements for welfare of children on dissolution
 
-(1) A Family Court shall not make an order dissolving a marriage or civil union unless it is satisfied that—
+(1) The Family Court shall not make an order dissolving a marriage or civil union unless it is satisfied that—
 
 - (a) arrangements have been made for the day-to-day care, maintenance, and other aspects of the welfare of every child of the marriage or civil union who is under the age of 16 years (or, in special circumstances, of or over that age) and those arrangements are satisfactory or are the best that can be devised in the circumstances; or
 - (b) it is impracticable for the party or parties appearing before the court to make any such arrangement; or
@@ -1020,7 +1049,7 @@ For the purposes of [section 39](#DLM40403), there shall be no presumption that 
 
 (1A) A Registrar shall not make an order dissolving a marriage or civil union unless he or she is satisfied that arrangements have been made for the day-to-day care, maintenance, and other aspects of the welfare of every child of the marriage or civil union who is under the age of 16 years (or, in special circumstances, of or over that age) and those arrangements are satisfactory or are the best that can be devised in the circumstances.
 
-(2) A Family Court shall not make an order dissolving a marriage or civil union, in reliance on any special circumstances referred to in subsection (1)(c), unless it has obtained a satisfactory undertaking from either or both of the parties to the proceedings to bring before the court within a specified time the question of the arrangements for every child of the marriage or civil union.
+(2) The Family Court shall not make an order dissolving a marriage or civil union, in reliance on any special circumstances referred to in subsection (1)(c), unless it has obtained a satisfactory undertaking from either or both of the parties to the proceedings to bring before the court within a specified time the question of the arrangements for every child of the marriage or civil union.
 
 (3) No order dissolving a marriage or civil union shall be invalid solely on the ground that—
 
@@ -1034,6 +1063,7 @@ For the purposes of [section 39](#DLM40403), there shall be no presumption that 
 <details><summary>Amendment history</summary>
 
 - Section 45 heading: amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 45(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 45(1): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 45(1)(a): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 45(1)(a): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
@@ -1041,6 +1071,7 @@ For the purposes of [section 39](#DLM40403), there shall be no presumption that 
 - Section 45(1A): inserted, on 1 July 1994, by section 8(1) of the Family Proceedings Amendment Act 1994 (1994 No 32).
 - Section 45(1A): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 45(1A): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 45(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 45(2): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 45(3): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 45(3)(a): amended, on 1 July 1994, by section 8(2) of the Family Proceedings Amendment Act 1994 (1994 No 32).
@@ -1148,11 +1179,17 @@ An application for a paternity order in respect of a child (whether it is born, 
 
 #### 50 Power of Family Court to make paternity orders
 
-(1) Every application for a paternity order in respect of a child shall be heard and determined in a Family Court.
+(1) Every application for a paternity order in respect of a child shall be heard and determined in the Family Court.
 
 (2) Nothing in subsection (1) or in [sections 47](#DLM40439), [48](#DLM40443), [49](#DLM40444), [51](#DLM40448), or [52](#DLM40450) shall limit the jurisdiction of the High Court to determine the paternity of a child under any other enactment or rule of law.
 
 1968 No 62 ss 46, 47
+
+<details><summary>Amendment history</summary>
+
+- Section 50(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM40448"></a>
 
@@ -1639,11 +1676,12 @@ Either party to a marriage or civil union may make an application for a maintena
 
 #### 68 Power of Family Court to make maintenance order in favour of either spouse or civil union partner
 
-Every application under [section 67](#DLM40826) shall be heard and determined in a Family Court.
+Every application under [section 67](#DLM40826) shall be heard and determined in the Family Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 68 heading: amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 68: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1651,7 +1689,7 @@ Every application under [section 67](#DLM40826) shall be heard and determined in
 
 #### 69 Maintenance order in favour of either spouse or civil union partner
 
-(1) On hearing an application under [section 67](#DLM40826) a Family Court may, subject to [section 61](#DLM40486), make any 1 or more of the following orders:
+(1) On hearing an application under [section 67](#DLM40826) the Family Court may, subject to [section 61](#DLM40486), make any 1 or more of the following orders:
 
 - (a) an order directing the respondent to pay, for such period as the court thinks fit (but not exceeding the joint lives of the parties), such periodical sum towards the future maintenance of the applicant as the court thinks fit:
 - (b) an order directing the respondent to pay such lump sum towards the future maintenance of the applicant as the court thinks fit:
@@ -1670,6 +1708,7 @@ Every application under [section 67](#DLM40826) shall be heard and determined in
 <details><summary>Amendment history</summary>
 
 - Section 69 heading: amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 69(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 69(3): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
 </details>
@@ -1678,7 +1717,7 @@ Every application under [section 67](#DLM40826) shall be heard and determined in
 
 #### 70 Order for maintenance after marriage or civil union dissolved or de facto relationship ends
 
-(1) A Family Court may make an order under subsection (2)—
+(1) The Family Court may make an order under subsection (2)—
 
 - (a) on or at any time after the making of an order dissolving a marriage or civil union:
 - (b) at any time after a de facto relationship ends.
@@ -1700,6 +1739,7 @@ Every application under [section 67](#DLM40826) shall be heard and determined in
 
 - Section 70: replaced, on 1 February 2002, by [section 9](../2001/7-family-proceedings-amendment-act-2001.md#DLM88171) of the Family Proceedings Amendment Act 2001 (2001 No 7).
 - Section 70 heading: amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 70(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 70(1)(a): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 70(4): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 
@@ -1766,16 +1806,23 @@ Every application under [section 67](#DLM40826) shall be heard and determined in
 
 (1) No order under [section 70](#DLM40835) shall be sought against the personal representative of a person after the expiration of 12 months from the date of the grant in New Zealand of administration of the deceased person's estate.
 
-(2) Subject to subsection (3), a Family Court may extend for any further period the time limit specified in subsection (1), after hearing such of the persons affected as it thinks necessary, whether or not the time limit has already expired.
+(2) Subject to subsection (3), the Family Court may extend for any further period the time limit specified in subsection (1), after hearing such of the persons affected as it thinks necessary, whether or not the time limit has already expired.
 
 (3) No extension shall be granted under subsection (2) unless the application for an extension is made before the final distribution of the estate.
 
-(4) Where the estate has been distributed before the personal representative receives notice that any application has been made to a Family Court for an extension under subsection (2) and after every notice (if any) of an intention to make an application has lapsed in accordance with [section 48(1)](../1969/52-administration-act-1969.md#DLM392883) of the Administration Act 1969—
+(4) Where the estate has been distributed before the personal representative receives notice that any application has been made to the Family Court for an extension under subsection (2) and after every notice (if any) of an intention to make an application has lapsed in accordance with [section 48(1)](../1969/52-administration-act-1969.md#DLM392883) of the Administration Act 1969—
 
 - (a) the distribution shall not be disturbed by reason of the making of the application or any order in respect of the application; and
 - (b) no action shall lie against the personal representative for having made the distribution.
 
 1963 No 71 s 42
+
+<details><summary>Amendment history</summary>
+
+- Section 71(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 71(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Maintenance of children
 
@@ -1863,9 +1910,9 @@ Every application under [section 67](#DLM40826) shall be heard and determined in
 
 #### 78 Related orders
 
-(1) On or at any time after making a paternity order in respect of a child that has already been born, a Family Court may, if the child is dead, order the respondent to pay such sum as the court specifies, in such manner as the court specifies, in respect of the funeral expenses of the child.
+(1) On or at any time after making a paternity order in respect of a child that has already been born, the Family Court may, if the child is dead, order the respondent to pay such sum as the court specifies, in such manner as the court specifies, in respect of the funeral expenses of the child.
 
-(2) Subject to subsection (4) a Family Court may, on or at any time after making a paternity order in respect of a child, make an order for the payment to the mother of such sum as the court specifies, in such manner as the court specifies, in respect of expenses reasonably incurred by her by reason of the pregnancy and the birth of the child and towards her support during the pregnancy and for such period after the pregnancy (not exceeding 1 month) as the court specifies.
+(2) Subject to subsection (4) the Family Court may, on or at any time after making a paternity order in respect of a child, make an order for the payment to the mother of such sum as the court specifies, in such manner as the court specifies, in respect of expenses reasonably incurred by her by reason of the pregnancy and the birth of the child and towards her support during the pregnancy and for such period after the pregnancy (not exceeding 1 month) as the court specifies.
 
 (3) An order may be made under subsection (2)—
 
@@ -1878,21 +1925,25 @@ Every application under [section 67](#DLM40826) shall be heard and determined in
 - (a) from the birth of the child; or
 - (b) where the mother has miscarried, from the date of the miscarriage.
 
-(5) Notwithstanding that a paternity order has not been made by a Family Court in respect of a child, an application for any order under subsection (1) or subsection (2) may be made by the mother of that child against a male person who—
+(5) Notwithstanding that a paternity order has not been made by the Family Court in respect of a child, an application for any order under subsection (1) or subsection (2) may be made by the mother of that child against a male person who—
 
 - (a) is not married to, or in a civil union with, the mother; and
 - (b) has never been married to, or in a civil union with, the mother or (if he has been married to, or in a civil union with, the mother) whose marriage or civil union was dissolved before the conception of the child.
 
-(6) On hearing an application under subsection (5), a Family Court may, where it is satisfied that the respondent is a person to whom any of paragraphs (a), (d), (e), or (i) of [section 7(1)](../1991/142-child-support-act-1991.md#DLM253518) of the Child Support Act 1991 applies, make any order specified under subsection (1) or subsection (2) of this section against the respondent.
+(6) On hearing an application under subsection (5), the Family Court may, where it is satisfied that the respondent is a person to whom any of paragraphs (a), (d), (e), or (i) of [section 7(1)](../1991/142-child-support-act-1991.md#DLM253518) of the Child Support Act 1991 applies, make any order specified under subsection (1) or subsection (2) of this section against the respondent.
 
 1968 No 62 s 53(1), (2), (3), (5)
 
 <details><summary>Amendment history</summary>
 
 - Section 78(1): replaced, on 1 July 1992, by section 11(1) of the Family Proceedings Amendment Act 1991 (1991 No 144).
+- Section 78(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 78(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 78(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(5)(a): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 78(5)(b): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 78(5)(b): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 78(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(6): amended, on 1 July 1992, by section 11(2) of the Family Proceedings Amendment Act 1991 (1991 No 144).
 
 </details>
@@ -1925,13 +1976,14 @@ the natural parent who has or has had the role of providing day-to-day care of t
 
 #### 80 Power of Family Court to make maintenance orders against natural parent
 
-Every application under [section 79](#DLM40870) shall be heard and determined in a Family Court.
+Every application under [section 79](#DLM40870) shall be heard and determined in the Family Court.
 
 1968 No 62 s 53(2)(b); 1975 No 70 s 2
 
 <details><summary>Amendment history</summary>
 
 - Section 80 heading: amended, on 1 February 2002, by [section 11](../2001/7-family-proceedings-amendment-act-2001.md#DLM88177) of the Family Proceedings Amendment Act 2001 (2001 No 7).
+- Section 80: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1978,7 +2030,7 @@ make an order directing the respondent to pay to the applicant, for such period 
 
 (4) No order made under this section shall continue in force for more than 6 months after the date on which it is made.
 
-(5) An order made under this section may be varied, suspended, discharged, or enforced in the same manner as if it were a final order of a Family Court.
+(5) An order made under this section may be varied, suspended, discharged, or enforced in the same manner as if it were a final order of the Family Court.
 
 1968 No 62 s 77; 1976 No 87 s 2; 1978 No 91 s 2
 
@@ -1989,6 +2041,7 @@ make an order directing the respondent to pay to the applicant, for such period 
 - Section 82(1): amended, on 1 July 1992, by section 13 of the Family Proceedings Amendment Act 1991 (1991 No 144).
 - Section 82(2): repealed, on 12 December 1983, by section 2 of the Family Proceedings Amendment Act 1983 (1983 No 73).
 - Section 82(3): repealed, on 12 December 1983, by section 2 of the Family Proceedings Amendment Act 1983 (1983 No 73).
+- Section 82(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2242,7 +2295,7 @@ Where any person by whom maintenance is payable under 2 or more maintenance orde
 
 #### 99 Discharge, variation, and suspension of maintenance orders
 
-(1) Where a Family Court or a District Court is satisfied that it ought to do so having regard to the principles of maintenance set out in [sections 62 to 66](#DLM40488) and in [section 81](#DLM40878), the court may from time to time, in respect of any maintenance order, make any of the following orders:
+(1) Where the Family Court or the District Court is satisfied that it ought to do so having regard to the principles of maintenance set out in [sections 62 to 66](#DLM40488) and in [section 81](#DLM40878), the court may from time to time, in respect of any maintenance order, make any of the following orders:
 
 - (a) an order discharging the maintenance order:
 - (b) an order varying or suspending the maintenance order:
@@ -2271,6 +2324,7 @@ whether or not the order has ceased to be in force.
 <details><summary>Amendment history</summary>
 
 - Section 99: replaced, on 1 July 1992, by section 17 of the Family Proceedings Amendment Act 1991 (1991 No 144).
+- Section 99(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2839,15 +2893,21 @@ Where—
 - (a) a maintenance order has been made against any person by any court in a Commonwealth or designated country; or
 - (b) a maintenance order made provisionally only against any person by any such court has been confirmed in a Commonwealth or designated country—
 
-the order may be registered in New Zealand by filing a certified copy in the office of a District Court in New Zealand in the prescribed manner.
+the order may be registered in New Zealand by filing a certified copy in the District Court in New Zealand in the prescribed manner.
 
 1968 No 62 s 62
+
+<details><summary>Amendment history</summary>
+
+- Section 136: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM41420"></a>
 
 #### 137 Setting aside of registration of order
 
-Where an order is registered in a District Court in New Zealand under [section 136](#DLM41419),—
+Where an order is registered in the District Court in New Zealand under [section 136](#DLM41419),—
 
 - (a) if in any case the court is satisfied, on the application of the person against whom the order applies, that the order is not an order to which that section applies, the court shall set aside the registration of the order; or
 - (b) if in the case of an order that is made in or consequent on an affiliation order the court, on the application of the person against whom the order applies, is satisfied—
@@ -2857,6 +2917,12 @@ Where an order is registered in a District Court in New Zealand under [section 1
 the court may set aside the registration of the order.
 
 1968 No 62 s 63
+
+<details><summary>Amendment history</summary>
+
+- Section 137: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM41421"></a>
 
@@ -2869,7 +2935,7 @@ the court may set aside the registration of the order.
 
 in any case where the maintenance order or the order varying the maintenance order, as the case may be, has been made provisionally only by a court in a Commonwealth or designated country and has no effect unless and until confirmed elsewhere.
 
-(2) Where a certified copy of an order to which this section applies, together with the depositions of witnesses and a statement of the grounds on which the order might have been opposed, has been transmitted to the Secretary, he shall cause those documents to be sent to a District Court for the hearing of proceedings for confirmation of the order.
+(2) Where a certified copy of an order to which this section applies, together with the depositions of witnesses and a statement of the grounds on which the order might have been opposed, has been transmitted to the Secretary, he shall cause those documents to be sent to the District Court for the hearing of proceedings for confirmation of the order.
 
 (3) On receipt of those documents by the court—
 
@@ -2897,6 +2963,7 @@ in any case where the maintenance order or the order varying the maintenance ord
 
 <details><summary>Amendment history</summary>
 
+- Section 138(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 138(2): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 138(3)(a): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 138(3)(b): amended, on 1 July 1994, by section 9 of the Family Proceedings Amendment Act 1994 (1994 No 32).
@@ -2913,7 +2980,7 @@ in any case where the maintenance order or the order varying the maintenance ord
 - (b) has no effect unless and until confirmed in New Zealand; and
 - (c) cancels, varies, or suspends a maintenance order that is made in New Zealand and is registered or confirmed in that Commonwealth or designated country.
 
-(2) Where a certified copy of any order to which this section applies, together with the depositions of witnesses, has been transmitted to the Secretary, he shall cause those documents to be sent to a District Court in New Zealand for the hearing of proceedings for confirmation of the order.
+(2) Where a certified copy of any order to which this section applies, together with the depositions of witnesses, has been transmitted to the Secretary, he shall cause those documents to be sent to the District Court in New Zealand for the hearing of proceedings for confirmation of the order.
 
 (3) On receipt of those documents by a court, summonses shall be issued to such persons as the District Court Judge directs.
 
@@ -2931,6 +2998,7 @@ in any case where the maintenance order or the order varying the maintenance ord
 
 <details><summary>Amendment history</summary>
 
+- Section 139(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 139(2): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 139(6): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 139(6): amended, on 1 July 1994, by section 10 of the Family Proceedings Amendment Act 1994 (1994 No 32).
@@ -2991,7 +3059,7 @@ in any case where the maintenance order or the order varying the maintenance ord
 
 #### 142 Discharge or variation of registered or confirmed order
 
-(1) If a maintenance order has been registered or confirmed in New Zealand, a District Court may, at any time, on the application of any person, make any of the following orders under [section 99](#DLM41229):
+(1) If a maintenance order has been registered or confirmed in New Zealand, the District Court may, at any time, on the application of any person, make any of the following orders under [section 99](#DLM41229):
 
 - (a) an order discharging a maintenance order:
 - (b) an order varying a maintenance order:
@@ -3023,7 +3091,7 @@ in any case where the maintenance order or the order varying the maintenance ord
 
 (4) Where, on the hearing of an application under subsection (1), it appears to the court to be necessary to remit the case to the court that made the maintenance order for the purpose of taking any further evidence, the court may so remit the case and adjourn the proceedings for the purpose.
 
-(5) Where a maintenance order has been either registered or confirmed in New Zealand, and at any time thereafter the person in whose favour the order was made and the respondent are resident in New Zealand, a District Court may on the application of any person make an order under [section 99](#DLM41229) substituting a new order for the registered or confirmed order.
+(5) Where a maintenance order has been either registered or confirmed in New Zealand, and at any time thereafter the person in whose favour the order was made and the respondent are resident in New Zealand, the District Court may on the application of any person make an order under [section 99](#DLM41229) substituting a new order for the registered or confirmed order.
 
 (6) An order under subsection (5) may be made in any case where the court considers it just, whether or not there would be jurisdiction to make an order by reason of [section 99](#DLM41229).
 
@@ -3034,12 +3102,14 @@ in any case where the maintenance order or the order varying the maintenance ord
 <details><summary>Amendment history</summary>
 
 - Section 142(1): replaced, on 15 November 2000, by [section 5](../2000/66-family-proceedings-amendment-act-2000.md#DLM76863) of the Family Proceedings Amendment Act 2000 (2000 No 66).
+- Section 142(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 142(1A): inserted, on 15 November 2000, by [section 5](../2000/66-family-proceedings-amendment-act-2000.md#DLM76863) of the Family Proceedings Amendment Act 2000 (2000 No 66).
 - Section 142(1B): inserted, on 15 November 2000, by [section 5](../2000/66-family-proceedings-amendment-act-2000.md#DLM76863) of the Family Proceedings Amendment Act 2000 (2000 No 66).
 - Section 142(2): replaced, on 18 May 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
 - Section 142(2A): inserted, on 18 May 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
 - Section 142(2B): inserted, on 18 May 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
 - Section 142(2C): inserted, on 18 May 2009, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
+- Section 142(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3063,7 +3133,7 @@ In [sections 142B to 142E](#DLM41441), **child maintenance order** means a maint
 
 #### 142B Discharge, variation, etc, of child maintenance order
 
-(1) A District Court may, at any time, on the application of any person, make any of the following orders:
+(1) The District Court may, at any time, on the application of any person, make any of the following orders:
 
 - (a) an order discharging a child maintenance order:
 - (b) an order varying a child maintenance order:
@@ -3088,6 +3158,7 @@ In [sections 142B to 142E](#DLM41441), **child maintenance order** means a maint
 <details><summary>Amendment history</summary>
 
 - Section 142B: inserted, on 15 November 2000, by [section 6](../2000/66-family-proceedings-amendment-act-2000.md#DLM76864) of the Family Proceedings Amendment Act 2000 (2000 No 66).
+- Section 142B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 142B(6): inserted, on 18 May 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
 
 </details>
@@ -3215,11 +3286,12 @@ Where the Secretary receives from the responsible authority in a Convention coun
 - (a) an application by a person who claims to be entitled to recover maintenance from a person who is for the time being residing in New Zealand; or
 - (b) an application for the variation, suspension, or discharge of an order made under this section—
 
-the Secretary shall cause the application, together with all relevant accompanying documents, to be sent to the Registrar of the District Court in New Zealand that is nearest to the place in New Zealand at which the respondent resides or is last known to have resided.
+the Secretary shall cause the application, together with all relevant accompanying documents, to be sent to the Registrar of the office of the District Court in New Zealand that is nearest to the place in New Zealand at which the respondent resides or is last known to have resided.
 
 <details><summary>Amendment history</summary>
 
 - Section 145: replaced, on 1 July 1992, by section 21 of the Family Proceedings Amendment Act 1991 (1991 No 144).
+- Section 145: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 145: amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
@@ -3228,7 +3300,7 @@ the Secretary shall cause the application, together with all relevant accompanyi
 
 #### 145A Treatment of applications for maintenance by applicants residing in Convention countries
 
-Where a Registrar of a District Court receives from the Secretary an application under this section, the Registrar shall (subject to [section 145J](#DLM41492)),—
+Where a Registrar of the District Court receives from the Secretary an application under this section, the Registrar shall (subject to [section 145J](#DLM41492)),—
 
 - (a) in the case of an application in respect of the maintenance of any person other than a child of the respondent, or an application made pursuant to any of [sections 78 to 81](#DLM40865), deal with the application in all respects as if it were an application for a maintenance order made to the court under [Part 6](#DLM40476), and that Part shall apply accordingly:
 - (b) in the case of an application in respect of the maintenance of any child of the respondent, deal with the application in accordance with [sections 145B to 145I](#DLM41466).
@@ -3236,6 +3308,7 @@ Where a Registrar of a District Court receives from the Secretary an application
 <details><summary>Amendment history</summary>
 
 - Section 145A: inserted, on 1 July 1992, by section 21 of the Family Proceedings Amendment Act 1991 (1991 No 144).
+- Section 145A: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 145A: amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
@@ -3348,11 +3421,12 @@ An application for a maintenance order in respect of a child may be made only—
 
 #### 145F Power of court to make maintenance orders in respect of children
 
-Every application under [section 145A(b)](#DLM41462) shall be heard and determined in a Family Court.
+Every application under [section 145A(b)](#DLM41462) shall be heard and determined in the Family Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 145F: inserted, on 1 July 1992, by section 21 of the Family Proceedings Amendment Act 1991 (1991 No 144).
+- Section 145F: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3360,7 +3434,7 @@ Every application under [section 145A(b)](#DLM41462) shall be heard and determin
 
 #### 145G Maintenance orders in respect of children
 
-(1) On hearing an application under [section 145A(b)](#DLM41462), a Family Court may, subject to subsections (2) and (9), make any 1 or more of the following orders:
+(1) On hearing an application under [section 145A(b)](#DLM41462), the Family Court may, subject to subsections (2) and (9), make any 1 or more of the following orders:
 
 - (a) an order directing the respondent to pay such periodical sum towards the future maintenance of the child as the court thinks fit:
 - (b) an order directing the respondent to pay such lump sum towards the future maintenance of the child as the court thinks fit:
@@ -3396,6 +3470,7 @@ Every application under [section 145A(b)](#DLM41462) shall be heard and determin
 <details><summary>Amendment history</summary>
 
 - Section 145G: inserted, on 1 July 1992, by section 21 of the Family Proceedings Amendment Act 1991 (1991 No 144).
+- Section 145G(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 145G(2): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 145G(2)(b): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 145G(9): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
@@ -3431,11 +3506,12 @@ Every application under [section 145A(b)](#DLM41462) shall be heard and determin
 
 (2) No order made under this section shall continue in force for more than 6 months after the date on which it is made.
 
-(3) An order made under this section may be varied, suspended, discharged, or enforced in the same manner as if it were a final order of a Family Court.
+(3) An order made under this section may be varied, suspended, discharged, or enforced in the same manner as if it were a final order of the Family Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 145I: inserted, on 1 July 1992, by section 21 of the Family Proceedings Amendment Act 1991 (1991 No 144).
+- Section 145I(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3471,9 +3547,9 @@ Every application under [section 145A(b)](#DLM41462) shall be heard and determin
 
 #### 146 Provisions where service not effected
 
-(1) Where the Registrar of a District Court is unable to comply with the requirements as to service in [section 145J(1)](#DLM41492), the Registrar shall—
+(1) Where the Registrar of the District Court is unable to comply with the requirements as to service in [section 145J(1)](#DLM41492), the Registrar shall—
 
-- (a) send the documents received under [section 145A](#DLM41462) to the Registrar of any other District Court which the Registrar has reason to believe is nearest to the place in New Zealand at which the respondent then resides; or
+- (a) send the documents received under [section 145A](#DLM41462) to the Registrar at the office of the court that the Registrar has reason to believe is nearest to the place in New Zealand at which the respondent then resides; or
 - (b) send the documents received under [section 145A](#DLM41462) back to the Secretary together with a statement that the present whereabouts of the respondent are unknown.
 
 (2) Where a Registrar receives documents under subsection (1)(a), the provisions of subsection (1) and of [sections 145A](#DLM41462) and [145J](#DLM41492) shall have effect accordingly.
@@ -3483,6 +3559,8 @@ Every application under [section 145A(b)](#DLM41462) shall be heard and determin
 <details><summary>Amendment history</summary>
 
 - Section 146: replaced, on 1 July 1992, by section 21 of the Family Proceedings Amendment Act 1991 (1991 No 144).
+- Section 146(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 146(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 146(1)(b): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 146(3): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -3526,14 +3604,14 @@ Every application under [section 145A(b)](#DLM41462) shall be heard and determin
 
 #### 147 Provisional orders for confirmation overseas
 
-(1) On an application to a District Court in New Zealand for a maintenance order against a person who is proved—
+(1) On an application to the District Court in New Zealand for a maintenance order against a person who is proved—
 
 - (a) to be resident in a country outside New Zealand; or
 - (b) to have left New Zealand with the intention of residing in a country outside New Zealand—
 
 the court may, in the absence of that person, where after hearing the evidence it is satisfied of the truth of the matters stated in the application, make a provisional order which shall have no effect unless and until confirmed by a competent court in a place outside New Zealand.
 
-(2) Where a District Court in New Zealand has notice that a maintenance order made in New Zealand has been registered in a country outside New Zealand and it appears that the respondent is not resident in New Zealand, the court may, in any case where it has ground to make an order varying or extending the maintenance order, make instead a provisional order which shall have no effect unless and until confirmed by a competent court in a place outside New Zealand.
+(2) Where the District Court in New Zealand has notice that a maintenance order made in New Zealand has been registered in a country outside New Zealand and it appears that the respondent is not resident in New Zealand, the court may, in any case where it has ground to make an order varying or extending the maintenance order, make instead a provisional order which shall have no effect unless and until confirmed by a competent court in a place outside New Zealand.
 
 (3) No provisional order shall be made under this section unless—
 
@@ -3566,6 +3644,8 @@ the court may, in the absence of that person, where after hearing the evidence i
 
 <details><summary>Amendment history</summary>
 
+- Section 147(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 147(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 147(3)(b): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 147(3)(b): amended, on 1 July 1994, by section 12 of the Family Proceedings Amendment Act 1994 (1994 No 32).
 - Section 147(4): repealed, on 1 July 1992, by section 22 of the Family Proceedings Amendment Act 1991 (1991 No 144).
@@ -3611,7 +3691,7 @@ the court may, in the absence of that person, where after hearing the evidence i
 
 and that other person is for the time being subject to the jurisdiction of that Convention country, the first person may apply to the Secretary, in accordance with this section, to have the first person's claim for the recovery of maintenance from that other person transmitted to that Convention country.
 
-(2) An application to the Secretary under subsection (1) shall be made through the Registrar of a District Court, who shall—
+(2) An application to the Secretary under subsection (1) shall be made through a Registrar of the District Court, who shall—
 
 - (a) assist the applicant in completing an application that will comply with the requirements of the law and practice of the Convention country; and
 - (b) send the application to the Secretary, together with such other documents (if any) as are required by that law and practice.
@@ -3621,17 +3701,20 @@ and that other person is for the time being subject to the jurisdiction of that 
 - (a) the application is not made in good faith; or
 - (b) the application does not comply with the requirements of the law applied by that Convention country.
 
-(4) The Secretary may request the Registrar of a District Court to provide such information relating to the application as may be specified in the request, and it shall be the duty of the court to furnish the Secretary with the information that he requires.
+(4) The Secretary may request a Registrar of the District Court to provide such information relating to the application as may be specified in the request, and it shall be the duty of the court to furnish the Secretary with the information that he requires.
 
-(5) Nothing in this section shall limit the jurisdiction of a District Court to make an order under [section 157](#DLM41827) against a person who is absent from New Zealand.
+(5) Nothing in this section shall limit the jurisdiction of the District Court to make an order under [section 157](#DLM41827) against a person who is absent from New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Section 149(1): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 149(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 149(2): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 149(2)(b): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 149(3): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 149(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 149(4): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 149(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3823,7 +3906,7 @@ A minor may bring and continue or defend any proceedings under this Act, and an 
 
 #### 160 Applications may be heard together
 
-(1) An application under this Act may be joined with an application under the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), and, subject to any rules of procedure made under this Act or under the [Family Courts Act 1980](161-family-courts-act-1980.md#DLM42253), it shall not be necessary to file separate applications.
+(1) An application under this Act may be joined with an application under the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944), and, subject to any rules of procedure made under this Act or under the [Family Court Act 1980](161-family-courts-act-1980.md#DLM42253), it shall not be necessary to file separate applications.
 
 (2) A court may hear and determine any proceedings before it under this Act in conjunction with any other proceedings under this Act or under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or under the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) in any case where—
 
@@ -3836,6 +3919,7 @@ A minor may bring and continue or defend any proceedings under this Act, and an 
 
 <details><summary>Amendment history</summary>
 
+- Section 160(1): amended, on 1 March 2017, by [section 261](161-family-courts-act-1980.md#DLM42253) of the District Court Act 2016 (2016 No 49).
 - Section 160(1): amended, on 31 March 2014, by [section 7](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617022) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 160(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 160(1): amended, on 1 February 2002, by [section 15](../2001/7-family-proceedings-amendment-act-2001.md#DLM88181) of the Family Proceedings Amendment Act 2001 (2001 No 7).
@@ -3890,7 +3974,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (1) The fees and expenses of a lawyer appointed under [section 162](#DLM41840) or [162A](#DLM6029205) must—
 
-- (a) be determined in accordance with regulations made under [section 16D](161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
 (2) An invoice rendered by a lawyer appointed under [section 162](#DLM41840) or [162A](#DLM6029205) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
@@ -3907,6 +3991,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 162B: inserted, on 31 March 2014, by [section 8](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617023) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 162B(1)(a): amended, on 1 March 2017, by [section 261](161-family-courts-act-1980.md#DLM42253) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3949,9 +4034,9 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 162D Enforcement of orders made under section 162C
 
-(1) The amount that a party is ordered to reimburse under [section 162C](#DLM6029207) is a debt due to the Crown by that party and may be enforced in a District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
+(1) The amount that a party is ordered to reimburse under [section 162C](#DLM6029207) is a debt due to the Crown by that party and may be enforced in the District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
 
-(2) Despite [section 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 or [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, no court fee is payable by a person who seeks to enforce, on behalf of the Crown, an order referred to in subsection (1), but the fee that would otherwise be payable—
+(2) Despite [section 219](../2016/49-district-court-act-2016.md#DLM6942616) or [230](../2016/49-district-court-act-2016.md#DLM6942631) of the District Court Act 2016 or [section 156](../2016/48-senior-courts-act-2016.md#DLM5759513) of the Senior Courts Act 2016, no court fee is payable by a person who seeks to enforce, on behalf of the Crown, an order referred to in subsection (1), but the fee that would otherwise be payable—
 
 - (a) is to be added to the amount sought to be enforced; and
 - (b) must be paid to the Registrar of the court out of any proceeds that result from the enforcement.
@@ -3961,6 +4046,8 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 162D: inserted, on 31 March 2014, by [section 8](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617023) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 162D(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 162D(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3968,11 +4055,18 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 163 Vexatious proceedings
 
-(1) A District Court or Family Court may dismiss any proceedings before it under this Act if it is satisfied that they are frivolous or vexatious or an abuse of the procedure of the court.
+(1) The District Court or the Family Court may dismiss any proceedings before it under this Act if it is satisfied that they are frivolous or vexatious or an abuse of the procedure of the court.
 
-(2) A District Court or Family Court may, if it is satisfied that a person has persistently instituted vexatious proceedings under this Act or any former Act (whether against the same person or against different persons), after giving the first-mentioned person an opportunity of being heard, order that no proceedings under this Act, or no such proceedings of any specified kind or against any specified person, shall be commenced by the first-mentioned person without the leave of the court.
+(2) The District Court or the Family Court may, if it is satisfied that a person has persistently instituted vexatious proceedings under this Act or any former Act (whether against the same person or against different persons), after giving the first-mentioned person an opportunity of being heard, order that no proceedings under this Act, or no such proceedings of any specified kind or against any specified person, shall be commenced by the first-mentioned person without the leave of the court.
 
 1968 No 62 s 113
+
+<details><summary>Amendment history</summary>
+
+- Section 163(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 163(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM41847"></a>
 
@@ -3990,7 +4084,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 165 Power of District Court or Family Court to call witnesses
 
-(1) In any proceedings before it under this Act (not being criminal proceedings) a District Court or Family Court may of its own motion call as a witness any person whose evidence may in its opinion be of assistance to the court.
+(1) In any proceedings before it under this Act (not being criminal proceedings) the District Court or the Family Court may of its own motion call as a witness any person whose evidence may in its opinion be of assistance to the court.
 
 (2) The power conferred by subsection (1) shall include power to call as a witness any party to the proceedings or the spouse or civil union partner of any party to the proceedings.
 
@@ -4009,6 +4103,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 <details><summary>Amendment history</summary>
 
+- Section 165(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 165(2): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 165(4): replaced, on 31 March 2014, by [section 9](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617037) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 165(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -4060,14 +4155,16 @@ Every question of fact arising in any proceedings under this Act (not being crim
 
 #### 169 Publication of reports of proceedings
 
-[Sections 11B to 11D](161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act (other than criminal proceedings under [section 130](#DLM41405))—
+[Sections 11B to 11D](161-family-courts-act-1980.md#DLM2061203) of the Family Court Act 1980 apply to the publication of a report of any proceedings under this Act (other than criminal proceedings under [section 130](#DLM41405))—
 
-- (a) in a Family Court:
+- (a) in the Family Court:
 - (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
 - Section 169: replaced, on 18 May 2009, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/79-family-proceedings-amendment-act-2008.md) of the Family Proceedings Amendment Act 2008 (2008 No 79).
+- Section 169: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 169(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4075,9 +4172,15 @@ Every question of fact arising in any proceedings under this Act (not being crim
 
 #### 170 Orders by consent
 
-In any proceedings before it under this Act (not being proceedings under [Part 4](#DLM40259)), a District Court or a Family Court may make any order under this Act by the consent of all of the parties to the proceedings.
+In any proceedings before it under this Act (not being proceedings under [Part 4](#DLM40259)), the District Court or the Family Court may make any order under this Act by the consent of all of the parties to the proceedings.
 
 1968 No 62 s 120
+
+<details><summary>Amendment history</summary>
+
+- Section 170: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM41861"></a>
 
@@ -4085,7 +4188,7 @@ In any proceedings before it under this Act (not being proceedings under [Part 4
 
 (1) Subject to any other provision in this Act, the court, on the hearing of any proceedings before it under this Act, may make such order as to costs as it thinks fit.
 
-(2) An order made by a District Court or Family Court under subsection (1) shall be enforceable in the same manner as money ordered to be paid by a maintenance order under this Act, and all the provisions of this Act as to recovery of such money shall apply.
+(2) An order made by the District Court or the Family Court under subsection (1) shall be enforceable in the same manner as money ordered to be paid by a maintenance order under this Act, and all the provisions of this Act as to recovery of such money shall apply.
 
 (3) This section is subject to [section 162B](#DLM6029206).
 
@@ -4093,6 +4196,7 @@ In any proceedings before it under this Act (not being proceedings under [Part 4
 
 <details><summary>Amendment history</summary>
 
+- Section 171(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 171(3): inserted, on 31 March 2014, by [section 10](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617038) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 
 </details>
@@ -4101,9 +4205,15 @@ In any proceedings before it under this Act (not being proceedings under [Part 4
 
 #### 172 Dismissal of application in District Court or Family Court no bar to further proceedings
 
-Neither the dismissal of an application under this Act by a District Court or a Family Court nor the refusal of a District Court or a Family Court to make an order under this Act shall be a bar to the making of a further application in the same matter and against the same or any other respondent by the same or any other applicant.
+Neither the dismissal of an application under this Act by the District Court or the Family Court nor the refusal of the District Court or the Family Court to make an order under this Act shall be a bar to the making of a further application in the same matter and against the same or any other respondent by the same or any other applicant.
 
 1968 No 62 s 122
+
+<details><summary>Amendment history</summary>
+
+- Section 172: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM41863"></a>
 
@@ -4123,9 +4233,9 @@ Neither the dismissal of an application under this Act by a District Court or a 
 
 <a id="DLM41865"></a>
 
-#### 174 Appeals from decisions of District Courts and Family Courts
+#### 174 Appeals from decisions of District Court and Family Court
 
-(1AA) This subsection applies to a decision of a Family Court or District Court, in proceedings under this Act, to—
+(1AA) This subsection applies to a decision of the Family Court or the District Court, in proceedings under this Act, to—
 
 - (a) make or refuse to make an order; or
 - (b) dismiss the proceedings; or
@@ -4140,13 +4250,13 @@ Neither the dismissal of an application under this Act by a District Court or a 
   - (i) [section 162](#DLM41840) to appoint a lawyer to represent a child; or
   - (ii) [section 162A](#DLM6029205) to appoint, or to direct the Registrar of the court to appoint, a lawyer to assist the court.
 
-(1B) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(1B) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(2) On the *ex parte* application of the appellant, the District Court may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
+(2) On the *ex parte* application of the appellant, the District Court may order that the appellant must not be required under [section 126(1)](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 to give the Registrar of the High Court security for costs.
 
 (2A) Subsection (2) overrides subsection (1A).
 
-(3) Notwithstanding subsection (1), where an order dissolving a marriage or civil union is made by a Family Court or a Registrar in undefended proceedings, no appeal shall lie to the High Court against the order.
+(3) Notwithstanding subsection (1), where an order dissolving a marriage or civil union is made by the Family Court or a Registrar in undefended proceedings, no appeal shall lie to the High Court against the order.
 
 (3A) Subsection (3) overrides subsection (1).
 
@@ -4168,15 +4278,18 @@ Neither the dismissal of an application under this Act by a District Court or a 
 
 <details><summary>Amendment history</summary>
 
+- Section 174 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 174(1AA): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 174(1AA): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 174(1AA): amended, on 31 March 2014, by [section 11(1)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 174(1): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 174(1): amended, on 31 March 2014, by [section 11(2)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 174(1A): replaced, on 31 March 2014, by [section 11(3)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
-- Section 174(1B): inserted, on 31 March 2014, by [section 11(3)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
-- Section 174(1B): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 174(1B): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 174(2): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 174(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 174(2A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 174(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 174(3): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 174(3): amended, on 1 July 1994, by section 14 of the Family Proceedings Amendment Act 1994 (1994 No 32).
 - Section 174(3A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
@@ -4194,7 +4307,7 @@ Neither the dismissal of an application under this Act by a District Court or a 
 
 (1) Subject to subsections (2) to (5), a party to any proceedings under this Act before the High Court (other than proceedings on an appeal under [section 174](#DLM41865)) may appeal to the Court of Appeal, against any order or decision of the court or of a Judge of the court, within 28 days after the making of the order or decision.
 
-(2) Where an order dissolving a marriage or civil union is made in the High Court under [section 34](#DLM40287) or [section 39(4)](#DLM40403) in any proceedings that have been transferred to that court under [section 14](161-family-courts-act-1980.md#DLM42291) of the Family Courts Act 1980, [section 42](#DLM40414) of this Act shall apply in respect of that order and shall have effect as if, for the words “High Court”, there were substituted the words “Court of Appeal”.
+(2) Where an order dissolving a marriage or civil union is made in the High Court under [section 34](#DLM40287) or [section 39(4)](#DLM40403) in any proceedings that have been transferred to that court under [section 14](161-family-courts-act-1980.md#DLM42291) of the Family Court Act 1980, [section 42](#DLM40414) of this Act shall apply in respect of that order and shall have effect as if, for the words “High Court”, there were substituted the words “Court of Appeal”.
 
 (3) Notwithstanding subsection (1), where an order dissolving a marriage or civil union is made by the High Court in undefended proceedings, no appeal shall lie to the Court of Appeal against the order.
 
@@ -4208,6 +4321,7 @@ Neither the dismissal of an application under this Act by a District Court or a 
 
 <details><summary>Amendment history</summary>
 
+- Section 175(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 175(2): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 175(3): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 175(3): amended, on 1 October 1981, by section 3(1) of the Family Proceedings Amendment Act 1981 (1981 No 64).
@@ -4319,9 +4433,9 @@ provided that the incidence of any such payments in respect of which security ha
 
 #### 182 Court may make orders as to settled property, etc
 
-(1) On, or within a reasonable time after, the making of an order under [Part 4](#DLM40259) of this Act or a final decree under Part 2 or Part 4 of the Matrimonial Proceedings Act 1963, a Family Court may inquire into the existence of any agreement between the parties to the marriage or civil union for the payment of maintenance or relating to the property of the parties or either of them, or any ante-nuptial or post-nuptial settlement made on the parties, and may make such orders with reference to the application of the whole or any part of any property settled or the variation of the terms of any such agreement or settlement, either for the benefit of the children of the marriage or civil union or of the parties to the marriage or civil union or either of them, as the court thinks fit.
+(1) On, or within a reasonable time after, the making of an order under [Part 4](#DLM40259) of this Act or a final decree under Part 2 or Part 4 of the Matrimonial Proceedings Act 1963, the Family Court may inquire into the existence of any agreement between the parties to the marriage or civil union for the payment of maintenance or relating to the property of the parties or either of them, or any ante-nuptial or post-nuptial settlement made on the parties, and may make such orders with reference to the application of the whole or any part of any property settled or the variation of the terms of any such agreement or settlement, either for the benefit of the children of the marriage or civil union or of the parties to the marriage or civil union or either of them, as the court thinks fit.
 
-(2) Where an order under [Part 4](#DLM40259) of this Act, or a final decree under Part 2 or Part 4 of the Matrimonial Proceedings Act 1963, has been made and the parties have entered into an agreement for the payment of maintenance, a Family Court may at any time, on the application of either party or of the personal representative of the party liable for the payments under the agreement, cancel or vary the agreement or remit any arrears due under the agreement.
+(2) Where an order under [Part 4](#DLM40259) of this Act, or a final decree under Part 2 or Part 4 of the Matrimonial Proceedings Act 1963, has been made and the parties have entered into an agreement for the payment of maintenance, the Family Court may at any time, on the application of either party or of the personal representative of the party liable for the payments under the agreement, cancel or vary the agreement or remit any arrears due under the agreement.
 
 (3) In the exercise of its discretion under this section, the court may take into account the circumstances of the parties and any change in those circumstances since the date of the agreement or settlement and any other matters which the court considers relevant.
 
@@ -4335,8 +4449,10 @@ provided that the incidence of any such payments in respect of which security ha
 
 <details><summary>Amendment history</summary>
 
+- Section 182(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 182(1): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 182(1): amended, on 23 November 1982, by section 2(1) of the Family Proceedings Amendment Act 1982 (1982 No 70).
+- Section 182(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 182(2): amended, on 23 November 1982, by section 2(2) of the Family Proceedings Amendment Act 1982 (1982 No 70).
 - Section 182(4): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 182(5): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
@@ -4462,11 +4578,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 188 Rules of procedure
 
-(1) Subject to [Part 9](#DLM41821), the Governor-General may from time to time, by Order in Council, make rules regulating the practice and procedure of District Courts in proceedings under this Act.
+(1) Subject to [Part 9](#DLM41821), the Governor-General may from time to time, by Order in Council, make rules regulating the practice and procedure of the District Court in proceedings under this Act.
 
-(1A) Subject to [Part 9](#DLM41821), rules may be made under [section 16A](161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980 regulating the practice and procedure of Family Courts in proceedings under this Act.
+(1A) Subject to [Part 9](#DLM41821), rules may be made under [section 16A](161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 regulating the practice and procedure of the Family Court in proceedings under this Act.
 
-(2) Without limiting the generality of the powers conferred by subsection (1) or [section 16A](161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980, rules made under either of those provisions may:
+(2) Without limiting the generality of the powers conferred by subsection (1) or [section 16A](161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980, rules made under either of those provisions may:
 
 - (a) prescribe such forms as are necessary for the purposes of this Act:
 - (b) prescribe the costs and charges to be paid by one party in the proceedings to the other party, in addition to money paid out of pocket:
@@ -4482,8 +4598,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
+- Section 188(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 188(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 189(1A): inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 188(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 188(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 189(2): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 
 </details>
@@ -4813,7 +4932,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Family Proceedings Amendment Act (No 2) 2013](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617003) (2013 No 80)
 
