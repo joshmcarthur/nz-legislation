@@ -9,9 +9,9 @@ assent: "1952-10-22"
 
 # Land Transfer Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2015-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 23 October 1952
 
@@ -5018,12 +5018,13 @@ In the conduct of actions and proceedings under this Act in any court the same r
 
 #### 224 Rules of procedure
 
-Rules may be made in manner provided by the Judicature Amendment Act 1930 for regulating proceedings in the High Court under this Act.
+Rules may be made in manner provided by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) for regulating proceedings in the High Court under this Act.
 
 1915 No 35 s 207
 
 <details><summary>Amendment history</summary>
 
+- Section 224: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 224: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -6413,7 +6414,7 @@ If upon a requisition in writing made by the Registrar for any purpose mentioned
 
 #### 19 Instruments may be lodged although relative folium of register not reconstructed
 
-Until a folium of the new register is made in respect of any parcel of land the Registrar shall accept for registration or lodgment every instrument or document relating to such parcel of land that appears to be in order and that could have been registered or lodged if the old register had not been destroyed. He shall file and index every such instrument or document, and upon the making of a folium of the new register for such parcel of land he shall deal in the usual manner with all such instruments or documents that are then found to be in order affecting such parcel of land, in such a manner as to preserve their relative priorities in accordance with the provisions of the principal Act and of this Act.
+Until a folium of the new register is made in respect of any parcel of land the Registrar shall accept for registration or lodgement every instrument or document relating to such parcel of land that appears to be in order and that could have been registered or lodged if the old register had not been destroyed. He shall file and index every such instrument or document, and upon the making of a folium of the new register for such parcel of land he shall deal in the usual manner with all such instruments or documents that are then found to be in order affecting such parcel of land, in such a manner as to preserve their relative priorities in accordance with the provisions of the principal Act and of this Act.
 
 #### 20 Providing for copies of plans to be filed, without fees
 
@@ -7547,6 +7548,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Land Transfer Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) (2015 No 82)
 
