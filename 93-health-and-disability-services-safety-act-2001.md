@@ -9,15 +9,15 @@ assent: "2001-11-30"
 
 # Health and Disability Services (Safety) Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 30 November 2001
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -855,7 +855,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 - (a) why it has been served; and
 - (b) the day on which it takes effect; and
-- (c) that the provider may challenge it in a District Court under [section 51](#DLM120593).
+- (c) that the provider may challenge it in the District Court under [section 51](#DLM120593).
 
 (3) Unless the Director-General is satisfied that it is necessary in the public interest for the order to take effect earlier, the day on which it takes effect must be at least 21 days after the day on which it is served.
 
@@ -875,6 +875,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 <details><summary>Amendment history</summary>
 
 - Section 48(1)(b)(iii): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 48(2)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -899,7 +900,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 - (a) the place to which it relates; and
 - (b) why it has been served; and
 - (c) the day on which it takes effect; and
-- (d) that the provider may challenge it in a District Court under [section 51](#DLM120593).
+- (d) that the provider may challenge it in the District Court under [section 51](#DLM120593).
 
 (3) Unless the Director-General is satisfied that it is necessary in the public interest for the order to take effect earlier, the day on which it takes effect must be at least 21 days after the day on which it is served.
 
@@ -919,6 +920,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 <details><summary>Amendment history</summary>
 
 - Section 49(1)(c)(iii): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 49(2)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -942,15 +944,23 @@ The Director-General may revoke a cessation order or a closing order if satisfie
 
 #### 51 Rights of appeal
 
-(1) A person may appeal to a District Court against the cancellation under [section 30](#DLM120563) of the person's certification to provide health care services of any kind.
+(1) A person may appeal to the District Court against the cancellation under [section 30](#DLM120563) of the person's certification to provide health care services of any kind.
 
-(2) An auditing agency may appeal to a District Court against the cancellation under [section 37(1)](#DLM120572) of the agency's designation.
+(2) An auditing agency may appeal to the District Court against the cancellation under [section 37(1)](#DLM120572) of the agency's designation.
 
-(3) A person in respect of whom a cessation order or a closing order is served may appeal to a District Court against it.
+(3) A person in respect of whom a cessation order or a closing order is served may appeal to the District Court against it.
 
 (4) An appeal against a cessation order or a closing order must be brought within 14 days after it is served.
 
 (5) The court's decision is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 51(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 51(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM120594"></a>
 
@@ -1647,13 +1657,15 @@ This is a reprint of the Health and Disability Services (Safety) Act 2001 that i
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
