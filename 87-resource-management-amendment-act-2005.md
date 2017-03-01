@@ -9,9 +9,15 @@ assent: "2005-08-09"
 
 # Resource Management Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/87-resource-management-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/87/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/87-resource-management-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/87/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 9 August 2005
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -121,8 +127,6 @@ The purpose of this Act is to amend the [Resource Management Act 1991](../1991/6
 >   - (ii) a statutory body; and
 >   - (iii) the Crown
 
-.
-
 (2) The definition of **declaration** in section [2](../1991/69-resource-management-act-1991.md#DLM230272) of the principal Act is amended by adding the words “or section 313A”.
 
 <a id="DLM359926"></a>
@@ -140,8 +144,6 @@ Section [10(2)](../1991/69-resource-management-act-1991.md#DLM231927) of the pri
 (2) Section [24](../1991/69-resource-management-act-1991.md#DLM232535) of the principal Act is amended by repealing paragraph [(c)](../1991/69-resource-management-act-1991.md#DLM232535), and substituting the following paragraph:
 
 > - (c) the making of decisions under section 141A on whether and, if relevant, how to intervene in a matter:
-
-.
 
 <a id="DLM359928"></a>
 
@@ -225,8 +227,6 @@ Section [29(1)](../1991/69-resource-management-act-1991.md#DLM232556) of the pri
 
 > - (c) the making of decisions under section 141A on whether and, if relevant, how to intervene in a matter:
 
-.
-
 <a id="DLM359935"></a>
 
 #### 11 Functions of regional councils under this Act
@@ -234,8 +234,6 @@ Section [29(1)](../1991/69-resource-management-act-1991.md#DLM232556) of the pri
 (1) Section [30(1)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by inserting, after paragraph [(c)](../1991/69-resource-management-act-1991.md#DLM232560), the following paragraph:
 
 > - (ca) the investigation of land for the purposes of identifying and monitoring contaminated land:
-
-.
 
 (2) Section [30(1)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by inserting, after paragraph [(f)](../1991/69-resource-management-act-1991.md#DLM232574), the following paragraphs:
 
@@ -248,13 +246,9 @@ Section [29(1)](../1991/69-resource-management-act-1991.md#DLM232556) of the pri
 >   - (i) the establishment of rules in a regional coastal plan to allocate the taking or use of heat or energy from open coastal water:
 >   - (ii) the establishment of a rule in a regional coastal plan to allocate space in a coastal marine area under Part 7A:
 
-.
-
 (3) Section [30(1)](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by inserting, after paragraph [(ga)](../1991/69-resource-management-act-1991.md#DLM232560), the following paragraph:
 
 > - (gb) the strategic integration of infrastructure with land use through objectives, policies, and methods:
-
-.
 
 (4) Section [30](../1991/69-resource-management-act-1991.md#DLM232560) of the principal Act is amended by adding the following subsection:
 
@@ -276,8 +270,6 @@ Section [29(1)](../1991/69-resource-management-act-1991.md#DLM232556) of the pri
 Section [31(1)(b)](../1991/69-resource-management-act-1991.md#DLM232574) of the principal Act is amended by inserting, after subparagraph [(ii)](../1991/69-resource-management-act-1991.md#DLM232574), the following subparagraph:
 
 > - (iia) the prevention or mitigation of any adverse effects of the development, subdivision, or use of contaminated land:
-
-.
 
 <a id="DLM359937"></a>
 
@@ -304,8 +296,6 @@ Section [34A](../1991/69-resource-management-act-1991.md#DLM233006) of the princ
 Section [35(5)](../1991/69-resource-management-act-1991.md#DLM233009) of the principal Act is amended by inserting, after paragraph [(a)](../1991/69-resource-management-act-1991.md#DLM233009), the following paragraph:
 
 > - (aa) copies of all material incorporated by reference in any plan or proposed plan under Part 3 of Schedule 1; and
-
-.
 
 <a id="DLM359940"></a>
 
@@ -358,8 +348,6 @@ The principal Act is amended by inserting, after section [35](../1991/69-resourc
 >   - (i) the review is carried out at the request of the consent holder; or
 >   - (ii) the review is carried out under section 128(1)(a); or
 >   - (iii) the review is carried out under section 128(1)(c):
-
-.
 
 (4) Section [36(6)](../1991/69-resource-management-act-1991.md#DLM233023) of the principal Act is amended by omitting the expression “357 and”, and substituting the expression “357B to”.
 
@@ -573,8 +561,6 @@ Section [43(1)(a)](../1991/69-resource-management-act-1991.md#DLM233303) of the 
 (2) Section [43A(1)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by repealing paragraph [(b)](../1991/69-resource-management-act-1991.md#DLM233307), and substituting the following paragraph:
 
 > - (b) allow an activity:
-
-.
 
 (3) Section [43A(1)(c)](../1991/69-resource-management-act-1991.md#DLM233307) and [(d)](../1991/69-resource-management-act-1991.md#DLM233307) of the principal Act is amended by omitting the words “the regulations” in both places where they appear, and substituting in each place the words “a national environmental standard”.
 
@@ -1025,8 +1011,6 @@ Section [77B(2)](../1991/69-resource-management-act-1991.md#DLM233801) of the pr
 > - (a) a resource consent is required for the activity; and
 > - (aa) the consent authority must grant the resource consent, unless it has insufficient information to determine whether or not the activity is a controlled activity; and
 
-.
-
 <a id="DLM360102"></a>
 
 #### 49 Circumstances when further review required
@@ -1325,8 +1309,6 @@ Section [104A](../1991/69-resource-management-act-1991.md#DLM234363) of the prin
 
 > - (a) must grant the resource consent, unless it has insufficient information to determine whether or not the activity is a controlled activity; and
 
-.
-
 <a id="DLM360120"></a>
 
 #### 61 Implementation of regulations made under section 43
@@ -1355,8 +1337,6 @@ Section [113(1)](../1991/69-resource-management-act-1991.md#DLM234856) of the pr
 > - (ac) the principal issues that were in contention; and
 > - (ad) a summary of the evidence heard; and
 > - (ae) the main findings of fact; and
-
-.
 
 <a id="DLM360122"></a>
 
@@ -1596,8 +1576,6 @@ The principal Act is amended by repealing section [137](../1991/69-resource-mana
 The principal Act is amended by repealing the heading above section [139](../1991/69-resource-management-act-1991.md#DLM235278), and substituting the following heading:
 
 > *Certificates of compliance or existing use*
-
-.
 
 <a id="DLM360142"></a>
 
@@ -2157,8 +2135,6 @@ The principal Act is amended by inserting, after section [251](../1991/69-resour
 
 > - (aa) may have 1 or more Deputy Registrars; and
 
-.
-
 (2) Section [260(2)](../1991/69-resource-management-act-1991.md#DLM237697) of the principal Act is amended by inserting, after the word “Registrar”, the words, “, a Deputy Registrar,”.
 
 (3) Section [260](../1991/69-resource-management-act-1991.md#DLM237697) of the principal Act is amended by inserting, after subsection [(2)](../1991/69-resource-management-act-1991.md#DLM237697), the following subsection:
@@ -2343,12 +2319,18 @@ OIC
 
 > (2) In relation to whether a decision made by a consent authority under section 93 or section 94 to notify or not to notify an application for a resource consent was unauthorised or otherwise invalid,—
 >
-> - (a) no application for review under Part 1 of the Judicature Amendment Act 1972 may be made; and
+> - (a) no application for review under the Judicial Review Procedure Act 2016 may be made; and
 > - (b) no proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, may be heard by the High Court.
 
 OIC
 
 [s 296(2)](../1991/69-resource-management-act-1991.md#DLM230264)
+
+<details><summary>Amendment history</summary>
+
+- Section 108(2): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 <a id="DLM360603"></a>
 
@@ -2404,8 +2386,6 @@ Section [307](../1991/69-resource-management-act-1991.md#DLM238501) of the princ
 >   - (i) contrary to section 75(3), does not, or is not likely to, give effect to a provision or proposed provision of a national policy statement, New Zealand coastal policy statement, or regional policy statement; or
 >   - (ii) contrary to section 75(4), is, or is likely to be, inconsistent with a water conservation order or a regional plan for any matter specified in section 30(1); or
 
-.
-
 (2) Section [310(g)](../1991/69-resource-management-act-1991.md#DLM238510) of the principal Act is amended by adding the word “; or”.
 
 OIC
@@ -2415,8 +2395,6 @@ OIC
 (3) Section [310](../1991/69-resource-management-act-1991.md#DLM238510) of the principal Act is amended by inserting, after paragraph [(g)](../1991/69-resource-management-act-1991.md#DLM238510), the following paragraph:
 
 > - (ga) whether a decision made by a consent authority under section 93 or section 94 to notify or not to notify an application for a resource consent was unauthorised or otherwise invalid; or
-
-.
 
 OIC
 
@@ -2635,8 +2613,6 @@ Section [360(1)](../1991/69-resource-management-act-1991.md#DLM239372) of the pr
 
 > - (hi) prescribing criteria for the exercise, in a particular hearing or class of hearing, of any of the powers specified in sections 41B and 41C:
 
-.
-
 <a id="DLM360634"></a>
 
 #### 128 Transitional provisions for public utilities
@@ -2654,8 +2630,6 @@ Section [375(1)(a)](../1991/69-resource-management-act-1991.md#DLM239834) of the
 (2) Schedule [4](../1991/69-resource-management-act-1991.md#DLM242008) of the principal Act is amended by repealing clause [1(h)](../1991/69-resource-management-act-1991.md#DLM242009), and substituting the following paragraph:
 
 > - (h) identification of the persons affected by the proposal, the consultation undertaken, if any, and any response to the views of any person consulted:
-
-.
 
 (3) Schedule [4](../1991/69-resource-management-act-1991.md#DLM242008) of the principal Act is amended by inserting, after clause [1](../1991/69-resource-management-act-1991.md#DLM242009), the following clause:
 
@@ -3198,6 +3172,16 @@ s [130](#DLM360637)
 > - (b) any amendment to, or replacement of, that material that is incorporated in the standard or statement or the material referred to in paragraph (a) with the amendments or replacement material incorporated:
 > - (c) if the material referred to in paragraph (a) or paragraph (b) is not in an official New Zealand language, as well as the material itself, an accurate translation in an official New Zealand language of the material.
 
-**Legislative history**
+**Eprint notes**
 
-2 August 2005 Divided from Resource Management and Electricity Legislation Amendment Bill (Bill 237-2), third reading
+### 1 General
+
+This is an eprint of the Resource Management Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
