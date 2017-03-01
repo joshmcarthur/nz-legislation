@@ -9,9 +9,9 @@ assent: "1994-12-06"
 
 # Antarctica (Environmental Protection) Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/119/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/119/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 6 December 1994
 
@@ -37,7 +37,7 @@ An Act to provide for the comprehensive protection of the Antarctic environment 
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): section 12, Parts 3–5, sections 56, 57, and Schedule 1 brought into force, on 23 January 1998, by the [Antarctica (Environmental Protection) Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/1-antarctica-environmental-protection-act-commencement-order-1998.md#DLM244899) (SR 1998/1).
+- Section 1(3): section 12, Parts 3–5, sections 56, 57, and Schedule 1 brought into force, on 23 January 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/1-antarctica-environmental-protection-act-commencement-order-1998.md#DLM245104) of the Antarctica (Environmental Protection) Act Commencement Order 1998 (SR 1998/1).
 
 </details>
 
@@ -431,7 +431,7 @@ In this Part, unless the context otherwise requires,—
 
 **Convention for the Conservation of Antarctic Seals** means the Convention done at London on 1 June 1972
 
-**Convention on the Conservation of Antarctic Marine Living Resources** means the Convention that was opened for signature at Canberra on 1 August 1980, a copy of the English text of which is set out in [Schedule 1](../1981/53-antarctic-marine-living-resources-act-1981.md#DLM53009) of the Antarctic Marine Living Resources Act 1981
+**Convention on the Conservation of Antarctic Marine Living Resources** means the Convention that was opened for signature at Canberra on 1 August 1980, a copy of the English text of which is set out in Schedule 1 of the Antarctic Marine Living Resources Act 1981
 
 **harmfully interfere** has a meaning corresponding to the meaning of harmful interference in Article 1 of Annex II to the Protocol
 
@@ -792,7 +792,7 @@ the special inspector may arrest that person.
 - (a) specifies at the time of granting bail; or
 - (b) where it is not reasonably practicable to so specify at that time, specifies as soon as possible thereafter.
 
-(6) [Sections 31(1)](../2000/38-bail-act-2000.md#DLM68947), [31(4)](../2000/38-bail-act-2000.md#DLM68947), [32(1)](../2000/38-bail-act-2000.md#DLM68950), [32(2)](../2000/38-bail-act-2000.md#DLM68950), [37](../2000/38-bail-act-2000.md#DLM68959), and [38](../2000/38-bail-act-2000.md#DLM68962) of the Bail Act 2000 apply to every grant of bail under this section as if every reference to a constable, a Registrar, or a District Court were a reference to a special inspector, and with any other necessary modifications.
+(6) [Sections 31(1)](../2000/38-bail-act-2000.md#DLM68947), [31(4)](../2000/38-bail-act-2000.md#DLM68947), [32(1)](../2000/38-bail-act-2000.md#DLM68950), [32(2)](../2000/38-bail-act-2000.md#DLM68950), [37](../2000/38-bail-act-2000.md#DLM68959), and [38](../2000/38-bail-act-2000.md#DLM68962) of the Bail Act 2000 apply to every grant of bail under this section as if every reference to a constable, a Registrar, or the District Court were a reference to a special inspector, and with any other necessary modifications.
 
 1989 No 18 [s 36A](../1989/18-trade-in-endangered-species-act-1989.md#DLM146586); 1991 No 18 [s 14](../1991/18-driftnet-prohibition-act-1991.md#DLM228982); 1991 No 100 s 5
 
@@ -801,6 +801,7 @@ the special inspector may arrest that person.
 - Section 45(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45(3)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 45(6): substituted, on 1 January 2001, by [section 74(2)](../2000/38-bail-act-2000.md#DLM69643) of the Bail Act 2000 (2000 No 38).
+- Section 45(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 45(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 45(6): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -1015,6 +1016,12 @@ The explanatory note of regulations made under [section 55(2)](#DLM343622) must 
 - (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+2019-06-30
+
+[Antarctica (Environmental Protection) Act (Schedule 2) Order 2018](../../../secondary-legislation/pco-drafted/2018/85-antarctica-environmental-protection-act-schedule-2-order-2018.md#LMS40466)
+
+This order will be revoked at the close of 30 June 2019 unless earlier confirmed by an Act of Parliament
 
 <details><summary>Amendment history</summary>
 
@@ -2152,6 +2159,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
