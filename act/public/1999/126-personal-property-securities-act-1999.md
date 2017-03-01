@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 14 October 1999
 
@@ -3373,7 +3373,7 @@ Personal Property Security Act 1993 s 50(7) (New Brunswick)
 
 - (a) falls within the collateral description included in a registered financing statement (the **applicable financing statement**); and
 - (b) has been sold or disposed of under—
-  - (i) [section 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), or [93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; or
+  - (i) [section 172](../2016/49-district-court-act-2016.md#DLM6942528), [175](../2016/49-district-court-act-2016.md#DLM6942532), or [178](../2016/49-district-court-act-2016.md#DLM6942536) of the District Court Act 2016; or
   - (ii) [section 137(1)](../2002/9-sentencing-act-2002.md#DLM136866), [138](../2002/9-sentencing-act-2002.md#DLM136867), or [141(3)(b)](../2002/9-sentencing-act-2002.md#DLM136870) of the Sentencing Act 2002; or
   - (iii) [section 100L(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM2603838) or [100P(1)](../1957/87-summary-proceedings-act-1957.md#DLM2603842) of the Summary Proceedings Act 1957; or
   - (iv) a sale order issued under [rule 17.63](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952337) of the High Court Rules 2016.
@@ -3395,16 +3395,18 @@ Personal Property Security Act 1993 s 50(7) (New Brunswick)
 
 (8) In this section, **court registrar**—
 
-- (a) means any registrar of the High Court or of a District Court as appropriate; and
-- (b) includes any deputy registrar of the High Court or of a District Court as appropriate.
+- (a) means any registrar of the High Court or of the District Court as appropriate; and
+- (b) includes any deputy registrar of the High Court or of the District Court as appropriate.
 
 <details><summary>Amendment history</summary>
 
 - Section 167A: inserted, on 13 February 2012 (except as it relates to subparagraphs (i), (ii), and (iv) of section 167A(1)(b)), by [section 5](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558110) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
-- Section 167A(1)(b)(i): brought into force, on 14 April 2014, by [section 5](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558110) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
+- Section 167A(1)(b)(i): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 167A(1)(b)(ii): brought into force, on 1 August 2012, by [section 5](../2011/42-personal-property-securities-amendment-act-2011.md#DLM3558110) of the Personal Property Securities Amendment Act 2011 (2011 No 42).
 - Section 167A(1)(b)(iv): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 167A(1)(b)(iv): not yet in force.
+- Section 167A(8)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 167A(8)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4416,6 +4418,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
