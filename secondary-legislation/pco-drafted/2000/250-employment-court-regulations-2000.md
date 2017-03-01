@@ -10,9 +10,9 @@ gazetted: "2000-11-23"
 
 # Employment Court Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -207,7 +207,7 @@ SR 1991/226 rr 16(4), 17(4)
 
 #### 10 Proceedings on application for review
 
-(1) The provisions of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 and the provisions of the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) that apply in relation to applications for review apply, with all necessary modifications, in relation to any proceedings to which [regulation 8(1)(f)](#DLM2034734) applies.
+(1) The provisions of the [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942104) and the provisions of the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) that apply in relation to applications for review apply, with all necessary modifications, in relation to any proceedings to which [regulation 8(1)(f)](#DLM2034734) applies.
 
 (2) Subclause (1) is subject to the other provisions of these regulations and to any rules made, or directions given, by the court.
 
@@ -215,6 +215,7 @@ SR 1991/226 r 21(4)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(1): amended, on 1 March 2017, by [section 24](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Regulation 10(1): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -3249,6 +3250,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
