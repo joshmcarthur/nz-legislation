@@ -9,15 +9,15 @@ assent: "1908-08-04"
 
 # Commissions of Inquiry Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/25/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/25/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 4 August 1908
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-This Act is administered in the Department of Internal Affairs.
+This Act is administered by the Department of Internal Affairs.
 
 An Act to consolidate certain enactments of the Parliament of New Zealand relating to commissions of inquiry appointed by the Governor-General in Council or by the Governor-General
 
@@ -95,15 +95,15 @@ So long as any member of any such Commission acts bona fide in the discharge of 
 
 #### 4 Commissioners' powers
 
-(1) For the purposes of the inquiry, every such Commission shall have the powers of a District Court, in the exercise of its civil jurisdiction, in respect of citing parties and conducting and maintaining order at the inquiry.
+(1) For the purposes of the inquiry, every such Commission shall have the powers of the District Court, in the exercise of its civil jurisdiction, in respect of citing parties and conducting and maintaining order at the inquiry.
 
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 4: replaced, on 13 December 1968, by section 2(1) of the Commissions of Inquiry Amendment Act 1968 (1968 No 73).
+- Section 4(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1): amended, on 4 July 1980, by section 3(1) of the Commissions of Inquiry Amendment Act 1980 (1980 No 2).
-- Section 4(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 4(2): repealed, on 4 July 1980, by section 3(2) of the Commissions of Inquiry Amendment Act 1980 (1980 No 2).
 
 </details>
@@ -333,7 +333,7 @@ provided that no such order shall be made against any person who has not been ci
 
 #### 13 Powers of Judges and former Judges when Commissioners
 
-(1) In every case where, under this Act, or any other Act or the Letters Patent constituting the office of the Governor-General, the Governor-General or the Governor-General in Council appoints 1 or more Judges of the High Court or former Judges of the High Court to be members of a Commission for the purpose of holding an inquiry, every such Judge or retired Judge, and the Commission of which he or she is a member, shall, for the purposes of such inquiry, have the same powers, privileges, and immunities as are possessed by a Judge of the High Court in the exercise of his or her civil jurisdiction under the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+(1) In every case where, under this Act, or any other Act or the Letters Patent constituting the office of the Governor-General, the Governor-General or the Governor-General in Council appoints 1 or more Judges of the High Court or former Judges of the High Court to be members of a Commission for the purpose of holding an inquiry, every such Judge or retired Judge, and the Commission of which he or she is a member, shall, for the purposes of such inquiry, have the same powers, privileges, and immunities as are possessed by a Judge of the High Court in the exercise of his or her civil jurisdiction under the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202).
 
 (2) Where any member of a Commission is a Judge of the High Court or a former Judge of the High Court, any order made by that Commission or any such member—
 
@@ -342,9 +342,9 @@ provided that no such order shall be made against any person who has not been ci
   - (ii) in the case of an order made by a member of the Commission who is a Judge of the High Court or a former Judge of the High Court, by that member (whose signature shall be judicially noticed); and
 - (b) may, for the purpose of enabling that order to be enforced, be filed in any office of the High Court.
 
-(3) Where any order made by a Commission (other than an order made under [section 56A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as applied by [section 13A(1)(a)](#DLM139182) of this Act) or under [section 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as applied by section 13A(1)(b) of this Act) or under [section 13B](#DLM139185) of this Act) is, under subsection (2) of this section, filed in an office of the High Court, that order shall be enforceable in the same manner as a final judgment of the High Court in civil proceedings.
+(3) Where any order made by a Commission (other than an order made under [section 42](../2016/48-senior-courts-act-2016.md#DLM5759352) of the Senior Courts Act 2016 (as applied by [section 13A(1)(a)](#DLM139182) of this Act) or under [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016 (as applied by section 13A(1)(b) of this Act) or under [section 13B](#DLM139185) of this Act) is, under subsection (2) of this section, filed in an office of the High Court, that order shall be enforceable in the same manner as a final judgment of the High Court in civil proceedings.
 
-(4) Where any member of a Commission who is a Judge or a former Judge of the High Court makes an order under [section 56A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as applied by [section 13A(1)(a)](#DLM139182) of this Act) or under [section 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as applied by section 13A(1)(b) of this Act) or under [section 13B](#DLM139185) of this Act, that order shall be enforceable as if it were an order of the High Court.
+(4) Where any member of a Commission who is a Judge or a former Judge of the High Court makes an order under [section 42](../2016/48-senior-courts-act-2016.md#DLM5759352) of the Senior Courts Act 2016 (as applied by [section 13A(1)(a)](#DLM139182) of this Act) or under [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016 (as applied by section 13A(1)(b) of this Act) or under [section 13B](#DLM139185) of this Act, that order shall be enforceable as if it were an order of the High Court.
 
 (5) Where any member of a Commission is a Judge of the High Court or a former Judge of the High Court,—
 
@@ -357,6 +357,9 @@ provided that no such order shall be made against any person who has not been ci
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced, on 29 July 1995, by [section 2](../1995/48-commissions-of-inquiry-amendment-act-1995.md#DLM368549) of the Commissions of Inquiry Amendment Act 1995 (1995 No 48).
+- Section 13(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 13(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 13(4): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -366,17 +369,21 @@ provided that no such order shall be made against any person who has not been ci
 
 (1) Notwithstanding the provisions of [section 9](#DLM139167),—
 
-- (a) where any witness who is compellable to attend to give evidence at any hearing of a Commission and who has been duly summoned fails to attend at the time and place appointed, any member of that Commission who is a Judge of the High Court or a former Judge of the High Court may exercise, in relation to that witness, the powers conferred on the High Court by [section 56A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908; and the provisions of that section shall, with all necessary modifications, apply accordingly; and
-- (b) where, in any proceedings before a Commission, a witness, without offering any just excuse, refuses to give evidence when required, or refuses to produce any document which the witness is required to produce, or refuses to be sworn or having been sworn refuses to answer such questions concerning the inquiry as are put to that witness, any member of that Commission who is a Judge of the High Court or a former Judge of the High Court may exercise, in relation to that witness, the powers conferred on the High Court by [section 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908; and the provisions of that section shall, with all necessary modifications, apply accordingly.
+- (a) where any witness who is compellable to attend to give evidence at any hearing of a Commission and who has been duly summoned fails to attend at the time and place appointed, any member of that Commission who is a Judge of the High Court or a former Judge of the High Court may exercise, in relation to that witness, the powers conferred on the High Court by [section 42](../2016/48-senior-courts-act-2016.md#DLM5759352) of the Senior Courts Act 2016; and the provisions of that section shall, with all necessary modifications, apply accordingly; and
+- (b) where, in any proceedings before a Commission, a witness, without offering any just excuse, refuses to give evidence when required, or refuses to produce any document which the witness is required to produce, or refuses to be sworn or having been sworn refuses to answer such questions concerning the inquiry as are put to that witness, any member of that Commission who is a Judge of the High Court or a former Judge of the High Court may exercise, in relation to that witness, the powers conferred on the High Court by [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016; and the provisions of that section shall, with all necessary modifications, apply accordingly.
 
 (2) Any member of a Commission who is a Judge of the High Court or a former Judge of the High Court may,—
 
-- (a) in exercising the powers conferred by [section 56A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as applied by subsection (1)(a) of this section), issue to every constable or to a named constable a warrant requiring every constable or the named constable, as the case may be, to arrest a witness and bring that witness before the Commission; and
-- (b) in exercising the powers conferred by [section 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as applied by subsection (1)(b) of this section), issue to every constable or to a named constable and to the prison manager of any prison a warrant for the arrest and detention of any witness in respect of whom an order made under section 56B(1) of the Judicature Act 1908 (as so applied) is in force (which warrant must contain the information prescribed for the purposes of [section 165](../2011/81-criminal-procedure-act-2011.md#DLM3360284) of the Criminal Procedure Act 2011.
+- (a) in exercising the powers conferred by [section 42](../2016/48-senior-courts-act-2016.md#DLM5759352) of the Senior Courts Act 2016 (as applied by subsection (1)(a) of this section), issue to every constable or to a named constable a warrant requiring every constable or the named constable, as the case may be, to arrest a witness and bring that witness before the Commission; and
+- (b) in exercising the powers conferred by [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016 (as applied by subsection (1)(b) of this section), issue to every constable or to a named constable and to the prison manager of any prison a warrant for the arrest and detention of any witness in respect of whom an order made under section 56B(1) of the Judicature Act 1908 (as so applied) is in force (which warrant must contain the information prescribed for the purposes of [section 165](../2011/81-criminal-procedure-act-2011.md#DLM3360284) of the Criminal Procedure Act 2011.
 
 <details><summary>Amendment history</summary>
 
 - Section 13A: inserted, on 29 July 1995, by [section 2](../1995/48-commissions-of-inquiry-amendment-act-1995.md#DLM368549) of the Commissions of Inquiry Amendment Act 1995 (1995 No 48).
+- Section 13A(1)(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 13A(1)(b): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 13A(2)(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 13A(2)(b): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 13A(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13A(2)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
@@ -396,11 +403,12 @@ Where a Judge of the High Court or a former Judge of the High Court is a member 
 - (f) any order or direction of that Commission; or
 - (g) the inquiry being conducted by that Commission,—
 
-any act that would, if done in relation to the High Court or a Judge of the High Court or any Registrar or any officer of the High Court or any witness or any proceedings of the High Court or any order or direction of the High Court, be contempt of Court, the doing of that act, whether in the face of that Commission or otherwise, shall constitute contempt of that Commission, and any member of that Commission who is a Judge of the High Court or a former Judge of the High Court may punish that person for contempt of that Commission by exercising, in relation to that person, the same powers as a Judge of the High Court would have had if that person had been guilty of contempt of Court (including the powers conferred by [section 56C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908); and the provisions of section 56C of the Judicature Act 1908 shall, with all necessary modifications, apply accordingly.
+any act that would, if done in relation to the High Court or a Judge of the High Court or any Registrar or any officer of the High Court or any witness or any proceedings of the High Court or any order or direction of the High Court, be contempt of Court, the doing of that act, whether in the face of that Commission or otherwise, shall constitute contempt of that Commission, and any member of that Commission who is a Judge of the High Court or a former Judge of the High Court may punish that person for contempt of that Commission by exercising, in relation to that person, the same powers as a Judge of the High Court would have had if that person had been guilty of contempt of Court (including the powers conferred by [section 165](../2016/48-senior-courts-act-2016.md#DLM5759524) of the Senior Courts Act 2016); and the provisions of section 165 of the Senior Courts Act 2016 shall, with all necessary modifications, apply accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 13B: inserted, on 29 July 1995, by [section 2](../1995/48-commissions-of-inquiry-amendment-act-1995.md#DLM368549) of the Commissions of Inquiry Amendment Act 1995 (1995 No 48).
+- Section 13B: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -408,11 +416,12 @@ any act that would, if done in relation to the High Court or a Judge of the High
 
 #### 13C Right of appeal against order made in respect of contempt of Commission
 
-Where any member of a Commission who is a Judge of the High Court or a former Judge of the High Court has, under [section 56A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as applied by [section 13A(1)(a)](#DLM139182) of this Act) or under [section 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as applied by section 13A(1)(b) of this Act) or under [section 13B](#DLM139185) of this Act made an order against any person, that person may, in accordance with and subject to the terms of [subpart 5 of Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360436) of the Criminal Procedure Act 2011, appeal to the Court of Appeal against the order as if that person had been found guilty in the High Court of a criminal contempt of the High Court; and the provisions of that section shall, with all necessary modifications, apply accordingly.
+Where any member of a Commission who is a Judge of the High Court or a former Judge of the High Court has, under [section 42](../2016/48-senior-courts-act-2016.md#DLM5759352) of the Senior Courts Act 2016 (as applied by [section 13A(1)(a)](#DLM139182) of this Act) or under [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016 (as applied by section 13A(1)(b) of this Act) or under [section 13B](#DLM139185) of this Act made an order against any person, that person may, in accordance with and subject to the terms of [subpart 5 of Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360436) of the Criminal Procedure Act 2011, appeal to the Court of Appeal against the order as if that person had been found guilty in the High Court of a criminal contempt of the High Court; and the provisions of that section shall, with all necessary modifications, apply accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 13C: inserted, on 29 July 1995, by [section 2](../1995/48-commissions-of-inquiry-amendment-act-1995.md#DLM368549) of the Commissions of Inquiry Amendment Act 1995 (1995 No 48).
+- Section 13C: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 13C: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -421,7 +430,7 @@ Where any member of a Commission who is a Judge of the High Court or a former Ju
 
 #### 13D Jurisdiction of High Court during incapacity of Commissioner or following completion of inquiry
 
-Where an order or warrant has been made or issued under [section 56A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as applied by [section 13A(1)(a)](#DLM139182) of this Act) or under [section 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as applied by section 13A(1)(b) of this Act) or under [section 13B](#DLM139185) of this Act by a member of a Commission who is a Judge of the High Court or a former Judge of the High Court, and anything remains to be done or suffered pursuant to the order or warrant—
+Where an order or warrant has been made or issued under [section 42](../2016/48-senior-courts-act-2016.md#DLM5759352) of the Senior Courts Act 2016 (as applied by [section 13A(1)(a)](#DLM139182) of this Act) or under [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016 (as applied by section 13A(1)(b) of this Act) or under [section 13B](#DLM139185) of this Act by a member of a Commission who is a Judge of the High Court or a former Judge of the High Court, and anything remains to be done or suffered pursuant to the order or warrant—
 
 - (a) at any time while that member of the Commission is incapable of acting by reason of illness, absence, or other cause; or
 - (b) at any time after the Commission has delivered its final report to the Governor-General or to a Minister,—
@@ -431,6 +440,7 @@ the High Court may vary or rescind the order or warrant.
 <details><summary>Amendment history</summary>
 
 - Section 13D: inserted, on 29 July 1995, by [section 2](../1995/48-commissions-of-inquiry-amendment-act-1995.md#DLM368549) of the Commissions of Inquiry Amendment Act 1995 (1995 No 48).
+- Section 13D: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -438,11 +448,12 @@ the High Court may vary or rescind the order or warrant.
 
 #### 14 Power to prescribe scale of costs
 
-Rules prescribing a scale of costs payable in respect of any inquiry under this Act may be made in the manner provided in [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+Rules prescribing a scale of costs payable in respect of any inquiry under this Act may be made in the manner provided in [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016.
 
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 1 January 1986, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
+- Section 14: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -524,6 +535,10 @@ This is an eprint of the Commissions of Inquiry Act 1908 that incorporates all t
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Inquiries Act 2013 (2013 No 60): [sections 37](../2013/60-inquiries-act-2013.md#DLM1566188), [39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
