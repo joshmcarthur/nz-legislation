@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Courts Security Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 14 October 1999
 
@@ -101,7 +101,7 @@ In this Act, unless the context otherwise requires,—
 - (c) a Community Magistrate:
 - (d) a registrar or deputy registrar of a court:
 - (e) a coroner:
-- (f) the Principal Disputes Referee, or a referee, holding office under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
+- (f) the Principal Disputes Referee, or a referee, holding office under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
 - (g) the Principal Tenancy Adjudicator, or a tenancy adjudicator, holding office under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)
 
 **scanner search** means a search of a person or of property by means of equipment that does not require the touching of the person or the property
@@ -121,6 +121,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Judge** paragraph (m): substituted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 2 **Judge** paragraph (n): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 - Section 2 **Police officer**: amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 2 **presiding judicial officer** paragraph (f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -158,11 +159,11 @@ In this Act, unless the context otherwise requires,—
 - (aa) the Supreme Court:
 - (a) the Court of Appeal:
 - (b) the High Court:
-- (c) every District Court:
-- (d) the following divisions of District Courts:
-  - (i) every Disputes Tribunal:
-  - (ii) every Family Court:
-  - (iii) every Youth Court:
+- (c) the District Court:
+- (d) the following divisions of the District Court:
+  - (i) the Disputes Tribunal:
+  - (ii) the Family Court:
+  - (iii) the Youth Court:
 - (e) the Environment Court:
 - (f) the Maori Appellate Court:
 - (g) the Maori Land Court:
@@ -176,6 +177,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 3(5)(aa): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 3(5)(c): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 3(5)(d): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 3(5)(h): substituted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 
 </details>
@@ -473,13 +476,19 @@ A court security officer who denies a person entry to, or removes a person from,
 - (c) Community Magistrates:
 - (d) registrars or deputy registrars of courts:
 - (e) coroners:
-- (f) persons holding office as referees under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
+- (f) persons holding office as referees under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
 - (g) persons holding office as tenancy adjudicators under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277):
 - (h) individual persons, or classes of persons, exempted from the application of [sections 12 to 23](#DLM43421) by regulations made under [section 36](#DLM43452).
 
 (2) A court security officer may not exercise any of the powers or duties in [sections 12 to 23](#DLM43421) in relation to a person who the court security officer is satisfied is in at least 1 of the categories in subsection (1).
 
 (3) If a court security officer exercises the power in [section 12(1)(a)](#DLM43421), and the person satisfies the officer that the person is in at least 1 of the categories in subsection (1), the officer may not exercise either of the powers in section 12(1)(b) or (c).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM43435"></a>
 
@@ -634,9 +643,15 @@ A court security officer who exercises any of the powers or duties in [sections 
 
 #### 33 Powers of other officials: court security officers may exercise
 
-(1) This section applies to any power or duty relating to security in a courtroom where proceedings are being heard that is given to any official other than a court security officer or a Police officer, for example, the power given to an officer of the court by [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(1) This section applies to any power or duty relating to security in a courtroom where proceedings are being heard that is given to any official other than a court security officer or a Police officer, for example, the power given to an officer of the court by [section 165](../2016/48-senior-courts-act-2016.md#DLM5759524) of the Senior Courts Act 2016.
 
 (2) A court security officer may exercise any such power or duty if the presiding judicial officer directs the officer, in specific language, to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM43449"></a>
 
@@ -686,6 +701,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Corrections Amendment Act 2013 (2013 No 5): [section 47](../2013/5-corrections-amendment-act-2013.md#DLM4036044)
 
