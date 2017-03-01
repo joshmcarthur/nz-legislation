@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2016-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 5 May 2002
 
@@ -2309,7 +2309,7 @@ If no interim recall order is made following a recall application, the Board mus
 
 (4A) Any Judge of the High Court may, on the application of the appellant or intending appellant,—
 
-- (a) review a decision of a District Court to refuse to extend the time allowed for lodging an appeal under [section 68](#DLM139303), and confirm the decision or reverse it and allow any extension of time that he or she thinks fit:
+- (a) review a decision of the District Court to refuse to extend the time allowed for lodging an appeal under [section 68](#DLM139303), and confirm the decision or reverse it and allow any extension of time that he or she thinks fit:
 - (b) in any other case, extend any time allowed for lodging an appeal under [section 68](#DLM139303).
 
 (5) On an appeal under [section 68](#DLM139303), the court may receive in evidence anything that the Board could have received at first instance.
@@ -2322,6 +2322,7 @@ If no interim recall order is made following a recall application, the Board mus
 
 - Section 69(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 69(4A): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 69(4A)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3192,11 +3193,12 @@ This Part—
 
 #### 107D Meaning of sentencing court
 
-In this Part, **sentencing court**, in relation to an offender, means the High Court, unless every relevant offence for which the offender was most recently subject to a sentence of imprisonment was imposed by a District Court, or any court on appeal from a District Court, in which case the sentencing court is a District Court presided over by a trial Judge.
+In this Part, **sentencing court**, in relation to an offender, means the High Court, unless every relevant offence for which the offender was most recently subject to a sentence of imprisonment was imposed by the District Court, or any court on appeal from the District Court, in which case the sentencing court is the District Court presided over by a trial Judge.
 
 <details><summary>Amendment history</summary>
 
 - Section 107D: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107D: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 107D: amended, on 12 December 2014, by [section 9](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010225) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 
 </details>
@@ -4692,6 +4694,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Parole (Electronic Monitoring of Offenders) Amendment Act 2016](../2016/46-parole-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923504) (2016 No 46)
 
