@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2016-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 November 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 16 September 2008
 
@@ -71,7 +71,7 @@ In this Act, unless the context otherwise requires,—
 
 **court process** means a summons, warrant, order, direction, or other process of a Court or judicial officer, or of a Registrar or Deputy Registrar of a Court
 
-**criminal court process** means a court process issued through a Registrar of the High Court, or the Registrar of a District Court of criminal jurisdiction
+**criminal court process** means a court process issued through a Registrar of the High Court, or a Registrar of the District Court in its criminal jurisdiction
 
 **Deputy Commissioner** means a Deputy Commissioner of Police holding office under [section 13](#DLM1102192)
 
@@ -124,6 +124,12 @@ In this Act, unless the context otherwise requires,—
 
 - (a) a Police employee who holds a supervisory position in relation to that Police employee; and
 - (b) includes a Police employee who is nominated by a supervisor to be acting supervisor of that employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **criminal court process**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM1102181"></a>
 
@@ -637,7 +643,7 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 **criminal prosecution proceedings** against a person in respect of the offence for which particulars were taken, means proceedings—
 
 - (a) commenced against the person in respect of that offence or offences including that offence under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) (alone or, if the person is a child or a young person as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989, in conjunction with that Act); and
-- (b) some or all of which (for example, any pre-trial proceedings) are heard or determined, at first instance, in a District Court, the High Court, a Youth Court, or a combination of those courts
+- (b) some or all of which (for example, any pre-trial proceedings) are heard or determined, at first instance, in the District Court, the High Court, or the Youth Court, or a combination of those courts
 
 **the offence for which the particulars were taken** includes (without limitation) an offence that arose from the same event or series of events as, and that replaces, that offence.
 
@@ -646,8 +652,9 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 <details><summary>Amendment history</summary>
 
 - Section 34: substituted, on 30 August 2011 (applying at all times from 1 October 2008), by [section 6](../2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md#DLM3937722) of the Policing (Storage of Youth Identifying Particulars) Amendment Act 2011 (2011 No 65).
-- Section 34(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 34(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 34(3) **criminal prosecution proceedings** paragraph (a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 34(3) **criminal prosecution proceedings** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 34(3) **criminal prosecution proceedings** paragraph (b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
 
@@ -658,13 +665,14 @@ SR 1992/14 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 
 - (a) the person admits to, and completes a programme of diversion (being a programme conducted by the Police) for, the offence for which the particulars were taken:
-- (b) the person is convicted of the offence for which the particulars were taken (for example, by virtue of a District Court or the High Court entering a conviction, or a Youth Court entering a conviction and making an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989):
+- (b) the person is convicted of the offence for which the particulars were taken (for example, by virtue of the District Court or the High Court entering a conviction, or the Youth Court entering a conviction and making an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989):
 - (c) the Youth Court makes an order under any of paragraphs (a) to (n) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 in respect of the person and the offence for which the particulars were taken:
 - (d) the person is discharged under [section 106](../2002/9-sentencing-act-2002.md#DLM136807) of the Sentencing Act 2002 in respect of the offence for which the particulars were taken.
 
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 30 August 2011 (applying at all times from 1 October 2008), by [section 6](../2011/65-policing-storage-of-youth-identifying-particulars-amendment-act-2011.md#DLM3937722) of the Policing (Storage of Youth Identifying Particulars) Amendment Act 2011 (2011 No 65).
+- Section 34A(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -790,7 +798,7 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 - (a) may make an order for its delivery to any person appearing to the District Court Judge to be its owner, or entitled to its possession; or
 - (b) if the owner or person entitled to possession cannot be found, may make any order with respect to its possession the Judge thinks fit.
 
-(3) An application under this section must be made by originating application to a District Court in its civil jurisdiction.
+(3) An application under this section must be made by originating application to the District Court in its civil jurisdiction.
 
 (4) If, after the making of an order under subsection (2) in relation to any property, an action is commenced against a Police employee or the Crown for the recovery of the property or its value, evidence of the order, and the delivery of the property in accordance with the order,—
 
@@ -800,6 +808,12 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 (5) However, no such order or delivery affects the right of any persons entitled by law to possession of the property to recover the property.
 
 1958 No 109 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM1102241"></a>
 
@@ -894,13 +908,14 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 
 A Police employee who is to appear (otherwise than as a witness) in the execution of his or her duty may appear by another Police employee in any proceedings—
 
-- (a) in a District Court; or
+- (a) in the District Court; or
 - (b) before the Alcohol Regulatory and Licensing Authority, a licensing committee, or any other Commission, Inquiry, Board, or Tribunal.
 
 1958 No 109 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 45(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 45(b): amended, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 
 </details>
@@ -3502,6 +3517,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Policing (Cost Recovery) Amendment Act 2016](../2016/81-policing-cost-recovery-amendment-act-2016.md#DLM6117702) (2016 No 81)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
