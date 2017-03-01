@@ -9,9 +9,9 @@ assent: "1976-12-07"
 
 # Energy Resources Levy Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/71-energy-resources-levy-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/71/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/71-energy-resources-levy-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/71/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 7 December 1976
 
@@ -605,7 +605,7 @@ With respect to every agent, the following provisions shall apply:
 
 (4) Notwithstanding any other enactment, rule of law, deed, or agreement, where a person is liable to pay to any other person a royalty, rent, tribute, or fine on any energy resource produced and the amount of that royalty, rent, tribute, or fine is a percentage of or calculated by reference to the selling price of that energy resource, the selling price for the purposes of calculating the royalty, rent, tribute, or fine payable shall be the amount that the selling price would have been had this Act not been passed, unless both those persons otherwise agree.
 
-(5) Subsection (1) of [section 94A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as inserted by section 2 of the Judicature Amendment Act 1958) shall apply to any money paid by a purchaser to a seller in excess of the amount payable under this section, notwithstanding subsection (2) of the said section 94A.
+(5) [Section 74A(1)](../2007/91-property-law-act-2007.md#DLM7140346) of the Property Law Act 2007 applies to any money paid by a purchaser to a seller in excess of the amount payable under this section (despite section 74A(2) of that Act).
 
 (6) In this section—
 
@@ -614,6 +614,12 @@ With respect to every agent, the following provisions shall apply:
 **energy resource** means natural gas, coal, or natural gasoline
 
 **natural gasoline** means natural gasoline derived from natural gas by the Natural Gas Corporation of New Zealand (established by the Natural Gas Corporation Act 1967).
+
+<details><summary>Amendment history</summary>
+
+- Section 31(5): replaced, on 1 March 2017, by [section 8(2)](../2016/66-property-law-amendment-act-2016.md#DLM6944726) of the Property Law Amendment Act 2016 (2016 No 66).
+
+</details>
 
 <a id="DLM439928"></a>
 
@@ -760,6 +766,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Property Law Amendment Act 2016 (2016 No 66): [section 8](../2016/66-property-law-amendment-act-2016.md#DLM6944726)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
