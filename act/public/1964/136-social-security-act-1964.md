@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 4 December 1964
 
@@ -2070,13 +2070,13 @@ provided that the Authority may, in any case if it considers that the interests 
 
 (3) The amount of costs awarded shall be stated in the order.
 
-(4) Where under this section an award of costs is made and any sum remains unpaid, the person in whose favour the award or order was made may obtain from the Secretary of the Authority a certificate under seal of the sum awarded. When any such certificate is filed in a District Court it may be enforced as to the amount specified therein that is still owing as if it were a judgment of that court.
+(4) Where under this section an award of costs is made and any sum remains unpaid, the person in whose favour the award or order was made may obtain from the Secretary of the Authority a certificate under seal of the sum awarded. When any such certificate is filed in the District Court it may be enforced as to the amount specified therein that is still owing as if it were a judgment of that court.
 
 <details><summary>Amendment history</summary>
 
 - Section 12O: inserted, on 1 May 1974, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 12O(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12O(4): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12O(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2163,7 +2163,7 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 
 #### 12S Appeals to Supreme Court
 
-(1) Any party to a proceeding under [section 12Q](#DLM361031) or [12R](#DLM361034) in which a determination of the High Court or the Court of Appeal has been made may apply, in accordance with the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), to the Supreme Court for leave to appeal against the determination.
+(1) Any party to a proceeding under [section 12Q](#DLM361031) or [12R](#DLM361034) in which a determination of the High Court or the Court of Appeal has been made may apply, in accordance with the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202), to the Supreme Court for leave to appeal against the determination.
 
 (2) Subsection (1) is by way of explanation only.
 
@@ -2171,6 +2171,7 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 
 - Section 12S: inserted, on 7 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 12S(1): replaced, on 8 July 2016, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 12S(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -8739,7 +8740,7 @@ The following payments or other sums are debts due to the Crown:
 - (c) the debt falling within any 1 or more classes, descriptions, or kinds of debts specified in a written determination made by the chief executive for the purposes of this paragraph as debts that it is uneconomic to recover:
 - (d) the debt falling within any 1 or more classes, descriptions, or kinds of debts specified in a written authorisation given jointly by the Minister and by the Minister of Finance for public finance purposes generally as debts that are to be written off.
 
-(1B) Nothing in [section 94B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 or any rule of law relating to payment by or under mistake prevents recovery of a debt under subsection (1).
+(1B) Nothing in [section 74B](../2007/91-property-law-act-2007.md#DLM7140347) of the Property Law Act 2007 or any rule of law relating to payment by or under mistake prevents recovery of a debt under subsection (1).
 
 (1BA) In performing the duty imposed by subsection (1), the chief executive—
 
@@ -8806,9 +8807,9 @@ The following payments or other sums are debts due to the Crown:
 
 **Making, notice, and review of assessment of amount under subsection (4) or (5)**
 
-(6) For the purpose of determining for the purposes of subsection (4) or subsection (5) the total amount paid to a beneficiary by way of benefit in excess of the amount (if any) to which he or she was by law entitled, any property that was in the possession of the beneficiary or of the spouse or partner of the beneficiary at his or her death shall, unless in proceedings for the recovery of that excess (but subject to any decision by a District Court in any application under subsection (7)) the contrary is proved, be deemed to have been in his or her possession on such date as the chief executive determines, being not earlier than the date on which the benefit was first granted.
+(6) For the purpose of determining for the purposes of subsection (4) or subsection (5) the total amount paid to a beneficiary by way of benefit in excess of the amount (if any) to which he or she was by law entitled, any property that was in the possession of the beneficiary or of the spouse or partner of the beneficiary at his or her death shall, unless in proceedings for the recovery of that excess (but subject to any decision by the District Court in any application under subsection (7)) the contrary is proved, be deemed to have been in his or her possession on such date as the chief executive determines, being not earlier than the date on which the benefit was first granted.
 
-(7) Notice in writing of every assessment by the chief executive under subsection (4) or subsection (5) shall be served on the executor or administrator of the estate of the deceased beneficiary or, as the case may be, of the deceased spouse or partner of the beneficiary, and the executor or administrator may, within 1 month after the service of the notice, apply to a District Court to review the assessment and any decision of the chief executive under subsection (6) in relation to that assessment.
+(7) Notice in writing of every assessment by the chief executive under subsection (4) or subsection (5) shall be served on the executor or administrator of the estate of the deceased beneficiary or, as the case may be, of the deceased spouse or partner of the beneficiary, and the executor or administrator may, within 1 month after the service of the notice, apply to the District Court to review the assessment and any decision of the chief executive under subsection (6) in relation to that assessment.
 
 (8) The following provisions shall apply with respect to every such application:
 
@@ -8853,6 +8854,7 @@ The following payments or other sums are debts due to the Crown:
 - Section 86(1): replaced, on 7 July 2014, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(1A): replaced, on 7 July 2014, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(1B): replaced, on 26 September 2002, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1B): amended, on 1 March 2017, by [section 9(2)](../2016/66-property-law-amendment-act-2016.md#DLM6944727) of the Property Law Amendment Act 2016 (2016 No 66).
 - Section 86(1BA): inserted, on 7 July 2014, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(1BB): inserted, on 7 July 2014, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(1BC): inserted, on 7 July 2014, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
@@ -8893,12 +8895,12 @@ The following payments or other sums are debts due to the Crown:
 - Section 86(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(5): amended, on 23 June 1987, by [section 2(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 86(6) heading: inserted, on 7 July 2014, by [section 10(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 86(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 86(6): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(6): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 86(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 86(7): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(7): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 86(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 86(8)(d): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(9A) heading: inserted, on 7 July 2014, by [section 10(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 86(9A): replaced, on 26 September 2002, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
@@ -9123,7 +9125,7 @@ Every person commits an offence and shall be liable on conviction to a fine not 
 
 (1) If a person to whom a deduction notice is issued or a debtor considers that a deduction notice has been issued in error, or contains an error, that person or the debtor may bring the matter to the notice of the office of the department from which the notice was issued.
 
-(2) If the matter is not rectified to the satisfaction of that person or the debtor, as the case may require, within 5 working days after the day on which that person or the debtor brings the matter to the notice of that office of the department, that person or the debtor may apply *ex parte* to the Registrar of a District Court for the variation or discharge of the notice.
+(2) If the matter is not rectified to the satisfaction of that person or the debtor, as the case may require, within 5 working days after the day on which that person or the debtor brings the matter to the notice of that office of the department, that person or the debtor may apply *ex parte* to a Registrar of the District Court for the variation or discharge of the notice.
 
 (3) Where the Registrar is satisfied that an error has been made and the notice ought to be varied or discharged, the Registrar may vary or discharge the notice.
 
@@ -9134,6 +9136,7 @@ Every person commits an offence and shall be liable on conviction to a fine not 
 <details><summary>Amendment history</summary>
 
 - Section 86H: replaced, on 30 June 1993, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86H(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -17364,6 +17367,12 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Property Law Amendment Act 2016 (2016 No 66): [section 9](../2016/66-property-law-amendment-act-2016.md#DLM6944727)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+
 [Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) (2016 No 36)
 
 [Social Security (Long-term Residential Care) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/107-social-security-long-term-residential-care-amendment-regulations-2016.md) (LI 2016/107)
@@ -17635,8 +17644,6 @@ Social Security Amendment Act 1981 (1981 No 46)
 Social Security Amendment Act (No 2) 1980 (1980 No 158)
 
 Family Proceedings Act 1980 (1980 No 94): [section 189(1), (2)(a)](../1980/94-family-proceedings-act-1980.md#DLM42213)
-
-District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
