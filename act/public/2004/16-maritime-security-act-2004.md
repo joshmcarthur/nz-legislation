@@ -9,9 +9,9 @@ assent: "2004-04-05"
 
 # Maritime Security Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 5 April 2004
 
@@ -536,7 +536,13 @@ Code, Part A s 9
 
 (2) If the chief executive receives a request to review his or her decision, the chief executive must carry out his or her review and report the results of the review to the requesting company within 15 working days of the date on which the chief executive received the request.
 
-(3) If, after a review, the chief executive or recognised security organisation declines to approve a ship security plan, the company may appeal against that decision to a District Court under [section 64](#DLM241864).
+(3) If, after a review, the chief executive or recognised security organisation declines to approve a ship security plan, the company may appeal against that decision to the District Court under [section 64](#DLM241864).
+
+<details><summary>Amendment history</summary>
+
+- Section 25(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM241819"></a>
 
@@ -931,7 +937,13 @@ Code, Part A s 16
 
 (2) If the chief executive receives a request to review his or her decision, the chief executive must carry out the review and report the results of the review to the requesting port facility operator within 15 working days of the date on which the chief executive received the request.
 
-(3) If, after a review, the chief executive declines to approve a port facility security plan, the port facility operator may appeal against that decision to a District Court under [section 64](#DLM241864).
+(3) If, after a review, the chief executive declines to approve a port facility security plan, the port facility operator may appeal against that decision to the District Court under [section 64](#DLM241864).
+
+<details><summary>Amendment history</summary>
+
+- Section 43(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM241838"></a>
 
@@ -1489,7 +1501,7 @@ No employee of a port facility or an organisation servicing a port facility, or 
 
 #### 64 Right of appeal to District Court
 
-(1) A person has a right of appeal to a District Court if affected by a decision of the chief executive under [section 23](#DLM241816), [section 25](#DLM241818), [section 41](#DLM241835), or [section 43](#DLM241837).
+(1) A person has a right of appeal to the District Court if affected by a decision of the chief executive under [section 23](#DLM241816), [section 25](#DLM241818), [section 41](#DLM241835), or [section 43](#DLM241837).
 
 (2) The court may confirm, reverse, or modify the decision appealed against.
 
@@ -1503,6 +1515,12 @@ No employee of a port facility or an organisation servicing a port facility, or 
 - (b) a port facility security plan, the chief executive must notify the port facility operator in writing.
 
 1990 No 98 [ss 27P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), [66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Offences
 
@@ -1885,6 +1903,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
