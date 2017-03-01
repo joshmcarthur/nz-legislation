@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2016-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 November 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 21 November 1997
 
@@ -2983,11 +2983,17 @@ If an ACVM officer has issued a prohibition notice under [section 65](#DLM415145
 
 #### 68 Appeals against prohibition notices
 
-(1) Any person affected by a prohibition notice issued under [section 65](#DLM415145), or any variation of that notice, may, within 14 days after the notice being issued or the variation being given, appeal against it to a District Court on the grounds that it is unreasonable.
+(1) Any person affected by a prohibition notice issued under [section 65](#DLM415145), or any variation of that notice, may, within 14 days after the notice being issued or the variation being given, appeal against it to the District Court on the grounds that it is unreasonable.
 
 (2) The court must inquire into the circumstances of the prohibition notice or variation, and may vary, rescind, or confirm it.
 
 (3) An appeal against a prohibition notice, or variation of that notice, does not operate as a stay of the notice or variation.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM415149"></a>
 
@@ -4797,6 +4803,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Agricultural Compounds and Veterinary Medicines Amendment Act 2016](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554402) (2016 No 82)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
