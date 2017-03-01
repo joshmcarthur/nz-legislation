@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 18 December 2012
 
@@ -1691,11 +1691,12 @@ The licensing authority must deal with every appeal under [section 81](#DLM33395
 
 (4) The appellant has no right of appeal against the decision of the licensing authority.
 
-(5) Subsection (4) does not limit or affect the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
+(5) Subsection (4) does not limit or affect the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104).
 
 <details><summary>Amendment history</summary>
 
 - Section 83(2): amended, on 26 March 2015, by [section 5](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404809) of the Sale and Supply of Alcohol Amendment Act 2015 (2015 No 33).
+- Section 83(5): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -2982,10 +2983,16 @@ The High Court or a Judge of the High Court may, on the application of the appel
 
 No person who has a right of appeal against any decision of the licensing authority or of a licensing committee is entitled to do any of the following unless and until that party exercises that right of appeal and the appeal is finally determined:
 
-- (a) to make an application for review of that decision under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972; or
+- (a) to make an application for review of that decision under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104); or
 - (b) to institute proceedings seeking any writ or order of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction, in respect of that decision.
 
 1989 No 63 [s 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 167(a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 ### Appeals to Court of Appeal
 
@@ -5514,17 +5521,23 @@ A member of a licensing trust vacates his or her office if he or she—
 
 #### 327 District Court may issue removal summons
 
-(1) A District Court in the district of a licensing trust may issue a removal summons if evidence is produced in that court by affidavit or in some other form that a member of the trust is or has become, under this or another Act, disqualified from continuing in office or otherwise incapable of holding office.
+(1) The office of the District Court in the district of a licensing trust may issue a removal summons if evidence is produced in that court by affidavit or in some other form that a member of the trust is or has become, under this or another Act, disqualified from continuing in office or otherwise incapable of holding office.
 
 (2) For the purpose of this section, a **removal summons** is a summons in the prescribed form requiring the member in question to appear before the District Court and give reasons why he or she should not be removed from office on the ground of disqualification or other incapacity referred to in subsection (1).
 
 1989 No 63 [s 203(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 327(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM3339866"></a>
 
 #### 328 District Court may remove member from office
 
-(1) A District Court that has issued a removal summons under [section 327](#DLM3339864) may remove the member in question if, on the day and at the time appointed for the member's appearance, the court is satisfied that—
+(1) The office of the District Court that has issued a removal summons under [section 327](#DLM3339864) may remove the member in question if, on the day and at the time appointed for the member's appearance, the court is satisfied that—
 
 - (a) the summons has been served on the member; and
 - (b) on the basis of affidavit evidence or oral evidence on oath, the member is or has become, under this or another Act, disqualified from continuing in office or otherwise incapable of holding office.
@@ -5537,6 +5550,12 @@ A member of a licensing trust vacates his or her office if he or she—
 (3) The District Court must not under this section hear any matter in relation to a disputed election of a member of a licensing trust.
 
 1989 No 63 [s 203(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 328(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Conduct of business
 
@@ -7510,6 +7529,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2016 (2016 No 104): [Part 25](../2016/104-statutes-amendment-act-2016.md#DLM6623875)
 
 [Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6683401) (2016 No 101)
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6681611) (2016 No 15)
 
