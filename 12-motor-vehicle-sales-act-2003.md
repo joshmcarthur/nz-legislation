@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 9 April 2003
 
@@ -1228,7 +1228,7 @@ The functions of the Registrar are—
 
 #### 64 Right of appeal
 
-(1) Any person may appeal to a District Court against the following decisions:
+(1) Any person may appeal to the District Court against the following decisions:
 
 - (a) a decision of the Registrar to refuse to register that person as a motor vehicle trader:
 - (b) a decision of the Registrar to cancel that person's registration as a motor vehicle trader.
@@ -1236,17 +1236,31 @@ The functions of the Registrar are—
 (2) An appeal under this section must be made by giving notice of appeal within—
 
 - (a) 20 working days after the date on which notice of the decision was communicated to the appellant; or
-- (b) any further time that a District Court may allow on application made before or after the expiration of that period.
+- (b) any further time that the District Court may allow on application made before or after the expiration of that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 64(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM188830"></a>
 
 #### 65 District Court may make interim order pending determination of appeal
 
-(1) At any time before the final determination of an appeal, a District Court may make an interim order allowing the appellant to carry on the business of motor vehicle trading.
+(1) At any time before the final determination of an appeal, the District Court may make an interim order allowing the appellant to carry on the business of motor vehicle trading.
 
 (2) An interim order may be subject to any conditions that the District Court thinks fit.
 
-(3) If a District Court refuses to make an interim order, the person or persons who applied for the order may, within 1 month after the date of the refusal, appeal to the High Court against the decision.
+(3) If the District Court refuses to make an interim order, the person or persons who applied for the order may, within 1 month after the date of the refusal, appeal to the High Court against the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 65(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM188831"></a>
 
@@ -1265,11 +1279,17 @@ The functions of the Registrar are—
 
 #### 67 Determination of appeal
 
-(1) In determining an appeal, a District Court may confirm or reverse the decision of the Registrar.
+(1) In determining an appeal, the District Court may confirm or reverse the decision of the Registrar.
 
 (2) The District Court's decision in the determination of an appeal is final.
 
 (3) To avoid doubt, nothing in this section affects the right of any person to apply, in accordance with law, for judicial review.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM188833"></a>
 
@@ -1328,14 +1348,14 @@ The functions of the Registrar are—
 
 #### 69 Power to ban certain persons from participating in business of motor vehicle trading
 
-(1) A District Court may, on the application of any person, make an order banning any person from participating in the business of motor vehicle trading if—
+(1) The District Court may, on the application of any person, make an order banning any person from participating in the business of motor vehicle trading if—
 
 - (a) both of the following circumstances apply:
   - (i) the person has been convicted of a specified offence but is not banned from participating in the business of motor vehicle trading under [section 68](#DLM188836); and
   - (ii) the District Court considers that the person is not a fit and proper person to participate in that business; or
 - (b) the District Court considers that there is sufficient evidence to indicate that the person is not a fit and proper person to participate in the business of motor vehicle trading.
 
-(2) Every application to a District Court under this section must be made by an originating application.
+(2) Every application to the District Court under this section must be made by an originating application.
 
 (3) A ban under this section has effect from the date on which the order is made even though an appeal may have been lodged under [section 72](#DLM188842).
 
@@ -1347,6 +1367,13 @@ The functions of the Registrar are—
 - (d) cancelled or varied at any time by the District Court.
 
 (5) As soon as practicable after an order is made, the Registrar of the District Court must send a copy of the order to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 69(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 69(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM188840"></a>
 
@@ -1381,7 +1408,7 @@ The functions of the Registrar are—
 
 #### 72 Appeals to High Court
 
-(1) Any person who had a right to appear and be heard in any proceedings under [section 69](#DLM188839) may appeal to the High Court if a District Court—
+(1) Any person who had a right to appear and be heard in any proceedings under [section 69](#DLM188839) may appeal to the High Court if the District Court—
 
 - (a) has made or refused to make an order under that section; or
 - (b) has otherwise finally determined or has dismissed the proceedings.
@@ -1393,13 +1420,22 @@ The functions of the Registrar are—
 
 (3) In determining an appeal, the High Court may—
 
-- (a) make any order that a District Court may make under [sections 69](#DLM188839) and [71](#DLM188841); or
-- (b) cancel an order made by a District Court; or
-- (c) vary any term or condition of an order made by a District Court.
+- (a) make any order that the District Court may make under [sections 69](#DLM188839) and [71](#DLM188841); or
+- (b) cancel an order made by the District Court; or
+- (c) vary any term or condition of an order made by the District Court.
 
 (4) The High Court's decision in the determination of an appeal is final.
 
 (5) To avoid doubt, nothing in this section affects the right of any person to apply, in accordance with law, for judicial review.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 72(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 72(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 72(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### List of banned persons
 
@@ -2959,11 +2995,12 @@ The Ministry of Justice must pay assessors the remuneration and allowances deter
 
 (3) No decision of a Disputes Tribunal may be filed unless the time allowed for an appeal against the decision has expired and no appeal has been brought.
 
-(4) For the purposes of this clause, **District Court**, in relation to the filing under subclause (1) of a decision of a Disputes Tribunal, means the District Court nearest to the place of business at which the motor vehicle in respect of which the decision is given was sold.
+(4) For the purposes of this clause, **District Court**, in relation to the filing under subclause (1) of a decision of a Disputes Tribunal, means the office of the District Court nearest to the place of business at which the motor vehicle in respect of which the decision is given was sold.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 15(1): amended, on 1 October 2010, by [section 24(7)](../2010/112-motor-vehicle-sales-amendment-act-2010.md#DLM2641004) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Schedule 1 clause 15(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3086,6 +3123,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
