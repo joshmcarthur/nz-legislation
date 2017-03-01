@@ -9,9 +9,9 @@ assent: "1973-11-22"
 
 # Admiralty Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/119-admiralty-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/119-admiralty-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/119-admiralty-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/119/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/119-admiralty-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/119-admiralty-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/119-admiralty-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/119/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 23 November 1973
 
@@ -23,11 +23,11 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by the Ministry of Justice.
 
-An Act to make provision with respect to the jurisdiction in admiralty of the High Court of New Zealand and of District Courts, and the jurisdiction in prize of the High Court
+An Act to make provision with respect to the jurisdiction in admiralty of the High Court of New Zealand and of the District Court, and the jurisdiction in prize of the High Court
 
 <details><summary>Amendment history</summary>
 
-- Title: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Title: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Title: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -88,21 +88,18 @@ In this Act, unless the context otherwise requires,—
 (1) The admiralty jurisdiction conferred by this Act—
 
 - (a) may be exercised by the High Court *in rem* and *in personam*; and
-- (b) may be exercised by a District Court *in personam* where the debt, demand, or damage or the value of the chattels claimed is not more than the amount specified in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; and it is hereby declared that a District Court shall not, for the purposes of this Act, have jurisdiction *in rem*.
+- (b) may be exercised by the District Court *in personam* where the debt, demand, or damage or the value of the chattels claimed does not exceed the amount specified in [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016, but the District Court does not, for the purposes of this Act, have jurisdiction *in rem*.
 
 (2) In exercising the jurisdiction conferred by this Act, the court may exercise at the same time any of its other civil jurisdiction, whether statutory or otherwise, and all powers incidental thereto.
 
-(3) Nothing in this Act shall derogate from any common law or equitable jurisdiction of the High Court or the District Courts.
+(3) Nothing in this Act derogates from any common law or equitable jurisdiction of the High Court or the District Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 3(1)(a): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 3(1)(b): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 3(1)(b): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 3(1)(b): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 3(2): replaced, on 9 October 1975, by section 2 of the Admiralty Amendment Act 1975 (1975 No 57).
-- Section 3(3): inserted, on 9 October 1975, by section 2 of the Admiralty Amendment Act 1975 (1975 No 57).
-- Section 3(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 3(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 3(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -257,9 +254,9 @@ Subject to [section 28](../1950/54-crown-proceedings-act-1950.md#DLM261981) of t
 
 #### 11 Rules of procedure and regulations as to fees
 
-(1) Rules for the practice and procedure of the High Court in its admiralty jurisdiction may be made in the same manner as is provided in the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) for the making of rules for practice and procedure in the High Court.
+(1) Rules for the practice and procedure of the High Court in its admiralty jurisdiction may be made in the same manner as is provided in the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) for the making of rules for practice and procedure in the High Court.
 
-(2) Rules for the practice and procedure of the District Courts in their admiralty jurisdiction may be made by the Governor-General from time to time, by Order-in-Council, pursuant to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(2) Rules for the practice and procedure of the District Court in its admiralty jurisdiction may be made by the Governor-General from time to time, by Order in Council, under [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016.
 
 (3) Without derogating from the provisions of subsections (1) and (2), rules may be made pursuant to those subsections for consolidation of actions, the appointment of court experts, or the giving of bail or other security to prevent the arrest of a ship or other *res*, or to obtain the release of the same after arrest.
 
@@ -267,9 +264,9 @@ Subject to [section 28](../1950/54-crown-proceedings-act-1950.md#DLM261981) of t
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 11(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 11(2): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 11(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 11(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -283,19 +280,20 @@ The court may, of its own motion or upon application, at any stage order that an
 
 #### 13 Appeals
 
-(1) A party to proceedings in a District Court in its admiralty jurisdiction may appeal to the High Court against any decision of the District Court.
+(1) A party to proceedings in the District Court in its admiralty jurisdiction may appeal to the High Court against any decision of the District Court.
 
-(1A) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 73 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(1A) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 125 to 130](../2016/49-district-court-act-2016.md#DLM6942448) of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(2) The provisions of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to appeals to the Court of Appeal against a decision of the High Court of New Zealand shall apply with respect to a decision of the High Court of New Zealand in its admiralty jurisdiction.
+(2) The provisions of the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) relating to appeals to the Court of Appeal against a decision of the High Court of New Zealand shall apply with respect to a decision of the High Court of New Zealand in its admiralty jurisdiction.
 
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 13(1): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 13(1A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 13(1A): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 13(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 13(1A): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 13(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 13(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 13(3): repealed, on 1 January 2004, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
@@ -354,7 +352,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
@@ -371,8 +371,6 @@ Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmc
 Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
 
 Legislature Amendment Act 1985 (1985 No 91): section 2(2)
-
-District Courts Amendment Act 1979 (1979 No 125): [sections 2(3), 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
