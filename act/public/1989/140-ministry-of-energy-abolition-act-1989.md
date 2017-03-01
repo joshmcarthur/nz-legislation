@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2016-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 February 2016
+**Version as at:** 1 March 2017
 
 **Former title:** Ministry of Energy (Abolition) Act 1989
 
@@ -1237,7 +1237,7 @@ Every person commits an offence who,—
 
 #### 37A Issue of search warrants
 
-(1) Any High Court Judge, District Court Judge, Community Magistrate, Justice of the Peace, or Registrar of a District Court may issue a search warrant for any land, building, or place if satisfied, on application in writing made on oath, that there are reasonable grounds for believing that there is at that land, building, or place any thing that is evidence of 1 or more of the following:
+(1) Any High Court Judge, District Court Judge, Community Magistrate, Justice of the Peace, or Registrar of the District Court may issue a search warrant for any land, building, or place if satisfied, on application in writing made on oath, that there are reasonable grounds for believing that there is at that land, building, or place any thing that is evidence of 1 or more of the following:
 
 - (a) the commission of an offence under this Act by any person.
 - (b) *\[Repealed\]*
@@ -1249,6 +1249,7 @@ Every person commits an offence who,—
 <details><summary>Amendment history</summary>
 
 - Section 37A: inserted, on 1 October 2008, by [section 14](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382829) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37A: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 37A(1)(b): repealed, on 23 December 2008, by [section 10](../2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md#DLM1763927) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 </details>
@@ -1787,6 +1788,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
