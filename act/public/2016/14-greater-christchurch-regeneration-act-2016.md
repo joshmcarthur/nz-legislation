@@ -9,11 +9,19 @@ assent: "2016-04-07"
 
 # Greater Christchurch Regeneration Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2016-04-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 7 April 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of the Prime Minister and Cabinet.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1917,9 +1925,15 @@ Nothing in this Act, apart from this subpart or section [83](#DLM6621710) or [84
 
 (2) The decision of the Court of Appeal is final in the case of any appeal referred to in section [119](#DLM6579346)(1)(a) to (d).
 
-(3) In the case of an appeal referred to in section [119](#DLM6579346)(1)(e), an appeal from the Court of Appeal to the Supreme Court may be brought against a decision of the Court of Appeal on a question of law with the leave of the Supreme Court given under the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md).
+(3) In the case of an appeal referred to in section [119](#DLM6579346)(1)(e), an appeal from the Court of Appeal to the Supreme Court may be brought against a decision of the Court of Appeal on a question of law with the leave of the Supreme Court given under the [Senior Courts Act 2016](48-senior-courts-act-2016.md#DLM5759202).
 
 2011 No 12 [s 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 120(3): amended, on 1 March 2017, by [section 183(b)](48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6607552"></a>
 
@@ -4150,20 +4164,20 @@ In [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 #### [State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md) (LI 2014/372)
 
-**Legislative history**
+**Reprints notes**
 
-2015-10-19 Introduction (Bill 79–1)
+### 1 General
 
-2015-10-22 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Greater Christchurch Regeneration Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-02-25 Reported from Local Government and Environment Committee (Bill 79–2)
+### 2 Legal status
 
-2016-03-17 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-03-29 Committee of the whole House (Bill 79–3)
+### 3 Editorial and format changes
 
-2016-03-31 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-04-07 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Department of the Prime Minister and Cabinet.
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](48-senior-courts-act-2016.md#DLM5759564)
