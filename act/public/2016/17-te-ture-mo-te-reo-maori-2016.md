@@ -9,13 +9,21 @@ assent: "2016-04-29"
 
 # Te Ture mō Te Reo Māori 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/17/en/2016-04-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/17/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Other title:** Māori Language Act 2016
 
 **Assent:** 29 April 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by Te Puni Kōkiri.
 
 Ka whakaturetia e te Pāremata o Niu Tireni ēnei e whai ake nei / The Parliament of New Zealand enacts as follows:
 
@@ -974,7 +982,7 @@ The Māori language is an official language of New Zealand.
 - (c) iwi and Māori are the kaitiaki of the Māori language:
 - (d) the Māori language is the foundation of Māori culture and identity:
 - (e) knowledge and use of the Māori language enhance the lives of iwi and Māori:
-- (f) knowledge and use of the Māori language are sustained though transmission of the language from generation to generation among whānau and by daily communication in the community:
+- (f) knowledge and use of the Māori language are sustained through transmission of the language from generation to generation among whānau and by daily communication in the community:
 
 **Māori language and the Crown**
 
@@ -1723,13 +1731,13 @@ Te Kōti Pīra o Aotearoa
 
 Te Kōti Teitei
 
-Ngā Kōti ā-Rohe
+Te Kōti ā-Rohe
 
 Te Kōti Taiao o Aotearoa
 
 Te Kōti Take ā-mahi o Aotearoa
 
-Ngā Kōti ā-Whānau
+Te Kōti ā-Whānau
 
 Ngā Kōti Taitamariki, Taiohi hoki
 
@@ -1751,7 +1759,7 @@ Te Taraipiunara Mana Tangata
 
 Te Taraipiunara Retihanga
 
-Ngā Rōpū Wawao Tautohe
+Te Rōpū Wawao Tautohe
 
 <a id="DLM6747291"></a>
 
@@ -2787,7 +2795,7 @@ te [wehenga 50](#DLM6747227)
 
 <a id="DLM6747376"></a>
 
-#### [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) (1989 No 25)
+#### Broadcasting Act 1989 (1989 No 25)
 
 I roto i te [wehenga 53B(2)(c)](../1989/25-broadcasting-act-1989.md#DLM158060), i muri i te kupu “content” whakaurua te “; and”.
 
@@ -2799,13 +2807,13 @@ I roto i te [wehenga 53I](../1989/25-broadcasting-act-1989.md#DLM158077), whakak
 
 <a id="DLM6747377"></a>
 
-#### [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (1989 No 24)
+#### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
 I roto i te [wehenga 9(3)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149448), whakakapia ngā kupu “Māori Language Act 1987” ki ngā kupu “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
 <a id="DLM6747378"></a>
 
-#### [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) (2012 No 72)
+#### Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72)
 
 I roto i te [wehenga 53(3)(b)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956205), whakakapia ngā kupu “Māori Language Act 1987” ki ngā kupu “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
@@ -2813,19 +2821,19 @@ I roto i te Āpitihanga, i te [rārangi 2(3)(b)](../2012/72-exclusive-economic-z
 
 <a id="DLM6747379"></a>
 
-#### [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (1908 No 89)
+#### Judicature Act 1908 (1908 No 89)
 
 I roto i te Āpitihanga 2, i te [ritenga 1.11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), whakakapia ngā kupu “section 4(1) of the Māori Language Act 1987” ki ngā kupu “section 7(1) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
 
 I roto i te Āpitihanga 2, i te [ritenga 1.12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), whakakapia ngā kupu “section 18 of the Māori Language Act 1987” ki ngā kupu “clause 4 of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
 
-I roto i te Āpitihanga 2, i te [ritenga 1.13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), whakakapia ngā kupu “section 15(2)(a) or (c) of the Māori Language Act 1987” ki ngā kupu “clause 1(2)(a) or (c) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
+I roto i te Āpitihanga 2, i te ritenga 1.13(a), whakakapia ngā kupu “section 15(2)(a) or (c) of the Māori Language Act 1987” ki ngā kupu “clause 1(2)(a) or (c) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
 
 I roto i te Āpitihanga 2, i te Āpitihanga 1 o taua āpitihanga, i te [puka G 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), i te tuhipoto 1, whakakapia ngā kupu “Māori Language Act 1987” ki ngā kupu “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
 <a id="DLM6747380"></a>
 
-#### [Local Government (Auckland Transitional Provisions) Act 2010](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016606) (2010 No 37)
+#### Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37)
 
 I roto i te [wehenga 136(3)(c)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM5600676), whakakapia ngā kupu “Māori Language Act 1987” ki ngā kupu “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
@@ -2833,13 +2841,13 @@ I roto i te [wehenga 136(3)(c)](../2010/37-local-government-auckland-transitiona
 
 <a id="DLM6747381"></a>
 
-#### [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) (2000 No 91)
+#### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
 I roto i te [wehenga 77(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), whakakapia ngā kupu “Māori Language Act 1987” ki ngā kupu “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
 <a id="DLM6747382"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 I roto i te Āpitihanga 1, i te [Wāhanga 2](../1975/9-ombudsmen-act-1975.md#DLM431296), whakaurua ngā kupu e ai ki te raupapa arapū tika:
 
@@ -2847,7 +2855,7 @@ I roto i te Āpitihanga 1, i te [Wāhanga 2](../1975/9-ombudsmen-act-1975.md#DLM
 
 <a id="DLM6747383"></a>
 
-#### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
 I roto i te [Āpitihanga 2](../2001/10-public-audit-act-2001.md#DLM88987), whakaurua ngā kupu e ai ki te raupapa arapū tika:
 
@@ -2855,7 +2863,7 @@ I roto i te [Āpitihanga 2](../2001/10-public-audit-act-2001.md#DLM88987), whaka
 
 <a id="DLM6747384"></a>
 
-#### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
+#### Resource Management Act 1991 (1991 No 69)
 
 I roto i te [wehenga 39(2)(b)](../1991/69-resource-management-act-1991.md#DLM233065), whakakapia ngā kupu “Māori Language Act 1987” ki ngā kupu “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
@@ -2863,7 +2871,7 @@ I roto i te [wehenga 276(3)](../1991/69-resource-management-act-1991.md#DLM23776
 
 <a id="DLM6747385"></a>
 
-#### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 I roto i te [wehenga 68](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290956), whakakapia ngā kupu “Māori Language Act 1987” ki ngā kupu “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
@@ -2873,7 +2881,7 @@ I roto i te [wehenga 68](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290956), 
 
 <a id="DLM6747387"></a>
 
-#### [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md#DLM4914716) (SR 2012/415)
+#### Criminal Procedure Rules 2012 (SR 2012/415)
 
 I roto i te [ritenga 1.9(1)](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md#DLM4914750), whakakapia ngā kupu “section 4(1) of the Māori Language Act 1987” ki ngā kupu “section 7(1) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
 
@@ -2881,7 +2889,7 @@ I roto i te [ritenga 1.10(6)(a)](../../../secondary-legislation/pco-drafted/2012
 
 <a id="DLM6747388"></a>
 
-#### [District Courts Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) (LI 2014/179)
+#### District Courts Rules 2014 (LI 2014/179)
 
 I roto i te [ritenga 1.15(1)](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM4891460), whakakapia ngā kupu “section 4(1) of the Māori Language Act 1987” ki ngā kupu “section 7(1) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
 
@@ -2965,21 +2973,27 @@ The Court of Appeal
 
 The High Court
 
-District Courts
+The District Court
 
 The Environment Court
 
 The Employment Court
 
-Family Courts
+The Family Court
 
 Children and Young Persons Courts
 
-Youth Courts
+The Youth Court
 
 The Māori Land Court
 
 The Māori Appellate Court
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part A: amended, on 1 March 2017, by [section 261](49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM6174628"></a>
 
@@ -2993,7 +3007,13 @@ The Human Rights Review Tribunal
 
 The Tenancy Tribunal
 
-Disputes Tribunals
+The Disputes Tribunal
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part B: amended, on 1 March 2017, by [section 261](49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM6174629"></a>
 
@@ -4031,7 +4051,7 @@ In Schedule 2, [clause 35(4)(c)](../2003/21-maori-television-service-te-aratuku-
 
 <a id="DLM6174674"></a>
 
-#### [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) (1989 No 25)
+#### Broadcasting Act 1989 (1989 No 25)
 
 In [section 53B(2)(c)](../1989/25-broadcasting-act-1989.md#DLM158060), after “content”, insert “; and”.
 
@@ -4043,13 +4063,13 @@ In [section 53I](../1989/25-broadcasting-act-1989.md#DLM158077), replace “7 me
 
 <a id="DLM6174675"></a>
 
-#### [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (1989 No 24)
+#### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
 In [section 9(3)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149448), replace “Māori Language Act 1987” with “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
 <a id="DLM6174677"></a>
 
-#### [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) (2012 No 72)
+#### Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72)
 
 In [section 53(3)(b)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956205), replace “Māori Language Act 1987” with “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
@@ -4057,19 +4077,19 @@ In the Schedule, [clause 2(3)(b)](../2012/72-exclusive-economic-zone-and-contine
 
 <a id="DLM6174678"></a>
 
-#### [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (1908 No 89)
+#### Judicature Act 1908 (1908 No 89)
 
 In Schedule 2, [rule 1.11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), replace “section 4(1) of the Māori Language Act 1987” with “section 7(1) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
 
 In Schedule 2, [rule 1.12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), replace “section 18 of the Māori Language Act 1987” with “clause 4 of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
 
-In Schedule 2, [rule 1.13(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), replace “section 15(2)(a) or (c) of the Māori Language Act 1987” with “clause 1(2)(a) or (c) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
+In Schedule 2, rule 1.13(a), replace “section 15(2)(a) or (c) of the Māori Language Act 1987” with “clause 1(2)(a) or (c) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
 
 In Schedule 2, Schedule 1 of that schedule, [form G 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), note 1, replace “Māori Language Act 1987” with “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
 <a id="DLM6174679"></a>
 
-#### [Local Government (Auckland Transitional Provisions) Act 2010](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016606) (2010 No 37)
+#### Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37)
 
 In [section 136(3)(c)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM5600676), replace “Māori Language Act 1987” with “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
@@ -4077,13 +4097,13 @@ In [section 136(3)(c)](../2010/37-local-government-auckland-transitional-provisi
 
 <a id="DLM6174681"></a>
 
-#### [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) (2000 No 91)
+#### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
 In [section 77(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “Māori Language Act 1987” with “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
 <a id="DLM6174682"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, insert in its appropriate alphabetical order:
 
@@ -4091,7 +4111,7 @@ In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, insert in it
 
 <a id="DLM6174683"></a>
 
-#### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
 In [Schedule 2](../2001/10-public-audit-act-2001.md#DLM88987), insert in its appropriate alphabetical order:
 
@@ -4099,7 +4119,7 @@ In [Schedule 2](../2001/10-public-audit-act-2001.md#DLM88987), insert in its app
 
 <a id="DLM6174684"></a>
 
-#### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
+#### Resource Management Act 1991 (1991 No 69)
 
 In [section 39(2)(b)](../1991/69-resource-management-act-1991.md#DLM233065), replace “Māori Language Act 1987” with “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
@@ -4107,7 +4127,7 @@ In [section 276(3)](../1991/69-resource-management-act-1991.md#DLM237764), repla
 
 <a id="DLM6174685"></a>
 
-#### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 In [section 68](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290956), replace “Māori Language Act 1987” with “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
@@ -4117,7 +4137,7 @@ In [section 68](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290956), replace �
 
 <a id="DLM6174687"></a>
 
-#### [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md#DLM4914716) (SR 2012/415)
+#### Criminal Procedure Rules 2012 (SR 2012/415)
 
 In [rule 1.9(1)](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md#DLM4914750), replace “section 4(1) of the Māori Language Act 1987” with “section 7(1) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
 
@@ -4125,7 +4145,7 @@ In [rule 1.10(6)(a)](../../../secondary-legislation/pco-drafted/2012/415-crimina
 
 <a id="DLM6174688"></a>
 
-#### [District Courts Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) (LI 2014/179)
+#### District Courts Rules 2014 (LI 2014/179)
 
 In [rule 1.15(1)](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM4891460), replace “section 4(1) of the Māori Language Act 1987” with “section 7(1) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016”.
 
@@ -4135,20 +4155,20 @@ In [rule 1.17(a)](../../../secondary-legislation/pco-drafted/2014/179-district-c
 
 In Schedule 2, [form 4](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6115760), note 1, replace “Māori Language Act 1987” with “Te Ture mō Te Reo Māori 2016/Māori Language Act 2016”.
 
-**Legislative history**
+**Reprints notes**
 
-2014-07-03 Introduction (Bill 228–1)
+### 1 General
 
-2014-07-24 First reading and referral to Māori Affairs Committee
+This is a reprint of Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-02-26 Reported from Māori Affairs Committee (Bill 228–2)
+### 2 Legal status
 
-2016-03-09 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-04-07 Committee of the whole House (Bill 228–3)
+### 3 Editorial and format changes
 
-2016-04-14 Recommittal to committee of the whole House, committee of the whole House, third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-04-29 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by Te Puni Kōkiri.
+District Court Act 2016 (2016 No 49): [section 261](49-district-court-act-2016.md#DLM6942680)
