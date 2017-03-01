@@ -9,11 +9,19 @@ assent: "2010-07-06"
 
 # Courts (Remote Participation) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/94-courts-remote-participation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/94/en/2010-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/94-courts-remote-participation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/94-courts-remote-participation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/94/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 6 July 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -43,11 +51,11 @@ In this Act, unless the context otherwise requires,—
 
 **civil proceedings** means any proceedings in a court, other than criminal proceedings
 
-**Community Magistrate** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947
+**Community Magistrate** has the same meaning as in [section 4](../2016/49-district-court-act-2016.md#DLM6942208) of the District Court Act 2016
 
 **court** means a New Zealand court
 
-**Court of Appeal** means the Court of Appeal of New Zealand constituted under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
+**Court of Appeal** means the Court of Appeal of New Zealand constituted under [Part 3](../2016/48-senior-courts-act-2016.md#DLM6942007) of the Senior Courts Act 2016
 
 **criminal procedural matter** means any matter, in a criminal proceeding, in respect of which no evidence is to be called
 
@@ -55,8 +63,8 @@ In this Act, unless the context otherwise requires,—
 
 **District Court** includes—
 
-- (a) a Family Court and a Youth Court; and
-- (b) a District Court sitting in its admiralty jurisdiction
+- (a) the Family Court and the Youth Court; and
+- (b) the District Court sitting in its admiralty jurisdiction
 
 **High Court** includes the High Court sitting in its admiralty jurisdiction, or sitting as a permanent Prize Court under the jurisdiction conferred by [section 8](../1973/119-admiralty-act-1973.md#DLM411661) of the Admiralty Act 1973
 
@@ -70,7 +78,7 @@ In this Act, unless the context otherwise requires,—
 
 **New Zealand court** means—
 
-- (a) the Supreme Court, the Court of Appeal, the High Court, or a District Court; or
+- (a) the Supreme Court, the Court of Appeal, the High Court, or the District Court; or
 - (b) any of the following specialist courts: the Court Martial of New Zealand established under [section 8](../2007/101-court-martial-act-2007.md#DLM1001934) of the Court Martial Act 2007, the Court Martial Appeal Court constituted by the [Court Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966), the Employment Court, the Environment Court, the Maori Appellate Court, and the Maori Land Court
 
 **participant**, in relation to a proceeding, means a person who is, in that proceeding, any of the following:
@@ -88,9 +96,19 @@ In this Act, unless the context otherwise requires,—
 
 **Registrar** includes a Deputy Registrar
 
-**Supreme Court** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003
+**Supreme Court** has the same meaning as in [section 65](../2016/48-senior-courts-act-2016.md#DLM5759383) of the Senior Courts Act 2016
 
 **witness** means a person who gives evidence and is able to be cross-examined in a proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **Community Magistrate**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 3 **Court of Appeal**: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 3 **District Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 3 **New Zealand Court** paragraph (a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 3 **Supreme Court**: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM2600755"></a>
 
@@ -150,13 +168,23 @@ A judicial officer or Registrar must also consider, when he or she is required t
 
 #### 8 Use of audio-visual links in criminal procedural matters
 
-(1) Judicial officers and Registrars must determine whether to require any 1 or more of the participants in a criminal procedural matter to use AVL for his or her appearance, if AVL is available for that appearance.
+(1) AVL must be used for the appearance of a participant in a criminal procedural matter if AVL is available and the participant is in custody, unless a judicial officer or a Registrar determines that the use of AVL is contrary to the interests of justice.
 
-(2) A judicial officer may determine not to allow the use of AVL for the appearance of a participant in a criminal procedural matter, despite a previous requirement under subsection (1) made by a Registrar or a judicial officer.
+(2) AVL may be used for the appearance of a participant in a sentencing matter if—
 
-(3) A determination under subsection (1) or (2) may be made on the objection of any party to the proceeding or on the motion of the judicial officer.
+- (a) AVL is available; and
+- (b) the participant is in custody; and
+- (c) a judicial officer determines that the use of AVL is not contrary to the interests of justice.
 
-(4) Any determination made under this section must be made in accordance with the criteria in [sections 5](#DLM2600757) and [6](#DLM2600758).
+(3) Before making a determination under subsection (1) or (2), the judicial officer or Registrar (as the case may be) must take into account the criteria specified in [sections 5](#DLM2600757) and [6](#DLM2600758).
+
+(4) To avoid doubt, a motion to determine whether AVL is contrary to the interests of justice may be made by the participant or the judicial officer or Registrar (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 1 March 2017, by [section 4](../2016/60-courts-remote-participation-amendment-act-2016.md#DLM6944408) of the Courts (Remote Participation) Amendment Act 2016 (2016 No 60).
+
+</details>
 
 <a id="DLM2600761"></a>
 
@@ -193,7 +221,16 @@ In a proceeding tried with a jury, the Judge may direct the jury that it must no
 
 #### 13 Determining place of hearing
 
-The place of hearing of any proceeding in which 1 or more of the participants appears by the use of AVL is the same as if none of the participants in that proceeding were to appear by the use of AVL.
+The place of hearing of any proceeding in which 1 or more of the participants appear by the use of AVL—
+
+- (a) is the place that the relevant judicial officer determines as appropriate in the circumstances; or
+- (b) is, in the case where the participants consent to having a Registrar make the decision, the place that the relevant Registrar determines as appropriate in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 1 March 2017, by [section 5](../2016/60-courts-remote-participation-amendment-act-2016.md#DLM6944410) of the Courts (Remote Participation) Amendment Act 2016 (2016 No 60).
+
+</details>
 
 <a id="DLM2600765"></a>
 
@@ -262,20 +299,24 @@ To avoid doubt, a judicial officer or Registrar presiding in a proceeding in whi
 
 [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462)
 
-**Legislative history**
+**Reprints notes**
 
-2009-12-08 Introduction (Bill 107–1)
+### 1 General
 
-2010-03-23 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Courts (Remote Participation) Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2010-05-31 Reported from Justice and Electoral Committee (Bill 107–2)
+### 2 Legal status
 
-2010-06-29 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2010-06-30 Committee of the whole House (Bill 107–3)
+### 3 Editorial and format changes
 
-2010-07-01 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2010-07-06 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+[Courts (Remote Participation) Amendment Act 2016](../2016/60-courts-remote-participation-amendment-act-2016.md#DLM6944400) (2016 No 60)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
