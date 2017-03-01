@@ -9,15 +9,15 @@ assent: "1971-11-11"
 
 # Armed Forces Discipline Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/53-armed-forces-discipline-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/53-armed-forces-discipline-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/53/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 12 November 1971
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -265,7 +265,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **subordinate commander** means an officer to whom all or any of the powers to act as a disciplinary officer have been delegated under [section 106](#DLM403096)
 
-**Summary Appeal Court** means the Summary Appeal Court of New Zealand established under [section 118](#DLM403461)
+**Summary Appeal Court** means the Summary Appeal Court of New Zealand established under [section 118](#DLM2098415)
 
 **superior commander**—
 
@@ -2280,7 +2280,7 @@ as may be so prescribed.
 
 (4) If the operation of an order for compensation or restitution or the operation of [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) of the Sale of Goods Act 1908 is suspended by virtue of subsection (3), the order or provisions must not take effect if the finding of guilty is quashed on appeal.
 
-(5) Subsection (4) does not limit [section 134](#DLM403606).
+(5) Subsection (4) does not limit [section 134](#DLM2098436).
 
 <details><summary>Amendment history</summary>
 
@@ -5479,9 +5479,9 @@ A person who is not subject to this Act commits a contempt of a military tribuna
 (3) The actions referred to in subsection (2) are—
 
 - (a) to remove the person from the place where the proceedings are being held and to prevent that person from re-entering that place until the military tribunal or court of inquiry has risen; or
-- (b) if the military tribunal or court of inquiry is held in New Zealand, to arrest the person and take him or her before the nearest District Court.
+- (b) if the military tribunal or court of inquiry is held in New Zealand, to arrest the person and take him or her before the nearest office of the District Court.
 
-(4) If a person alleged to have committed contempt of a military tribunal or court of inquiry is brought before a District Court under subsection (3)(b), the District Court Judge—
+(4) If a person alleged to have committed contempt of a military tribunal or court of inquiry is brought before the District Court under subsection (3)(b), the District Court Judge—
 
 - (a) must inquire into the alleged contempt; and
 - (b) may find the person guilty of the contempt after hearing—
@@ -5493,6 +5493,8 @@ A person who is not subject to this Act commits a contempt of a military tribuna
 <details><summary>Amendment history</summary>
 
 - Section 150F: inserted, on 1 July 2009, by [section 43](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034254) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 150F(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 150F(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6419,7 +6421,7 @@ Army Act 1955 s 142 (UK); Air Force Act 1955 s 142 (UK)
 
 #### 185 Recovery in District Court of fines imposed under this Act
 
-(1) If a fine has been imposed by the Court Martial, or by a disciplinary officer, on a person for an offence against this Act (whether in New Zealand or elsewhere), a certificate purporting to be signed by a competent service authority specifying particulars of the conviction and the fine imposed may be filed in any District Court in New Zealand (without payment of any fee).
+(1) If a fine has been imposed by the Court Martial, or by a disciplinary officer, on a person for an offence against this Act (whether in New Zealand or elsewhere), a certificate purporting to be signed by a competent service authority specifying particulars of the conviction and the fine imposed may be filed in the District Court in New Zealand (without payment of any fee).
 
 (1A) Subsection (1) does not limit [section 85](#DLM403017).
 
@@ -6431,6 +6433,7 @@ Army Act 1955 s 142 (UK); Air Force Act 1955 s 142 (UK)
 
 - Section 185 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 185(1): substituted, on 1 July 2009, by [section 56(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034306) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 185(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 185(1A): inserted, on 1 July 2009, by [section 56(1)](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034306) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 - Section 185(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -7908,7 +7911,7 @@ For the purposes of this schedule, a superior commander is not empowered to impo
 
 ## Schedule 6 Alternative offences of which accused may be convicted by court-martial
 
-[s 135(4)](#DLM403608)
+[s 135(4)](#DLM2098437)
 
 <details><summary>Amendment history</summary>
 
@@ -8127,13 +8130,15 @@ This is a reprint of the Armed Forces Discipline Act 1971 that incorporates all 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Armed Forces Discipline Amendment Act](../2013/108-armed-forces-discipline-amendment-act-2013.md#DLM5619802) 2013 (2013 No 108)
 
