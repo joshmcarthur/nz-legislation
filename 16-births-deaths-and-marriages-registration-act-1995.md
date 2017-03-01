@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 1 March 2017
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -149,7 +149,7 @@ and, in relation to any person, means a death certificate containing registered 
 
 **document** means a document in any form; and includes any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced; and **documentary** has a corresponding meaning
 
-**Family Court** means the division of a District Court known, in accordance with [section 4](../1980/161-family-courts-act-1980.md#DLM42268) of the Family Courts Act 1980, as a Family Court
+**Family Court** means the division of the District Court known, in accordance with [section 4](../1980/161-family-courts-act-1980.md#DLM42268) of the Family Court Act 1980, as the Family Court
 
 **foreign registration authority** means an authority constituted in a State outside New Zealand that has the function of recording information relating to name changes or deaths within that State
 
@@ -243,6 +243,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 **Director of Security**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **doctor**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 **doctor's certificate**: substituted, on 24 January 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 **Family Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **foreign registration authority**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **funeral director**: repealed, on 24 January 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **give a doctor’s certificate**: repealed, on 24 January 2009, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -521,8 +522,8 @@ a Registrar may authorise the person, or any other person required by [section 9
 
 - (a) the form is accepted under [section 9(2)(b) or (c)](#DLM364101), the information relates to a person who has not signed the form, and the Registrar-General is satisfied that the person is a parent of the child; or
 - (b) the information relates to the child's father, and—
-  - (i) a Family Court or the High Court has declared the man to be the child's father; or
-  - (ii) a Family Court has made a paternity order declaring the man to be the child's father; or
+  - (i) the Family Court or the High Court has declared the man to be the child's father; or
+  - (ii) the Family Court has made a paternity order declaring the man to be the child's father; or
   - (iii) the man has been appointed or declared a guardian of the child under [section 19](../2004/90-care-of-children-act-2004.md#DLM317422) or [20](../2004/90-care-of-children-act-2004.md#DLM317424) of the Care of Children Act 2004; or
 - (c) the parent requests, in writing, his or her details to be included and the Registrar-General is satisfied that either or both of the following apply:
   - (i) the person is a parent of the child:
@@ -533,6 +534,8 @@ a Registrar may authorise the person, or any other person required by [section 9
 <details><summary>Amendment history</summary>
 
 - Section 15: substituted, on 24 January 2009, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 15(2)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 15(2)(b)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -545,7 +548,7 @@ a Registrar may authorise the person, or any other person required by [section 9
 - (a) register as part of a child's birth information any information indicating or purporting to indicate that a person is the child's parent, or direct a Registrar to do so; or
 - (b) decline to register as part of a child's birth information any information indicating or purporting to indicate that a person is the child's parent, or decline to direct a Registrar to do so.
 
-(2) The person affected may, within 28 days after receiving written notice of the Registrar-General's decision, appeal against the decision to the Family Court nearest the Registrar-General's office.
+(2) The person affected may, within 28 days after receiving written notice of the Registrar-General's decision, appeal against the decision to the office of the Family Court nearest the Registrar-General's office.
 
 (3) The Family Court must, when considering an appeal,—
 
@@ -557,11 +560,13 @@ a Registrar may authorise the person, or any other person required by [section 9
 - (a) either confirm the Registrar-General's decision or make a decision that it thinks fit; and
 - (b) where necessary, direct the Registrar-General to include or delete the information concerned in or from the information recorded under this Act or a former Act.
 
-(5) This section does not apply in relation to a decision of the Registrar-General that gives effect to a declaration made by a Family Court or by the High Court or to a paternity order made by a Family Court.
+(5) This section does not apply in relation to a decision of the Registrar-General that gives effect to a declaration made by the Family Court or by the High Court or to a paternity order made by the Family Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 24 January 2009, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 15A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 15A(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -586,7 +591,7 @@ No Registrar other than the Registrar-General shall register a birth notified mo
 
 the Registrar-General shall do so.
 
-(2) Any person affected by a decision of the Registrar-General to decline to record information relating to a marriage or civil union between the parents of a person that took place after the person's birth as part of the information relating to the birth recorded under this Act or a former Act may, within 28 days after receiving written notice that the Registrar-General has so decided, appeal against the decision to the Family Court nearest the Registrar-General's office; and the Family Court shall, after—
+(2) Any person affected by a decision of the Registrar-General to decline to record information relating to a marriage or civil union between the parents of a person that took place after the person's birth as part of the information relating to the birth recorded under this Act or a former Act may, within 28 days after receiving written notice that the Registrar-General has so decided, appeal against the decision to the office of the Family Court nearest the Registrar-General's office; and the Family Court shall, after—
 
 - (a) giving every person the court thinks has an interest in the matter an opportunity to be heard; and
 - (b) receiving any evidence the court thinks fit,—
@@ -602,6 +607,7 @@ either confirm the Registrar-General's decision or make such decision as the Fam
 - Section 17 heading: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 17(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 17(1)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 17(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 17(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -631,7 +637,7 @@ either confirm the Registrar-General's decision or make such decision as the Fam
 
 (4) The Registrar-General shall include a name or combination of names in the information recorded under this Act or a former Act relating to a person's birth (or direct a Registrar to do so) unless, in the Registrar-General's opinion, it is undesirable in the public interest for the person to bear it.
 
-(5) Any person affected by a decision of the Registrar-General to decline to include any name or combination of names in the information recorded under this Act or a former Act relating to a birth, or to decline to direct a Registrar to do so, may, within 28 days of receiving written notice that the Registrar-General has so declined, appeal against the decision to the Family Court nearest the Registrar-General's office.
+(5) Any person affected by a decision of the Registrar-General to decline to include any name or combination of names in the information recorded under this Act or a former Act relating to a birth, or to decline to direct a Registrar to do so, may, within 28 days of receiving written notice that the Registrar-General has so declined, appeal against the decision to the office of the Family Court nearest the Registrar-General's office.
 
 (6) On an appeal under subsection (5), the Family Court shall, unless satisfied that it is undesirable in the public interest for the person concerned to bear the name or combination of names concerned, direct the Registrar concerned to include the name or combination of names in the information recorded under this Act or a former Act in respect of the person's birth.
 
@@ -650,6 +656,7 @@ either confirm the Registrar-General's decision or make such decision as the Fam
 
 - Section 18(1)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 18(1)(b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 18(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -669,7 +676,7 @@ either confirm the Registrar-General's decision or make such decision as the Fam
 - (a) either—
   - (i) the Registrar-General has declined to include any name or names in the information recorded under this Act relating to a birth; or
   - (ii) a Registrar has declined to include any name or names in the information recorded under this Act relating to a birth, and the Registrar-General has declined to direct the Registrar to do so; and
-- (b) a Family Court has not determined that the name or names whose inclusion has been declined should be included,—
+- (b) the Family Court has not determined that the name or names whose inclusion has been declined should be included,—
 
 the question of whether or not subsection (1) has been complied with must be determined as if the name or names whose inclusion has been declined had not been specified.
 
@@ -677,6 +684,7 @@ the question of whether or not subsection (1) has been complied with must be det
 
 - Section 19(1): substituted, on 24 January 2009, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 19(3): amended, on 24 January 2009, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 19(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -962,7 +970,7 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 
 #### 28 Declarations of Family Court as to sex to be shown on birth certificates issued for adults
 
-(1) Subject to subsection (3), a Family Court may, on the application of an eligible adult (the **applicant**), declare that it is appropriate that birth certificates issued in respect of the applicant should contain the information that the applicant is a person of a sex specified in the application (in subsection (3) referred to as the **nominated sex**).
+(1) Subject to subsection (3), the Family Court may, on the application of an eligible adult (the **applicant**), declare that it is appropriate that birth certificates issued in respect of the applicant should contain the information that the applicant is a person of a sex specified in the application (in subsection (3) referred to as the **nominated sex**).
 
 (2) The court must cause a copy of the application to be served on—
 
@@ -987,6 +995,7 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 
 <details><summary>Amendment history</summary>
 
+- Section 28(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 28(1): amended, on 24 January 2009, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 28(2): substituted, on 24 January 2009, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 28(3)(a): amended, on 24 January 2009, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -997,7 +1006,7 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 
 #### 29 Declarations of Family Court as to appropriate gender identity for children
 
-(1) Subject to subsections (3) and (4), a Family Court may, on the application of the guardian of an eligible child (the **child**), declare—
+(1) Subject to subsections (3) and (4), the Family Court may, on the application of the guardian of an eligible child (the **child**), declare—
 
 - (a) that it is in the child's best interests to be brought up as a person of a sex specified in the application (in subsection (3) referred to as the **nominated sex**); and
 - (b) that any birth certificate issued in respect of the child should contain the information that the child is a person of the sex specified in the application.
@@ -1028,6 +1037,7 @@ In [sections 28](#DLM364150) and [29](#DLM364151),—
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 29(1): amended, on 24 January 2009, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 29(2): substituted, on 24 January 2009, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 29(3)(a): amended, on 24 January 2009, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -1578,7 +1588,7 @@ The Registrar-General shall record all information contained in a duplicate copy
 - (b) an order declaring that a party to a marriage is presumed to be dead and that the marriage is dissolved; or
 - (c) an order declaring a marriage to be void *ab initio*,—
 
-under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the Registrar of the Family Court concerned shall forthwith send to the Registrar-General a certificate of the order; and the Registrar-General shall record the information it contains as part of the information recorded under this Act or a former Act relating to the marriage.
+under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), the Registrar of the office of the Family Court concerned shall forthwith send to the Registrar-General a certificate of the order; and the Registrar-General shall record the information it contains as part of the information recorded under this Act or a former Act relating to the marriage.
 
 (2) The Registrar-General may record, as part of the information recorded under this Act or a former Act relating to a marriage, any information contained in—
 
@@ -1589,6 +1599,7 @@ under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.m
 
 <details><summary>Amendment history</summary>
 
+- Section 59(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 59(1): amended, on 24 January 2009, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -1717,7 +1728,7 @@ If the Registrar-General or a Registrar receives information that the parties to
 
 #### 62E Dissolutions to be recorded
 
-(1) The Registrar of a Family Court must immediately send to the Registrar-General a certificate of any of the following orders made in that court under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
+(1) A Registrar of the Family Court must immediately send to the Registrar-General a certificate of any of the following orders made in that court under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722):
 
 - (a) an order dissolving a civil union:
 - (b) an order declaring that a party to a civil union is presumed dead and the civil union is dissolved:
@@ -1728,6 +1739,7 @@ If the Registrar-General or a Registrar receives information that the parties to
 <details><summary>Amendment history</summary>
 
 - Section 62E: inserted, on 26 April 2005, by [section 39](../2004/102-civil-union-act-2004.md#DLM323466) of the Civil Union Act 2004 (2004 No 102).
+- Section 62E(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2265,7 +2277,7 @@ In [sections 74 to 75G](#DLM364734),—
 - (d) that the adopted person concerned, the adoptive parents, and such of the adopted person's natural parents as had information relating to them recorded under this Act or a former Act as part of the information relating to the adopted person's birth, are all dead; or
 - (e) that 120 years has passed since the birth of the adopted person concerned.
 
-(4) Except as provided in subsection (3), the Registrar-General shall not permit a person to inspect any document containing information to which this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of a Family Court, a District Court, or the High Court, made—
+(4) Except as provided in subsection (3), the Registrar-General shall not permit a person to inspect any document containing information to which this section applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of the Family Court, the District Court, or the High Court, made—
 
 - (a) for the purposes of a prosecution for making a false statement; or
 - (b) in the event of any question of the validity or effect of any interim order or adoption order; or
@@ -2277,6 +2289,7 @@ In [sections 74 to 75G](#DLM364734),—
 
 - Section 76(3)(b)(i): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 76(3)(c): amended, on 7 July 2010, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010 (2010 No 49).
+- Section 76(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2328,7 +2341,7 @@ In [sections 74 to 75G](#DLM364734),—
 - (a) the person who wishes to inspect the document or have the print-out or copy is the person to whom the information relates; or
 - (b) 120 years has passed since the birth of the person to whom the information relates.
 
-(8) Except as provided in subsections (6) and (7), the Registrar-General shall not permit a person to inspect any document containing information to which subsection (2) or subsection (3) or subsection (4) applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of a Family Court, a District Court, or the High Court, made—
+(8) Except as provided in subsections (6) and (7), the Registrar-General shall not permit a person to inspect any document containing information to which subsection (2) or subsection (3) or subsection (4) applies, or provide any person with a print-out or copy of any such document or a print-out of any such information, except on the order of the Family Court, the District Court, or the High Court, made—
 
 - (a) for the purposes of a prosecution for making a false statement; or
 - (b) in the event of any question as to the validity of a marriage; or
@@ -2343,6 +2356,7 @@ In [sections 74 to 75G](#DLM364734),—
 
 <details><summary>Amendment history</summary>
 
+- Section 77(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 77(8)(c): amended, on 28 July 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 - Section 77(9)(a): amended, on 28 July 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 
@@ -2361,7 +2375,7 @@ In [sections 74 to 75G](#DLM364734),—
 - (c) is dead; or
 - (d) was born more than 120 years ago.
 
-(3) Except as provided in subsection (2), the Registrar-General shall not permit any person to inspect, or obtain a copy of or print-out of any information contained in, the document, except on the order of a Family Court, a District Court, or the High Court, made—
+(3) Except as provided in subsection (2), the Registrar-General shall not permit any person to inspect, or obtain a copy of or print-out of any information contained in, the document, except on the order of the Family Court, the District Court, or the High Court, made—
 
 - (a) for the purposes of a prosecution for making a false statement; or
 - (b) in the event of any question as to the validity of a marriage or civil union; or
@@ -2392,6 +2406,7 @@ In [sections 74 to 75G](#DLM364734),—
 
 <details><summary>Amendment history</summary>
 
+- Section 78(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(3)(b): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 78(4): substituted, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78(5): added, on 24 January 2009, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -2872,11 +2887,11 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 
 #### 85 Family Court may consider proposed corrections in cases of difficulty or dispute
 
-(1) The Registrar-General, if uncertain as to any matter in respect of which the Registrar-General is required to be satisfied for the purposes of [section 84](#DLM364765) or [84A](#DLM1806460), may apply to the Family Court nearest the Registrar-General's office to have the matter determined.
+(1) The Registrar-General, if uncertain as to any matter in respect of which the Registrar-General is required to be satisfied for the purposes of [section 84](#DLM364765) or [84A](#DLM1806460), may apply to the office of the Family Court nearest the Registrar-General's office to have the matter determined.
 
-(2) Any person who wishes the Registrar-General to act under [section 84](#DLM364765) or [84A](#DLM1806460) in respect of any matter may apply to the Family Court nearest the Registrar-General's office to have the matter determined.
+(2) Any person who wishes the Registrar-General to act under [section 84](#DLM364765) or [84A](#DLM1806460) in respect of any matter may apply to the office of the Family Court nearest the Registrar-General's office to have the matter determined.
 
-(3) A Family Court to which application is made under this section shall, notwithstanding [section 84](#DLM364765) or [84A](#DLM1806460), after—
+(3) The Family Court at the office where application is made under this section shall, notwithstanding [section 84](#DLM364765) or [84A](#DLM1806460), after—
 
 - (a) giving every person whom the court considers to have an interest in the matter an opportunity to be heard; and
 - (b) receiving any evidence the court thinks fit,—
@@ -2885,8 +2900,11 @@ determine whether or not the Registrar-General should act under that section.
 
 <details><summary>Amendment history</summary>
 
+- Section 85(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 85(1): amended, on 24 January 2009, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 85(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 85(2): amended, on 24 January 2009, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 85(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 85(3): amended, on 24 January 2009, by [section 34(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -3419,6 +3437,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) (2015 No 9)
 
