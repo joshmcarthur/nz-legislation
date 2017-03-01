@@ -9,9 +9,9 @@ assent: "1987-03-16"
 
 # Weights and Measures Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 16 March 1987
 
@@ -995,7 +995,7 @@ The Secretary may, at any time, revoke, amend, or add to any condition imposed u
 
 #### 30F Appeals against decisions of Secretary
 
-(1) Any person who is prejudicially affected by any decision of the Secretary under [section 30D](#DLM102918) or [section 30DA](#DLM102920) or [section 30E](#DLM102924) may appeal to a District Court against the decision.
+(1) Any person who is prejudicially affected by any decision of the Secretary under [section 30D](#DLM102918) or [section 30DA](#DLM102920) or [section 30E](#DLM102924) may appeal to the District Court against the decision.
 
 (2) An appeal under subsection (1) shall be brought within 28 days after notice of the decision is communicated to the appellant, or within such further time as a District Court Judge may allow on application made before or after the expiration of that period.
 
@@ -1004,6 +1004,7 @@ The Secretary may, at any time, revoke, amend, or add to any condition imposed u
 <details><summary>Amendment history</summary>
 
 - Section 30F: inserted, on 1 July 1991, by section 13 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 30F(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 30F(1): amended, on 15 December 2005, by [section 8](../2005/118-weights-and-measures-amendment-act-2005.md#DLM362680) of the Weights and Measures Amendment Act 2005 (2005 No 118).
 
 </details>
@@ -1346,7 +1347,7 @@ On application by way of originating application, a District Court Judge may mak
 
 #### 40 Disposal of articles seized
 
-(1) Without limiting the operation of any other provision of this Act as to the disposal of any weight, measure, weighing or measuring instrument, or goods seized and detained pursuant to [section 28(6)](#DLM102900), any such weight, measure, weighing or measuring instrument, or goods that has or have been detained for not less than 12 months may be disposed of in such manner as the Chief Inspector may direct.
+(1) Without limiting the operation of any other provision of this Act as to the disposal of any weight, measure, weighing or measuring instrument, or goods seized and detained pursuant to [section 28(6)](#DLM102900), any such weight, measure, weighing or measuring instrument, or goods that has or have been detained for not less than 12 months may be disposed of in such manner as the Secretary may direct.
 
 (1A) Notwithstanding anything in subsection (1), any perishable goods seized and detained pursuant to [section 28(6)](#DLM102900) may be disposed of at any time in such manner as the Secretary may direct.
 
@@ -1368,7 +1369,7 @@ On application by way of originating application, a District Court Judge may mak
 
 - (a) any perishable goods are seized and detained pursuant to [section 28(6)](#DLM102900); and
 - (b) those goods are disposed of pursuant to [section 40(1A)](#DLM102964); and
-- (c) on application by way of originating application, by any person having an interest in the goods, a District Court finds that there were no reasonable grounds for that seizure and detention,—
+- (c) on application by way of originating application, by any person having an interest in the goods, the District Court finds that there were no reasonable grounds for that seizure and detention,—
 
 the court may make such order as the court thinks just and expedient for the payment by the Crown, to the applicant, of reasonable compensation for the loss of those goods.
 
@@ -1377,6 +1378,7 @@ the court may make such order as the court thinks just and expedient for the pay
 <details><summary>Amendment history</summary>
 
 - Section 40A: inserted, on 1 July 1991, by section 18 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 40A(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1777,13 +1779,15 @@ This is a reprint of the Weights and Measures Act 1987 that incorporates all the
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Weights and Measures Amendment Act 2013](../2013/145-weights-and-measures-amendment-act-2013.md#DLM5788002) (2013 No 145)
 
