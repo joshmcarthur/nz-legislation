@@ -9,9 +9,9 @@ assent: "2010-09-20"
 
 # Private Security Personnel and Private Investigators Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2015-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/115/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 March 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 20 September 2010
 
@@ -1894,7 +1894,7 @@ The functions of the Complaints, Investigation, and Prosecution Unit are—
 
 #### 102 Appeals to District Court
 
-(1) The following persons have a right of appeal to a District Court against a decision of the Licensing Authority under this Act:
+(1) The following persons have a right of appeal to the District Court against a decision of the Licensing Authority under this Act:
 
 - (a) if an application is refused (whether in whole or in part), the applicant; and
 - (b) if an applicant is dissatisfied with a condition imposed by the Authority under [section 33(7)](#DLM1594543) or [53(7)](#DLM1594575), the applicant; and
@@ -1909,7 +1909,7 @@ The functions of the Complaints, Investigation, and Prosecution Unit are—
 
 (3) The appeal—
 
-- (a) must be made by way of originating application in accordance with the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md); and
+- (a) must be made by way of originating application in accordance with the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566); and
 - (b) must be filed in the office of the District Court nearest to the registered office of the licensee (if a company) or principal place of business of the licensee (if not a company), or to the place of employment or engagement of the certificate holder, as the case may require.
 
 (4) On hearing the appeal, the court may—
@@ -1921,6 +1921,13 @@ The functions of the Complaints, Investigation, and Prosecution Unit are—
 (5) Subject to any order of the court, every decision of the Licensing Authority against which an appeal is made continues in force and has effect according to its tenor pending the determination of the appeal.
 
 1974 No 48 [s 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 102(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2840748"></a>
 
@@ -2388,8 +2395,6 @@ Definition of **working dog** in [section 2](../1996/13-dog-control-act-1996.md#
 
 > - (v) owned by a property guard as defined in section 9 of the Private Security Personnel and Private Investigators Act 2010 or a property guard employee as defined in section 17 of that Act, and kept solely or principally for the purpose of doing the things specified in section 9(1)(a) to (c) of that Act; or
 
-.
-
 <a id="DLM1594671"></a>
 
 #### Financial Transactions Reporting Act 1996 (1996 No 9)
@@ -2420,8 +2425,6 @@ Definition of **working dog** in [section 2](../1996/13-dog-control-act-1996.md#
 
 > - (a) the holder of a licence as a property guard issued under section 34 of the Private Security Personnel and Private Investigators Act 2010; or
 
-.
-
 <a id="DLM1594677"></a>
 
 ## Schedule 3 Amendments to regulations
@@ -2448,8 +2451,6 @@ Definition of **working dog** in [section 2](../1996/13-dog-control-act-1996.md#
 
 > **personal guard** has the meaning given to it in section 10 of the Private Security Personnel and Private Investigators Act 2010
 
-.
-
 <a id="DLM1594684"></a>
 
 #### Land Transport (Road User) Rule 2004 (SR 2004/427)
@@ -2471,6 +2472,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
