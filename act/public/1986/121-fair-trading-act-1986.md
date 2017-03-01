@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 17 December 1986
 
@@ -1634,7 +1634,7 @@ The purpose of this Part is to set out in one place the rules applying to—
   - (i) 3 or more instalments; or
   - (ii) if the agreement specifies that it is a layby sale agreement, 2 or more instalments.
 
-(2) However, a layby sale agreement does not include an agreement for the supply of goods that have a purchase price that is more than $15,000 or, if greater, the amount specified in [section 10(1A)(b)](../1988/110-disputes-tribunals-act-1988.md#DLM133638) of the Disputes Tribunals Act 1988.
+(2) However, a layby sale agreement does not include an agreement for the supply of goods that have a purchase price that is more than $15,000 or, if greater, the amount specified in [section 10(1A)(b)](../1988/110-disputes-tribunals-act-1988.md#DLM133638) of the Disputes Tribunal Act 1988.
 
 (3) For the purposes of subsection (1)(b), a deposit paid by the consumer for the goods is an instalment.
 
@@ -1661,6 +1661,7 @@ The purpose of this Part is to set out in one place the rules applying to—
 <details><summary>Amendment history</summary>
 
 - Section 36B: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 36B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 36B(4): amended, on 17 June 2014, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 36B(5): inserted, on 17 June 2014, by [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 
@@ -2464,35 +2465,39 @@ Any bid at an auction may be withdrawn before the end of the auction.
 
 In accordance with this Part, the High Court shall hear and determine the following matters—
 
-- (a) appeals from criminal proceedings in a District Court for offences against [sections 40](#DLM96990) and [47J](#DLM97343):
-- (ab) appeals from proceedings in a District Court for orders under [section 40A](#DLM96996):
+- (a) appeals from criminal proceedings in the District Court for offences against [sections 40](#DLM96990) and [47J](#DLM97343):
+- (ab) appeals from proceedings in the District Court for orders under [section 40A](#DLM96996):
 - (b) applications for injunctions under [section 41](#DLM97300):
 - (c) applications for orders under [sections 42](#DLM97302) and [43](#DLM97304):
-- (d) applications for orders under [section 46B](#DLM5838503) to enforce an undertaking involving a sum that, in total, exceeds $200,000 or, if greater, the amount specified in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
-- (e) appeals from any order of a District Court under [section 46B](#DLM5838503):
-- (f) appeals from any order or decision of a District Court under [section 46C](#DLM5838505) or [46G](#DLM5838509):
+- (d) applications for orders under [section 46B](#DLM5838503) to enforce an undertaking involving a sum that, in total, exceeds $350,000 or, if greater, the amount specified in [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016:
+- (e) appeals from any order of the District Court under [section 46B](#DLM5838503):
+- (f) appeals from any order or decision of the District Court under [section 46C](#DLM5838505) or [46G](#DLM5838509):
 - (g) applications by the Commission for a declaration under [section 46I](#DLM6410738).
 
 <details><summary>Amendment history</summary>
 
+- Section 37(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 37(a): amended, on 8 July 2003, by [section 6(1)](../2003/31-fair-trading-amendment-act-2003.md#DLM198380) of the Fair Trading Amendment Act 2003 (2003 No 31).
 - Section 37(ab): inserted, on 8 July 2003, by [section 6(2)](../2003/31-fair-trading-amendment-act-2003.md#DLM198380) of the Fair Trading Amendment Act 2003 (2003 No 31).
-- Section 37(d): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 37(ab): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(d): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 37(e): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 37(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 37(f): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 37(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 37(g): inserted, on 18 December 2013, by [section 24](../2013/143-fair-trading-amendment-act-2013.md#DLM3673055) of the Fair Trading Amendment Act 2013 (2013 No 143).
 
 </details>
 
 <a id="DLM96984"></a>
 
-#### 38 Jurisdiction of District Courts
+#### 38 Jurisdiction of District Court
 
-(1) In accordance with this Part, the District Courts shall hear and determine the following matters—
+(1) In accordance with this Part, the District Court shall hear and determine the following matters—
 
 - (a) proceedings for offences against [sections 40](#DLM96990) and [47J](#DLM97343):
 - (b) applications for orders under [sections 40A](#DLM96996), [42](#DLM97302), and [43](#DLM97304):
-- (c) applications for orders under [section 46B](#DLM5838503) to enforce an undertaking involving a sum that, in total, does not exceed $200,000 or, if greater, the amount specified in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
+- (c) applications for orders under [section 46B](#DLM5838503) to enforce an undertaking involving a sum that, in total, does not exceed $350,000 or, if greater, the amount specified in [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016:
 - (d) applications under [sections 46C](#DLM5838505) and [46G](#DLM5838509):
 - (e) applications by the Commission for a declaration under [section 46I](#DLM6410738).
 
@@ -2500,9 +2505,11 @@ In accordance with this Part, the High Court shall hear and determine the follow
 
 <details><summary>Amendment history</summary>
 
+- Section 38 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 38(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 38(1)(a): amended, on 8 July 2003, by [section 7(a)](../2003/31-fair-trading-amendment-act-2003.md#DLM198381) of the Fair Trading Amendment Act 2003 (2003 No 31).
 - Section 38(1)(b): amended, on 8 July 2003, by [section 7(b)](../2003/31-fair-trading-amendment-act-2003.md#DLM198381) of the Fair Trading Amendment Act 2003 (2003 No 31).
-- Section 38(1)(c): inserted, on 18 December 2013, by [section 25(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673056) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 38(1)(c): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 38(1)(d): inserted, on 18 December 2013, by [section 25(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673056) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 38(1)(e): inserted, on 18 December 2013, by [section 25(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673056) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 38(2): inserted, on 18 December 2013, by [section 25(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673056) of the Fair Trading Amendment Act 2013 (2013 No 143).
@@ -2511,15 +2518,17 @@ In accordance with this Part, the High Court shall hear and determine the follow
 
 <a id="DLM96987"></a>
 
-#### 39 Jurisdiction of Disputes Tribunals
+#### 39 Jurisdiction of Disputes Tribunal
 
-(1) In accordance with this Part, a Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988 shall have jurisdiction to hear and determine applications for orders under [section 43](#DLM97304).
+(1) In accordance with this Part, the Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 has jurisdiction to hear and determine applications for orders under [section 43](#DLM97304).
 
 (2) This section is subject to [section 43B](#DLM5837788).
 
 <details><summary>Amendment history</summary>
 
 - Section 39: substituted, on 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 39 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 39(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 39(1): amended, on 18 December 2013, by [section 26(1)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673057) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 39(2): inserted, on 18 December 2013, by [section 26(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673057) of the Fair Trading Amendment Act 2013 (2013 No 143).
 
@@ -2794,7 +2803,7 @@ Trade Practices Act 1974 s 80A(1) (Aust)
 
 #### 43 Other orders
 
-(1) This section applies if, in proceedings under this Part or on the application of any person, a court or a Disputes Tribunal finds that a person (**person A**) has suffered, or is likely to suffer, loss or damage by conduct of another person (**person B**) that does or may constitute any of the following:
+(1) This section applies if, in proceedings under this Part or on the application of any person, a court or the Disputes Tribunal finds that a person (**person A**) has suffered, or is likely to suffer, loss or damage by conduct of another person (**person B**) that does or may constitute any of the following:
 
 - (a) a contravention of a provision of [Parts 1 to 4A](#DLM96901) (a **relevant provision**):
 - (b) aiding, abetting, counselling, or procuring a contravention of a relevant provision:
@@ -2837,6 +2846,7 @@ Trade Practices Act 1974 s 80A(1) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 18 December 2013, by [section 32](../2013/143-fair-trading-amendment-act-2013.md#DLM3673075) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 43(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2844,11 +2854,12 @@ Trade Practices Act 1974 s 80A(1) (Aust)
 
 #### 43A Application for order under section 43
 
-A person may apply to a court or a Disputes Tribunal for an order under [section 43](#DLM97304) at any time within 3 years after the date on which the loss or damage, or the likelihood of loss or damage, was discovered or ought reasonably to have been discovered.
+A person may apply to a court or the Disputes Tribunal for an order under [section 43](#DLM97304) at any time within 3 years after the date on which the loss or damage, or the likelihood of loss or damage, was discovered or ought reasonably to have been discovered.
 
 <details><summary>Amendment history</summary>
 
 - Section 43A: inserted, on 18 December 2013, by [section 32](../2013/143-fair-trading-amendment-act-2013.md#DLM3673075) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 43A: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2856,13 +2867,13 @@ A person may apply to a court or a Disputes Tribunal for an order under [section
 
 #### 43B Limits on jurisdiction of District Court and Disputes Tribunal to make orders under section 43
 
-(1) A District Court must not make an order under [section 43](#DLM97304) if a value or amount described in subsection (3) exceeds $200,000 or, if greater, the amount specified in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(1) The District Court must not make an order under [section 43](#DLM97304) if a value or amount described in subsection (3) exceeds $350,000 or, if greater, the amount specified in [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016.
 
-(2) A Disputes Tribunal must not make an order under [section 43](#DLM97304) if a value or amount described in subsection (3) exceeds whichever is the greatest of the following:
+(2) The Disputes Tribunal must not make an order under [section 43](#DLM97304) if a value or amount described in subsection (3) exceeds whichever is the greatest of the following:
 
 - (a) $15,000:
-- (b) the amount specified in [section 10(1A)(b)](../1988/110-disputes-tribunals-act-1988.md#DLM133638) of the Disputes Tribunals Act 1988:
-- (c) the amount specified in [section 13(2)](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunals Act 1988, if the jurisdiction of the Disputes Tribunal is extended by an agreement between the parties under section 13 of that Act.
+- (b) the amount specified in [section 10(1A)(b)](../1988/110-disputes-tribunals-act-1988.md#DLM133638) of the Disputes Tribunal Act 1988:
+- (c) the amount specified in [section 13(2)](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunal Act 1988, if the jurisdiction of the Disputes Tribunal is extended by an agreement between the parties under section 13 of that Act.
 
 (3) The values and amounts are as follows:
 
@@ -2875,6 +2886,10 @@ A person may apply to a court or a Disputes Tribunal for an order under [section
 <details><summary>Amendment history</summary>
 
 - Section 43B: inserted, on 18 December 2013, by [section 32](../2013/143-fair-trading-amendment-act-2013.md#DLM3673075) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 43B(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43B(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43B(2)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2951,12 +2966,13 @@ Trade Practices Act 1974 s 84 (Aust)
 
 #### 46 Finding in proceedings to be evidence
 
-In any application for an order against a person under [section 43](#DLM97304), a finding of any fact made in proceedings for an injunction under [section 41](#DLM97300) or for an order under [section 40A](#DLM96996) or [section 42](#DLM97302), or for an offence under [section 40](#DLM96990), being proceedings before the High Court or a District Court in which that person was found to have engaged in conduct of the kind referred to in section 43(1)(a) to (e) is prima facie evidence of that fact and the finding may be proved by production of a document under the seal of the High Court or a District Court, as the case may be, in which the finding was made.
+In any application for an order against a person under [section 43](#DLM97304), a finding of any fact made in proceedings for an injunction under [section 41](#DLM97300) or for an order under [section 40A](#DLM96996) or [section 42](#DLM97302), or for an offence under [section 40](#DLM96990), being proceedings before the High Court or the District Court in which that person was found to have engaged in conduct of the kind referred to in section 43(1)(a) to (e) is prima facie evidence of that fact and the finding may be proved by production of a document under the seal of the High Court or the District Court, as the case may be, in which the finding was made.
 
 Trade Practices Act 1974 s 83 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 46: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 46: amended, on 18 December 2013, by [section 34](../2013/143-fair-trading-amendment-act-2013.md#DLM4777842) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 46: amended, on 8 July 2003, by [section 13](../2003/31-fair-trading-amendment-act-2003.md#DLM198388) of the Fair Trading Amendment Act 2003 (2003 No 31).
 
@@ -3019,7 +3035,7 @@ Trade Practices Act 1974 s 83 (Aust)
 
 #### 46C Management banning orders
 
-(1) A District Court may make a management banning order against an individual who—
+(1) The District Court may make a management banning order against an individual who—
 
 - (a) has, on at least 2 separate occasions within a 10-year period (whether before or after this section comes into force), committed an offence against [section 40(1) or (1A)](#DLM96990); or
 - (b) is, or was at the time of the commission of the offence, a director of, or concerned in the management of, an incorporated or unincorporated body that has, on at least 2 separate occasions within a 10-year period (whether before or after this section comes into force), committed an offence against [section 40(1) or (1A)](#DLM96990); or
@@ -3030,6 +3046,7 @@ Trade Practices Act 1974 s 83 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 46C: inserted, on 18 December 2013, by [section 35](../2013/143-fair-trading-amendment-act-2013.md#DLM3673085) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46C(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3037,13 +3054,14 @@ Trade Practices Act 1974 s 83 (Aust)
 
 #### 46D Terms of management banning orders
 
-A management banning order must prohibit the person to whom it applies from being, without the leave of a District Court, a director of, or being in any way (whether directly or indirectly) concerned in or taking part in the management of, an incorporated or unincorporated body that carries on business in New Zealand, for a period specified in the order, which must be no more than 10 years.
+A management banning order must prohibit the person to whom it applies from being, without the leave of the District Court, a director of, or being in any way (whether directly or indirectly) concerned in or taking part in the management of, an incorporated or unincorporated body that carries on business in New Zealand, for a period specified in the order, which must be no more than 10 years.
 
 1978 No 103 [s 60B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 46D: inserted, on 18 December 2013, by [section 35](../2013/143-fair-trading-amendment-act-2013.md#DLM3673085) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46D: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3088,7 +3106,7 @@ A person who breaches a management banning order made against him or her commits
 
 #### 46G Seeking leave of court
 
-(1) An application for leave of a District Court under [section 46D](#DLM5838506) must be by way of originating application.
+(1) An application for leave of the District Court under [section 46D](#DLM5838506) must be by way of originating application.
 
 (2) The Commission, and any other persons that the court thinks fit, may attend and be heard at the hearing of the application.
 
@@ -3097,6 +3115,7 @@ A person who breaches a management banning order made against him or her commits
 <details><summary>Amendment history</summary>
 
 - Section 46G: inserted, on 18 December 2013, by [section 35](../2013/143-fair-trading-amendment-act-2013.md#DLM3673085) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46G(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3112,13 +3131,14 @@ A person who breaches a management banning order made against him or her commits
 
 #### 46H Application by Commission for declaration of unfair contract term
 
-(1) The Commission may apply to the High Court or a District Court (at the choice of the Commission) for a declaration under [section 46I](#DLM6410738) that a term in a standard form consumer contract is an unfair contract term.
+(1) The Commission may apply to the High Court or the District Court (at the choice of the Commission) for a declaration under [section 46I](#DLM6410738) that a term in a standard form consumer contract is an unfair contract term.
 
 (2) Any person may ask the Commission to apply to a court for a declaration under [section 46I](#DLM6410738) in relation to a contract to which the person is a party.
 
 <details><summary>Amendment history</summary>
 
 - Section 46H: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46H(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3126,7 +3146,7 @@ A person who breaches a management banning order made against him or her commits
 
 #### 46I Declaration of unfair contract terms
 
-(1) The High Court or a District Court may, on application by the Commission, declare that a term in a standard form consumer contract is an unfair contract term.
+(1) The High Court or the District Court may, on application by the Commission, declare that a term in a standard form consumer contract is an unfair contract term.
 
 (2) The court may make the declaration only if it is satisfied that—
 
@@ -3143,6 +3163,7 @@ A person who breaches a management banning order made against him or her commits
 <details><summary>Amendment history</summary>
 
 - Section 46I: inserted, on 17 March 2015, by [section 36](../2013/143-fair-trading-amendment-act-2013.md#DLM4777843) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 46I(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4168,6 +4189,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
