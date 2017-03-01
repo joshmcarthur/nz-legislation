@@ -9,15 +9,15 @@ assent: "2004-12-21"
 
 # Aquaculture Reform (Repeals and Transitional Provisions) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/109/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/109/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 21 December 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -579,7 +579,7 @@ The chief executive of the Ministry of Fisheries must, within 3 months after the
 
 (11) For the purposes of this section, the reference in [section 67J(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act to “adverse effects on fishing or the sustainability of any fisheries resource” must be read as if it were a reference to “adverse effects on fishing”.
 
-(12) Any person wishing to seek, under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, judicial review of a decision under this section must do so within 30 working days after the public notification of the decision.
+(12) Any person wishing to seek, under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), judicial review of a decision under this section must do so within 30 working days after the public notification of the decision.
 
 (13) The provisions of [Part 1](#DLM4121240) of Schedule 2 have effect in relation to aquaculture agreements and compensation.
 
@@ -596,6 +596,7 @@ The chief executive of the Ministry of Fisheries must, within 3 months after the
 <details><summary>Amendment history</summary>
 
 - Section 25A: inserted, on 1 October 2011, by [section 14](../2011/67-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2011.md#DLM3342127) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 25A(12): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -732,7 +733,7 @@ The chief executive of the Ministry of Fisheries must, within 3 months after the
 
 (11) For the purposes of this section, the reference in [section 67J(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act to “adverse effects on fishing or the sustainability of any fisheries resource” must be read as if it were a reference to “adverse effects on fishing”.
 
-(12) Any person wishing to seek, under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, judicial review of a decision under this section must do so within 30 working days after the public notification of the decision.
+(12) Any person wishing to seek, under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), judicial review of a decision under this section must do so within 30 working days after the public notification of the decision.
 
 (13) The provisions of [Part 1](#DLM4121240) of Schedule 2 have effect in relation to aquaculture agreements and compensation.
 
@@ -749,6 +750,7 @@ The chief executive of the Ministry of Fisheries must, within 3 months after the
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 1 October 2011, by [section 16](../2011/67-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2011.md#DLM3342137) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 26A(12): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -1108,10 +1110,11 @@ In deciding whether to make a determination or reservation, the chief executive 
 
 #### 43 Judicial review of aquaculture decision
 
-Any person wishing to seek, under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, judicial review of an aquaculture decision must do so within 30 working days after the public notification of the decision.
+Any person wishing to seek, under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), judicial review of an aquaculture decision must do so within 30 working days after the public notification of the decision.
 
 <details><summary>Amendment history</summary>
 
+- Section 43: amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 43: amended, on 1 October 2011, by [section 21](../2011/67-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2011.md#DLM3958622) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
 
 </details>
@@ -1947,7 +1950,7 @@ A consent authority must cancel an application for a coastal permit for the occu
 
 (11) For the purposes of this section, the references in [section 67J(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the principal Act to adverse effects on fishing or the sustainability of any fisheries resource must be read as if it were a reference to adverse effects on fishing.
 
-(12) Any person wishing to seek, under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, judicial review of a decision under this section must do so within 30 working days after the public notification of the decision.
+(12) Any person wishing to seek, under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), judicial review of a decision under this section must do so within 30 working days after the public notification of the decision.
 
 (13) The provisions of [Part 1](#DLM4121240) of Schedule 2 have effect in relation to aquaculture agreements and compensation.
 
@@ -1964,6 +1967,7 @@ A consent authority must cancel an application for a coastal permit for the occu
 <details><summary>Amendment history</summary>
 
 - Section 50A: inserted, on 1 October 2011, by [section 30](../2011/67-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2011.md#DLM3342201) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 50A(12): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -2588,8 +2592,6 @@ The reasonable costs incurred by the Waikato Regional Council arising from super
 
 > - (a) the chief executive has determined that section 25A(5), 26A(5), or 50A(5) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 applies; and
 
-.
-
 <a id="DLM4121250"></a>
 
 #### 10
@@ -2786,6 +2788,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
 [Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2013](../2013/107-aquaculture-reform-repeals-and-transitional-provisions-amendment-act-2013.md#DLM5619700) (2013 No 107)
 
