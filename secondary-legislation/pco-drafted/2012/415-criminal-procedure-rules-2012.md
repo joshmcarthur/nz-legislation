@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 Jerry Mateparae, Governor-General
 
@@ -398,7 +398,7 @@ The objective of these rules is to—
 (6) If the court or a Registrar is responsible for serving a document, it may be served by—
 
 - (a) any bailiff, officer, or Registrar within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
-- (b) any officer, Registrar, or Sheriff within the meaning of [sections 27 to 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
+- (b) any officer, Registrar, or Sheriff within the meaning of [sections 33 to 35](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759342) of the Senior Courts Act 2016:
 - (c) any other person approved by the court or a Registrar in a particular case.
 
 (7) However, the Registrar must seek directions from a Judge specifying who is responsible for serving any documents, and the Judge may give directions for that purpose if either or both of the following apply:
@@ -409,6 +409,7 @@ The objective of these rules is to—
 <details><summary>Amendment history</summary>
 
 - Rule 2.8(5)(c): replaced, on 15 August 2016, by [rule 4](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880308) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+- Rule 2.8(6)(b): amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -1883,7 +1884,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Criminal Procedure Amendment Rules 2016](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880300) (LI 2016/162)
 
