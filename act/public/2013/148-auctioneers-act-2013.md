@@ -9,11 +9,19 @@ assent: "2013-12-17"
 
 # Auctioneers Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/148-auctioneers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/148-auctioneers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/148-auctioneers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/148/en/2013-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/148-auctioneers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/148-auctioneers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/148-auctioneers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/148/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 17 December 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -185,9 +193,15 @@ A registered auctioneer must not engage an auctioneer to conduct a sale on the r
 
 (1) If the Registrar does not accept an application for registration, he or she must give the applicant written notice of the refusal and the reasons for it within 10 working days after the decision is made.
 
-(2) The applicant has the right, under [section 22](#DLM5788548), to appeal to a District Court against the Registrar's refusal.
+(2) The applicant has the right, under [section 22](#DLM5788548), to appeal to the District Court against the Registrar's refusal.
 
 2003 No 12 [s 35](../2003/12-motor-vehicle-sales-act-2003.md#DLM188586)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Duration of registration
 
@@ -387,32 +401,47 @@ A certificate signed by the Registrar is sufficient evidence, in the absence of 
 
 #### 22 Appeals
 
-(1) A person may appeal to a District Court against the following decisions of the Registrar:
+(1) A person may appeal to the District Court against the following decisions of the Registrar:
 
 - (a) a refusal to register the person as an auctioneer:
 - (b) a decision to cancel the person's registration.
 
 (2) An appeal must be made by giving notice of appeal no later than 20 working days after the date on which notice of the decision was communicated to the appellant or such further time as the District Court may allow.
 
-(3) In determining an appeal, a District Court may confirm or reverse the decision of the Registrar.
+(3) In determining an appeal, the District Court may confirm or reverse the decision of the Registrar.
 
-(4) A person may appeal to the High Court from a decision by a District Court under this section on a question of law only.
+(4) A person may appeal to the High Court from a decision by the District Court under this section on a question of law only.
 
 (5) However, nothing in this section affects the right of any person to apply for judicial review.
 
 2003 No 12 [ss 64](../2003/12-motor-vehicle-sales-act-2003.md#DLM188829), [67](../2003/12-motor-vehicle-sales-act-2003.md#DLM188832)
 
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 22(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 22(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM5788549"></a>
 
 #### 23 Interim order by District Court
 
-(1) At any time before the final determination of an appeal relating to a registered auctioneer, a District Court may make an interim order suspending the cancellation by the Registrar of any registration.
+(1) At any time before the final determination of an appeal relating to a registered auctioneer, the District Court may make an interim order suspending the cancellation by the Registrar of any registration.
 
 (2) An interim order may be subject to any conditions that the District Court thinks fit.
 
-(3) If a District Court makes an interim order, the Registrar of that court must send a copy of the order to the Registrar and the Registrar must immediately amend the register so as to give effect to the order.
+(3) If the District Court makes an interim order, the Registrar of that court must send a copy of the order to the Registrar and the Registrar must immediately amend the register so as to give effect to the order.
 
 2003 No 12 [ss 65](../2003/12-motor-vehicle-sales-act-2003.md#DLM188830), [66](../2003/12-motor-vehicle-sales-act-2003.md#DLM188831)
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 23(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Offences
 
@@ -544,15 +573,11 @@ Section 137(2): repeal.
 
 > **auction** has the meaning given to it in section 4 of the Auctioneers Act 2013
 
-.
-
 Definition of **sales by auction** in [section 6(1)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188116): repeal.
 
 Heading above [section 141](../2003/12-motor-vehicle-sales-act-2003.md#DLM188937): repeal and substitute:
 
 > ### Exemption for car auctioneers from registration requirement under Auctioneers Act 2013
-
-.
 
 [Section 141](../2003/12-motor-vehicle-sales-act-2003.md#DLM188937): repeal and substitute:
 
@@ -578,8 +603,6 @@ Heading above [section 141](../2003/12-motor-vehicle-sales-act-2003.md#DLM188937
 Definition of **auctioneer** in [section 2(1)](../1975/41-antiquities-act-1975.md#DLM432125): repeal and substitute:
 
 > **auctioneer** means a person who is registered as an auctioneer under the Auctioneers Act 2013
-
-.
 
 <a id="DLM5788579"></a>
 
@@ -613,19 +636,13 @@ Definition of **public auction** in [section 4](../2004/70-secondhand-dealers-an
 
 > **public auction** means an auction conducted by a registered auctioneer in the course of the registered auctioneer's business
 
-.
-
 [Section 4](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305119): insert in its appropriate alphabetical order:
 
 > **registered auctioneer** means a person who is registered as an auctioneer under the Auctioneers Act 2013
 
-.
-
 [Section 6(4)(a)](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305169): repeal and substitute:
 
 > - (a) a registered auctioneer selling secondhand articles or scrap metal in the course of the registered auctioneer's business:
-
-.
 
 [Section 43(3)(a)](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305617): omit “licensed” and substitute “registered”.
 
@@ -645,20 +662,26 @@ Definition of **public auction** in [section 4](../2004/70-secondhand-dealers-an
 
 > - (g) any person registered as an auctioneer under the Auctioneers Act 2013:
 
-.
-
 <a id="DLM5788592"></a>
 
 #### [Wellington Regional Water Board Act 1972](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70016) (1972 No 3 (L))
 
 [Section 46(2)](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70421): omit “without being the holder of a licence under the Auctioneers Act 1928” and substitute “whether or not the forest officer is registered as an auctioneer under the Auctioneers Act 2013”.
 
-**Legislative history**
+**Reprints notes**
 
-2013-12-03 Divided from Consumer Law Reform Bill (Bill 287–2) by committee of the whole House as Bill 287–3F
+### 1 General
 
-2013-12-10 Third reading
+This is a reprint of the Auctioneers Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-12-17 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
