@@ -9,9 +9,9 @@ assent: "2003-03-10"
 
 # Racing Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/3-racing-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/3-racing-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/3/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/3-racing-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/3-racing-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/3/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 10 March 2003
 
@@ -2373,12 +2373,18 @@ If an appeal is considered by the appeals tribunal to be frivolous or vexatious,
 
 #### 25 Privileges and immunities
 
-(1) Witnesses and counsel appearing before a judicial committee or an appeals tribunal have the same privileges and immunities that they would have in proceedings in a District Court.
+(1) Witnesses and counsel appearing before a judicial committee or an appeals tribunal have the same privileges and immunities that they would have in proceedings in the District Court.
 
 (2) No member of the Authority or person who is a member of any judicial committee or appeals tribunal is personally liable—
 
 - (a) for any liability of the Authority, judicial committee, or appeals tribunal; or
 - (b) for any act done or omitted to be done by the Authority, judicial committee, or appeals tribunal in good faith in the performance or intended performance of the functions, duties, or powers of the Authority, judicial committee, or appeals tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 25(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM185576"></a>
 
@@ -2551,6 +2557,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
