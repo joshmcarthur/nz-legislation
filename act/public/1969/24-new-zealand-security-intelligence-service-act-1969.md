@@ -9,9 +9,9 @@ assent: "1969-09-11"
 
 # New Zealand Security Intelligence Service Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/24/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/24/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 11 September 1969
 
@@ -311,7 +311,7 @@ This Act shall bind the Crown.
 (6) Every person who is an authorised person under an intelligence warrant or a removal warrant, and every person requested under [section 4D(2)](#DLM391846) to assist an authorised person to give effect to a warrant, is justified in exercising any powers conferred on the person by or under this Act for the purpose of giving effect to the warrant, and in taking, or attempting to take, any reasonable action necessarily involved in giving effect to the warrant, in accordance with the terms and conditions of the warrant; and
 
 - (a) no civil or criminal proceedings shall lie against him by reason of his so doing; and
-- (b) the issue of the warrant shall not be subject to judicial review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or otherwise.
+- (b) the issue of the warrant shall not be subject to judicial review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise.
 
 (7) Where it is necessary to prove in any proceedings in any court that any person was acting at any time pursuant to an intelligence warrant, it shall not be necessary to produce the warrant to the court, but a certificate by the Attorney-General as to any matters specified in the warrant shall be conclusive evidence as to all such matters so certified.
 
@@ -346,6 +346,7 @@ This Act shall bind the Crown.
 - Section 4A(5): substituted, on 1 September 1999, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
 - Section 4A(5): amended, on 13 July 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4A(6): amended, on 13 July 2011, by [section 7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4A(6)(b): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 4A(7): amended, on 13 July 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 4A(10): added, on 1 April 1999, by [section 3(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/14-new-zealand-security-intelligence-service-amendment-act-1999.md) of the New Zealand Security Intelligence Service Amendment Act 1999 (1999 No 14).
 - Section 4A(10): amended, on 13 July 2011, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
@@ -1558,6 +1559,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
 [New Zealand Security Intelligence Service Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md) (2014 No 73)
 
