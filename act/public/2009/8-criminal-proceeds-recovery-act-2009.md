@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 21 April 2009
 
@@ -148,7 +148,7 @@ This Act comes into force on 1 December 2009.
 
 **former interest holder** means, in relation to a forfeiture order, any person whose interest in property has been forfeited by the order
 
-**instrument forfeiture order** means an order made under [section 142N](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002
+**instrument forfeiture order** means an order made under [section 142N](../2002/9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002
 
 **instrument of crime** means—
 
@@ -1191,7 +1191,7 @@ A High Court that grants relief from a civil forfeiture order under [section 66 
 
 #### 70 Effect of instrument forfeiture order
 
-(1) An instrument forfeiture order made under [section 142N](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002 must specify the property to which the instrument forfeiture order relates and that the property—
+(1) An instrument forfeiture order made under [section 142N](../2002/9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002 must specify the property to which the instrument forfeiture order relates and that the property—
 
 - (a) vests in the Crown absolutely; and
 - (b) is in the custody and control of the Official Assignee.
@@ -1286,7 +1286,7 @@ A High Court that grants relief from a civil forfeiture order under [section 66 
 
 #### 76 Double benefit not permitted
 
-If, on any application for relief made under [section 142J](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002 in respect of any interest in any property, a court has made an order under [section 142L(2)(b)(ii)](../2002/9-sentencing-act-2002.md#DLM136872) or [142M(2)(a)](../2002/9-sentencing-act-2002.md#DLM136872) of that Act, an amount equal to the amount payable by the Crown under that order must be deducted from any amount required to be paid, under [section 74(3)(b)](#DLM1451215), to that applicant in respect of that interest.
+If, on any application for relief made under [section 142J](../2002/9-sentencing-act-2002.md#DLM2601258) of the Sentencing Act 2002 in respect of any interest in any property, a court has made an order under [section 142L(2)(b)(ii)](../2002/9-sentencing-act-2002.md#DLM2601260) or [142M(2)(a)](../2002/9-sentencing-act-2002.md#DLM2601261) of that Act, an amount equal to the amount payable by the Crown under that order must be deducted from any amount required to be paid, under [section 74(3)(b)](#DLM1451215), to that applicant in respect of that interest.
 
 1991 No 120 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
@@ -1296,12 +1296,12 @@ If, on any application for relief made under [section 142J](../2002/9-sentencing
 
 #### 77 Applications for relief from instrument forfeiture order
 
-(1) A person (other than a person referred to in subsection (2)) may make an application for relief from an instrument forfeiture order under [section 142J](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002—
+(1) A person (other than a person referred to in subsection (2)) may make an application for relief from an instrument forfeiture order under [section 142J](../2002/9-sentencing-act-2002.md#DLM2601258) of the Sentencing Act 2002—
 
-- (a) if the person claims an interest in property described in a notice issued under [section 142B](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002; or
+- (a) if the person claims an interest in property described in a notice issued under [section 142B](../2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002; or
 - (b) on the ground that, having regard to all of the circumstances, undue hardship is reasonably likely to be caused to the person making the application or another person (other than a person referred to in subsection (2)) by the operation of an instrument forfeiture order.
 
-(2) A person who has been convicted of the qualifying instrument forfeiture offence to which a notice issued under [section 142B](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002 relates may not make an application for relief under [section 142J](../2002/9-sentencing-act-2002.md#DLM136872) of that Act in respect of any interest in property described in that notice.
+(2) A person who has been convicted of the qualifying instrument forfeiture offence to which a notice issued under [section 142B](../2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002 relates may not make an application for relief under [section 142J](../2002/9-sentencing-act-2002.md#DLM2601258) of that Act in respect of any interest in property described in that notice.
 
 ### Third party appeals from instrument forfeiture order
 
@@ -1309,17 +1309,17 @@ If, on any application for relief made under [section 142J](../2002/9-sentencing
 
 #### 78 Third party appeals from instrument forfeiture order
 
-(1) If a court makes an instrument forfeiture order under [section 142N](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002, any person (other than the person who has been convicted of the qualifying instrument forfeiture offence to which a notice issued under [section 142B](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002 relates) who claims to be a former interest holder in the property that is the subject of the order may appeal against the making of the order.
+(1) If a court makes an instrument forfeiture order under [section 142N](../2002/9-sentencing-act-2002.md#DLM2601262) of the Sentencing Act 2002, any person (other than the person who has been convicted of the qualifying instrument forfeiture offence to which a notice issued under [section 142B](../2002/9-sentencing-act-2002.md#DLM2601248) of the Sentencing Act 2002 relates) who claims to be a former interest holder in the property that is the subject of the order may appeal against the making of the order.
 
 (2) For the purposes of subsection (1),—
 
 - (a) [subpart 6](../2011/81-criminal-procedure-act-2011.md#DLM3360449) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications:
 - (b) *\[Repealed\]*
 - (c) the court with jurisdiction to consider the appeal must determine—
-  - (i) in the case where an application for relief was made and determined under [sections 142J to 142M](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002, whether the decision of the court was correct:
+  - (i) in the case where an application for relief was made and determined under [sections 142J to 142M](../2002/9-sentencing-act-2002.md#DLM2601258) of the Sentencing Act 2002, whether the decision of the court was correct:
   - (ii) in the case where no application for relief was made before sentence was imposed, whether—
     - (A) there is any good reason why the appellant failed to make an application for relief before the instrument forfeiture order was made; and
-    - (B) if so, whether relief ought to be granted, having regard to the requirements set out in [section 142L](../2002/9-sentencing-act-2002.md#DLM136872) or [142M](../2002/9-sentencing-act-2002.md#DLM2601261) of the Sentencing Act 2002 (whichever is applicable):
+    - (B) if so, whether relief ought to be granted, having regard to the requirements set out in [section 142L](../2002/9-sentencing-act-2002.md#DLM2601260) or [142M](../2002/9-sentencing-act-2002.md#DLM2601261) of the Sentencing Act 2002 (whichever is applicable):
 - (d) any notice or other document required to be given to either the prosecutor or the offender (whether under any provisions referred to in paragraph (a) or otherwise) must be given to both those persons.
 
 (3) Any appeal by an offender against sentence does not affect the right of any other person who claims to have an interest in the property that is the subject of the appeal to bring an appeal under this section.
@@ -1636,9 +1636,15 @@ In this subpart, unless the context otherwise requires, **Commissioner** include
 
 (3) This section applies despite any other provision of any enactment or rule of law or equity.
 
-(4) A **final decision** does not include a decision in proceedings for an interim order under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972.
+(4) A **final decision** does not include a decision in proceedings for an interim order under [section 15](../2016/50-judicial-review-procedure-act-2016.md#DLM6942146) of the Judicial Review Procedure Act 2016.
 
 1990 No 51 [s 21](../1990/51-serious-fraud-office-act-1990.md#DLM211450)
+
+<details><summary>Amendment history</summary>
+
+- Section 93(4): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 <a id="DLM1451262"></a>
 
@@ -2759,7 +2765,7 @@ No proceedings, civil or criminal, may be brought against any person because of 
 
 #### 157 Indemnity for enforcement officers
 
-(1) Every enforcement officer is indemnified by the Crown in respect of any liability relating to the exercise or performance, or purported exercise or performance, or omission to exercise or perform, any function or power conferred or imposed on the enforcement officer by or under this Act or [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002.
+(1) Every enforcement officer is indemnified by the Crown in respect of any liability relating to the exercise or performance, or purported exercise or performance, or omission to exercise or perform, any function or power conferred or imposed on the enforcement officer by or under this Act or [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM2601243) of the Sentencing Act 2002.
 
 (2) Subsection (1) does not apply if it is shown that the exercise or performance, or purported exercise or performance, or omission to exercise or perform, the function or power was in bad faith.
 
@@ -2776,7 +2782,7 @@ No proceedings, civil or criminal, may be brought against any person because of 
   - (ii) the Commissioner of Police or any member of the police:
   - (iii) a prosecutor acting on behalf of the Crown:
   - (iv) any person referred to in [section 118](#DLM1451316) who provides assistance in executing a search warrant; and
-- (b) includes any delegate of the enforcement officer exercising functions and powers under this Act or [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002.
+- (b) includes any delegate of the enforcement officer exercising functions and powers under this Act or [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM2601243) of the Sentencing Act 2002.
 
 1991 No 120 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
 
@@ -2940,7 +2946,7 @@ No person is excused from answering any question, supplying any information, pro
 - (a) any agreement, arrangement, understanding, promise of undertaking whether express or implied and whether or not enforceable or intended to be enforceable at law; and
 - (b) any scheme, plan, proposal, action, course of action, or course of conduct.
 
-(2) If the High Court (or if the matter relates to an instrument of crime in relation to which proceedings were commenced in the District Court, the District Court) is satisfied that a person has an arrangement for the purposes of directly or indirectly defeating, avoiding, preventing, or impeding the operation of this Act or [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM136872) of the Sentencing Act 2002 in any way, the Court may—
+(2) If the High Court (or if the matter relates to an instrument of crime in relation to which proceedings were commenced in the District Court, the District Court) is satisfied that a person has an arrangement for the purposes of directly or indirectly defeating, avoiding, preventing, or impeding the operation of this Act or [sections 142A to 142Q](../2002/9-sentencing-act-2002.md#DLM2601243) of the Sentencing Act 2002 in any way, the Court may—
 
 - (a) make an order declaring the arrangement to be void wholly or in part; or
 - (b) make an order varying the arrangement in whole or in part.
@@ -3363,27 +3369,39 @@ The Long Title is amended by omitting “**Proceeds of Crime Act 1991**” and s
 
 ### Amendment to Judicature Act 1908
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
 <a id="DLM1451456"></a>
 
 #### 206 Amendment to Judicature Act 1908
-
-[Section 207](#DLM1451457) amends the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
 
 2009-12-01
 
 [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 206: repealed, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM1451457"></a>
 
 #### 207 Application of Part 4A
 
-Rule 19.2(r) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is amended by omitting “Proceeds of Crime Act 1991” and substituting “Criminal Proceeds (Recovery) Act 2009”.
-
 <details><summary>Amendment history</summary>
 
-- Section 207: amended, on 25 February 2012, by section 18 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 207: repealed, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
+
+*\[Repealed\]*
 
 ### Amendments to Legal Services Act 2000
 
@@ -3519,7 +3537,7 @@ Rule 19.2(r) of [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob
 
 #### 220 Further provisions about detention under section 47A
 
-[Section 47C(5)(d)](../2002/34-terrorism-suppression-act-2002.md#DLM152787) is amended by omitting “Proceeds of Crime Act 1991”, and substituting “Criminal Proceeds (Recovery) Act 2009”.
+[Section 47C(5)(d)](../2002/34-terrorism-suppression-act-2002.md#DLM153305) is amended by omitting “Proceeds of Crime Act 1991”, and substituting “Criminal Proceeds (Recovery) Act 2009”.
 
 <a id="DLM1451479"></a>
 
@@ -3597,6 +3615,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Criminal Proceeds (Recovery) Amendment Act 2015](../2015/99-criminal-proceeds-recovery-amendment-act-2015.md#DLM6602802) (2015 No 99)
 
