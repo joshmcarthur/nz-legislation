@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2016-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 5 May 2002
 
@@ -86,7 +86,7 @@ The purposes of this Act are—
 
 **determinate sentence of imprisonment** means a sentence of imprisonment for a fixed term
 
-**District Court** includes a Youth Court
+**District Court** includes the Youth Court
 
 **epidemic management notice** means a notice under [section 8(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404486) of the Epidemic Preparedness Act 2006 stating that the application of this Act is modified in order to deal with the practical effects of the outbreak of the disease referred to in the notice
 
@@ -167,7 +167,7 @@ The purposes of this Act are—
 
 **tainted property** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
-**trial Judge**, in relation to a District Court, means a Judge who holds a warrant under section 5B of the District Courts Act 1947 to conduct jury trials
+**trial Judge**, in relation to the District Court, means a Judge who holds a warrant under [section 14](../2016/49-district-court-act-2016.md#DLM6942290) of the District Court Act 2016 to conduct jury trials
 
 **victim**—
 
@@ -203,6 +203,7 @@ The purposes of this Act are—
 - Section 4(1) **curfew period**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **detention conditions**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **detention end date**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4(1) **District Court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4](../2006/89-sentencing-amendment-act-no-2-2006.md#DLM404710) of the Sentencing Amendment Act (No 2) 2006 (2006 No 89).
 - Section 4(1) **forfeiture order**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **health assessor**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -230,6 +231,7 @@ The purposes of this Act are—
 - Section 4(1) **staff member of a prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **tainted property**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **trial Judge**: replaced, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 4(1) **trial Judge**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **victim** paragraph (a): replaced, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 4(2)(ab): inserted, on 1 October 2007, by [section 4(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(2)(b): amended, on 1 October 2007, by [section 4(5)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -869,7 +871,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 
 (1) This section applies if—
 
-- (a) an offender appears before a District Court at any time before sentencing; and
+- (a) an offender appears before the District Court at any time before sentencing; and
 - (b) the offender has pleaded guilty to the offence; and
 - (c) there are 1 or more victims of the offence; and
 - (d) no restorative justice process has previously occurred in relation to the offending; and
@@ -883,6 +885,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 6 December 2014, by [section 4](../2014/38-sentencing-amendment-act-2014.md#DLM6054307) of the Sentencing Amendment Act 2014 (2014 No 38).
+- Section 24A(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2774,13 +2777,13 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 - (a) to the High Court, if the sentence was passed—
   - (ia) by the Supreme Court on appeal against a sentence imposed by the High Court, or imposed by the Court of Appeal on appeal from the High Court; or
   - (i) by the Court of Appeal on appeal from the High Court; or
-  - (ii) by the High Court otherwise than on appeal from a District Court; or
-- (b) to a District Court presided over by a trial Judge, if the sentence was passed—
-  - (ia) by the Supreme Court on appeal against a sentence imposed by a District Court presided over by a trial Judge, or imposed by the Court of Appeal on appeal from a District Court presided over by a trial Judge; or
-  - (i) by the Court of Appeal on appeal from a District Court presided over by a trial Judge; or
+  - (ii) by the High Court otherwise than on appeal from the District Court; or
+- (b) to the District Court presided over by a trial Judge, if the sentence was passed—
+  - (ia) by the Supreme Court on appeal against a sentence imposed by the District Court presided over by a trial Judge, or imposed by the Court of Appeal on appeal from the District Court presided over by a trial Judge; or
+  - (i) by the Court of Appeal on appeal from the District Court presided over by a trial Judge; or
   - (ii) by a District Court Judge on conviction following a jury trial; or
-- (c) to a District Court presided over by a Judge or Community Magistrate if the sentence was imposed by a Community Magistrate; or
-- (d) to a District Court presided over by any Judge, in any other case.
+- (c) to the District Court presided over by a Judge or Community Magistrate if the sentence was imposed by a Community Magistrate; or
+- (d) to the District Court presided over by any Judge, in any other case.
 
 (2) A copy of the application must, either before or as soon as practicable after the application is lodged in the office of the court, be served—
 
@@ -2809,10 +2812,16 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 - Section 72(1): amended, on 1 August 2012, by [section 10(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(1): amended, on 1 October 2007, by [section 36(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410636) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 72(1)(a)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 72(1)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 72(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 72(1)(b)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 72(1)(b)(ia): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 72(1)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 72(1)(b)(ii): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 72(1)(c): replaced, on 22 January 2014, by [section 31(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088244) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 72(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 72(1)(d): inserted, on 22 January 2014, by [section 31(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088244) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 72(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 72(2)(b): replaced, on 1 August 2012, by [section 10(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2)(c): inserted, on 1 August 2012, by [section 10(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2A): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
@@ -4195,13 +4204,14 @@ If under any enactment an offender is liable to imprisonment for life or for any
 
 #### 81B Procedure if offender convicted in District Court and court believes offender could be sentenced to life imprisonment
 
-(1) This section applies if a person is convicted by a District Court of an offence with a maximum penalty of life imprisonment, and the court has reason to believe that a sentence of life imprisonment may be appropriate.
+(1) This section applies if a person is convicted by the District Court of an offence with a maximum penalty of life imprisonment, and the court has reason to believe that a sentence of life imprisonment may be appropriate.
 
 (2) The court must transfer the offender to the High Court for sentence and make an entry in the permanent court record to the effect that the court has declined jurisdiction on the ground that it has reason to believe that the offender should be considered for a sentence of life imprisonment.
 
 <details><summary>Amendment history</summary>
 
 - Section 81B: inserted, on 1 July 2013, by [section 5](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058811) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 81B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 81B(2): amended, on 1 July 2013, by [section 4](../2013/32-sentencing-amendment-act-2013.md#DLM5189124) of the Sentencing Amendment Act 2013 (2013 No 32).
 
 </details>
@@ -4701,12 +4711,13 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 #### 90 Procedure if offender convicted in District Court and court believes offender could be sentenced to preventive detention
 
-(1) This section applies if a person is convicted by a District Court of a qualifying sexual or violent offence, and the court has reason to believe, from a report of a probation officer or otherwise, that a sentence of preventive detention may be appropriate.
+(1) This section applies if a person is convicted by the District Court of a qualifying sexual or violent offence, and the court has reason to believe, from a report of a probation officer or otherwise, that a sentence of preventive detention may be appropriate.
 
 (2) The court must transfer the offender to the High Court for sentence and make an entry in the permanent court record to the effect that the court has declined jurisdiction on the ground that it has reason to believe that the offender should be considered for a sentence of preventive detention.
 
 <details><summary>Amendment history</summary>
 
+- Section 90(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 90(2): replaced, on 1 July 2013, by [section 5](../2013/32-sentencing-amendment-act-2013.md#DLM5189125) of the Sentencing Amendment Act 2013 (2013 No 32).
 
 </details>
@@ -4727,7 +4738,7 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 (5) *\[Repealed\]*
 
-(6) If the sentence is imposed by a District Court, any District Court Judge may sign the warrant.
+(6) If the sentence is imposed by the District Court, any District Court Judge may sign the warrant.
 
 (7) If the sentence is imposed by the High Court, any Judge of that court may sign the warrant.
 
@@ -4743,6 +4754,7 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 
 - Section 91(4): repealed, on 1 October 2007, by [section 48](../2007/27-sentencing-amendment-act-2007.md#DLM410693) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 91(5): repealed, on 1 October 2007, by [section 48](../2007/27-sentencing-amendment-act-2007.md#DLM410693) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 91(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 91(8A): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -5639,7 +5651,7 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 
 **domestic violence offence** means an offence against any enactment (other than the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) involving the use of violence against a person, other than a child, with whom the offender is, or has been, in a domestic relationship
 
-**domestic violence proceedings** means proceedings in a Family Court or a District Court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) that relate wholly or partly to an application for a protection order
+**domestic violence proceedings** means proceedings in the Family Court or the District Court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) that relate wholly or partly to an application for a protection order
 
 **victim of the offence** means the person against whom the offence was committed by the offender
 
@@ -5648,6 +5660,7 @@ In this section and [sections 123B to 123G](#DLM3051172), unless the context oth
 <details><summary>Amendment history</summary>
 
 - Section 123A: inserted, on 1 July 2010, by [section 4](../2009/44-sentencing-amendment-act-no-2-2009.md#DLM2471514) of the Sentencing Amendment Act (No 2) 2009 (2009 No 44).
+- Section 123A **domestic violence proceedings**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6143,7 +6156,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (6) For the purposes of subsection (1),—
 
-- (a) if the order was made in a District Court, the appeal must be brought in the High Court in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800):
+- (a) if the order was made in the District Court, the appeal must be brought in the High Court in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800):
 - (b) if the order was made in the High Court, the appeal must be brought in the Court of Appeal in accordance with the rules of court governing civil appeals to that court.
 
 <details><summary>Amendment history</summary>
@@ -6159,6 +6172,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - Section 129E(1)(h): inserted, on 1 August 2012, by [section 19(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 129E(2)(b): amended, on 1 August 2012, by [section 19(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 129E(5)(a): amended, on 1 August 2012, by [section 19(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(6)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 129E(6)(a): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -6182,12 +6196,13 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (6) For the purposes of subsection (1),—
 
-- (a) if the order was made in a District Court, the appeal must be brought in the High Court in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800):
+- (a) if the order was made in the District Court, the appeal must be brought in the High Court in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800):
 - (b) if the order was made in the High Court, the appeal must be brought in the Court of Appeal in accordance with the rules of court governing civil appeals to that court.
 
 <details><summary>Amendment history</summary>
 
 - Section 129EA: inserted, on 1 August 2012, by [section 20](../2011/47-sentencing-amendment-act-2011.md#DLM3558532) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129EA(6)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 129EA(6)(a): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -6372,9 +6387,9 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 <a id="DLM136864"></a>
 
-#### 135 Registrar may direct order to be enforced in another District Court
+#### 135 Registrar may direct order to be enforced in another office of District Court
 
-(1) Despite anything in [section 132](#DLM136861), if it appears to the Registrar of a District Court in which an order for the confiscation of any motor vehicle is made that the order may be more effectively enforced in another District Court, the Registrar may so direct.
+(1) Despite anything in [section 132](#DLM136861), if a Registrar considers that an order for the confiscation of a motor vehicle made in one office of the District Court may be more effectively enforced in another office of the District Court, the Registrar may direct that the order be enforced in that other office.
 
 (2) If the Registrar makes a direction under subsection (1), [sections 132 to 134](#DLM136861) and [sections 137 to 141](#DLM136866) apply accordingly.
 
@@ -6382,7 +6397,8 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 <details><summary>Amendment history</summary>
 
-- Section 135(1): amended, on 1 August 2012, by [section 24](../2011/47-sentencing-amendment-act-2011.md#DLM3558537) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 135 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 135(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6601,7 +6617,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 (2) The following provisions apply to every summons issued under subsection (1) so far as they are applicable and with the necessary modifications:
 
 - (a) the provisions of the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) relating to interpleader by an officer executing a writ or other order; or
-- (b) as the case may require, [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+- (b) as the case may require, [section 179](../2016/49-district-court-act-2016.md#DLM6942537) of the District Court Act 2016.
 
 1985 No 120 [s 87(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -6611,6 +6627,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 - Section 139(1): amended, on 1 August 2012, by [section 32(2)(a)](../2011/47-sentencing-amendment-act-2011.md#DLM3558541) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 139(1): amended, on 1 August 2012, by [section 32(2)(b)](../2011/47-sentencing-amendment-act-2011.md#DLM3558541) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 139(2)(a): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 139(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7149,12 +7166,12 @@ Nothing in [sections 142A to 142P](#DLM2601243) affects [sections 127 to 142](#D
 - (a) to the High Court, if the sentence was passed—
   - (ia) by the Supreme Court on appeal against a sentence imposed by the High Court, or imposed by the Court of Appeal on appeal from the High Court; or
   - (i) by the Court of Appeal on appeal from the High Court; or
-  - (ii) by the High Court otherwise than on appeal from a District Court; or
-- (b) to a District Court presided over by a trial Judge, if the sentence was passed—
-  - (ia) by the Supreme Court on appeal against a sentence imposed by a District Court presided over by a trial Judge, or imposed by the Court of Appeal on appeal from a District Court presided over by a trial Judge; or
-  - (i) by the Court of Appeal on appeal from a District Court presided over by a trial Judge; or
+  - (ii) by the High Court otherwise than on appeal from the District Court; or
+- (b) to the District Court presided over by a trial Judge, if the sentence was passed—
+  - (ia) by the Supreme Court on appeal against a sentence imposed by the District Court presided over by a trial Judge, or imposed by the Court of Appeal on appeal from the District Court presided over by a trial Judge; or
+  - (i) by the Court of Appeal on appeal from the District Court presided over by a trial Judge; or
   - (ii) by a District Court Judge upon conviction following a jury trial; or
-- (c) to a District Court presided over by any Judge, in any other case.
+- (c) to the District Court presided over by any Judge, in any other case.
 
 (4) The Judge to whom the application is made, after inquiry into the circumstances of the case, may impose in substitution for the original sentence any sentence that could have been imposed on the offender at the time of conviction.
 
@@ -7170,8 +7187,13 @@ Nothing in [sections 142A to 142P](#DLM2601243) affects [sections 127 to 142](#D
 - Section 143(1): replaced, on 7 July 2004, by [section 18](../2004/68-sentencing-amendment-act-2004.md#DLM304800) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 143(2): replaced, on 7 July 2004, by [section 18](../2004/68-sentencing-amendment-act-2004.md#DLM304800) of the Sentencing Amendment Act 2004 (2004 No 68).
 - Section 143(3)(a)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 143(3)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 143(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 143(3)(b)(ia): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 143(3)(b)(ia): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 143(3)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 143(3)(b)(ii): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 143(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -8246,6 +8268,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 26](../2016/104-statutes-amendment-act-2016.md#DLM6623886)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
