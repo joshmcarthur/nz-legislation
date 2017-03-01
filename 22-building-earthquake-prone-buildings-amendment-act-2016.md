@@ -9,11 +9,19 @@ assent: "2016-05-13"
 
 # Building (Earthquake-prone Buildings) Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/22-building-earthquake-prone-buildings-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/22-building-earthquake-prone-buildings-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/22-building-earthquake-prone-buildings-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/22/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/22-building-earthquake-prone-buildings-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/22-building-earthquake-prone-buildings-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/22-building-earthquake-prone-buildings-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/22/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 13 May 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -42,7 +50,7 @@ This Act comes into force on the earlier of—
 
 This Part amends the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) (the **principal Act**).
 
-2018-05-13
+OIC LI 2017/135 2017-07-01
 
 [Building Act 2004](../2004/72-building-act-2004.md#DLM306035)
 
@@ -663,9 +671,9 @@ After [section 133](../2004/72-building-act-2004.md#DLM307311), insert:
 >
 > (1) This section applies if seismic work on a building or a part of a building that is subject to an EPB notice is not completed by the deadline that applies under section 133AM, or is not proceeding with reasonable speed in the light of that deadline.
 >
-> (2) The territorial authority may apply to a District Court for an order authorising the territorial authority to carry out seismic work on the building or the part of the building.
+> (2) The territorial authority may apply to the District Court for an order authorising the territorial authority to carry out seismic work on the building or the part of the building.
 >
-> (3) Before the territorial authority applies to a District Court under subsection (2), the territorial authority must give the owner of the building or the part of the building not less than 10 days' written notice of its intention to do so.
+> (3) Before the territorial authority applies to the District Court under subsection (2), the territorial authority must give the owner of the building or the part of the building not less than 10 days' written notice of its intention to do so.
 >
 > (4) If a territorial authority carries out seismic work on a building or a part of a building under the authority of an order made under subsection (2),—
 >
@@ -793,6 +801,13 @@ After [section 133](../2004/72-building-act-2004.md#DLM307311), insert:
 > - (b) may remake the decision.
 >
 > (3) Section 133AQ(3) and (4) applies if a decision is remade under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 24 new section 133AS(2): amended, on 1 March 2017, by [section 261](49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24 new section 133AS(3): amended, on 1 March 2017, by [section 261](49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5717774"></a>
 
@@ -997,7 +1012,7 @@ Before [Schedule 1](../2004/72-building-act-2004.md#DLM5770963), insert the Sche
 - (c) in new [Schedule 1C](../2012/23-building-amendment-act-2012.md#DLM3387930), clause 1(e), replace “section 240” with “section 219 or 240 (as applicable)”; and
 - (d) in new [Schedule 1D](../2012/23-building-amendment-act-2012.md#DLM3387931), clause 1(f), replace “section 240” with “section 219 or 240 (as applicable)”.
 
-2018-05-13
+OIC LI 2017/135 2017-07-01
 
 [Building Amendment Act 2012](../2012/23-building-amendment-act-2012.md#DLM3387706)
 
@@ -1013,7 +1028,7 @@ Can be brought into force earlier by OIC
 
 (3) In Schedule 4, [Form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md), paragraph 26, after “section 112”, insert “or 133AT”.
 
-2018-05-13
+OIC LI 2017/135 2017-07-01
 
 [Fire Safety and Evacuation of Buildings Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md)
 
@@ -1029,7 +1044,7 @@ Can be brought into force earlier by OIC
 
 This Part amends the [Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#DLM313965) (the **principal regulations**).
 
-2018-05-13
+OIC LI 2017/135 2017-07-01
 
 [Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md#DLM313965)
 
@@ -1115,20 +1130,20 @@ s [41](#DLM5717788)
 >
 > The fact that provisions added to this Act by the amendment Act refer separately to buildings and parts of buildings does not limit or affect any other provision of this Act in terms of how that provision applies in respect of parts of buildings.
 
-**Legislative history**
+**Reprints notes**
 
-2013-12-09 Introduction (Bill 182–1)
+### 1 General
 
-2014-03-05 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Building (Earthquake-prone Buildings) Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-09-02 Reported from Local Government and Environment Committee (Bill 182–2)
+### 2 Legal status
 
-2016-03-01 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-03-30 Committee of the whole House (Bill 182–3)
+### 3 Editorial and format changes
 
-2016-05-10 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-05-13 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+District Court Act 2016 (2016 No 49): [section 261](49-district-court-act-2016.md#DLM6942680)
