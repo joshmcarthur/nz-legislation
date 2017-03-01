@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 10 October 2000
 
@@ -49,7 +49,7 @@ In this Act, unless the context otherwise requires,—
 
 **court** means a court presided over by a judicial officer with authority to exercise the court's jurisdiction in relation to the matter
 
-**District Court** includes a Justice or Justices, or a Community Magistrate or Community Magistrates presiding over a District Court; but does not include a Registrar
+**District Court** includes a Justice or Justices, or a Community Magistrate or Community Magistrates presiding over the District Court; but does not include a Registrar
 
 **drug dealing offence** means—
 
@@ -68,7 +68,7 @@ In this Act, unless the context otherwise requires,—
 
 **Police employee** has the same meaning as in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
-**Registrar** means any Registrar of the High Court or of a District Court, as the case may require; and includes a Deputy Registrar.
+**Registrar** means any Registrar of the High Court or of the District Court, as the case may require; and includes a Deputy Registrar.
 
 **relevant occupant** means,—
 
@@ -85,6 +85,7 @@ In this Act, unless the context otherwise requires,—
 - Section 3 **Class B controlled drug**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **committal for trial**: repealed, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 3 **court**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 **District Court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 3 **drug dealing offence**: replaced, on 4 September 2013, by [section 4(2)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **electronic monitoring address** or **EM address**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **electronic monitoring assessor** or **EM assessor**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
@@ -93,6 +94,7 @@ In this Act, unless the context otherwise requires,—
 - Section 3 **offence**: repealed, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 3 **Police bail**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **Police employee**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 3 **relevant occupant**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **temporary EM address**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **working day**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
@@ -398,7 +400,7 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 
 but no other enactment.
 
-(3) Subject to [sections 171(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360298) and [172(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360300) of the Criminal Procedure Act 2011 and to the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), this section applies in respect of a defendant who is under the age of 17 years and who is charged with or convicted of any offence in a District Court or the High Court.
+(3) Subject to [sections 171(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360298) and [172(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360300) of the Criminal Procedure Act 2011 and to the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), this section applies in respect of a defendant who is under the age of 17 years and who is charged with or convicted of any offence in the District Court or the High Court.
 
 1985 No 120 [s 142(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -408,6 +410,7 @@ but no other enactment.
 - Section 15(1): replaced, on 4 September 2013, by [section 9(2)](../2013/66-bail-amendment-act-2013.md#DLM4454144) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 15(2)(a): amended, on 4 September 2013, by [section 9(3)](../2013/66-bail-amendment-act-2013.md#DLM4454144) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 15(2)(b): replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 15(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 15(3): amended, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 
 </details>
@@ -1223,7 +1226,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 #### 33 Variation of conditions of bail in District Court
 
-(1) If the proceeding for the offence with which the defendant has been charged is in a District Court, the court may,—
+(1) If the proceeding for the offence with which the defendant has been charged is in the District Court, the court may,—
 
 - (a) on the application of the defendant or the prosecutor, make an order varying or revoking any condition of bail or substituting any other condition of bail; and
 - (b) on the application of an EM assessor, make an order varying the EM address.
@@ -1242,7 +1245,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 (4) If a court or Registrar has, in granting bail to any defendant, imposed the condition that the defendant report to the Police at such time or times and at such place or places as the court or Registrar orders, any Registrar may, on the application of the defendant, make an order varying the time or times or the place or places at which the defendant is required to so report.
 
-(5) If a District Court or Registrar varies or revokes any condition of bail or substitutes or imposes any other condition of bail under subsection (1), the following provisions apply:
+(5) If the District Court or a Registrar varies or revokes any condition of bail or substitutes or imposes any other condition of bail under subsection (1), the following provisions apply:
 
 - (a) if the defendant is present at the court, the Registrar must—
   - (i) as soon as is reasonably practicable prepare a new notice of bail setting out the conditions of bail as amended (if any); and
@@ -1257,10 +1260,12 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 - Section 33: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 33 heading: amended, on 4 September 2013, by [section 22(1)](../2013/66-bail-amendment-act-2013.md#DLM4454190) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(1): replaced, on 4 September 2013, by [section 22(2)](../2013/66-bail-amendment-act-2013.md#DLM4454190) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 33(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 33(1A): inserted, on 4 September 2013, by [section 22(3)](../2013/66-bail-amendment-act-2013.md#DLM4454190) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(1B): inserted, on 4 September 2013, by [section 22(3)](../2013/66-bail-amendment-act-2013.md#DLM4454190) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(2): amended, on 4 September 2013, by [section 22(4)](../2013/66-bail-amendment-act-2013.md#DLM4454190) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(4): amended, on 4 September 2013, by [section 22(5)](../2013/66-bail-amendment-act-2013.md#DLM4454190) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 33(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 33(5)(a)(iii): amended, on 4 September 2013, by [section 22(6)](../2013/66-bail-amendment-act-2013.md#DLM4454190) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 33(6): amended, on 4 September 2013, by [section 22(7)](../2013/66-bail-amendment-act-2013.md#DLM4454190) of the Bail Amendment Act 2013 (2013 No 66).
 
@@ -1342,7 +1347,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 (2) A defendant who is arrested under subsection (1) must,—
 
-- (a) if released on bail by a District Court, Registrar, or Police employee in relation to a category 1, 2, or 3 offence, be brought before a District Court as soon as possible, unless the Solicitor-General has assumed responsibility for the proceedings in accordance with [section 187](../2011/81-criminal-procedure-act-2011.md#DLM3360321) of the Criminal Procedure Act 2011; or
+- (a) if released on bail by the District Court, a Registrar, or a Police employee in relation to a category 1, 2, or 3 offence, be brought before the District Court as soon as possible, unless the Solicitor-General has assumed responsibility for the proceedings in accordance with [section 187](../2011/81-criminal-procedure-act-2011.md#DLM3360321) of the Criminal Procedure Act 2011; or
 - (b) if released on bail in any circumstances to which paragraph (a) does not apply, be brought before a High Court Judge or a District Court Judge as soon as possible.
 
 (3) In any such case, the judicial officer, on being satisfied that the defendant had absconded or was about to abscond or has contravened or failed to comply with any condition of bail, must reconsider the question of bail.
@@ -1358,6 +1363,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 - Section 35: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 35(1): amended, on 4 September 2013, by [section 25(1)](../2013/66-bail-amendment-act-2013.md#DLM4454194) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 35(2): replaced, on 4 September 2013, by [section 25(2)](../2013/66-bail-amendment-act-2013.md#DLM4454194) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 35(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1455,7 +1461,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 (7) In this section, **judicial officer or Registrar** means, in relation to proceedings for the offence with which the defendant is charged,—
 
-- (a) for proceedings in a District Court, a judicial officer or Registrar of a District Court:
+- (a) for proceedings in the District Court, a judicial officer or Registrar of the District Court:
 - (b) for proceedings in the High Court, a Judge or Registrar of the High Court:
 - (c) for proceedings in the Court of Appeal or the Supreme Court, a Judge or Registrar of the High Court.
 
@@ -1464,6 +1470,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 - Section 37: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 37(1): amended, on 4 September 2013, by [section 28(1)](../2013/66-bail-amendment-act-2013.md#DLM4869205) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 37(7): replaced, on 4 September 2013, by [section 28(2)](../2013/66-bail-amendment-act-2013.md#DLM4869205) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 37(7)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1471,7 +1478,7 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 
 #### 38 Failure to answer bail
 
-A defendant commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $2,000 who, having been released on bail by the Supreme Court, the Court of Appeal, the High Court, a District Court, or a Registrar,—
+A defendant commits an offence and is liable on conviction to imprisonment for a term not exceeding 1 year or a fine not exceeding $2,000 who, having been released on bail by the Supreme Court, the Court of Appeal, the High Court, the District Court, or a Registrar,—
 
 - (a) fails without reasonable excuse to attend personally at the time and the court specified in the notice of bail or bail bond; or
 - (b) fails without reasonable excuse to attend personally at any time and place to which during the course of the proceedings the hearing has been adjourned; or
@@ -1480,6 +1487,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 <details><summary>Amendment history</summary>
 
 - Section 38: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 38: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1499,7 +1507,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 (6) In this section, **judicial officer** means—
 
-- (a) any judicial officer, if the defendant was released on bail by a District Court, Registrar, or Police employee in relation to a category 1, 2, or 3 offence and the Solicitor-General has not assumed responsibility for the proceedings in accordance with [section 187](../2011/81-criminal-procedure-act-2011.md#DLM3360321) of the Criminal Procedure Act 2011:
+- (a) any judicial officer, if the defendant was released on bail by the District Court, a Registrar, or a Police employee in relation to a category 1, 2, or 3 offence and the Solicitor-General has not assumed responsibility for the proceedings in accordance with [section 187](../2011/81-criminal-procedure-act-2011.md#DLM3360321) of the Criminal Procedure Act 2011:
 - (b) a Judge, if any of the matters set out in paragraph (a) do not apply.
 
 <details><summary>Amendment history</summary>
@@ -1508,6 +1516,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 - Section 39(1): amended, on 4 September 2013, by [section 29(1)](../2013/66-bail-amendment-act-2013.md#DLM4869207) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 39(3): amended, on 4 September 2013, by [section 29(2)](../2013/66-bail-amendment-act-2013.md#DLM4869207) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 39(6): replaced, on 4 September 2013, by [section 29(3)](../2013/66-bail-amendment-act-2013.md#DLM4869207) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 39(6)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1538,13 +1547,14 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 (4) The provisions of [sections 30 to 39](#DLM68944), and [44 to 52](#DLM68977), as far as they are applicable and with all necessary modifications, apply as if the offender were a defendant who had been granted bail.
 
-(5) If any decision is made by a District Court under [section 33(1)](#DLM68953) (as applied by subsection (4)) in respect of an offender, the provisions of [section 44(3) to (6)](#DLM68977) and [section 45](#DLM68979), as far as they are applicable and with all necessary modifications, apply as if the offender were a defendant granted bail.
+(5) If any decision is made by the District Court under [section 33(1)](#DLM68953) (as applied by subsection (4)) in respect of an offender, the provisions of [section 44(3) to (6)](#DLM68977) and [section 45](#DLM68979), as far as they are applicable and with all necessary modifications, apply as if the offender were a defendant granted bail.
 
 (6) If any decision is made by the High Court under [section 34(1)](#DLM68956) (as applied by subsection (4)) in respect of an offender, the provisions of [sections 47](#DLM68983) and [48](#DLM68987), as far as they are applicable and with all necessary modifications, apply as if the offender were a defendant granted bail.
 
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 40(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1570,16 +1580,16 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 #### 41 Appeals from decisions of Justices or Community Magistrates relating to bail
 
-(1) If a Justice or Justices or a Community Magistrate or Community Magistrates refuse to grant bail to a defendant (whether before or after conviction), the defendant may appeal to a District Court presided over by a District Court Judge against that refusal.
+(1) If a Justice or Justices or a Community Magistrate or Community Magistrates refuse to grant bail to a defendant (whether before or after conviction), the defendant may appeal to the District Court presided over by a District Court Judge against that refusal.
 
-(2) If a Justice or Justices or a Community Magistrate or Community Magistrates grant bail to a defendant (whether before or after conviction), the prosecutor may appeal to a District Court presided over by a District Court Judge against that decision.
+(2) If a Justice or Justices or a Community Magistrate or Community Magistrates grant bail to a defendant (whether before or after conviction), the prosecutor may appeal to the District Court presided over by a District Court Judge against that decision.
 
 (3) Subsection (4) applies if, in respect of any grant of bail to a defendant (whether before or after conviction),—
 
 - (a) a Justice or Justices or a Community Magistrate or Community Magistrates have imposed any condition of bail, or have refused to impose any condition of bail, or any particular condition of bail; or
 - (b) a Justice or Justices or a Community Magistrate or Community Magistrates have, on an application made under [section 33(1)](#DLM68953), made an order varying or revoking any condition of bail or substituting or imposing any other condition of bail, or refused to make such an order.
 
-(4) The defendant or the prosecutor may appeal to a District Court presided over by a District Court Judge against the imposition of that condition of bail or, as the case may be, against that refusal or against the decision in respect of that application.
+(4) The defendant or the prosecutor may appeal to the District Court presided over by a District Court Judge against the imposition of that condition of bail or, as the case may be, against that refusal or against the decision in respect of that application.
 
 (5) For the purposes of an appeal under this section, the failure of a Justice or Justices or a Community Magistrate or Community Magistrates to impose any condition of bail, or any particular condition of bail, on any occasion on which the condition could lawfully have been imposed is deemed to be a refusal to impose the condition.
 
@@ -1593,6 +1603,9 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 41(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 41(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 41(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1604,11 +1617,11 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 (2) Despite any other enactment or rule of law, on the hearing of the appeal it is not necessary to produce—
 
-- (a) any note or transcript of the evidence adduced to the District Court appealed from; or
+- (a) any note or transcript of the evidence adduced to the District Court; or
 - (b) any note of the reasons for the decision appealed against; or
 - (c) any copy of any note or transcript referred to in paragraph (a) or (b).
 
-(3) Every decision of a District Court presided over by a District Court Judge on an appeal under [section 41](#DLM68973) is final.
+(3) Every decision of the District Court presided over by a District Court Judge on an appeal under [section 41](#DLM68973) is final.
 
 (4) No decision appealed against under [section 41](#DLM68973) is suspended merely because notice of that appeal has been given.
 
@@ -1617,11 +1630,14 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 - (a) lapses on that date; and
 - (b) is deemed to have been abandoned.
 
-(6) If, in the case of an appeal under [section 41(2)](#DLM68973), the defendant does not appear at the hearing of the appeal, a District Court presided over by a District Court Judge may, if it thinks fit, issue a warrant for the arrest of the defendant.
+(6) If, in the case of an appeal under [section 41(2)](#DLM68973), the defendant does not appear at the hearing of the appeal, the District Court presided over by a District Court Judge may, if it thinks fit, issue a warrant for the arrest of the defendant.
 
 <details><summary>Amendment history</summary>
 
 - Section 42: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 42(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 42(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 42(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1629,25 +1645,30 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 #### 43 Execution of decision of District Court on appeal relating to bail
 
-(1) If, on an appeal under [section 41](#DLM68973), a District Court presided over by a District Court Judge determines that bail should not be granted or, as the case may be, should not be continued, a warrant for the detention of the defendant in custody must be issued out of the District Court.
+(1) If, on an appeal under [section 41](#DLM68973), the District Court presided over by a District Court Judge determines that bail should not be granted or, as the case may be, should not be continued, a warrant for the detention of the defendant in custody must be issued out of the District Court.
 
 (2) The person who executes the warrant must ensure that a copy of the notice of the result of the appeal is given to the defendant when the warrant is executed or as soon as practicable after the warrant is executed.
 
-(3) If, on an appeal in respect of any condition of bail, a District Court presided over by a District Court Judge varies or revokes any condition of bail or substitutes or imposes any other condition of bail, the following provisions apply:
+(3) If, on an appeal in respect of any condition of bail, the District Court presided over by a District Court Judge varies or revokes any condition of bail or substitutes or imposes any other condition of bail, the following provisions apply:
 
-- (a) if the defendant is present at the District Court to which the appeal was made, the Registrar of that court must,—
+- (a) if the defendant is present at the District Court, the Registrar of the office of the court at the place where the appeal was determined must,—
   - (i) as soon as is reasonably practicable, prepare a new notice of bail setting out the conditions of bail as amended (if any); and
   - (ii) satisfy himself or herself that the defendant understands the conditions of bail; and
   - (iii) require the defendant to authenticate the notice of bail:
-- (b) if the defendant is not present at the District Court to which the appeal was made, the Registrar of the District Court appealed from must send written notice to the defendant requiring him or her to attend at a specified time and place for the execution of a fresh notice of bail containing the conditions (if any) required to give effect to the decision on the appeal.
+- (b) if the defendant is not present at the District Court, the Registrar of the office of the District Court at the place where the appeal was determined must send written notice to the defendant requiring him or her to attend at a specified time and place for the execution of a fresh notice of bail containing the conditions (if any) required to give effect to the decision on the appeal.
 
-(4) If, in any case to which subsection (3) applies, the defendant fails without reasonable excuse to attend at the time and place required, or fails to enter into a fresh notice of bail, the Registrar of the District Court appealed from must refer the matter to a District Court Judge, who may issue a warrant for the arrest of the defendant.
+(4) If, in any case to which subsection (3) applies, the defendant fails without reasonable excuse to attend at the time and place required, or fails to enter into a fresh notice of bail, the Registrar of the office of the District Court at the place where the appeal was determined appealed from must refer the matter to a District Court Judge, who may issue a warrant for the arrest of the defendant.
 
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 43(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 43(1): amended, on 4 September 2013, by [section 30(1)](../2013/66-bail-amendment-act-2013.md#DLM4869209) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 43(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 43(3)(a)(iii): amended, on 4 September 2013, by [section 30(2)](../2013/66-bail-amendment-act-2013.md#DLM4869209) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 43(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1692,7 +1713,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 (2) Despite any other enactment or rule of law, on the hearing of an appeal under [section 44](#DLM68977) it is not necessary to produce—
 
-- (a) any note or transcript of the evidence adduced to the District Court appealed from; or
+- (a) any note or transcript of the evidence adduced to the District Court; or
 - (b) any note of the reasons for the decision appealed against; or
 - (c) any copy of any note or transcript referred to in paragraph (a) or (b).
 
@@ -1710,6 +1731,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 <details><summary>Amendment history</summary>
 
 - Section 45: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 45(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1727,15 +1749,17 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
   - (i) as soon as is reasonably practicable, prepare a new notice of bail setting out the conditions of bail as amended (if any); and
   - (ii) satisfy himself or herself that the defendant understands the conditions of bail; and
   - (iii) require the defendant to authenticate the notice of bail:
-- (b) if the defendant is not present at the High Court, the Registrar of the District Court appealed from must send written notice to the defendant requiring him or her to attend at a specified time and place for the execution of a fresh notice of bail containing the conditions (if any) required to give effect to the High Court's decision.
+- (b) if the defendant is not present at the High Court, the Registrar of the office of the District Court at the place where the decision appealed from was made must send written notice to the defendant requiring him or her to attend at a specified time and place for the execution of a fresh notice of bail containing the conditions (if any) required to give effect to the High Court's decision.
 
-(4) If, in any case to which subsection (3) applies, the defendant fails without reasonable excuse to attend at the time and place required, or fails to enter into a fresh notice of bail, the Registrar of the District Court appealed from must refer the matter to a District Court Judge who may issue a warrant for the arrest of the defendant.
+(4) If, in any case to which subsection (3) applies, the defendant fails without reasonable excuse to attend at the time and place required, or fails to enter into a fresh notice of bail, the Registrar of the office of the District Court at the place where the decision appealed from was made must refer the matter to a District Court Judge who may issue a warrant for the arrest of the defendant.
 
 <details><summary>Amendment history</summary>
 
 - Section 46: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 46(1): amended, on 4 September 2013, by [section 31(1)](../2013/66-bail-amendment-act-2013.md#DLM4869210) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 46(3)(a)(iii): amended, on 4 September 2013, by [section 31(2)](../2013/66-bail-amendment-act-2013.md#DLM4869210) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 46(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 46(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1762,11 +1786,12 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 (3) For the purposes of an appeal under this section, the failure of a High Court Judge to impose any condition of bail, or any particular condition of bail, on any occasion on which the condition could lawfully have been imposed is deemed to be a refusal to impose the condition.
 
-(4) Nothing in this section applies in respect of any decision made by a High Court Judge if that decision was made on appeal from any decision of a District Court.
+(4) Nothing in this section applies in respect of any decision made by a High Court Judge if that decision was made on appeal from any decision of the District Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 47: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 47(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1860,7 +1885,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 #### 51 Appeal against entry by Justice or Community Magistrate of non-performance of condition of bail in court record
 
-(1) If a Justice or Justices or a Community Magistrate or Community Magistrates direct under [section 39](#DLM68964) that the non-performance of a bail condition be entered into the court record, the defendant may, within 20 working days of the direction being made, appeal the direction to a District Court presided over by a District Court Judge.
+(1) If a Justice or Justices or a Community Magistrate or Community Magistrates direct under [section 39](#DLM68964) that the non-performance of a bail condition be entered into the court record, the defendant may, within 20 working days of the direction being made, appeal the direction to the District Court presided over by a District Court Judge.
 
 (2) After considering an appeal under subsection (1), the District Court Judge may order that—
 
@@ -1875,6 +1900,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 <details><summary>Amendment history</summary>
 
 - Section 51: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 51(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 51(1): amended, on 4 September 2013, by [section 35](../2013/66-bail-amendment-act-2013.md#DLM4869214) of the Bail Amendment Act 2013 (2013 No 66).
 
 </details>
@@ -1954,7 +1980,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 - (a) at the discretion of the Justice or Justices or a Community Magistrate or Community Magistrates who presided over the District Court whose determination is appealed against; or
 - (b) if that Justice or those Justices or that Community Magistrate or those Community Magistrates are not available, at the discretion of a District Court Judge or some other Justice or Community Magistrate.
 
-(3) Subject to the provisions of [section 31](#DLM68947) (as applied by subsection (4)), if an appellant is granted bail, the appellant must be released on condition that the appellant attend personally at the District Court dealing with the appeal on the day on which the appeal is to be heard and on any day to which the hearing may from time to time be adjourned.
+(3) Subject to the provisions of [section 31](#DLM68947) (as applied by subsection (4)), if an appellant is granted bail, the appellant must be released on condition that the appellant attend personally at the District Court at the place where the appeal is being dealt with on the day on which the appeal is to be heard and on any day to which the hearing may from time to time be adjourned.
 
 (4) If an appellant is granted bail under this section, the provisions of [sections 30 to 33](#DLM68944), [35](#DLM68957), [37](#DLM68959), [38](#DLM68962), [39](#DLM68964), and [51](#DLM68991), as far as they are applicable and with any necessary modifications, apply as if the appellant were a defendant remanded in custody who had been granted bail.
 
@@ -1973,6 +1999,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 - Section 53 heading: amended, on 23 October 2013, by [section 6(1)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 53(1): replaced, on 17 December 2016, by [section 9](../2016/104-statutes-amendment-act-2016.md#DLM6623744) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 53(2): amended, on 23 October 2013, by [section 6(3)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 53(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 53(4): amended, on 23 October 2013, by [section 6(4)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 53(6): replaced, on 23 October 2013, by [section 6(5)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342104) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
@@ -2048,7 +2075,7 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 #### 56 Appeals on questions of law
 
-If under [section 302(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360490) of the Criminal Procedure Act 2011 a District Court or the High Court has decided to postpone sentencing a person or deferred the commencement of any sentence imposed, the court may, in accordance with the applicable provisions of this Act and the Criminal Procedure Act 2011,—
+If under [section 302(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360490) of the Criminal Procedure Act 2011 the District Court or the High Court has decided to postpone sentencing a person or deferred the commencement of any sentence imposed, the court may, in accordance with the applicable provisions of this Act and the Criminal Procedure Act 2011,—
 
 - (a) allow the defendant to go at large; or
 - (b) grant the defendant bail; or
@@ -2057,6 +2084,7 @@ If under [section 302(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360490) 
 <details><summary>Amendment history</summary>
 
 - Section 56: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 56: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2469,6 +2497,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 3](../2016/104-statutes-amendment-act-2016.md#DLM6623740)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Administration of Community Sentences and Orders Act 2013 (2013 No 88): [Parts 1](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088213), [2](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342102)
 
