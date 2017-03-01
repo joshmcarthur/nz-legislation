@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 5 October 2010
 
@@ -1277,7 +1277,7 @@ If an appeal is brought against any decision or order of the Rulings Panel, the 
 
 (1) Any party to an appeal before the High Court under this Part who is dissatisfied with a decision or order of the High Court, may, with the leave of the High Court or of the Court of Appeal, appeal to the Court of Appeal.
 
-(2) Section 66 of the Judicature Act 1908 applies to the appeal.
+(2) [Section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies to the appeal.
 
 (3) In determining whether to grant leave to appeal under this section, the court to which the application for leave is made must have regard to the following matters:
 
@@ -1289,6 +1289,12 @@ If an appeal is brought against any decision or order of the Rulings Panel, the 
 (4) The court granting leave may, in its discretion, impose any conditions that it thinks fit, whether as to costs or otherwise.
 
 1986 No 5 [s 97](../1986/5-commerce-act-1986.md#DLM89913); 1992 No 122 [s 172KQ](../1992/122-electricity-act-1992.md#DLM283790)
+
+<details><summary>Amendment history</summary>
+
+- Section 71(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM2634413"></a>
 
@@ -1799,7 +1805,7 @@ Any question under this Part or [Schedule 2](#DLM2510077) or [3](#DLM2634653) is
 
 #### 95A Indemnity disputes
 
-The dispute resolution scheme may resolve disputes between members of the dispute resolution scheme concerning the application of the indemnity in section 46A of the Consumer Guarantees Act 1993 (an **indemnity dispute**).
+The dispute resolution scheme may resolve disputes between members of the dispute resolution scheme concerning the application of the indemnity in [section 46A](../1993/91-consumer-guarantees-act-1993.md#DLM6159829) of the Consumer Guarantees Act 1993 (an **indemnity dispute**).
 
 <details><summary>Amendment history</summary>
 
@@ -1846,22 +1852,25 @@ The dispute resolution scheme may resolve disputes between members of the disput
 
 (1) Members of the dispute resolution scheme must comply with the rules of the scheme.
 
-(2) On the application of the person responsible for the dispute resolution scheme, a District Court may require a member of the scheme to do any of the following:
+(2) On the application of the person responsible for the dispute resolution scheme, the District Court may require a member of the scheme to do any of the following:
 
 - (a) comply with the rules of the scheme:
 - (b) comply with a binding settlement determined by the scheme in response to a complaint:
 - (c) comply with a binding settlement determined by the scheme in an indemnity dispute.
 
-(3) If a District Court is satisfied that the terms of a binding settlement are manifestly unreasonable, the court's order under subsection (2)(b) may modify the terms of the binding settlement, but only to the extent that the modification results in a binding settlement that could have been made under the dispute resolution scheme.
+(3) If the District Court is satisfied that the terms of a binding settlement are manifestly unreasonable, the court's order under subsection (2)(b) may modify the terms of the binding settlement, but only to the extent that the modification results in a binding settlement that could have been made under the dispute resolution scheme.
 
-(4) If an order requiring a member to comply with a binding settlement includes a requirement that the member pay an amount of money to a person, that order (or part of the order) may be enforced as if it were a judgment by a District Court for the payment of a sum of money.
+(4) If an order requiring a member to comply with a binding settlement includes a requirement that the member pay an amount of money to a person, that order (or part of the order) may be enforced as if it were a judgment by the District Court for the payment of a sum of money.
 
 (5) A reference in this section to a member includes a reference to a person who was a member of the dispute resolution scheme at the relevant time but is no longer a member at the time of the application or order.
 
 <details><summary>Amendment history</summary>
 
+- Section 97(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 97(2): amended, on 17 June 2014, by [section 16](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787659) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 - Section 97(2)(c): inserted, on 17 June 2014, by [section 16](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787659) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 97(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 97(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1871,11 +1880,12 @@ The dispute resolution scheme may resolve disputes between members of the disput
 
 (1) A member or former member of the dispute resolution scheme who, knowing that the member or former member is subject to an order made under [section 97](#DLM2634498), fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on conviction to a fine not exceeding $100,000.
 
-(2) Nothing in this section applies to an order or part of an order of a District Court referred to in [section 97(4)](#DLM2634498).
+(2) Nothing in this section applies to an order or part of an order of the District Court referred to in [section 97(4)](#DLM2634498).
 
 <details><summary>Amendment history</summary>
 
 - Section 98(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 98(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2790,8 +2800,6 @@ Unless the context otherwise requires, a reference in any agreement, contract, o
 
 > **Authority** means the Electricity Authority established under the Electricity Industry Act 2010
 
-.
-
 (2) Section 2(1) is amended by repealing the definition of **Electricity Commission**.
 
 <a id="DLM2634580"></a>
@@ -2844,8 +2852,6 @@ Unless the context otherwise requires, a reference in any agreement, contract, o
 (2) [Section 54D(1)](../1986/5-commerce-act-1986.md#DLM1685686) is amended by repealing paragraph (b) and substituting the following paragraph:
 
 > - (b) the trustees of each customer trust or community trust, or the committee of shareholders of each customer co-operative, as the case may be, that is referred to in paragraph (a) are elected by the persons who are consumers of the supplier in accordance with subsections (2A) to (2C); and
-
-.
 
 (3) [Section 54D](../1986/5-commerce-act-1986.md#DLM1685686) is amended by inserting the following subsections after subsection (2):
 
@@ -3058,8 +3064,6 @@ Part 2 is repealed.
 >   - (i) an electrical appliance:
 >   - (ii) any fittings that are owned or operated by an electricity generator and that are used, designed, or intended for use in or in association with the generation of electricity, or used to convey electricity from a source of generation to distribution or transmission lines:
 >   - (iii) any fittings that are used, designed, or intended for use in or in association with the conversion, transformation, or conveyance of electricity by distribution or transmission lines
-
-.
 
 (2) The definition of **works** in section 2(1) is amended by omitting paragraph (b) and substituting the following paragraph:
 
@@ -3732,7 +3736,7 @@ In this schedule, unless the context otherwise requires,—
 - (a) the approved scheme:
 - (b) the regulated scheme
 
-**indemnity dispute** means a dispute, referred to in [section 95A](#DLM6156401) of this Act and [section 43EAA](../1992/124-gas-act-1992.md#DLM6156500) of the Gas Act 1992, concerning the application of the indemnity in section 46A of the Consumer Guarantees Act 1993
+**indemnity dispute** means a dispute, referred to in [section 95A](#DLM6156401) of this Act and [section 43EAA](../1992/124-gas-act-1992.md#DLM6156500) of the Gas Act 1992, concerning the application of the indemnity in [section 46A](../1993/91-consumer-guarantees-act-1993.md#DLM6159829) of the Consumer Guarantees Act 1993
 
 **member**, in relation to the dispute resolution scheme, means a person who is required to be a member of the dispute resolution scheme
 
@@ -4176,8 +4180,6 @@ Heading above [section 43E](../1992/124-gas-act-1992.md#DLM285948): repeal and s
 
 > ### Dispute resolution
 
-.
-
 Section 43E: repeal and substitute:
 
 > #### 43E Access to dispute resolution scheme
@@ -4242,8 +4244,6 @@ Section 43E: repeal and substitute:
 
 > - (fa) exempt or provide for exemptions (including provide for the revocation of exemptions), on any terms and conditions, of any class of persons from all or any of the requirements in sections 43EA to 43EC (which relate to dispute resolution):
 
-.
-
 Section 43ZZH(2): omit “Electricity Commission that is continued under subpart 1 of Part 15 of the Electricity Act 1992” and substitute “Electricity Authority established by section 12 of the Electricity Industry Act 2010”.
 
 Section 43ZZI(1): omit “Electricity Commission continues under both the Electricity Act 1992” and substitute “Electricity Authority continues under both the Electricity Industry Act 2010”.
@@ -4284,8 +4284,6 @@ Section 43ZZQ(2): omit “Electricity Commission” and substitute “Electricit
 
 > - (a) a body corporate that carries on an electricity business (whether or not that business is its principal or only business) or a trust that is constituted for purposes which include owning or controlling, directly or indirectly, all or part of an electricity company that carries on that business; or
 
-.
-
 <a id="DLM2634745"></a>
 
 #### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
@@ -4293,8 +4291,6 @@ Section 43ZZQ(2): omit “Electricity Commission” and substitute “Electricit
 [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2: omit item relating to the Electricity Commission and substitute:
 
 > Electricity Authority
-
-.
 
 <a id="DLM2634746"></a>
 
@@ -4345,6 +4341,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Consumer Guarantees Amendment Act 2013 (2013 No 144): [section 16](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787659)
 
