@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2017
+**Version as at:** 1 March 2017
 
 **Assent:** 24 August 2004
 
@@ -3969,12 +3969,12 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 #### 126 Territorial authority may carry out work
 
-(1) A territorial authority may apply to a District Court for an order authorising the territorial authority to carry out building work if any work required under a notice issued by the territorial authority under [section 124(2)(c)](#DLM307300) is not completed, or not proceeding with reasonable speed, within—
+(1) A territorial authority may apply to the District Court for an order authorising the territorial authority to carry out building work if any work required under a notice issued by the territorial authority under [section 124(2)(c)](#DLM307300) is not completed, or not proceeding with reasonable speed, within—
 
 - (a) the time stated in the notice; or
 - (b) any further time that the territorial authority may allow.
 
-(2) Before the territorial authority applies to a District Court under subsection (1), the territorial authority must give the owner of the building not less than 10 days' written notice of its intention to do so.
+(2) Before the territorial authority applies to the District Court under subsection (1), the territorial authority must give the owner of the building not less than 10 days' written notice of its intention to do so.
 
 (3) If a territorial authority carries out building work under the authority of an order made under subsection (1),—
 
@@ -3986,7 +3986,9 @@ A building is **insanitary** for the purposes of this Act if the building—
 
 <details><summary>Amendment history</summary>
 
+- Section 126(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 126(1): amended, on 28 November 2013, by [section 32](../2013/100-building-amendment-act-2013.md#DLM3957287) of the Building Amendment Act 2013 (2013 No 100).
+- Section 126(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4073,7 +4075,7 @@ Any work required or authorised to be done under [section 124(2)(c)](#DLM307300)
 
 #### 130 Territorial authority must apply to District Court for confirmation of warrant
 
-(1) If the chief executive of a territorial authority issues a warrant under [section 129(2)](#DLM307305), the territorial authority, on completion of the action stated in the warrant, must apply to a District Court for confirmation of the warrant.
+(1) If the chief executive of a territorial authority issues a warrant under [section 129(2)](#DLM307305), the territorial authority, on completion of the action stated in the warrant, must apply to the District Court for confirmation of the warrant.
 
 (2) On hearing the application, the District Court may—
 
@@ -4085,10 +4087,17 @@ Any work required or authorised to be done under [section 124(2)(c)](#DLM307300)
 
 - (a) the owner of the building concerned notifies the territorial authority that—
   - (i) the owner does not dispute the entry into the owner's land; and
-  - (ii) confirmation of the warrant by a District Court is not required; and
+  - (ii) confirmation of the warrant by the District Court is not required; and
 - (b) the owner pays the costs referred to in [section 129(3)(a)](#DLM307305).
 
 1991 No 150 s 70(2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 130(3)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Policy on dangerous, earthquake-prone, and insanitary buildings
 
@@ -4797,18 +4806,25 @@ The owner of a dam who has reasonable grounds for believing that the dam is, or 
 
 #### 156 Regional authority may carry out work
 
-(1) A regional authority may apply to a District Court for an order authorising the regional authority to carry out building work if any work required under a notice given by the regional authority under [section 154(1)(c)](#DLM307338) is not completed, or not proceeding with reasonable speed, within—
+(1) A regional authority may apply to the District Court for an order authorising the regional authority to carry out building work if any work required under a notice given by the regional authority under [section 154(1)(c)](#DLM307338) is not completed, or not proceeding with reasonable speed, within—
 
 - (a) the time stated in the notice; or
 - (b) any further time that the regional authority may allow.
 
-(2) Before the regional authority applies to a District Court under subsection (1), the regional authority must give the owner of the dam not less than 10 days' written notice of its intention to do so.
+(2) Before the regional authority applies to the District Court under subsection (1), the regional authority must give the owner of the dam not less than 10 days' written notice of its intention to do so.
 
 (3) If a regional authority carries out building work under the authority of an order made under subsection (1),—
 
 - (a) the owner of the dam is liable for the costs of the work; and
 - (b) the regional authority may recover those costs from the owner; and
 - (c) the amount recoverable by the regional authority becomes a charge on the land on which the dam is situated.
+
+<details><summary>Amendment history</summary>
+
+- Section 156(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 156(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM307341"></a>
 
@@ -4832,7 +4848,7 @@ The owner of a dam who has reasonable grounds for believing that the dam is, or 
 
 #### 158 Regional authority must apply to District Court for confirmation of warrant
 
-(1) If the chief executive of a regional authority issues a warrant under [section 157(2)](#DLM307341), the regional authority, on completion of the action stated in the warrant, must apply to a District Court for confirmation of the warrant.
+(1) If the chief executive of a regional authority issues a warrant under [section 157(2)](#DLM307341), the regional authority, on completion of the action stated in the warrant, must apply to the District Court for confirmation of the warrant.
 
 (2) On hearing the application, the District Court may—
 
@@ -4844,10 +4860,17 @@ The owner of a dam who has reasonable grounds for believing that the dam is, or 
 
 - (a) the owner of the dam concerned notifies the regional authority that—
   - (i) the owner does not dispute the entry into the owner's land; and
-  - (ii) confirmation of the warrant by a District Court is not required; and
+  - (ii) confirmation of the warrant by the District Court is not required; and
 - (b) the owner pays the costs referred to in [section 157(3)(a)](#DLM307341).
 
 1991 No 150 s 70(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 158(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 158(3)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM307343"></a>
 
@@ -5461,7 +5484,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 #### 182 No proceedings until determination made
 
-(1) A person may not commence proceedings in a District Court or the High Court if the matter that gives rise to those proceedings can be the subject of a determination.
+(1) A person may not commence proceedings in the District Court or the High Court if the matter that gives rise to those proceedings can be the subject of a determination.
 
 (2) However, a person may commence those proceedings if that person, or any other person, has already applied for a determination of the matter and the chief executive has—
 
@@ -5474,6 +5497,12 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 - (b) is subject to [section 381](#DLM309033).
 
 1991 No 150 s 17(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 182(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM307381"></a>
 
@@ -5608,9 +5637,15 @@ The chief executive may, within 20 working days after making a determination, am
 
 (2) However, the chief executive may, by written direction to the applicant or another party, require that person to meet some or all of the other party's costs in respect of the determination or application if, in the chief executive's opinion, the party has contributed unreasonably to costs or delays.
 
-(3) A party in whose favour a direction under subsection (2) is given may enforce that direction by filing it in the prescribed form (if any) in a District Court.
+(3) A party in whose favour a direction under subsection (2) is given may enforce that direction by filing it in the prescribed form (if any) in the District Court.
 
 (4) A direction that is filed in the District Court under subsection (3) is enforceable as a judgment of the District Court in its civil jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Section 190(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Power of chief executive to register persons as building consent authorities for purposes of this Act
 
@@ -6054,7 +6089,7 @@ A person who fails to comply with a notice served on that person under [section 
 
 #### 208 Appeals to District Court
 
-(1) The persons referred to in subsection (2) may appeal to a District Court against—
+(1) The persons referred to in subsection (2) may appeal to the District Court against—
 
 - (a) a determination by the chief executive under [section 188](#DLM307386); or
 - (aa) a direction as to costs given under [section 190(2)](#DLM307388); or
@@ -6074,6 +6109,7 @@ A person who fails to comply with a notice served on that person under [section 
 
 <details><summary>Amendment history</summary>
 
+- Section 208(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 208(1)(aa): replaced, on 13 March 2012, by [section 56](../2012/23-building-amendment-act-2012.md#DLM3387887) of the Building Amendment Act 2012 (2012 No 23).
 - Section 208(1)(b)(i): amended, on 15 March 2008, by [section 39(1)](../2008/4-building-amendment-act-2008.md#DLM1149806) of the Building Amendment Act 2008 (2008 No 4).
 - Section 208(1)(b)(ii): amended, on 1 February 2010, by [section 25(1)](../2009/25-building-amendment-act-2009.md#DLM1524757) of the Building Amendment Act 2009 (2009 No 25).
@@ -6095,13 +6131,14 @@ A person who fails to comply with a notice served on that person under [section 
   - (i) in the case of an appeal under [section 208(1)(a)](#DLM307847), the date of the determination or the date on which the chief executive amends the determination by way of clarification under [section 189](#DLM307387); or
   - (ia) in the case of an appeal under [section 208(1)(aa)](#DLM307847), the date of the written direction given by the chief executive under [section 190](#DLM307388); or
   - (ii) in the case of an appeal under [section 208(1)(b)](#DLM307847), the date of the relevant decision of the chief executive; and
-- (b) otherwise in accordance with the District Courts Rules (except to any extent that those rules are inconsistent with this section).
+- (b) otherwise in accordance with the District Court Rules (except to any extent that those rules are inconsistent with this section).
 
 (2) The Registrar of the District Court may extend the time for making an appeal under [section 208(1)(a)](#DLM307847) if the chief executive amends the determination by way of clarification under [section 189](#DLM307387).
 
 <details><summary>Amendment history</summary>
 
 - Section 209(1)(a)(ia): inserted, on 7 July 2010, by [section 6](../2010/50-building-amendment-act-2010.md#DLM3040008) of the Building Amendment Act 2010 (2010 No 50).
+- Section 209(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6132,7 +6169,7 @@ A person who fails to comply with a notice served on that person under [section 
 
 #### 211 Powers of District Court on appeal
 
-(1) On the hearing of an appeal under [section 208](#DLM307847), a District Court may—
+(1) On the hearing of an appeal under [section 208](#DLM307847), the District Court may—
 
 - (a) confirm, reverse, or modify the determination, direction, or decision of the chief executive; or
 - (b) refer the matter back to the chief executive in accordance with the rules of court; or
@@ -6146,6 +6183,7 @@ A person who fails to comply with a notice served on that person under [section 
 
 <details><summary>Amendment history</summary>
 
+- Section 211(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 211(1)(a): amended, on 7 July 2010, by [section 8(1)](../2010/50-building-amendment-act-2010.md#DLM3040010) of the Building Amendment Act 2010 (2010 No 50).
 - Section 211(1)(c): amended, on 7 July 2010, by [section 8(2)](../2010/50-building-amendment-act-2010.md#DLM3040010) of the Building Amendment Act 2010 (2010 No 50).
 - Section 211(2): amended, on 7 July 2010, by [section 8(3)](../2010/50-building-amendment-act-2010.md#DLM3040010) of the Building Amendment Act 2010 (2010 No 50).
@@ -6343,9 +6381,9 @@ A territorial authority must, for the purpose of ensuring that it complies with 
   - (ii) that person, after a certificate from any officer of the territorial authority that the work is of an urgent nature is communicated to him or her, defaults for 24 hours from the time of that communication; and
 - (c) that person does not immediately proceed with the work with all reasonable speed.
 
-(2) The territorial authority may apply to a District Court for an order authorising the territorial authority to carry out building work.
+(2) The territorial authority may apply to the District Court for an order authorising the territorial authority to carry out building work.
 
-(3) Before the territorial authority applies to a District Court under subsection (2), the territorial authority must give the owner of the building not less than 10 days' notice of its intention to do so.
+(3) Before the territorial authority applies to the District Court under subsection (2), the territorial authority must give the owner of the building not less than 10 days' notice of its intention to do so.
 
 (4) If a territorial authority carries out building work under the authority of an order made under subsection (2),—
 
@@ -6356,6 +6394,13 @@ A territorial authority must, for the purpose of ensuring that it complies with 
 (5) Any building work required to be carried out under subsection (2) may include the demolition of all or part of a building.
 
 1991 No 150 s 74
+
+<details><summary>Amendment history</summary>
+
+- Section 220(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 220(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM307865"></a>
 
@@ -6487,17 +6532,23 @@ An authorised officer must, on entering private land and when requested at any s
 (1) Despite [section 222](#DLM307867), an authorised officer may not enter a household unit that is being used as a household unit without—
 
 - (a) the consent of the occupier of the household unit; or
-- (b) an order of a District Court made under [section 227](#DLM307876).
+- (b) an order of the District Court made under [section 227](#DLM307876).
 
 (2) Subsection (1) does not limit the power conferred by [section 173](../2002/84-local-government-act-2002.md#DLM173448) of the Local Government Act 2002 (which allows a local authority entry into occupied land or buildings without prior notice in cases of emergency).
 
 1991 No 150 s 76(7)
 
+<details><summary>Amendment history</summary>
+
+- Section 226(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM307876"></a>
 
 #### 227 District Court may authorise entry to household unit
 
-(1) A District Court, on the application of an authorised officer, may make an order authorising the officer to enter a household unit.
+(1) The District Court, on the application of an authorised officer, may make an order authorising the officer to enter a household unit.
 
 (2) The court may make the order under subsection (1)—
 
@@ -6507,6 +6558,12 @@ An authorised officer must, on entering private land and when requested at any s
 - (b) subject to any conditions that it thinks fit.
 
 1991 No 150 s 76(8), (9)
+
+<details><summary>Amendment history</summary>
+
+- Section 227(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM307877"></a>
 
@@ -8566,7 +8623,7 @@ A written certificate signed by any person authorised by the Board is for all pu
 - (a) decline to license the person as a building practitioner; or
 - (b) suspend or cancel his or her licensing.
 
-(2) A person may appeal to a District Court against any decision of the Board—
+(2) A person may appeal to the District Court against any decision of the Board—
 
 - (a) made by it on an appeal brought under subsection (1); or
 - (b) to take any action referred to in [section 318](#DLM308643).
@@ -8575,6 +8632,7 @@ A written certificate signed by any person authorised by the Board is for all pu
 
 - Section 330(1)(b): amended, on 15 March 2008, by [section 83(1)](../2008/4-building-amendment-act-2008.md#DLM1149865) of the Building Amendment Act 2008 (2008 No 4).
 - Section 330(2): replaced, on 15 March 2008, by [section 83(2)](../2008/4-building-amendment-act-2008.md#DLM1149865) of the Building Amendment Act 2008 (2008 No 4).
+- Section 330(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -9991,7 +10049,7 @@ The continued existence of anything, or the intermittent repetition of any actio
 
 #### 381 District Court may grant injunctions for certain continuing breaches
 
-(1) On the application of any person referred to in subsection (2), a District Court may grant an injunction or make some other appropriate order if it appears to the District Court that—
+(1) On the application of any person referred to in subsection (2), the District Court may grant an injunction or make some other appropriate order if it appears to the District Court that—
 
 - (a) a person is committing or is about to commit a breach of [section 40](#DLM306376) or [section 168](#DLM307362); or
 - (b) a building is dangerous, earthquake prone, or insanitary in terms of [subpart 6](#DLM306894) of Part 2 and the territorial authority has failed to take appropriate action; or
@@ -10015,6 +10073,7 @@ The continued existence of anything, or the intermittent repetition of any actio
 
 <details><summary>Amendment history</summary>
 
+- Section 381(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 381(1)(a): amended, on 15 March 2008, by [section 86](../2008/4-building-amendment-act-2008.md#DLM1149868) of the Building Amendment Act 2008 (2008 No 4).
 
 </details>
@@ -12607,6 +12666,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Building (Pools) Amendment Act 2016 (2016 No 71): [Part 1](../2016/71-building-pools-amendment-act-2016.md#DLM6581304)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Building (Exempt Building Work) Order 2016](../../../secondary-legislation/pco-drafted/2016/108-building-exempt-building-work-order-2016.md#DLM6845795) (LI 2016/108)
 
