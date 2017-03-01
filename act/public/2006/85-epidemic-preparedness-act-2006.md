@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Epidemic Preparedness Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/85-epidemic-preparedness-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/85-epidemic-preparedness-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/85/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 18 December 2006
 
@@ -225,7 +225,7 @@ This Act comes into force on the day after the date on which it receives the Roy
   - (i) to release a person from custody or detention; or
   - (ii) to have any person’s detention reviewed by a court, Judge, or Registrar; or
 - (b) a modification of a restriction on keeping a person in custody or detention; or
-- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md), or by this Act.
+- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md), or by this Act.
 
 (4) Subsection (3) does not prevent the modification of a procedural requirement or restriction relating to a person in custody or detention, even if the effect (direct or indirect) of the modification is that the person stays in custody or detention longer than he or she otherwise would have stayed.
 
@@ -240,6 +240,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 <details><summary>Amendment history</summary>
 
+- Section 12(3)(c): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 12(3)(c): amended, on 8 August 2014, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
 
 </details>
@@ -299,7 +300,7 @@ A modification made by a prospective modification order—
   - (i) to release a person from custody or detention; or
   - (ii) to have any person’s detention reviewed by a court, Judge, or Registrar; or
 - (b) a modification of a restriction on keeping a person in custody or detention; or
-- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md), or by this Act.
+- (c) a modification of a requirement or restriction imposed by the [Bill of Rights 1688](../../imperial/1688/2-bill-of-rights-1688.md#DLM10992), the [Constitution Act 1986](../1986/114-constitution-act-1986.md#DLM94203), the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), or the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md), or by this Act.
 
 (4) Subsection (3) does not prevent the modification of a procedural requirement or restriction relating to a person in custody or detention, even if the effect (direct or indirect) of the modification is that the person stays in custody or detention longer than he or she otherwise would have.
 
@@ -314,6 +315,7 @@ A modification made by a prospective modification order—
 
 <details><summary>Amendment history</summary>
 
+- Section 15(3)(c): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 15(3)(c): amended, on 8 August 2014, by [section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) of the Parliamentary Privilege Act 2014 (2014 No 58).
 
 </details>
@@ -473,6 +475,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
 Parliamentary Privilege Act 2014 (2014 No 58): [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
