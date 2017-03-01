@@ -9,9 +9,9 @@ assent: "1950-11-22"
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 23 November 1950
 
@@ -41,11 +41,11 @@ This Act may be cited as the Crown Proceedings Act 1950 and shall come into forc
 
 **Attorney-General**, in respect of any power, duty, authority, or function imposed upon or vested in him or her by virtue of his or her office as Attorney-General otherwise than under [section 14](#DLM261944), includes the Solicitor-General
 
-**civil proceedings** means any proceedings in any court other than criminal proceedings; but does not include proceedings in relation to habeas corpus, mandamus, prohibition, or certiorari or proceedings by way of an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 to the extent that any relief sought in the application is in the nature of mandamus, prohibition, or certiorari
+**civil proceedings** means any proceedings in any court other than criminal proceedings; but does not include proceedings in relation to habeas corpus, mandamus, prohibition, or certiorari or proceedings by way of an application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) to the extent that any relief sought in the application is in the nature of mandamus, prohibition, or certiorari
 
 **Commonwealth** means the British Commonwealth of Nations; and includes every territory for whose international relations the Government of any country of the Commonwealth is responsible
 
-**court** means the Supreme Court, the Court of Appeal, the High Court, and (to the extent to which they respectively have jurisdiction) the Compensation Court constituted under section 70 of the Statutes Amendment Act 1939, a District Court constituted under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), a Disputes Tribunal constituted under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281), a Warden's Court constituted under the Mining Act 1926, and the Maori Land Court constituted under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
+**court** means the Supreme Court, the Court of Appeal, the High Court, and (to the extent to which they respectively have jurisdiction) the Compensation Court constituted under section 70 of the Statutes Amendment Act 1939, the District Court constituted under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Disputes Tribunal constituted under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281), a Warden's Court constituted under the Mining Act 1926, and the Maori Land Court constituted under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
 
 **government department** or **department**—
 
@@ -80,13 +80,12 @@ provided that the Attorney-General shall not be deemed to be the Crown in relati
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **civil proceedings**: amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 2(1) **civil proceedings**: amended, on 20 October 1972, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
+- Section 2(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **court**: amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 2(1) **court**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 2(1) **court**: amended, on 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the Disputes Tribunals Act 1988 (1988 No 110).
 - Section 2(1) **court**: amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 2(1) **court**: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 2(1) **court**: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2(1) **government department** or **department**: replaced, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) **officer**: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 2(1) **officer**: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
@@ -331,7 +330,7 @@ Crown Proceedings Act 1947 s 16 (UK)
 
 #### 15 Recovery in District Court on behalf of Crown of amounts not exceeding $500
 
-(1) Any debt or damages payable to the Crown and not exceeding $500 may be sued for and recovered in a District Court on behalf of the Crown by and at the suit of any person appointed in that behalf by a warrant under the hand of the Attorney-General or the Solicitor-General, and judicial notice shall be taken of the signature of any such warrant.
+(1) Any debt or damages payable to the Crown and not exceeding $500 may be sued for and recovered in the District Court on behalf of the Crown by and at the suit of any person appointed in that behalf by a warrant under the hand of the Attorney-General or the Solicitor-General, and judicial notice shall be taken of the signature of any such warrant.
 
 (1A) The Attorney-General or the Solicitor-General may from time to time delegate the power of appointment conferred by subsection (1) to a barrister or solicitor of the High Court holding an appointment as Crown Counsel in the office of the Solicitor-General, and judicial notice shall be taken of the signature of any such barrister or solicitor.
 
@@ -364,7 +363,7 @@ Crown Proceedings Act 1947 s 16 (UK)
 
 - Section 15 heading: amended, on 8 November 1974, by section 2 of the Crown Proceedings Amendment Act 1974 (1974 No 81).
 - Section 15 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 15(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 15(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 15(1): amended, on 8 November 1974, by section 2(1) of the Crown Proceedings Amendment Act 1974 (1974 No 81).
 - Section 15(1A): inserted, on 23 October 1969, by section 2 of the Crown Proceedings Amendment Act 1969 (1969 No 74).
 - Section 15(1A): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -483,7 +482,7 @@ Crown Proceedings Act 1947 s 24 (UK)
 
 #### 22 Barristers or solicitors may be appointed to act for Attorney-General in each district
 
-(1) The Governor-General may from time to time appoint for each district constituted under the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) a person, being a barrister or solicitor of the High Court, to act in the district for which the person is appointed in the name and on behalf of the Attorney-General in all such matters as by [sections 20](#DLM261958) and [21](#DLM261962) of this Act are to be done by the Attorney-General.
+(1) The Governor-General may from time to time appoint for a district a person, being a barrister or solicitor of the High Court, to act in the district for which the person is appointed in the name and on behalf of the Attorney-General in all such matters as by [sections 20](#DLM261958) and [21](#DLM261962) of this Act are to be done by the Attorney-General.
 
 (2) On any such appointment being made and published in the *Gazette* and while the appointment remains in force—
 
@@ -494,6 +493,7 @@ Crown Proceedings Act 1947 s 24 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 22(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -622,14 +622,14 @@ Crown Proceedings Act 1947 s 29 (UK)
 
 (1) This Act shall not prejudice the right of the Crown to take advantage of the provisions of an Act although not named therein; and it is hereby declared that in any civil proceedings against the Crown the provisions of any Act which could, if the proceedings were between subjects, be relied upon by the defendant as a defence to the proceedings, whether in whole or in part, or otherwise, may, subject to any express provision to the contrary, be so relied upon by the Crown.
 
-(2) [Section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 and [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (which empower the High Court or a District Court Judge in certain circumstances to order the arrest of a defendant about to leave New Zealand), shall, with the necessary modifications, apply to civil proceedings by the Crown in the High Court or in a District Court, as the case may be.
+(2) [Section 40](../2016/48-senior-courts-act-2016.md#DLM5759350) of the Senior Courts Act 2016 and [section 210](../2016/49-district-court-act-2016.md#DLM6942597) of the District Court Act 2016 (which empower the High Court or a District Court Judge in certain circumstances to order the arrest of a defendant about to leave New Zealand), shall, with the necessary modifications, apply to civil proceedings by the Crown in the High Court or in the District Court, as the case may be.
 
 Crown Proceedings Act 1947 s 31 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 29(2): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 29(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 29(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 29(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 29(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -760,9 +760,9 @@ shall, for the purposes of this Act, be conclusive as to the matter so certified
 
 ###### [Declaratory Judgments Act 1908](../1908/220-declaratory-judgments-act-1908.md#DLM176192) (1908 No 220) (Reprint of Statutes, Vol II, p 51)
 
-<a id="DLM4882912"></a>
+<a id="DLM7129224"></a>
 
-###### [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (1947 No 16)
+###### [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) (2016 No 49)
 
 <a id="DLM4882913"></a>
 
@@ -781,12 +781,6 @@ Part 2
 <a id="DLM4882916"></a>
 
 ###### [Inferior Courts Procedure Act 1909](../1909/13-inferior-courts-procedure-act-1909.md#DLM176584) (1909 No 13) (Reprint of Statutes, Vol II, p 55)
-
-<a id="DLM4882917"></a>
-
-###### Judicature Act 1908 (1908 No 89) (Reprint of Statutes, Vol II, p 60)
-
-[Section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and [Schedules 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
 <a id="DLM4882918"></a>
 
@@ -808,11 +802,16 @@ Part 2
 
 ###### Sea Carriage of Goods Act 1940 (1940 No 31)
 
+<a id="DLM7129225"></a>
+
+###### [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) (2016 No 48)
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 1: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Schedule 1: amended, on 1 April 1986, by [section 4(1)(c)](../1985/117-insurance-law-reform-act-1985.md#DLM75987) of the Insurance Law Reform Act 1985 (1985 No 117).
 - Schedule 1: amended, on 1 April 1983, by [section 161(2)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM61310) of the Friendly Societies and Credit Unions Act 1982 (1982 No 118).
-- Schedule 1: amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Schedule 1: amended, on 14 June 1967, by section 14 of the Carriage by Air Act 1962 (1962 No 19).
 - Schedule 1: amended, on 1 April 1957, by [section 99(1)](../1956/47-superannuation-act-1956.md#DLM448031) of the Government Superannuation Fund Act 1956 (1956 No 47).
 - Schedule 1: amended, on 1 January 1953, by section 79(1) of the Administration Act 1952 (1952 No 56).
@@ -1003,6 +1002,12 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
@@ -1040,8 +1045,6 @@ Civil Aviation Act 1990 (1990 No 98): [section 101(3)](https://github.com/joshmc
 Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
 Crown Proceedings Amendment Act 1988 (1988 No 115)
-
-Disputes Tribunals Act 1988 (1988 No 110): [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169)
 
 Insurance Law Reform Act 1985 (1985 No 117): [section 4(1)(c)](../1985/117-insurance-law-reform-act-1985.md#DLM75987)
 
