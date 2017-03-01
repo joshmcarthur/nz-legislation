@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 8 August 1990
 
@@ -378,7 +378,7 @@ An Act—
 
 (3) The Director may decline to register any aircraft in accordance with the provisions of rules made under this Act.
 
-(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153).
+(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 66](#DLM217153).
 
 1964 No 68 s 29(2)(h)
 
@@ -387,6 +387,7 @@ An Act—
 - Section 6(1): amended, on 13 August 1996, by section 4 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 6(1)(a): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 6(3): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 6(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -420,12 +421,13 @@ An Act—
 
 (3) Subject to any rules made under this Act, an aviation document may be issued by the Director for such specified period and subject to such conditions as the Director considers appropriate in each particular case.
 
-(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153).
+(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
 - Section 7(1)(s): added, on 1 April 2002, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 7(3): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 7(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -470,7 +472,7 @@ An Act—
 
 (3) It shall be a condition of every current aviation document that the holder and any person who has or is likely to have control over the exercise of the privileges under the document continue to satisfy the fit and proper person test specified in subsection (1)(b)(ii).
 
-(4) Where the Director declines to grant an application for the grant or renewal of an aviation document under this section, the applicant may appeal against that decision to a District Court under [section 66](#DLM217153).
+(4) Where the Director declines to grant an application for the grant or renewal of an aviation document under this section, the applicant may appeal against that decision to the District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
@@ -483,6 +485,7 @@ An Act—
 - Section 9(3): amended, on 13 August 1996, by section 6 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 9(3): amended, on 10 August 1992, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 9(4): substituted, on 10 August 1992, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 9(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -840,11 +843,12 @@ As soon as practicable after giving a New Zealand temporary stop notice to the h
 - (a) amend the New Zealand AOC with ANZA privileges:
 - (b) withdraw the privileges attaching to the AOC.
 
-(4) Any person in respect of whom a decision is taken under subsection (3) may appeal against that decision to a District Court under [section 66](#DLM217153).
+(4) Any person in respect of whom a decision is taken under subsection (3) may appeal against that decision to the District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
 - Section 11I: inserted, on 30 March 2007, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 11I(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1115,7 +1119,7 @@ to undergo or carry out such inspections and such monitoring as the Director con
 
 (6) The whole or any part of an aviation document may be suspended under this section.
 
-(7) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153).
+(7) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
@@ -1129,6 +1133,7 @@ to undergo or carry out such inspections and such monitoring as the Director con
 - Section 17(4A): amended, on 1 June 2004, by [section 10(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 17(4A): amended, on 1 June 2004, by [section 10(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 17(5): amended, on 1 June 2002, by [section 6(2)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143148) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 17(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1152,12 +1157,13 @@ to undergo or carry out such inspections and such monitoring as the Director con
 - (a) if the document is made subject to permanent conditions or revoked in part, immediately produce the document to the Director for appropriate endorsement:
 - (b) if the whole document is revoked, immediately surrender the document to the Director.
 
-(5) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153).
+(5) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 1 June 2002, by [section 7](../2002/15-civil-aviation-amendment-act-2002.md#DLM143149) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 18(1A): inserted, on 30 March 2007, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 18(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1264,7 +1270,7 @@ to undergo or carry out such inspections and such monitoring as the Director con
 
 (4) The Director shall, if requested by the owner or the person for the time being in charge of an aircraft detained or an aeronautical product seized under subsection (1), provide in writing to the owner or that person the reasons for the detention or seizure.
 
-(5) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 66](#DLM217153).
+(5) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 66](#DLM217153).
 
 (6) For the purpose of subsections (1) and (2), the Director shall notify any prohibitions or conditions to such persons as he or she considers necessary by such means of communication, whether or not of a permanent nature, as the Director considers appropriate in the circumstances.
 
@@ -1273,6 +1279,7 @@ to undergo or carry out such inspections and such monitoring as the Director con
 <details><summary>Amendment history</summary>
 
 - Section 21(1)(c): amended, on 10 August 1992, by [section 14(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 21(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 21(6): amended, on 10 August 1992, by [section 14(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 21(7): repealed, on 10 August 1992, by [section 14(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
@@ -1657,7 +1664,7 @@ shall, where required to do so under rules made under this Act, notify the incid
 
 (7) The Director must maintain a register of current medical certificates issued under this section.
 
-(8) Any decision made under this section by the Director in relation to a medical certificate other than a decision under sub- [section (5)(b)](#DLM216192) is subject to [section 27L](#DLM216316) (review of decisions regarding medical certificates or applications).
+(8) Any decision made under this section by the Director in relation to a medical certificate other than a decision under subsection (5)(b) is subject to [section 27L](#DLM216316) (review of decisions regarding medical certificates or applications).
 
 <details><summary>Amendment history</summary>
 
@@ -2072,11 +2079,12 @@ The Director may, on receiving an application for a medical certificate from a l
 
 #### 27P Right of appeal to District Court
 
-Any person affected by a decision of the Director under [section 27B](#DLM216192) (other than a decision made under section 27B(5)(b)), [section 27I(7)](#DLM216309), section 27I(11), [section 27L](#DLM216316), or [section 27M](#DLM216318) has a right of appeal to a District Court under [section 66](#DLM217153).
+Any person affected by a decision of the Director under [section 27B](#DLM216192) (other than a decision made under section 27B(5)(b)), [section 27I(7)](#DLM216309), section 27I(11), [section 27L](#DLM216316), or [section 27M](#DLM216318) has a right of appeal to the District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
 - Section 27P: inserted, on 1 April 2002, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/87-civil-aviation-medical-certification-amendment-act-2001.md) of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 27P: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2621,11 +2629,12 @@ and that the risk to safety will not be significantly increased by the granting 
 
 (4) Where a fee or a charge is payable in respect of an application under this Act or the provision of a service under this Act, the Authority or the Director or other person asked to process the application or provide the service, as the case may be, may, unless the safety of any person would be put at risk, decline to process that application or provide that service until the appropriate fee or charge has been paid, or arrangements acceptable to the Authority or the Director, as the case may be, for payment of the fee or charge have been made.
 
-(5) The holder of an aviation document that is suspended under subsection (1) or revoked under subsection (2) may appeal against that decision to a District Court under [section 66](#DLM217153).
+(5) The holder of an aviation document that is suspended under subsection (1) or revoked under subsection (2) may appeal against that decision to the District Court under [section 66](#DLM217153).
 
 <details><summary>Amendment history</summary>
 
 - Section 41: substituted, on 10 August 1992, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 41(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3480,7 +3489,7 @@ Where an order is made disqualifying any person from holding or obtaining an avi
 
 (2) On an application under this section the court may, having regard to the character of the applicant and the applicant's conduct subsequent to the order, the nature of the offence, and any other circumstances of the case, remove the disqualification as from such date as may be specified in the order or refuse the application.
 
-(3) Where the disqualification was ordered by a District Court, every application under this section shall be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
+(3) Where the disqualification was ordered by the District Court, every application under this section shall be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
 
 (4) Notice of every application under this section shall be served on the Director who shall have a right to appear and be heard in respect of the matter.
 
@@ -3488,6 +3497,7 @@ Where an order is made disqualifying any person from holding or obtaining an avi
 
 <details><summary>Amendment history</summary>
 
+- Section 62(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 62(4): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
@@ -3511,9 +3521,9 @@ Where a court makes an order disqualifying a person from holding or obtaining an
 
 #### 64 Appeals against disqualification
 
-(1) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order of a District Court by which any person is disqualified from holding or obtaining an aviation document shall be deemed to be a sentence or part of a sentence, as the case may be. If a notice of appeal against any such order is filed, the court may, if it thinks fit, defer the operation of the order pending the appeal, but otherwise the order shall have immediate effect.
+(1) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order of the District Court by which any person is disqualified from holding or obtaining an aviation document shall be deemed to be a sentence or part of a sentence, as the case may be. If a notice of appeal against any such order is filed, the court may, if it thinks fit, defer the operation of the order pending the appeal, but otherwise the order shall have immediate effect.
 
-(2) Any person who is disqualified by an order of a District Court from holding or obtaining an aviation document, and who applies for a removal of that disqualification and whose application is refused, may appeal against the refusal to the High Court in accordance with [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 and that Part applies with the necessary modifications as if the refusal were a sentence.
+(2) Any person who is disqualified by an order of the District Court from holding or obtaining an aviation document, and who applies for a removal of that disqualification and whose application is refused, may appeal against the refusal to the High Court in accordance with [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 and that Part applies with the necessary modifications as if the refusal were a sentence.
 
 (3) Any person who is disqualified by an order of the High Court from holding or obtaining an aviation document, and who applies for a removal of that disqualification and whose application is refused, may appeal to the Court of Appeal against the refusal in accordance with [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 and that Part applies with the necessary modifications as if the refusal were a sentence.
 
@@ -3527,8 +3537,10 @@ Where a court makes an order disqualifying a person from holding or obtaining an
 
 <details><summary>Amendment history</summary>
 
+- Section 64(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 64(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 64(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 64(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 64(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 64(5): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
@@ -4051,7 +4063,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 #### 66 Appeal to District Court
 
-(1) A person may appeal to a District Court against a specified decision made under this Act by the Director if another section of this Act gives that person a right of appeal under this section, and—
+(1) A person may appeal to the District Court against a specified decision made under this Act by the Director if another section of this Act gives that person a right of appeal under this section, and—
 
 - (a) the person—
   - (i) is a person in respect of whom the decision was made; and
@@ -4080,6 +4092,7 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 <details><summary>Amendment history</summary>
 
 - Section 66: substituted, on 1 June 2002, by [section 14](../2002/15-civil-aviation-amendment-act-2002.md#DLM143159) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 66(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 66(5)(e): added, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 66(5)(f): added, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 66(5)(g): added, on 24 February 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
@@ -4119,12 +4132,11 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 (1) Every party to an appeal under [section 66](#DLM217153) may appeal to the High Court on a question of law.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 69(2): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 69(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 69(2): replaced on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -12735,7 +12747,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
@@ -12780,8 +12792,6 @@ Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(3)](../2004/98-m
 [Civil Aviation Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) (2004 No 8)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
-
-District Courts Amendment Act 2002 (2002 No 63): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md)
 
 Civil Defence Emergency Management Act 2002 (2002 No 33): [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
