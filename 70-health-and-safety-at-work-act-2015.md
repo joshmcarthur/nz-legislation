@@ -9,13 +9,19 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2015-09-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Former title:** Health and Safety Reform Bill
+**Version as at:** 1 March 2017
 
 **Assent:** 4 September 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2070,7 +2076,7 @@ Model Work Health and Safety Act (Aust) s 110(1), (2)
 
 #### 95 Civil proceedings in relation to engaging in or inducing adverse or coercive conduct
 
-(1) An eligible person may apply to a District Court for 1 or more orders specified in subsection (2) in relation to a person who has—
+(1) An eligible person may apply to the District Court for 1 or more orders specified in subsection (2) in relation to a person who has—
 
 - (a) engaged in adverse conduct for a prohibited health and safety reason; or
 - (b) requested, instructed, induced, encouraged, authorised, or assisted another person to engage in adverse conduct for a prohibited health and safety reason; or
@@ -2092,6 +2098,12 @@ Model Work Health and Safety Act (Aust) s 110(1), (2)
 - (b) does not include an employee (or that employee's representative) in relation to conduct of that employee's employer or former employer.
 
 Model Work Health and Safety Act (Aust) s 112
+
+<details><summary>Amendment history</summary>
+
+- Section 95(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5977040"></a>
 
@@ -2119,7 +2131,7 @@ Model Work Health and Safety Act (Aust) s 113
 - (a) the bringing of a civil proceeding under [section 95](#DLM5977038); or
 - (b) the raising of a personal grievance under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
 
-(2) If a District Court orders reparation to be paid under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) following conviction of a person under [section 90](#DLM5977028), [91](#DLM5977029), or [92](#DLM5977030),—
+(2) If the District Court orders reparation to be paid under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) following conviction of a person under [section 90](#DLM5977028), [91](#DLM5977029), or [92](#DLM5977030),—
 
 - (a) the court may not order compensation to be payable in respect of the same losses in a civil proceeding under [section 95](#DLM5977038):
 - (b) the Employment Relations Authority or Employment Court may not order compensation to be payable in respect of the same losses in relation to a personal grievance under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
@@ -2127,6 +2139,12 @@ Model Work Health and Safety Act (Aust) s 113
 (3) If, in respect of an action referred to in subsection (1)(a) or (b), the court or the Employment Relations Authority or Employment Court orders compensation to be payable for the conduct, the same losses cannot be the subject of an order of reparation under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341).
 
 Model Work Health and Safety Act (Aust) s 114
+
+<details><summary>Amendment history</summary>
+
+- Section 97(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5977043"></a>
 
@@ -2504,7 +2522,7 @@ Model Work Health and Safety Act (Aust) s 213
 
 #### 122 Civil proceedings relating to non-compliance with notice
 
-(1) On an application by the regulator, a District Court may make an order—
+(1) On an application by the regulator, the District Court may make an order—
 
 - (a) compelling a person to comply with a notice; or
 - (b) restraining a person from contravening a notice.
@@ -2520,6 +2538,12 @@ Model Work Health and Safety Act (Aust) s 213
 - (b) whether or not the compliance period for the notice has expired.
 
 Model Work Health and Safety Act (Aust) s 215
+
+<details><summary>Amendment history</summary>
+
+- Section 122(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5977079"></a>
 
@@ -2575,7 +2599,7 @@ Model Work Health and Safety Act (Aust) s 219
 
 #### 127 Contravention of enforceable undertaking
 
-(1) The regulator may apply to a District Court for an order if a person contravenes an enforceable undertaking.
+(1) The regulator may apply to the District Court for an order if a person contravenes an enforceable undertaking.
 
 (2) If the court is satisfied that the person who made the enforceable undertaking has contravened the undertaking, the court may make either or both of the following orders:
 
@@ -2590,6 +2614,12 @@ Model Work Health and Safety Act (Aust) s 219
 (4) This section does not prevent proceedings being brought for the contravention or alleged contravention of this Act or regulations to which the enforceable undertaking relates.
 
 Model Work Health and Safety Act (Aust) s 220
+
+<details><summary>Amendment history</summary>
+
+- Section 127(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5977085"></a>
 
@@ -2735,7 +2765,7 @@ Model Work Health and Safety Act (Aust) s 228
 
 #### 135 Application for appeal
 
-(1) An eligible person may appeal to a District Court against an appealable decision on the grounds that it is unreasonable.
+(1) An eligible person may appeal to the District Court against an appealable decision on the grounds that it is unreasonable.
 
 (2) The appeal must be lodged within 14 days after the day on which the appealable decision first came to the eligible person's notice.
 
@@ -2746,6 +2776,12 @@ Model Work Health and Safety Act (Aust) s 228
 - (c) set aside the decision and substitute another decision that the court considers appropriate.
 
 1992 No 96 [s 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md); Model Work Health and Safety Act (Aust) s 229
+
+<details><summary>Amendment history</summary>
+
+- Section 135(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5977103"></a>
 
@@ -5198,11 +5234,17 @@ A health and safety representative is protected from civil and criminal liabilit
 
 #### 18 Appeal against removal from office
 
-(1) A health and safety representative may appeal to a District Court against a decision of the regulator to remove him or her from office.
+(1) A health and safety representative may appeal to the District Court against a decision of the regulator to remove him or her from office.
 
 (2) An appeal must be brought within 28 days of the date of the notice given under [clause 17(2)](#DLM6385222).
 
 1992 No 96 [s 19ZT](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 18(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM6544246"></a>
 
@@ -5217,9 +5259,15 @@ A health and safety representative is protected from civil and criminal liabilit
 
 (3) If the regulator decides not to exercise its discretion to remove the health and safety representative, the regulator must give written notice to the PCBU stating the reasons for the regulator’s decision.
 
-(4) The PCBU may appeal to a District Court against a decision of the regulator not to exercise its discretion to remove the health and safety representative.
+(4) The PCBU may appeal to the District Court against a decision of the regulator not to exercise its discretion to remove the health and safety representative.
 
 (5) An appeal must be brought within 28 days of the date of the notice given under subclause (3).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 19(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM6544247"></a>
 
@@ -6918,12 +6966,20 @@ In [regulation 9(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 In [regulation 10(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md), replace “Health and Safety in Employment Act 1992” with “Health and Safety at Work Act 2015”.
 
-**Legislative history**
+**Reprints notes**
 
-2015-08-25 Divided from Health and Safety Reform Bill (Bill 192–2) as Bill 192–3A
+### 1 General
 
-2015-08-27 Third reading
+This is a reprint of the Health and Safety at Work Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-09-04 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
