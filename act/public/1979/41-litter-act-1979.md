@@ -9,9 +9,9 @@ assent: "1979-11-02"
 
 # Litter Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/41-litter-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/41-litter-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/41-litter-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/41/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 2 November 1979
 
@@ -273,7 +273,7 @@ such litter as may be specified in the notice within 14 days or such further tim
 
 (6) Subject to this section, every territorial authority, in hearing any objection under this section, may regulate its own procedure.
 
-(7) Every objector dissatisfied with the decision of a territorial authority under this section may, within 14 days after receiving any notice under subsection (5), appeal against the decision to a District Court by way of originating application under the rules of that court.
+(7) Every objector dissatisfied with the decision of a territorial authority under this section may, within 14 days after receiving any notice under subsection (5), appeal against the decision to the District Court by way of originating application under the rules of that court.
 
 (8) The court, on the hearing of the appeal, may confirm or reverse the decision appealed against or make such other order as the case requires, or may refer the matter back, together with its reasons for doing so, to the territorial authority for reconsideration.
 
@@ -294,7 +294,7 @@ such litter as may be specified in the notice within 14 days or such further tim
 - Section 10(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 10(1): amended, on 19 March 1990, by [section 5(1)](../1990/9-litter-amendment-act-1990.md#DLM203547) of the Litter Amendment Act 1990 (1990 No 9).
 - Section 10(3): amended, on 19 March 1990, by [section 5(2)](../1990/9-litter-amendment-act-1990.md#DLM203547) of the Litter Amendment Act 1990 (1990 No 9).
-- Section 10(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 10(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(10)(a): amended, on 28 June 2006, by [section 5(1)](../2006/24-litter-amendment-act-2006.md#DLM373586) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 10(10)(b): amended, on 28 June 2006, by [section 5(1)](../2006/24-litter-amendment-act-2006.md#DLM373586) of the Litter Amendment Act 2006 (2006 No 24).
 - Section 10(10)(b): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
@@ -624,6 +624,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
