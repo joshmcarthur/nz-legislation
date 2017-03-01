@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Bills of Exchange Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/15-bills-of-exchange-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/15-bills-of-exchange-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/15-bills-of-exchange-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/15/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/15-bills-of-exchange-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/15-bills-of-exchange-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/15-bills-of-exchange-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/15/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 4 August 1908
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Reserve Bank of New Zealand.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate certain enactments of the Parliament of New Zealand relating to bills of exchange
 
@@ -1489,6 +1489,20 @@ Every bill of exchange or promissory note drawn and purporting to be payable at 
 
 1883 No 8 s 95
 
+<a id="DLM7137501"></a>
+
+#### 96A Actions on other lost negotiable instruments
+
+[Section 70](#DLM138245) applies to a negotiable instrument that is not a bill in the same way as it applies to a bill.
+
+1908 No 89 [s 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); 1947 No 16 [s 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 96A: inserted, on 1 March 2017, by [section 4](../2016/54-bills-of-exchange-amendment-act-2016.md#DLM6943808) of the Bills of Exchange Amendment Act 2016 (2016 No 54).
+
+</details>
+
 <a id="DLM138284"></a>
 
 #### 97 Special provision in case of Maori
@@ -1738,6 +1752,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Bills of Exchange Amendment Act 2016](../2016/54-bills-of-exchange-amendment-act-2016.md#DLM6943800) (2016 No 54)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
