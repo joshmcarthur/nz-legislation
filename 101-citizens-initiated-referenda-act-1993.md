@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Citizens Initiated Referenda Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2014-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 March 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 28 September 1993
 
@@ -1591,11 +1591,12 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 #### 58A Rules of court
 
-Rules of court may be made in the manner prescribed in the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) for the purposes of [Part 6](#DLM318856).
+Rules of court may be made in the manner prescribed in the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) for the purposes of [Part 6](#DLM318856).
 
 <details><summary>Amendment history</summary>
 
 - Section 58A: inserted, on 15 November 2000, by [section 101](../2000/48-referenda-postal-voting-act-2000.md#DLM75065) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 58A: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -1846,6 +1847,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Electoral Amendment Act 2014 (2014 No 8): [section 48](../2014/8-electoral-amendment-act-2014.md#DLM5559859)
 
