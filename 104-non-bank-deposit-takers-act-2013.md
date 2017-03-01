@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Non-bank Deposit Takers Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/104/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/104-non-bank-deposit-takers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/104/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 3 December 2013
 
@@ -1333,7 +1333,7 @@ Nothing in the [Official Information Act 1982](../1982/156-official-information-
 
 #### 63 Appeal to Court of Appeal on question of law
 
-(1) Any party to an appeal under [section 62](#DLM3919077) may, with the leave of the High Court (or, if the High Court refuses leave, with the leave of the Court of Appeal) appeal to the Court of Appeal against the determination on a question of law; and [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to any such appeal.
+(1) Any party to an appeal under [section 62](#DLM3919077) may, with the leave of the High Court (or, if the High Court refuses leave, with the leave of the Court of Appeal) appeal to the Court of Appeal against the determination on a question of law; and [section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies to any such appeal.
 
 (2) In determining whether to grant leave to appeal, the Court of Appeal must have regard to whether the question of law involved in the appeal is one that, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for its decision.
 
@@ -1342,6 +1342,12 @@ Nothing in the [Official Information Act 1982](../1982/156-official-information-
 (4) The decision of the Court of Appeal on any application for leave to appeal, or on an appeal under this section, is final.
 
 2010 No 111 [s 43](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478318)
+
+<details><summary>Amendment history</summary>
+
+- Section 63(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Offences
 
@@ -1915,8 +1921,6 @@ Brought into force at any early date by OIC
 >   - (iv) a condition under section 19(1)(fa):
 > - (b) includes a trustee (as defined in the Securities Act 1978) that is required, by or under that Act or an exemption granted under it, in relation to any debt security offered by or on behalf of the NBDT
 
-.
-
 <a id="DLM5742514"></a>
 
 #### 96 NBDT defined
@@ -1925,13 +1929,9 @@ Brought into force at any early date by OIC
 
 > - (i) makes an NBDT regulated offer of debt securities; and
 
-.
-
 (2) [Section 5(1)(c)](#DLM3918989) is amended by repealing subparagraph (ii) and substituting the following subparagraph:
 
 > - (ii) has debt securities that remain unpaid and that were offered under an NBDT regulated offer:
-
-.
 
 (3) [Section 5(2)(d)](#DLM3918989) is amended by omitting “to the public in New Zealand” and substituting “under an NBDT regulated offer”.
 
@@ -1949,8 +1949,6 @@ Brought into force at any early date by OIC
 
 > - (fa) in a case where subpart 1 of Part 4 of the Financial Markets Conduct Act 2013 would not otherwise apply in relation to debt securities issued or to be issued by an NBDT, requirements relating to compliance with that subpart (in whole or in part and with any modifications or variations specified in the conditions), including requirements to have a trustee and a trust deed for the debt securities:
 
-.
-
 <a id="DLM5742517"></a>
 
 #### 99 Grounds for cancelling licence
@@ -1964,8 +1962,6 @@ Brought into force at any early date by OIC
 [Section 56(1)(b)](#DLM3919069) is amended by inserting the following subparagraph after subparagraph (i):
 
 > - (ia) the Financial Markets Conduct Act 2013 or regulations made under that Act; or
-
-.
 
 <a id="DLM5742519"></a>
 
@@ -2180,8 +2176,6 @@ Subsection (1): insert after paragraph (e):
 
 > - (ea) the Non-bank Deposit Takers Act 2013:
 
-.
-
 <a id="DLM3919150"></a>
 
 #### [Section 162AB(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607578)
@@ -2256,19 +2250,13 @@ Definition of **deposit taker** in [section 4(1)](../2011/10-securities-trustees
 
 > **deposit taker** means an NBDT as defined in section 5 of the Non-bank Deposit Takers Act 2013
 
-.
-
 Paragraph (f) of the definition of **issuer obligation** in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125): repeal and substitute:
 
 > - (f) the Non-bank Deposit Takers Act 2013:
 
-.
-
 Paragraph (f) of the definition of **licensee obligation** in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125): repeal and substitute:
 
 > - (f) the Non-bank Deposit Takers Act 2013:
-
-.
 
 <a id="DLM3919165"></a>
 
@@ -2286,15 +2274,11 @@ Definition of **Act** in [regulation 3(1)](../../../secondary-legislation/pco-dr
 
 > **Act** means the Non-bank Deposit Takers Act 2013
 
-.
-
 [Regulation 3(1)](../../../secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md#DLM3032719): insert in their appropriate alphabetical order:
 
 > **deposit taker** means a licensed NBDT as defined in the Act
 >
 > **holding company** means a company that has subsidiaries; and a company is another company's holding company if, but only if, that other company is its subsidiary
-
-.
 
 Definition of **asset sale with recourse** in [regulation 3(1)](../../../secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md#DLM3032719): omit “member of the borrowing group” in each place where it appears and substitute in each case “guaranteeing subsidiary”.
 
@@ -2364,21 +2348,15 @@ New regulation 2A: insert after [regulation 2](../../../secondary-legislation/pc
 
 > **NBDT** has the same meaning as in section 5 of the Non-bank Deposit Takers Act 2013
 
-.
-
 Paragraph (f) of the definition of **issuer obligation** in [section 6(1)](69-financial-markets-conduct-act-2013.md#DLM4090590): repeal and substitute:
 
 > - (f) the Non-bank Deposit Takers Act 2013
-
-.
 
 Definition of **approved rating agency** in [section 60(3)](69-financial-markets-conduct-act-2013.md#DLM4090999): insert “, section 86 of the Non-bank Deposit Takers Act 2013,” after “1989”.
 
 [Clause 37(1)(c)](69-financial-markets-conduct-act-2013.md#DLM4092469) of Schedule 1: repeal and substitute:
 
 > - (c) an NBDT; or
-
-.
 
 <a id="DLM5742531"></a>
 
@@ -2394,13 +2372,9 @@ Paragraph (g) of the definition of **issuer obligation** in [section 4(1)](../20
 
 > - (g) the Non-bank Deposit Takers Act 2013
 
-.
-
 Paragraph (g) of the definition of **licensee obligation** in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125): repeal and substitute:
 
 > - (g) the Non-bank Deposit Takers Act 2013:
-
-.
 
 **Reprints notes**
 
@@ -2417,6 +2391,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Non-bank Deposit Takers Act Commencement Order (No 2) 2014](../../../secondary-legislation/pco-drafted/2014/321-non-bank-deposit-takers-act-commencement-order-no-2-2014.md#DLM6284600) (LI 2014/321)
 
