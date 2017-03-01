@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 12 March 1988
 
@@ -46,7 +46,7 @@ In this Act, unless the context otherwise requires,—
 **court**,—
 
 - (a) for the purposes of [Part 9A](#DLM127574) has the meaning given to it by [section 108A](#DLM127576):
-- (b) for any other purpose of this Act, means a Family Court
+- (b) for any other purpose of this Act, means the Family Court
 
 **manager** means a person appointed under [section 31](#DLM127010) as manager of any property; and includes a trustee corporation that is acting as manager for any person pursuant to [section 32](#DLM127016) or [section 33](#DLM127020); but does not include a person appointed under [section 11](#DLM126585) to administer any property
 
@@ -82,6 +82,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2 **court**: substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 2 **court** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2 **parent**: substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **psychologist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -192,7 +193,7 @@ The primary objectives of a court on an application for the exercise of its juri
 - (f) an order that the person be provided with medical advice or treatment of a kind specified in the order:
 - (g) an order that the person be provided with educational, rehabilitative, therapeutic, or other services of a kind specified in the order:
 - (h) an order that the person shall not leave New Zealand without the permission of the court, or shall leave New Zealand only on conditions specified in the order:
-- (i) an order appointing a person named in the order as next friend or guardian *ad litem* for the person for the purposes of any proceedings in a District Court:
+- (i) an order appointing a person named in the order as next friend or guardian *ad litem* for the person for the purposes of any proceedings in the District Court:
 - (j) an order under [section 11](#DLM126585) that a person named in the order administer any item of property specified in the order:
 - (k) an order under [section 12](#DLM126587) appointing a welfare guardian for the person.
 
@@ -205,6 +206,7 @@ The primary objectives of a court on an application for the exercise of its juri
 <details><summary>Amendment history</summary>
 
 - Section 10(1)(a): repealed, on 28 March 2007, by [section 11](../2007/11-disabled-persons-employment-promotion-repeal-act-2007.md#DLM406418) of the Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11).
+- Section 10(1)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -295,13 +297,19 @@ the court may, subject to subsection (2), by order, appoint any person (but only
 
 (3) No interim order made pursuant to this section shall continue in force for more than 6 months after the date on which it is made.
 
-(4) An interim order made pursuant to this section may be varied, discharged, or enforced in the same manner as if it were a final order of a Family Court.
+(4) An interim order made pursuant to this section may be varied, discharged, or enforced in the same manner as if it were a final order of the Family Court.
 
 (5) After hearing the parties, and the person in respect of whom the application is made, on any interim order made pursuant to this section, or such of them as wish to be heard, the court may—
 
 - (a) make 1 but only 1 further interim order; or
 - (b) make a final order; or
 - (c) dismiss the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM126591"></a>
 
@@ -547,7 +555,13 @@ the court may make a temporary order under this section.
 
 (7) No temporary order made pursuant to this section shall continue in force for more than 3 months after the date on which it is made.
 
-(8) A temporary order made pursuant to this section may be varied, discharged, or enforced in the same manner as if it were a final order of a Family Court.
+(8) A temporary order made pursuant to this section may be varied, discharged, or enforced in the same manner as if it were a final order of the Family Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM127010"></a>
 
@@ -595,7 +609,7 @@ Where a kai tiaki trust is constituted under [section 217](../1993/4-te-ture-whe
 
 #### 31B Maori land or shares in Maori incorporation
 
-(1) Where it appears to a Family Court that an application for the exercise of the court's jurisdiction under this Part may result in an order appointing 1 or more persons to act as the manager of—
+(1) Where it appears to the Family Court that an application for the exercise of the court's jurisdiction under this Part may result in an order appointing 1 or more persons to act as the manager of—
 
 - (a) beneficial interests in Maori freehold land (as defined in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993); or
 - (b) shares in a Maori incorporation (as defined in [section 246](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292147) of Te Ture Whenua Maori Act 1993),—
@@ -609,7 +623,7 @@ the court shall refer that application to the Maori Land Court.
 - (a) no order shall be made under [section 31](#DLM127010) in respect of those interests or shares; and
 - (b) no trustee corporation shall, under [section 32(3)](#DLM127016) or [section 33(4)](#DLM127020), accept any application filed under section 33 or [section 34](#DLM127026) in respect of those interests or shares.
 
-(4) Where the Maori Land Court, after considering an application referred to that court under subsection (1), declines to constitute a kai tiaki trust in respect of any beneficial interests in Maori freehold land or any shares in a Maori incorporation to which that application relates, a Family Court may—
+(4) Where the Maori Land Court, after considering an application referred to that court under subsection (1), declines to constitute a kai tiaki trust in respect of any beneficial interests in Maori freehold land or any shares in a Maori incorporation to which that application relates, the Family Court may—
 
 - (a) make a property order under [section 31](#DLM127010) in respect of those interests or shares or any of them; or
 - (b) otherwise exercise its jurisdiction under this Part in respect of those interests or shares or any of them.
@@ -617,6 +631,8 @@ the court shall refer that application to the Maori Land Court.
 <details><summary>Amendment history</summary>
 
 - Section 31B: inserted, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 31B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 31B(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1332,18 +1348,20 @@ In any proceedings under this Act, a court may—
 
 (1) The fees and expenses of any lawyer appointed under [section 65A](#DLM6027518) must—
 
-- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
 (2) An invoice rendered by a lawyer appointed under [section 65A](#DLM6027518) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
 
 (3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the invoice may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision, and the Judge may on the application make any order varying or confirming the decision that the Judge considers fair and reasonable.
 
-(4) Where the fees and expenses of a lawyer appointed under [section 65A](#DLM6027518) have been paid under subsection (1)(b), the court may, if it thinks it appropriate, order a party to the proceedings to refund to the Crown an amount that the court specifies in respect of those fees and expenses, and the amount ordered to be refunded is a debt due to the Crown by that party and, in default of payment of that amount, payment may be enforced, by order of a District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
+(4) Where the fees and expenses of a lawyer appointed under [section 65A](#DLM6027518) have been paid under subsection (1)(b), the court may, if it thinks it appropriate, order a party to the proceedings to refund to the Crown an amount that the court specifies in respect of those fees and expenses, and the amount ordered to be refunded is a debt due to the Crown by that party and, in default of payment of that amount, payment may be enforced, by order of the District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
 
 <details><summary>Amendment history</summary>
 
 - Section 65B: inserted, on 31 March 2014, by [section 5](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617509) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 65B(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 65B(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1410,11 +1428,18 @@ The objectives of a pre-hearing conference shall be—
 
 #### 70 Power of presiding Judge to make consent orders
 
-(1) Subject to subsection (2), at a pre-hearing conference the presiding Judge may, by consent of the parties, make any orders that could have been made by a Family Court exercising jurisdiction under this Act.
+(1) Subject to subsection (2), at a pre-hearing conference the presiding Judge may, by consent of the parties, make any orders that could have been made by the Family Court exercising jurisdiction under this Act.
 
 (2) The presiding Judge shall not make an order under subsection (1) unless the Judge is satisfied that the person in respect of whom the application is made understands the nature and foresees the consequences of the order and consents to the order.
 
-(3) An order made under this section shall for all purposes have the same effect as if it were made by consent in proceedings before a Family Court.
+(3) An order made under this section shall for all purposes have the same effect as if it were made by consent in proceedings before the Family Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 70(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM127098"></a>
 
@@ -1499,7 +1524,7 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 - (a) may be determined in accordance with regulations made under this Act; and
 - (b) are payable by such party or parties to the proceedings as the court orders or, if the court so decides, are payable out of public money appropriated by Parliament for the purpose.
 
-(5A) Any amount of any fees and expenses ordered to be paid by any party under subsection (5)(b) shall, if paid by the Crown, be a debt due to the Crown by that party and, in default of payment of the amount, payment thereof may be enforced, by order of a District Court or the High Court as the case may require, in the same manner as a judgment of that court.
+(5A) Any amount of any fees and expenses ordered to be paid by any party under subsection (5)(b) shall, if paid by the Crown, be a debt due to the Crown by that party and, in default of payment of the amount, payment thereof may be enforced, by order of the District Court or the High Court as the case may require, in the same manner as a judgment of that court.
 
 (6) Any party to the proceedings, or the person in respect of whom the application is made, or any lawyer appointed under [section 65A](#DLM6027518) may tender evidence on any matter referred to in any such report.
 
@@ -1516,6 +1541,7 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 - Section 76(5): substituted, on 1 July 1994, by section 8 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 76(5)(b): substituted, on 3 June 1998, by [section 3](../1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md#DLM426830) of the Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58).
 - Section 76(5A): inserted, on 1 July 1994, by section 8 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 76(5A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 76(6): amended, on 31 March 2014, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 76(6): amended, on 31 March 2014, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/83-sleepover-wages-settlement-te-awamutu-gracelands-trust-order-2013.md) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 
@@ -1599,14 +1625,16 @@ The Family Court Judge who presides over a pre-hearing conference shall be entit
 
 #### 80 Publication of reports of proceedings
 
-[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act—
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Court Act 1980 apply to the publication of a report of any proceedings under this Act—
 
-- (a) in a Family Court:
+- (a) in the Family Court:
 - (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
 - Section 80: substituted, on 18 May 2009, by [section 7](../2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md#DLM1304111) of the Protection of Personal and Property Rights Amendment Act 2008 (2008 No 84).
+- Section 80: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 80(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1634,16 +1662,17 @@ When a court makes a personal order or a property order, it shall state in the o
 
 (2) If the court makes an interlocutory or interim order, a party to the proceedings or the person in respect of whom the application was made may, with the leave of the court, appeal to the High Court against the order.
 
-(3) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) or subsection (2) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(3) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) or (2) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(4) On the *ex parte* application of the appellant, the court may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
+(4) On the *ex parte* application of the appellant, the court may order that the appellant must not be required under [section 126(1)](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 to give the Registrar of the High Court security for costs.
 
 (5) Subsection (4) overrides subsection (3).
 
 <details><summary>Amendment history</summary>
 
 - Section 83: substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 83(3): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 83(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 83(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1651,11 +1680,12 @@ When a court makes a personal order or a property order, it shall state in the o
 
 #### 83A Procedure on appeal to High Court
 
-The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 75 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under [section 83](#DLM127516).
+The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 127 to 130](../2016/49-district-court-act-2016.md#DLM6942450) of the District Court Act 2016, with all necessary modifications, apply to an appeal under [section 83](#DLM127516).
 
 <details><summary>Amendment history</summary>
 
 - Section 83A: substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 83A: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 83A: amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -1678,7 +1708,7 @@ A party to an appeal under [section 83](#DLM127516) may, with the leave of the C
 
 (1) Where—
 
-- (a) an application to a Family Court for the exercise of the court's jurisdiction under this Act has been transferred to the High Court in accordance with [section 14](../1980/161-family-courts-act-1980.md#DLM42291) of the Family Courts Act 1980; and
+- (a) an application to the Family Court for the exercise of the court’s jurisdiction under this Act has been transferred to the High Court in accordance with [section 14](../1980/161-family-courts-act-1980.md#DLM42291) of the Family Court Act 1980; and
 - (b) the High Court has made or refused to make an order,—
 
 a party to the proceedings or the person in respect of whom the application was made may, within 28 days after the making of the order or decision or within such further time as the Court of Appeal may allow, appeal to the Court of Appeal against the order or decision.
@@ -1689,6 +1719,7 @@ a party to the proceedings or the person in respect of whom the application was 
 
 <details><summary>Amendment history</summary>
 
+- Section 85(1)(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 85(3): repealed, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -2820,13 +2851,16 @@ Where it appears to the Registrar of a court that the payment of any fees prescr
 
 Rules may be made regulating the practice and procedure of courts in proceedings under this Act,—
 
-- (a) in the case of the High Court, under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
-- (b) in the case of District Courts, under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
-- (c) in the case of Family Courts, under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980.
+- (a) in the case of the High Court, under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016:
+- (b) in the case of the District Court, under [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016:
+- (c) in the case of the Family Court, under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980.
 
 <details><summary>Amendment history</summary>
 
 - Section 111: substituted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 111(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 111(b): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 111(c): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2838,11 +2872,12 @@ Rules may be made regulating the practice and procedure of courts in proceedings
 
 (2) Rules to which this subsection applies that regulate the practice or procedure of the High Court continue to regulate the practice and procedure of the High Court until any rules referred to in [section 111(a)](#DLM127597) come into force.
 
-(3) Rules to which this subsection applies that regulate the practice or procedure of the District Courts continue to regulate the practice and procedure of the District Courts until any rules referred to in [section 111(b)](#DLM127597) come into force.
+(3) Rules to which this subsection applies that regulate the practice or procedure of the District Court continue to regulate the practice and procedure of the District Court until any rules referred to in [section 111(b)](#DLM127597) come into force.
 
 <details><summary>Amendment history</summary>
 
 - Section 111A: inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 111A(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2883,7 +2918,13 @@ Unless the context otherwise requires, in any other enactment, or in any regulat
 
 #### 114 Savings
 
-Nothing in this Act shall limit the general jurisdiction of the High Court under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 or otherwise.
+Nothing in this Act shall limit the general jurisdiction of the High Court under [section 14](../2016/48-senior-courts-act-2016.md#DLM5759320) of the Senior Courts Act 2016 or otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 114: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM128105"></a>
 
@@ -3214,7 +3255,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
