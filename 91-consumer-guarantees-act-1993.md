@@ -9,9 +9,9 @@ assent: "1993-08-20"
 
 # Consumer Guarantees Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/91-consumer-guarantees-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/91-consumer-guarantees-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/91/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 20 August 1993
 
@@ -636,7 +636,7 @@ and the supplier shall make provision accordingly.
 - (c) the supplier is a party to the contract; and
 - (d) the consumer exercises the right to reject the goods under this Act.
 
-(2) A court or a Disputes Tribunal may order that all or any of the rights and obligations of the consumer under the collateral credit agreement vest in the supplier.
+(2) A court or the Disputes Tribunal may order that all or any of the rights and obligations of the consumer under the collateral credit agreement vest in the supplier.
 
 (3) In this section,—
 
@@ -650,6 +650,7 @@ and the supplier shall make provision accordingly.
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 18 December 2013, by [section 10](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787633) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 23A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -855,7 +856,7 @@ For the purposes of [section 32(b)](#DLM312844), a failure to comply with a guar
 
 (1) Where a consumer cancels a contract for the supply of services under this Act,—
 
-- (a) the consumer shall be entitled to recover from the supplier a refund of any money paid or other consideration provided in respect of the services unless a court or Disputes Tribunal orders that the supplier may retain the whole or part of the money paid or other consideration provided by the consumer:
+- (a) the consumer shall be entitled to recover from the supplier a refund of any money paid or other consideration provided in respect of the services unless a court or the Disputes Tribunal orders that the supplier may retain the whole or part of the money paid or other consideration provided by the consumer:
 - (b) so far as the contract has been performed at the time of the cancellation, no party shall, by reason of the cancellation, be divested of any property transferred or money paid pursuant to the contract, except as otherwise provided in paragraph (a):
 - (c) so far as the contract remains unperformed at the time of the cancellation, no party shall be obliged or entitled to perform it further.
 
@@ -867,11 +868,17 @@ For the purposes of [section 32(b)](#DLM312844), a failure to comply with a guar
 
 1979 No 11 [s 8(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 38(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM312853"></a>
 
 #### 39 Ancillary power of court or Disputes Tribunal to grant relief
 
-(1) Where a consumer cancels under this Act a contract for the supply of services, a court or a Disputes Tribunal, in any proceedings or on application made for the purpose, may from time to time if it is just and practicable to do so, make an order or orders granting relief under this section.
+(1) Where a consumer cancels under this Act a contract for the supply of services, a court or the Disputes Tribunal, in any proceedings or on application made for the purpose, may from time to time if it is just and practicable to do so, make an order or orders granting relief under this section.
 
 (2) An order under this section may—
 
@@ -904,6 +911,12 @@ For the purposes of [section 32(b)](#DLM312844), a failure to comply with a guar
 
 1979 No 11 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 39(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM5840611"></a>
 
 #### 39A Services subject to collateral credit agreement
@@ -915,7 +928,7 @@ For the purposes of [section 32(b)](#DLM312844), a failure to comply with a guar
 - (c) the supplier is a party to the contract; and
 - (d) the consumer exercises the right to cancel the contract for the supply of the services under this Act.
 
-(2) A court or a Disputes Tribunal may order that all or any of the rights and obligations of the consumer under the collateral credit agreement vest in the supplier.
+(2) A court or the Disputes Tribunal may order that all or any of the rights and obligations of the consumer under the collateral credit agreement vest in the supplier.
 
 (3) In this section,—
 
@@ -931,6 +944,7 @@ For the purposes of [section 32(b)](#DLM312844), a failure to comply with a guar
 <details><summary>Amendment history</summary>
 
 - Section 39A: inserted, on 18 December 2013, by [section 11](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787639) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 39A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1094,7 +1108,7 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 - (a) there has been a failure of the acceptable quality guarantee in [section 7A](#DLM6159815) in the supply of gas or electricity to a consumer by a retailer, as determined—
   - (i) by the retailer; or
   - (ii) if the retailer does not make a determination or if the retailer's determination is challenged, by the dispute resolution scheme following a complaint made under [section 43EA](../1992/124-gas-act-1992.md#DLM3372708) of the Gas Act 1992 or under [section 95](../2010/116-electricity-industry-act-2010.md#DLM2634495) of the Electricity Industry Act 2010 (as the case requires); or
-  - (iii) by a court or a Disputes Tribunal (if a court or a Disputes Tribunal makes a determination on the issue); and
+  - (iii) by a court or the Disputes Tribunal (if a court or the Disputes Tribunal makes a determination on the issue); and
 - (b) the failure of acceptable quality was wholly or partly the result of an event, circumstance, or condition associated with—
   - (i) a gas pipeline or other equipment that was, at the time of the failure, the responsibility of a person then supplying line function services (a **responsible party**); or
   - (ii) electricity lines or other equipment that was, at the time of the failure, the responsibility of a person (including Transpower (as defined in the [Electricity Industry Act 2010](../2010/116-electricity-industry-act-2010.md#DLM2634200))) then supplying line function services (a **responsible party**); and
@@ -1121,6 +1135,7 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 <details><summary>Amendment history</summary>
 
 - Section 46A: inserted, on 17 June 2014, by [section 14](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787650) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 46A(1)(a)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1128,45 +1143,55 @@ The damages that a consumer may recover for a failure of goods supplied under a 
 
 #### 47 Jurisdiction
 
-(1) Any court of competent jurisdiction, and any Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988 and having jurisdiction under this section, may hear and determine any claim for costs, damages, or for a refund payable under this Act and may make an order under [section 23A](#DLM5840604) or [39](#DLM312853).
+(1) Any court of competent jurisdiction, and the Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 if it has jurisdiction under this section, may hear and determine any claim for costs, damages, or for a refund payable under this Act and may make an order under [section 23A](#DLM5840604) or [39](#DLM312853).
 
 (2) In this section, **court of competent jurisdiction** means—
 
 - (a) the High Court:
-- (b) a District Court in any case where—
-  - (i) a claim referred to in subsection (1) does not exceed $200,000; or
+- (b) the District Court in any case where—
+  - (i) a claim referred to in subsection (1) does not exceed $350,000; or
   - (ii) an order under [section 23A](#DLM5840604) or [39](#DLM312853) does not exceed the limits prescribed by subsection (3).
 
-(3) A District Court may make an order under [section 23A](#DLM5840604) or [39](#DLM312853) if the order does not—
+(3) The District Court may make an order under [section 23A](#DLM5840604) or [39](#DLM312853) if the order does not—
 
-- (a) require a person to pay an amount exceeding $200,000:
-- (b) vest any property exceeding $200,000 in value in any person:
-- (c) direct the transfer or assignment or delivery of possession of any property exceeding $200,000 in value:
-- (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $200,000.
+- (a) require a person to pay an amount exceeding $350,000:
+- (b) vest any property exceeding $350,000 in value in any person:
+- (c) direct the transfer or assignment or delivery of possession of any property exceeding $350,000 in value:
+- (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $350,000.
 
-(4) Subject to subsection (6), a Disputes Tribunal shall have jurisdiction to hear and determine any claim referred to in subsection (1) where the claim does not exceed $15,000.
+(4) Subject to subsection (6), the Disputes Tribunal shall have jurisdiction to hear and determine any claim referred to in subsection (1) where the claim does not exceed $15,000.
 
-(5) Subject to subsection (6), a Disputes Tribunal may make an order under [section 23A](#DLM5840604) or [39](#DLM312853) if the order does not—
+(5) Subject to subsection (6), the Disputes Tribunal may make an order under [section 23A](#DLM5840604) or [39](#DLM312853) if the order does not—
 
 - (a) require a person to pay an amount exceeding $15,000:
 - (b) vest any property exceeding $15,000 in value:
 - (c) direct the transfer or assignment or delivery of possession of any property exceeding $15,000 in value:
 - (d) permit a supplier to retain any money paid or other consideration provided in excess of an aggregate value of $15,000.
 
-(6) Where in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunals Act 1988, subsections (4) and (5) shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
+(6) Where in respect of any proceedings properly before the Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunal Act 1988, subsections (4) and (5) shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 47(1): amended, on 18 December 2013, by [section 15(1)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787657) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 47(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(1): amended, on 18 December 2013, by [section 15(2)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787657) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 47(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 47(2)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(2)(b)(ii): amended, on 18 December 2013, by [section 15(2)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787657) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 47(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(3): amended, on 18 December 2013, by [section 15(2)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787657) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
+- Section 47(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 47(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 47(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 47(3)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 47(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(4): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 47(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(5): amended, on 18 December 2013, by [section 15(2)](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787657) of the Consumer Guarantees Amendment Act 2013 (2013 No 144).
 - Section 47(5)(a): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 47(5)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 47(5)(c): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 47(5)(d): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 47(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(6): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
@@ -1266,6 +1291,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Consumer Guarantee Amendment Act 2013](../2013/144-consumer-guarantees-amendment-act-2013.md#DLM5787603) (2013 No 144)
 
