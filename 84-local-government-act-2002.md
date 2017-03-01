@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 24 December 2002
 
@@ -5240,7 +5240,7 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 
 #### 162 Injunctions restraining commission of offences and breaches of bylaws
 
-(1) A District Court may, on the application of a local authority, grant an injunction restraining a person from committing a breach of a bylaw or an offence against this Act.
+(1) The District Court may, on the application of a local authority, grant an injunction restraining a person from committing a breach of a bylaw or an offence against this Act.
 
 (2) An injunction may be granted under subsection (1)—
 
@@ -5251,6 +5251,12 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
   - (ii) in subsequent proceedings.
 
 1974 No 66 [ss 683](../1974/66-local-government-act-1974.md#DLM423801), [698](../1974/66-local-government-act-1974.md#DLM424270)
+
+<details><summary>Amendment history</summary>
+
+- Section 162(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Removal of works
 
@@ -5352,7 +5358,7 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 - (a) the property is not likely to be involved in an offence for which it was seized; and
 - (b) the owner or person has paid, or tenders with the request payment of, the costs of the local authority in seizing, impounding, transporting, and storing the property.
 
-(3) If the local authority refuses to return the property, the owner or person from whom it was seized may apply to a District Court to review the local authority's decision.
+(3) If the local authority refuses to return the property, the owner or person from whom it was seized may apply to the District Court to review the local authority's decision.
 
 (4) The District Court may—
 
@@ -5362,6 +5368,7 @@ A bylaw that is not reviewed as required under [section 158](#DLM173410) or [159
 <details><summary>Amendment history</summary>
 
 - Section 167(1): amended, on 1 October 2012, by [section 271(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 167(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -5742,7 +5749,7 @@ If an enforcement officer believes on reasonable grounds that a person is commit
 
 (2) A resident of the district may, by notice in writing to a territorial authority, request the territorial authority to issue a notice under this section.
 
-(3) If the territorial authority has not, within 1 month after the notice, complied with the request, the resident may apply to a District Court for an order requiring the territorial authority to comply with the request.
+(3) If the territorial authority has not, within 1 month after the notice, complied with the request, the resident may apply to the District Court for an order requiring the territorial authority to comply with the request.
 
 (4) On hearing the application, the court may order that the territorial authority comply with the request or cancel the request.
 
@@ -5765,26 +5772,39 @@ If an enforcement officer believes on reasonable grounds that a person is commit
 
 1974 No 66 [s 650](../1974/66-local-government-act-1974.md#DLM423522)
 
+<details><summary>Amendment history</summary>
+
+- Section 183(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM173475"></a>
 
 #### 184 Rights and obligations if notice given under section 183(1)
 
 (1) This section applies if a notice is given under [section 183(1)](#DLM173468).
 
-(2) The owner or occupier may, within 10 days after service of the notice, apply to a District Court for an order cancelling the notice.
+(2) The owner or occupier may, within 10 days after service of the notice, apply to the District Court for an order cancelling the notice.
 
 (3) On hearing the application, the District Court may confirm the notice or cancel the notice.
 
 (4) An owner or occupier, as the case may be, must comply with a notice within 1 month after—
 
 - (a) the notice is served on the owner or occupier; or
-- (b) if the owner or occupier applies to a District Court under subsection (2), the court confirms the order.
+- (b) if the owner or occupier applies to the District Court under subsection (2), the court confirms the order.
 
 (5) If the owner or occupier fails to comply with subsection (4), the territorial authority may enter the land and do the thing or things required by the notice.
 
 (6) The territorial authority may recover from the owner or occupier the cost of anything done under subsection (5).
 
 (7) The costs are a charge on the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 184(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 184(4)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Default by owner or occupier
 
@@ -6936,7 +6956,7 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 
 **controlled drug** has the meaning given to it by [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
 
-**court** means a District Court; and includes a District Court Judge
+**court** means the District Court; and includes a District Court Judge
 
 **crime involving dishonesty** has the meaning given to it by [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
@@ -6969,6 +6989,7 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 <details><summary>Amendment history</summary>
 
 - Section 212 **applicant**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 212  **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 212 **unauthorised weapon** paragraph (b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -6977,26 +6998,28 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 
 <a id="DLM173888"></a>
 
-#### 213 Application of District Courts Rules to removal orders
+#### 213 Application of District Court Rules to removal orders
 
-(1) Despite [section 247](#DLM174061), an application made under [section 215](#DLM173891) must be made in accordance with [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 and any rules made under subsection (2) or [section 214](#DLM173889).
+(1) Despite [section 247](#DLM174061), an application made under [section 215](#DLM173891) must be made in accordance with [Subpart 4](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129131) of Part 20 of the District Court Rules 2014 and any rules made under subsection (2) or [section 214](#DLM173889).
 
-(2) In addition to all the powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may, from time to time, by Order in Council, make rules under that Act—
+(2) In addition to all the powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may, from time to time, by Order in Council, make rules under that Act—
 
 - (a) regulating the practice and procedure of the District Court in proceedings relating to an application for a removal order; and
 - (b) providing for the matters contemplated by, or necessary for giving full effect to, [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093).
 
-(3) Rules made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) in accordance with this section are part of the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+(3) Rules made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) in accordance with this section are part of the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
-(4) In the absence of rules made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) in accordance with this section, or in a situation not covered by such rules, the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) apply, with all necessary modifications, to proceedings relating to [sections 215 to 221](#DLM173891).
+(4) In the absence of rules made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) in accordance with this section, or in a situation not covered by such rules, the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) apply, with all necessary modifications, to proceedings relating to [sections 215 to 221](#DLM173891).
 
 1974 No 66 [ss 692ZD(6)](../1974/66-local-government-act-1974.md#DLM424211), [692ZN](../1974/66-local-government-act-1974.md#DLM424245)
 
 <details><summary>Amendment history</summary>
 
-- Section 213(1): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
-- Section 213(3): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
-- Section 213(4): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Section 213 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 213(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 213(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 213(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 213(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7004,7 +7027,7 @@ In [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093), unless the c
 
 #### 214 Scope of rules made under section 213
 
-Without limiting [section 213(2)](#DLM173888), rules made in accordance with that subsection under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) may—
+Without limiting [section 213(2)](#DLM173888), rules made in accordance with that subsection under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) may—
 
 - (a) prescribe the procedure for serving a removal order, notice, and other documents for the purposes of [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093) (including, without limitation, the circumstances in which service may be effected by leaving a copy of the order, notice, or document at the property to which the order relates):
 - (b) provide for substituted service, and for service to be dispensed with, in the circumstances that are specified in the rules:
@@ -7016,13 +7039,14 @@ Without limiting [section 213(2)](#DLM173888), rules made in accordance with tha
   - (iii) if an order made under the rules is not complied with; or
   - (iv) unless an order made under the rules is complied with:
 - (f) prescribe the forms necessary for the purposes of [sections 215 to 221](#DLM173891) and [Schedule 14](#DLM176093):
-- (g) apply, with or without modification, provisions of the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+- (g) apply, with or without modification, provisions of the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
 1974 No 66 [s 692ZN(2)](../1974/66-local-government-act-1974.md#DLM424245)
 
 <details><summary>Amendment history</summary>
 
-- Section 214(g): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Section 214: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 214(g): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7032,7 +7056,7 @@ Without limiting [section 213(2)](#DLM173888), rules made in accordance with tha
 
 #### 215 Application for removal order
 
-(1) A territorial authority or constable may, without notice, apply to a District Court in the form prescribed in [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 for a removal order requiring an owner or occupier of any property to remove or alter a fence, structure (whether or not forming part of a dwellinghouse or other building), or vegetation.
+(1) A territorial authority or constable may, without notice, apply to the District Court in the form prescribed in [Subpart 4](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129131) of Part 20 of the District Court Rules 2014 for a removal order requiring an owner or occupier of any property to remove or alter a fence, structure (whether or not forming part of a dwellinghouse or other building), or vegetation.
 
 (2) [Schedule 14](#DLM176093) applies to applications made under this section.
 
@@ -7040,7 +7064,7 @@ Without limiting [section 213(2)](#DLM173888), rules made in accordance with tha
 
 <details><summary>Amendment history</summary>
 
-- Section 215(1): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Section 215(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 215(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -7103,9 +7127,15 @@ The District Court may make a removal order if—
 
 #### 219 Appeal to High Court final
 
-If a party to proceedings under this subpart appeals to the High Court under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, the decision of the High Court on that appeal is final.
+If a party to proceedings under this subpart appeals to the High Court under [Part 9](../2016/49-district-court-act-2016.md#DLM6942438) of the District Court Act 2016, the decision of the High Court on that appeal is final.
 
 1974 No 66 [s 692ZJ](../1974/66-local-government-act-1974.md#DLM424230)
+
+<details><summary>Amendment history</summary>
+
+- Section 219: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Compliance with removal order
 
@@ -7433,7 +7463,7 @@ Every person who fails to comply with a notice referred to in [section 184(1)](#
 
 #### 233 Offence relating to advertising
 
-Every person who wilfully contravenes clause 58 of [Schedule 3](#DLM174270) (which relates to the authorisation of advertising) commits an offence and is liable on conviction to the penalty specified in [section 242(2)](#DLM174049).
+Every person who wilfully contravenes [clause 32](#DLM4927135) of Schedule 3 (which relates to the authorisation of advertising) commits an offence and is liable on conviction to the penalty specified in [section 242(2)](#DLM174049).
 
 1974 No 66 [s 37ZZZIF(2)](../1974/66-local-government-act-1974.md#DLM417205)
 
@@ -7805,7 +7835,7 @@ An application and appeal to the District Court under this Act must be made in a
 - (a) under the [Local Government (Rating) Act 2002](6-local-government-rating-act-2002.md#DLM131393):
 - (b) under any enactment in relation to bankrupts:
 - (c) in all proceedings—
-  - (i) in a District Court; or
+  - (i) in the District Court; or
   - (ii) before any Justice or Community Magistrate.
 
 (2) In the proceedings referred to in subsection (1), the local authority may be represented by the following persons acting on behalf of the local authority:
@@ -7816,6 +7846,12 @@ An application and appeal to the District Court under this Act must be made in a
 (3) A member of the local authority, and any officer or other person acting on behalf of the local authority, must be reimbursed by the local authority for any damages, costs, charges, and expenses incurred by the member or person acting under subsection (2).
 
 1974 No 66 [s 701(2), (3)](../1974/66-local-government-act-1974.md#DLM424293)
+
+<details><summary>Amendment history</summary>
+
+- Section 249(1)(c)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Service
 
@@ -12176,15 +12212,15 @@ In deciding whether or not to constitute a community, the territorial authority 
 
 #### 2 Ouster of office of member
 
-(1) On proof by affidavit that a member of a local authority is, or has become, or was at the date of appointment or election, incapable of holding office under this Act, a District Court may call on that person to show cause why he or she should not be adjudged to be ousted from office.
+(1) On proof by affidavit that a member of a local authority is, or has become, or was at the date of appointment or election, incapable of holding office under this Act, the District Court may call on that person to show cause why he or she should not be adjudged to be ousted from office.
 
-(2) If a District Court concludes that the member is or was incapable of holding office, the court may adjudge that person to be ousted from office and that member is ousted from office accordingly.
+(2) If the District Court concludes that the member is or was incapable of holding office, the court may adjudge that person to be ousted from office and that member is ousted from office accordingly.
 
 (3) In proceedings under this clause, the District Court may exercise all the powers and authorities that it may exercise in its ordinary jurisdiction in civil cases, and the procedure of the court applies generally, so far as practicable.
 
-(4) No matter in relation to a disputed appointment or election is to be heard by a District Court under this clause.
+(4) No matter in relation to a disputed appointment or election is to be heard by the District Court under this clause.
 
-(5) If a District Court adjudges that a member be ousted from his or her office,—
+(5) If the District Court adjudges that a member be ousted from his or her office,—
 
 - (a) the decision is not to take effect—
   - (i) until the expiration of the time for appealing against the decision; or
@@ -12194,6 +12230,15 @@ In deciding whether or not to constitute a community, the territorial authority 
 (6) The person may not do an act as a member while on leave of absence under subclause (5).
 
 1974 No 66 [s 101Y](../1974/66-local-government-act-1974.md#DLM417847)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 2(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 7 clause 2(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 7 clause 2(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 7 clause 2(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM175648"></a>
 
@@ -14305,7 +14350,13 @@ For the purposes of [section 181(3)(b)](#DLM173463), the requirements are as fol
 
 #### 2
 
-A person who is aggrieved by a determination of the territorial authority under [clause 1(e)](#DLM176086) to proceed with the works proposed (with or without alterations) may appeal to a District Court against the determination within 14 days after the date of the determination.
+A person who is aggrieved by a determination of the territorial authority under [clause 1(e)](#DLM176086) to proceed with the works proposed (with or without alterations) may appeal to the District Court against the determination within 14 days after the date of the determination.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 2: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM176088"></a>
 
@@ -14373,7 +14424,7 @@ For the purpose of determining in accordance with [section 203(2)](#DLM173842) t
 
 <a id="DLM6235508"></a>
 
-#### 1 Lodgment of objection
+#### 1 Lodgement of objection
 
 (1) A person exercises the right under [section 199C](#DLM6235402) to lodge a development contribution objection by serving notice of the objection on the territorial authority within 15 working days after the date on which the person received notice from the territorial authority of the level of development contribution that the territorial authority requires.
 
@@ -14521,9 +14572,15 @@ A hearing on an objection need not be held if—
 
 #### 11 Development contributions commissioners' powers
 
-(1) The commissioners conducting a hearing on an objection have the same powers that a District Court, in the exercise of its civil jurisdiction, has to conduct and maintain order.
+(1) The commissioners conducting a hearing on an objection have the same powers that the District Court, in the exercise of its civil jurisdiction, has to conduct and maintain order.
 
 (2) [Sections 29 to 31](../2013/60-inquiries-act-2013.md#DLM1566174) of the Inquiries Act 2013 apply to the hearing of an objection as if the hearing was an inquiry within the meaning of [section 4](../2013/60-inquiries-act-2013.md#DLM1566113) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 13A clause 11(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM6235520"></a>
 
@@ -14631,7 +14688,7 @@ If a removal order is made under [section 216](#DLM173893), the Judge may, on ap
 
 A removal order does not take effect unless—
 
-- (a) a copy of the order is served in accordance with [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 or in accordance with any directions given under [clause 2](#DLM176095) on—
+- (a) a copy of the order is served in accordance with [subpart 4](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129131) of Part 20 of the District Court Rules 2014 or in accordance with any directions given under [clause 2](#DLM176095) on—
   - (i) the respondent; and
   - (ii) if the respondent is not the owner of the property to which the order relates, the owner of the property; and
   - (iii) any mortgagee of the property to which the order relates; and
@@ -14645,7 +14702,7 @@ A removal order does not take effect unless—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14 clause 3(a): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Schedule 14 clause 3(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -14688,7 +14745,7 @@ A removal order may be made under [section 216](#DLM173893) even if the fence, s
 
 #### 6 Form of removal order
 
-(1) Subject to subclause (2), a removal order must be in the form prescribed in [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009.
+(1) Subject to subclause (2), a removal order must be in the form prescribed in [subpart 4](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129131) of Part 20 of the District Court Rules 2014.
 
 (2) If an objection is lodged under [section 217(1)](#DLM173895) and the removal order is subsequently confirmed with or without variation, the Registrar must, without delay, issue a copy of the confirmed order with the date specified by the court in accordance with [clause 8(2)](#DLM176402) as the date by which compliance is required.
 
@@ -14696,7 +14753,7 @@ A removal order may be made under [section 216](#DLM173893) even if the fence, s
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14 clause 6(1): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Schedule 14 clause 6(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -14706,7 +14763,7 @@ A removal order may be made under [section 216](#DLM173893) even if the fence, s
 
 (1) A notice of objection under [section 217(1)](#DLM173895) must—
 
-- (a) be in the form prescribed in [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009; and
+- (a) be in the form prescribed in [subpart 4](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129131) of Part 20 of the District Court Rules 2014; and
 - (b) be lodged with the court and served on the applicant and, if the objector is not the respondent, the respondent, within 15 working days from the date on which the removal order was served on the objector, or within any further time that the court allows.
 
 (2) Subject to subclause (4), the Registrar must assign a date for an oral hearing of any objection as soon as practicable if the respondent or, if the respondent is not the owner of the property to which the order relates, the owner of the property—
@@ -14725,7 +14782,7 @@ A removal order may be made under [section 216](#DLM173893) even if the fence, s
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14 clause 7(1)(a): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Schedule 14 clause 7(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -19419,6 +19476,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
 [Local Government (Whanganui District Council) Order 2015](../../../secondary-legislation/pco-drafted/2015/275-local-government-whanganui-district-council-order-2015.md#DLM6645225) (LI 2015/275)
 
 [Local Government Act 2002 Amendment Act 2015](../2015/21-local-government-act-2002-amendment-act-2015.md#DLM6403500) (2015 No 21)
@@ -19464,8 +19523,6 @@ Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [sect
 [Local Government Amendment Act 2009](../2009/48-local-government-amendment-act-2009.md#DLM2491200) (2009 No 48)
 
 Local Government (Auckland Council) Act 2009 (2009 No 32): [section 36](../2009/32-local-government-auckland-council-act-2009.md#DLM2044958)
-
-District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 Waste Minimisation Act 2008 (2008 No 89): [sections 62](../2008/89-waste-minimisation-act-2008.md#DLM1235832), [63](../2008/89-waste-minimisation-act-2008.md#DLM1235834)
 
