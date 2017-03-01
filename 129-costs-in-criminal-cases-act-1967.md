@@ -9,9 +9,9 @@ assent: "1967-11-24"
 
 # Costs in Criminal Cases Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/129/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/129-costs-in-criminal-cases-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/129/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 24 November 1967
 
@@ -132,7 +132,7 @@ Where any defendant is convicted but the court is of the opinion that the prosec
 (1) Subject to subsection (2), where any order is made under [section 5](#DLM385051) or [section 6](#DLM385053) the amount ordered to be paid to the defendant shall—
 
 - (a) if the prosecution was conducted by or on behalf of the Crown, be paid by the chief executive of the Ministry of Justice out of money appropriated by Parliament for the purpose and may be recovered as a debt due by the Crown:
-- (b) if the prosecution was not conducted by or on behalf of the Crown, be paid by the person who commenced the proceedings and may be recovered from him as a debt, and any such order made by a District Court shall be enforceable as if it were a fine.
+- (b) if the prosecution was not conducted by or on behalf of the Crown, be paid by the person who commenced the proceedings and may be recovered from him as a debt, and any such order made by the District Court shall be enforceable as if it were a fine.
 
 (2) Notwithstanding the provisions of subsection (1) where a court is of the opinion that any person has acted negligently or in bad faith in bringing, continuing, or conducting a prosecution it may, in any order made under [section 5](#DLM385051), direct that the defendant's costs shall be paid by—
 
@@ -147,8 +147,8 @@ and in any such case costs shall not be paid under subsection (1) but shall be p
 
 - Section 7(1)(a): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 7(1)(a): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 7(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(1)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 7(1)(b): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(3): inserted, on 18 October 2002, by [section 21](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156490) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 7(3): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 7(3): amended, on 1 October 2009, by [section 162(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218816) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -318,6 +318,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
