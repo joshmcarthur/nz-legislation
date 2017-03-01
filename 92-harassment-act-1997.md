@@ -9,9 +9,9 @@ assent: "1997-12-01"
 
 # Harassment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/92-harassment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/92-harassment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/92-harassment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/92/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/92-harassment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/92-harassment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/92-harassment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/92/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 1 December 1997
 
@@ -54,7 +54,7 @@ An Act to provide criminal and civil remedies in respect of harassment
 
 **associated respondent** means a person against whom a restraining order applies by virtue of a direction made under [section 18](#DLM417755)
 
-**court** means a District Court; and includes a District Court Judge
+**court** means the District Court; and includes a District Court Judge
 
 **encourage** includes to incite, counsel, or procure
 
@@ -100,6 +100,7 @@ An Act to provide criminal and civil remedies in respect of harassment
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **child**: repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **family member** paragraph (a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **family member** paragraph (c): repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **partner**: repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -715,7 +716,7 @@ In any proceedings under this Act (other than criminal proceedings), and whether
 
 #### 34 Appeals to High Court
 
-(1AA) This subsection applies to a decision of a Family Court or District Court, in proceedings under this Act (including, without limitation, proceedings under [section 40](#DLM417791)), to—
+(1AA) This subsection applies to a decision of the Family Court or the District Court, in proceedings under this Act (including, without limitation, proceedings under [section 40](#DLM417791)), to—
 
 - (a) make or refuse to make an order; or
 - (b) dismiss the proceedings; or
@@ -723,9 +724,9 @@ In any proceedings under this Act (other than criminal proceedings), and whether
 
 (1) A party to proceedings in which there is made a decision to which subsection (1AA) applies may appeal to the High Court against the decision.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(3) On the *ex parte* application of the appellant, the Family Court or District Court (as the case requires) may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
+(3) On the *ex parte* application of the appellant, the Family Court or District Court (as the case requires) may order that the appellant must not be required under [section 126(1)](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 to give the Registrar of the High Court security for costs.
 
 (3A) Subsection (3) overrides subsection (2).
 
@@ -736,10 +737,11 @@ In any proceedings under this Act (other than criminal proceedings), and whether
 <details><summary>Amendment history</summary>
 
 - Section 34(1AA): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 34(1AA): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 34(1): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 34(2): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 34(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 34(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 34(3): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 34(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 34(3A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 34(4): repealed, on 1 January 2004, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
@@ -871,9 +873,9 @@ Except where the court making the order appealed from otherwise directs,—
 
 #### 42 Rules of court
 
-(1) In addition to all other powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may from time to time, by Order in Council, make rules—
+(1) In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may from time to time, by Order in Council, make rules—
 
-- (a) regulating the practice and procedure of District Courts in proceedings under this Act:
+- (a) regulating the practice and procedure of the District Court in proceedings under this Act:
 - (b) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 (2) Without limiting subsection (1), rules made under that subsection may—
@@ -891,15 +893,18 @@ Except where the court making the order appealed from otherwise directs,—
   - (iii) if any order made under the rules is not complied with; or
   - (iv) unless or until any order made under the rules is complied with:
 - (f) provide that Registrars may exercise specified powers of the court or a Judge:
-- (g) provide for information about proceedings under this Act to be transferred between courts (whether District Courts, Family Courts, the High Court, the Court of Appeal, or the Supreme Court), including (without limitation) between different courts, or between different divisions of the same court, or between courts exercising civil jurisdiction and courts exercising criminal jurisdiction, or between courts exercising appellate jurisdiction and courts exercising original jurisdiction:
-- (h) apply, with or without modification, provisions of the [District Courts Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
+- (g) provide for information about proceedings under this Act to be transferred between courts (whether the District Court, the Family Court, the High Court, the Court of Appeal, or the Supreme Court), including (without limitation) between different courts, or between different divisions of the same court, or between courts exercising civil jurisdiction and courts exercising criminal jurisdiction, or between courts exercising appellate jurisdiction and courts exercising original jurisdiction:
+- (h) apply, with or without modification, provisions of the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
-(3) In the absence of any rules under this section or in any situation not covered by any such rules, the [District Courts Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) apply, with all necessary modifications, to proceedings under this Act.
+(3) In the absence of any rules under this section or in any situation not covered by any such rules, the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) apply, with all necessary modifications, to proceedings under this Act.
 
 1995 No 86 [s 126](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 42(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 42(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 42(2)(g): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 42(2)(g): amended, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 42(2)(h): amended, on 17 December 2016, by [section 55(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623820) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 42(3): amended, on 17 December 2016, by [section 55(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623820) of the Statutes Amendment Act 2016 (2016 No 104).
@@ -955,7 +960,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 14](../2016/104-statutes-amendment-act-2016.md#DLM6623817)
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Harmful Digital Communications Act 2015 (2015 No 63): Part 2 [subpart 2](../2015/63-harmful-digital-communications-act-2015.md#DLM5711872)
 
