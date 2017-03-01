@@ -9,9 +9,9 @@ assent: "2003-05-05"
 
 # Masterton Trust Lands Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 5 May 2003
 
@@ -450,9 +450,9 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 (3) In any such proceedings the District Court may exercise all the powers and authorities which it may exercise in its ordinary jurisdiction in civil cases; and the procedure of the court is, so far as applicable, to apply generally to the proceedings.
 
-(4) No matter in relation to a disputed appointment or election may be heard by a District Court under this section.
+(4) No matter in relation to a disputed appointment or election may be heard by the District Court under this section.
 
-(5) Where under this section a District Court adjudges that any member be ousted of his or her office,—
+(5) Where under this section the District Court adjudges that any member be ousted of his or her office,—
 
 - (a) the decision does not take effect until the expiration of the time for appealing against the decision and, in the event of an appeal against the decision, until the appeal is determined; and
 - (b) the person holding the office of member is deemed to have been granted leave of absence until the expiration of that time, and is not capable of acting as a member during the period of that leave of absence.
@@ -463,6 +463,8 @@ Every person who is a parliamentary elector in respect of any electorate (whethe
 
 <details><summary>Amendment history</summary>
 
+- Section 28(4): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28(5): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 28(6): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -958,6 +960,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../../public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
