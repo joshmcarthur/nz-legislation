@@ -2,24 +2,22 @@
 title: "Inferior Courts Procedure Act 1909"
 work: "act/public/1909/13"
 number: "1909 No 13"
-assent: "1909-12-24"
+assent: "1909-12-23"
 ---
 
 <a id="DLM176584"></a>
 
 # Inferior Courts Procedure Act 1909
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/public/1909/13/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1909/13-inferior-courts-procedure-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/public/1909/13/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 24 December 1909
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This Act is administered in the Ministry of Justice
+This Act is administered by the Ministry of Justice.
 
 An Act to make further provision for the validity of the judicial proceedings of inferior Courts notwithstanding technical or formal errors
 
@@ -35,14 +33,17 @@ This Act may be cited as the Inferior Courts Procedure Act 1909, and shall come 
 
 In this Act the term **inferior Court** means—
 
-- (a) a District Court:
-- (b) a Disputes Tribunal constituted under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
-- (c) a District Court Judge, Justice of the Peace, Community Magistrate, Coroner, or Referee of a Disputes Tribunal in respect of the exercise of any judicial authority conferred upon him or her by any Act.
+- (a) the District Court:
+- (b) the Disputes Tribunal constituted under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
+- (c) a District Court Judge, Justice of the Peace, Community Magistrate, Coroner, or Referee of the Disputes Tribunal in respect of the exercise of any judicial authority conferred upon him or her by any Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the Disputes Tribunals Act 1988 (1988 No 110).
-- Section 2(2)(c): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 2(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2(b): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2(c): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 
 </details>
 
@@ -118,7 +119,7 @@ In any of the cases mentioned in any of the 4 last preceding sections, the Court
 
 (1) If any omission or mistake is made in any conviction or order drawn up by any Justice of the Peace or District Court Judge, and sufficient grounds were in proof before him to have authorised the drawing up of that conviction or order free from that omission or mistake, the Justice or District Court Judge may at any time thereafter, before the conviction or order has been quashed by the High Court or by any other Court having jurisdiction in that behalf, draw up an amended conviction or order in lieu of that in which the omission or mistake exists, and lodge the amended conviction or order with the Registrar of the High Court, to be filed by him in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
-(1A) If any omission or mistake is made in any conviction or order drawn up by any Community Magistrate, and sufficient grounds were in proof before that Community Magistrate to have authorised the drawing up of that conviction or order free from that omission or mistake, that Community Magistrate may at any time thereafter, before the conviction or order has been quashed by a District Court presided over by a District Court Judge or by any other Court having jurisdiction in that behalf, draw up an amended conviction or order in lieu of that in which the omission or mistake exists, and lodge the amended conviction or order with the Registrar of the District Court, to be filed by that Registrar in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+(1A) If any omission or mistake is made in any conviction or order drawn up by any Community Magistrate, and sufficient grounds were in proof before that Community Magistrate to have authorised the drawing up of that conviction or order free from that omission or mistake, that Community Magistrate may at any time thereafter, before the conviction or order has been quashed by the District Court presided over by a District Court Judge or by any other Court having jurisdiction in that behalf, draw up an amended conviction or order in lieu of that in which the omission or mistake exists, and lodge the amended conviction or order with the Registrar of the District Court, to be filed by that Registrar in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
 
 (2) The powers hereby conferred upon a Justice of the Peace or Community Magistrate or District Court Judge may be exercised notwithstanding the fact that the defective conviction or order has been theretofore already lodged and filed in the High Court, or removed into the High Court or any other Court of competent jurisdiction in that behalf by certiorari or otherwise, and notwithstanding the fact that proceedings by way of certiorari or otherwise have been theretofore already commenced in respect of that conviction or order.
 
@@ -133,6 +134,7 @@ In any of the cases mentioned in any of the 4 last preceding sections, the Court
 - Section 12(1): amended, on 1 April 1980, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 12(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 12(1A): inserted, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 12(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 12(1A): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 12(2): amended, on 1 April 1980, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
@@ -197,18 +199,18 @@ Nothing in this Act shall be so construed as to restrict or exclude the operatio
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Inferior Courts Procedure Act 1909. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Inferior Courts Procedure Act 1909 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
