@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 17 December 1986
 
@@ -395,7 +395,7 @@ Residential Tenancies Act 1978–1981 s 7 (SA)
 
 (5) Subsection (6) applies to a person who makes an assertion, for the purposes of subsection (4), that the rent reserved by the lease of a dwellinghouse does not exceed 50% of the equitable rent of that dwellinghouse.
 
-(6) It is for the person to prove the assertion by showing that the rent does not exceed 50% of the equitable rent of the dwellinghouse within the preceding period of 12 months as determined by a District Court—
+(6) It is for the person to prove the assertion by showing that the rent does not exceed 50% of the equitable rent of the dwellinghouse within the preceding period of 12 months as determined by the District Court—
 
 - (a) on an application for the purpose by the person; and
 - (b) applying section 8 of the Rent Appeal Act 1973.
@@ -403,6 +403,7 @@ Residential Tenancies Act 1978–1981 s 7 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 5A(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -730,15 +731,17 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 
 (3) In any case to which subsection (2) applies, the tenant may, within 10 working days after the date on which the tenant attains the age of 18 years or marries or enters into a civil union, apply to the Tribunal for an order relieving the tenant of all or any of the obligations imposed on the tenant by the agreement.
 
-(4) Subject to subsections (1) and (2), the Tribunal shall have and may exercise, in respect of tenancy agreements, all the jurisdiction and powers conferred on the High Court or a District Court by the [Minors Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
+(4) Subject to subsections (1) and (2), the Tribunal shall have and may exercise, in respect of tenancy agreements, all the jurisdiction and powers conferred on the High Court or the District Court by the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
 
-(5) Except where any proceedings are transferred to a District Court under [section 83(2)](#DLM95586) or an appeal is brought under any of [sections 117](#DLM95954), [119](#DLM95957), and [120](#DLM95958), no court shall have jurisdiction under the [Minors Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) in respect of any tenancy agreement.
+(5) Except where any proceedings are transferred to the District Court under [section 83(2)](#DLM95586) or an appeal is brought under any of [sections 117](#DLM95954), [119](#DLM95957), and [120](#DLM95958), no court shall have jurisdiction under the [Minors’ Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) in respect of any tenancy agreement.
 
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 14(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 14(3): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 14(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 14(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3389,9 +3392,9 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 #### 72 Registrars
 
-(1) Every Registrar, and every Deputy Registrar, of a District Court is a Registrar of the Tribunal.
+(1) Every Registrar, and every Deputy Registrar, of the District Court is a Registrar of the Tribunal.
 
-(2) In addition, employees of the Ministry of Justice who are not Registrars, or Deputy Registrars, of District Courts may be designated by the chief executive of the Ministry of Justice as Registrars of the Tribunal.
+(2) In addition, employees of the Ministry of Justice who are not Registrars, or Deputy Registrars, of the District Court may be designated by the chief executive of the Ministry of Justice as Registrars of the Tribunal.
 
 (3) It is the responsibility of each Registrar—
 
@@ -3405,6 +3408,8 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 <details><summary>Amendment history</summary>
 
 - Section 72: replaced, on 12 December 2012, by [section 6](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991312) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
+- Section 72(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 72(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3565,7 +3570,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - (n) to order the landlord or the tenant under any tenancy agreement to which this Act applies to pay to the other party such sum by way of damages or compensation as the Tribunal shall assess in respect of the breach of any express or implied provision of the tenancy agreement or any provision of this Act:
 - (o) to consider and determine any complaint by any party to a tenancy agreement or by the chief executive that any person has committed an unlawful act, and, where it finds such a complaint to be proved, to order the payment of such sum in the nature of exemplary damages, not exceeding the maximum prescribed by this Act, as the Tribunal may think just:
 - (p) to approve the assignment by the tenant of the rights of the tenant under any tenancy agreement to which this Act applies, or the subletting by the tenant under any such tenancy agreement of the whole or any part of the premises, where the Tribunal finds that the landlord has withheld consent unreasonably and the assignment or subletting is not absolutely prohibited by the tenancy agreement:
-- (pa) to record in any order requiring a party to pay money to any other party that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md):
+- (pa) to record in any order requiring a party to pay money to any other party that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200):
 - (q) to make orders of a consequential or ancillary nature necessary to exercise or perfect the exercise of any of its jurisdiction.
 
 (2A) If subsection (2)(pa) applies, then [section 78(2AB) to (2AD)](#DLM95580) apply.
@@ -3596,6 +3601,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - Section 77(2)(o): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 77(2)(p): amended, on 1 October 2010, by [section 57(5)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(pa): inserted, on 14 April 2014, by [section 4(1)](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558303) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 77(2)(pa): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 77(2A): inserted, on 14 April 2014, by [section 4(2)](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558303) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
 - Section 77(4): replaced, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 77(4A): inserted, on 1 October 2010, by [section 57(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -3618,7 +3624,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - (e) a work order:
 - (f) where it appears to the Tribunal that an agreement between the parties, or any term of any such agreement, is harsh or unconscionable, or that any power conferred by an agreement between them has been exercised in a harsh or unconscionable manner, an order varying the agreement, or setting it aside (either wholly or in part):
 - (g) where it appears to the Tribunal that an agreement between the parties has been induced by fraud, misrepresentation, or mistake, or that any writing purporting to express the agreement between the parties does not accord with their true agreement, an order varying, or setting aside, the agreement or the writing (either wholly or in part):
-- (h) any other order that the High Court or a District Court may make under any enactment or rule of law relating to contracts:
+- (h) any other order that the High Court or the District Court may make under any enactment or rule of law relating to contracts:
 - (i) an order dismissing an application.
 
 (1A) A person with an interest in premises that are not subject to a tenancy agreement may apply, without notice, to the Tribunal for an order under subsection (1)(a) declaring the status of the premises for the purposes of this Act.
@@ -3661,7 +3667,7 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 
 (2A) Where the Tribunal makes an order under any of paragraphs (b), (c), or (h) of subsection (1), the Tribunal may at the same time make an order under subsection (1)(d) to be complied with as an alternative to compliance with the first-mentioned order.
 
-(2AB) The Tribunal may record in an order made under subsection (1)(d) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) if—
+(2AB) The Tribunal may record in an order made under subsection (1)(d) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) if—
 
 - (a) the money order was made at a hearing at which both parties were present; and
 - (b) the party ordered to pay money consented to the payment of the money being enforced by way of an attachment order; and
@@ -3676,13 +3682,13 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 - (e) the name and address of the person to whom the amounts deducted are to be paid; and
 - (f) that the attachment order is to remain in force until the amount specified in the money order has been paid in full or, if the attachment order is to remain in force for a fixed period, that period.
 
-(2AD) Nothing in subsection (2AC)(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from [section 84I(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(2AD) Nothing in subsection (2AC)(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from [section 157(3)](../2016/49-district-court-act-2016.md#DLM6942502) of the District Court Act 2016.
 
-(2AE) If subsection (2AC) is complied with, the money order may be filed in any District Court and, if so filed, [sections 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and [84F to 84N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply to the extent they are applicable and subject to any necessary modifications.
+(2AE) If subsection (2AC) is complied with, the money order may be filed in the District Court and, if so filed, [sections 139(2)](../2016/49-district-court-act-2016.md#DLM6942467) and [154 to 162](../2016/49-district-court-act-2016.md#DLM6942492) of the District Court Act 2016 apply to the extent they are applicable and subject to any necessary modifications.
 
 (2AF) For the purposes of subsection (2AB)(a), **hearing** includes mediation.
 
-(2AG) In this section, **employer** and **salary or wages** have the same meanings as in [section 84F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(2AG) In this section, **employer** and **salary or wages** have the same meanings as in [section 154](../2016/49-district-court-act-2016.md#DLM6942492) of the District Court Act 2016.
 
 (2B) Where the Tribunal makes any 2 orders under subsection (2) or subsection (2A), it is the right of the person in whose favour the order is made to choose which order to enforce under [section 107](#DLM95930).
 
@@ -3690,6 +3696,7 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 
 <details><summary>Amendment history</summary>
 
+- Section 78(1)(h): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(1A): inserted, on 1 October 2010, by [section 58](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991403) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 78(1B): inserted, on 1 October 2010, by [section 58](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991403) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 78(2AA): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
@@ -3701,11 +3708,15 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 - Section 78(2AAG): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 78(2A): inserted, on 1 May 1996, by [section 32](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373682) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 78(2AB): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 78(2AB): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(2AC): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
 - Section 78(2AD): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 78(2AD): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(2AE): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 78(2AE): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(2AF): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
 - Section 78(2AG): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 78(2AG): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(2B): inserted, on 1 May 1996, by [section 32](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373682) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
@@ -3761,17 +3772,20 @@ shall be of no effect.
 
 #### 83 Transfer of proceedings to District Court
 
-(1) Where any proceedings have been commenced before the Tribunal that the Tribunal has no jurisdiction to hear and determine, the Tribunal may, instead of striking out the proceedings, order that they be transferred to a District Court in its ordinary civil jurisdiction.
+(1) Where any proceedings have been commenced before the Tribunal that the Tribunal has no jurisdiction to hear and determine, the Tribunal may, instead of striking out the proceedings, order that they be transferred to the District Court in its ordinary civil jurisdiction.
 
-(2) The Tribunal may order that any proceedings be transferred to a District Court in its ordinary civil jurisdiction if the Tribunal is satisfied that the proceedings would be more properly determined in that court.
+(2) The Tribunal may order that any proceedings be transferred to the District Court in its ordinary civil jurisdiction if the Tribunal is satisfied that the proceedings would be more properly determined in that court.
 
 (3) The Tribunal shall not make an order under subsection (1) or subsection (2) in respect of a claim if any agreement of a kind described in [section 81(2)](#DLM95584) requires that the claim be submitted to arbitration.
 
-(4) Any proceedings transferred to a District Court under this section shall be deemed to have been commenced by action in that court, and shall be dealt with by that court accordingly.
+(4) Any proceedings transferred to the District Court under this section shall be deemed to have been commenced by action in that court, and shall be dealt with by that court accordingly.
 
 <details><summary>Amendment history</summary>
 
+- Section 83(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 83(2): replaced, on 1 May 1996, by [section 33](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373683) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 83(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 83(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3904,7 +3918,7 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
   - (i) the references to the money order were references to the agreed settlement; and
   - (ii) the reference to the Tribunal were a reference to the Tenancy Mediator; and
   - (iii) the reference to a hearing were a reference to mediation:
-- (b) the order made by the Tenancy Mediator under [section 78(1)(d)](#DLM95580) may be filed in any District Court to be enforced as an attachment order only if it is sealed under this section.
+- (b) the order made by the Tenancy Mediator under [section 78(1)(d)](#DLM95580) may be filed in the District Court to be enforced as an attachment order only if it is sealed under this section.
 
 <details><summary>Amendment history</summary>
 
@@ -3918,6 +3932,7 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 - Section 88(5A): inserted, on 1 July 2016, by [section 28(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681442) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 88(6)(a): replaced, on 1 October 2010, by [section 61(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 88(8): inserted, on 14 April 2014, by [section 6](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558310) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
+- Section 88(8)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4403,9 +4418,16 @@ The Tribunal may state a case for the opinion of the High Court on any question 
 
 #### 106 Enforcement of possession orders
 
-(1) Every possession order shall, on being filed in the appropriate District Court, have effect as if it were a warrant for the recovery of the premises issued by the Registrar of the court under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(1) Every possession order shall, on being filed in the appropriate office of the District Court, have effect as if it were a warrant for the recovery of the premises issued by the Registrar of the court under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
-(2) Where any such order is filed in a District Court, [section 79(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall apply as if the reference to a District Court Judge were a reference to a Tenancy Adjudicator.
+(2) Where any such order is filed in the District Court, [section 139(1)](../2016/49-district-court-act-2016.md#DLM6942467) of the District Court Act 2016 applies as if the reference to a District Court Judge were a reference to a Tenancy Adjudicator.
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 106(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM95930"></a>
 
@@ -4413,7 +4435,7 @@ The Tribunal may state a case for the opinion of the High Court on any question 
 
 (1) Every order made by the Tribunal other than a possession order or a work order shall be deemed to be an order of the District Court, and, subject to this section, may be enforced accordingly.
 
-(2) Where application is made to a District Court for the issue of any process to enforce an order provided for by subsection (2) or subsection (2A) of [section 78](#DLM95580) (requiring a party to pay money to another as an alternative to compliance with a work order or an order other than a monetary order), the Registrar shall give written notice of the application to the party against whom enforcement is sought.
+(2) Where application is made to the District Court for the issue of any process to enforce an order provided for by subsection (2) or subsection (2A) of [section 78](#DLM95580) (requiring a party to pay money to another as an alternative to compliance with a work order or an order other than a monetary order), the Registrar shall give written notice of the application to the party against whom enforcement is sought.
 
 (3) If that party does not file in the court, within 10 working days after receiving notice of the application, a notice of objection, the order may, after the expiry of that period, be enforced pursuant to subsection (1).
 
@@ -4426,6 +4448,7 @@ The Tribunal may state a case for the opinion of the High Court on any question 
 <details><summary>Amendment history</summary>
 
 - Section 107(2): replaced, on 1 May 1996, by [section 42](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373692) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 107(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 107(3): amended, on 1 October 2010, by [section 69](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2927644) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 107(6): replaced, on 18 August 1992, by [section 8](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270379) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 
@@ -4719,15 +4742,15 @@ In this section and in [sections 112B to 112F](#DLM3285746),—
 
 When the Secretary for Justice receives contact information from the chief executive, he or she must—
 
-- (a) determine in which District Court enforcement proceedings should be commenced; and
-- (b) send the contact information to the Registrar of that District Court; and
+- (a) determine in which office of the District Court enforcement proceedings should be commenced; and
+- (b) send the contact information to the Registrar for that office of the District Court; and
 - (c) advise the applicant—
-  - (i) that the information has been sent to the Registrar of that District Court; and
-  - (ii) that enforcement proceedings may be commenced in that District Court or, if they have already been commenced in that or any other District Court, that enforcement proceedings may now continue in, or be transferred to, that District Court.
+  - (i) that the information has been sent to the Registrar for that office of the District Court; and
+  - (ii) that enforcement proceedings may be commenced in that office of the District Court or, if they have already been commenced in that or any other office of the District Court, that enforcement proceedings may now continue in, or be transferred to, the office of the District Court in which the proceedings were, or should have been, commenced.
 
 <details><summary>Amendment history</summary>
 
-- Section 112E: inserted, on 1 October 2010, by [section 75](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991427) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 112E: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4735,7 +4758,7 @@ When the Secretary for Justice receives contact information from the chief execu
 
 #### 112F Non-disclosure of contact information
 
-(1) If contact information has been sent to the Registrar of a District Court in connection with enforcement proceedings relating to a Tribunal order, neither the Registrar nor the court staff may disclose the contact information unless the disclosure is necessary for the purpose of enforcing the order or for determining any proceedings associated with enforcement of the order.
+(1) If contact information has been sent to the Registrar of the District Court in connection with enforcement proceedings relating to a Tribunal order, neither the Registrar nor the court staff may disclose the contact information unless the disclosure is necessary for the purpose of enforcing the order or for determining any proceedings associated with enforcement of the order.
 
 (2) No person may search, inspect, or copy any court file that contains contact information, unless a Judge directs otherwise.
 
@@ -4747,6 +4770,7 @@ When the Secretary for Justice receives contact information from the chief execu
 <details><summary>Amendment history</summary>
 
 - Section 112F: inserted, on 1 October 2010, by [section 75](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991427) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 112F(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4828,14 +4852,16 @@ For the purpose of ensuring that the application and administration of this Act 
 - (e) the withdrawal and amendment of applications:
 - (f) the summoning of witnesses, and the payment of witnesses from public funds or otherwise:
 - (g) the duties, functions, and powers of the chief executive and Tenancy Mediators:
-- (h) the transfers of proceedings from the Tribunal to a District Court:
-- (i) the filing of orders of the Tribunal in a District Court for enforcement:
+- (h) the transfers of proceedings from the Tribunal to the District Court:
+- (i) the filing of orders of the Tribunal in the District Court for enforcement:
 - (j) the searching of the records of the Tribunal.
 
 <details><summary>Amendment history</summary>
 
 - Section 116(2)(d): amended, on 1 October 2010, by [section 78](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991447) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 116(2)(g): amended, on 1 October 2010, by [section 78](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991447) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 116(2)(h): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 116(2)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4845,7 +4871,7 @@ For the purpose of ensuring that the application and administration of this Act 
 
 #### 117 Appeal to District Court
 
-(1) Subject to subsection (2), any party to any proceedings before the Tribunal who is dissatisfied with the decision of the Tribunal in the proceedings may appeal to a District Court against that decision.
+(1) Subject to subsection (2), any party to any proceedings before the Tribunal who is dissatisfied with the decision of the Tribunal in the proceedings may appeal to the District Court against that decision.
 
 (1A) A decision referred to in subsection (1) includes the decision to grant, or refuse to grant, an application under [section 105](#DLM95927) for a rehearing.
 
@@ -4855,9 +4881,9 @@ For the purpose of ensuring that the application and administration of this Act 
 - (b) against an order, or the failure to make an order, for the payment of money where the amount that would be in dispute on appeal is less than $1,000; or
 - (c) against a work order, or the failure to make a work order, where the value of the work that would be in dispute on appeal is less than $1,000.
 
-(3) A District Court shall have jurisdiction to hear and determine an appeal under this section notwithstanding any limits imposed on such courts in their ordinary civil jurisdiction by [sections 29 to 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(3) The District Court has jurisdiction to hear and determine an appeal under this section notwithstanding any limits imposed on such courts in their ordinary civil jurisdiction by [sections 74 to 79](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016.
 
-(4) The provisions of [section 85](#DLM95589), with any necessary modifications, shall apply in respect of the hearing and determination by a District Court of an appeal brought under this section.
+(4) The provisions of [section 85](#DLM95589), with any necessary modifications, shall apply in respect of the hearing and determination by the District Court of an appeal brought under this section.
 
 (5) An appeal under this section shall be brought by the filing of a notice of appeal in the District Court nearest to the place at which the Tribunal sat in the proceedings to which the appeal relates.
 
@@ -4875,9 +4901,12 @@ For the purpose of ensuring that the application and administration of this Act 
 
 <details><summary>Amendment history</summary>
 
+- Section 117(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 117(1A): inserted, on 1 October 2010, by [section 79(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991448) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 117(2)(b): replaced, on 1 May 1996, by [section 45](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373695) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 117(2)(c): inserted, on 1 May 1996, by [section 45](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373695) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 117(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 117(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 117(5): amended, on 1 October 2010, by [section 79(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991448) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -6186,6 +6215,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
