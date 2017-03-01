@@ -9,9 +9,9 @@ assent: "1948-11-26"
 
 # Land Valuation Proceedings Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/50-land-valuation-court-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/50/en/2002-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/50-land-valuation-court-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/50/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2002
+**Version as at:** 1 March 2017
 
 **Former title:** Land Valuation Court Act 1948
 
@@ -19,9 +19,9 @@ assent: "1948-11-26"
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -336,7 +336,7 @@ The Judge of the court may, on the application of any party to any proceedings b
 
 #### 18A Appeal to Court of Appeal in certain cases
 
-(1) Notwithstanding anything in any enactment, any party to any proceedings before the court who is dissatisfied with any award or order of the court may, with the leave of the court or of the Court of Appeal, appeal to the Court of Appeal; and [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 shall apply to any such appeal.
+(1) Notwithstanding anything in any enactment, any party to any proceedings before the court who is dissatisfied with any award or order of the court may, with the leave of the court or of the Court of Appeal, appeal to the Court of Appeal; and [section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 shall apply to any such appeal.
 
 (2) In determining whether to grant leave to appeal under this section, the court to which the application for leave is made shall have regard to the following matters:
 
@@ -352,6 +352,7 @@ The Judge of the court may, on the application of any party to any proceedings b
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 1 April 1969, by [section 8(1)](../1968/42-land-valuation-proceedings-amendment-act-1968.md#DLM388238) of the Land Valuation Proceedings Amendment Act 1968 (1968 No 42).
+- Section 18A(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -447,7 +448,7 @@ Before entering upon the exercise of the duties of their office the members and 
 
 (1) Subject to subsection (2), every claim, objection, application, or other proceeding shall be filed in the appropriate office of the District Court.
 
-(2) Every objection to a valuation made by the Valuer-General shall be lodged with the Valuer-General. Where under the provisions of the [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) the Valuer-General files in a District Court a list of objections to be determined by the Land Valuation Tribunal, he shall also file therewith a copy of every objection set out in the list.
+(2) Every objection to a valuation made by the Valuer-General shall be lodged with the Valuer-General. Where under the provisions of the [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) the Valuer-General files in the District Court a list of objections to be determined by the Land Valuation Tribunal, he shall also file therewith a copy of every objection set out in the list.
 
 (3) Every claim, objection, application, or other proceeding shall contain or be accompanied by such particulars, information, or documents as may be prescribed or as may be required by the Land Valuation Tribunal.
 
@@ -457,8 +458,8 @@ Before entering upon the exercise of the duties of their office the members and 
 
 - Section 21: replaced, on 1 September 1977, by [section 3](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442572) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 21(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 21(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 21(2): amended, on 1 July 1998, pursuant to [section 53](../1998/69-rating-valuations-act-1998.md#DLM427716) of the Rating Valuations Act 1998 (1998 No 69).
-- Section 21(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -820,11 +821,12 @@ provided that the parties and the Crown representative shall be given an opportu
 
 #### 38 Enforcement of orders
 
-For the purpose of enforcing any order of a Land Valuation Tribunal (other than an award on a claim for compensation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)), a copy of the order signed by the District Court Judge who is the Chairman of the Tribunal may be filed upon payment of such fee as may be prescribed in any office of the High Court or of a District Court, as the Tribunal directs, whereupon the order shall have the effect of a judgment of the High Court or of the District Court, as the case may be, and may be enforced accordingly.
+For the purpose of enforcing any order of a Land Valuation Tribunal (other than an award on a claim for compensation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426)), a copy of the order signed by the District Court Judge who is the Chairman of the Tribunal may be filed upon payment of such fee as may be prescribed in any office of the High Court or of the District Court, as the Tribunal directs, whereupon the order shall have the effect of a judgment of the High Court or of the District Court, as the case may be, and may be enforced accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 38: replaced, on 1 September 1977, by [section 6(1)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 38: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 38: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 38: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 38: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -935,50 +937,25 @@ All awards and orders of a Compensation Court under the Public Works Act 1928, o
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Land Valuation Proceedings Act 1948. The reprint incorporates all the amendments to the Act as at 1 January 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Valuation Proceedings Act 1948 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
 
