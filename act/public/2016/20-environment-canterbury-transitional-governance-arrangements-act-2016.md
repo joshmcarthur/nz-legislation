@@ -9,9 +9,9 @@ assent: "2016-05-09"
 
 # Environment Canterbury (Transitional Governance Arrangements) Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/20/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/20/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 9 May 2016
 
@@ -144,11 +144,11 @@ This Act binds the Crown.
 - (a) [Part 3](#DLM6567481) and [Schedules 1 to 3](#DLM6567521) of this Act continue, as if they had not been repealed, for the purposes of completing any decision or decisions (including any appeals) to which they apply that have not been completed before the resumption day; and
 - (b) for the purposes of paragraph (a), the transition period is to be treated as if it had not ended.
 
-On the close of the resumption day = the day on which the official result of the 2019 election is declared in relation to Environment Canterbury 2019-02-12
+On the close of the resumption day = the day on which the official result of the 2019 election is declared in relation to Environment Canterbury 2019-10-12
 
 [Environment Canterbury (Transitional Governance Arrangements) Act 2016](#DLM6567402)
 
-. Section 4(1): \*resumption day\* means the day after the day on which the official result of the 2019 election is declared under section 86 of the Local Electoral Act 2001 in relation to Environment Canterbury. I entered a bogus stopgap date that will need to be updated. See Michelle’s email in the folder
+Local Government election results 17–23 October 2019 — http://www.localcouncils.govt.nz/lgip.nsf/wpg\_URL/About-Local-Government-Participate-in-Local-Government-About-your-2019-local-elections PJ 20/2/19
 
 <a id="DLM6567460"></a>
 
@@ -421,7 +421,13 @@ In considering any proposed fresh water plan or regional policy statement during
 
 #### 27 Appeal to Court of Appeal
 
-[Section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies, with any necessary modifications, to a decision of the High Court on an appeal under [section 25](#DLM6567491).
+[Section 56](48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies, with any necessary modifications, to a decision of the High Court on an appeal under [section 25](#DLM6567491).
+
+<details><summary>Amendment history</summary>
+
+- Section 27: amended, on 1 March 2017, by [section 183(b)](48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6567494"></a>
 
@@ -963,4 +969,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](48-senior-courts-act-2016.md#DLM5759564)
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](48-senior-courts-act-2016.md#DLM5759564)
