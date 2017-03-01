@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 19 August 2000
 
@@ -282,9 +282,11 @@ In this Act, unless the context otherwise requires,—
 
 **intended agreement** includes part of an intended agreement
 
-**Judge** means a Judge of the court; and includes a temporary Judge
+**Judge** means a Judge of the court; and includes an acting Judge
 
 **Labour Inspector** means an employee of the department designated under [section 223](#DLM61444) to be a Labour Inspector
+
+**lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **lockout** has the meaning given to it by [section 82](#DLM59970)
 
@@ -333,6 +335,8 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **employment standards**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **homeworker** paragraph (b): amended, on 1 December 2004, by [section 7(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **intended agreement**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 5  **Judge**: amended, on 1 March 2017, by [section 4(1)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944129) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 5  **lawyer**: inserted, on 1 March 2017, by [section 4(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944129) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 5 **minimum entitlement provisions**: inserted, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **minimum entitlements**: repealed, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **relevant Acts**: replaced, on 6 March 2015, by [section 5](../2014/61-employment-relations-amendment-act-2014.md#DLM5160214) of the Employment Relations Amendment Act 2014 (2014 No 61).
@@ -6523,11 +6527,12 @@ In determining an appropriate penalty for a breach referred to in [section 133](
 
 #### 135A Chief executive or Labour Inspector may enforce payment of penalty
 
-The chief executive or a Labour Inspector may recover in a District Court as a debt due to the Crown any penalty ordered by the Authority or the court under [section 135](#DLM60382) to be paid to the Crown.
+The chief executive or a Labour Inspector may recover in the District Court as a debt due to the Crown any penalty ordered by the Authority or the court under [section 135](#DLM60382) to be paid to the Crown.
 
 <details><summary>Amendment history</summary>
 
 - Section 135A: inserted, on 1 April 2016, by [section 14](../2016/9-employment-relations-amendment-act-2016.md#DLM6774145) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 135A: amended, on 1 March 2017, by [section 14](../2016/9-employment-relations-amendment-act-2016.md#DLM6774145) of the Employment Relations Amendment Act 2016 (2016 No 9) (as amended by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49)).
 
 </details>
 
@@ -6778,7 +6783,7 @@ The chief executive or a Labour Inspector may recover in a District Court as a d
 
 #### 141 Enforcement of order
 
-(1) Any order made or judgment given under any of the Acts referred to in [section 223(1)](#DLM61444) by the Authority or the court (including an order imposing a fine) may be filed in any District Court, and is then enforceable in the same manner as an order made or judgment given by the District Court.
+(1) Any order made or judgment given under any of the Acts referred to in [section 223(1)](#DLM61444) by the Authority or the court (including an order imposing a fine) may be filed in the District Court, and is then enforceable in the same manner as an order made or judgment given by the District Court.
 
 (2) To avoid doubt, an order imposing a fine is enforceable under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
 
@@ -6786,6 +6791,7 @@ The chief executive or a Labour Inspector may recover in a District Court as a d
 
 <details><summary>Amendment history</summary>
 
+- Section 141(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 141(1): amended, on 1 April 2016, by [section 18(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774151) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 141(2): inserted, on 1 April 2016, by [section 18(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774151) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
@@ -6975,11 +6981,12 @@ If the court determines that it should make a pecuniary penalty order, the maxim
 
 #### 142H Chief executive or Labour Inspector may enforce payment of pecuniary penalty
 
-The chief executive or a Labour Inspector may recover in a District Court as a debt due to the Crown any pecuniary penalty ordered by the court under [section 142E](#DLM6803072).
+The chief executive or a Labour Inspector may recover in the District Court as a debt due to the Crown any pecuniary penalty ordered by the court under [section 142E](#DLM6803072).
 
 <details><summary>Amendment history</summary>
 
 - Section 142H: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 142H: amended, on 1 March 2017, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9) (as amended by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49)).
 
 </details>
 
@@ -7176,11 +7183,12 @@ A banning order may be—
 
 #### 142R Offence to breach banning order
 
-A person who breaches a banning order commits an offence and is liable on conviction by a District Court or the High Court to a fine not exceeding $200,000, a term of imprisonment not exceeding 3 years, or both.
+A person who breaches a banning order commits an offence and is liable on conviction by the District Court or the High Court to a fine not exceeding $200,000, a term of imprisonment not exceeding 3 years, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 142R: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 142R: amended, on 1 March 2017, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9) (as amended by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49)).
 
 </details>
 
@@ -8038,7 +8046,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 
 #### 162 Application of law relating to contracts
 
-Subject to [sections 163](#DLM60946) and [164](#DLM60947), the Authority may, in any matter related to an employment agreement, make any order that the High Court or a District Court may make under any enactment or rule of law relating to contracts, including—
+Subject to [sections 163](#DLM60946) and [164](#DLM60947), the Authority may, in any matter related to an employment agreement, make any order that the High Court or the District Court may make under any enactment or rule of law relating to contracts, including—
 
 - (a) the [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md):
 - (b) the [Contractual Mistakes Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md):
@@ -8049,6 +8057,12 @@ Subject to [sections 163](#DLM60946) and [164](#DLM60947), the Authority may, in
 - (g) the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md).
 
 1991 No 22 s 104(1)(h)
+
+<details><summary>Amendment history</summary>
+
+- Section 162: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM60946"></a>
 
@@ -8762,6 +8776,7 @@ the court must direct, in relation to the issues involved in the matter, the nat
 - (i) to hear and determine any application for an injunction of a type specified in [section 100](#DLM60301):
 - (j) to hear and determine any application for review of the type referred to in [section 194](#DLM60990):
 - (k) to issue warrants under [section 231](#DLM61462):
+- (ka) to hear and determine any application for review of the type referred to in [section 237D](#DLM7133735):
 - (l) to exercise its powers in respect of any offence against this Act:
 - (m) to exercise such other functions and powers as are conferred on it by this or any other Act.
 
@@ -8774,6 +8789,7 @@ the court must direct, in relation to the issues involved in the matter, the nat
 <details><summary>Amendment history</summary>
 
 - Section 187(1)(ga): inserted, on 1 April 2016, by [section 23](../2016/9-employment-relations-amendment-act-2016.md#DLM6774208) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 187(1)(ka): inserted, on 1 March 2017, by [section 5](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944133) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 
 </details>
 
@@ -8902,7 +8918,7 @@ The provisions of [Schedule 3](#DLM61794) have effect in relation to the court a
 
 #### 194 Application for review
 
-(1) If any person wishes to apply for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, or bring proceedings seeking a writ or order of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction, in relation to the exercise, refusal to exercise, or proposed or purported exercise by—
+(1) If any person wishes to apply for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), or bring proceedings seeking a writ or order of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction, in relation to the exercise, refusal to exercise, or proposed or purported exercise by—
 
 - (a) the Authority; or
 - (b) an officer of the Authority or the court; or
@@ -8913,7 +8929,7 @@ The provisions of [Schedule 3](#DLM61794) have effect in relation to the court a
 - (g) the chief executive; or
 - (h) any other person—
 
-of a statutory power or statutory power of decision (as defined by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972) conferred by or under this Act or any of the provisions of [Parts 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or [7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the provisions of subsections (2) to (4) of this section apply.
+of a statutory power or statutory power of decision (as defined by [section 4](../2016/50-judicial-review-procedure-act-2016.md#DLM6942109) of the Judicial Review Procedure Act 2016) conferred by or under this Act or any of the provisions of [Parts 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or [7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the provisions of subsections (2) to (4) of this section apply.
 
 (2) Despite any other Act or rule of law, but subject to [section 184(1A)](#DLM60977), the court has full and exclusive jurisdiction to hear and determine any application or proceedings of the type referred to in subsection (1) and all such applications or proceedings must be made to or brought in the court.
 
@@ -8925,6 +8941,7 @@ of a statutory power or statutory power of decision (as defined by [section 3](h
 
 <details><summary>Amendment history</summary>
 
+- Section 194(1): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 194(2): amended, on 1 December 2004, by [section 64](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316464) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -8963,22 +8980,27 @@ of a statutory power or statutory power of decision (as defined by [section 3](h
 
 #### 196 Contempt of court or Authority
 
-(1) This section applies where any person—
+(1) This section applies if any person—
 
-- (a) assaults, threatens, intimidates, or wilfully insults any person, being a member of the Authority, a Judge, an officer of the Authority, a Registrar of the court, any other officer of the court, or any witness, during that person's sitting or attendance in the Authority or the court, or in going to or returning from the Authority or the court; or
-- (b) wilfully interrupts or obstructs the proceedings of the Authority or the court or otherwise misbehaves in the Authority or the court; or
-- (c) wilfully and without lawful excuse disobeys any order or direction of the Authority or the court in the course of the hearing of any proceedings.
+- (a) wilfully insults a member of the Authority, a Judge, an officer of the Authority, a Registrar of the court, any other officer of the court, or any witness during his or her sitting or attendance in the Authority or the court, or in going to or returning from the Authority or the court; or
+- (b) wilfully interrupts the proceedings of the Authority or the court or otherwise misbehaves in an investigation meeting or a hearing of the Authority or the court; or
+- (c) wilfully and without lawful excuse disobeys any order or direction of the Authority or the court in the course of an investigation meeting or the hearing of any proceedings.
 
-(2) Where this section applies,—
+(2) If this section applies,—
 
-- (a) any constable, with or without the assistance of any other person, may, by order of the Authority or the court, take the offender into custody, and detain the offender until the rising of the Authority or the court:
-- (b) a Judge, if the Judge thinks fit, may sentence the offender to imprisonment for any period not exceeding 3 months, or sentence the offender to pay a fine not exceeding $5,000 for every such offence; and, in default of payment of any such fine, may direct that the offender be imprisoned for any period not exceeding 3 months, unless the fine is sooner paid.
+- (a) any constable or officer of the court, with or without the assistance of any other person, may, by order of the Authority or a Judge, take the person into custody and detain him or her until the rising of the Authority or the court; and
+- (b) the Judge may, if he or she thinks fit, sentence the person to—
+  - (i) imprisonment for a period not exceeding 3 months; or
+  - (ii) a fine not exceeding $5,000 for each offence; and
+- (c) in default of payment of any such fine, the Judge may direct that the offender be imprisoned for any period not exceeding 3 months, unless the fine is sooner paid.
 
-1991 No 22 s 107
+(3) Nothing in this section limits or affects any power or authority of the court to punish any person for contempt of court in any case to which this section does not apply.
+
+2011 No 81 [s 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580)
 
 <details><summary>Amendment history</summary>
 
-- Section 196(2)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 196: replaced, on 1 March 2017, by [section 6](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944134) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 
 </details>
 
@@ -9003,6 +9025,18 @@ The court consists of—
 
 1991 No 22 s 111
 
+<a id="DLM7131308"></a>
+
+#### 198A Registrar may take affidavit
+
+A Registrar may take an affidavit.
+
+<details><summary>Amendment history</summary>
+
+- Section 198A: inserted, on 1 March 2017, by [section 7](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944136) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
 <a id="DLM60998"></a>
 
 #### 199 Seal of court
@@ -9019,17 +9053,65 @@ The court is to have a seal, which is to be judicially noticed by all courts and
 
 (1) The Judges of the court are to be appointed by the Governor-General on the advice of the Attorney-General.
 
-(2) No person may be appointed a Judge of the court unless that person has held a practising certificate as a barrister or solicitor for at least 7 years.
+(2) A person may be appointed a Judge only if—
+
+- (a) that person has for at least 7 years held a New Zealand practising certificate as a barrister or as a barrister and solicitor; or
+- (b) that person—
+  - (i) holds a degree in law granted or issued by any university within New Zealand; and
+  - (ii) has been admitted as a barrister and solicitor of the High Court; and
+  - (iii) has held a practising certificate in a jurisdiction specified by Order in Council—
+    - (A) for at least 7 years; or
+    - (B) for a lesser number of years but when that number of years is added to the number of years the person has held a New Zealand practising certificate the total number of years is at least 7.
 
 (3) The jurisdiction of the court is not affected by any vacancy in the number of Judges of the court.
 
-(4) A Judge of the court must not undertake any other paid employment or hold any other office (whether paid or not) unless the Chief Judge is satisfied that the employment or other office is compatible with judicial office.
+(4) The Attorney-General must publish information explaining his or her process for—
+
+- (a) seeking expressions of interest for the appointment of Judges of the court; and
+- (b) nominating a person for appointment as a Judge of the court.
+
+(5) A Judge must not practise as a lawyer.
 
 1991 No 22 s 113(1), (2), (8)
 
 <details><summary>Amendment history</summary>
 
-- Section 200(4): added, on 20 May 2004, by [section 3](../2004/43-employment-relations-amendment-act-2004.md#DLM294304) of the Employment Relations Amendment Act 2004 (2004 No 43).
+- Section 200(2): replaced, on 1 March 2017, by [section 8(1)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944138) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 200(4): replaced, on 1 March 2017, by [section 8(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944138) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 200(5): inserted, on 1 March 2017, by [section 8(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944138) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
+<a id="DLM7131313"></a>
+
+#### 200AA Judge not to undertake other employment or hold other office
+
+(1) A Judge of the court must not undertake any other paid employment or hold any other office (whether paid or not) without the approval of the Chief Judge.
+
+(2) An approval under subsection (1) may be given only if the Chief Judge is satisfied that undertaking the employment or holding the office is consistent with the Judge's judicial office.
+
+(3) However, subsection (1) does not apply to another office if an enactment permits or requires the office to be held by a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 200AA: inserted, on 1 March 2017, by [section 9](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944139) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
+<a id="DLM7131314"></a>
+
+#### 200AB Protocol relating to activities of Judges
+
+(1) The Chief Justice must develop and publish a protocol containing guidance on—
+
+- (a) the employment, or types of employment, that he or she considers may be undertaken consistent with being a Judge; and
+- (b) the offices, or types of offices, that he or she considers may be held consistent with being a Judge.
+
+(2) The Chief Justice may develop and publish a protocol under subsection (1) only after consultation with the Chief Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 200AB: inserted, on 1 March 2017, by [section 9](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944139) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 
 </details>
 
@@ -9073,9 +9155,15 @@ The court is to have a seal, which is to be judicially noticed by all courts and
 
 (2) If 2 or more of them are both appointed on the same day, they have seniority according to the precedence assigned to them by the Governor-General or, failing any such assignment, according to the order in which they take the judicial oath.
 
-(3) Every permanent Judge has seniority over every temporary Judge.
+(3) Every permanent Judge has seniority over every acting Judge.
 
 1991 No 22 s 113(7)
+
+<details><summary>Amendment history</summary>
+
+- Section 201(3): amended, on 1 March 2017, by [section 10](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944142) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
 
 <a id="DLM61405"></a>
 
@@ -9155,15 +9243,19 @@ Every Judge of the court must retire from office on attaining the age of 70 year
 
 <a id="DLM61413"></a>
 
-#### 207 Appointment of temporary Judges
+#### 207 Appointment of acting Judges
 
-(1) The Governor-General may from time to time, whenever in the Governor-General's opinion it is necessary or expedient to make a temporary appointment, appoint 1 or more temporary Judges of the court to hold office for such period as is specified in the warrant of appointment.
+(1) The Governor-General may from time to time, whenever in the Governor-General's opinion it is necessary or expedient to make a temporary appointment, appoint 1 or more acting Judges of the court to hold office for such period as is specified in the warrant of appointment.
 
 (2) The period so specified may not exceed 2 years or, in the case of a person who has attained the age of 70 years, 12 months; but any person appointed under this section may from time to time be reappointed.
 
 (3) Except as provided in subsection (4), no person may be appointed as a Judge under this section unless that person is eligible for appointment as a Judge under [section 200](#DLM61400).
 
-(4) A person otherwise qualified who has attained the age of 70 years (including a Judge who has retired after attaining that age) may, subject to subsection (2), be appointed as a Judge under this section.
+(4) A person may, subject to subsection (2), be appointed as an acting Judge under this section if he or she is a former Judge of the court or a current or former District Court Judge.
+
+(4A) A superannuation subsidy must not be paid to a person who is appointed as an acting Judge under this section.
+
+(4B) Subsection (1) does not apply to a compulsory employer contribution within the meaning of [section 101A](../2006/40-kiwisaver-act-2006.md#DLM1233469) of the KiwiSaver Act 2006.
 
 (5) The power conferred by this section may be exercised at any time, even though there may be 1 or more persons holding the office of Judge, whether under [section 200](#DLM61400) or this section.
 
@@ -9178,8 +9270,12 @@ Every Judge of the court must retire from office on attaining the age of 70 year
 
 <details><summary>Amendment history</summary>
 
+- Section 207 heading: amended, on 1 March 2017, by [section 11(1)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944143) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 207(1): amended, on 1 March 2017, by [section 11(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944143) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 207(2): amended, on 6 March 2007, by [section 5(1)](../2007/2-employment-relations-amendment-act-2007.md#DLM404779) of the Employment Relations Amendment Act 2007 (2007 No 2).
-- Section 207(4): amended, on 6 March 2007, by [section 5(2)](../2007/2-employment-relations-amendment-act-2007.md#DLM404779) of the Employment Relations Amendment Act 2007 (2007 No 2).
+- Section 207(4): replaced, on 1 March 2017, by [section 11(3)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944143) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 207(4A): inserted, on 1 March 2017, by [section 11(3)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944143) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 207(4B): inserted, on 1 March 2017, by [section 11(3)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944143) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 207(7): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
@@ -9270,7 +9366,7 @@ proceedings in the court under those sections are to be regulated by the rules a
 
 #### 213 Review of proceedings before court
 
-(1) If, in relation to any proceedings before the court, any person wishes to apply for a review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or bring proceedings seeking a writ or order of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or an injunction, the provisions of subsections (2) to (4) apply.
+(1) If, in relation to any proceedings before the court, any person wishes to apply for a review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or bring proceedings seeking a writ or order of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or an injunction, the provisions of subsections (2) to (4) apply.
 
 (2) Despite anything in any other Act or rule of law, the application or proceedings referred to in subsection (1) must be made to or brought in the Court of Appeal.
 
@@ -9280,13 +9376,19 @@ proceedings in the court under those sections are to be regulated by the rules a
 
 1991 No 22 s 131
 
+<details><summary>Amendment history</summary>
+
+- Section 213(1): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
+
 ### Appeals
 
 <a id="DLM61425"></a>
 
 #### 214 Appeals on question of law
 
-(1) A party to a proceeding under this Act who is dissatisfied with a decision of the court (other than a decision on the construction of an individual employment agreement or a collective employment agreement) as being wrong in law may, with the leave of the Court of Appeal, appeal to the Court of Appeal against the decision; and [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to any such appeal.
+(1) A party to a proceeding under this Act who is dissatisfied with a decision of the court (other than a decision on the construction of an individual employment agreement or a collective employment agreement) as being wrong in law may, with the leave of the Court of Appeal, appeal to the Court of Appeal against the decision; and [section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies to any such appeal.
 
 (2) A party desiring to appeal to the Court of Appeal under this section against a decision of the Employment Court must, within 28 days after the date of the issue of the decision or within such further time as the Court of Appeal may allow, apply to the Court of Appeal, in such manner as may be directed by rules of court, for leave to appeal to that court.
 
@@ -9306,6 +9408,7 @@ proceedings in the court under those sections are to be regulated by the rules a
 
 - Section 214 heading: amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 214(1): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 214(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 214(7): repealed, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -9318,7 +9421,7 @@ proceedings in the court under those sections are to be regulated by the rules a
 
 (2) An appeal under subsection (1) does not require the leave of the Court of Appeal.
 
-(3) [Section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to an appeal under subsection (1).
+(3) [Section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies to an appeal under subsection (1).
 
 (4) In determining an appeal, the Court of Appeal may confirm, modify, or reverse the decision, or any part of the decision, appealed against.
 
@@ -9327,6 +9430,7 @@ proceedings in the court under those sections are to be regulated by the rules a
 <details><summary>Amendment history</summary>
 
 - Section 214AA: inserted, on 1 April 2016, by [section 27](../2016/9-employment-relations-amendment-act-2016.md#DLM6774213) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 214AA(3): amended, on 1 March 2017, by [section 27](../2016/9-employment-relations-amendment-act-2016.md#DLM6774213) of the Employment Relations Amendment Act 2016 (2016 No 9) (as amended by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)).
 
 </details>
 
@@ -9340,11 +9444,12 @@ proceedings in the court under those sections are to be regulated by the rules a
 
 (3) Neither an application for leave to appeal nor an appeal operates as a stay of proceedings on the decision to which the application or the appeal relates unless the court or the Supreme Court so orders.
 
-(4) This section is subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+(4) This section is subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
 
 <details><summary>Amendment history</summary>
 
 - Section 214A: inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 214A(4): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -9404,9 +9509,15 @@ In determining an appeal under [section 214](#DLM61425) or [section 218](#DLM614
 
 #### 218 Appeal to Court of Appeal in respect of order on application for review
 
-Any party to an application for review or other proceeding under [section 194](#DLM60990) who is dissatisfied with any final or interlocutory order in respect of the application may appeal to the Court of Appeal; and [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to any such appeal.
+Any party to an application for review or other proceeding under [section 194](#DLM60990) who is dissatisfied with any final or interlocutory order in respect of the application may appeal to the Court of Appeal; and [section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies to any such appeal.
 
 1991 No 22 s 134
+
+<details><summary>Amendment history</summary>
+
+- Section 218: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -9450,6 +9561,117 @@ In order to enable the court or the Authority, as the case may be, to more effec
 Nothing in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) applies to any information held by the department or the Authority or the court in relation to any proceedings brought before the Authority or the court.
 
 1991 No 22 s 102(b)
+
+<a id="DLM7133701"></a>
+
+#### 222A Information regarding reserved judgments
+
+The Chief Judge must, in consultation with the Chief Justice,—
+
+- (a) publish information about the process by which parties to proceedings before the court may obtain information about the status of any reserved judgment in those proceedings; and
+- (b) periodically publish information about the number of judgments of the court that he or she considers is outstanding beyond a reasonable time for delivery; and
+- (c) publish information about reserved judgments that he or she considers is useful.
+
+<details><summary>Amendment history</summary>
+
+- Section 222A: inserted, on 1 March 2017, by [section 12](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944144) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
+<a id="DLM7133702"></a>
+
+#### 222B Recusal guidelines
+
+The Chief Judge must, in consultation with the Chief Justice, develop and publish guidelines to assist Judges to decide if they should recuse themselves from a proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 222B: inserted, on 1 March 2017, by [section 12](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944144) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
+<a id="DLM7133703"></a>
+
+#### 222C Judge may make order restricting commencement or continuation of proceeding
+
+(1) A Judge may make an order restricting a person from commencing or continuing civil proceedings in the Employment Court.
+
+(2) The order may have—
+
+- (a) a limited effect (a **limited order**); or
+- (b) an extended effect (an **extended order**).
+
+(3) A limited order restrains a party from commencing or continuing civil proceedings on a particular matter in the Employment Court.
+
+(4) An extended order restrains a party from commencing or continuing civil proceedings on a particular or related matter in the Employment Court.
+
+(5) Nothing in this section limits the court’s inherent power to control its own proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 222C: inserted, on 1 March 2017, by [section 12](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944144) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
+<a id="DLM7133706"></a>
+
+#### 222D Grounds for making section 222C order
+
+(1) A Judge may make a limited order under [section 222C](#DLM7133703) if, in civil proceedings about the same matter in the court, the Judge considers that at least 2 or more of the proceedings are or were totally without merit.
+
+(2) A Judge may make an extended order under [section 222C](#DLM7133703) if, in at least 2 proceedings about any matter considered by the court, the Judge considers that the proceedings are or were totally without merit.
+
+(3) In determining whether the proceedings are or were totally without merit, the Judge may take into account the nature of any other interlocutory application or appeal involving the party to be restrained, but is not limited to those considerations.
+
+(4) The proceedings concerned must be proceedings commenced or continued by the party to be restrained, whether against the same person or different persons.
+
+(5) For the purpose of this section and [sections 222E](#DLM7133707) and [222F](#DLM7133708), an appeal in a civil proceeding must be treated as part of that proceeding and not as a distinct proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 222D: inserted, on 1 March 2017, by [section 12](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944144) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
+<a id="DLM7133707"></a>
+
+#### 222E Terms of section 222C order
+
+(1) An order made under [section 222C](#DLM7133703) may restrain a party from commencing or continuing any civil proceeding (whether generally or against any particular person or persons) of any type specified in the order without first obtaining the leave of the court.
+
+(2) An order made under [section 222C](#DLM7133703), whether limited or extended, has effect for a period of up to 3 years as specified by the Judge, but the Judge making it may specify a longer period (which must not exceed 5 years) if he or she is satisfied that there are exceptional circumstances justifying the longer period.
+
+<details><summary>Amendment history</summary>
+
+- Section 222E: inserted, on 1 March 2017, by [section 12](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944144) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
+<a id="DLM7133708"></a>
+
+#### 222F Procedure and appeals relating to section 222C orders
+
+(1) A party to any proceeding may apply for a limited order or an extended order.
+
+(2) A Judge may make an order under [section 222C](#DLM7133703) (a **section 222C order**) either on an application under subsection (1) or on his or her own initiative.
+
+(3) An application for leave to continue or commence a civil proceeding by a party subject to a [section 222C](#DLM7133703) order may be made without notice, but the court may direct that the application for leave be served on any specified person.
+
+(4) An application for leave must be determined on the papers, unless the Judge considers that an oral hearing should be conducted because there are exceptional circumstances and it is appropriate to do so in the interests of justice.
+
+(5) A Judge’s determination of an application for leave is final.
+
+(6) The party against whom a [section 222C](#DLM7133703) order is made may appeal against the order to the Court of Appeal.
+
+(7) The appellant in an appeal under subsection (6) or the applicant for the [section 222C](#DLM7133703) order concerned may, with the leave of the Supreme Court, appeal against the determination of that appeal to the Supreme Court.
+
+(8) A court determining an appeal under this section has the same powers as the court appealed from has to determine an application or appeal, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 222F: inserted, on 1 March 2017, by [section 12](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944144) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
 
 <a id="DLM61442"></a>
 
@@ -9704,9 +9926,15 @@ An improvement notice may be withdrawn at any time by a Labour Inspector, but th
 (4) The consequences are that the demand notice—
 
 - (a) imposes a legal requirement on the employer to comply with it; and
-- (b) is prima facie evidence before the court or the Authority or (for the purposes of paragraph (d), before a District Court) that the employer owes to the employee the wages or holiday pay or other money specified in the notice; and
+- (b) is prima facie evidence before the court or the Authority or (for the purposes of paragraph (d), before the District Court) that the employer owes to the employee the wages or holiday pay or other money specified in the notice; and
 - (c) may be enforced by the making by the Authority of a compliance order under [section 137](#DLM60387); and
 - (d) is enforceable as a judgment debt under [section 141](#DLM60901) (which applies with any necessary modifications).
+
+<details><summary>Amendment history</summary>
+
+- Section 225(4)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM61451"></a>
 
@@ -10136,6 +10364,13 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (f) prescribing charges or fees in relation to—
   - (i) services provided by the chief executive under this Act; or
   - (ii) the functions of the Authority or the court:
+- (faa) in relation to a service performed by a Registrar of the court under this Act and specified in regulations made under paragraph (fab), authorising a Registrar of the court to charge a reasonable fee calculated on the actual expense incurred in performing the service:
+- (fab) specifying the services (other than services for which a fee is already prescribed under this Act) performed by a Registrar of the court under this Act for which that person may charge a fee:
+- (fac) making provision in relation to the postponement, under the regulations, of the payment of any fee, which provision may (without limitation) include provision—
+  - (i) for the recovery of the fee after the expiry of the period of postponement; and
+  - (ii) for restrictions to apply (after the expiry of the period of postponement and so long as the fee remains unpaid) on the steps that may be taken in the proceedings in respect of which the fee is payable:
+- (fad) providing for the manner in which an application for the exercise of a power specified in [section 237B(1)](#DLM7133733) or [237C(1)](#DLM7133734) is to be made, including, without limitation, requiring the application to be in a form approved for the purpose by the chief executive:
+- (fae) providing for the refund of fees paid for a review of a decision of a Registrar of the court, if the decision is overturned in its entirety by a Judge:
 - (fa) prescribing regulatory agencies for the purposes of [section 233B(6)](#DLM6803807):
 - (fb) prescribing infringement offences for the purposes of [section 235A(b)](#DLM6803822):
 - (fc) prescribing infringement fees (not exceeding $1,000) for the purposes of [section 235E(1)(b)](#DLM6803827):
@@ -10145,6 +10380,11 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
+- Section 237(faa): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237(fab): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237(fac): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237(fad): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 237(fae): inserted, on 1 March 2017, by [section 13](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944157) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 - Section 237(fa): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 237(fb): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 237(fc): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
@@ -10176,6 +10416,81 @@ The Governor-General may from time to time, by Order in Council, make regulation
 </details>
 
 *\[Repealed\]*
+
+<a id="DLM7133733"></a>
+
+#### 237B Regulations providing for waiver, etc, of fees
+
+(1) In order to promote access to justice, the Governor-General may, by Order in Council, make regulations authorising a Registrar of the court to waive, reduce, or postpone the payment of a fee required in connection with a proceeding or an intended proceeding, or to refund in whole or in part a fee that has already been paid.
+
+(2) Regulations made under subsection (1) must provide that a Registrar of the court may exercise a power under the regulations only if he or she is satisfied on the basis of prescribed criteria that—
+
+- (a) the person responsible for payment of the fee is unable to pay or absorb the fee in whole or in part; or
+- (b) unless 1 or more of those powers are exercised in respect of a proceeding that concerns a matter of genuine public interest, the proceeding is unlikely to be commenced or continued.
+
+(3) For the purposes of subsection (2), regulations may prescribe criteria—
+
+- (a) for assessing a person's ability to pay a fee; and
+- (b) for identifying proceedings that concern matters of genuine public interest.
+
+(4) No fee is payable for an application for the exercise of a power specified in subsection (1).
+
+1947 No 16 [s 123(1)(ba)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), (bb), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 237B: inserted, on 1 March 2017, by [section 14](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944158) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
+<a id="DLM7133734"></a>
+
+#### 237C Postponement of fees
+
+(1) The Governor-General may, by Order in Council, make regulations authorising a Registrar of the court to postpone the payment of a fee pending the determination of—
+
+- (a) an application for the exercise of a power specified in [section 237B(1)](#DLM7133733); or
+- (b) an application for review under [section 237D](#DLM7133735).
+
+(2) No fee is payable for an application for the exercise of a power specified in subsection (1).
+
+1947 No 16 [s 123(1)(bc)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 237C: inserted, on 1 March 2017, by [section 14](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944158) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
+
+<a id="DLM7133735"></a>
+
+#### 237D Reviews of decisions of Registrars concerning fees
+
+(1) A person who disagrees with a decision of a Registrar of the court under regulations made under [section 237B(1)](#DLM7133733) may apply to a Judge for a review of that decision.
+
+(2) The application must be made within—
+
+- (a) 20 working days after the date on which the applicant is notified of the decision; or
+- (b) any further time that the Judge allows on application, which may be made either before or after the expiry of that period.
+
+(3) The application may be made informally.
+
+(4) A review is—
+
+- (a) conducted by way of rehearing of the matter in respect of which the Registrar of the court made the decision; and
+- (b) dealt with on the papers, unless the Judge directs otherwise.
+
+(5) The Judge may confirm, modify, or reverse the decision of the Registrar of the court.
+
+(6) No fee is payable on the application.
+
+1947 No 16 [s 123A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 237D: inserted, on 1 March 2017, by [section 14](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944158) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
 
 <a id="DLM61485"></a>
 
@@ -10355,7 +10670,13 @@ Despite the repeals effected by this Act, the Chief of the Authority may from ti
 
 (1) The person who immediately before 2 October 2000 holds office as the Chief Judge of the Employment Court constituted by the Employment Contracts Act 1991 is, without further appointment, deemed as from the commencement of that day to have been duly appointed as the Chief Judge of the Employment Court under this Act.
 
-(2) The persons who immediately before 2 October 2000 hold office as Judges (other than temporary Judges) of the Employment Court constituted under the Employment Contracts Act 1991 are, without further appointment, deemed as from the commencement of that day to have been appointed as Judges of the Employment Court constituted under this Act.
+(2) The persons who immediately before 2 October 2000 hold office as Judges (other than acting Judges) of the Employment Court constituted under the Employment Contracts Act 1991 are, without further appointment, deemed as from the commencement of that day to have been appointed as Judges of the Employment Court constituted under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 253(2): amended, on 1 March 2017, by [section 15](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944162) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+
+</details>
 
 <a id="DLM6407659"></a>
 
@@ -10389,11 +10710,13 @@ In this schedule,—
 
 **2014 Act** means the [Employment Relations Amendment Act 2014](../2014/61-employment-relations-amendment-act-2014.md#DLM5160201)
 
-**2016 Act** means the [Employment Relations Amendment Act 2016](../2016/9-employment-relations-amendment-act-2016.md#DLM6774102).
+**2016 Act** means the [Employment Relations Amendment Act 2016](../2016/9-employment-relations-amendment-act-2016.md#DLM6774102)
+
+**2016 (No 2) Act** means the [Employment Relations Amendment Act (No 2) 2016](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944123).
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 1: replaced, on 1 April 2016, by [section 38(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774239) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Schedule 1AA clause 1: replaced, on 1 March 2017, by [section 16(1)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944163) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 
 </details>
 
@@ -10481,6 +10804,18 @@ In this schedule,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 3: inserted, on 1 April 2016, by [section 38(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774239) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM7133762"></a>
+
+#### 4 Application, savings, and transitional provision arising from 2016 (No 2) Act
+
+A person holding office as a temporary Judge under [section 207](#DLM61413) immediately before the commencement of this clause continues to hold office on the same terms as if he or she were appointed as an acting Judge under section 207.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 March 2017, by [section 16(2)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944163) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
 
 </details>
 
@@ -11367,13 +11702,21 @@ Any document relating to a matter before the Authority may be served out of New 
 
 #### 7 Evidence at distance
 
-(1) For the purpose of obtaining the evidence of witnesses at a distance, the Authority or, while the Authority is not sitting, any member of the Authority, has all the powers and functions of a District Court Judge under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(1) For the purpose of obtaining the evidence of witnesses at a distance, the Authority or, while the Authority is not sitting, any member of the Authority, has all the powers and functions of a District Court Judge under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
-(2) The provisions of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) relating to the taking of evidence at a distance apply, with the necessary modifications, as if the Authority were a District Court.
+(2) The provisions of the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) relating to the taking of evidence at a distance apply, with the necessary modifications, as if the Authority were the District Court.
 
-(3) Despite subclause (2) evidence may, for the purposes of this Act, be taken at a distance by a Registrar of a District Court.
+(3) Despite subclause (2) evidence may, for the purposes of this Act, be taken at a distance by a Registrar of the District Court.
 
 1991 No 22 s 96
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 7(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 2 clause 7(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 2 clause 7(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM61783"></a>
 
@@ -11635,13 +11978,21 @@ Any document relating to a matter before the court may be served out of New Zeal
 
 #### 8 Evidence at distance
 
-(1) For the purpose of obtaining the evidence of witnesses at a distance, the court, or, while the court is not sitting, any Judge, has all the powers and functions of a District Court Judge under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(1) For the purpose of obtaining the evidence of witnesses at a distance, the court, or, while the court is not sitting, any Judge, has all the powers and functions of a District Court Judge under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
-(2) The provisions of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) relating to the taking of evidence at a distance apply, with the necessary modifications, as if the court were a District Court.
+(2) The provisions of the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) relating to the taking of evidence at a distance apply, with the necessary modifications, as if the court were the District Court.
 
-(3) Despite subclause (2) evidence may, for the purposes of this Act, be taken at a distance by a Registrar of a District Court.
+(3) Despite subclause (2) evidence may, for the purposes of this Act, be taken at a distance by a Registrar of the District Court.
 
 1991 No 22 s 126(2)(f)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 8(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 3 clause 8(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 3 clause 8(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM62206"></a>
 
@@ -11689,15 +12040,17 @@ In any proceedings the court may, if it thinks fit, dispense with any evidence o
 
 #### 13 Discovery
 
-(1) The court may, in relation to discovery that relates to proceedings brought or intended to be brought in the court, or intended to be brought in the Authority, make any order that a District Court may make under [section 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; and those sections apply accordingly with all necessary modifications.
+(1) The court may, in relation to discovery that relates to proceedings brought or intended to be brought in the court, or intended to be brought in the Authority, make any order that the District Court may make under [section 105](../2016/49-district-court-act-2016.md#DLM6942409) or [106](../2016/49-district-court-act-2016.md#DLM6942412)  of the District Court Act 2016; and those sections apply accordingly with all necessary modifications.
 
-(2) Every application for an order under [section 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [section 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (as applied by subclause (1)) is to be dealt with in accordance with regulations made under this Act.
+(2) Every application for an order under [section 105](../2016/49-district-court-act-2016.md#DLM6942409) or [106](../2016/49-district-court-act-2016.md#DLM6942412) of the District Court Act 2016 (as applied by subclause (1)) is to be dealt with in accordance with regulations made under this Act.
 
 (3) Nothing in subclauses (1) and (2) limits the making of rules under [section 212](#DLM61421) or regulations under [section 237](#DLM61481).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 13(1): substituted, on 1 April 2011, by [section 39(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172575) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Schedule 3 clause 13(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 3 clause 13(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -12575,7 +12928,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 11](../2016/104-statutes-amendment-act-2016.md#DLM6875701)
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+[Employment Relations Amendment Act (No 2) 2016](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944123) (2016 No 62)
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Employment Relations Amendment Act 2016](../2016/9-employment-relations-amendment-act-2016.md#DLM6774102) (2016 No 9)
 
