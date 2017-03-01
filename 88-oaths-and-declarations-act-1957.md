@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Oaths and Declarations Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/88-oaths-and-declarations-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/88-oaths-and-declarations-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/88/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 24 October 1957
 
@@ -163,7 +163,7 @@ Where by any law in force in New Zealand (whether made before or after the comme
 - (c) a notary public; or
 - (ca) the Registrar or a Deputy Registrar of the Supreme Court; or
 - (d) the Registrar or a Deputy Registrar of the Court of Appeal; or
-- (e) a Registrar or Deputy Registrar of the High Court or a District Court; or
+- (e) a Registrar or Deputy Registrar of the High Court or the District Court; or
 - (f) some other person authorised by law to administer an oath; or
 - (g) a member of Parliament; or
 - (h) a person who—
@@ -177,8 +177,9 @@ Where by any law in force in New Zealand (whether made before or after the comme
 
 <details><summary>Amendment history</summary>
 
-- Section 9: replaced, on 27 September 2001, by [section 3](../2001/75-oaths-and-declarations-amendment-act-2001.md#DLM113328) of the Oaths And Declarations Amendment Act 2001 (2001 No 75).
+- Section 9: replaced, on 27 September 2001, by [section 3](../2001/75-oaths-and-declarations-amendment-act-2001.md#DLM113328) of the Oaths and Declarations Amendment Act 2001 (2001 No 75).
 - Section 9(1)(ca): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 9(1)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 9(1)(i): replaced, on 19 December 2002, by [section 4(1)](../2002/71-oaths-and-declarations-amendment-act-2002.md#DLM169214) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
 - Section 9(1)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9(1)(ia): inserted, on 19 December 2002, by [section 4(1)](../2002/71-oaths-and-declarations-amendment-act-2002.md#DLM169214) of the Oaths and Declarations Amendment Act 2002 (2002 No 71).
@@ -382,7 +383,7 @@ I, \[*specify*\], swear that I will well and truly serve Her \[*or* His\] Majest
 
 (2) The oaths to be taken under this section shall be administered by the following persons in such manner as the person administering the oath sees fit to adopt:
 
-- (a) in the case of the Chief Justice, a Judge of the High Court, or a Master of the High Court, by a Judge of the High Court:
+- (a) in the case of the Chief Justice, a Judge of the High Court, or an Associate Judge of the High Court, by a Judge of the High Court:
 - (aaa) in the case of a Judge of the Court Martial, by the Judge Advocate General or a Judge of the High Court:
 - (aa) in the case of a Judge of the Employment Court, by a Judge of the High Court or a Judge of the Employment Court:
 - (b) in the case of a Judge of the Maori Land Court, by a Judge of the High Court or a Judge of the Maori Land Court:
@@ -588,10 +589,11 @@ Coroners
 
 Sheriffs
 
-Referees of the Disputes Tribunals established under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281)
+Referees of the Disputes Tribunal established under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Schedule 2: amended, on 17 December 2016, by [section 73](../2016/104-statutes-amendment-act-2016.md#DLM6623852) of the Statutes Amendment Act 2016 (2016 No 104).
 - Schedule 2: amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Schedule 2: amended, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
@@ -787,6 +789,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 21](../2016/104-statutes-amendment-act-2016.md#DLM6623848)
 
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383)
@@ -809,7 +813,7 @@ Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-governmen
 
 [Oaths and Declarations Amendment Act 2002](../2002/71-oaths-and-declarations-amendment-act-2002.md#DLM169206) (2002 No 71)
 
-[Oaths And Declarations Amendment Act 2001](../2001/75-oaths-and-declarations-amendment-act-2001.md#DLM113322) (2001 No 75)
+[Oaths and Declarations Amendment Act 2001](../2001/75-oaths-and-declarations-amendment-act-2001.md#DLM113322) (2001 No 75)
 
 Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
 
