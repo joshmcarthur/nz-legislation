@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 18 September 2003
 
@@ -97,7 +97,7 @@ This Act is the Health Practitioners Competence Assurance Act 2003.
 
 (4) [Part 4](#DLM203865) provides for the establishment by each authority of professional conduct committees to investigate complaints referred to the authority by the Health and Disability Commissioner. Professional conduct committees are also required to investigate the circumstances of certain offences committed by health practitioners. The Part also establishes a single tribunal, called the Health Practitioners Disciplinary Tribunal, to hear and determine charges brought against practitioners by the Director of Proceedings or by a professional conduct committee.
 
-(5) [Part 5](#DLM204318) provides for appeals to a District Court against the decisions of an authority, and for appeals to the High Court against decisions of the Health Practitioners Disciplinary Tribunal.
+(5) [Part 5](#DLM204318) provides for appeals to the District Court against the decisions of an authority, and for appeals to the High Court against decisions of the Health Practitioners Disciplinary Tribunal.
 
 (6) [Part 6](#DLM204327) continues certain registration authorities as authorities under the Act. It also establishes the Midwifery Council, the Osteopathic Council, and the Pharmacy Council. The Part also contains provisions that—
 
@@ -115,6 +115,12 @@ This Act is the Health Practitioners Competence Assurance Act 2003.
 (7) [Part 7](#DLM204382) contains (in [subpart 1](#DLM204383)) miscellaneous provisions, including provisions of general application (such as, for example, a provision on the way notice is to be given under the Act), consequential amendments, repeals, savings, and (in [subpart 2](#DLM205015)) transitional provisions, including provisions for the continued recognition of the registration of health practitioners who were, immediately before the expiry of 1 year beginning on the date on which this Act received the Royal assent, registered under a health-registration statute.
 
 (8) This section is only a guide to the general scheme of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM203321"></a>
 
@@ -2335,7 +2341,7 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 
 #### 106 Rights of appeal
 
-(1) A person may appeal to a District Court against any decision or direction of an authority to—
+(1) A person may appeal to the District Court against any decision or direction of an authority to—
 
 - (a) decline to register the person as a health practitioner with the authority; or
 - (b) decline to authorise a change to the existing scope of practice of the person; or
@@ -2361,6 +2367,12 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 - (b) must be lodged within 20 working days after notice of the decision or order is communicated to the appellant, or within any further time a District Court Judge or, as the case requires, a High Court Judge allows on application made before or after the period expires.
 
 1995 No 95 s 116
+
+<details><summary>Amendment history</summary>
+
+- Section 106(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM204320"></a>
 
@@ -2447,7 +2459,7 @@ Except as provided in [section 113](#DLM204326), the decision of a court on an a
 
 (2) If the appeal is—
 
-- (a) from a District Court, it must be made to the High Court:
+- (a) from the District Court, it must be made to the High Court:
 - (b) from the High Court, it must be made to the Court of Appeal.
 
 (3) The appeal must be heard and determined in accordance with the appropriate rules of court.
@@ -2463,6 +2475,7 @@ Except as provided in [section 113](#DLM204326), the decision of a court on an a
 
 <details><summary>Amendment history</summary>
 
+- Section 113(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 113(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4203,9 +4216,15 @@ any deputy chairperson of the Tribunal has and may exercise or perform all the f
 
 (1) Every person has the same privileges in relation to the giving of information to the Tribunal, the answering of questions put by the Tribunal, and the production of papers, documents, records, and things to the Tribunal that witnesses have in courts of law.
 
-(2) Witnesses and counsel appearing before the Tribunal have the same privileges and immunities that witnesses and counsel have in proceedings in a District Court.
+(2) Witnesses and counsel appearing before the Tribunal have the same privileges and immunities that witnesses and counsel have in proceedings in the District Court.
 
 1995 No 95 Schedule 1 cl 11
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM205223"></a>
 
@@ -5571,6 +5590,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 15](../2016/104-statutes-amendment-act-2016.md#DLM6623821)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
