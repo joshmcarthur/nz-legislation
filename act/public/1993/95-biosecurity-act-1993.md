@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 26 August 1993
 
@@ -8925,7 +8925,7 @@ The person against whom a compliance order is made must—
 
 #### 154E Appeal to District Court
 
-(1) The following persons may appeal to a District Court:
+(1) The following persons may appeal to the District Court:
 
 - (a) the person against whom a compliance order is made under [section 154](#DLM316713):
 - (b) a person whose application under [section 154D(2)](#DLM4759445) did not succeed.
@@ -8955,7 +8955,7 @@ The person against whom a compliance order is made must—
 
 **District Courts Rules apply**
 
-(9) The rules of procedure under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) apply to the making of an appeal and an application for a stay.
+(9) The rules of procedure under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) apply to the making of an appeal and an application for a stay.
 
 **Powers of District Court**
 
@@ -8964,6 +8964,8 @@ The person against whom a compliance order is made must—
 <details><summary>Amendment history</summary>
 
 - Section 154E: inserted, on 18 September 2012, by [section 66](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388458) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 154E(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 154E(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -8973,19 +8975,22 @@ The person against whom a compliance order is made must—
 
 (1) A party to an appeal under [section 154E](#DLM4759446) may appeal to the High Court on a question of law.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply to an appeal under subsection (1)—
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 apply to an appeal under subsection (1)—
 
-- (a) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; and
+- (a) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of the District Court Act 2016; and
 - (b) with all necessary modifications.
 
-(3) A party to an appeal under subsection (1) may appeal to the Court of Appeal or the Supreme Court against a determination of the High Court on a question of law, with the leave of the court appealed to, and subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003.
+(3) A party to an appeal under subsection (1) may appeal to the Court of Appeal or the Supreme Court against a determination of the High Court on a question of law, with the leave of the court appealed to, and subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016.
 
 (4) The Court of Appeal or the Supreme Court hearing an appeal under this section has the same power to adjudicate on the appeal as the High Court had.
 
 <details><summary>Amendment history</summary>
 
 - Section 154F: inserted, on 18 September 2012, by [section 66](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388458) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 154F(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 154F(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 154F(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 154F(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -11673,7 +11678,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
