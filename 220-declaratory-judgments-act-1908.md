@@ -9,11 +9,15 @@ assent: "1908-09-25"
 
 # Declaratory Judgments Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/220-declaratory-judgments-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/220-declaratory-judgments-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/220-declaratory-judgments-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/220/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/220-declaratory-judgments-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/220-declaratory-judgments-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/220-declaratory-judgments-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/220/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 25 September 1908
 
-This Act is administered in the Ministry of Justice
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Justice.
 
 An Act to enable the High Court to give declaratory judgments or orders
 
@@ -61,13 +65,25 @@ The High Court or a Judge thereof may direct that any such originating summons s
 
 #### 6 Summons to be subject to rules of Court
 
-Subject to the provisions of this Act and to any rules of Court hereafter made in accordance with the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), any such originating summons shall be subject to the rules of Court which are for the time being in force with respect to an originating summons taken out by trustees for the interpretation of a deed or instrument creating a trust.
+Subject to the provisions of this Act and to any rules of Court hereafter made in accordance with the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202), any such originating summons shall be subject to the rules of Court which are for the time being in force with respect to an originating summons taken out by trustees for the interpretation of a deed or instrument creating a trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM176504"></a>
 
 #### 7 Removal of summons into Court of Appeal
 
-Any such originating summons may be removed into the Court of Appeal in the same manner as the matters specified in section [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) are removable, and the provisions of sections [64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the said Act shall apply to any originating summons so removed accordingly.
+An originating summons under [section 3](#DLM176199) may be removed into the Court of Appeal in the same manner as the matters specified in [section 59](../2016/48-senior-courts-act-2016.md#DLM5759375) of the Senior Courts Act 2016 are removable, and section 59 of that Act applies to any originating summons removed into the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 7: replaced, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM176505"></a>
 
@@ -110,3 +126,21 @@ Subject to any decision of the Supreme Court, any decision of the Court of Appea
 #### 13 Costs
 
 The costs of any action, summons, or appeal under this Act shall be in the discretion of the Court, and the Court may in the exercise of that discretion order the whole or any part of those costs to be paid by any party, although successful in the action, summons, or appeal, and may in any case direct that costs awarded to any party shall be taxed either as between party and party or as between solicitor and party.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Declaratory Judgments Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+
+Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+Declaratory Judgments Amendment Act 1966 (1966 No 57): section 2
