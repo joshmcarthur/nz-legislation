@@ -9,9 +9,9 @@ assent: "1992-11-26"
 
 # Defamation Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/105-defamation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/105-defamation-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/105-defamation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/105/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 26 November 1992
 
@@ -51,7 +51,7 @@ An Act to amend the law relating to defamation and other malicious falsehoods
 **Judge**, in [Parts 2](#DLM281215), [3](#DLM281237), and [4](#DLM281250), means,—
 
 - (a) in the case of any proceedings before the High Court, a Judge of that court:
-- (b) in the case of any proceedings before a District Court, a Judge of that court
+- (b) in the case of any proceedings before the District Court, a Judge of that court
 
 **news medium** means a medium for the dissemination, to the public or to a section of the public, of news, or observations on news, or advertisements
 
@@ -74,6 +74,7 @@ that is published, in New Zealand or elsewhere, periodically at intervals not ex
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **Judge** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -650,13 +651,13 @@ The commencement of proceedings to recover damages for defamation shall be deeme
 
 #### 48 Consolidation of actions on application of defendants
 
-(1) The High Court, on the application of the defendants in any 2 or more proceedings for defamation commenced in that court or in a District Court by the same person in respect of the publication of the same or substantially the same matter, may make an order for the consolidation of those proceedings so that they may be tried together.
+(1) The High Court, on the application of the defendants in any 2 or more proceedings for defamation commenced in that court or in the District Court by the same person in respect of the publication of the same or substantially the same matter, may make an order for the consolidation of those proceedings so that they may be tried together.
 
 (2) Where any order is made under subsection (1) in respect of any proceedings for defamation, any defendant in any other proceedings for defamation commenced in respect of the same or substantially the same matter shall be entitled, at any time before the trial of the consolidated proceedings, on making a joint application with the defendants in those proceedings, to be joined in common proceedings with those defendants.
 
 (3) Proceedings that are consolidated under this section shall be tried in the High Court, and shall be tried at such time and place as the High Court may order.
 
-(4) Where any of the proceedings that are consolidated under this section have been commenced in a District Court, the order consolidating the proceedings shall be deemed to be also an order for their removal into the High Court.
+(4) Where any of the proceedings that are consolidated under this section have been commenced in the District Court, the order consolidating the proceedings shall be deemed to be also an order for their removal into the High Court.
 
 (5) In any proceedings that have been consolidated under this section, the following provisions shall apply:
 
@@ -668,6 +669,13 @@ The commencement of proceedings to recover damages for defamation shall be deeme
 (6) This section applies to proceedings for slander of title, slander of goods, and other malicious falsehoods as it applies to proceedings for defamation; and references in this section to the same or substantially the same matter shall be construed accordingly.
 
 1954 No 46 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 48(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 48(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM281268"></a>
 
@@ -827,7 +835,13 @@ Subject to any provision to the contrary in any other enactment, the publication
 The publication of a fair and accurate report of the pleadings of the parties in any proceedings before any court in New Zealand, at any time after,—
 
 - (a) in the case of proceedings before the High Court, a *praecipe* has been filed in those proceedings:
-- (b) in the case of proceedings before a District Court, the filing of an application for a fixture for the hearing of those proceedings.
+- (b) in the case of proceedings before the District Court, the filing of an application for a fixture for the hearing of those proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 item 5(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM281285"></a>
 
@@ -1147,6 +1161,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Parliamentary Privilege Act 2014 (2014 No 58): [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
