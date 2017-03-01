@@ -9,9 +9,9 @@ assent: "2004-05-19"
 
 # Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2016-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 July 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 19 May 2004
 
@@ -80,7 +80,7 @@ In this Act, unless the context otherwise requires,—
 
 **District Court Judge** includes a District Court Judge who—
 
-- (a) holds office as the chief coroner or acting chief coroner, or as a relief coroner, under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056), or is (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) a coroner by virtue of holding office as a District Court Judge; and
+- (a) holds office as the chief coroner or acting chief coroner, or as a relief coroner, under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056), or is (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) a coroner by virtue of holding office as a District Court Judge; and
 - (b) is exercising the judicial authority conferred on a coroner by the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
 
 **Head of Bench** means,—
@@ -92,7 +92,7 @@ In this Act, unless the context otherwise requires,—
 - (eaa) in relation to the Court Martial, the Judge Advocate General:
 - (e) in relation to the Court Martial Appeal Court, the Chief High Court Judge:
 - (ea) in relation to the Summary Appeal Court of New Zealand, the Judge Advocate General:
-- (f) in relation to a District Court, the Chief District Court Judge:
+- (f) in relation to the District Court, the Chief District Court Judge:
 - (g) in relation to the Environment Court, the Principal Environment Judge:
 - (h) in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
 - (i) in relation to a coroner, the chief coroner
@@ -110,7 +110,7 @@ In this Act, unless the context otherwise requires,—
   - (vii) a Judge of the Environment Court; or
   - (viii) a Judge of the Maori Land Court; or
   - (ix) a coroner; and
-- (b) includes a person who holds office as a temporary Judge, temporary Associate Judge, or acting Judge of any of those courts; but
+- (b) includes a person who holds office as an acting Judge, or an acting Associate Judge; but
 - (c) does not include a retired Judge or a former Judge
 
 **Judicial Conduct Commissioner** or **Commissioner**—
@@ -126,15 +126,18 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **coroner**: amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 5 **Deputy Commissioner**: inserted, on 23 March 2010, by [section 4(1)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216612) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Section 5 **District Court Judge**: inserted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+- Section 5 **District Court Judge** paragraph (a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 5 **Head of Bench** paragraph (eaa): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 5 **Head of Bench** paragraph (e): substituted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 **Head of Bench** paragraph (ea): inserted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 5 **Head of Bench** paragraph (f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 5 **Head of Bench** paragraph (h): substituted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **Head of Bench** paragraph (i): added, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **Judge** paragraph (a)(iva): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 5 **Judge** paragraph (a)(v): amended, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5 **Judge** paragraph (a)(viii): substituted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **Judge** paragraph (a)(ix): added, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+- Section 5 **Judge** paragraph (b): replaced, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 5 **Judicial Conduct Commissioner** or **Commissioner**: substituted, on 23 March 2010, by [section 4(2)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216612) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 
 </details>
@@ -703,11 +706,17 @@ Judicial Officers Act 1986 s 24 (NSW)
 (3) The appeal must be—
 
 - (a) by way of rehearing; and
-- (b) made within the time, in the form, and in the manner prescribed by rules of court made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+- (b) made within the time, in the form, and in the manner prescribed by rules of court made under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016.
 
 (4) For the purposes of the appeal, the Court of Appeal has all the powers of a Panel and may make any orders it thinks fit.
 
 (5) However, the court must not make an order revoking, in whole or in part, an order made under [section 30(1)](#DLM293713) if the Panel was functioning at the time the appeal was lodged and the appellant could have applied to the Panel for an order to the same effect under [section 30(3)](#DLM293713).
+
+<details><summary>Amendment history</summary>
+
+- Section 31(3)(b): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM293715"></a>
 
@@ -1074,6 +1083,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Coroners Amendment Act 2016 (2016 No 29): [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542)
 
