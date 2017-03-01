@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 29 May 2001
 
@@ -3666,9 +3666,15 @@ In every case to which [section 88B](#DLM94712) or [section 88C](#DLM94714) appl
 - (d) specify the specific grounds on which the complaint is based; and
 - (e) be heard and determined by a District Court Judge.
 
-(3) If a petition under subsection (1) is filed at a District Court, the Registrar of that court must immediately send a copy of the petition to the electoral officer.
+(3) If a petition under subsection (1) is filed at the District Court, a Registrar of that court must immediately send a copy of the petition to the electoral officer.
 
 1976 No 144 s 99
+
+<details><summary>Amendment history</summary>
+
+- Section 93(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM94732"></a>
 
@@ -3764,11 +3770,17 @@ The District Court Judge must determine whether,—
 - (a) any party or parties to the inquiry; or
 - (b) any electoral officer or other electoral official if the Judge declares the election or poll void on the ground of negligence or intentional or reckless misconduct by that electoral officer or other electoral official.
 
-(2) The order has the same effect and may be enforced as a judgment for a debt obtained under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(2) The order has the same effect and may be enforced as a judgment for a debt obtained under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
 (3) Despite subsection (1), no order may be made against any person who is not a party to the inquiry unless the person has been summoned to appear and give evidence at the inquiry.
 
 1976 No 144 s 106(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 100(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM94739"></a>
 
@@ -4180,11 +4192,17 @@ In this subpart and subpart 3,—
 
 #### 107 Leave to pay claim after time limited
 
-(1) A District Court may, on the application of the claimant or the candidate, grant leave to the candidate to pay a disputed claim, or to pay a claim for any electoral expenses, even though it is sent in after the time allowed by this Act, if the court considers it in the interests of justice to grant that leave.
+(1) The District Court may, on the application of the claimant or the candidate, grant leave to the candidate to pay a disputed claim, or to pay a claim for any electoral expenses, even though it is sent in after the time allowed by this Act, if the court considers it in the interests of justice to grant that leave.
 
 (2) Any sum specified in the order granting that leave may be paid by the candidate and, when paid, is to be treated as paid within the time allowed by this Act.
 
 1993 No 87 [s 208](../1993/87-electoral-act-1993.md#DLM310301)
+
+<details><summary>Amendment history</summary>
+
+- Section 107(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM94758"></a>
 
@@ -5880,6 +5898,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Local Electoral Amendment Act 2015](../2015/19-local-electoral-amendment-act-2015.md#DLM6403302) (2015 No 19)
 
