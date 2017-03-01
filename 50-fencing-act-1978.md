@@ -9,9 +9,9 @@ assent: "1978-10-15"
 
 # Fencing Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2017
+**Version as at:** 1 March 2017
 
 **Assent:** 16 October 1978
 
@@ -49,8 +49,8 @@ In this Act, unless the context otherwise requires,—
 
 **court** means—
 
-- (a) a District Court under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md):
-- (b) a Disputes Tribunal that has jurisdiction under [section 24A](#DLM21878)
+- (a) the District Court under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200):
+- (b) the Disputes Tribunal with jurisdiction under [section 24A](#DLM21878)
 
 **fence** means a fence, whether or not continuous or extending along the whole boundary separating the lands of adjoining occupiers; and includes all gates, culverts, and channels that are part of or are incidental to a fence; and also includes any natural or artificial watercourse or live fence, or any ditch or channel or raised ground that serves as a dividing fence
 
@@ -82,7 +82,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2 **court**: substituted, on 1 March 1989, by [section 71](../1988/110-disputes-tribunals-act-1988.md#DLM134143) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 2 **court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **fencing covenant** paragraph (b): amended, on 14 December 1979, by section 2 of the Fencing Amendment Act 1979 (1979 No 88).
 - Section 2 **road**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2 **road**: amended, on 1 October 1989, pursuant to [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
@@ -372,9 +372,9 @@ provided that, where a fence is supported by or formed about posts, the posts sh
 
 <a id="DLM21874"></a>
 
-#### 23 Proceedings to be in accordance with District Courts Act 1947
+#### 23 Proceedings to be in accordance with District Court Act 2016
 
-(1) Subject to [section 24A](#DLM21878), the provisions of the District Courts Act 1947 shall apply to all proceedings under this Act.
+(1) Subject to [section 24A](#DLM21878), the provisions of the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) shall apply to all proceedings under this Act.
 
 (2) Nothing in this Part shall restrict [section 26](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290564) of Te Ture Whenua Maori Act 1993.
 
@@ -382,8 +382,9 @@ provided that, where a fence is supported by or formed about posts, the posts sh
 
 <details><summary>Amendment history</summary>
 
-- Section 23 heading: amended, on 1 January 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 23 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 23(1): substituted, on 1 March 1989, by [section 72](../1988/110-disputes-tribunals-act-1988.md#DLM134146) of the Disputes Tribunal Act 1988 (1988 No 110).
+- Section 23(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 23(2): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 
 </details>
@@ -425,14 +426,14 @@ provided that, where a fence is supported by or formed about posts, the posts sh
 
 <a id="DLM21878"></a>
 
-#### 24A Jurisdiction of Disputes Tribunals
+#### 24A Jurisdiction of Disputes Tribunal
 
-(1) Subject to subsection (2), a Disputes Tribunal established under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) shall have jurisdiction to—
+(1) Subject to subsection (2), the Disputes Tribunal established under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) shall have jurisdiction to—
 
 - (a) hear and determine all questions and disputes arising under this Act in relation to any of the matters specified in paragraphs (a) to (o) of subsection (1) of [section 24](#DLM21877); and
 - (b) exercise the powers conferred by subsection (2) or subsection (3) of that section.
 
-(2) Subject to subsection (3), in the exercise of its jurisdiction under subsection (1) a Disputes Tribunal shall not—
+(2) Subject to subsection (3), in the exercise of its jurisdiction under subsection (1) the Disputes Tribunal shall not—
 
 - (a) make an order under [section 24(2)(a)](#DLM21877)—
   - (i) requiring a person to pay an amount exceeding $15,000:
@@ -441,18 +442,22 @@ provided that, where a fence is supported by or formed about posts, the posts sh
   - (iv) requiring a person to remove a fence where the value of the fence exceeds $15,000:
 - (b) enter judgment under [section 24(2)(b)](#DLM21877) for an amount exceeding $15,000—
 
-and an order or judgment of a Tribunal that exceeds any such restriction shall be entirely of no effect.
+and an order or judgment of the Tribunal that exceeds any such restriction shall be entirely of no effect.
 
-(3) Where, in respect of any proceedings under subsection (1), the jurisdiction of a Disputes Tribunal has been extended under an agreement made pursuant to [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunals Act 1988, subsection (2) shall be read as if every reference in that subsection to $15,000 were a reference to $20,000.
+(3) Where, in respect of any proceedings under subsection (1), the jurisdiction of the Disputes Tribunal has been extended under an agreement made pursuant to [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunal Act 1988, subsection (2) shall be read as if every reference in that subsection to $15,000 were a reference to $20,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 1 March 1989, by [section 73](../1988/110-disputes-tribunals-act-1988.md#DLM134147) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 24A heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 24A(2)(a)(i): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 24A(2)(a)(ii): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 24A(2)(a)(iii): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 24A(2)(a)(iv): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 24A(2)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 24A(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 24A(3): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
@@ -491,11 +496,11 @@ Where any proceedings have been commenced under this Act in relation to any fenc
 
 #### 27 Rules
 
-The Governor-General may from time to time, by Order in Council, make rules prescribing, in all cases not specially provided for in this Act, the practice and procedure of the court and forms in all proceedings before a court under this Act, and until rules are made and to the extent they do not cover any case the provisions of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), or of the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281), as the case may require, shall so far as practicable be adopted.
+The Governor-General may from time to time, by Order in Council, make rules prescribing, in all cases not specially provided for in this Act, the practice and procedure of the court and forms in all proceedings before a court under this Act, and until rules are made and to the extent they do not cover any case the provisions of the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566), or of the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281), as the case may require, shall so far as practicable be adopted.
 
 <details><summary>Amendment history</summary>
 
-- Section 27: amended, on 1 July 1992, pursuant to [rule 676](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 (SR 1992/109).
+- Section 27: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 27: amended, on 1 March 1989, by [section 74](../1988/110-disputes-tribunals-act-1988.md#DLM134149) of the Disputes Tribunals Act 1988 (1988 No 110).
 
 </details>
@@ -563,7 +568,7 @@ The particulars of my objection are as follows:
 
 \[*Set forth any counter-proposals with the same particularity as is required in the case of a fencing notice.*\]
 
-This notice is given under the Fencing Act 1978, which provides that, if we are unable to agree regarding the particulars to which objection is taken by this cross-notice and the counter-proposals that are made by this cross-notice, the matters in dispute may be determined by a District Court.
+This notice is given under the Fencing Act 1978, which provides that, if we are unable to agree regarding the particulars to which objection is taken by this cross-notice and the counter-proposals that are made by this cross-notice, the matters in dispute may be determined by the District Court.
 
 Date:
 
@@ -575,7 +580,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 2: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Schedule 1 form 2: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -654,6 +659,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
 Building (Pools) Amendment Act 2016 (2016 No 71): [section 20](../2016/71-building-pools-amendment-act-2016.md#DLM6581370)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
@@ -668,8 +675,6 @@ Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-governmen
 
 Te Ture Whenua Maori Act 1993 (1993 No 4): [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)
 
-District Courts Rules 1992 (SR 1992/109): [rule 676](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
-
 New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105): [section 35](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223141)
 
 Government Roading Powers Act 1989 (1989 No 75): [section 116(1)](../1989/75-transit-new-zealand-act-1989.md#DLM175926)
@@ -681,7 +686,5 @@ Fencing of Swimming Pools Act 1987 (1987 No 178): [section 14](https://github.co
 Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
 
 National Parks Act 1980 (1980 No 66): [section 80(2)](../1980/66-national-parks-act-1980.md#DLM38526)
-
-District Courts Amendment Act 1979 (1979 No 125): [sections 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md), [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Fencing Amendment Act 1979 (1979 No 88)
