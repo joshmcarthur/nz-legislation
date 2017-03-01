@@ -9,11 +9,19 @@ assent: "2014-08-07"
 
 # Parliamentary Privilege Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/58/en/2014-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/58-parliamentary-privilege-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/58/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 7 August 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Office of the Clerk of the House of Representatives.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -94,13 +102,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **court** means—
 
-- (a) the Supreme Court, the Court of Appeal, the High Court, or a District Court; or
+- (a) the Supreme Court, the Court of Appeal, the High Court, or the District Court; or
 - (b) any of the following specialist courts: the Court Martial of New Zealand established by [section 8](../2007/101-court-martial-act-2007.md#DLM1001934) of the Court Martial Act 2007, the Court Martial Appeal Court constituted by the [Court Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966), the Employment Court, the Environment Court, the Māori Appellate Court, and the Māori Land Court
 
 **District Court** includes—
 
-- (a) a Family Court and a Youth Court; and
-- (b) a District Court sitting in its admiralty jurisdiction
+- (a) the Family Court and the Youth Court; and
+- (b) the District Court sitting in its admiralty jurisdiction
 
 **document** means any of the following:
 
@@ -152,6 +160,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (b) may extend the operation of that provision.
 
 (3) A reference in this Act or in an enactment it amends to article 9 of the Bill of Rights 1688 is a reference to the ninth article of section 1 of the Bill of Rights 1688 so far as that article is part of the laws of New Zealand under [section 3(1)](../1988/112-imperial-laws-application-act-1988.md#DLM135084) and [Schedule 1](../1988/112-imperial-laws-application-act-1988.md#DLM135091) of the Imperial Laws Application Act 1988.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **court** paragraph (a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 5(1) **District Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM6052042"></a>
 
@@ -723,18 +738,20 @@ Parliamentary Privileges Act 1987 s 16(7) (Aust)
 
 [Legislature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/101-legislature-act-1908.md) [Legislature Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/106-legislature-amendment-act-1992.md)
 
-**Legislative history**
+**Reprints notes**
 
-2013-12-02 Introduction (Bill 179–1)
+### 1 General
 
-2013-12-11 First reading and referral to Privileges Committee
+This is a reprint of the Parliamentary Privilege Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-06-05 Reported from Privileges Committee (Bill 179–2)
+### 2 Legal status
 
-2014-07-22 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-07-30 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2014-08-07 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Office of the Clerk of the House of Representatives.
+### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
