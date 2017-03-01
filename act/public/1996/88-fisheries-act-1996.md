@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2017
+**Version as at:** 1 March 2017
 
 **Assent:** 13 August 1996
 
@@ -138,7 +138,7 @@ An Act—
 - (b) research on measures to mitigate the adverse effects of commercial fishing on protected species:
 - (c) the development of population management plans under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) and the [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110)
 
-**court** means a District Court or, where proceedings are commenced in the High Court, the High Court
+**court** means the District Court or, where proceedings are commenced in the High Court, the High Court
 
 **customary marine title group** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
@@ -624,6 +624,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **chief executive**: amended, on 9 September 1999, by [section 2(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **commercial fisher**: substituted, on 1 October 2004, by [section 3(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **conservation services**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **customary marine title group**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **deemed value**: inserted, on 9 September 1999, by [section 2(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **deemed value amount**: substituted, on 9 September 1999, by [section 2(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -3813,7 +3814,7 @@ Before making a recommendation under [section 77(1)](#DLM396558), the Minister m
 
 but any delay or failure to give that notification or make that record does not affect the imposition of the condition.
 
-(5) A commercial fisher who has requested a review under [section 80(2)](#DLM396585) or lodged an appeal under section 80(6) may, pending determination of the review or appeal, apply to a District Court for an order removing or amending a condition imposed under this section, and the court may make such an order subject to such sureties and conditions as the court may specify.
+(5) A commercial fisher who has requested a review under [section 80(2)](#DLM396585) or lodged an appeal under section 80(6) may, pending determination of the review or appeal, apply to the District Court for an order removing or amending a condition imposed under this section, and the court may make such an order subject to such sureties and conditions as the court may specify.
 
 (6) Despite subsection (2), the chief executive may—
 
@@ -3858,6 +3859,7 @@ whichever happens first.
 
 - Section 78: substituted, on 1 October 2001, by [section 14(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112192) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 78(2): amended, on 1 October 2004, by [section 31](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310907) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 78(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(12)(a): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)(ab): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 78(12)(b): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
@@ -3921,13 +3923,14 @@ then each of person A and person B commits an offence and is liable to the penal
 
 #### 78B Removal of conditions on other persons
 
-(1) A person who has had a condition imposed on his or her fishing permit under [section 78(2)](#DLM396562) in their capacity as a person included with a commercial fisher under section 78(11), or a person who has had a condition imposed under [section 78A(1)](#DLM396569), may apply to a District Court to have the condition removed either permanently or pending final determination of the application on the grounds that the situation relied upon under section 78(2) and (11) or section 78A(1) never existed or no longer exists.
+(1) A person who has had a condition imposed on his or her fishing permit under [section 78(2)](#DLM396562) in their capacity as a person included with a commercial fisher under section 78(11), or a person who has had a condition imposed under [section 78A(1)](#DLM396569), may apply to the District Court to have the condition removed either permanently or pending final determination of the application on the grounds that the situation relied upon under section 78(2) and (11) or section 78A(1) never existed or no longer exists.
 
 (2) In determining an application under subsection (1) totally or partially in favour of the applicant, the District Court may remove or amend the condition either totally or partially and on such sureties or conditions as the court considers appropriate.
 
 <details><summary>Amendment history</summary>
 
 - Section 78B: inserted, on 1 October 2001, by [section 14(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112192) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 78B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3946,7 +3949,7 @@ but any delay or failure to give that notification or make that record does not 
 
 (3) A fishing permit suspended under this section does not authorise any person to take any fish, aquatic life, or seaweed under the authority of that permit, but all other provisions of this Act continue to apply as if the fishing permit had not been suspended.
 
-(4) A commercial fisher who has requested a review under [section 80(2)](#DLM396585) or lodged an appeal under section 80(6) may, pending determination of the review or appeal, apply to a District Court for an order lifting any suspension imposed under this section, and the court may make such an order subject to such sureties and conditions as the court may specify.
+(4) A commercial fisher who has requested a review under [section 80(2)](#DLM396585) or lodged an appeal under section 80(6) may, pending determination of the review or appeal, apply to the District Court for an order lifting any suspension imposed under this section, and the court may make such an order subject to such sureties and conditions as the court may specify.
 
 (5) For the purposes of subsections (1) and (2), a person or entity is to be treated as a person included with the commercial fisher if the person or entity is—
 
@@ -3968,6 +3971,7 @@ but any delay or failure to give that notification or make that record does not 
 <details><summary>Amendment history</summary>
 
 - Section 79: substituted, on 1 October 2001, by [section 14(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112192) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 79(6)(a): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 79(6)(b): substituted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 
@@ -4031,7 +4035,7 @@ then each of person A and person B commits an offence and is liable to the penal
 - (b) whose permit has been suspended under [section 79A(1)](#DLM396579); or
 - (c) who has been refused a permit under [section 91(6)(c)](#DLM396924).
 
-(2) Such a person may apply to a District Court to—
+(2) Such a person may apply to the District Court to—
 
 - (a) direct that the suspension be removed, either permanently or pending the final determination of the application; or
 - (b) direct that the permit be issued,—
@@ -4046,6 +4050,7 @@ on the grounds that the situation relied upon under [section 79(1) and (5)](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 79B: inserted, on 1 October 2001, by [section 14(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112192) of the Fisheries Amendment Act 2001 (2001 No 65).
+- Section 79B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4073,9 +4078,9 @@ on the grounds that the situation relied upon under [section 79(1) and (5)](#DLM
 
 (5) The chief executive shall, if satisfied that a valid request for review has been received and sufficient information has been provided, conduct a review of the notification and, as soon as practicable, determine the matters that are the subject of the review and issue a new notification containing all matters specified in subsection (1) and incorporating the results of that determination.
 
-(6) Any commercial fisher who is dissatisfied with any new notification issued by the chief executive under subsection (5) may, within 20 working days after the date specified for the purpose in the notification of the decision, appeal to a District Court against the decision (which appeal may relate to any matters that were the subject of the commercial fisher's request for review) and the following provisions apply in relation to every such appeal:
+(6) Any commercial fisher who is dissatisfied with any new notification issued by the chief executive under subsection (5) may, within 20 working days after the date specified for the purpose in the notification of the decision, appeal to the District Court against the decision (which appeal may relate to any matters that were the subject of the commercial fisher's request for review) and the following provisions apply in relation to every such appeal:
 
-- (a) the appeal shall be commenced by way of an originating application under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992:
+- (a) the appeal shall be commenced by way of an originating application under [subpart 2](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6119663) of Part 20 of the District Court Rules 2014:
 - (b) the court—
   - (i) shall consider each of the matters to which the appeal relates; and
   - (ii) shall make a final determination in respect of each of those matters; and
@@ -4104,6 +4109,8 @@ on the grounds that the situation relied upon under [section 79(1) and (5)](#DLM
 - Section 80(1): substituted, on 1 October 2001, by [section 30(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39945) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 80(1A): inserted, on 1 October 2001, by [section 30(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39945) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 80(4): repealed (without coming into force), on 9 September 1999, by [section 86](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41011) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 80(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 80(6)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 80(8): substituted, on 1 October 2001, by [section 30(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39945) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
 </details>
@@ -5059,7 +5066,7 @@ The High Seas Permit Register must contain all the particulars required by regul
 
 (2) The chief executive must, within 14 days after the date of receipt of an application under subsection (1), confirm, reverse, or modify the decision under review.
 
-(3) If the applicant is dissatisfied with the chief executive's decision under subsection (2), the applicant may appeal to a District Court against the decision.
+(3) If the applicant is dissatisfied with the chief executive's decision under subsection (2), the applicant may appeal to the District Court against the decision.
 
 (4) The District Court may confirm, reverse, or modify the decision appealed against.
 
@@ -5076,6 +5083,7 @@ The High Seas Permit Register must contain all the particulars required by regul
 <details><summary>Amendment history</summary>
 
 - Section 106B: inserted, on 8 August 2014, by [section 5](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794416) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+- Section 106B(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7947,7 +7955,7 @@ The chief executive must not make an aquaculture decision in relation to—
 
 #### 186J Judicial review of aquaculture decision
 
-(1) Any person wishing to seek, under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, judicial review of an aquaculture decision must do so within 30 working days after the notification of the decision under section 186H(2)(a).
+(1) Any person wishing to seek, under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), judicial review of an aquaculture decision must do so within 30 working days after the notification of the decision under section 186H(2)(a).
 
 (2) The chief executive must notify the relevant regional council of—
 
@@ -7957,6 +7965,7 @@ The chief executive must not make an aquaculture decision in relation to—
 <details><summary>Amendment history</summary>
 
 - Section 186J: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186J(1): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 186J(1): amended, on 1 October 2011, by [section 11(1)](../2011/68-fisheries-amendment-act-2011.md#DLM3960753) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 186J(2): added, on 1 October 2011, by [section 11(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960753) of the Fisheries Amendment Act 2011 (2011 No 68).
 
@@ -8241,11 +8250,12 @@ If the chief executive grants an application to register a fish farmer, the chie
 
 #### 186X Appeal against suspension of fish farmer registration
 
-A District Court may at any time on application by a fish farmer whose registration is suspended under [section 269](#DLM399354) make an order lifting the suspension subject to any sureties and conditions specified by the court.
+The District Court may at any time on application by a fish farmer whose registration is suspended under [section 269](#DLM399354) make an order lifting the suspension subject to any sureties and conditions specified by the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 186X: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186X: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -8277,7 +8287,7 @@ A District Court may at any time on application by a fish farmer whose registrat
 
 #### 186Z Appeal against revocation of fish farmer registration
 
-(1) A fish farmer whose registration is revoked under [section 186Y](#DLM398336) may appeal to a District Court against the revocation.
+(1) A fish farmer whose registration is revoked under [section 186Y](#DLM398336) may appeal to the District Court against the revocation.
 
 (2) The District Court may—
 
@@ -8289,6 +8299,7 @@ A District Court may at any time on application by a fish farmer whose registrat
 <details><summary>Amendment history</summary>
 
 - Section 186Z: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186Z(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -8581,12 +8592,13 @@ In this subpart, unless the context otherwise requires,—
 
 (1) No civil or criminal proceedings are to be brought against the chief executive in respect of any decision of the chief executive under [section 186ZH](#DLM398360), [186ZHA](#DLM4077203), [186ZI](#DLM398362), [186ZIA](#DLM4077204), or [186ZM](#DLM4075831).
 
-(2) However, subsection (1) does not apply in relation to proceedings seeking, under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, judicial review of a decision by the chief executive.
+(2) However, subsection (1) does not apply in relation to proceedings seeking, under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104), judicial review of a decision by the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Section 186ZJ: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 186ZJ(1): amended, on 1 October 2011, by [section 21](../2011/68-fisheries-amendment-act-2011.md#DLM3960766) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZJ(2): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -11582,7 +11594,7 @@ Except as expressly otherwise provided in this Act, the Catch History Review Com
 
 (3) The Committee shall record its decisions in a register.
 
-(4) Every decision of the Committee shall be final unless challenged by an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972.
+(4) Every decision of the Committee shall be final unless challenged by an application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104).
 
 (5) Notwithstanding any other enactment or rule of law, a court shall not hear or determine, and no person shall make or commence, any application or other proceedings whatever in respect of a decision or purported decision of the Committee unless the application is, or the proceedings are, made or commenced within 90 days after the date of the decision or purported decision.
 
@@ -11593,6 +11605,7 @@ Except as expressly otherwise provided in this Act, the Catch History Review Com
 <details><summary>Amendment history</summary>
 
 - Section 293(2)(c): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 293(4): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 293(5): amended, on 1 October 2001, by [section 29](../2001/65-fisheries-amendment-act-2001.md#DLM112743) of the Fisheries Amendment Act 2001 (2001 No 65).
 
 </details>
@@ -11937,14 +11950,17 @@ The Minister may not give a notice under [section 296H](#DLM399525) unless the M
 A notice given under [section 296H](#DLM399525) must state—
 
 - (a) the date on which it takes effect, being a date no earlier than 30 days from the date on which the notice is given to the specified person; and
-- (b) that the specified person may, within the period specified in the notice, apply to a District Court for an order revoking the notice; and
+- (b) that the specified person may, within the period specified in the notice, apply to the District Court for an order revoking the notice; and
 - (c) that the notice will take effect—
-  - (i) if the person does not apply to a District Court, on the date specified in the notice; or
-  - (ii) if the person applies to a District Court and the application is dismissed, on the date the application is dismissed.
+  - (i) if the person does not apply to the District Court, on the date specified in the notice; or
+  - (ii) if the person applies to the District Court and the application is dismissed, on the date the application is dismissed.
 
 <details><summary>Amendment history</summary>
 
 - Section 296J: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296J(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 296J(c)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 296J(c)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -11952,7 +11968,7 @@ A notice given under [section 296H](#DLM399525) must state—
 
 #### 296K Right of appeal to District Court
 
-(1) A specified person may, within the period specified in a notice given under [section 296H](#DLM399525), apply to a District Court for an order revoking the notice.
+(1) A specified person may, within the period specified in a notice given under [section 296H](#DLM399525), apply to the District Court for an order revoking the notice.
 
 (2) On an application under this section, if a District Court Judge is not satisfied that the transfer of any property, rights, or obligations to the chief executive is necessary for the performance or exercise of the functions, duties, or powers for which the approved service delivery organisation is or was responsible, the District Court Judge must—
 
@@ -11962,6 +11978,7 @@ A notice given under [section 296H](#DLM399525) must state—
 <details><summary>Amendment history</summary>
 
 - Section 296K: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296K(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -11971,8 +11988,8 @@ A notice given under [section 296H](#DLM399525) must state—
 
 (1) A notice under [section 296H](#DLM399525) takes effect,—
 
-- (a) if the specified person does not apply to a District Court under [section 296K](#DLM399535), on the date stated in the notice as the date on which it takes effect; or
-- (b) if the specified person applies to a District Court and the person's application is dismissed, on the date the application is dismissed.
+- (a) if the specified person does not apply to the District Court under [section 296K](#DLM399535), on the date stated in the notice as the date on which it takes effect; or
+- (b) if the specified person applies to the District Court and the person's application is dismissed, on the date the application is dismissed.
 
 (2) On the date that the notice takes effect—
 
@@ -11984,6 +12001,8 @@ A notice given under [section 296H](#DLM399525) must state—
 <details><summary>Amendment history</summary>
 
 - Section 296L: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296L(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 296L(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -12208,7 +12227,7 @@ The Minister must record the prescribed demerit points under [section 296S](#DLM
 - (a) an objection to the recording of demerit points, accompanied by a statement of reasons, is received from the approved service delivery organisation within the stated 20-day period; and
 - (b) the Minister does not accept the objection.
 
-(2) The Minister may apply to a District Court for an order that the Minister may record the demerit points.
+(2) The Minister may apply to the District Court for an order that the Minister may record the demerit points.
 
 (3) The District Court must order the Minister to record the demerit points under [section 296S](#DLM399553) if the Minister establishes on the balance of probabilities that the organisation has not complied with the standards and specifications or the direction to which the notice under [section 296T](#DLM399555) relates.
 
@@ -12217,6 +12236,7 @@ The Minister must record the prescribed demerit points under [section 296S](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 296V: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296V(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -18950,6 +18970,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 12](../2016/104-statutes-amendment-act-2016.md#DLM6623803)
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Fisheries (Schedule 8) Order 2016 (LI 2016/145): [clauses 4](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418), [5](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872401)
 
