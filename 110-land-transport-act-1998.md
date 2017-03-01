@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 8 December 1998
 
@@ -136,7 +136,7 @@ An Act—
 
 **control**, in relation to a transport service or a proposed or approved taxi organisation, means direct or indirect control of the management of the whole or part of the transport service or taxi organisation by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service or taxi organisation that gives the person a significant influence on the operation of the whole or part of the service or organisation (whether or not other persons are also involved)
 
-**court** means a District Court
+**court** means the District Court
 
 **cruising** means driving repeatedly in the same direction over the same section of a road in a motor vehicle in a manner that—
 
@@ -505,7 +505,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **registered**, in relation to a vehicle, means registered under [Part 17](#DLM2214226)
 
-**Registrar**, in relation to the execution of a warrant of confiscation, means any Registrar of the High Court or of a District Court, as the case may require, and includes a Deputy Registrar
+**Registrar**, in relation to the execution of a warrant of confiscation, means any Registrar of the High Court or of the District Court, as the case may require, and includes a Deputy Registrar
 
 **the regulations** means regulations made under this Act and the regulations referred to in [section 218](#DLM435661)
 
@@ -741,6 +741,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **conclusive evidential breath-testing device**: repealed, on 29 December 2001, by [section 4(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 2(1) **control**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **controlled drug**: repealed (without coming into force), on 1 November 2009, by [section 4(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 2(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **cruising**: inserted, on 1 December 2009, by [section 4(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) **cumulative work day**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **cumulative work period**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -839,6 +840,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **registered medical practitioner**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **registered optometrist**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **Registrar**: inserted, on 1 December 2009, by [section 4(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 2(1) **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **rental service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **rental service licence**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **rental service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -2077,7 +2079,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 
 (4B) A person on whom a driver licence stop order is imposed must,—
 
-- (a) if the order is served in a way other than that described in [section 91B(1)(a)](#DLM5706322), deliver or post his or her driver licence to an employee or agent of the Ministry of Justice at an office of that Ministry or at a District Court:
+- (a) if the order is served in a way other than that described in [section 91B(1)(a)](#DLM5706322), deliver or post his or her driver licence to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court:
 - (b) if the order is served in the way described in [section 91B(1)(a)](#DLM5706322), surrender his or her driver licence to the employee or agent of the Ministry of Justice, or to the enforcement officer, who serves the order.
 
 (5) The Agency must, subject to [sections 82A](#DLM3805440), [83](#DLM434889), and [105(6A)](#DLM435080) and as soon as practicable after being satisfied that a person is entitled to apply for and be granted a driver licence,—
@@ -2106,6 +2108,7 @@ Despite [section 28(1)(g) and (4)](#DLM434559), the date of issue of a driver li
 - Section 30(4A)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 30(4B): inserted, on 1 November 2013, by [section 5(3)](../2011/31-land-transport-amendment-act-2011.md#DLM3556210) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 30(4B)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 30(5): substituted, on 10 May 2011, by [section 14](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231173) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -6047,7 +6050,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - (c) that the order will stay in effect until the defendant's obligation to pay the traffic fine is discharged by payment in full or remission in full, or until it is resolved; and
 - (d) that, immediately after the order takes effect, any driver licence held by the defendant, including any limited licence issued under [section 105](#DLM435080), is suspended until the driver licence stop order is cancelled in accordance with [section 91G](#DLM5706327) or terminated in accordance with [section 91H](#DLM5706328); and
 - (e) that if the order is served personally by an employee or agent of the Ministry of Justice or by an enforcement officer, the defendant must surrender any driver licence held by the defendant to that employee or agent or to that enforcement officer; and
-- (f) that if the order is served, but is not served personally, the defendant must post or deliver any driver licence held by the defendant to an employee or agent of the Ministry of Justice at an office of that Ministry or at a District Court; and
+- (f) that if the order is served, but is not served personally, the defendant must post or deliver any driver licence held by the defendant to an employee or agent of the Ministry of Justice at an office of that Ministry or at the District Court; and
 - (g) if the defendant does not hold a current driver licence when the order takes effect, that—
   - (i) the defendant is disqualified from holding or obtaining a driver licence (including any limited licence) until the driver licence stop order is cancelled in accordance with [section 91G](#DLM5706327) or terminated in accordance with section 91H; and
   - (ii) if the defendant is authorised to obtain a limited licence, the limited licence may not be issued by the Agency until the driver licence stop order is so cancelled or terminated.
@@ -6063,6 +6066,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 <details><summary>Amendment history</summary>
 
 - Section 91E: inserted, on 1 November 2013, by [section 7](../2011/31-land-transport-amendment-act-2011.md#DLM3556212) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 91E(3)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6337,7 +6341,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (3) The maximum number of applications that may be made under this section in respect of a suspended driver licence is 3.
 
-(4) A District Court may order that the driver licence be suspended for a further period not exceeding 28 days.
+(4) The District Court may order that the driver licence be suspended for a further period not exceeding 28 days.
 
 (5) A person whose driver licence has been suspended for a further period not exceeding 28 days by an order made under subsection (4) may appeal to the High Court against that order.
 
@@ -6348,6 +6352,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 <details><summary>Amendment history</summary>
 
 - Section 95A: inserted, on 10 May 2011, by [section 58](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231231) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 95A(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6595,7 +6600,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 
 (7) The Commissioner, the chief executive of the Ministry of Justice, or a Registrar, or an enforcement officer authorised for the purpose by the Commissioner, may enter into such arrangements with vehicle recovery service operators and storage providers as he or she thinks necessary for the purposes of this section.
 
-(8) For the purposes of subsection (7), **Registrar** means any Registrar of the High Court or of a District Court, as the case may require, and includes a Deputy Registrar.
+(8) For the purposes of subsection (7), **Registrar** means any Registrar of the High Court or of the District Court, as the case may require, and includes a Deputy Registrar.
 
 <details><summary>Amendment history</summary>
 
@@ -6605,6 +6610,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 97(6): substituted, on 1 December 2009, by [section 24(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095546) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 97(7): amended, on 1 December 2009, by [section 24(4)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095546) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 97(8): added, on 1 December 2009, by [section 24(5)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095546) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 97(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6790,7 +6796,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - (a) the court may accept a further application in respect of the same order if satisfied that the application is supported by relevant evidence that was not available when the previous application was heard; but
 - (b) otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
-(5) If the disqualification was ordered by a District Court, every application under this section concerning that disqualification must be made to a District Court Judge.
+(5) If the disqualification was ordered by the District Court, every application under this section concerning that disqualification must be made to a District Court Judge.
 
 (6) If a court makes an order under this section and the person to whom it applies is, before the end of the period for which the original order of disqualification was made, convicted of an offence for which the applicant is liable for disqualification, the court must, whether or not it imposes a penalty for that offence, order that the applicant be disqualified from holding or obtaining a driver licence for the balance of the disqualification period specified in the original order.
 
@@ -6811,6 +6817,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - Section 99(3)(b): amended, on 16 January 2006, by [section 53(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(3)(c): amended, on 16 January 2006, by [section 53(6)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(3)(d): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 99(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 99(5): amended, on 16 January 2006, by [section 53(7)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -7058,7 +7065,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
   - (iv) such other matters as may be necessary to limit the order to alleviating the hardship which was alleged and proved; and
 - (b) may specify in the order such other matters as the court thinks fit.
 
-(4) If the application relates to a disqualification order made by a District Court, the application must be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
+(4) If the application relates to a disqualification order made by the District Court, the application must be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
 
 (5) If an application under this section is refused,—
 
@@ -7096,6 +7103,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 <details><summary>Amendment history</summary>
 
 - Section 105(2)(ab): inserted, on 10 May 2011, by [section 66(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231242) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 105(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 105(6): substituted, on 23 July 2011, by [section 11(1)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(6A): inserted, on 10 May 2011, by [section 66(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231242) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 105(7)(a): amended, on 23 July 2011, by [section 11(2)](../2011/31-land-transport-amendment-act-2011.md#DLM3556237) of the Land Transport Amendment Act 2011 (2011 No 31).
@@ -7113,7 +7121,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 #### 106 General right of appeal to District Court
 
-(1) Any person who is dissatisfied with any decision made under this Act by the Agency in respect of the grant, issue, revocation, or suspension of a land transport document sought or held by that person may appeal to a District Court against that decision.
+(1) Any person who is dissatisfied with any decision made under this Act by the Agency in respect of the grant, issue, revocation, or suspension of a land transport document sought or held by that person may appeal to the District Court against that decision.
 
 (2) The court may confirm, reverse, or modify the decision appealed against.
 
@@ -7121,13 +7129,15 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 (4) Even though an appeal under this section may have been determined in favour of the appellant, the Agency may, subject to the like right of appeal, refuse to deal with in accordance with the provisions of this Act the matter of the grant, issue, revocation, or suspension of the land transport document concerned on any sufficient grounds supported by facts or evidence discovered since the hearing of the appeal.
 
-(5) Subsection (1) does not apply if a right of appeal to a District Court against the decision concerned is conferred by some other section of this Act.
+(5) Subsection (1) does not apply if a right of appeal to the District Court against the decision concerned is conferred by some other section of this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 106(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 106(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 106(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 106(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 106(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7135,12 +7145,12 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 #### 107 Appeals against court orders relating to disqualification or grant of limited licence, and deferral of disqualification
 
-(1) A person who has been disqualified by order of a District Court from holding or obtaining a driver licence may appeal to the High Court against a decision of a District Court by—
+(1) A person who has been disqualified by order of the District Court from holding or obtaining a driver licence may appeal to the High Court against a decision of the District Court by—
 
 - (a) refusing to grant the person a limited licence; or
 - (b) refusing to reduce the person's disqualification.
 
-(2) If it thinks fit, a District Court may, on an application by a person who has appealed to the High Court under subsection (1) or [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, defer the operation of the disqualification order pending the determination of the appeal.
+(2) If it thinks fit, the District Court may, on an application by a person who has appealed to the High Court under subsection (1) or [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, defer the operation of the disqualification order pending the determination of the appeal.
 
 (2A) If the District Court refuses to defer the operation of the disqualification order pending the appeal, the person who applied for the disqualification order to be deferred may appeal to the High Court against that decision of the District Court.
 
@@ -7153,7 +7163,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3360379) of Part 6 of the Criminal Procedure Act 2011 applies with the necessary modifications, as if it were an appeal under that section.
 
-(4) If an application is made to the Court of Appeal for leave to appeal to that court against a sentence of a District Court or the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the determination of the appeal.
+(4) If an application is made to the Court of Appeal for leave to appeal to that court against a sentence of the District Court or the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the determination of the appeal.
 
 (5) If any such appeal to the High Court or Court of Appeal is allowed, whether in whole or in part, the Registrar of the High Court must notify the Agency of the result of the appeal.
 
@@ -7164,12 +7174,15 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 <details><summary>Amendment history</summary>
 
 - Section 107(1): substituted, on 22 June 2005, by [section 60](../2005/77-land-transport-amendment-act-2005.md#DLM352945) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 107(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 107(2): substituted, on 22 June 2005, by [section 60](../2005/77-land-transport-amendment-act-2005.md#DLM352945) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 107(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 107(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107(2A): inserted, on 22 June 2005, by [section 60](../2005/77-land-transport-amendment-act-2005.md#DLM352945) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 107(2B): inserted, on 22 June 2005, by [section 60](../2005/77-land-transport-amendment-act-2005.md#DLM352945) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 107(2B): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 107(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 107(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -7183,7 +7196,7 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 - (a) has unsuccessfully applied to the Agency for an order under [section 100](#DLM435064); and
 - (b) considers that the Agency should have made an order under that section,—
 
-that person may appeal to a District Court against the refusal of the Agency to make that order.
+that person may appeal to the District Court against the refusal of the Agency to make that order.
 
 (2) In determining the appeal, the court may—
 
@@ -7193,6 +7206,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 <details><summary>Amendment history</summary>
 
 - Section 108 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 108(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 108(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 108(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 108(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -7204,7 +7218,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 #### 109 Appeal against refusal of Agency to remove suspension of driver licence
 
-(1) A person who unsuccessfully appeals to the Agency under [section 101](#DLM435069) may, on any grounds set out in subsection (1) of that section, appeal to a District Court against the decision under that section.
+(1) A person who unsuccessfully appeals to the Agency under [section 101](#DLM435069) may, on any grounds set out in subsection (1) of that section, appeal to the District Court against the decision under that section.
 
 (2) The court must determine the appeal on 1 or more of the grounds set out in subsection (1) or subsection (5) of [section 101](#DLM435069) and may not consider any other grounds.
 
@@ -7216,6 +7230,7 @@ that person may appeal to a District Court against the refusal of the Agency to 
 <details><summary>Amendment history</summary>
 
 - Section 109 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 109(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 109(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 109(3)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -7225,9 +7240,9 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 #### 110 Appeal against refusal of Police to direct release of impounded vehicle
 
-(1) A person who unsuccessfully appeals to an enforcement officer under [section 102](#DLM435070) may, on any grounds set out in subsection (1) of that section, appeal to a District Court against the decision under that section.
+(1) A person who unsuccessfully appeals to an enforcement officer under [section 102](#DLM435070) may, on any grounds set out in subsection (1) of that section, appeal to the District Court against the decision under that section.
 
-(1A) If a person fails to lodge an appeal under [section 102](#DLM435070) within the time specified, the person may, if an enforcement officer agrees, appeal to a District Court.
+(1A) If a person fails to lodge an appeal under [section 102](#DLM435070) within the time specified, the person may, if an enforcement officer agrees, appeal to the District Court.
 
 (1B) An enforcement officer may agree in writing to an appeal under subsection (1A) if the enforcement officer is satisfied that there are exceptional circumstances that prevented the filing of the appeal within the time specified under [section 102(2)](#DLM435070).
 
@@ -7242,7 +7257,9 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 <details><summary>Amendment history</summary>
 
+- Section 110(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 110(1A): inserted, on 1 December 2009, by [section 28](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095554) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 110(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 110(1B): inserted, on 1 December 2009, by [section 28](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095554) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 110(2): amended, on 2 May 2003, by [section 10(1)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187888) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 110(3): substituted, on 2 May 2003, by [section 10(2)](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187888) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
@@ -7253,16 +7270,19 @@ that person may appeal to a District Court against the refusal of the Agency to 
 
 #### 111 Procedure
 
-(1) Every appeal under this Act to a District Court must be brought, by way of originating application, not later than 28 days after the date on which the appellant was notified of the decision appealed against, or within such further period as the District Court may allow.
+(1) Every appeal under this Act to the District Court must be brought, by way of originating application, not later than 28 days after the date on which the appellant was notified of the decision appealed against, or within such further period as the District Court may allow.
 
-(2) In dealing with an appeal under this Act, a District Court may hear all evidence tendered and representations made by or on behalf of any party to the appeal that the court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in that court.
+(2) In dealing with an appeal under this Act, the District Court may hear all evidence tendered and representations made by or on behalf of any party to the appeal that the court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in that court.
 
-(3) Every such appeal must be made and determined in accordance with the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of court made under that Act, but the application of that Act and those rules is subject to the other provisions of this section.
+(3) Every such appeal must be made and determined in accordance with the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the rules of court made under that Act, but the application of that Act and those rules is subject to the other provisions of this section.
 
 (4) Subject to [sections 107](#DLM435084), [111A](#DLM435093), and [111B](#DLM435094), the decision of the District Court on any appeal under this Act is final.
 
 <details><summary>Amendment history</summary>
 
+- Section 111(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 111(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 111(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 111(4): amended, on 1 October 2007, by [section 61(2)](#DLM352946) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 </details>
@@ -8210,7 +8230,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 
 (1B) In the absence of proof to the contrary, it is presumed that proceedings for an offence against [Part 6A](#DLM434857) or [6B](#DLM434871) have been commenced by a person authorised to do so under subsection (1A).
 
-(2) A District Court presided over by 2 or more Justices of the Peace or 1 or more Community Magistrates has jurisdiction in respect of any category 1 offence under [Part 5](#DLM434634) or [Part 6](#DLM434690), or under any regulations made under this Act (other than regulations relating to heavy motor vehicles).
+(2) The District Court presided over by 2 or more Justices of the Peace or 1 or more Community Magistrates has jurisdiction in respect of any category 1 offence under [Part 5](#DLM434634) or [Part 6](#DLM434690), or under any regulations made under this Act (other than regulations relating to heavy motor vehicles).
 
 1962 No 135 [s 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -8220,6 +8240,7 @@ whether or not (in the case of a person referred to in paragraph (b) or paragrap
 - Section 135(1): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 135(1A): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 135(1B): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 135(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 135(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -8900,7 +8921,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
   - (xix) specify requirements for a rental service including a register of vehicles and hirers, details to be included in a rental service agreement, insurance requirements, the ability of rental service licence holders to charge hirers for fees incurred from owner-liability offences, and any requirements that rental service operators must comply with when charging for owner-liability offence fees:
   - (xx) provide for the approval of qualifications and specify conditions for the safe use of traction engines:
 - (c) provide for the appointment or approval of persons or organisations who are to carry out inspections, tests, certify things, issue licences or other documents, and provide other services under this Act:
-- (d) set out the procedure for appeals under this Act to a District Court or apply (with such modifications as may be specified in the rules) a procedure for appeals to a District Court under any other enactment.
+- (d) set out the procedure for appeals under this Act to the District Court or apply (with such modifications as may be specified in the rules) a procedure for appeals to the District Court under any other enactment.
 
 1993 No 88 s 6
 
@@ -8927,6 +8948,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 158(b)(xviii): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)(xix): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 158(b)(xx): added, on 22 June 2005, by [section 76(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352970) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 158(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -11558,7 +11580,7 @@ The Registrar may, in accordance with regulations made under this Part,—
 
 #### 267 Appeal to District Court
 
-(1) A person may appeal to a District Court against a specified decision made under this Part by the Registrar or an enforcement officer if the person—
+(1) A person may appeal to the District Court against a specified decision made under this Part by the Registrar or an enforcement officer if the person—
 
 - (a) is a person in respect of whom the decision was made; and
 - (b) is dissatisfied with the decision.
@@ -11577,6 +11599,7 @@ The Registrar may, in accordance with regulations made under this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 267: inserted, on 1 May 2011, by [section 32(14)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 267(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -12278,6 +12301,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 16](../2016/104-statutes-amendment-act-2016.md#DLM6623825)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
