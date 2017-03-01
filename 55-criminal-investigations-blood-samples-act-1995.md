@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2016-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 February 2016
+**Version as at:** 1 March 2017
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -84,7 +84,7 @@ An Act—
 
 **buccal sample** means a sample of epithelial cells from inside the mouth taken by a device, or provided by other means, approved for the purpose under [section 4B(1)(b)](#DLM369031)
 
-**charged**, in relation to a person, means that a charging document charging the person with an offence has been filed in a District Court (including in relation to proceedings in the Youth Court)
+**charged**, in relation to a person, means that a charging document charging the person with an offence has been filed in the District Court (including in relation to proceedings in the Youth Court)
 
 **child** means a person of or over the age of 10 years but under the age of 14 years
 
@@ -94,7 +94,7 @@ An Act—
 
 **conviction** includes—
 
-- (a) a finding, by a Youth Court, that a charge against a young person is proved; and
+- (a) a finding, by the Youth Court, that a charge against a young person is proved; and
 - (b) an acquittal on account of insanity; and
 - (c) the dismissal of a charge on account of insanity; and
 - (d) a finding that the person is unfit to stand trial;—
@@ -114,7 +114,7 @@ and **convicted** has a corresponding meaning
 
 **detained under a sentence of imprisonment** has the meaning given to it by [section 4A](#DLM369024)
 
-**District Court**, in [sections 6(2)(b)(vii)](#DLM369042), [7(b)(viii)](#DLM369045), [13(1)](#DLM369067), [14(1)(a)](#DLM369070), [15(1)](#DLM369071), [16(1)](#DLM369072), and [18(1) and (3)(b)(vii)](#DLM369087), includes a Youth Court if the suspect or respondent is subject to the Youth Court's jurisdiction
+**District Court**, in [sections 6(2)(b)(vii)](#DLM369042), [7(b)(viii)](#DLM369045), [13(1)](#DLM369067), [14(1)(a)](#DLM369070), [15(1)](#DLM369071), [16(1)](#DLM369072), and [18(1) and (3)(b)(vii)](#DLM369087), includes the Youth Court if the suspect or respondent is subject to the Youth Court's jurisdiction
 
 **DNA profile**, in relation to any person, means information derived from an analysis of a sample of genetic material obtained from that person, being information—
 
@@ -211,8 +211,10 @@ whichever is the later
 - Section 2(1) **bodily sample** or **sample**: inserted, on 15 April 2004, by [section 5(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **buccal sample**: inserted, on 15 April 2004, by [section 5(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **charged**: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 2(1) **charged**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **child**: inserted, on 15 April 2004, by [section 5(2)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **compulsion order**: amended, on 15 April 2004, by [section 5(3)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) **conviction** paragraph (a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **conviction** paragraph (c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(1) **conviction** paragraph (c): amended, on 1 September 2004, by [section 50(2)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 2(1) **conviction** paragraph (d): added, on 1 September 2004, by [section 50(2)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224533) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
@@ -221,6 +223,7 @@ whichever is the later
 - Section 2(1) **databank compulsion order**: repealed, on 15 April 2004, by [section 5(4)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **detained under a sentence of imprisonment**: inserted, on 15 April 2004, by [section 5(5)](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221447) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) **District Court**: inserted, on 5 December 2011, by [section 32](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829291) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 2(1) **District Court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **home detention**: repealed, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 2(1) **imprisonable offence**: inserted, on 5 December 2011, by [section 32](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829291) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) **independent adult**: substituted, on 6 September 2010, by [section 4(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829227) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
@@ -1506,9 +1509,9 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 - (ab) any DNA profile derived from a bodily sample taken from a person under [Part 2B](#DLM3219800) if—
   - (i) that person is convicted of the triggering offence, or of a related imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule (unless the conviction is subsequently quashed); and
   - (ii) the offence of which the person is convicted is an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule; and
-  - (iii) in the case of a person who was a young person on the date of the offence, a sentence of imprisonment or of a non-custodial nature is imposed for the offence or a Youth Court makes an order under [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989:
+  - (iii) in the case of a person who was a young person on the date of the offence, a sentence of imprisonment or of a non-custodial nature is imposed for the offence or the Youth Court makes an order under [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989:
 - (ac) any DNA profile derived from a bodily sample taken from a young person under [Part 2B](#DLM3219800) if—
-  - (i) a Youth Court made an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Children, Young Persons, and Their Families Act 1989 discharging the charge relating to the offence after finding that the offence was proved; and
+  - (i) the Youth Court made an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Children, Young Persons, and Their Families Act 1989 discharging the charge relating to the offence after finding that the offence was proved; and
   - (ii) the offence in relation to which the order was made is a relevant offence, or a related offence:
 - (b) subject to [section 36](#DLM369278), any DNA profile derived from a bodily sample taken from any person pursuant to this Part.
 
@@ -1520,7 +1523,9 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 - Section 26(ab): inserted, on 6 September 2010, by [section 8(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829259) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 26(ab)(i): amended, on 5 December 2011, by [section 45(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829310) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 26(ab)(ii): amended, on 5 December 2011, by [section 45(3)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829310) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26(ab)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26(ac): inserted, on 6 September 2010, by [section 8(2)](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829259) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26(ac)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26(ac)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 26(b): amended, on 15 April 2004, by [section 6](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM221481) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
@@ -1536,24 +1541,24 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
 - (a) the person was a young person on the date of the offence; and
 - (b) any of the following applies:
-  - (i) a Youth Court made an order under 1 or more of paragraphs (a) to (n) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989; or
-  - (ii) a Youth Court made an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 but no court imposed a sentence of imprisonment for the offence; or
-  - (iii) a District Court (rather than a Youth Court) convicted the person of the offence but did not impose a sentence of imprisonment.
+  - (i) the Youth Court made an order under 1 or more of paragraphs (a) to (n) of [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989; or
+  - (ii) the Youth Court made an order under [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 but no court imposed a sentence of imprisonment for the offence; or
+  - (iii) the District Court (rather than the Youth Court) convicted the person of the offence but did not impose a sentence of imprisonment.
 
 (3) In the case of a profile stored under [section 26(ac)](#DLM369247), the storage of the profile is subject to subsection (4) if—
 
 - (a) the person was a young person on the date of the offence; and
-- (b) a Youth Court made an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Children, Young Persons, and Their Families Act 1989 discharging the charge relating to the offence after finding that the offence was proved.
+- (b) the Youth Court made an order under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) of the Children, Young Persons, and Their Families Act 1989 discharging the charge relating to the offence after finding that the offence was proved.
 
 (4) The retention periods and effect of certain subsequent offences are as follows:
 
 | **Sentence or order** | **Retention period for order or conviction** | **Retention period for subsequent offence** |
 | --- | --- | --- |
-| [Section 26(a) or (ab)](#DLM369247): [section 283(a) to (n)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order made by a Youth Court | 10 years after date of that [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
-| [Section 26(a) or (ab)](#DLM369247): [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order made by a Youth Court but no imprisonment | 10 years after date of [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
-| [Section 26(a) or (ab)](#DLM369247): convicted by a District Court but no imprisonment | 10 years after date of conviction | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
+| [Section 26(a) or (ab)](#DLM369247): [section 283(a) to (n)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order made by the Youth Court | 10 years after date of that [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
+| [Section 26(a) or (ab)](#DLM369247): [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order made by the Youth Court but no imprisonment | 10 years after date of [section 283(o)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
+| [Section 26(a) or (ab)](#DLM369247): convicted by the District Court but no imprisonment | 10 years after date of conviction | If a [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 10-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the 10-year period. |
 | [Section 26(ac)](#DLM369247): [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order made after offence proved | 4 years after date of [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order | If a [section 283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) order is subsequently made during that 4-year period, a further retention period of 10 years applies and runs concurrently with the 4-year period. |
-|  |  | If the person is subsequently convicted by a District Court without imprisonment during that 4-year period, a further retention period of 10 years applies and runs concurrently with the 4-year period. |
+|  |  | If the person is subsequently convicted by the District Court without imprisonment during that 4-year period, a further retention period of 10 years applies and runs concurrently with the 4-year period. |
 |  |  | If another [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) order is subsequently made during that 4-year period after the offence is proved, a further retention period of 4 years applies and runs concurrently with the first 4-year period. |
 
 (5) A person's DNA profile stored under [section 26](#DLM369247) may, unless otherwise provided by this Act, be stored indefinitely on a DNA profile databank if any of the following apply:
@@ -1567,7 +1572,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
   During a 10-year period for a section 283 order, another section 283 order is made against the person or a conviction (with or without imprisonment) is entered against the person by any court.
 
-  During a 10-year period for a conviction by a District Court, a section 283 order is made against the person or another conviction (with or without imprisonment) is entered against the person by any court.
+  During a 10-year period for a conviction by the District Court, a section 283 order is made against the person or another conviction (with or without imprisonment) is entered against the person by any court.
 
   During a 4-year retention period for a section 282 order, 2 further section 282 orders are made against the person.
 
@@ -1584,7 +1589,13 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 6 September 2010, by [section 9](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301426) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26A(2)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 26A(2)(b)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 26A(2)(b)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 26A(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26A(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 26A(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 26A(5)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26A(6): added, on 5 December 2011, by [section 46](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829311) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
@@ -1597,7 +1608,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
 - (a) before the commencement of this section,—
   - (i) a DNA profile of the person was taken and stored on a DNA databank under [Part 2](#DLM369033) when the person was a young person; and
-  - (ii) a Youth Court made an order in relation to the person under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) or [283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 in relation to an offence but no court imposed a sentence of imprisonment for the offence; and
+  - (ii) the Youth Court made an order in relation to the person under [section 282](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153435) or [283](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153436) of the Children, Young Persons, and Their Families Act 1989 in relation to an offence but no court imposed a sentence of imprisonment for the offence; and
 - (b) within 10 years after the date of that order, the person is not convicted of an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule.
 
 (2) The person’s DNA profile must be removed from the DNA databank and destroyed if the person applies in writing to the Commissioner requesting the removal of the profile.
@@ -1605,6 +1616,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 <details><summary>Amendment history</summary>
 
 - Section 26B: inserted, on 6 September 2010, by [section 9](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301426) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26B(1)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26B(1)(b): amended, on 5 December 2011, by [section 47](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM2301440) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
 </details>
@@ -4179,6 +4191,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Criminal Investigations (Bodily Samples) Amendment Act 2015](../2015/98-criminal-investigations-bodily-samples-amendment-act-2015.md#DLM6602702) (2015 No 98)
 
