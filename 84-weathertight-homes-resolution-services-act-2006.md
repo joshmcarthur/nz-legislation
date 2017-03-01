@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Weathertight Homes Resolution Services Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2016-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 18 December 2006
 
@@ -241,7 +241,7 @@ In this Act, unless the context otherwise requires,—
 **court of competent jurisdiction** means—
 
 - (a) a High Court; or
-- (b) a District Court, if the amount claimed or in issue does not exceed the amount to which the jurisdiction of the District Court is limited in civil cases
+- (b) the District Court, if the amount claimed or in issue does not exceed the amount to which the jurisdiction of the District Court is limited in civil cases
 
 **cross-lease complex** means a complex containing dwellinghouses held under the arrangement commonly referred to as a cross-lease title
 
@@ -251,7 +251,7 @@ In this Act, unless the context otherwise requires,—
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (except any justice provisions)
 
-**Disputes Tribunal** means a Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988
+**Disputes Tribunal** means the Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988
 
 **dwellinghouse**—
 
@@ -372,7 +372,9 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 8 **civil proceedings** paragraph (b): amended, on 23 July 2011, by [section 6](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3669203) of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 8 **court of competent jurisdiction** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8 **damages**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
+- Section 8 **Disputes Tribunal**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8 **general damages**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 **mental distress**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 **relevant mental distress**: inserted, on 29 August 2007, by [section 6](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967860) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
@@ -587,7 +589,7 @@ The representative of some or all of the owners of dwellinghouses in a multi-uni
 (6) Subsection (5) overrides anything to the contrary in—
 
 - (a) the constitution of a flat-owning or office-owning company; or
-- (b) the lease of any dwellinghouse in a cross-lease complex; or
+- (b) the lease of any dwellinghouse in a cross-lease complex.
 - (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
@@ -940,7 +942,7 @@ An assessor's report may be an eligibility assessor's report or a full assessor'
 - (b) the nature and extent of the damage caused by the water penetrating the multi-unit complex (whether damage to dwellinghouses or damage to common areas, but not including damage to parts of the complex that are neither a dwellinghouse nor a common area); and
 - (c) the work needed to repair the damage; and
 - (d) the work needed to make weathertight the dwellinghouses and common areas in the multi-unit complex (both in relation to the deficiencies that enabled the damage to occur and in relation to any deficiencies that are likely in future to enable damage to be caused to dwellinghouses or common areas by water penetrating them); and
-- (e) the estimated cost of the work referred to in paragraphs (c) and (d)); and
+- (e) the estimated cost of the work referred to in paragraphs (c) and (d); and
 - (f) the persons who should be parties to the claim.
 
 (4) If the report states that the claim meets the criteria in [section 17](#DLM403942), the report must also state the assessor's view on—
@@ -1284,7 +1286,7 @@ Within 20 working days after receiving the copy of an assessor's report stating 
 
 - (a) an arbitration that has already commenced; or
 - (b) proceedings initiated by the claimant (including by way of counterclaim) by way of—
-  - (i) proceedings in a court or a Disputes Tribunal; or
+  - (i) proceedings in a court or the Disputes Tribunal; or
   - (ii) proceedings under [section 177](../2004/72-building-act-2004.md#DLM307374) of the Building Act 2004.
 
 (6) Subsection (5) does not limit the power of any party to apply for proceedings to be transferred to adjudication under [section 120](#DLM404174) or agree that they be transferred under [section 121](#DLM404175).
@@ -1300,6 +1302,12 @@ Within 20 working days after receiving the copy of an assessor's report stating 
 - (b) the work needed to make the dwellinghouse concerned weathertight and repair the damage in respect of which the claim is brought has been done, and the claimant holds receipts for all payments required to be made for that work.
 
 2002 No 47 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(5)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM404102"></a>
 
@@ -1725,9 +1733,15 @@ If, in any particular case, no application has yet been made to the tribunal to 
 
 (3) If any agreed terms of settlement include a requirement that a party to the claim pay money to the claimant, [sections 97](#DLM404145) and [98](#DLM404146) apply to that requirement as if it were imposed by a determination of the tribunal.
 
-(4) This section applies, despite [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, even if the amount at issue (whether on balance of account or otherwise) is more than $200,000.
+(4) This section applies, despite [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016, even if the amount at issue (whether on balance of account or otherwise) is more than $350,000.
 
 2002 No 47 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 87(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM404132"></a>
 
@@ -1837,21 +1851,30 @@ If, in any particular case, no application has yet been made to the tribunal to 
 
 (2) An appeal must be filed in—
 
-- (a) the District Court if the amount at issue does not exceed $200,000; and
-- (b) the High Court if the amount at issue exceeds $200,000.
+- (a) the District Court if the amount at issue does not exceed $350,000; and
+- (b) the High Court if the amount at issue exceeds $350,000.
 
 (3) For the purposes of subsection (2), the amount at issue in relation to a determination is—
 
 - (a) the amount of any money required to be paid under the determination by the person filing the appeal (including any amount determined under [section 90(2)](#DLM404136)); or
 - (b) if the appeal relates to a determination in which the tribunal has declined to require payment of any amount of money (or money's worth in terms of [section 90(2)](#DLM404136)) to a claimant, or has required payment of an amount of money (or money's worth in terms of section 90(2)) that is less than the amount claimed by the claimant, the amount claimed unsuccessfully by the claimant.
 
-(4) A claimant may abandon so much of a claim to which an appeal relates as exceeds $200,000 in order to bring the appeal within the jurisdiction of the District Court.
+(4) A claimant may abandon so much of a claim to which an appeal relates as exceeds $350,000 in order to bring the appeal within the jurisdiction of the District Court.
 
-(5) If an appeal is commenced by a person who is required to pay money to a party to a claim, the person may bring the appeal within the jurisdiction of the District Court by paying the other person the difference between the amount required to be paid under the determination and $200,000.
+(5) If an appeal is commenced by a person who is required to pay money to a party to a claim, the person may bring the appeal within the jurisdiction of the District Court by paying the other person the difference between the amount required to be paid under the determination and $350,000.
 
 (6) [Section 182](../2004/72-building-act-2004.md#DLM307380) of the Building Act 2004 does not apply to an appeal under this section.
 
 2002 No 47 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 93(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 93(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 93(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 93(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM404141"></a>
 
@@ -1908,7 +1931,7 @@ A party to the adjudication must comply with a determination of the tribunal.
 
 (1) Every determination of the tribunal must be treated as an order of the District Court, and, subject to this section, may be enforced accordingly.
 
-(2) If application is made to a District Court for the issue of any process to enforce a determination of the tribunal provided for by [section 90(2)](#DLM404136) (determining an amount of money that is payable by a person required to take any action other than the payment of money), the Registrar must give written notice of the application to the party against whom enforcement is sought.
+(2) If application is made to the District Court for the issue of any process to enforce a determination of the tribunal provided for by [section 90(2)](#DLM404136) (determining an amount of money that is payable by a person required to take any action other than the payment of money), the Registrar must give written notice of the application to the party against whom enforcement is sought.
 
 (3) If that party does not file in the court, within 10 working days after receiving notice of the application, a notice of objection, the order may, after the expiry of that period, be enforced under subsection (1).
 
@@ -1916,9 +1939,16 @@ A party to the adjudication must comply with a determination of the tribunal.
 
 (5) If the party against whom enforcement is sought files the notice referred to in subsection (3) within the 10-working-day period specified in subsection (3), the District Court must determine the matter.
 
-(6) This section applies, despite [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, even if the amount at issue (whether on balance of account or otherwise) is more than $200,000.
+(6) This section applies, despite [section 74](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016, even if the amount at issue (whether on balance of account or otherwise) is more than $350,000.
 
 2002 No 47 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 98(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 98(6): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM404147"></a>
 
@@ -1932,9 +1962,15 @@ A party to the adjudication must comply with a determination of the tribunal.
 
 (4) A certificate signed by a member and to the effect that a copy of that kind is a true copy of the record or paper to which the certificate relates is, in the absence of proof to the contrary, sufficient evidence that the copy is a true copy of that record or paper.
 
-(5) **Relevant fee**, in relation to the public inspection, or to the supply of a true copy, of a record or paper, under this section, means the fee (if any) prescribed by regulations made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) as payable in respect of civil proceedings under that Act or other Acts for the search of a document, or for a copy of any notes, judgment, or order, or of any other document, respectively.
+(5) **Relevant fee**, in relation to the public inspection, or to the supply of a true copy, of a record or paper, under this section, means the fee (if any) prescribed by regulations made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) as payable in respect of civil proceedings under that Act or other Acts for the search of a document, or for a copy of any notes, judgment, or order, or of any other document, respectively.
 
 2002 No 47 [s 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 99(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM404149"></a>
 
@@ -2214,7 +2250,7 @@ Any notice or any other document required to be served on, or given to, any pers
 
 #### 119 Transfer of claim to court
 
-The tribunal may order a claim to be transferred to a District Court or the High Court in its ordinary civil jurisdiction if, in the tribunal's view, it is more appropriate for a court to determine the claim for all or any of the following reasons:
+The tribunal may order a claim to be transferred to the District Court or the High Court in its ordinary civil jurisdiction if, in the tribunal's view, it is more appropriate for a court to determine the claim for all or any of the following reasons:
 
 - (a) the claim presents undue complexity:
 - (b) the claim presents a novel claim:
@@ -2222,11 +2258,17 @@ The tribunal may order a claim to be transferred to a District Court or the High
 
 2002 No 47 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 119: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM404174"></a>
 
 #### 120 Transfer of proceedings from court
 
-(1) If proceedings relating to a claim have been commenced in a District Court, a District Court Judge may, on the application of any party, or on the Judge's own motion, order that the proceedings be transferred to adjudication.
+(1) If proceedings relating to a claim have been commenced in the District Court, a District Court Judge may, on the application of any party, or on the Judge's own motion, order that the proceedings be transferred to adjudication.
 
 (2) If proceedings relating to a claim have been commenced in the High Court, a High Court Judge may, on the application of any party or on the Judge's own motion, order that the proceedings be transferred to adjudication.
 
@@ -2238,6 +2280,12 @@ The tribunal may order a claim to be transferred to a District Court or the High
 - (b) the Judge making the order believes that the transfer is in the best interests of justice.
 
 2002 No 47 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 120(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM404175"></a>
 
@@ -2307,18 +2355,27 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <a id="DLM404179"></a>
 
-#### 125 Rules of Court: District Courts
+#### 125 Rules of Court: District Court
 
-(1) In addition to all other powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may, by Order in Council, make rules regulating the practice and procedure of District Courts in proceedings under this Act.
+(1) In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may, by Order in Council, make rules regulating the practice and procedure of the District Court in proceedings under this Act.
 
 (2) Rules may be made under subsection (1) only with the concurrence of—
 
 - (a) the Chief District Court Judge; and
-- (b) 2 or more members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 of whom at least 1 is a District Court Judge.
+- (b) 2 or more members of the Rules Committee established under [section 155](../2016/48-senior-courts-act-2016.md#DLM5759511) of the Senior Courts Act 2016 of whom at least 1 is a District Court Judge.
 
-(3) In the absence of any rules under this section, or in any situation not covered by any of those rules, the rules in relation to civil proceedings for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) apply, with all necessary modifications, to proceedings under this Act.
+(3) In the absence of any rules under this section, or in any situation not covered by any of those rules, the rules in relation to civil proceedings for the time being in force under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) apply, with all necessary modifications, to proceedings under this Act.
 
 2002 No 47 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 125 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 125(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 125(2)(b): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 125(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM3913709"></a>
 
@@ -3405,7 +3462,7 @@ In [section 166](#DLM6786335), **affected claimant** means a person to whom the 
 
 [s 5(1)](#DLM403539)
 
-![Schedule 1 Overview of types of claims by owners of dwellinghouses](84-weathertight-homes-resolution-services-act-2006/weathertightsch1.jpg) Is there damage to a multi-unit complex? (as defined in section 8)<br>No Yes<br>Dwellinghouse claim (section 14)<br>• Owner of dwellinghouse (as defined in section 8) may bring claim.<br>Requirements of claim<br>• Water has penetrated dwellinghouse because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration.<br>• Penetration of water has caused damage to dwellinghouse.<br>If owner wishes to bring claim<br>Is there damage to other dwellinghouses or common areas?<br>No Yes<br>Is the dwellinghouse in a stand-alone complex (as defined in section 8)?<br>Go to Overview of types of claims by representatives of multi-unit complexes (Schedule 2)<br>No Yes<br>Go to box on Claim in respect of dwellinghouse(s) in stand-alone complex in Overview of types of claims by representatives of multi-unit complexes (Schedule 2)<br>Claim in respect of single dwellinghouse in multi-unit complex that is not stand-alone complex (section 15)<br>• Owner of dwellinghouse in multi-unit complex may bring claim.<br>Requirements of claim<br>• Water has penetrated complex because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration.<br>• Penetration of water has caused damage to dwellinghouse but has not caused damage to any other part of multi-unit complex.<br>• Owner must provide statutory declaration, when applying for assessor’s report, that no damage to other dwellinghouses or common areas (section 36).<br>If owner wishes to bring claim<br>Application for assessor’s report<br>• Owner applies for assessor’s report (sections 32 to 36).<br>• Owner may apply for a full assessor’s report or an eligibility assessor’s report (section 38).<br>• Eligibility assessor’s report is a report of the kind described in (section 41).<br>• Full assessor’s report is a report of the kind described in (section 41).<br>If owner brings claim<br>Decision on eligibility<br>• Chief executive determines whether claim meets relevant eligibility criteria (section 48).<br>• Claimant may write to chair of tribunal asking for chief executive’s decision to be reconsidered (section 49).
+![Schedule 1 Overview of types of claims by owners of dwellinghouses](84-weathertight-homes-resolution-services-act-2006/weathertightsch1v2.jpg)
 
 <a id="DLM404428"></a>
 
@@ -3415,7 +3472,7 @@ In [section 166](#DLM6786335), **affected claimant** means a person to whom the 
 
 ![Schedule 2 Overview of types of claims by representatives of multi-unit complexes](84-weathertight-homes-resolution-services-act-2006/weathertightsch2g1.jpg) Is there damage to a multi-unit complex<br>No<br>Go to Overview of types of claims by owners of dwellinghouses (Schedule 1)<br>Yes<br>Is there damage to a dwellinghouse or dwellinghouses and a common area?<br>No Yes<br>Is there damage only to a dwellinghouse or dwellinghouses?<br>Multi-unit complex claim (sections 16 and 19)<br>• Claim may be brought by representative of owners for damage to dwellinghouses and common areas in multi-unit complex.<br>Requirements of claim<br>• Water has penetrated the complex because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration.<br>• Penetration of water has caused damage to the complex.<br>Procedure for bringing claim<br>• Go to summary below of relevant sections.<br>Is there damage only to a dwellinghouse or dwellinghouses?<br>No Yes<br>Is the dwellinghouse or dwellinghouses that are damaged in a separate building or buildings with no common areas?<br>No<br>Is only one dwellinghouse damaged?<br>No<br>Multi-unit complex claim (sections 16 and 19)<br>• Claim may be brought by representative of owners for damage to dwellinghouses and common areas in multi-unit complex.<br>Requirements of claim<br>• Water has penetrated the complex because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration.<br>• Penetration of water has caused damage to the complex.<br>Procedure for bringing claim<br>• Go to summary below of relevant sections.<br>Yes<br>Go to Overview of types of claims by owners of dwellinghouses (Schedule 1)<br>Yes<br>Claim in respect of dwellinghouse(s) in stand-alone complex (sections 18 and 21)<br>• Representative may bring claim in respect of 1 or more dwellinghouses that are separate buildings with no common areas, or for all dwellinghouses in a separate building with no common areas.<br>Requirements of claim<br>• Water has penetrated the complex because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration.<br>• Penetration of water has caused damage to the dwellinghouses but has not caused damage to any common area of the complex.<br>Procedure for bringing claim<br>• Go to summary below of relevant sections.<br>If representative authorised to bring claim<br>Common areas only claim (sections 17 and 20)<br>• Representative of owners in multi-unit complex may bring common area only claim.<br>Requirements of claim<br>• Water has penetrated the complex because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration.<br>• Penetration of water has caused damage to the common area but has not caused damage to any dwellinghouse in the complex.<br>Procedure for bringing claim<br>• Go to summary below of relevant sections.<br>If representative authorised to bring claim<br>Application for assessor’s report<br>• Representative applies for assessor’s report (sections 32 to 36).<br>• Representative may apply for a full assessor’s report or an eligibility assessor’s report (section 38).<br>• Eligibility assessor’s report is a report of the kind described in section 41.<br>• Full assessor’s report is a report of the kind described in section 42.<br>If representative brings claim<br>Decision on eligibility<br>• Chief executive decides whether claim meets relevant eligibility criteria (section 48).<br>• Claimant may write to chair of tribunal asking for chief executive’s decision to be reconsidered (section 49).<br>Summary of procedure for bringing multi-unit claim (sections 16, 19, and 22)<br>• Owners appoint representative (as defined in section 8).<br>• Owners of 75% of the dwellinghouses authorise representative to bring and resolve claim for their dwellinghouses (section 19).<br>• Same owners of 75% of the dwellinghouses consent to invasive testing on their dwellinghouses (section 19(a)).<br>• At a general meeting dwellinghouse owners authorise representative to bring a claim for the multi-unit complex, and authorise invasive testing of the common areas (section 22(4)).<br>• Representative brings claim for all common areas and some or all dwellinghouses (section 19).<br>◦ Representative provides consent to invasive testing on common areas (section 19(d)(i)).<br>◦ Representative provides statutory declaration that above procedures complied with (section 19(3)(ii)).<br>Summary of procedure for bringing common areas only claim (sections 17, 20, 22, and 36(b))<br>• Owners appoint a representative (as defined in section 8).<br>• At a general meeting dwellinghouse owners authorise representative to bring a claim for common area, and authorise invasive testing of the common area (section 22(4)).<br>• Representative brings claim for common areas (section 20).<br>◦ Representative provides consent to invasive testing on common areas (section 20(b)).<br>◦ Representative must provide statutory declaration that no damage to dwellinghouses (section 36(b)).<br>Summary of procedure for bringing stand-alone complex claim (sections 18, 21, and 36(c))<br>• Owners appoint a representative (as defined in section 8) unless section 21(2) applies.<br>• Owners authorise the representative to bring and resolve a stand-alone complex claim in respect of their dwellinghouses (section 21(1)(c)(i)).<br>• Owners consent to invasive testing on their dwellinghouses (section 21(1)(c)(ii))<br>• Representative brings stand-alone complex claim for dwellinghouses.<br>◦ Representative provides consent to invasive testing on dwellinghouses.<br>◦ Representative must provide statutory declaration that no damage to common areas (section 36(c)).
 
-![Schedule 2 Overview of types of claims by representatives of multi-unit complexes (continued)](84-weathertight-homes-resolution-services-act-2006/weathertightsch2g2.jpg)
+![Schedule 2 Overview of types of claims by representatives of multi-unit complexes](84-weathertight-homes-resolution-services-act-2006/weathertightsch2g2v2.jpg)
 
 <a id="DLM404431"></a>
 
@@ -3571,9 +3628,16 @@ In any adjudication the tribunal may, if it thinks fit, dispense with any eviden
 
 #### 15 Discovery
 
-(1) The tribunal may, in relation to discovery, make any order that a District Court may make under [section 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; and those sections apply accordingly with all necessary modifications.
+(1) The tribunal may, in relation to discovery, make any order that the District Court may make under [section 105](../2016/49-district-court-act-2016.md#DLM6942409) or [106](../2016/49-district-court-act-2016.md#DLM6942412) of the District Court Act 2016; and those sections apply accordingly with all necessary modifications.
 
-(2) Every application for an order under [section 56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (as applied by subclause (1)) is to be dealt with in accordance with regulations made under this Act.
+(2) Every application for an order under [section 105](../2016/49-district-court-act-2016.md#DLM6942409) or [106](../2016/49-district-court-act-2016.md#DLM6942412) of the District Court Act 2016 (as applied by subclause (1)) is to be dealt with in accordance with regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 15(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 3 clause 15(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM404450"></a>
 
@@ -3769,6 +3833,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Weathertight Homes Resolution Services Amendment Act 2016](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033502) (2016 No 7)
 
