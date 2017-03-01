@@ -2,16 +2,16 @@
 title: "Engineering Associates Act 1961"
 work: "act/public/1961/70"
 number: "1961 No 70"
-assent: "1961-11-24"
+assent: "1961-11-23"
 ---
 
 <a id="DLM336843"></a>
 
 # Engineering Associates Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/70-engineering-associates-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/70-engineering-associates-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/70-engineering-associates-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/70/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/70-engineering-associates-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/70-engineering-associates-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/70-engineering-associates-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/70/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 24 November 1961
 
@@ -345,11 +345,11 @@ Every person commits an offence against this Act who wilfully makes or causes to
 
 (9) Every witness giving evidence or intending to give evidence at any inquiry before the Board shall be entitled in the discretion of the Board to such sum for his expenses and loss of time as the Board may determine, which sum shall be paid out of the funds of the Board:
 
-provided that the sum which may be so paid to any witness shall not exceed the amount to which he would have been entitled for expenses and loss of time if the inquiry had been a proceeding in a District Court.
+provided that the sum which may be so paid to any witness shall not exceed the amount to which he would have been entitled for expenses and loss of time if the inquiry had been a proceeding in the District Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 23(9): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 23(9) proviso: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -574,6 +574,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
