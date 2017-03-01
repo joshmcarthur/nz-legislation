@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 17 July 1987
 
@@ -229,7 +229,7 @@ Where a request under this Act relates to information to which [section 6](#DLM1
 (1) Subject to subsection (2), the rule of law which authorises or requires the withholding of any document, or the refusal to answer any question, on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest shall not apply in respect of—
 
 - (a) an investigation by or proceedings before an Ombudsman in relation to any decision under this Act; or
-- (b) any application under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 for the review of any decision under this Act;—
+- (b) any application under [section 8](../2016/50-judicial-review-procedure-act-2016.md#DLM6942138) of the Judicial Review Procedure Act 2016 for the review of any decision under this Act;—
 
 but not so as to give any party any information that that party would not, apart from this section, be entitled to.
 
@@ -239,6 +239,12 @@ but not so as to give any party any information that that party would not, apart
 - (b) [section 20(1)](../1975/9-ombudsmen-act-1975.md#DLM431156) of the Ombudsmen Act 1975.
 
 1982 No 156 [s 11](../1982/156-official-information-act-1982.md#DLM65379)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(b): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 <a id="DLM122291"></a>
 
@@ -835,10 +841,17 @@ Where the Attorney-General certifies that the making available of any informatio
 
 (4) Nothing in this section—
 
-- (a) limits [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972; or
-- (b) prevents effect being given to any interim order made under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or to any declaration contained in any such interim order.
+- (a) limits [section 15](../2016/50-judicial-review-procedure-act-2016.md#DLM6942146) of the Judicial Review Procedure Act 2016; or
+- (b) prevents effect being given to any interim order made under [section 15](../2016/50-judicial-review-procedure-act-2016.md#DLM6942146) of the Judicial Review Procedure Act 2016 or to any declaration contained in any such interim order.
 
 1982 No 156 [s 32](../1982/156-official-information-act-1982.md#DLM65666); 1987 No 8 [s 18](8-official-information-amendment-act-1987.md#DLM101345)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(4)(a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Section 32(4)(b): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 <a id="DLM123046"></a>
 
@@ -882,9 +895,15 @@ the person who made that request may apply to the High Court for a review of tha
 
 #### 35 Appeals
 
-Any party to an application under [section 34](#DLM123047) who is dissatisfied with any final or interlocutory order in respect of an application may appeal to the Court of Appeal; and [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 shall apply to any such appeal.
+Any party to an application under [section 34](#DLM123047) who is dissatisfied with any final or interlocutory order in respect of an application may appeal to the Court of Appeal; and [section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 shall apply to any such appeal.
 
 1982 No 156 [s 32C](../1982/156-official-information-act-1982.md#DLM65672); 1987 No 8 [s 18](8-official-information-amendment-act-1987.md#DLM101345)
+
+<details><summary>Amendment history</summary>
+
+- Section 35: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM123049"></a>
 
@@ -900,12 +919,18 @@ The Ombudsman who investigates a complaint made for the purposes of [section 27(
 
 Where any person makes a request under this Act that official information be made available to that person and a decision to which [section 27(1)](#DLM123034) or section 27(2) applies is made in relation to that request, that person—
 
-- (a) shall not make an application under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 for the review of that decision; and
+- (a) shall not make an application under [section 8](../2016/50-judicial-review-procedure-act-2016.md#DLM6942138) of the Judicial Review Procedure Act 2016 for the review of that decision; and
 - (b) shall not commence any proceedings in which that decision is sought to be challenged, quashed, or called in question in any court,—
 
 unless a complaint made by that person in respect of that decision has first been determined under this Part.
 
 1982 No 156 [s 34](../1982/156-official-information-act-1982.md#DLM65676); 1987 No 8 [s 16(5)](8-official-information-amendment-act-1987.md#DLM101343)
+
+<details><summary>Amendment history</summary>
+
+- Section 37(a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 ### Decisions under Part 3 or Part 4
 
@@ -1067,7 +1092,7 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
   - (iii) if the land is supplied with water by the owner of the land, any information the territorial authority has about the supply:
 - (c) information relating to any rates owing in relation to the land:
 - (d) information concerning any consent, certificate, notice, order, or requisition affecting the land or any building on the land previously issued by the territorial authority (whether under the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or any other Act):
-- (da) the information required to be provided to a territorial authority under section 362T(2) of the Building Act 2004:
+- (da) the information required to be provided to a territorial authority under [section 362T(2)](../2004/72-building-act-2004.md#DLM6371148) of the Building Act 2004:
 - (e) information concerning any certificate issued by a building certifier pursuant to the Building Act 1991 or the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
 - (ea) information notified to the territorial authority under [section 124](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404178) of the Weathertight Homes Resolution Services Act 2006:
 - (f) information relating to the use to which that land may be put and conditions attached to that use:
@@ -1926,6 +1951,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Local Government Official Information and Meetings Amendment Act 2015](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403814) (2015 No 23)
 
