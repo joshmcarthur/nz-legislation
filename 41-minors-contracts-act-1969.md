@@ -9,9 +9,9 @@ assent: "1969-09-29"
 
 # Minors' Contracts Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/41-minors-contracts-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/41-minors-contracts-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/41/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/41-minors-contracts-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/41-minors-contracts-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/41/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 29 September 1969
 
@@ -39,7 +39,7 @@ An Act to restate and reform the law relating to minors' contracts
 
 (1) In this Act, unless the context otherwise requires,—
 
-**court** means the High Court or a District Court that has jurisdiction under [section 14](#DLM392608) or a Disputes Tribunal that has jurisdiction under [section 14A](#DLM392611)
+**court** means the High Court, or the District Court if it has jurisdiction under [section 14](#DLM392608), or the Disputes Tribunal if it has jurisdiction under [section 14A](#DLM392611)
 
 **minor** means a person who has not attained the age of 18 years; and a person is of **full age** if he or she has attained the age of 18 years
 
@@ -49,7 +49,7 @@ An Act to restate and reform the law relating to minors' contracts
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **court**: substituted, on 1 March 1989, by [section 79](../1988/110-disputes-tribunals-act-1988.md#DLM134162) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 2(1) **court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **minor**: inserted, on 26 April 2005, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
 - Section 2(2): repealed, on 26 April 2005, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
 
@@ -105,7 +105,7 @@ it may, in the course of any proceedings or on application made for the purpose,
 
 (5) Nothing in this section shall apply to—
 
-- (a) any contract approved by a District Court pursuant to [section 9](#DLM392384); or
+- (a) any contract approved by the District Court pursuant to [section 9](#DLM392384); or
 - (b) the compromise or settlement of any claim for money or damages made by or on behalf of any minor (whether alone or in conjunction with any other person).
 
 <details><summary>Amendment history</summary>
@@ -116,7 +116,7 @@ it may, in the course of any proceedings or on application made for the purpose,
 - Section 5(4)(a): repealed, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 5(4)(c): amended, on 1 April 1990, pursuant to [section 105(2)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 5(4)(c): amended (with effect on 1 January 1970), on 8 November 1974, by section 2 of the Minors' Contracts Amendment Act 1974 (1974 No 107).
-- Section 5(5)(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 5(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -148,7 +148,7 @@ it may, in the course of any proceedings or on application made for the purpose,
 
 (4) Nothing in this section shall apply to—
 
-- (a) any contract approved by a District Court pursuant to [section 9](#DLM392384); or
+- (a) any contract approved by the District Court pursuant to [section 9](#DLM392384); or
 - (b) the compromise or settlement of any claim for money or damages made by or on behalf of any minor (whether alone or in conjunction with any other person).
 
 (5) Nothing in this section shall limit or affect [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
@@ -158,7 +158,7 @@ it may, in the course of any proceedings or on application made for the purpose,
 - Section 6 heading: substituted, on 26 April 2005, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
 - Section 6(1): substituted, on 26 April 2005, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
 - Section 6(2): substituted, on 8 December 1971, by section 2 of the Minors' Contracts Amendment Act 1971 (1971 No 111).
-- Section 6(4)(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 6(4)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -191,9 +191,9 @@ such relief by way of compensation or restitution of property as the court in it
 
 #### 9 Minor may enter into contract with approval of District Court
 
-(1) Every contract entered into by a minor shall have effect as if the minor were of full age if, before the contract is entered into by the minor, it is approved under this section by a District Court.
+(1) Every contract entered into by a minor shall have effect as if the minor were of full age if, before the contract is entered into by the minor, it is approved under this section by the District Court.
 
-(2) An application to a District Court under this section may be made—
+(2) An application to the District Court under this section may be made—
 
 - (a) by the minor or any other person who will be a party to the proposed contract; or
 - (b) by a guardian of the minor (if the minor is under 18 years of age).
@@ -202,21 +202,21 @@ such relief by way of compensation or restitution of property as the court in it
 
 (4) Any person to whom any such application is referred under subsection (3) may file a report in the District Court setting out the results of his consideration and examination of the application and making in respect thereof such recommendations as he thinks proper, and may appear and be heard at the hearing of the application; but no such person shall be under any obligation to consider or examine any such application until his reasonable costs and expenses have been paid or secured to his satisfaction.
 
-(5) A District Court shall not approve a contract under this section where the contract relates to property held on trust and the court is of the opinion that it is a case in which it would be more appropriate for an application to be made under [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or [section 64A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+(5) The District Court shall not approve a contract under this section where the contract relates to property held on trust and the court is of the opinion that it is a case in which it would be more appropriate for an application to be made under [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or [section 64A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
 
 1908 No 86 s 12A; 1951 No 81 [s 14](../1951/81-statutes-amendment-act-1951.md#DLM265565)
 
 <details><summary>Amendment history</summary>
 
 - Section 9 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 9(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 9(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 9(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 9(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 9(2)(b): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 9(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 9(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 9(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 5(5): added, on 27 November 1970, by section 2(1) of the Minor's Contract Amendment Act 1970 (1970 No 88).
-- Section 9(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 9(5): added, on 27 November 1970, by section 2(1) of the Minor's Contract Amendment Act 1970 (1970 No 88).
+- Section 9(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -267,12 +267,12 @@ provided that where the trustee has made an application or received notice that 
 
 (6) *\[Repealed\]*
 
-(7) For the purposes of this section the expression **court of competent jurisdiction** means a court (other than a Disputes Tribunal) in which proceedings could be taken to enforce the claim or, in the case of a claim that could not be the subject of proceedings in New Zealand, a court in which proceedings could be taken to enforce a similar claim in New Zealand.
+(7) For the purposes of this section the expression **court of competent jurisdiction** means a court (other than the Disputes Tribunal) in which proceedings could be taken to enforce the claim or, in the case of a claim that could not be the subject of proceedings in New Zealand, a court in which proceedings could be taken to enforce a similar claim in New Zealand.
 
 (8) Nothing in this section shall limit or affect—
 
 - (a) the Deaths by Accidents Compensation Act 1952; or
-- (b) [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; or
+- (b) [section 98](../2016/49-district-court-act-2016.md#DLM6942399) of the District Court Act 2016; or
 - (c) the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
 - (d) [section 149(3A)](../2000/24-employment-relations-act-2000.md#DLM60919) of the Employment Relations Act 2000.
 
@@ -287,9 +287,9 @@ provided that where the trustee has made an application or received notice that 
 - Section 12(5): amended, on 26 April 2005, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
 - Section 12(5): amended, on 26 April 2005, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
 - Section 12(6): repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 12(7): amended, on 1 March 1989, by [section 80](../1988/110-disputes-tribunals-act-1988.md#DLM134165) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 12(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 12(7): amended, on 1 November 1976, by section 45 of the Small Claims Tribunals Act 1976 (1976 No 35).
-- Section 12(8)(b): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(8)(b): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 12(8)(c): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 12(8)(c): amended, on 1 April 2011, by [section 40](../2010/125-employment-relations-amendment-act-2010.md#DLM3172577) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 12(8)(c): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -317,55 +317,59 @@ provided that where the trustee has made an application or received notice that 
 
 <a id="DLM392608"></a>
 
-#### 14 Jurisdiction of District Courts
+#### 14 Jurisdiction of District Court
 
-(1) A District Court shall have jurisdiction to exercise any of the powers conferred by any of the provisions of [sections 5 to 7](#DLM392371) in any case where—
+(1) The District Court has jurisdiction to exercise any of the powers conferred by any of the provisions of [sections 5 to 7](#DLM392371) in any case where—
 
 - (a) the occasion for the exercise of the power arises in the course of any civil proceedings (other than an application made for the purposes of subsection (2) of [section 5](#DLM392371) or subsection (2) of [section 6](#DLM392378)) properly before the court; or
-- (b) the value of the consideration for the promise or act of any minor under the contract is not more than $200,000; or
-- (c) the parties agree, in accordance with [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, that a District Court shall have jurisdiction to hear and determine the application.
+- (b) the value of the consideration for the promise or act of any minor under the contract is not more than $350,000; or
+- (c) the parties agree, in accordance with [section 81](../2016/49-district-court-act-2016.md#DLM6942378) of the District Court Act 2016, that the District Court has jurisdiction to hear and determine the application.
 
-(2) For the purposes of [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, an application made to a District Court pursuant to subsection (2) of [section 5](#DLM392371) or subsection (2) of [section 6](#DLM392378) shall be deemed to be an action.
+(2) For the purposes of [sections 86 to 89](../2016/49-district-court-act-2016.md#DLM6942384) of the District Court Act 2016, an application made to the District Court pursuant to subsection (2) of [section 5](#DLM392371) or subsection (2) of [section 6](#DLM392378) shall be deemed to be an action.
 
 <details><summary>Amendment history</summary>
 
+- Section 14 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 14 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 14(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 14(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 14(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 14(1)(b): amended, on 1 July 1992, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/61-district-courts-amendment-act-1991.md) of the District Courts Amendment Act 1991 (1991 No 61).
-- Section 14(1)(c): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 14(1)(c): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 14(2): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 14(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 14(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 14(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
 <a id="DLM392611"></a>
 
-#### 14A Jurisdiction of Disputes Tribunals
+#### 14A Jurisdiction of Disputes Tribunal
 
-(1) A Disputes Tribunal established under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) shall have jurisdiction to exercise the powers conferred by any of the provisions of [sections 5 to 7](#DLM392371) in any case where—
+(1) The Disputes Tribunal established under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) has jurisdiction to exercise the powers conferred by any of the provisions of [sections 5 to 7](#DLM392371) in any case where—
 
 - (a) the occasion for the exercise of the power arises in the course of proceedings properly before that Tribunal; and
 - (b) subject to subsection (3), the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000.
 
-(2) Subject to subsection (3), an order of a Disputes Tribunal under [section 7](#DLM392382) shall not—
+(2) Subject to subsection (3), an order of the Disputes Tribunal under [section 7](#DLM392382) shall not—
 
 - (a) require a person to pay an amount exceeding $15,000:
 - (b) declare a person not liable to another for an amount exceeding $15,000:
 - (c) vest any property exceeding $15,000 in value in any person:
 - (d) direct the transfer or assignment or delivery of possession of any such property—
 
-and an order of a Tribunal that exceeds any such restriction shall be entirely of no effect.
+and an order of the Tribunal that exceeds any such restriction shall be entirely of no effect.
 
-(3) Where, in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunals Act 1988, subsections (1) and (2) shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
+(3) Where, in respect of any proceedings properly before the Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunal Act 1988, subsections (1) and (2) shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 14A: substituted, on 1 March 1989, by [section 81](../1988/110-disputes-tribunals-act-1988.md#DLM134166) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 14A heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 14A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 14A(1)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 14A(2)(a): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 14A(2)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 14A(2)(c): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 14A(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 14A(3): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
@@ -393,18 +397,18 @@ and an order of a Tribunal that exceeds any such restriction shall be entirely o
 
 provided that nothing in this subsection shall prevent any contract approved pursuant to [section 9](#DLM392384) or subsection (2) from having effect according to its tenor.
 
-(2) Every agreement entered into by a minor who is or has been married, in a civil union, or in a de facto relationship whereby a trust is extinguished or the terms of a trust are varied shall have effect as if the minor were of full age if, before the agreement is entered into by the minor, it is approved under this subsection by a District Court.
+(2) Every agreement entered into by a minor who is or has been married, in a civil union, or in a de facto relationship whereby a trust is extinguished or the terms of a trust are varied shall have effect as if the minor were of full age if, before the agreement is entered into by the minor, it is approved under this subsection by the District Court.
 
-(3) An application to a District Court under subsection (2) may be made by the minor or any other person who will be a party to the proposed agreement, or by the trustee or trustees of the trust.
+(3) An application to the District Court under subsection (2) may be made by the minor or any other person who will be a party to the proposed agreement, or by the trustee or trustees of the trust.
 
 (4) Subsections (3) to (5) of [section 9](#DLM392384), with any necessary modifications, shall apply to applications under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 16: substituted, on 8 November 1974, by section 3(1) of the Minors' Contracts Amendment Act 1974 (1974 No 107).
+- Section 16(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 16(2): amended, on 26 April 2005, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
-- Section 16(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 14(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 16(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -510,6 +514,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
 Employment Relations Amendment Act 2010 (2010 No 125): [section 40](../2010/125-employment-relations-amendment-act-2010.md#DLM3172577)
@@ -532,11 +538,11 @@ District Courts Amendment Act 1991 (1991 No 61): [section 19(1)](https://github.
 
 Defence Act 1990 (1990 No 28): [section 105(2)](../1990/28-defence-act-1990.md#DLM206946)
 
-Disputes Tribunals Act 1988 (1988 No 110): [sections 79–81](../1988/110-disputes-tribunals-act-1988.md#DLM134162)
+Disputes Tribunals Act 1988 (1988 No 110): [section 81](../1988/110-disputes-tribunals-act-1988.md#DLM134166)
 
 Insurance Law Reform Act 1985 (1985 No 117): [sections 10](../1985/117-insurance-law-reform-act-1985.md#DLM76606), [11(e)](../1985/117-insurance-law-reform-act-1985.md#DLM76607)
 
-District Courts Amendment Act 1979 (1979 No 125): [sections 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md), [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Small Claims Tribunals Act 1976 (1976 No 35): section 45
 
