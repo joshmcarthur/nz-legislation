@@ -2,16 +2,16 @@
 title: "Trustee Act 1956"
 work: "act/public/1956/61"
 number: "1956 No 61"
-assent: "1956-10-25"
+assent: "1956-10-24"
 ---
 
 <a id="DLM304703"></a>
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 25 October 1956
 
@@ -966,7 +966,7 @@ Trustee Act 1925 s 22(1), (2) (UK)
 
 #### 28 Valuations
 
-A trustee may, for the purpose of giving effect to the trust, or any of the provisions of the instrument, if any, creating the trust or of this Act or any other Act, from time to time ascertain and fix the value of any trust property, or of any property which he is authorised to purchase or otherwise acquire, in such manner as he thinks proper; and where the trustee is not personally qualified to ascertain the value of any property he shall consult a duly qualified person (whether employed by him or not) as to that value; but the trustee shall not be bound to accept any valuation made by any person whom the trustee may consult. Any valuation made by the trustee in good faith under this subsection shall be binding on all persons beneficially interested under the trust.
+A trustee may, for the purpose of giving effect to the trust, or any of the provisions of the instrument, if any, creating the trust or of this Act or any other Act, from time to time ascertain and fix the value of any trust property, or of any property which he is authorised to purchase or otherwise acquire, in such manner as he thinks proper; and where the trustee is not personally qualified to ascertain the value of any property he shall consult a duly qualified person (whether employed by him or not) as to that value; but the trustee shall not be bound to accept any valuation made by any person whom the trustee may consult. Any valuation made by the trustee in good faith under this section shall be binding on all persons beneficially interested under the trust.
 
 Trustee Act 1925 s 22(3) (UK)
 
@@ -1573,7 +1573,7 @@ Trustee Act 1925 s 38 (UK)
 
 (1) Where there are 2 or more trustees—
 
-- (a) if one of them by deed declares that he is desirous of being discharged from the trust, and
+- (a) if one of them by deed declares that he is desirous of being discharged from the trust; and
 - (b) if his co-trustees and such other person (if any) as is empowered to appoint trustees by deed consent to the discharge of the trustee, and to the vesting of the trust property in the co-trustees alone—
 
 then, subject to the provisions of subsection (3), the trustee desirous of being discharged shall be deemed to have retired from the trust, and shall by the deed be discharged therefrom under this Act without any new trustee being appointed in his place.
@@ -2073,7 +2073,7 @@ provided also that this subsection shall not apply to any trust affecting proper
 
 #### 66 Right of trustee to apply to court for directions
 
-(1) Any trustee may apply to the court for directions concerning any property subject to a trust, or respecting the management or administration of any such property, or respecting the exercise of any power of discretion vested in the trustee.
+(1) Any trustee may apply to the court for directions concerning any property subject to a trust, or respecting the management or administration of any such property, or respecting the exercise of any power or discretion vested in the trustee.
 
 (2) Every such application shall be served upon, and the hearing may be attended by, all persons interested in the application or such of them as the court thinks expedient.
 
@@ -2156,7 +2156,7 @@ The court may order the costs and expenses of and incidental to any application 
 
 (3) Where the court allows a commission or percentage under this section in any case in which 2 or more persons are or have been the trustees, whether acting at the same time or at different times, the amount so allowed shall be apportioned among the trustees as they mutually agree; and if there is no such agreement the court may, in its discretion, apportion the total amount allowed among the trustees in such manner as it thinks fit, and, in particular, may divide the amount in unequal shares or may make the allowance to 1 or more of the trustees to the exclusion of the other or others.
 
-(4) Rules may from time to time be made in the manner prescribed by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) for carrying the provisions of this section into effect. The Executors Commission Rules 1935 and the Executors Commission Rules 1935, Amendment No 1, so far as they were in force on 31 December 1956, shall continue and have effect as if they had been made under this subsection and as if this section had been in force when they were made, and may be amended or revoked accordingly.
+(4) Rules may from time to time be made in the manner prescribed by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) for carrying the provisions of this section into effect. The Executors Commission Rules 1935 and the Executors Commission Rules 1935, Amendment No 1, so far as they were in force on 31 December 1956, shall continue and have effect as if they had been made under this subsection and as if this section had been in force when they were made, and may be amended or revoked accordingly.
 
 <details><summary>Amendment history</summary>
 
@@ -2165,6 +2165,7 @@ The court may order the costs and expenses of and incidental to any application 
 - Section 72(1A): inserted, on 6 April 1974, by section 13(1) of the Trustee Amendment Act 1974 (1974 No 15).
 - Section 72(2): replaced, on 6 April 1974, by section 13(1) of the Trustee Amendment Act 1974 (1974 No 15).
 - Section 72(3): amended, on 6 April 1974, by section 13(2)(b) of the Trustee Amendment Act 1974 (1974 No 15).
+- Section 72(4): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -3036,6 +3037,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
