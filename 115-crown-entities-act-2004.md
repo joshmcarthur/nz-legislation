@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 21 December 2004
 
@@ -3716,9 +3716,16 @@ The following provisions of the [Public Finance Act 1989](../1989/44-public-fina
 
 <a id="DLM330586"></a>
 
-#### 177 Application of liquidation provisions of Judicature Act 1908 to statutory entities
+#### 177 Application of liquidation provisions of Companies Act 1993 to statutory entities
 
-For the avoidance of doubt, [sections 17A to 17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 apply to a statutory entity, unless the statutory entity may be put into liquidation in accordance with the entity's Act.
+For the avoidance of doubt, [section 240B](../1993/105-companies-act-1993.md#DLM7144917) of the Companies Act 1993 applies to a statutory entity, unless the statutory entity may be put into liquidation in accordance with the entity's Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 177 heading: amended, on 1 March 2017, by [section 9(2)](../2016/57-companies-amendment-act-2016.md#DLM6945117) of the Companies Amendment Act 2016 (2016 No 57).
+- Section 177: amended, on 1 March 2017, by [section 9(3)](../2016/57-companies-amendment-act-2016.md#DLM6945117) of the Companies Amendment Act 2016 (2016 No 57).
+
+</details>
 
 <a id="DLM330587"></a>
 
@@ -4922,6 +4929,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2016 (2016 No 104): [Part 10](../2016/104-statutes-amendment-act-2016.md#DLM6623794)
 
 Education Legislation Act 2016 (2016 No 72): [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
+
+Companies Amendment Act 2016 (2016 No 57): [section 9](../2016/57-companies-amendment-act-2016.md#DLM6945117)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
