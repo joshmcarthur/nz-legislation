@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 7 September 2010
 
@@ -1123,13 +1123,19 @@ If a licensed insurer (the **first insurer**) accepts an assignment of liabiliti
 
 #### 43 Appeal to Court of Appeal on question of law
 
-(1) Any party to an appeal under [section 42](#DLM1794600) who is dissatisfied with any determination of the High Court in the proceedings as being erroneous in point of law may, with the leave of the High Court or, if the High Court refuses leave, with the leave of the Court of Appeal, appeal to the Court of Appeal against the determination; and [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to any such appeal.
+(1) Any party to an appeal under [section 42](#DLM1794600) who is dissatisfied with any determination of the High Court in the proceedings as being erroneous in point of law may, with the leave of the High Court or, if the High Court refuses leave, with the leave of the Court of Appeal, appeal to the Court of Appeal against the determination; and [section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies to any such appeal.
 
 (2) In determining whether to grant leave to appeal, the Court of Appeal must have regard to whether the question of law involved in the appeal is one that, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for its decision.
 
 (3) The Court of Appeal, in granting leave, may impose the conditions that it thinks fit, whether as to costs or otherwise.
 
 (4) The decision of the Court of Appeal on any application for leave to appeal, or on an appeal under this section, is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Transfers and amalgamations
 
@@ -4231,7 +4237,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 222 Power to ban certain persons from participating in insurance business
 
-(1) A District Court may, on the application of the Bank, make an order in respect of a person under subsection (2) if the District Court considers that the person—
+(1) The District Court may, on the application of the Bank, make an order in respect of a person under subsection (2) if the District Court considers that the person—
 
 - (a) has, in connection with an insurance business, engaged in an act, omission, or course of conduct that constitutes serious wrongdoing and that the person is not a fit and proper person to participate in insurance business in 1 or more of the ways described in subsection (2); or
 - (b) as a director of a licensed insurer, has persistently or seriously failed to comply with this Act or the regulations; or
@@ -4248,7 +4254,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - (f) being an insurance intermediary:
 - (g) otherwise participating in an insurance business in any other way (whether paid or unpaid).
 
-(3) Every application to a District Court under this section must be made by an originating application.
+(3) Every application to the District Court under this section must be made by an originating application.
 
 (4) A ban under this section has effect from the date specified in the order even though an appeal may have been lodged under [section 224](#DLM2478594).
 
@@ -4262,6 +4268,13 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 (6) The District Court may make any order in the matter as to costs and otherwise as it thinks fit.
 
 (7) As soon as practicable after an order is made, the Registrar of the District Court must send a copy of the order to the Bank.
+
+<details><summary>Amendment history</summary>
+
+- Section 222(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 222(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM1886302"></a>
 
@@ -4285,24 +4298,36 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 224 Appeals to High Court
 
-(1) Any person who has a right to appear and be heard in any proceedings under [section 222](#DLM1886301) may appeal to the High Court if a District Court—
+(1) Any person who has a right to appear and be heard in any proceedings under [section 222](#DLM1886301) may appeal to the High Court if the District Court—
 
 - (a) has made or refused to make an order under that section; or
 - (b) has otherwise finally determined or has dismissed the proceedings.
 
 (2) An appeal is by way of rehearing.
 
+<details><summary>Amendment history</summary>
+
+- Section 224(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM2478595"></a>
 
 #### 225 Appeal to Court of Appeal on question of law
 
-(1) Any party to an appeal under [section 224](#DLM2478594) who is dissatisfied with any determination of the High Court in the proceedings as being erroneous in point of law may, with the leave of the High Court or, if the High Court refuses leave, with the leave of the Court of Appeal, appeal to the Court of Appeal against the determination; and [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to any such appeal.
+(1) Any party to an appeal under [section 224](#DLM2478594) who is dissatisfied with any determination of the High Court in the proceedings as being erroneous in point of law may, with the leave of the High Court or, if the High Court refuses leave, with the leave of the Court of Appeal, appeal to the Court of Appeal against the determination; and [section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies to any such appeal.
 
 (2) In determining whether to grant leave to appeal, the Court of Appeal must have regard to whether the question of law involved in the appeal is one that, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for its decision.
 
 (3) The Court of Appeal, in granting leave, may impose the conditions that it thinks fit, whether as to costs or otherwise.
 
 (4) The decision of the Court of Appeal on any application for leave to appeal, or on an appeal under this section, is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 225(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM2478596"></a>
 
@@ -5143,17 +5168,13 @@ Material incorporated by reference in a specified instrument that expires, is re
 
 ### Part 1 Amendments to Reserve Bank of New Zealand Act 1989
 
-Paragraph (a) of the definition of **financial institution** in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1608215): repeal and substitute:
+Paragraph (a) of the definition of **financial institution** in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370): repeal and substitute:
 
 > - (a) an insurer that issues, or is liable under, life policies within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010; and includes any branch, division, or office of that insurer; and
 
-.
-
-[Section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1608215): insert in its appropriate alphabetical order:
+[Section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370): insert in its appropriate alphabetical order:
 
 > **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
-
-.
 
 [Section 39](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200028): insert “or the Insurance (Prudential Supervision) Act 2010” after “this Act”.
 
@@ -5218,13 +5239,9 @@ Paragraph (a) of the definition of **financial institution** in [section 2(1)](.
 
 > **life insurance policy** means a life policy within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-.
-
 Paragraph (a)(xii) of the definition of **financial institution** in [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727): repeal and substitute:
 
 > - (xii) issuing, or undertaking liability under, life insurance policies as an insurer:
-
-.
 
 <a id="DLM2478647"></a>
 
@@ -5234,13 +5251,9 @@ Paragraph (a)(xii) of the definition of **financial institution** in [section 5]
 
 > **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-.
-
 [Section 223](../1993/105-companies-act-1993.md#DLM321151): insert after paragraph (d):
 
 > - (da) if an amalgamating company is a licensed insurer, a copy of the written approval of the Reserve Bank of New Zealand given under section 44 of the Insurance (Prudential Supervision) Act 2010; and
-
-.
 
 [Section 236](../1993/105-companies-act-1993.md#DLM321187): insert after subsection (2):
 
@@ -5268,8 +5281,6 @@ New section 240A: insert after [section 240](../1993/105-companies-act-1993.md#D
 [Section 241(2)(c)](../1993/105-companies-act-1993.md#DLM321678): add:
 
 > - (vii) in the case of a licensed insurer, the Reserve Bank of New Zealand; or
-
-.
 
 [Section 258A](../1993/105-companies-act-1993.md#DLM321916): repeal and substitute:
 
@@ -5299,8 +5310,6 @@ New section 240A: insert after [section 240](../1993/105-companies-act-1993.md#D
 [Section 373(2)(ma)](../1993/105-companies-act-1993.md#DLM323231): repeal and substitute:
 
 > - (ma) section 258A(5) (which relates to the duty of liquidators to report suspected offences):
-
-.
 
 <a id="DLM2478653"></a>
 
@@ -5332,8 +5341,6 @@ Definition of **approved rating agency** in [section 5](https://github.com/joshm
 
 > **approved rating agency** means a rating agency nominated or approved under the Reserve Bank of New Zealand Act 1989 or section 62 of the Insurance (Prudential Supervision) Act 2010
 
-.
-
 <a id="DLM2478659"></a>
 
 #### Financial Reporting Act 1993 (1993 No 106)
@@ -5342,13 +5349,9 @@ Definition of **approved rating agency** in [section 5](https://github.com/joshm
 
 > **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-.
-
 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md): insert after paragraph (d):
 
 > - (da) every licensed insurer (other than a Lloyd's underwriter within the meaning of the Insurance (Prudential Supervision) Act 2010 or an insurer that is included in a class of insurers that is the subject of an exemption under section 238(1)(b) of that Act):
-
-.
 
 [Section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md): insert after subsection (1):
 
@@ -5366,13 +5369,9 @@ Definition of **life insurance policy** in [section 2(1)](https://github.com/jos
 
 > **life insurance policy** means a life policy within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
-.
-
 [Section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): repeal and substitute:
 
 > - (b) an insurer that issues, or is liable under, life insurance policies:
-
-.
 
 <a id="DLM2478669"></a>
 
@@ -5381,8 +5380,6 @@ Definition of **life insurance policy** in [section 2(1)](https://github.com/jos
 [Section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737): insert in its appropriate alphabetical order:
 
 > **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
-
-.
 
 [Section 11](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59829): insert after subsection (3):
 
@@ -5410,8 +5407,6 @@ Paragraph (h)(i) of article 2 of [Schedule 1](../2006/57-insolvency-cross-border
 
 > - (i) a statutory manager appointed under subpart 4 of Part 4 of the Insurance (Prudential Supervision) Act 2010; or
 
-.
-
 <a id="DLM2478674"></a>
 
 #### Insurance Law Reform Act 1977 (1977 No 14)
@@ -5438,8 +5433,6 @@ New section 12A: insert after [section 12](../1977/14-insurance-law-reform-act-1
 > (5) In this section, **company** has the same meaning as in section 2 of the Companies Act 1993.
 >
 > 1994 No 117 s 33
-
-.
 
 <a id="DLM2478677"></a>
 
@@ -5477,13 +5470,11 @@ Item relating to the Life Insurance Act 1908 in [Part 2](../1957/87-summary-proc
 
 #### Overseas Investment Regulations 2005 (SR 2005/220)
 
-[Regulation 33(1)(k)(ii)](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341945): revoke and substitute:
+Regulation 33(1)(k)(ii): revoke and substitute:
 
 > - (ii) the investment is of funds held in the overseas person's—
 >   - (A) Life Insurance Fund within the meaning of section 15 of the Life Insurance Act 1908 if the overseas person carries on any other business; or
 >   - (B) statutory fund or funds (within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010):
-
-.
 
 <a id="DLM2478685"></a>
 
@@ -5511,9 +5502,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 132): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
-Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM5828740)
+Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
