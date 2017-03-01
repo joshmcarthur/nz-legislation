@@ -9,17 +9,17 @@ assent: "1996-09-02"
 
 # Arbitration Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/99-arbitration-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/99-arbitration-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/99-arbitration-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/99/en/2011-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/99-arbitration-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/99-arbitration-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/99-arbitration-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/99/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2011
+**Version as at:** 1 March 2017
 
 **Assent:** 2 September 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -39,7 +39,12 @@ An Act to reform the law relating to arbitration
 
 (1) In this Act, unless the context otherwise requires,—
 
-**arbitral tribunal** means a sole arbitrator or a panel of arbitrators
+**arbitral tribunal**—
+
+- (a) means a sole arbitrator, a panel of arbitrators, or an arbitral institution; and
+- (b) includes any emergency arbitrator appointed under—
+  - (i) the arbitration agreement that the parties have entered into; or
+  - (ii) the arbitration rules of any institution or organisation that the parties have adopted
 
 **arbitration** means any arbitration whether or not administered by a permanent arbitral institution
 
@@ -66,6 +71,7 @@ An Act to reform the law relating to arbitration
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **arbitral tribunal**: replaced, on 1 March 2017, by [section 4](../2016/53-arbitration-amendment-act-2016.md#DLM6943708) of the Arbitration Amendment Act 2016 (2016 No 53).
 - Section 2(1) **confidential information**: inserted, on 18 October 2007, by [section 4(1)](../2007/94-arbitration-amendment-act-2007.md#DLM970201) of the Arbitration Amendment Act 2007 (2007 No 94).
 - Section 2(1) **disclose**: inserted, on 18 October 2007, by [section 4(1)](../2007/94-arbitration-amendment-act-2007.md#DLM970201) of the Arbitration Amendment Act 2007 (2007 No 94).
 - Section 2(2): repealed, on 18 October 2007, by [section 4(2)](../2007/94-arbitration-amendment-act-2007.md#DLM970201) of the Arbitration Amendment Act 2007 (2007 No 94).
@@ -96,6 +102,20 @@ The purposes of this Act are—
 - (d) to redefine and clarify the limits of judicial review of the arbitral process and of arbitral awards; and
 - (e) to facilitate the recognition and enforcement of arbitration agreements and arbitral awards; and
 - (f) to give effect to the obligations of the Government of New Zealand under the Protocol on Arbitration Clauses (1923), the Convention on the Execution of Foreign Arbitral Awards (1927), and the Convention on the Recognition and Enforcement of Foreign Arbitral Awards (1958) (the English texts of which are set out in [Schedule 3](#DLM405770)).
+
+<a id="DLM7136453"></a>
+
+#### 6A Minister of Justice to appoint body to resolve certain matters
+
+(1) The Minister of Justice must, by notice in the *Gazette*, appoint a suitably qualified body to resolve the matters specified in [article 11(3) to (6)](#DLM405731) of Schedule 1.
+
+(2) The Minister of Justice may, by notice in the *Gazette*, revoke any appointment made under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 1 March 2017, by [section 5](../2016/53-arbitration-amendment-act-2016.md#DLM6943712) of the Arbitration Amendment Act 2016 (2016 No 53).
+
+</details>
 
 <a id="DLM403296"></a>
 
@@ -144,7 +164,13 @@ If it still has to be agreed or determined whether the place of arbitration will
 
 (1) Any dispute which the parties have agreed to submit to arbitration under an arbitration agreement may be determined by arbitration unless the arbitration agreement is contrary to public policy or, under any other law, such a dispute is not capable of determination by arbitration.
 
-(2) The fact that an enactment confers jurisdiction in respect of any matter on the High Court or a District Court but does not refer to the determination of that matter by arbitration does not, of itself, indicate that a dispute about that matter is not capable of determination by arbitration.
+(2) The fact that an enactment confers jurisdiction in respect of any matter on the High Court or the District Court but does not refer to the determination of that matter by arbitration does not, of itself, indicate that a dispute about that matter is not capable of determination by arbitration.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM405701"></a>
 
@@ -410,8 +436,15 @@ A certificate purporting to be signed by the Secretary of Foreign Affairs and Tr
 
 Rules may be made for the purposes of this Act,—
 
-- (a) in the case of the High Court, under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
-- (b) in the case of District Courts, under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+- (a) in the case of the High Court, under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016:
+- (b) in the case of the District Court, under [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 16(b): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM405707"></a>
 
@@ -587,7 +620,7 @@ Any court having jurisdiction may perform any function conferred on a court by t
 
 (1) It is not incompatible with an arbitration agreement for a party to request, before or during arbitral proceedings, from a court an interim measure and for a court to grant such measure.
 
-(2) For the purposes of paragraph (1), the High Court or a District Court has the same powers as an arbitral tribunal to grant an interim measure under [article 17A](#DLM1075862) for the purposes of proceedings before that court, and that article and [article 17B](#DLM1075863) apply accordingly subject to all necessary modifications.
+(2) For the purposes of paragraph (1), the High Court or the District Court has the same powers as an arbitral tribunal to grant an interim measure under [article 17A](#DLM1075862) for the purposes of proceedings before that court, and that article and [article 17B](#DLM1075863) apply accordingly subject to all necessary modifications.
 
 (3) Where a party applies to a court for an interim injunction or other interim order and an arbitral tribunal has already ruled on any matter relevant to the application, the court shall treat the ruling or any finding of fact made in the course of the ruling as conclusive for the purposes of the application.
 
@@ -595,6 +628,7 @@ Any court having jurisdiction may perform any function conferred on a court by t
 
 - Schedule 1 article 9(1): amended, on 18 October 2007, by [section 8(2)](../2007/94-arbitration-amendment-act-2007.md#DLM970225) of the Arbitration Amendment Act 2007 (2007 No 94).
 - Schedule 1 article 9(2): substituted, on 18 October 2007, by [section 8(3)](../2007/94-arbitration-amendment-act-2007.md#DLM970225) of the Arbitration Amendment Act 2007 (2007 No 94).
+- Schedule 1 article 9(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -623,8 +657,8 @@ Any court having jurisdiction may perform any function conferred on a court by t
 
 (3) Failing such agreement,—
 
-- (a) in an arbitration with 3 arbitrators and 2 parties, each party shall appoint 1 arbitrator, and the 2 arbitrators thus appointed shall appoint the third arbitrator; if a party fails to appoint the arbitrator within 30 days of receipt of a request to do so from the other party, or if the 2 arbitrators fail to agree on the third arbitrator within 30 days of their appointment, the appointment shall be made, upon request of a party, by the High Court:
-- (b) in an arbitration with a sole arbitrator, if the parties are unable to agree on the arbitrator, that arbitrator shall be appointed, upon request of a party, by the High Court.
+- (a) in an arbitration with 3 arbitrators and 2 parties, each party shall appoint 1 arbitrator, and the 2 arbitrators thus appointed shall appoint the third arbitrator; if a party fails to appoint the arbitrator within 30 days of receipt of a request to do so from the other party, or if the 2 arbitrators fail to agree on the third arbitrator within 30 days of their appointment, the appointment shall be made, upon request of a party, by the appointed body:
+- (b) in an arbitration with a sole arbitrator, if the parties are unable to agree on the arbitrator, that arbitrator shall be appointed, upon request of a party, by the appointed body.
 
 (4) Where, under an appointment procedure agreed upon by the parties,—
 
@@ -632,16 +666,36 @@ Any court having jurisdiction may perform any function conferred on a court by t
 - (b) the parties, or 2 arbitrators, are unable to reach an agreement expected of them under such procedure; or
 - (c) a third party, including an institution, fails to perform any function entrusted to it under such procedure,—
 
-any party may request the High Court to take the necessary measure, unless the agreement on the appointment procedure provides other means for securing the appointment.
+any party may request the appointed body to take the necessary measure, unless the agreement on the appointment procedure provides other means for securing the appointment.
 
-(5) A decision on a matter entrusted by paragraphs (3), (4), or (6) to the High Court shall be subject to no appeal. The court, in appointing an arbitrator, shall have due regard to any qualifications required of the arbitrator by the agreement of the parties and to such considerations as are likely to secure the appointment of an independent and impartial arbitrator and, in the case of a sole or third arbitrator, shall, in the case of an international arbitration, take into account as well the advisability of appointing an arbitrator of a nationality other than those of the parties.
+(5) A decision on a matter entrusted by paragraphs (3), (4), or (6) to the appointed body shall be subject to no appeal. The appointed body, in appointing an arbitrator, shall have due regard to any qualifications required of the arbitrator by the agreement of the parties and to such considerations as are likely to secure the appointment of an independent and impartial arbitrator and, in the case of a sole or third arbitrator, shall, in the case of an international arbitration, take into account as well the advisability of appointing an arbitrator of a nationality other than those of the parties.
 
 (6) In an arbitration, where—
 
 - (a) the parties have agreed to an arbitration with 2 or 4 or more arbitrators; or
 - (b) there are 3 arbitrators and more than 2 parties,—
 
-and no procedure for the appointment of arbitrators has been agreed upon, the High Court may, upon request of a party, appoint the requisite number of arbitrators, having due regard to the matters referred to in paragraph (5).
+and no procedure for the appointment of arbitrators has been agreed upon, the appointed body may, upon request of a party, appoint the requisite number of arbitrators, having due regard to the matters referred to in paragraph (5).
+
+(7) A party may apply to the High Court to appoint an arbitrator or arbitrators if—
+
+- (a) the appointed body is unable or fails to appoint an arbitrator under paragraph (3) within 30 days of receiving a request to do so; or
+- (b) a dispute arises in respect of the appointment process that the appointed body uses.
+
+(8) In this article, **appointed body** means a body that the Minister of Justice has appointed under [section 6A](#DLM7136453).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 article 11(3)(a): amended, on 1 March 2017, by [section 6(1)](../2016/53-arbitration-amendment-act-2016.md#DLM6943714) of the Arbitration Amendment Act 2016 (2016 No 53).
+- Schedule 1 article 11(3)(b): amended, on 1 March 2017, by [section 6(2)](../2016/53-arbitration-amendment-act-2016.md#DLM6943714) of the Arbitration Amendment Act 2016 (2016 No 53).
+- Schedule 1 article 11(4): amended, on 1 March 2017, by [section 6(3)](../2016/53-arbitration-amendment-act-2016.md#DLM6943714) of the Arbitration Amendment Act 2016 (2016 No 53).
+- Schedule 1 article 11(5): amended, on 1 March 2017, by [section 6(4)](../2016/53-arbitration-amendment-act-2016.md#DLM6943714) of the Arbitration Amendment Act 2016 (2016 No 53).
+- Schedule 1 article 11(5): amended, on 1 March 2017, by [section 6(5)](../2016/53-arbitration-amendment-act-2016.md#DLM6943714) of the Arbitration Amendment Act 2016 (2016 No 53).
+- Schedule 1 article 11(6): amended, on 1 March 2017, by [section 6(6)](../2016/53-arbitration-amendment-act-2016.md#DLM6943714) of the Arbitration Amendment Act 2016 (2016 No 53).
+- Schedule 1 article 11(7): inserted, on 1 March 2017, by [section 6(7)](../2016/53-arbitration-amendment-act-2016.md#DLM6943714) of the Arbitration Amendment Act 2016 (2016 No 53).
+- Schedule 1 article 11(8): inserted, on 1 March 2017, by [section 6(7)](../2016/53-arbitration-amendment-act-2016.md#DLM6943714) of the Arbitration Amendment Act 2016 (2016 No 53).
+
+</details>
 
 <a id="DLM405732"></a>
 
@@ -1103,12 +1157,20 @@ Unless otherwise agreed by the parties, if, without showing sufficient cause,—
 
 (2) For the purposes of paragraph (1),—
 
-- (a) the High Court may make an order of subpoena or a District Court may issue a witness summons to compel the attendance of a witness before an arbitral tribunal to give evidence or produce documents:
-- (b) the High Court or a District Court may order any witness to submit to examination on oath or affirmation before the arbitral tribunal, or before an officer of the court, or any other person for the use of the arbitral tribunal:
-- (c) the High Court or a District Court shall have, for the purpose of the arbitral proceedings, the same power as it has for the purpose of proceedings before that court to make an order for—
+- (a) the High Court may make an order of subpoena or the District Court may issue a witness summons to compel the attendance of a witness before an arbitral tribunal to give evidence or produce documents:
+- (b) the High Court or the District Court may order any witness to submit to examination on oath or affirmation before the arbitral tribunal, or before an officer of the court, or any other person for the use of the arbitral tribunal:
+- (c) the High Court or the District Court shall have, for the purpose of the arbitral proceedings, the same power as it has for the purpose of proceedings before that court to make an order for—
   - (i) the discovery of documents and interrogatories:
   - (ii) the issue of a commission or request for the taking of evidence out of the jurisdiction:
   - (iii) the detention, preservation, or inspection of any property or thing which is in issue in the arbitral proceedings and authorising for any of those purposes any person to enter upon any land or building in the possession of a party, or authorising any sample to be taken or any observation to be made or experiment to be tried which may be necessary or expedient for the purpose of obtaining full information or evidence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 article 27(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 1 article 27(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule 1 article 27(2)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM405750"></a>
 
@@ -1247,11 +1309,12 @@ If the arbitral tribunal considers the request to be justified, it shall make th
 (3) For the purposes of this article, **court** means—
 
 - (a) the High Court; or
-- (b) a District Court in any case where the amount of any money made payable by the award does not exceed the amount to which the jurisdiction of the District Court is limited in civil cases.
+- (b) the District Court in any case where the amount of any money made payable by the award does not exceed the amount to which the jurisdiction of the District Court is limited in civil cases.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 article 35: substituted, on 18 October 2007, by [section 8(5)](../2007/94-arbitration-amendment-act-2007.md#DLM970225) of the Arbitration Amendment Act 2007 (2007 No 94).
+- Schedule 1 article 35(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1380,7 +1443,13 @@ any party may, by written communication delivered to every such party, arbitrato
 
 (2) Notwithstanding anything in [article 5](#DLM405722) of Schedule 1, the arbitral tribunal, or a party with the approval of the arbitral tribunal, may request from the court assistance in the exercise of any power conferred on the arbitral tribunal under subclause (1).
 
-(3) If a request is made under subclause (2), the High Court or a District Court shall have, for the purposes of the arbitral proceedings, the same power to make an order for the doing of any thing which the arbitral tribunal is empowered to order under subclause (1) as it would have in civil proceedings before that court.
+(3) If a request is made under subclause (2), the High Court or the District Court shall have, for the purposes of the arbitral proceedings, the same power to make an order for the doing of any thing which the arbitral tribunal is empowered to order under subclause (1) as it would have in civil proceedings before that court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 article 3(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM405766"></a>
 
@@ -1480,9 +1549,15 @@ the High Court may order the arbitral tribunal to release the award on such cond
 
 #### 7 Extension of time for commencing arbitration proceedings
 
-(1) Where an arbitration agreement provides that no arbitral proceedings are to be commenced unless steps have been taken to commence the proceedings within the time specified in the agreement, the High Court or a District Court, as the case may be, may, notwithstanding that the specified time has expired, extend the time for such period as it thinks fit, if, in its opinion, undue hardship would otherwise be caused to the parties.
+(1) Where an arbitration agreement provides that no arbitral proceedings are to be commenced unless steps have been taken to commence the proceedings within the time specified in the agreement, the High Court or the District Court, as the case may be, may, notwithstanding that the specified time has expired, extend the time for such period as it thinks fit, if, in its opinion, undue hardship would otherwise be caused to the parties.
 
 (2) An extension may be subject to any such conditions as the justice of the case may require.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 article 7(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM405770"></a>
 
@@ -1898,50 +1973,27 @@ The Secretary-General of the United Nations shall notify the States contemplated
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md)*.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Arbitration Act 1996. It incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Arbitration Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+[Arbitration Amendment Act 2016](../2016/53-arbitration-amendment-act-2016.md#DLM6943702) (2016 No 53)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
