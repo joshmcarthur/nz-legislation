@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Partnership Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/139-partnership-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/139-partnership-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/139/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/139-partnership-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/139-partnership-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/139/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 4 August 1908
 
@@ -319,7 +319,7 @@ Where land has become partnership property it shall, unless the contrary intenti
 
 (2) The High Court or a Judge thereof may, on the application by summons of any judgment creditor of a partner, make an order charging that partner's interest in the partnership property and profits with payment of the amount of the judgment debt and interest thereon; and may by the same or a subsequent order appoint a receiver of that partner's share of profits (whether already declared or accruing), and of any other money coming to him or her in respect of the partnership, and direct all accounts and inquiries and give all other orders and directions which might have been directed or given if the charge had been made in favour of the judgment creditor by the partner, or which the circumstances of the case require.
 
-(2A) On the application of any judgment creditor who has obtained in, or removed into, the District Court a judgment, order, or decree for the payment of a sum of money, a District Court may make any order that may be made by the High Court under this section.
+(2A) On the application of any judgment creditor who has obtained in, or removed into, the District Court a judgment, order, or decree for the payment of a sum of money, the District Court may make any order that may be made by the High Court under this section.
 
 (3) The other partner or partners shall be at liberty at any time to redeem the interest charged or, in case of a sale being directed, to purchase the same.
 
@@ -329,6 +329,7 @@ Where land has become partnership property it shall, unless the contrary intenti
 
 - Section 26(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 26(2A): inserted, on 27 November 1947, by [section 46](../1947/60-statutes-amendment-act-1947.md#DLM246611) of the Statutes Amendment Act 1947 (1947 No 60).
+- Section 26(2A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 26(2A): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 26(2A): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
@@ -1055,6 +1056,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
