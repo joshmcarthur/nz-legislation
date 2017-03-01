@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 3 June 2005
 
@@ -723,7 +723,7 @@ In [sections 22](#DLM351449) and [28](#DLM351457), **sending date**, in relation
 - (b) in the case where the money is required to be paid in trust for an accused, the accused is an offender (whether by reason of any earlier finding of guilt or entry of a plea of guilty in relation to an offence, or by reason of a finding of guilt or entry of a plea of guilty, after the giving of the notice under [section 20](#DLM351447) but before the filing of the person’s claim under this section, in relation to the offence charged); and
 - (c) the person is a victim of the offender and has not obtained, and is not seeking, a judgment—
   - (i) in respect of the conduct on which the claim is based; and
-  - (ii) in civil proceedings against the offender in a District Court or the High Court.
+  - (ii) in civil proceedings against the offender in the District Court or the High Court.
 
 (2) The claim must be—
 
@@ -741,6 +741,12 @@ In [sections 22](#DLM351449) and [28](#DLM351457), **sending date**, in relation
 (4) The Tribunal may permit a victim’s claim to be filed within a further period it specifies if it is satisfied that the victim was prevented by factors beyond his or her control from filing the claim before the deadline.
 
 (5) The Tribunal’s power under subsection (4) is exercisable on a written application for the purpose filed with the Secretary of the Tribunal before the deadline.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1)(c)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM351458"></a>
 
@@ -838,7 +844,7 @@ The Tribunal cannot determine a victim’s claim filed under [section 28](#DLM35
 
 - (a) criminal records kept under [section 184](../2011/81-criminal-procedure-act-2011.md#DLM3360317) of the Criminal Procedure Act 2011, including—
   - (i) a reserved decision entered in those records; and
-  - (ii) a minute or memorandum of criminal proceedings in a District Court appointed for the exercise of criminal jurisdiction; and
+  - (ii) a minute or memorandum of criminal proceedings in the District Court in its criminal jurisdiction; and
 - (b) documents referred to in the [Criminal Proceedings (Search of Court Records) Rules 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/58-criminal-proceedings-search-of-court-records-rules-1974.md), including—
   - (i) the register of persons to be tried or sentenced, the register commonly known as the Return of Prisoners Tried and Sentenced, and the indexes to those registers; and
   - (ii) a file, or part of a file, or document relating to a criminal proceeding; and
@@ -849,6 +855,7 @@ The Tribunal cannot determine a victim’s claim filed under [section 28](#DLM35
 
 - Section 35(1)(a): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 35(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 35(2)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 35(2)(b)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(2)(c): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 35(2)(d): substituted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -950,7 +957,13 @@ The Tribunal cannot determine a victim’s claim filed under [section 28](#DLM35
 
 #### 40 Power to maintain order at hearings, etc
 
-For the purposes of dealing with the matters before it, a Tribunal has the powers of a District Court, in the exercise of its civil jurisdiction, in respect of citing parties and conducting and maintaining order at the hearings of the Tribunal.
+For the purposes of dealing with the matters before it, a Tribunal has the powers of the District Court, in the exercise of its civil jurisdiction, in respect of citing parties and conducting and maintaining order at the hearings of the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 40: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM351472"></a>
 
@@ -1023,11 +1036,17 @@ For the purposes of dealing with the matters before it, a Tribunal has the power
 
 #### 44 Availability of documents filed in connection with claims
 
-(1) The availability of documents filed with the Secretary of the Tribunal, filed in the Tribunal, or accessed under [section 35](#DLM351465) by the Tribunal, in connection with a victim’s claim under this subpart must be determined in accordance with the rules regulating the practice and procedure of District Courts.
+(1) The availability of documents filed with the Secretary of the Tribunal, filed in the Tribunal, or accessed under [section 35](#DLM351465) by the Tribunal, in connection with a victim’s claim under this subpart must be determined in accordance with the rules regulating the practice and procedure of the District Court.
 
 (2) For the purposes of this section, a direction given by the Tribunal forbidding inspection of a document without the Tribunal’s leave must be treated as if it were given by, and required the leave of, a District Court Judge.
 
 (3) Nothing in this section applies to a document or record to which [section 31(3)](#DLM351461) or [section 36](#DLM351466) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM351476"></a>
 
@@ -1097,7 +1116,13 @@ Subject to [sections 28 to 44](#DLM351457), [46](#DLM351477), [59](#DLM351497), 
 - (a) by way of a deduction, under [section 18(1)(c)](#DLM351440), from any money received later under [section 17](#DLM351436); or
 - (b) under subsection (6), as if it were a judgment of the District Court.
 
-(6) A copy of a partially implemented order under [section 46](#DLM351477) or an order under [section 50(3)(b)](#DLM351486) may be filed without fee in an office of a District Court for the purposes of enforcement and, on being so filed, the copy of the order has the same effect as a judgment of the District Court, and may be enforced accordingly.
+(6) A copy of a partially implemented order under [section 46](#DLM351477) or an order under [section 50(3)(b)](#DLM351486) may be filed without fee in an office of the District Court for the purposes of enforcement and, on being so filed, the copy of the order has the same effect as a judgment of the District Court, and may be enforced accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM351485"></a>
 
@@ -1649,6 +1674,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
