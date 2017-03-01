@@ -2,22 +2,22 @@
 title: "Hotel Association of New Zealand Act 1969"
 work: "act/public/1969/139"
 number: "1969 No 139"
-assent: "1969-10-24"
+assent: "1969-10-23"
 ---
 
 <a id="DLM394327"></a>
 
 # Hotel Association of New Zealand Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/139/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/139-hotel-association-of-new-zealand-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/139/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 24 October 1969
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -296,16 +296,16 @@ The disciplinary committee shall not make any finding or order adverse to a pers
 
 #### 13 Publication of decisions in disciplinary proceedings
 
-(1) Unless otherwise directed under subsection (2), the association shall cause particulars of any decision of a District Court or of the disciplinary committee which has taken effect under this Act, and of the reasons for the decision, to be published in the *New Zealand Licensee* or such other publication concerned with the hotel industry as the association considers appropriate.
+(1) Unless otherwise directed under subsection (2), the association shall cause particulars of any decision of the District Court or of the disciplinary committee which has taken effect under this Act, and of the reasons for the decision, to be published in the *New Zealand Licensee* or such other publication concerned with the hotel industry as the association considers appropriate.
 
-(2) A District Court or the disciplinary committee, as the case may be, may direct, if in the circumstances it considers such publication unnecessary or undesirable, that there be no such publication in respect of a decision given by it or that the particulars to be so published be limited to any specified extent.
+(2) The District Court or the disciplinary committee, as the case may be, may direct, if in the circumstances it considers such publication unnecessary or undesirable, that there be no such publication in respect of a decision given by it or that the particulars to be so published be limited to any specified extent.
 
 (3) This section shall not affect any rights of publication otherwise existing.
 
 <details><summary>Amendment history</summary>
 
-- Section 13(1): amended, on 1 July 1994, by [section 12(1)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331808) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
-- Section 13(2): amended, on 1 July 1994, by [section 12(2)](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331808) of the Hotel Association of New Zealand Amendment Act 1994 (1994 No 38).
+- Section 13(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 13(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -335,13 +335,13 @@ Witnesses and counsel shall have the same privileges and immunities in relation 
 
 #### 16 Witnesses' expenses
 
-(1) Every witness giving evidence or attending to give evidence at any inquiry by the disciplinary committee under this Act shall be entitled to such sum for his expenses and loss of time as he would be entitled to if he were a witness in criminal proceedings in a District Court.
+(1) Every witness giving evidence or attending to give evidence at any inquiry by the disciplinary committee under this Act shall be entitled to such sum for his expenses and loss of time as he would be entitled to if he were a witness in criminal proceedings in the District Court.
 
 (2) Subject to any order made by the disciplinary committee as to the payment of costs or expenses, all such witnesses' expenses shall be paid by the association.
 
 <details><summary>Amendment history</summary>
 
-- Section 16(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 16(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -433,13 +433,15 @@ This is a reprint of the Hotel Association of New Zealand Act 1969 that incorpor
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
@@ -448,8 +450,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
 [Hotel Association of New Zealand Amendment Act 1994](../1994/38-hotel-association-of-new-zealand-amendment-act-1994.md#DLM331592) (1994 No 38)
-
-District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
