@@ -9,15 +9,15 @@ assent: "2010-08-05"
 
 # Utilities Access Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/98-utilities-access-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/98-utilities-access-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/98-utilities-access-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/98/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/98-utilities-access-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/98-utilities-access-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/98-utilities-access-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/98/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 5 August 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -113,11 +113,17 @@ This Act binds the Crown.
 
 #### 7 Court may order compliance with Code
 
-(1) On the application of any utility operator or corridor manager, a District Court may require another utility operator or corridor manager to comply with any of its obligations under [section 6](#DLM2248950).
+(1) On the application of any utility operator or corridor manager, the District Court may require another utility operator or corridor manager to comply with any of its obligations under [section 6](#DLM2248950).
 
 (2) The order may require the person against whom it is made to comply with it within a specified time.
 
 (3) In considering an application for an order, the court may take into account the practicality and cost of complying with the Code as compared with the practicality and cost of taking other steps that will, in the particular situation under consideration, achieve substantially the same outcome as compliance with the Code.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2248952"></a>
 
@@ -417,13 +423,15 @@ This is a reprint of the Utilities Access Act 2010 that incorporates all the ame
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
