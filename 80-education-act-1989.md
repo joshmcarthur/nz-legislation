@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 29 September 1989
 
@@ -22820,9 +22820,9 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 409 Appeals
 
-(1) The teacher who is the subject of a decision by the Disciplinary Tribunal made under [section 402(2)](#DLM6526348) or [404](#DLM6526352), or a decision by the Education Council made under [section 412](#DLM6526370), may appeal against that decision to a District Court.
+(1) The teacher who is the subject of a decision by the Disciplinary Tribunal made under [section 402(2)](#DLM6526348) or [404](#DLM6526352), or a decision by the Education Council made under [section 412](#DLM6526370), may appeal against that decision to the District Court.
 
-(2) The Complaints Assessment Committee may, with the leave of the Education Council, appeal to a District Court against a decision of the Disciplinary Tribunal made under [section 402(2)](#DLM6526348) or [404](#DLM6526352).
+(2) The Complaints Assessment Committee may, with the leave of the Education Council, appeal to the District Court against a decision of the Disciplinary Tribunal made under [section 402(2)](#DLM6526348) or [404](#DLM6526352).
 
 (3) An appeal under this section must be made within 28 days after receipt of written notice of the decision, or any longer period that the court allows.
 
@@ -22833,6 +22833,8 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 409: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 409(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 409(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -25605,6 +25607,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education Legislation Act 2016 (2016 No 72): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md)
 
