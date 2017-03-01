@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 30 March 2002
 
@@ -1451,9 +1451,15 @@ A person must not refuse to pay rates on the ground that the rates are invalid u
 
 (2) In any proceedings under subsection (1), the local authority may recover any other unpaid rates in respect of the same rating unit if the rates became due not earlier than 1 month before the proceedings were commenced.
 
-(3) A court constituted under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) has jurisdiction to hear and determine proceedings under this Act for the recovery of rates, whatever the amount of the debt involved.
+(3) A court constituted under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) has jurisdiction to hear and determine proceedings under this Act for the recovery of rates, whatever the amount of the debt involved.
 
 1988 No 97 ss 137, 143(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 63(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM132723"></a>
 
@@ -1533,7 +1539,7 @@ A person must not refuse to pay rates on the ground that the rates are invalid u
   - (ii) the amount of the judgment given against the ratepayer or other person:
   - (iii) the name of the ratepayer or other person:
   - (iv) the address of the rating unit that is subject to the judgment and its legal description and location; and
-- (b) the fee as fixed by regulations made under [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+- (b) the fee as fixed by regulations made under [section 156](../2016/48-senior-courts-act-2016.md#DLM5759513) of the Senior Courts Act 2016.
 
 (3) Subsection (1) does not apply to land that is subject to enactments that prohibit the alienation or transfer of that land.
 
@@ -1549,6 +1555,7 @@ A person must not refuse to pay rates on the ground that the rates are invalid u
 <details><summary>Amendment history</summary>
 
 - Section 67(2)(a): amended, on 7 July 2004, by [section 6](../2004/66-local-government-rating-amendment-act-2004.md#DLM304040) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 67(2)(b): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -1588,9 +1595,18 @@ The notice required under [section 68](#DLM132729) must be served in one of the 
 
 (1) If all the amounts set out in [section 68(2)(b)](#DLM132729) have not been paid within 6 months after the date of the notice that is required under section 68(1), the Registrar of the High Court may, in accordance with [sections 71 to 74](#DLM132732), sell or lease the rating unit.
 
-(2) The Registrar may charge a fee for the sale or lease of the rating unit that is fixed by regulations made under [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+(2) The Registrar may charge a fee for the sale or lease of the rating unit that is fixed by regulations made under [section 156](../2016/48-senior-courts-act-2016.md#DLM5759513) of the Senior Courts Act 2016.
+
+(3) The Registrar may charge the fee, and require the fee to be paid, before the work required of the Registrar in effecting the sale or lease is begun.
 
 1988 No 97 s 144(4)–(6)
+
+<details><summary>Amendment history</summary>
+
+- Section 70(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 70(3): inserted, on 1 March 2017, by [section 4](../2016/65-local-government-rating-amendment-act-2016.md#DLM6944182) of the Local Government (Rating) Amendment Act 2016 (2016 No 65).
+
+</details>
 
 <a id="DLM132732"></a>
 
@@ -1660,7 +1676,7 @@ The notice required under [section 68](#DLM132729) must be served in one of the 
 
 The proceeds of a sale or lease under [section 71](#DLM132732) or [section 72](#DLM132733) must be applied in the following order:
 
-- (a) the Registrar’s fee:
+- (a) the Registrar’s fee (unless the fee has already been paid):
 - (b) the judgment, and any interest, costs, and disbursements:
 - (c) any other unsatisfied judgment for rates for the same rating unit, with any interest, costs, and disbursements:
 - (d) any other rates due at the date of the sale or lease of the same rating unit, whether or not those rates are still recoverable under [section 65](#DLM132724) (including, in the case of a lease, the rates (if any) that are or become due on the unit from the person on whose behalf the unit was leased while the Registrar received rents from it):
@@ -1672,6 +1688,7 @@ The proceeds of a sale or lease under [section 71](#DLM132732) or [section 72](#
 
 <details><summary>Amendment history</summary>
 
+- Section 75(a): amended, on 1 March 2017, by [section 5](../2016/65-local-government-rating-amendment-act-2016.md#DLM6944183) of the Local Government (Rating) Amendment Act 2016 (2016 No 65).
 - Section 75(d): amended, on 7 July 2004, by [section 7(1)](../2004/66-local-government-rating-amendment-act-2004.md#DLM304041) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 - Section 75(g): amended, on 7 July 2004, by [section 7(2)](../2004/66-local-government-rating-amendment-act-2004.md#DLM304041) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
 
@@ -4719,7 +4736,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+[Local Government (Rating) Amendment Act 2016](../2016/65-local-government-rating-amendment-act-2016.md#DLM6944176) (2016 No 65)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
