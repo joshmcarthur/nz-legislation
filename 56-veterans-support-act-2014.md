@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 7 August 2014
 
@@ -3269,10 +3269,7 @@ The explanatory note of an Order in Council made under [section 190(2)](#DLM5538
 - (a) in the case of a person who has resided in New Zealand for 20 or more years since turning 20 years, the base rate:
 - (b) in the case of a person who has resided in New Zealand for 10 or more years but fewer than 20 years since turning 20 years, an amount calculated using the following formula:
 
-  |  |
-  | --- |
-  | a × b |
-  | 20 |
+  (a × b) ÷ 20
 
   where—
 
@@ -3526,7 +3523,7 @@ Every function, duty, and power of VANZ under this Act is a function, duty, or p
 
 - (a) any right of VANZ to recover any amounts under this Act or to make any deductions authorised by this Act from any entitlements that VANZ is liable to provide; or
 - (b) [sections 4](../1935/34-native-housing-act-1935.md#DLM219060) and [5](../1935/34-native-housing-act-1935.md#DLM219062) of the Maori Housing Act 1935; or
-- (c) [sections 84F to 84M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; or
+- (c) [sections 154 to 161](../2016/49-district-court-act-2016.md#DLM6942492) of the District Court Act 2016; or
 - (d) [sections 87(2)(b)](../1957/87-summary-proceedings-act-1957.md#DLM312228), [88AE(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM4290130), [103](../1957/87-summary-proceedings-act-1957.md#DLM312591), [104](../1957/87-summary-proceedings-act-1957.md#DLM312596), and [105 to 106B](../1957/87-summary-proceedings-act-1957.md#DLM312606) of the Summary Proceedings Act 1957; or
 - (e) section 27Y of the Social Security Act 1964 (as saved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991) or [sections 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
 - (f) [sections 105](../1980/94-family-proceedings-act-1980.md#DLM41253), [110](../1980/94-family-proceedings-act-1980.md#DLM41263), [118](../1980/94-family-proceedings-act-1980.md#DLM41281), and [121](../1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act 1980 (as saved by [section 259(1)](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991); or
@@ -3537,6 +3534,12 @@ Every function, duty, and power of VANZ under this Act is a function, duty, or p
 - (k) [section 41B](../2011/4-legal-services-act-2011.md#DLM5588338) of the Legal Services Act 2011.
 
 1954 No 54 [s 89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md); 1964 No 136 [s 84(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 2001 No 49 [s 123](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101801)
+
+<details><summary>Amendment history</summary>
+
+- Section 207(2)(c): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5639099"></a>
 
@@ -5515,10 +5518,7 @@ If VANZ is determining earnings under this Part in relation to a self-employed p
 
 (1) This subclause applies to each of the 4 weeks after the first week of incapacity. The veteran's weekly earnings for each of the 4 weeks are calculated using the following formula:
 
-|  |
-| --- |
-| a |
-| b |
+a ÷ b
 
 where—
 
@@ -5528,10 +5528,7 @@ where—
 
 (2) This subclause applies to any weekly period of incapacity after the 4 weeks described in subclause (1). The veteran's weekly earnings for any such weekly period are calculated using the following formula:
 
-|  |
-| --- |
-| a |
-| b |
+a ÷ b
 
 where—
 
@@ -5567,10 +5564,7 @@ where—
 
 (1) This subclause applies to each of the 4 weeks after the first week of incapacity. The veteran's weekly earnings for each of the 4 weeks are calculated using the following formula:
 
-|  |
-| --- |
-| a |
-| b |
+a ÷ b
 
 where—
 
@@ -5580,10 +5574,7 @@ where—
 
 (2) This subclause applies to any weekly period of incapacity after the 4 weeks described in subclause (1). The veteran's weekly earnings for any such weekly period are calculated using the following formula:
 
-|  |
-| --- |
-| a |
-| b |
+a ÷ b
 
 where—
 
@@ -5642,10 +5633,7 @@ VANZ must increase the weekly compensation.
 
 - (a) for veterans who first commenced receiving earnings as self-employed persons in the tax year in which the incapacity commenced, the amount calculated using the following formula:
 
-  |  |
-  | --- |
-  | a |
-  | b |
+  a ÷ b
 
   where—
 
@@ -5655,10 +5643,7 @@ VANZ must increase the weekly compensation.
 
 - (b) for veterans for whom the relevant year was the first year during which they received earnings as a self-employed person, the amount calculated using the following formula:
 
-  |  |
-  | --- |
-  | a + b |
-  | c |
+  (a + b) ÷ c
 
   where—
 
@@ -5670,10 +5655,7 @@ VANZ must increase the weekly compensation.
 
 - (c) for all other veterans, the amount calculated using the following formula:
 
-  |  |  |  |  |
-  | --- | --- | --- | --- |
-  | a | + |  | b |
-  | c |  | d |  |
+  (a ÷ c) + (b ÷ d)
 
   where—
 
@@ -5731,10 +5713,7 @@ VANZ must increase the weekly compensation.
 
 - (a) for veterans who first commenced receiving earnings as a shareholder-employee in the tax year in which the incapacity commenced, the amount calculated using the following formula:
 
-  |  |
-  | --- |
-  | a |
-  | b |
+  a ÷ b
 
   where—
 
@@ -5744,10 +5723,7 @@ VANZ must increase the weekly compensation.
 
 - (b) for veterans for whom the relevant year was the first year during which they received earnings as a shareholder-employee, the amount calculated using the following formula:
 
-  |  |
-  | --- |
-  | a + b |
-  | c |
+  (a + b) ÷ c
 
   where—
 
@@ -5759,10 +5735,7 @@ VANZ must increase the weekly compensation.
 
 - (c) for all other veterans, the amount calculated using the following formula:
 
-  |  |  |  |  |
-  | --- | --- | --- | --- |
-  | a | + |  | b |
-  | c |  | d |  |
+  (a ÷ c) + (b ÷ d)
 
   where—
 
@@ -7041,6 +7014,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
