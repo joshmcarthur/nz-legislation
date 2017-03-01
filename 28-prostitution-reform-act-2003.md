@@ -9,9 +9,9 @@ assent: "2003-06-27"
 
 # Prostitution Reform Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/28-prostitution-reform-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/28-prostitution-reform-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/28/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 27 June 2003
 
@@ -434,7 +434,7 @@ No person may receive a payment or other reward that he or she knows, or ought r
 - (a) has the consent of an occupier of that home; or
 - (b) is authorised to do so by a warrant issued under subsection (2).
 
-(2) A District Court Judge, Justice, Community Magistrate, or Registrar of a District Court (who is not a constable) may issue a warrant to enter a home or part of a home if, on application made on oath, he or she is satisfied that there are reasonable grounds for believing that—
+(2) A District Court Judge, Justice, Community Magistrate, or Registrar of the District Court (who is not a constable) may issue a warrant to enter a home or part of a home if, on application made on oath, he or she is satisfied that there are reasonable grounds for believing that—
 
 - (a) a business of prostitution is being carried on in the home; or
 - (b) the home or the part of the home is the only practicable means through which to enter premises where a business of prostitution is being carried on.
@@ -443,6 +443,7 @@ No person may receive a payment or other reward that he or she knows, or ought r
 
 <details><summary>Amendment history</summary>
 
+- Section 27(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 27(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -574,7 +575,7 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 (1) An applicant for a certificate must apply to the Registrar.
 
-(2) In this Part, **Registrar** means the Registrar of the District Court at Auckland, or the Registrar of any other District Court identified in regulations made under this Act as the, or a, Registrar who may accept applications under this section.
+(2) In this Part, **Registrar** means the Registrar of the District Court at Auckland, or the Registrar of any other office of the District Court identified in regulations made under this Act as the, or a, Registrar who may accept applications under this section.
 
 (3) The application must be in the prescribed form and be accompanied by the prescribed fee.
 
@@ -598,6 +599,12 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 (6) Every certificate must be in the prescribed form and must contain a photograph of the holder.
 
 (7) If a certificate is refused, the Registrar must notify the applicant in writing, with reasons, and give information about how to apply for a waiver of disqualification under [section 37](#DLM197894).
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM197892"></a>
 
@@ -687,10 +694,11 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 (2) The cancellation of the certificate takes effect 5 days after notification of the cancellation is sent to the certificate holder at the address supplied in his or her application for a certificate.
 
-(3) A person whose certificate is cancelled commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails to return the certificate to a District Court within 1 month of the cancellation of the certificate.
+(3) A person whose certificate is cancelled commits an offence, and is liable on conviction to a fine not exceeding $2,000, if he or she fails to return the certificate to the District Court within 1 month of the cancellation of the certificate.
 
 <details><summary>Amendment history</summary>
 
+- Section 39(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 39(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -825,9 +833,15 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (b) prescribing the forms, certificates, and fees required under [Part 3](#DLM197889) in connection with operator certificates:
 - (c) prescribing how the photographs and photocopies required under [Part 3](#DLM197889) are to be authenticated:
 - (d) prescribing the size, or range of sizes, of photographs to be supplied with an application for a certificate, and the number of copies:
-- (e) prescribing that the Registrar of a particular District Court is the, or a, Registrar for the purposes of [Part 3](#DLM197889), whether in addition to, or instead of, the Registrar of any other District Court:
+- (e) prescribing that the Registrar of a particular office of the District Court is the, or a, Registrar for the purposes of [Part 3](#DLM197889), whether in addition to, or instead of, the Registrar of any other office of the District Court:
 - (f) prescribing matters relating to the Prostitution Law Review Committee, including its powers, additional functions of reviewing, assessing, and reporting on the operation of this Act or on other matters relating to sex workers or prostitution (if any), any limits on the periods for which it may meet, matters relating to the chairperson and members, its financial provisions, its procedures, and its administration:
 - (g) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Repeals, amendments, and transitional provisions
 
@@ -918,6 +932,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
