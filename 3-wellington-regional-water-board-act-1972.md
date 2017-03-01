@@ -9,15 +9,15 @@ assent: "1972-07-29"
 
 # Wellington Regional Water Board Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/local/1972/3/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1972/3-wellington-regional-water-board-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/local/1972/3/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 29 July 1972
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -217,7 +217,7 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 #### 13 Ouster of office
 
-(1) Upon proof in the first instance, by affidavit or otherwise, that any member of the Board is or has become incapable under this Act of holding his office, any District Court in the region may grant a summons calling upon the person holding such office to show cause why he should not be adjudged to be ousted of the same.
+(1) Upon proof in the first instance, by affidavit or otherwise, that any member of the Board is or has become incapable under this Act of holding his office, any office of the District Court in the region may grant a summons calling upon the person holding such office to show cause why he should not be adjudged to be ousted of the same.
 
 (2) If on the return of such summons it appears to the court, on affidavit or oral evidence on oath, that such person is incapable under this Act of holding the said office, the court may adjudge such person to be ousted of the same, and such person shall be ousted of office accordingly.
 
@@ -225,7 +225,7 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 (4) No matter in respect of a disputed appointment shall be heard by the District Court under this section.
 
-(5) If under this section a District  Court adjudges that any member of the Board be ousted of his office—
+(5) If under this section the District Court adjudges that any member of the Board be ousted of his office—
 
 - (a) the decision shall not take effect until the expiration of the time for appealing against the decision and, in the event of an appeal against the decision, until the appeal is determined; and
 - (b) the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member of the Board during the period of that leave of absence.
@@ -234,10 +234,10 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 <details><summary>Amendment history</summary>
 
-- Section 13(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 13(1): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 13(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 13(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 13(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 13(5): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 13(6): amended, on 1 July 2013, by [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -518,13 +518,13 @@ provided that it shall not be lawful so to place any such pipe, other than an un
 - (c) if within 1 month after the notice is given the occupier or owner serves on the Board a written objection to the proposed work the Board shall appoint a day for hearing the objection, and shall give notice of the same to the objector:
 - (d) the Board shall hold a meeting on the day so appointed, and may, after hearing any person making any objection, if present, determine to abandon the work proposed or to proceed therewith, with or without such alterations as the Board thinks fit.
 
-(2) Any person who is aggrieved by any determination of the Board under paragraph (d) of subsection (1) to proceed with the work proposed (with or without alterations) may appeal to a District Court against that determination within 14 days after the date thereof. Pending the decision of the court on the appeal, the Board shall not proceed with the work.
+(2) Any person who is aggrieved by any determination of the Board under paragraph (d) of subsection (1) to proceed with the work proposed (with or without alterations) may appeal to the District Court against that determination within 14 days after the date thereof. Pending the decision of the court on the appeal, the Board shall not proceed with the work.
 
 (3) On the hearing of the appeal, the court, whose decision shall be final, may confirm or amend or set aside the determination of the Board.
 
 <details><summary>Amendment history</summary>
 
-- Section 29(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 29(2): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1014,7 +1014,7 @@ provided that the charges so made in any financial year—
 
 (3) Nothing in subsection (1) shall apply in respect of any bore being used on any land if the underground water being tapped is reasonably required for fire-fighting purposes or is used exclusively for, and not in excess of the reasonable needs of, the owners and occupiers of the land for domestic purposes or for the needs of any animals usually on the land.
 
-(4) Any holder of a permit may object to any charges under subsection (1) by lodging a written notice of objection with the Registrar of the District Court nearest to the land to which the permit relates or, with the consent of the Board, with the Registrar of any other District  Court.
+(4) Any holder of a permit may object to any charges under subsection (1) by lodging a written notice of objection with the Registrar of the office of the District Court nearest to the land to which the permit relates or, with the consent of the Board, with the Registrar of any other office of the District Court.
 
 (5) A copy of the notice of objection shall be served on the Board either before or immediately after it is lodged with the Registrar.
 
@@ -1024,14 +1024,14 @@ provided that the charges so made in any financial year—
 
 (8) On hearing the objection, the court shall allow the objection in whole or in part or decline it.
 
-(9) The decision of a District Court on any such objection shall be final.
+(9) The decision of the District Court on any such objection shall be final.
 
 <details><summary>Amendment history</summary>
 
 - Section 66(2) proviso paragraph (a): replaced (with effect on 1 April 1975), on 3 May 1975, by section 3(1) of the Wellington Regional Water Board Amendment Act 1975 (1975 No 3 (L)).
 - Section 66(3): replaced (with effect on 1 April 1975), on 3 May 1975, by section 3(2) of the Wellington Regional Water Board Amendment Act 1975 (1975 No 3 (L)).
-- Section 66(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 66(9): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 66(4): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 66(9): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1353,13 +1353,13 @@ provided that, for the purposes of this subsection, actual peak or total consump
 
 (3) The amount of any charge or surcharge so payable by a constituent authority shall constitute a debt payable by the authority to the Board.
 
-(4) The Board may, notwithstanding that the amount sought to be recovered is in excess of the jurisdiction of any District Court, sue and recover any such debt in any such court.
+(4) The Board may, notwithstanding that the amount sought to be recovered is in excess of the jurisdiction of the District Court, sue and recover any such debt in any such court.
 
 (5) [Sections 91 to 97](#DLM70492) shall apply in respect of all charges and surcharges payable by constituent authorities under this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 88(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 88(4): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1426,12 +1426,12 @@ provided that, for the purposes of this subsection, actual peak or total consump
 
 #### 93 Jurisdiction of District Court
 
-Except where [section 38](../../public/1948/50-land-valuation-court-act-1948.md#DLM249651) of the Land Valuation Proceedings Act 1948 applies, the Board may, notwithstanding that the amount sought to be recovered is in excess of the jurisdiction of any District  Court, sue for and recover the amount of any such contribution in any such court as a debt.
+Except where [section 38](../../public/1948/50-land-valuation-court-act-1948.md#DLM249651) of the Land Valuation Proceedings Act 1948 applies, the Board may, notwithstanding that the amount sought to be recovered is in excess of the jurisdiction of the District Court, sue for and recover the amount of any such contribution in any such court as a debt.
 
 <details><summary>Amendment history</summary>
 
 - Section 93 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 93: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 93: amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1521,7 +1521,7 @@ As soon as practicable after the end of every financial year, the Treasurer shal
 
 #### 100 Audit of accounts
 
-(1) The Board's accounts shall be audited by the Auditor-General which for that purpose shall have and may exercise all the powers that it has under the Public Revenues Act 1953 in respect of public money and stores and persons dealing therewith.
+(1) The Board's accounts shall be audited by the Auditor-General who for that purpose shall have and may exercise all the powers that he or she has under the Public Revenues Act 1953 in respect of public money and stores and persons dealing therewith.
 
 (2) The Board's accounts in respect of each financial year shall be submitted to the Auditor-General for audit before 30 September next following that year.
 
@@ -1739,12 +1739,12 @@ At any time before or after the day appointed for the holding of any meeting of 
 
 (9) In this section the expression **the court** means—
 
-- (a) in any case where any order or notice relates to any sum of money not exceeding $4,500 or to any property the value of which does not exceed the sum of $14,000, a District Court:
+- (a) in any case where any order or notice relates to any sum of money not exceeding $4,500 or to any property the value of which does not exceed the sum of $14,000, the District Court:
 - (b) in any other case, the High  Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 117(9)(a): amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 117(9)(a): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 117(9)(b): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -1970,13 +1970,15 @@ This is a reprint of the Wellington Regional Water Board Act 1972 that incorpora
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680)
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../../public/2013/148-auctioneers-act-2013.md#DLM5788558)
 
