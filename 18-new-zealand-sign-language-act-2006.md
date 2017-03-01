@@ -9,15 +9,15 @@ assent: "2006-04-10"
 
 # New Zealand Sign Language Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/18/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/18-new-zealand-sign-language-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/18/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 10 April 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -225,10 +225,10 @@ Nothing in this Act affects the [New Zealand Bill of Rights Act 1990](../1990/10
 - The Supreme Court
 - The Court of Appeal
 - The High Court
-- District courts
+- The District Court
 - The Employment Court
-- Family courts
-- Youth courts
+- The Family Court
+- The Youth Court
 - The Maori Land Court
 - The Maori Appellate Court
 - The Environment Court
@@ -238,7 +238,13 @@ Nothing in this Act affects the [New Zealand Bill of Rights Act 1990](../1990/10
 - The Human Rights Review Tribunal
 - The Motor Vehicle Disputes Tribunals established under [section 82(1)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188856) of the Motor Vehicle Sales Act 2003
 - The Tenancy Tribunal
-- Disputes Tribunals established under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281)
+- The Disputes Tribunal established under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 **Reprints notes**
 
@@ -248,12 +254,14 @@ This is a reprint of the New Zealand Sign Language Act 2006 that incorporates al
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
