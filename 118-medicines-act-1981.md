@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2016-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 November 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 23 October 1981
 
@@ -2598,7 +2598,7 @@ Without limiting any power to make regulations under this Act, nothing in [secti
 
 #### 65 District Court may order return of property or compensation
 
-(1) Any person claiming an interest in any substance or article seized under [section 63(2)(i)](#DLM56052), may, within 7 days thereafter, apply to a District Court for an order—
+(1) Any person claiming an interest in any substance or article seized under [section 63(2)(i)](#DLM56052), may, within 7 days thereafter, apply to the District Court for an order—
 
 - (a) that the seizure be disallowed and that the article be returned or otherwise made available to him:
 - (b) that the Crown shall pay to him such sum by way of compensation for any depreciation in the value of the substance or article resulting from its seizure, detention, or removal as the court thinks fit.
@@ -2621,7 +2621,7 @@ and any such order may be made upon and subject to such terms and conditions as 
 
 (7) The applicant shall serve notice of his application on the respondent on or before the date on which he files it in the court.
 
-(8) Except as modified by subsections (6) and (7), the rules of procedure for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) shall apply with respect to every application to the court under this section.
+(8) Except as modified by subsections (6) and (7), the rules of procedure for the time being in force under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) shall apply with respect to every application to the court under this section.
 
 (9) Every order made by the court under this section shall be final and binding on all parties.
 
@@ -2631,6 +2631,8 @@ and any such order may be made upon and subject to such terms and conditions as 
 
 <details><summary>Amendment history</summary>
 
+- Section 65(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 65(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 65(10): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
@@ -2865,7 +2867,7 @@ Every pharmacist, person licensed to operate a pharmacy, or operator or manager 
 
 <a id="DLM56077"></a>
 
-#### 77 Jurisdiction of District Courts
+#### 77 Jurisdiction of District Court
 
 (1) *\[Repealed\]*
 
@@ -2879,6 +2881,7 @@ Every pharmacist, person licensed to operate a pharmacy, or operator or manager 
 
 <details><summary>Amendment history</summary>
 
+- Section 77 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 77(1): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 77(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -4300,6 +4303,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82): [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Medicines (Deferral of Expiry of Part 7A) Order 2016 (LI 2016/186): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/186-medicines-deferral-of-expiry-of-part-7a-order-2016.md)
 
