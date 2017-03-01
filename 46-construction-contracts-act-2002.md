@@ -9,9 +9,9 @@ assent: "2002-11-26"
 
 # Construction Contracts Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2016-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 26 November 2002
 
@@ -134,7 +134,7 @@ In this Act, unless the context otherwise requires,—
 **court** means—
 
 - (a) the High Court; or
-- (b) a District Court in any proceeding in which the amount claimed or in issue does not exceed the amount to which the jurisdiction of the District Court is limited in civil cases
+- (b) the District Court in any proceeding in which the amount claimed or in issue does not exceed the amount to which the jurisdiction of the District Court is limited in civil cases
 
 **customised components**, in relation to a building or structure, means components that are specifically designed or modified for that particular building or structure
 
@@ -192,7 +192,7 @@ In this Act, unless the context otherwise requires,—
 **tribunal** means—
 
 - (a) an arbitral tribunal; or
-- (b) a Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988
+- (b) the Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988
 
 **working day** means a day of the week (irrespective of whether or not work is actually carried out on that day) other than—
 
@@ -207,12 +207,14 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **chief executive**: inserted, on 1 December 2015, by [section 5(8)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 **construction contract** paragraph (a): replaced, on 1 December 2015, by [section 5(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 **construction site**: replaced, on 1 December 2015, by [section 5(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **court** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 5 **defendant**: replaced, on 1 December 2015, by [section 5(4)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 **plaintiff**: replaced, on 1 December 2015, by [section 5(5)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 **premises**: inserted, on 1 December 2015, by [section 5(8)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 **progress payment**: replaced, on 1 December 2015, by [section 5(5)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 **related services**: inserted, on 1 December 2015, by [section 5(8)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 **residential construction contract**: repealed, on 1 December 2015, by [section 5(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **tribunal** paragraph (b): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 5 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 5 **working day** paragraph (c): replaced, on 1 December 2015, by [section 5(6)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 **working day** paragraph (d): amended, on 1 December 2015, by [section 5(7)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
@@ -766,7 +768,7 @@ A payer becomes liable to pay the claimed amount on the due date for the payment
 
 (5) The right to suspend work under a construction contract ceases when party B pays the amount in full or complies with the adjudicator's determination.
 
-2002 No 46 s 72
+2002 No 46 [s 72](#DLM163472)
 
 <details><summary>Amendment history</summary>
 
@@ -946,7 +948,7 @@ A claimant may, in the notice of adjudication, seek—
 
 (4) If a party to an adjudication wishes to provide another party or the adjudicator with copies of, or extracts from, the construction contract but is for any reason unable to do so (for example, in a case where the contract is oral), that party may provide the missing information in the form of a statutory declaration together with any supporting documents that are available.
 
-2002 No 46 s 64
+2002 No 46 [s 64](#DLM163461)
 
 <details><summary>Amendment history</summary>
 
@@ -1153,7 +1155,7 @@ An adjudication in which the claimant seeks approval for the issue of a charging
 - (a) is nominated for the purpose by an authorised nominating authority; and
 - (b) has the specific additional qualifications, expertise, and experience that may be prescribed for the purposes of this section (if any).
 
-2002 No 46 s 63
+2002 No 46 [s 63](#DLM163460)
 
 <details><summary>Amendment history</summary>
 
@@ -1169,7 +1171,7 @@ An adjudication in which the claimant seeks approval for the issue of a charging
 
 (2) Subsection (1) is subject to the adjudicator's power to direct that the number of representatives present at a conference of the parties is to be limited to allow for the efficient conduct of proceedings.
 
-2002 No 46 s 67
+2002 No 46 [s 67](#DLM163464)
 
 <details><summary>Amendment history</summary>
 
@@ -1760,18 +1762,20 @@ An adjudicator may not be required to give evidence in any civil proceedings on 
 
 #### 71A Owner who is not respondent may apply to District Court for review of adjudicator's determination
 
-(1) An owner who is not a respondent may apply to a District Court for a review of—
+(1) An owner who is not a respondent may apply to the District Court for a review of—
 
 - (a) an adjudicator's determination that the owner is jointly and severally liable with the respondent to make a payment to the claimant; and
 - (b) an adjudicator's approval for the issue of a charging order in respect of the construction site.
 
-(2) A District Court has the jurisdiction to hear and determine an application for review under this section despite any limits imposed on District Courts in their ordinary civil jurisdiction by [sections 29 to 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(2) The District Court has the jurisdiction to hear and determine an application for review under this section despite any limits imposed on the District Court in its ordinary civil jurisdiction by [sections 74 to 79](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016.
 
-2002 No 46 s 52
+2002 No 46 [s 52](#DLM163442)
 
 <details><summary>Amendment history</summary>
 
 - Section 71A: inserted, on 1 December 2015, by [section 48](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998175) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 71A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 71A(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1779,18 +1783,19 @@ An adjudicator may not be required to give evidence in any civil proceedings on 
 
 #### 71B Procedure for seeking review
 
-(1) An application for review under [section 71A](#DLM6677161) must be made by filing a notice, in the prescribed form (if any), in the District Court nearest to the place at which the adjudication proceedings to which the application for review relates were held.
+(1) An application for review under [section 71A](#DLM6677161) must be made by filing a notice, in the prescribed form (if any), in the office of the District Court nearest to the place at which the adjudication proceedings to which the application for review relates were held.
 
 (2) The notice must be filed—
 
 - (a) within 20 working days after the date of the determination to which the application for review relates; or
 - (b) within any further time that the District Court may allow on application made before or after the expiration of the period referred to in paragraph (a).
 
-2002 No 46 s 53
+2002 No 46 [s 53](#DLM163443)
 
 <details><summary>Amendment history</summary>
 
 - Section 71B: inserted, on 1 December 2015, by [section 48](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998175) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 71B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1802,25 +1807,27 @@ An adjudicator may not be required to give evidence in any civil proceedings on 
 
 - (a) must conduct the review as a hearing *de novo* of the relevant dispute; and
 - (b) has all the powers, duties, functions, and discretions of the adjudicator in making the determination to which the application for review relates; and
-- (c) has all the powers vested in a District Court in its civil jurisdiction.
+- (c) has all the powers vested in the District Court in its civil jurisdiction.
 
 (2) On hearing the application for review, the District Court may—
 
 - (a) quash the determination, and substitute for it any other determination that the adjudicator could have made in respect of the original proceedings; or
 - (b) refuse the application.
 
-(3) A District Court's determination under subsection (2)(a)—
+(3) The District Court’s determination under subsection (2)(a)—
 
 - (a) has effect as if it were a determination made by an adjudicator for the purposes of this Act; and
 - (b) is not a final determination of the dispute between the claimant and respondent to the adjudication under review.
 
 (4) Subsection (3)(b) does not prevent any proceedings between the claimant and respondent to the adjudication under review from being heard and determined at the same time as the application for review under this section.
 
-2002 No 46 s 54
+2002 No 46 [s 54](#DLM163444)
 
 <details><summary>Amendment history</summary>
 
 - Section 71C: inserted, on 1 December 2015, by [section 48](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998175) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 71C(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 71C(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1830,7 +1837,7 @@ An adjudicator may not be required to give evidence in any civil proceedings on 
 
 An application for review under [section 71A](#DLM6677161) does not operate as a stay of the adjudicator's determination unless a District Court Judge, on application, so determines.
 
-2002 No 46 s 55
+2002 No 46 [s 55](#DLM163445)
 
 <details><summary>Amendment history</summary>
 
@@ -1876,7 +1883,7 @@ An application for review under [section 71A](#DLM6677161) does not operate as a
 
 (3) The application—
 
-- (a) may be made to a District Court; and
+- (a) may be made to the District Court; and
 - (b) must be made in the manner provided by the rules of that court (if any).
 
 (4) Either before or immediately after making the application, the plaintiff must serve on the defendant—
@@ -1893,6 +1900,7 @@ An application for review under [section 71A](#DLM6677161) does not operate as a
 
 - Section 73(1): repealed, on 1 December 2015, by [section 50(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998182) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 73(2): replaced, on 1 December 2015, by [section 50(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998182) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 73(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 73(5): replaced, on 1 December 2015, by [section 50(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998182) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
 </details>
@@ -1963,13 +1971,25 @@ If the defendant takes no steps within 5 working days after the date on which a 
 
 #### 77 Effect of entry of judgment
 
-To avoid doubt, an adjudicator's determination entered as a judgment may be enforced by execution in accordance with the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+To avoid doubt, an adjudicator's determination entered as a judgment may be enforced by execution in accordance with the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
+
+<details><summary>Amendment history</summary>
+
+- Section 77: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM163484"></a>
 
 #### 78 Application of rules relating to charging orders
 
-To avoid doubt, the provisions of the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) relating to charging orders apply to charging orders issued in accordance with this Act.
+To avoid doubt, the provisions of the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) relating to charging orders apply to charging orders issued in accordance with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 78: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM163485"></a>
 
@@ -2005,14 +2025,22 @@ Any notice or any other document required to be served on, or given to, any pers
 
 #### 81 Rules of court
 
-(1) In addition to all other powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may, by Order in Council, make rules regulating the practice and procedure of District Courts in proceedings under this Act.
+(1) In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may, by Order in Council, make rules regulating the practice and procedure of the District Court in proceedings under this Act.
 
 (2) Rules may be made under subsection (1) only with the concurrence of—
 
 - (a) the Chief District Court Judge; and
-- (b) 2 or more members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 of whom at least 1 is a District Court Judge.
+- (b) 2 or more members of the Rules Committee established under [section 155](../2016/48-senior-courts-act-2016.md#DLM5759511) of the Senior Courts Act 2016 of whom at least 1 is a District Court Judge.
 
-(3) In the absence of any rules under this section, or in any situation not covered by any of those rules, the rules in relation to civil proceedings for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) apply, with all necessary modifications, to proceedings under this Act.
+(3) In the absence of any rules under this section, or in any situation not covered by any of those rules, the rules in relation to civil proceedings for the time being in force under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) apply, with all necessary modifications, to proceedings under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 81(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 81(2)(b): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 81(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM163489"></a>
 
@@ -2072,6 +2100,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Construction Contracts Amendment Act 2015](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998102) (2015 No 92)
 
