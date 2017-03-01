@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Transport Accident Investigation Commission Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 8 August 1990
 
@@ -462,7 +462,7 @@ direct the Commission to investigate the accident or incident, and in any such c
 
 (2) The Commission shall permit the participation or representation of such foreign organisations in any investigation as is provided for in the Convention.
 
-(3) Except with the consent of the Commission, which consent shall not be unreasonably withheld no other person (including the Civil Aviation Authority, the New Zealand Transport Agency, and Maritime New Zealand) shall—
+(3) Except with the consent of the Commission, which consent shall not be unreasonably withheld, no other person (including the Civil Aviation Authority, the New Zealand Transport Agency, and Maritime New Zealand) shall—
 
 - (a) participate in any investigation being undertaken by the Commission; or
 - (b) undertake any independent investigation at the site of any accident or incident being investigated by the Commission; or
@@ -614,7 +614,7 @@ and **disclosed** and **disclosure** have corresponding meanings
 
 #### 14E Disclosure of record relating to accident or incident before civil proceedings commenced
 
-(1) This section applies to any civil proceedings if the amount of the damages claimed or intended to be claimed exceeds the amount specified from time to time as the maximum civil jurisdiction of District Courts under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); but does not apply to proceedings under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+(1) This section applies to any civil proceedings if the amount of the damages claimed or intended to be claimed exceeds the amount specified from time to time as the maximum civil jurisdiction of the District Court under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200); but does not apply to proceedings under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
 
 (2) A person who is or may be intending to commence civil proceedings of a kind specified in subsection (1) may apply to the High Court for the disclosure of a record specified in [section 14C(2)](#DLM221861).
 
@@ -628,6 +628,7 @@ and **disclosed** and **disclosure** have corresponding meanings
 <details><summary>Amendment history</summary>
 
 - Section 14E: inserted, on 10 September 1999, by [section 7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14E(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 14E(1): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
@@ -636,7 +637,7 @@ and **disclosed** and **disclosure** have corresponding meanings
 
 #### 14F Disclosure of record relating to accident or incident in civil proceedings
 
-(1) This section applies to any civil proceedings if the amount of the damages claimed exceeds the amount specified from time to time as the maximum civil jurisdiction of District Courts under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); but does not apply to proceedings under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+(1) This section applies to any civil proceedings if the amount of the damages claimed exceeds the amount specified from time to time as the maximum civil jurisdiction of the District Court under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200); but does not apply to proceedings under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
 
 (2) A party to civil proceedings to which this section applies may apply to the High Court for the disclosure of a record specified in [section 14C(2)](#DLM221861).
 
@@ -645,6 +646,7 @@ and **disclosed** and **disclosure** have corresponding meanings
 <details><summary>Amendment history</summary>
 
 - Section 14F: inserted, on 10 September 1999, by [section 7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14F(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 14F(1): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
@@ -1431,6 +1433,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
