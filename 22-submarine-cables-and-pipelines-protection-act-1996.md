@@ -9,9 +9,9 @@ assent: "1996-05-16"
 
 # Submarine Cables and Pipelines Protection Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/22/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/22/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 16 May 1996
 
@@ -199,7 +199,7 @@ A person who, in the course of laying or repairing a submarine cable or submarin
 
 #### 10 District Court may order removal of abandoned submarine cable or pipeline
 
-(1) On the application of the Minister, a District Court may order that a submarine cable or submarine pipeline, or part of the cable or pipeline, that, in its opinion,—
+(1) On the application of the Minister, the District Court may order that a submarine cable or submarine pipeline, or part of the cable or pipeline, that, in its opinion,—
 
 - (a) is unlikely to be used again; and
 - (b) constitutes a hazard to fishing operations or the anchoring of ships—
@@ -212,6 +212,12 @@ be removed by the owner of the submarine cable or submarine pipeline, at the own
 - (b) recover the costs for carrying out the work referred to in paragraph (a) from the owner of the submarine cable or submarine pipeline, as the case may be, as a debt due to the Crown.
 
 1966 No 5 s 6B; 1977 No 96 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Offence to damage submarine cable or pipeline
 
@@ -536,7 +542,7 @@ release the property to that person under bond in such sum and under such sureti
 (2) If the person to whom property is released under subsection (1) fails to comply with the conditions of a bond or with a condition specified by the Minister,—
 
 - (a) the property may be reseized at any time at the direction of the Minister; and
-- (b) the Minister may, in the case of failure to comply with the conditions of a bond, apply to a District Court for an order for estreat of the bond.
+- (b) the Minister may, in the case of failure to comply with the conditions of a bond, apply to the District Court for an order for estreat of the bond.
 
 (3) If the Minister applies for an order for estreat of the bond, the Registrar shall fix a time and place for the hearing of the application, and shall, not less than 14 days before the time fixed, cause to be served on every person bound by the bond a notice of the time and place so fixed.
 
@@ -545,6 +551,12 @@ release the property to that person under bond in such sum and under such sureti
 (5) A penalty payable under subsection (4) is recoverable as if it were a fine.
 
 1991 No 18 [s 17](../1991/18-driftnet-prohibition-act-1991.md#DLM228985)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM375882"></a>
 
@@ -555,17 +567,19 @@ release the property to that person under bond in such sum and under such sureti
 - (a) the person from whom the property was seized; or
 - (b) the owner or person entitled to the possession of the property seized,—
 
-may, in accordance with this section, apply to a District Court or the High Court, as the case may be, for an order releasing the property to that person, and any such release may be subject to such sureties and conditions as the court may specify.
+may, in accordance with this section, apply to the District Court or the High Court, as the case may be, for an order releasing the property to that person, and any such release may be subject to such sureties and conditions as the court may specify.
 
-(2) Where the property does not exceed $200,000 in value, the application shall be by way of originating application made to a District Court and the rules relating to the practice and procedure of District Courts for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) apply with respect to every such application.
+(2) Where the property does not exceed $350,000 in value, the application must be by way of originating application made to the District Court, and the rules relating to the practice and procedure of the District Court for the time being in force under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) apply to the application.
 
-(3) Where the property exceeds $200,000 in value, the application shall be by way of originating application made to the High Court and the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) apply with respect to every such application.
+(3) Where the property exceeds $350,000 in value, the application must be by way of originating application made to the High Court, and the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) apply with respect to the application.
 
 1991 No 18 [s 20](../1991/18-driftnet-prohibition-act-1991.md#DLM228988)
 
 <details><summary>Amendment history</summary>
 
-- Section 26(3): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 26(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 26(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 26(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -661,11 +675,11 @@ the District Court in which the conviction is entered may order that a ship or o
 - (a) a person who was involved in the commission of the offence in respect of which the property has been forfeited; or
 - (b) a person who did not acquire his or her interest in the property in good faith and who knew or had reason to believe at the time of the acquisition that the property was or would be involved in the commission of the offence in respect of which the property has been forfeited.
 
-(3) Where the property forfeited under [section 31(1)](#DLM375889) does not exceed $200,000 in value, the application shall be by way of originating application made to, and filed in, the office of the District Court that ordered the forfeiture.
+(3) Where the property forfeited under [section 31(1)](#DLM375889) does not exceed $350,000 in value, the application shall be by way of originating application made to, and filed in, the office of the District Court that ordered the forfeiture.
 
-(4) Except as modified by subsection (3), the rules relating to the practice and procedure of District Courts for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) apply with respect to every such application made to the District Court that ordered the forfeiture.
+(4) Except as modified by subsection (3), the rules relating to the practice and procedure of the District Court for the time being in force under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) apply with respect to every such application made to the District Court that ordered the forfeiture.
 
-(5) Where the property forfeited under [section 31(1)](#DLM375889) exceeds $200,000 in value, the application shall be by way of originating application made to the High Court and the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) apply with respect to every such application.
+(5) Where the property forfeited under [section 31(1)](#DLM375889) exceeds $350,000 in value, the application shall be by way of originating application made to the High Court and the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) apply with respect to every such application.
 
 (6) If the court is satisfied that—
 
@@ -685,6 +699,9 @@ the court may make an order—
 
 <details><summary>Amendment history</summary>
 
+- Section 32(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 32(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 32(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 32(5): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -791,6 +808,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
