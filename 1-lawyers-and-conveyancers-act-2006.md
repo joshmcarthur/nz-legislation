@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2017
+**Version as at:** 1 March 2017
 
 **Assent:** 20 March 2006
 
@@ -1226,7 +1226,7 @@ the matter cannot be taken into account as a ground for refusing to issue a prac
 
 #### 43 Injunctions
 
-The High Court or a District Court may, on the application of any person (including the New Zealand Law Society or the New Zealand Society of Conveyancers), grant an injunction restraining a person from engaging in conduct that constitutes or would constitute any of the following:
+The High Court or the District Court may, on the application of any person (including the New Zealand Law Society or the New Zealand Society of Conveyancers), grant an injunction restraining a person from engaging in conduct that constitutes or would constitute any of the following:
 
 - (a) a contravention of any of the provisions of [sections 21](#DLM365726), [22](#DLM365727), [23](#DLM365728), [24](#DLM365729), [26](#DLM365731), [30(6)](#DLM365739), [32](#DLM365742), [33](#DLM365743), [35](#DLM365745), and [37(6)](#DLM365748):
 - (b) an attempt to contravene such a provision:
@@ -1236,6 +1236,12 @@ The High Court or a District Court may, on the application of any person (includ
 - (f) conspiring with any other person to contravene such a provision.
 
 1986 No 5 [s 81](../1986/5-commerce-act-1986.md#DLM89466)
+
+<details><summary>Amendment history</summary>
+
+- Section 43: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Appointment of agent to conduct sole practice or act as board of incorporated firm
 
@@ -1297,7 +1303,7 @@ This Part does not limit or affect—
 - (d) [section 4A(3)](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150) of the Commissions of Inquiry Act 1908; or
 - (e) [section 214(1)](../1994/143-copyright-act-1994.md#DLM346884) of the Copyright Act 1994; or
 - (f) [section 40](../1953/65-designs-act-1953.md#DLM281771) of the Designs Act 1953; or
-- (g) [section 38](../1988/110-disputes-tribunals-act-1988.md#DLM133688) of the Disputes Tribunals Act 1988; or
+- (g) [section 38](../1988/110-disputes-tribunals-act-1988.md#DLM133688) of the Disputes Tribunal Act 1988; or
 - (h) [section 236](../2000/24-employment-relations-act-2000.md#DLM61477) of the Employment Relations Act 2000; or
 - (i) [section 108(3)](../1993/82-human-rights-act-1993.md#DLM305414) of the Human Rights Act 1993; or
 - (j) the provisions of the joint registration regime for patent attorneys in [Part 6](../2013/68-patents-act-2013.md#DLM7123300) of the Patents Act 2013; or
@@ -1307,6 +1313,7 @@ This Part does not limit or affect—
 <details><summary>Amendment history</summary>
 
 - Section 47(b): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 47(g): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 47(j): replaced, on 24 February 2017, by [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Section 47(k): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1342,7 +1349,7 @@ This Part does not limit or affect—
 
 (3) The second category is persons who—
 
-- (a) have been admitted as a barrister, solicitor, barrister and solicitor, advocate, or attorney by the superior court of any other country; and
+- (a) have been admitted as a barrister, solicitor, barrister and solicitor, advocate, or attorney by a senior court of any other country; and
 - (b) have all the qualifications prescribed or required by the New Zealand Council of Legal Education in consultation with the Council of the New Zealand Law Society; and
 - (c) are fit and proper persons to be admitted as barristers and solicitors of the High Court; and
 - (d) meet the criteria prescribed by rules made under [section 54](#DLM365773).
@@ -1350,6 +1357,12 @@ This Part does not limit or affect—
 (4) The third category is persons who have been issued with a certificate by a Registrar stating that the candidate has given notice under [section 19](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411300) of the Trans-Tasman Mutual Recognition Act 1997 to the Registrar acting as a local registration authority under that Act.
 
 1982 No 123 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 49(3)(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM365769"></a>
 
@@ -1394,10 +1407,10 @@ A certificate purporting to be signed by the executive director of the New Zeala
 
 (1) Where the Governor-General is satisfied—
 
-- (a) that the law relating to the admission of barristers or solicitors of the superior court of any country other than New Zealand is such as to ensure that they possess proper qualifications and competence; and
-- (b) that by the law of that country barristers and solicitors of the High Court of New Zealand will be entitled to admission as barristers or as solicitors of that superior court on terms as favourable as those on which barristers or solicitors of that court will under this Act be entitled to admission as barristers and solicitors of the High Court of New Zealand,—
+- (a) that the law relating to the admission of barristers or solicitors of a senior court of any country other than New Zealand is such as to ensure that they possess proper qualifications and competence; and
+- (b) that by the law of that country barristers and solicitors of the High Court of New Zealand will be entitled to admission as barristers or as solicitors of that senior court on terms as favourable as those on which barristers or solicitors of that court will under this Act be entitled to admission as barristers and solicitors of the High Court of New Zealand,—
 
-the Governor-General may, by Order in Council, order that barristers or solicitors of that superior court who have been in practice before that court for not less than 3 years must, on giving due notice and the prescribed proof of their qualifications and good character, and on payment of the prescribed fees, but subject to any exceptions, conditions, and modifications specified in the order, be admitted as barristers and solicitors of the High Court of New Zealand without examination.
+the Governor-General may, by Order in Council, order that barristers or solicitors of that senior court who have been in practice before that court for not less than 3 years must, on giving due notice and the prescribed proof of their qualifications and good character, and on payment of the prescribed fees, but subject to any exceptions, conditions, and modifications specified in the order, be admitted as barristers and solicitors of the High Court of New Zealand without examination.
 
 (2) Any such order may refer to barristers only, or to solicitors only, or to barristers and solicitors, of any such country.
 
@@ -1407,17 +1420,31 @@ the Governor-General may, by Order in Council, order that barristers or solicito
 
 1982 No 123 [s 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 53(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 53(1)(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 53(1)(b): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
 <a id="DLM365773"></a>
 
 #### 54 Rules of court as to admission
 
-(1) Rules, not inconsistent with this Act, may from time to time be made, in the manner prescribed by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), in respect of the evidence of the qualifications, character, and fitness of candidates, and generally in respect of any matter relating to the admission of candidates as barristers and solicitors of the High Court.
+(1) Rules, not inconsistent with this Act, may from time to time be made, in the manner prescribed by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202), in respect of the evidence of the qualifications, character, and fitness of candidates, and generally in respect of any matter relating to the admission of candidates as barristers and solicitors of the High Court.
 
 (2) Rules made under this section may prescribe non-educational criteria to be met by candidates for admission as barristers or as barristers and solicitors, which criteria may preclude the admission of a person who has, at any time, been convicted of an offence of a kind or class specified in rules made under this section or who has, at any time, been declared bankrupt.
 
 (3) Nothing in subsection (2) limits the generality of subsection (1).
 
 1982 No 123 [s 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM365774"></a>
 
@@ -4296,8 +4323,14 @@ The Legal Complaints Review Officer may not, in any decision, direction, or orde
 
 (3) The court so named must,—
 
-- (a) where the amount recoverable under the order does not exceed $12,000, be a District Court; and
+- (a) where the amount recoverable under the order does not exceed $12,000, be the District Court; and
 - (b) in every other case, be the High Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 215(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Cost recovery
 
@@ -5006,7 +5039,7 @@ Except as provided by this Act or by rules made under this Act, the Disciplinary
 
 #### 254 Appeal to Court of Appeal on question of law
 
-(1) Any party to an appeal under [section 253(1)](#DLM367310) who is dissatisfied with any determination of the High Court in the proceedings as being erroneous in point of law may, with the leave of that court, or, if the High Court refuses leave, with the leave of the Court of Appeal, appeal to the Court of Appeal against the determination; and [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to any such appeal.
+(1) Any party to an appeal under [section 253(1)](#DLM367310) who is dissatisfied with any determination of the High Court in the proceedings as being erroneous in point of law may, with the leave of that court, or, if the High Court refuses leave, with the leave of the Court of Appeal, appeal to the Court of Appeal against the determination; and [section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies to any such appeal.
 
 (2) In determining whether to grant leave to appeal under this section, the Court of Appeal must have regard to whether the question of law involved in the appeal is one that, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for its decision.
 
@@ -5015,6 +5048,12 @@ Except as provided by this Act or by rules made under this Act, the Disciplinary
 (4) The decision of the Court of Appeal on any appeal under this section is final.
 
 1987 No 74 [s 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 254(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM367312"></a>
 
@@ -5422,8 +5461,14 @@ The functions of the Council are,—
 
 The Council must consult the Council of the New Zealand Law Society—
 
-- (a) in prescribing under [section 274(f)](#DLM367336) the mechanisms and criteria that will apply in relation to the admission as barristers and solicitors of the High Court of New Zealand of persons who are barristers or solicitors of the superior court of any country other than New Zealand; and
+- (a) in prescribing under [section 274(f)](#DLM367336) the mechanisms and criteria that will apply in relation to the admission as barristers and solicitors of the High Court of New Zealand of persons who are barristers or solicitors of a senior court of any country other than New Zealand; and
 - (b) in preparing the annual budget of the Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 276(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM367339"></a>
 
@@ -6490,13 +6535,14 @@ For the purposes of this section and [sections 334](#DLM367824) and [335](#DLM36
 - (a) criminal proceedings; or
 - (b) proceedings under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); or
 - (c) review proceedings in respect of a statutory power of decision arising out of or under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); or
-- (d) proceedings in respect of which a Family Court has jurisdiction; or
+- (d) proceedings in respect of which the Family Court has jurisdiction; or
 - (e) appeals from, or applications for judicial review made in relation to, decisions made in any of the proceedings described in paragraphs (a) to (d).
 
 <details><summary>Amendment history</summary>
 
 - Section 335(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 335(c): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 335(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -8676,6 +8722,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
