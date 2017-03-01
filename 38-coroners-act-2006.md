@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 29 August 2006
 
@@ -360,7 +360,7 @@ In this Act, unless the context otherwise requires,—
 (1) In this Act, **coroner** means a person appointed under [section 103](#DLM377850) and, except as provided in this section, includes—
 
 - (a) the chief coroner; and
-- (b) a person who (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge; and
+- (b) a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge; and
 - (c) a relief coroner.
 
 (2) In the following sections, **coroner** does not include the chief coroner:
@@ -371,7 +371,7 @@ In this Act, unless the context otherwise requires,—
 - (d) [sections 105(5)](#DLM377856) and [110(4)](#DLM377862) (resignation as chief coroner but not as coroner):
 - (e) [section 112](#DLM377864) (resignation).
 
-(3) In the following sections, **coroner** does not, except as provided in [section 109(2)(a)](#DLM377861), include a person who (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge:
+(3) In the following sections, **coroner** does not, except as provided in [section 109(2)(a)](#DLM377861), include a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge:
 
 - (a) [section 108](#DLM377860) (coroners act full-time unless authorised to act part-time):
 - (b) [section 109](#DLM377861) (maximum number of coroners):
@@ -388,7 +388,9 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(2)(c): repealed, on 21 July 2016, by [section 8](../2016/29-coroners-amendment-act-2016.md#DLM6223451) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 10(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(4)(c): repealed, on 21 July 2016, by [section 8](../2016/29-coroners-amendment-act-2016.md#DLM6223451) of the Coroners Amendment Act 2016 (2016 No 29).
 
 </details>
@@ -953,10 +955,11 @@ In deciding whether to direct a post-mortem under [section 31](#DLM377553), a co
 
 (4) In calculating the 48-hour period in subsection (3), hours count only if they are hours of working days.
 
-(5) An objection under subsection (3) is lodged by originating application in the manner provided by the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908).
+(5) An objection under subsection (3) is lodged by originating application in the manner provided by the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800).
 
 <details><summary>Amendment history</summary>
 
+- Section 34(5): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 34(5): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -2500,9 +2503,15 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 (7) The basis on which a coroner acts must not be altered during the term of the coroner's appointment without the coroner's consent, but consent under this subsection is not necessary if the alteration is required by subsection (6).
 
-(8) Nothing in this section applies to a person who (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge.
+(8) Nothing in this section applies to a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge.
 
 1947 No 16 [s 5AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 108(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM377861"></a>
 
@@ -2512,13 +2521,19 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 (2) For the purposes of subsection (1),—
 
-- (a) a person who (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge does not count unless he or she is also the chief coroner:
+- (a) a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge does not count unless he or she is also the chief coroner:
 - (b) a person who is a relief coroner does not count:
 - (c) a coroner who is acting on a full-time basis counts as 1:
 - (d) a coroner who is acting on a part-time basis counts as an appropriate fraction of 1:
 - (e) the aggregate number (for example, 13.5) must not exceed the maximum number of coroners that is for the time being permitted by subsection (1).
 
 1947 No 16 [s 5(2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 109(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM377862"></a>
 
@@ -2538,9 +2553,15 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 (5) For the purposes of subsection (2), the payment of salary and allowances on a pro-rata basis under subsection (3) or the payment of reduced salary and allowances under subsection (4) is not a diminution in salary.
 
-(6) Nothing in this section applies to a person who (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge.
+(6) Nothing in this section applies to a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge.
 
 1947 No 16 [s 6(1)–(2C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 110(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM377863"></a>
 
@@ -2587,9 +2608,15 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 - (a) a Judicial Conduct Panel has reported to the Attorney-General that it is of the opinion that consideration of the removal of the coroner is justified; or
 - (b) the coroner has been convicted of a criminal offence punishable by imprisonment for 2 or more years and the Attorney-General takes steps independently of that Act to initiate the removal of the coroner.
 
-(3) Nothing in this section applies to a person who (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge.
+(3) Nothing in this section applies to a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge.
 
 1947 No 16 [s 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); 1988 No 111 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 114(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Administration
 
@@ -3369,7 +3396,13 @@ In this schedule, **former Act** means the [Coroners Act 1988](https://github.co
 - (a) means a person who, immediately before the repeal of the former Act by [section 143](#DLM378300), held office under the former Act as a coroner or deputy coroner; and
 - (b) in [clauses 7](#DLM378315), [8](#DLM378316), [14 to 16](#DLM378322), and [18](#DLM378327), includes a person who, at any time before the repeal of the former Act,—
   - (i) held office under the former Act as a coroner or deputy coroner; or
-  - (ii) was (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) a coroner by virtue of holding office as a District Court Judge.
+  - (ii) was (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) a coroner by virtue of holding office as a District Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1(b)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM378310"></a>
 
@@ -3444,7 +3477,13 @@ A Justice to whom a death is reported in accordance with [section 6(1)](https://
 
 #### 13
 
-A person who (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge and, on the repeal of the former Act, has not completed in relation to a death reported to him or her under that Act his or her performance or exercise of the functions and powers conferred by that Act, must complete his or her performance or exercise of those functions and powers (which remain in force as if that Act had not been repealed).
+A person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge and, on the repeal of the former Act, has not completed in relation to a death reported to him or her under that Act his or her performance or exercise of the functions and powers conferred by that Act, must complete his or her performance or exercise of those functions and powers (which remain in force as if that Act had not been repealed).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 13: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM378322"></a>
 
@@ -3727,7 +3766,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Coroners Amendment Act 2016](../2016/29-coroners-amendment-act-2016.md#DLM6223402) (2016 No 29)
 
