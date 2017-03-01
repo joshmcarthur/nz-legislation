@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # High Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2016
+**Version as at:** 1 March 2017
 
 Jerry Mateparae, Governor-General
 
@@ -54,7 +54,7 @@ These regulations are the High Court Fees Regulations 2013.
 - (a) 1 July 2013; and
 - (b) the date appointed under [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 for the coming into force of [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of that Act.
 
-ON the coming into force of section 33 of the District Courts Amendment Act 2011 insert a history note in this section to reflect the later of that date or 1 July 2013. See reg 2(2) of this regulation. SR 2013/410 brought into force s 33 of the Act on 14 April 2014/ 2014-04-14
+On the coming into force of section 33 of the District Courts Amendment Act 2011 insert a history note in this section to reflect the later of that date or 1 July 2013. See reg 2(2) of this regulation. SR 2013/410 brought into force s 33 of the Act on 14 April 2014/ 2014-04-14
 
 [High Court Fees Regulations 2013](#DLM5196100)
 
@@ -88,7 +88,7 @@ ON the coming into force of section 33 of the District Courts Amendment Act 2011
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+**Act** means the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202)
 
 **actual hearing fee** means any fee payable under item 18, 19, or 20 (as applicable) of the [fees table](#DLM5196180) in respect of the actual hearing time
 
@@ -142,6 +142,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4 **Act**: amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Regulation 4 **appeal**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Regulation 4 **exempt application** paragraph (a): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Regulation 4 **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
@@ -517,7 +518,7 @@ The following regulations are revoked:
 | --- | --- | --- | --- | --- | --- |
 | *Documents initiating proceedings (including appeals)* |  | 1 | Filing an exempt application (as defined in [regulation 4](#DLM5196107)) |  | no fee |
 |  | 2 |  | Filing an application to put a company into liquidation to which [Part 31](../2016/225-high-court-rules-2016.md#DLM6952973) of the High Court Rules applies |  | 540 |
-|  | 3 |  | Filing an initiating document (as defined in [regulation 4](#DLM5196107)) that commences—<br>- (a) an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972; or<br>- (b) a proceeding to which [Part 18](../2016/225-high-court-rules-2016.md#DLM6952370) (applications in equity and under statutes), [Part 19](../2016/225-high-court-rules-2016.md#DLM6952397) (originating applications) (other than an application for habeas corpus), or [Part 30](../2016/225-high-court-rules-2016.md#DLM6952967) (judicial review), but no other Part, of the High Court Rules applies; or<br>- (c) an appeal or cross-appeal to the court under any enactment |  | 540 |
+|  | 3 |  | Filing an initiating document (as defined in [regulation 4](#DLM5196107)) that commences—<br>- (a) an application for review under the [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942157); or<br>- (b) a proceeding to which [Part 18](../2016/225-high-court-rules-2016.md#DLM6952370) (applications in equity and under statutes), [Part 19](../2016/225-high-court-rules-2016.md#DLM6952397) (originating applications) (other than an application for habeas corpus), or [Part 30](../2016/225-high-court-rules-2016.md#DLM6952967) (judicial review), but no other Part, of the High Court Rules applies; or<br>- (c) an appeal or cross-appeal to the court under any enactment |  | 540 |
 |  | 4 |  | Filing any other initiating document (as defined in [regulation 4](#DLM5196107)), unless a different filing fee is prescribed for that document elsewhere in the fees table |  | 1,350 |
 |  | 5 |  | Filing a statement of claim between defendants |  | 110 |
 |  | 6 |  | Filing an amended statement of claim |  | 110 |
@@ -568,7 +569,7 @@ The following regulations are revoked:
 |  |  | 31 | Issuing a combined sale and possession order ([HCR 17.82](../2016/225-high-court-rules-2016.md#DLM6952356)) |  | 1,500 |
 |  |  | 32 | Issuing an arrest order (where a party does not comply with an original court order) ([HCR 17.84](../2016/225-high-court-rules-2016.md#DLM6952359)) |  | 1,500 |
 |  |  | 33 | Issuing a sequestration order ([HCR 17.87](../2016/225-high-court-rules-2016.md#DLM6952363)) |  | 1,500 |
-|  |  | 34 | Issuing an order to arrest and imprison an absconding debtor under section 55 of the Judicature Act 1908 ([HCR 17.88](../2016/225-high-court-rules-2016.md#DLM6952365)) |  | 1,500 |
+|  |  | 34 | Issuing an order to arrest and imprison an absconding debtor under [section 40](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759350) of the Senior Courts Act 2016 ([HCR 17.88](../2016/225-high-court-rules-2016.md#DLM6952365)) |  | 1,500 |
 |  |  |  |  |  |  |
 | *Probate and administration* |  | 35 | Filing any of the following:<br>- (a) an application in common form for probate or letters of administration:<br>- (b) an application relating to a deceased person’s estate made prior or subsequent to a grant of administration:<br>- (c) an application for an order that is made under [section 14](../../../act/public/2007/36-wills-act-2007.md#DLM413522) or [31](../../../act/public/2007/36-wills-act-2007.md#DLM413543), or for the purpose of [section 18](../../../act/public/2007/36-wills-act-2007.md#DLM413528), of the Wills Act 2007 |  | 200 |
 |  |  | 36 | Sealing a grant of administration obtained by way of an application under [HCR 27.4](../2016/225-high-court-rules-2016.md#DLM6952857) or [27.6](../2016/225-high-court-rules-2016.md#DLM6952861) |  | no fee |
@@ -642,11 +643,13 @@ The following regulations are revoked:
 <details><summary>Amendment history</summary>
 
 - Schedule note: amended, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
+- Schedule item 3(a): amended, on 1 March 2017, by [section 24](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Schedule item 9: amended, on 1 July 2014, by [regulation 4(1)](../2014/181-high-court-fees-amendment-regulations-2014.md#DLM6107907) of the High Court Fees Amendment Regulations 2014 (LI 2014/181).
 - Schedule item 9: amended, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
 - Schedule item 9(b): amended, on 1 July 2014, by [regulation 4(2)](../2014/181-high-court-fees-amendment-regulations-2014.md#DLM6107907) of the High Court Fees Amendment Regulations 2014 (LI 2014/181).
 - Schedule item 17(c): amended, on 16 September 2013, by [regulation 5(1)](388-high-court-fees-amendment-regulations-2013.md#DLM5569218) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
 - Schedule item 19: amended, on 16 September 2013, by [regulation 5(2)](388-high-court-fees-amendment-regulations-2013.md#DLM5569218) of the High Court Fees Amendment Regulations 2013 (SR 2013/388).
+- Schedule item 34: amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Schedule item 47: revoked, on 1 July 2014, by [regulation 4(3)](../2014/181-high-court-fees-amendment-regulations-2014.md#DLM6107907) of the High Court Fees Amendment Regulations 2014 (LI 2014/181).
 - Schedule item 64A: inserted, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
 - Schedule item 64B: inserted, on 11 October 2013, by [regulation 4](349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md#DLM5500105) of the High Court Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013 (SR 2013/349).
@@ -677,7 +680,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [High Court Fees Amendment Regulations 2016](../2016/229-high-court-fees-amendment-regulations-2016.md#DLM6978406) (LI 2016/229)
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
