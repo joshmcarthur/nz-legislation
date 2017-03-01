@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Electronic Transactions Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/35-electronic-transactions-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/35/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 17 October 2002
 
@@ -574,6 +574,10 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 ###### [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM209677) (SR 1996/93)
 
+<a id="DLM7137115"></a>
+
+###### [Electronic Courts and Tribunals Act 2016](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943505) (2016 No 52)
+
 <a id="DLM154867"></a>
 
 ###### [Fish and Game Council Elections Regulations 1990](../../../secondary-legislation/pco-drafted/1990/361-fish-and-game-council-elections-regulations-1990.md#DLM143458) (SR 1990/361)
@@ -581,6 +585,12 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 <a id="DLM154868"></a>
 
 ###### [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) (2001 No 35)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1 Electronic Courts and Tribunals Act 2016: inserted, on 1 March 2017, by [section 35(2)](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943562) of the Electronic Courts and Tribunals Act 2016 (2016 No 52).
+
+</details>
 
 <a id="DLM154869"></a>
 
@@ -708,11 +718,11 @@ Provisions of enactments that relate to the following:
 Provisions of enactments relating to the practice or procedure of any of the following:
 
 - (1A) the Supreme Court:
-- (1) the Court of Appeal or the High Court continued by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md):
-- (2) District Courts continued by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md):
-- (3) Family Courts established under the [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253):
-- (4) Youth Courts established under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
-- (5) Disputes Tribunals established under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
+- (1) the Court of Appeal or the High Court continued by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202):
+- (2) the District Court reconstituted under [section 7](../2016/49-district-court-act-2016.md#DLM6942275) of the District Court Act 2016:
+- (3) the Family Court established under the [Family Court Act 1980](../1980/161-family-courts-act-1980.md#DLM42253):
+- (4) the Youth Court established under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087):
+- (5) the Disputes Tribunal established under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
 - (6) the Maori Appellate Court and the Maori Land Court continued under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881):
 - (7) the Court Martial Appeal Court constituted under the [Court Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966):
 - (8) the Court Martial of New Zealand established under [section 8](../2007/101-court-martial-act-2007.md#DLM1001934) of the Court Martial Act 2007:
@@ -743,6 +753,11 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 <details><summary>Amendment history</summary>
 
 - Schedule Part 4 item (1A): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Schedule Part 4 item (1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Schedule Part 4 item (2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule Part 4 item (3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule Part 4 item (4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Schedule Part 4 item (5): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Schedule Part 4 item (7): substituted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Schedule Part 4 item (8): substituted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Schedule Part 4 item (8A): inserted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
@@ -777,6 +792,12 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Courts and Tribunals Act 2016 (2016 No 52): [section 35](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943562)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
