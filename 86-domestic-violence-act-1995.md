@@ -9,9 +9,9 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 15 December 1995
 
@@ -71,7 +71,7 @@ In this Act, unless the context otherwise requires,—
 
 **country** includes any State, territory, province, or other part of a country
 
-**court** means a Family Court or a District Court; and includes a Judge of any such court
+**court** means the Family Court or the District Court; and includes a Judge of any such court
 
 **day-to-day care** has the meaning given to it by [section 8](../2004/90-care-of-children-act-2004.md#DLM317244) of the Care of Children Act 2004
 
@@ -183,6 +183,7 @@ and **tenancy** has a corresponding meaning
 - Section 2 **approved agency**: repealed, on 1 October 2014, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 2 **child**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **contact**: inserted, on 31 March 2014, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 2 **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **day-to-day care**: inserted, on 16 November 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
 - Section 2 **family member** paragraph (a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **family member** paragraph (c): repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -1948,9 +1949,15 @@ as the court thinks fit.
 
 (1) The person in whose favour an occupation order is made is entitled, to the exclusion of the person against whom the order is made, to personally occupy the dwellinghouse to which the order relates, together with any land, buildings, or improvements appurtenant to that dwellinghouse which are used, or ordinarily would be used, for the purposes of a household.
 
-(2) An occupation order is enforceable as if it were an order for the recovery of land made pursuant to [section 31(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(2) An occupation order is enforceable as if it were an order for the recovery of land made pursuant to [section 79(2)(c)](../2016/49-district-court-act-2016.md#DLM6942376) of the District Court Act 2016.
 
 1982 No 120 s 22
+
+<details><summary>Amendment history</summary>
+
+- Section 54(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM372409"></a>
 
@@ -2551,7 +2558,7 @@ as if the minor were of full age.
 
 (2A) The fees and expenses of a lawyer appointed under subsection (1)(a) or (b) must—
 
-- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
 (3) The fees and expenses of a lawyer appointed under subsection (1)(c) must—
@@ -2569,6 +2576,7 @@ as if the minor were of full age.
 
 - Section 81(2): amended, on 31 March 2014, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 81(2A): inserted, on 31 March 2014, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 81(2A)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 81(3): replaced, on 31 March 2014, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 81(4): replaced, on 31 March 2014, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 81(5): amended, on 31 March 2014, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
@@ -2757,9 +2765,9 @@ Where any person serves a copy of a protection order, or a copy of any order var
 
 (1) A party to proceedings in which there is made a decision to which subsection (1AA) applies, or any other person prejudicially affected by the decision, may appeal to the High Court against the decision.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(3) On the *ex parte* application of the appellant, the court appealed from may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
+(3) On the *ex parte* application of the appellant, the court appealed from may order that the appellant must not be required under [section 126(1)](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 to give the Registrar of the High Court security for costs.
 
 (3A) Subsection (3) overrides subsection (2).
 
@@ -2771,9 +2779,9 @@ Where any person serves a copy of a protection order, or a copy of any order var
 
 - Section 91(1AA): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 91(1): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 91(2): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 91(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 91(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 91(3): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 91(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 91(3A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 
 </details>
@@ -3296,19 +3304,21 @@ In this Part, unless the context otherwise requires,—
 
 **constable** has the meaning given to it by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
-**District Court** includes a Justice or Justices, or a Community Magistrate or Community Magistrates, presiding over a District Court; but does not include a Registrar
+**District Court** includes a Justice or Justices, or a Community Magistrate or Community Magistrates, presiding over the District Court; but does not include a Registrar
 
 **Police safety order** or **order** means an on-the-spot order issued by a qualified constable under [section 124B](#DLM3071011) in the prescribed form
 
 **qualified constable** means a constable who is of or above the level of position of sergeant
 
-**Registrar** means any Registrar of a District Court; and includes a Deputy Registrar.
+**Registrar** means any Registrar of the District Court; and includes a Deputy Registrar.
 
 <details><summary>Amendment history</summary>
 
 - Section 124A: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 - Section 124A **District Court**: inserted, on 25 February 2012, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
+- Section 124A **District Court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 124A **Registrar**: inserted, on 25 February 2012, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
+- Section 124A **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3520,14 +3530,16 @@ On the issue of an order, and for the period that the order is in force,—
 - (a) using such force as is reasonably necessary; or
 - (b) executing a warrant to arrest issued in respect of that person under [section 124O(1)(a)](#DLM3071038).
 
-(3) Where a person has been taken into custody under subsection (2), the constable may apply to a District Court, by making a complaint in the prescribed form, for a direction or an order under [section 124N](#DLM3071036).
+(3) Where a person has been taken into custody under subsection (2), the constable may apply to the District Court, by making a complaint in the prescribed form, for a direction or an order under [section 124N](#DLM3071036).
 
-(4) A person who is taken into custody under subsection (2)(a) must be brought before a District Court within 24 hours.
+(4) A person who is taken into custody under subsection (2)(a) must be brought before the District Court within 24 hours.
 
 <details><summary>Amendment history</summary>
 
 - Section 124L: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
 - Section 124L(1): amended, on 25 February 2012, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
+- Section 124L(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 124L(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3535,14 +3547,14 @@ On the issue of an order, and for the period that the order is in force,—
 
 #### 124M Issue of summons where person cannot be brought before District Court within 24 hours
 
-(1) If a person who is taken into custody under [section 124L(2)(a)](#DLM3071032) is not brought before a District Court within 24 hours, that person must, at or before the expiry of that period,—
+(1) If a person who is taken into custody under [section 124L(2)(a)](#DLM3071032) is not brought before the District Court within 24 hours, that person must, at or before the expiry of that period,—
 
 - (a) be released; and
-- (b) be served by a constable with a summons requiring him or her to appear before a District Court at the place and time specified in the summons.
+- (b) be served by a constable with a summons requiring him or her to appear before the District Court at the place and time specified in the summons.
 
 (2) A summons served under subsection (1)(b) must be in the prescribed form.
 
-(3) If a person who has been served with a summons under subsection (1)(b) does not attend personally at the place and time specified in the summons, a District Court or Registrar may issue a warrant, in the prescribed form, to—
+(3) If a person who has been served with a summons under subsection (1)(b) does not attend personally at the place and time specified in the summons, the District Court or a Registrar may issue a warrant, in the prescribed form, to—
 
 - (a) arrest him or her; and
 - (b) bring him or her before the court.
@@ -3550,6 +3562,9 @@ On the issue of an order, and for the period that the order is in force,—
 <details><summary>Amendment history</summary>
 
 - Section 124M: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 124M(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 124M(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 124M(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 124M(3): amended, on 25 February 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
 
 </details>
@@ -3558,7 +3573,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 #### 124N Jurisdiction of District Court
 
-(1) If a District Court presided over by 1 or more Justices, or 1 or more Community Magistrates, is satisfied that a person has refused or failed to comply with a Police safety order, the court may,—
+(1) If the District Court presided over by 1 or more Justices, or 1 or more Community Magistrates, is satisfied that a person has refused or failed to comply with a Police safety order, the court may,—
 
 - (a) if the order has not expired, direct that another order, which is to continue in force for a period not exceeding 5 days specified by the court, be—
   - (i) issued against the person in substitution of the earlier order for the safety of the person named in the earlier order; and
@@ -3570,7 +3585,7 @@ On the issue of an order, and for the period that the order is in force,—
   - (i) adjourn the proceedings to a specified time and place to enable a District Court Judge to consider whether a temporary protection order should be issued under subsection (2)(b); and
   - (ii) make a direction of the kind specified in paragraph (a) or (b), as the case may require.
 
-(2) If a District Court presided over by a District Court Judge is satisfied that a person has refused or failed to comply with a Police safety order, the Judge may—
+(2) If the District Court presided over by a District Court Judge is satisfied that a person has refused or failed to comply with a Police safety order, the Judge may—
 
 - (a) make a direction of the kind specified in subsection (1)(a) or (b); or
 - (b) issue, without application from any person, a temporary protection order under [section 14](#DLM372148) as if—
@@ -3591,6 +3606,8 @@ On the issue of an order, and for the period that the order is in force,—
 <details><summary>Amendment history</summary>
 
 - Section 124N: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 124N(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 124N(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3603,7 +3620,7 @@ On the issue of an order, and for the period that the order is in force,—
 - (a) a person against whom a Police safety order is issued refuses or fails to comply with the order, or any condition of the order; or
 - (b) a person who the District Court is satisfied has refused or failed to comply with a Police safety order does not attend personally at the time and place to which proceedings have been adjourned under [section 124N(1)(c)(i)](#DLM3071036).
 
-(2) A District Court or Registrar may issue a warrant in the prescribed form.
+(2) The District Court or a Registrar may issue a warrant in the prescribed form.
 
 (3) A warrant to arrest a person under this section—
 
@@ -3620,12 +3637,14 @@ On the issue of an order, and for the period that the order is in force,—
 - (b) must produce it on initial entry and, if requested, at any subsequent time; and
 - (c) if he or she is not in uniform, produce evidence that he or she is a constable.
 
-(6) A person who is arrested under this section must, as soon as possible, be brought before a District Court to enable it to exercise its jurisdiction under [section 124N](#DLM3071036).
+(6) A person who is arrested under this section must, as soon as possible, be brought before the District Court to enable it to exercise its jurisdiction under [section 124N](#DLM3071036).
 
 <details><summary>Amendment history</summary>
 
 - Section 124O: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 124O(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 124O(2): amended, on 25 February 2012, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/10-domestic-violence-amendment-act-2012.md) of the Domestic Violence Amendment Act 2012 (2012 No 10).
+- Section 124O(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3633,7 +3652,7 @@ On the issue of an order, and for the period that the order is in force,—
 
 #### 124P Protection order to be issued and served
 
-(1) Where a District Court makes a temporary protection order under [section 124N(2)(b)](#DLM3071036), the Registrar of that court must—
+(1) Where the District Court makes a temporary protection order under [section 124N(2)(b)](#DLM3071036), the Registrar of that court must—
 
 - (a) immediately issue the order; and
 - (b) wherever practicable, serve a copy of the order on the person against whom the order is made before that person leaves the court.
@@ -3643,6 +3662,7 @@ On the issue of an order, and for the period that the order is in force,—
 <details><summary>Amendment history</summary>
 
 - Section 124P: inserted, on 1 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) of the Domestic Violence Amendment Act 2009 (2009 No 43).
+- Section 124P(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3694,14 +3714,16 @@ No action or proceedings may be brought against the Crown or any constable in re
 
 #### 125 Restriction of publication of reports of proceedings
 
-[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act (other than criminal proceedings)—
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Court Act 1980 apply to the publication of a report of any proceedings under this Act (other than criminal proceedings)—
 
-- (a) in a Family Court:
+- (a) in the Family Court:
 - (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
 - Section 125: replaced, on 18 May 2009, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/77-domestic-violence-amendment-act-2008.md) of the Domestic Violence Amendment Act 2008 (2008 No 77).
+- Section 125: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 125(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3711,14 +3733,14 @@ No action or proceedings may be brought against the Crown or any constable in re
 
 #### 126 Rules of court
 
-(1) In addition to all other powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may from time to time, by Order in Council, make rules—
+(1) In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may from time to time, by Order in Council, make rules—
 
-- (a) regulating the practice and procedure of District Courts in proceedings under this Act:
+- (a) regulating the practice and procedure of the District Court in proceedings under this Act:
 - (b) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-(1A) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980 relating to the practice and procedure of Family Courts in proceedings under this Act.
+(1A) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 relating to the practice and procedure of the Family Court in proceedings under this Act.
 
-(2) Without limiting subsection (1) or [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980, rules made under either of those provisions may—
+(2) Without limiting subsection (1) or [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980, rules made under either of those provisions may—
 
 - (a) prescribe the procedure for the service of notices and other documents for the purposes of this Act, and provide for substituted service, and for service to be dispensed with, in such circumstances as are specified in the rules:
 - (b) prescribe such forms as are necessary for the purposes of this Act, or authorise any specified person or persons to prescribe or approve forms, and require the use of such forms:
@@ -3731,8 +3753,8 @@ No action or proceedings may be brought against the Crown or any constable in re
 - (f) provide that Registrars may exercise specified powers of the court or a Judge:
 - (g) prescribe the manner in which a Registrar is to give notice, to a court or appropriate authority of a foreign country, of the variation or cancellation of registration of a foreign protection order:
 - (h) make such provision as is necessary or desirable in order to facilitate communications between the Secretary and courts or appropriate authorities in foreign countries for the purposes of [Part 5](#DLM372475):
-- (i) provide for information about proceedings under this Act to be transferred between courts (whether District Courts, Family Courts, the High Court, the Court of Appeal, or the Supreme Court), including (without limitation) between different courts, or between different divisions of the same court, or between courts exercising civil jurisdiction and courts exercising criminal jurisdiction, or between courts exercising appellate jurisdiction and courts exercising original jurisdiction:
-- (j) apply, with or without modification, provisions of the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+- (i) provide for information about proceedings under this Act to be transferred between courts (whether the District Court, the Family Court, the High Court, the Court of Appeal, or the Supreme Court), including (without limitation) between different courts, or between different divisions of the same court, or between courts exercising civil jurisdiction and courts exercising criminal jurisdiction, or between courts exercising appellate jurisdiction and courts exercising original jurisdiction:
+- (j) apply, with or without modification, provisions of the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
 (3) *\[Repealed\]*
 
@@ -3740,11 +3762,16 @@ No action or proceedings may be brought against the Crown or any constable in re
 
 <details><summary>Amendment history</summary>
 
+- Section 126(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 126(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 126(1)(a): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 126(1A): inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 126(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 126(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 126(2): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 126(2)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 126(2)(i): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 126(2)(j): amended, on 1 November 2009, pursuant to [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009 (SR 2009/257).
+- Section 126(2)(j): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 126(3): repealed, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 
 </details>
@@ -4025,7 +4052,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Domestic Violence Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) (2013 No 77)
 
@@ -4036,8 +4063,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 [Domestic Violence Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) (2011 No 58)
 
 [Domestic Violence Amendment Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/43-domestic-violence-amendment-act-2009.md) (2009 No 43)
-
-District Courts Rules 2009 (SR 2009/257): [rule 17.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
 Land Transport Amendment Act 2009 (2009 No 17): [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063)
 
