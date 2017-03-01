@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 26 August 1993
 
@@ -2522,13 +2522,20 @@ An application under [section 109](#DLM313896) or [section 109A](#DLM313899) or 
 
 #### 115 Summons to be issued
 
-(1) Subject to [section 136(2)](#DLM314181), where any publication is seized under [section 108](#DLM313895), a summons shall be issued calling on the person from whom it was seized to appear before a District Court presided over by a District Court Judge to show cause why the publication should not be destroyed.
+(1) Subject to [section 136(2)](#DLM314181), where any publication is seized under [section 108](#DLM313895), a summons shall be issued calling on the person from whom it was seized to appear before the District Court presided over by a District Court Judge to show cause why the publication should not be destroyed.
 
-(2) Subject to [section 136(2)](#DLM314181), where any publication is seized under a search warrant, a summons shall be issued calling on the owner or occupier of the place or thing searched to appear before a District Court presided over by a District Court Judge to show cause why the publication should not be destroyed.
+(2) Subject to [section 136(2)](#DLM314181), where any publication is seized under a search warrant, a summons shall be issued calling on the owner or occupier of the place or thing searched to appear before the District Court presided over by a District Court Judge to show cause why the publication should not be destroyed.
 
 (3) It shall not be necessary to issue a summons under subsection (1) or subsection (2) in respect of any publication that the Classification Office or the Board has classified as an unrestricted publication or as a restricted publication.
 
 1963 No 22 s 25(2); 1987 No 85 s 57(2), (2A); 1990 No 59 s 9
+
+<details><summary>Amendment history</summary>
+
+- Section 115(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 115(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM314114"></a>
 
@@ -4403,6 +4410,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Films, Videos, and Publications Classification (Objectionable Publications) Amendment Act 2015](../2015/42-films-videos-and-publications-classification-objectionable-publications.md#DLM5219201) (2015 No 42)
 
