@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 28 September 1993
 
@@ -63,6 +63,12 @@ An Act to reform the law relating to companies, and, in particular,—
 **applicable auditing and assurance standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
 **applicable financial reporting standard** has the same meaning as in [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+**association**, in [Parts 15](#DLM321178) and [16](#DLM321666) and in [Schedule 11](#DLM7144920), includes—
+
+- (a) a body corporate (other than a company, an overseas company, or a body corporate that may be put into liquidation under or in accordance with the Act under which it is incorporated or registered); and
+- (b) a partnership; and
+- (c) an unincorporated body of persons
 
 **balance date**, in relation to a company or an overseas company, has the same meaning as in [section 41](../2013/101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013
 
@@ -258,6 +264,7 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **association**: inserted, on 1 March 2017, by [section 4](../2016/57-companies-amendment-act-2016.md#DLM6945102) of the Companies Amendment Act 2016 (2016 No 57).
 - Section 2(1) **balance date**: replaced, on 1 April 2014, by [section 24(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **code company**: inserted, on 3 July 2014, by [section 27](../2014/46-companies-amendment-act-2014.md#DLM4094988) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **concise annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
@@ -4139,19 +4146,19 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 
 <a id="DLM320855"></a>
 
-#### 185A Jurisdiction of District Courts
+#### 185A Jurisdiction of District Court
 
-(1) A District Court shall have jurisdiction to exercise any power conferred by [sections 182 to 185](#DLM320850) in any case where—
+(1) The District Court has jurisdiction to exercise any power conferred by [sections 182 to 185](#DLM320850) in any case where—
 
 - (a) the occasion for the exercise of the power arises in the course of civil proceedings properly before the court; or
-- (b) the amount of the claim or the value of the property or relief claimed or in issue is not more than $200,000; or
-- (c) the parties agree, in accordance with [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, that a District Court shall have jurisdiction to determine the proceedings.
+- (b) the amount of the claim or the value of the property or relief claimed or in issue is not more than $350,000; or
+- (c) the parties agree, in accordance with [section 81](../2016/49-district-court-act-2016.md#DLM6942378) of the District Court Act 2016, that the District Court has jurisdiction to determine the proceedings.
 
-(2) For the purposes of [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, an application made to a District Court under any of [sections 182 to 185](#DLM320850) shall be deemed to be a proceeding.
+(2) For the purposes of [sections 86 to 88](../2016/49-district-court-act-2016.md#DLM6942384) of the District Court Act 2016, an application made to the District Court under any of [sections 182 to 185](#DLM320850) is deemed to be a proceeding.
 
 <details><summary>Amendment history</summary>
 
-- Section 185A: inserted, on 1 July 1994, by section 21 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 185A: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6105,16 +6112,22 @@ In this Part, unless the context otherwise requires,—
 
 - (a) a company within the meaning of [section 2](#DLM319576):
 - (b) an overseas company that is registered on the overseas register:
-- (c) an association that may be put into liquidation under [section 17A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
+- (c) an association:
+- (d) any other body corporate to which this Part applies under any enactment.
 
 **creditor** includes—
 
 - (a) a person who, in a liquidation, would be entitled to claim in accordance with [section 303](#DLM322326) that a debt is owing to that person by the company; and
-- (b) a secured creditor.
+- (b) a secured creditor
+
+**shareholder** includes, in relation to an association, members of the association or persons that the court determines as being justly entitled to surplus assets of the association after the satisfaction of the claims of all of the creditors.
 
 <details><summary>Amendment history</summary>
 
+- Section 235 **company** paragraph (c): amended, on 1 March 2017, by [section 5(1)](../2016/57-companies-amendment-act-2016.md#DLM6945105) of the Companies Amendment Act 2016 (2016 No 57).
+- Section 235 **company** paragraph (d): inserted, on 1 March 2017, by [section 5(2)](../2016/57-companies-amendment-act-2016.md#DLM6945105) of the Companies Amendment Act 2016 (2016 No 57).
 - Section 235 **creditor**: replaced, on 1 July 1994, by section 29 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 235 **shareholder**: inserted, on 1 March 2017, by [section 5(3)](../2016/57-companies-amendment-act-2016.md#DLM6945105) of the Companies Amendment Act 2016 (2016 No 57).
 
 </details>
 
@@ -9546,12 +9559,20 @@ For the purposes of the single administration of a pool, the pool companies may 
 
 **statutory demand** has the meaning set out in [section 289](#DLM321970).
 
+(1A) In this Part, **company** means—
+
+- (a) a company within the meaning of [section 2](#DLM319576):
+- (b) an overseas company to which this Part applies (*see* [section 342](#DLM322879)):
+- (c) an association (*see* [section 240B](#DLM7144917)):
+- (d) any other body corporate to which this Part applies under any other enactment.
+
 (2) For the purposes of this Act, the power to appoint a liquidator of a company includes the power to appoint 2 or more persons as liquidators of a company.
 
 <details><summary>Amendment history</summary>
 
 - Section 240(1) **creditor**: replaced, on 1 July 1994, by section 30 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 240(1) **Official Assignee**: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 240(1A): inserted, on 1 March 2017, by [section 6](../2016/57-companies-amendment-act-2016.md#DLM6945111) of the Companies Amendment Act 2016 (2016 No 57).
 
 </details>
 
@@ -9564,6 +9585,18 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 <details><summary>Amendment history</summary>
 
 - Section 240A: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+</details>
+
+<a id="DLM7144917"></a>
+
+#### 240B Liquidation of associations
+
+An association may be put into liquidation under this Part, and this Part applies to an association, subject to the modifications and exclusions set out in [Schedule 11](#DLM7144920).
+
+<details><summary>Amendment history</summary>
+
+- Section 240B: inserted, on 1 March 2017, by [section 7](../2016/57-companies-amendment-act-2016.md#DLM6945113) of the Companies Amendment Act 2016 (2016 No 57).
 
 </details>
 
@@ -15796,6 +15829,91 @@ For the purposes of [section 236A](#DLM6183122), an **interest class** may be de
 - (c) the issue is similarity and dissimilarity of shareholders' legal rights against the company (not similarity or dissimilarity of any interest not derived from legal rights against the company):
 - (d) if the rights of different shareholders will be different under a proposed arrangement or amalgamation, then those shareholders are in different interest classes.
 
+<a id="DLM7144920"></a>
+
+## Schedule 11 Liquidation of associations
+
+[s 240B](#DLM7144917)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11: inserted, on 1 March 2017, by [section 8](../2016/57-companies-amendment-act-2016.md#DLM6945115) of the Companies Amendment Act 2016 (2016 No 57).
+
+</details>
+
+<a id="DLM7144921"></a>
+
+#### 1 Modified application of Part 16 to associations
+
+(1) [Part 16](#DLM321666) applies to the liquidation of an association with the following modifications and exclusions:
+
+- (a) [section 241(2)(a)](#DLM321678), (b), (c)(v), (va), (vii), and (viii), and (d) does not apply:
+- (b) [clause 2](#DLM7144922) applies instead of [section 241(4)](#DLM321678):
+- (c) [clauses 3](#DLM7144923) and [4](#DLM7144924) apply instead of [sections 287](#DLM321967) and [288(1)](#DLM321969) and (2):
+- (d) [clause 5](#DLM7144925) applies instead of [section 268](#DLM321932):
+- (e) references in that Part to [section 241(4)](#DLM321678), [268](#DLM321932), [287](#DLM321967), or [288(1)](#DLM321969) or (2) (or to a provision of any of those sections) must be taken as references to the relevant replacement clause or clauses under paragraphs (b) to (d) (or to the relevant replacement provision):
+- (f) section [257(1)(a)(ii)(C)](#DLM321914) and (1)(a)(iii) does not apply:
+- (g) all other necessary modifications must be made.
+
+(2) A document may be served on an association for the purposes of this schedule and [Part 16](#DLM321666) as follows:
+
+- (a) by delivery to a director, a principal officer, or the secretary of the association; or
+- (b) by leaving it at the association's principal place of business in New Zealand; or
+- (c) in the case of a document in any legal proceedings, by a method set out in paragraph (a) or (b) or by serving it in accordance with any directions as to service given by the court having jurisdiction in the proceedings.
+
+1908 No 89 [s 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<a id="DLM7144922"></a>
+
+#### 2 Grounds for appointment of liquidator
+
+The court may appoint a liquidator of an association under [section 241](#DLM321678) if the court is satisfied that—
+
+- (a) the association is dissolved, has ceased to carry on business, or is carrying on business solely for the purpose of terminating its affairs; or
+- (b) the association is unable to pay its debts; or
+- (c) it is just and equitable that the association be put into liquidation.
+
+1908 No 89 [s 17A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<a id="DLM7144923"></a>
+
+#### 3 Meaning of inability to pay debts
+
+(1) Unless the contrary is proved, and subject to [clause 4](#DLM7144924) and [section 288(3) to (5)](#DLM321969), an association is presumed to be unable to pay its debts if—
+
+- (a) the association has failed to comply with a demand in respect of a debt owed by the association that is made in accordance with subclause (2); or
+- (b) all of the following apply:
+  - (i) a proceeding has been commenced against a member of the association for the payment of a debt owed by the association or the member in that capacity; and
+  - (ii) notice of the proceeding has been served on the association; and
+  - (iii) within 10 days after the notice was served on it, the association has not paid or secured the debt, or otherwise compounded with the creditor, had the proceeding stayed, or indemnified the member for the amount of any judgment debt plus costs; or
+- (c) execution issued against the association, a member of the association in that capacity, or a person authorised to be sued on behalf of the association in respect of a judgment debt has been returned unsatisfied in whole or in part.
+
+(2) A demand under subclause (1)(a) must—
+
+- (a) be in respect of a debt that is due that is not less than the prescribed amount; and
+- (b) be in writing; and
+- (c) be served on the association; and
+- (d) require the association to pay or secure the debt, or otherwise compound with the creditor to the reasonable satisfaction of the creditor within 15 working days after the date of service of the demand or any longer period that the court orders.
+
+1908 No 89 [s 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<a id="DLM7144924"></a>
+
+#### 4 Evidence of inability to pay debts
+
+(1) On an application to the court for an order that an association be put into liquidation, evidence of failure to comply with a demand under [clause 3](#DLM7144923) is not admissible as evidence that an association is unable to pay the debts unless the application is made within 30 working days after the last date for compliance with the demand.
+
+(2) [Clause 3(2)](#DLM7144923) does not limit proof by other means that an association is unable to pay its debts.
+
+<a id="DLM7144925"></a>
+
+#### 5 Power of liquidator to enforce liability of contributors
+
+The liquidator may enforce a liability of a person to pay or contribute to—
+
+- (a) any debt or liability of an association; or
+- (b) any amount for the adjustment of the rights of members of the association among themselves.
+
 **Companies Amendment Act 2006**
 
 7 November 2006
@@ -16029,6 +16147,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 7](../2016/104-statutes-amendment-act-2016.md#DLM7017911)
+
+[Companies Amendment Act 2016](../2016/57-companies-amendment-act-2016.md#DLM6944202) (2016 No 57)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
