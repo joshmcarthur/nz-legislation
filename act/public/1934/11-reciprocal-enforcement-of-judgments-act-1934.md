@@ -9,9 +9,9 @@ assent: "1934-09-28"
 
 # Reciprocal Enforcement of Judgments Act 1934
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/11-reciprocal-enforcement-of-judgments-act-1934.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/11-reciprocal-enforcement-of-judgments-act-1934.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1934/11-reciprocal-enforcement-of-judgments-act-1934.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/11/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/11-reciprocal-enforcement-of-judgments-act-1934.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1934/11-reciprocal-enforcement-of-judgments-act-1934.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1934/11-reciprocal-enforcement-of-judgments-act-1934.md) · [Official version](https://www.legislation.govt.nz/act/public/1934/11/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 October 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 28 September 1934
 
@@ -49,7 +49,7 @@ This Act may be cited as the Reciprocal Enforcement of Judgments Act 1934.
 
 **judgment debtor** means the person against whom the judgment was given (whether or not a sum of money is payable under the judgment), and includes any person against whom the judgment is enforceable under the law of the original court
 
-**judgments given in the superior courts of New Zealand** means judgments given in the High Court and includes judgments given in any court on appeals against any judgments so given; and also includes judgments that have become enforceable as judgments of the High Court though not given therein
+**judgments given in the senior courts of New Zealand** means judgments given in the High Court and includes judgments given in any court on appeals against any judgments so given; and also includes judgments that have become enforceable as judgments of the High Court though not given therein
 
 **money judgment** means a judgment under which a sum of money is payable
 
@@ -75,7 +75,8 @@ Foreign Judgments (Reciprocal Enforcement) Act 1933 s 11 (UK)
 - Section 2(1) **judgment**: amended, on 13 March 1992, by section 2(2) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 2(1) **judgment creditor**: amended, on 13 March 1992, by section 2(3) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 2(1) **judgment debtor**: amended, on 13 March 1992, by section 2(4) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
-- Section 2(1) **judgments given in the superior courts of New Zealand**: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 2(1) **judgments given in the senior courts of New Zealand**: inserted, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 2(1) **judgments given in the superior courts of New Zealand**: repealed, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 2(1) **money judgment**: inserted, on 13 March 1992, by section 2(5) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 2(1) **non-money judgment**: inserted, on 13 March 1992, by section 2(5) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 2(1) **Supreme Court**: repealed, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -92,20 +93,20 @@ Foreign Judgments (Reciprocal Enforcement) Act 1933 s 11 (UK)
 
 (1) This Part shall extend to the United Kingdom.
 
-(1A) Nothing in this Part applies or extends to a judgment that is given in or by a superior court or an inferior court of Australia.
+(1A) Nothing in this Part applies or extends to a judgment that is given in or by a senior court or an inferior court of Australia.
 
-(1B) Subsection (1A) does not, however, prevent a judgment given in or by a superior court or an inferior court of Australia from being a registrable Australian judgment under [subpart 5](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of the Trans-Tasman Proceedings Act 2010.
+(1B) Subsection (1A) does not, however, prevent a judgment given in or by a senior court or an inferior court of Australia from being a registrable Australian judgment under [subpart 5](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of the Trans-Tasman Proceedings Act 2010.
 
-(1C) Subsection (1A), and the amendments to, and revocations of orders under, this Part effected by [Schedule 2](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576440) of the Trans-Tasman Proceedings Act 2010, do not, however, affect the application of this Part to a judgment given in or by a superior court or an inferior court of Australia before the commencement of [subpart 5](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of that Act.
+(1C) Subsection (1A), and the amendments to, and revocations of orders under, this Part effected by [Schedule 2](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576440) of the Trans-Tasman Proceedings Act 2010, do not, however, affect the application of this Part to a judgment given in or by a senior court or an inferior court of Australia before the commencement of [subpart 5](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576383) of Part 2 of that Act.
 
-(2) If the Governor-General is satisfied that, in the event of the benefits conferred by this Part being extended to money judgments given in the superior courts of any part of the Sovereign's dominions outside the United Kingdom, or given in the superior courts of any foreign country, substantial reciprocity of treatment will be assured as respects the enforcement within that part of the Sovereign's dominions or in that foreign country, as the case may be, of money judgments given in the superior courts of New Zealand, he may by Order in Council direct—
+(2) If the Governor-General is satisfied that, in the event of the benefits conferred by this Part being extended to money judgments given in the senior courts of any part of the Sovereign's dominions outside the United Kingdom, or given in the senior courts of any foreign country, substantial reciprocity of treatment will be assured as respects the enforcement within that part of the Sovereign's dominions or in that foreign country, as the case may be, of money judgments given in the senior courts of New Zealand, he may by Order in Council direct—
 
 - (a) that this Part shall extend to that part of the Sovereign's dominions or to that foreign country; and
-- (b) that such courts as are specified in the Order in Council shall, for the purposes of this Part, be deemed superior courts of that part of the Sovereign's dominions or of that foreign country.
+- (b) that such courts as are specified in the Order in Council shall, for the purposes of this Part, be deemed senior courts of that part of the Sovereign's dominions or of that foreign country.
 
-(2A) The fact that a particular court is not specified in an Order in Council is not taken to imply that the court is not a superior court for the purposes of this Act.
+(2A) The fact that a particular court is not specified in an Order in Council is not taken to imply that the court is not a senior court for the purposes of this Act.
 
-(3) Any money judgment of a superior court of a country to which this Part extends, other than a money judgment of such a court given on appeal from a court, not being a specified inferior court, which is not a superior court, shall be a judgment to which this Part applies, if—
+(3) Any money judgment of a senior court of a country to which this Part extends, other than a money judgment of such a court given on appeal from a court, not being a specified inferior court, which is not a senior court, shall be a judgment to which this Part applies, if—
 
 - (a) it is final and conclusive as between the parties thereto; and
 - (b) there is payable thereunder a sum of money, not being a sum payable in respect of taxes or other charges of a like nature or in respect of a fine or other penalty; and
@@ -126,10 +127,17 @@ Foreign Judgments (Reciprocal Enforcement) Act 1933 s 1 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 3(1A): inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 3(1A): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 3(1B): inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 3(1B): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 3(1C): inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 3(1C): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 3(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 3(2): amended, on 13 March 1992, by section 3(1) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 3(2)(b): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 3(2A): inserted, on 13 March 1992, by section 3(2) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 3(2A): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 3(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 3(3): amended, on 13 March 1992, by section 3(3)(a) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 3(3): amended, on 13 March 1992, by section 3(3)(b) of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 - Section 3(3A): repealed, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
@@ -169,7 +177,7 @@ Foreign Judgments (Reciprocal Enforcement) Act 1933 s 1 (UK)
 
 #### 3B Application of this Part to non-money judgments
 
-(1) If the Governor-General is satisfied that, in the event of the benefits conferred by this Part being extended to some or all non-money judgments given in any superior courts of any country to which this Part extends, substantial reciprocity of treatment will be assured as respects the enforcement in that country of all or some non-money judgments given in the superior courts of New Zealand, the Governor-General may, by Order in Council, direct that such non-money judgments of the superior courts of that country as are specified in the order are specified non-money judgments for the purposes of this Part.
+(1) If the Governor-General is satisfied that, in the event of the benefits conferred by this Part being extended to some or all non-money judgments given in any senior courts of any country to which this Part extends, substantial reciprocity of treatment will be assured as respects the enforcement in that country of all or some non-money judgments given in the senior courts of New Zealand, the Governor-General may, by Order in Council, direct that such non-money judgments of the senior courts of that country as are specified in the order are specified non-money judgments for the purposes of this Part.
 
 (2) If the Governor-General is satisfied that, in the event of the benefits conferred by this Part being extended to all or some non-money judgments given in any inferior courts of a country to which this Part extends, substantial reciprocity of treatment will be assured as respects the enforcement in that country of all or some non-money judgments given in the inferior courts of New Zealand, the Governor-General may, by Order in Council, direct that such non-money judgments of such of the inferior courts of that country as are specified in the order, are specified non-money judgments for the purposes of this Part.
 
@@ -187,6 +195,7 @@ Foreign Judgments (Reciprocal Enforcement) Act 1933 s 1 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 3B: inserted, on 13 March 1992, by section 4 of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
+- Section 3B(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 3B(4): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 - Section 3B(5): repealed, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 
@@ -489,7 +498,7 @@ Foreign Judgments (Reciprocal Enforcement) Act 1933 s 6 (UK)
 
 #### 10 Power to make judgments unenforceable in New Zealand if no reciprocity
 
-(1) If it appears to the Governor-General that the treatment in respect of recognition and enforcement accorded by the courts of any country to money judgments given in any superior court of New Zealand is substantially less favourable than that accorded by the courts of New Zealand to money judgments of the superior courts of that country, the Governor-General may by Order in Council apply this section to that country.
+(1) If it appears to the Governor-General that the treatment in respect of recognition and enforcement accorded by the courts of any country to money judgments given in any senior court of New Zealand is substantially less favourable than that accorded by the courts of New Zealand to money judgments of the senior courts of that country, the Governor-General may by Order in Council apply this section to that country.
 
 (2) Except in so far as the Governor-General may by Order in Council under this section otherwise direct, no proceedings shall be entertained in any court in New Zealand for the recovery of any sum alleged to be payable under a judgment given in a court of a country to which this section applies.
 
@@ -499,6 +508,7 @@ Foreign Judgments (Reciprocal Enforcement) Act 1933 s 9 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 10(1): amended, on 13 March 1992, by section 11 of the Reciprocal Enforcement of Judgments Amendment Act 1992 (1992 No 10).
 
 </details>
@@ -547,9 +557,15 @@ An Order in Council made under this Act is a legislative instrument and a disall
 
 <a id="DLM216729"></a>
 
-#### 13 Section 56 of Judicature Act 1908 modified
+#### 13 Section 172 of Senior Courts Act 2016 modified
 
-[Section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 shall hereafter apply only in respect of such judgments, decrees, rules, and orders as, being enforceable under that section, are not enforceable in New Zealand in accordance with the foregoing provisions of this Act.
+[Section 172](../2016/48-senior-courts-act-2016.md#DLM5759542) of the Senior Courts Act 2016 applies only in respect of any judgments, decrees, rules, and orders that, being enforceable under that section, are not enforceable in New Zealand in accordance with this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: replaced, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 **Reprints notes**
 
@@ -566,6 +582,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
