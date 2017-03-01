@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Sports Anti-Doping Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 7 November 2006
 
@@ -589,9 +589,16 @@ The functions of the Tribunal are to—
 
 #### 44 Privileges and immunities
 
-(1) Witnesses appearing before the Tribunal have the same privileges and immunities as witnesses have in proceedings in a District Court.
+(1) Witnesses appearing before the Tribunal have the same privileges and immunities as witnesses have in proceedings in the District Court.
 
-(2) Every counsel, agent, or other person appearing before the Tribunal has the same privileges and immunities as counsel have in proceedings in a District Court.
+(2) Every counsel, agent, or other person appearing before the Tribunal has the same privileges and immunities as counsel have in proceedings in the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 44(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM390180"></a>
 
@@ -637,7 +644,13 @@ The functions of the Tribunal are to—
 
 (1) The Tribunal, in any proceedings before it under this Act, may make orders as to costs as it thinks fit.
 
-(2) An order as to costs may be filed in a District Court and may be enforced as a judgment of that court.
+(2) An order as to costs may be filed in the District Court and may be enforced as a judgment of that court.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM390183"></a>
 
@@ -825,6 +838,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
