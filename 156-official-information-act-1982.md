@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 17 December 1982
 
@@ -77,7 +77,7 @@ An Act to make official information more freely available, to provide for proper
 - (b) includes any information held outside New Zealand by any branch or post of—
   - (i) a department; or
   - (ii) an organisation; and
-- (c) in relation to information held by the Ministry of Justice, includes information held by the Rules Committee appointed under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908; and
+- (c) in relation to information held by the Ministry of Justice, includes information held by the Rules Committee appointed under [section 155](../2016/48-senior-courts-act-2016.md#DLM5759511) of the Senior Courts Act 2016; and
 - (d) in relation to information held by a university (including Lincoln University), includes only information held by—
   - (i) the Council of the university; or
   - (ii) the Senate, Academic Board, or Professorial Board of the university; or
@@ -182,6 +182,7 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **member**: inserted, on 1 April 1987, by [section 2(1)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **Minister of the Crown**: inserted, on 5 July 2016, by [section 4](../2016/34-official-information-parliamentary-under-secretaries-amendment-act-2016.md#DLM6545610) of the Official Information (Parliamentary Under-Secretaries) Amendment Act 2016 (2016 No 34).
 - Section 2(1) **official information** paragraph (c): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 2(1) **official information** paragraph (c): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 2(1) **official information** paragraph (c): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 2(1) **official information** paragraph (d): replaced, on 1 April 1987, by [section 2(2)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **official information** paragraph (d): amended, on 1 January 1990, pursuant to [section 49(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
@@ -373,7 +374,7 @@ Where a request under this Act relates to information to which [section 6](#DLM6
 (1) Subject to subsection (2), the rule of law which authorises or requires the withholding of any document, or the refusal to answer any question, on the ground that the disclosure of the document or the answering of the question would be injurious to the public interest shall not apply in respect of—
 
 - (a) any investigation by or proceedings before an Ombudsman; or
-- (b) any application under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 for the review of any decision under this Act;
+- (b) any application under [section 8](../2016/50-judicial-review-procedure-act-2016.md#DLM6942138) of the Judicial Review Procedure Act 2016 for the review of any decision under this Act;
 
 but not so as to give any party any information that he would not, apart from this section, be entitled to.
 
@@ -386,6 +387,7 @@ but not so as to give any party any information that he would not, apart from th
 <details><summary>Amendment history</summary>
 
 - Section 11(1)(a): amended, on 1 July 1988, by [section 53(b)](#DLM65920).
+- Section 11(1)(b): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -1114,12 +1116,14 @@ an Ombudsman shall not recommend that the information be made available, but may
 
 (5) Nothing in this section—
 
-- (a) limits [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972; or
-- (b) prevents effect being given to any interim order made under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or to any declaration contained in any such interim order.
+- (a) limits [section 15](../2016/50-judicial-review-procedure-act-2016.md#DLM6942146) of the Judicial Review Procedure Act 2016; or
+- (b) prevents effect being given to any interim order made under [section 15](../2016/50-judicial-review-procedure-act-2016.md#DLM6942146) of the Judicial Review Procedure Act 2016 or to any declaration contained in any such interim order.
 
 <details><summary>Amendment history</summary>
 
 - Section 32: replaced, on 1 April 1987, by [section 18](../1987/8-official-information-amendment-act-1987.md#DLM101345) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 32(5)(a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Section 32(5)(b): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -1169,11 +1173,12 @@ the person who made that request may apply to the High Court for a review of the
 
 #### 32C Appeals
 
-Any party to an application under [section 32B](#DLM65670) who is dissatisfied with any final or interlocutory order in respect of the application may appeal to the Court of Appeal; and [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 shall apply to any such appeal.
+Any party to an application under [section 32B](#DLM65670) who is dissatisfied with any final or interlocutory order in respect of the application may appeal to the Court of Appeal; and [section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 shall apply to any such appeal.
 
 <details><summary>Amendment history</summary>
 
 - Section 32C: inserted, on 1 April 1987, by [section 18](../1987/8-official-information-amendment-act-1987.md#DLM101345) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 32C: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -1195,7 +1200,7 @@ The Ombudsman who investigates a complaint made for the purposes of [section 28(
 
 Where any person makes a request under this Act that official information be made available to him and a decision to which [section 28(1)](#DLM65654) or section 28(2) applies is made in relation to that request, that person—
 
-- (a) shall not make an application under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 for the review of that decision; and
+- (a) shall not make an application under [section 8](../2016/50-judicial-review-procedure-act-2016.md#DLM6942138) of the Judicial Review Procedure Act 2016 for the review of that decision; and
 - (b) shall not commence any proceedings in which that decision is sought to be challenged, quashed, or called in question in any court,—
 
 unless a complaint made by that person in respect of that decision has first been determined under this Part.
@@ -1203,6 +1208,7 @@ unless a complaint made by that person in respect of that decision has first bee
 <details><summary>Amendment history</summary>
 
 - Section 34: amended, on 1 April 1987, by [section 16(5)](../1987/8-official-information-amendment-act-1987.md#DLM101343) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 34(a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -1898,6 +1904,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education Legislation Act 2016 (2016 No 72): [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Official Information (Parliamentary Under-Secretaries) Amendment Act 2016](../2016/34-official-information-parliamentary-under-secretaries-amendment-act-2016.md#DLM6545600) (2016 No 34)
 
