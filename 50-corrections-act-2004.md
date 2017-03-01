@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2016-12-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 3 June 2004
 
@@ -5189,7 +5189,7 @@ Any constable or officer may arrest without warrant any person who, having been 
 - (a) that was intended to facilitate the flight of the escaper or the avoidance of his or her recapture; or
 - (b) that occurred in the course of his or her escaping or attempting to escape or while he or she was fleeing to avoid recapture.
 
-(2) Any person who suffers any loss or damage to which this section applies may apply to any District Court, in accordance with the applicable rules of court, for compensation for that loss or damage, and the court may award under this section to, or for the benefit of, the applicant compensation in respect of any 1 or more of the following matters:
+(2) Any person who suffers any loss or damage to which this section applies may apply to the District Court, in accordance with the applicable rules of court, for compensation for that loss or damage, and the court may award under this section to, or for the benefit of, the applicant compensation in respect of any 1 or more of the following matters:
 
 - (a) actual loss of, or damage to, any property:
 - (b) expenses actually and reasonably incurred in recovering any property that has been stolen or removed:
@@ -5198,6 +5198,12 @@ Any constable or officer may arrest without warrant any person who, having been 
 (3) For the purposes of this section and [sections 186](#DLM296598) and [187](#DLM296599), **escaper** means a prisoner who escapes or who attempts to escape from custody.
 
 1954 No 51 s 41A(1), (2), (11)
+
+<details><summary>Amendment history</summary>
+
+- Section 185(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM296598"></a>
 
@@ -5284,9 +5290,15 @@ Any constable or officer may arrest without warrant any person who, having been 
 - (a) any notes of evidence or depositions taken at any trial of the escaper in respect of any alleged offence arising out of the act or omission on which a claim under [section 185](#DLM296596) is based; or
 - (b) any notes of evidence taken in any civil proceedings arising out of that act or omission.
 
-(4) There is no right of appeal against a determination of a District Court under [section 185](#DLM296596) or this section, except by way of an appeal to the High Court on a point of law.
+(4) There is no right of appeal against a determination of the District Court under [section 185](#DLM296596) or this section, except by way of an appeal to the High Court on a point of law.
 
 1954 No 51 s 41B(4)–(7)
+
+<details><summary>Amendment history</summary>
+
+- Section 189(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Detection, interception, etc, of radiocommunications within prison boundaries
 
@@ -7053,6 +7065,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 9](../2016/104-statutes-amendment-act-2016.md#DLM6623779)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Corrections (Electronic Monitoring of Offenders) Amendment Act 2016](../2016/45-corrections-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6474202) (2016 No 45)
 
