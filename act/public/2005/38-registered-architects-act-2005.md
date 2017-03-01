@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Registered Architects Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/38-registered-architects-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/38-registered-architects-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/38-registered-architects-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/38/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 20 April 2005
 
@@ -552,7 +552,7 @@ If the Board, acting in accordance with this Act and the rules in relation to a 
 
 #### 38 Right of appeal
 
-(1) A person may appeal to a District Court against any decision of the Board to—
+(1) A person may appeal to the District Court against any decision of the Board to—
 
 - (a) decline to register the person as a registered architect; or
 - (b) suspend or cancel his or her registration; or
@@ -564,6 +564,12 @@ If the Board, acting in accordance with this Act and the rules in relation to a 
 - (b) must be lodged within 20 working days after notice of the decision or action is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
 
 2002 No 17 [s 35](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144865)
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM344039"></a>
 
@@ -1683,6 +1689,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
