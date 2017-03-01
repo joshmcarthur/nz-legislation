@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2017
+**Version as at:** 1 March 2017
 
 **Assent:** 18 November 2002
 
@@ -5279,7 +5279,7 @@ At any time after an emissions ruling is made, the EPA may, by notice, require a
 
 #### 115 Appeal from decisions of EPA
 
-(1) An applicant who is dissatisfied with an emissions ruling, or a decision to decline to make an emissions ruling, may, within 20 working days of the date on which notice of the ruling or decision is given, appeal to a District Court against the ruling or decision.
+(1) An applicant who is dissatisfied with an emissions ruling, or a decision to decline to make an emissions ruling, may, within 20 working days of the date on which notice of the ruling or decision is given, appeal to the District Court against the ruling or decision.
 
 (2) The District Court may confirm, reverse, or modify the emissions ruling or decision appealed against.
 
@@ -5289,6 +5289,7 @@ At any time after an emissions ruling is made, the EPA may, by notice, require a
 
 - Section 115: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 115 heading: amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 115(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 115(1): amended, on 1 January 2013, by [section 46](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677233) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
@@ -6159,7 +6160,7 @@ If a body corporate is convicted of an offence under this Part, every director a
 
 #### 145 Right of appeal to District Court
 
-(1) A person has a right of appeal to a District Court if affected by a decision of the EPA under [section 144](#DLM1662716).
+(1) A person has a right of appeal to the District Court if affected by a decision of the EPA under [section 144](#DLM1662716).
 
 (2) The court may confirm, reverse, or modify the decision appealed against.
 
@@ -6168,6 +6169,7 @@ If a body corporate is convicted of an offence under this Part, every director a
 <details><summary>Amendment history</summary>
 
 - Section 145: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 145(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 145(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
 </details>
@@ -12376,6 +12378,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Climate Change Response (Removal of Transitional Measure) Amendment Act 2016](../2016/24-climate-change-response-removal-of-transitional-measure-amendment-act-2016.md#DLM6850600) (2016 No 24)
 
