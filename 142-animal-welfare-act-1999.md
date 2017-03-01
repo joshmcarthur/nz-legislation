@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 14 October 1999
 
@@ -3193,7 +3193,7 @@ the inspector may take any steps that the inspector considers are necessary or d
     - (B) have not yet been commenced but are intended to be commenced within a reasonable period; or
   - (ii) the owner of that animal or those animals cannot be located.
 
-(2) If this section applies, a District Court, on its own motion, or on an application by a constable or an inspector, may make an order authorising—
+(2) If this section applies, the District Court, on its own motion, or on an application by a constable or an inspector, may make an order authorising—
 
 - (a) the sale of the animal or animals; or
 - (b) the placement of the animal or animals with another person; or
@@ -3229,6 +3229,7 @@ the inspector may take any steps that the inspector considers are necessary or d
 
 - Section 136A: inserted, on 1 October 2012, by [section 196](../2012/24-search-and-surveillance-act-2012.md#DLM2136918) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 136A(1)(a): amended, on 10 May 2015, by [section 52](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165712) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 136A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3408,26 +3409,35 @@ If an inspector, auxiliary officer, or veterinarian finds a severely injured or 
 
 #### 143 Application for enforcement order
 
-(1) An inspector may apply to a District Court for an enforcement order requiring any person to comply with the provisions of—
+(1) An inspector may apply to the District Court for an enforcement order requiring any person to comply with the provisions of—
 
 - (a) this Act; or
 - (b) any regulations made under this Act; or
 - (c) a code of ethical conduct or conditions imposed by an animal ethics committee in giving its approval of a project.
 
-(2) Every application to a District Court under this section must be made by originating application.
+(2) Every application to the District Court under this section must be made by originating application.
 
-(3) Except as modified—
+(3) Subject to modification by [sections 145 to 155](#DLM51283) and by any rules made under [section 156](#DLM51901), the District Court Rules made under [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016 apply to every application to the court under this section.
 
-- (a) by [sections 145 to 155](#DLM51283); and
-- (b) by any rules made under [section 156](#DLM51901),—
+<details><summary>Amendment history</summary>
 
-the rules relating to the practice and procedure of District Courts for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) apply with respect to every application to the court under this section.
+- Section 143(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 143(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 143(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM51282"></a>
 
 #### 144 Power to make enforcement order
 
-A District Court may make an enforcement order on an application under [section 143](#DLM51281) only if the District Court is satisfied that the person in respect of whom the order is sought has been acting in contravention of the provisions of this Act or of any regulations made under this Act or of any code of ethical conduct or of any conditions imposed by an animal ethics committee in giving its approval of a project or is likely to do so.
+The District Court may make an enforcement order on an application under [section 143](#DLM51281) only if the District Court is satisfied that the person in respect of whom the order is sought has been acting in contravention of the provisions of this Act or of any regulations made under this Act or of any code of ethical conduct or of any conditions imposed by an animal ethics committee in giving its approval of a project or is likely to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 144: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM51283"></a>
 
@@ -3469,7 +3479,13 @@ A District Court may make an enforcement order on an application under [section 
 
 (1) Except as provided in [section 148](#DLM51289) (which relates to temporary enforcement orders), where an application for an enforcement order is made, the applicant must serve notice of the application on every person directly affected by the application.
 
-(2) Every notice required to be served under this section must be served within 7 working days after the date on which the application is filed in the District Court or within such further time as a District Court may allow.
+(2) Every notice required to be served under this section must be served within 7 working days after the date on which the application is filed in the District Court or within such further time as the District Court may allow.
+
+<details><summary>Amendment history</summary>
+
+- Section 146(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM51288"></a>
 
@@ -3514,7 +3530,13 @@ Every enforcement order comes into effect on the date on which it is served on t
 
 #### 151 Power to vary or discharge enforcement order
 
-A District Court may, if it thinks fit, on the application of the applicant or the respondent, vary or discharge an enforcement order.
+The District Court may, if it thinks fit, on the application of the applicant or the respondent, vary or discharge an enforcement order.
+
+<details><summary>Amendment history</summary>
+
+- Section 151: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM51293"></a>
 
@@ -3537,7 +3559,7 @@ A District Court may, if it thinks fit, on the application of the applicant or t
 
 #### 153 Appeals to High Court
 
-(1AA) This subsection applies to a decision of a District Court, on an application under [section 143](#DLM51281), to—
+(1AA) This subsection applies to a decision of the District Court, on an application under [section 143](#DLM51281), to—
 
 - (a) make or refuse to make an enforcement order; or
 - (b) dismiss the proceedings; or
@@ -3545,16 +3567,16 @@ A District Court may, if it thinks fit, on the application of the applicant or t
 
 (1) A party to proceedings in which there is made a decision to which subsection (1AA) applies, or any other person prejudicially affected by the decision, may appeal to the High Court against the decision.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 153(1AA): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 153(1AA): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 153(1): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 153(2): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 153(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 153(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 153(3): repealed, on 1 January 2004, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -3588,10 +3610,17 @@ Except where the court making the order appealed from otherwise directs,—
 
 #### 156 Rules of court
 
-In addition to all other powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may from time to time, by Order in Council, make rules—
+In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may from time to time, by Order in Council, make rules—
 
-- (a) regulating the practice and procedure of District Courts in proceedings under this Act that relate to enforcement orders:
+- (a) regulating the practice and procedure of the District Court in proceedings under this Act that relate to enforcement orders:
 - (b) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act that relate to enforcement orders.
+
+<details><summary>Amendment history</summary>
+
+- Section 156: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 156(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Compliance notices
 
@@ -3728,7 +3757,7 @@ The person to whom a compliance notice is issued must—
 
 #### 156F Appeal to District Court
 
-(1) The following persons may appeal to a District Court:
+(1) The following persons may appeal to the District Court:
 
 - (a) the person to whom a compliance notice was issued under [section 156A](#DLM6476155):
 - (b) a person whose application under [section 156E(2)](#DLM6476159) did not succeed.
@@ -3754,7 +3783,7 @@ The person to whom a compliance notice is issued must—
 
 (8) The stay remains in force until the District Court orders it lifted.
 
-(9) The rules of procedure under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) apply to the making of an appeal and an application for a stay.
+(9) The rules of procedure under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) apply to the making of an appeal and an application for a stay.
 
 (10) The District Court may confirm, change, or cancel the compliance notice appealed against.
 
@@ -3763,6 +3792,8 @@ The person to whom a compliance notice is issued must—
 <details><summary>Amendment history</summary>
 
 - Section 156F: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 156F(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 156F(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3772,12 +3803,12 @@ The person to whom a compliance notice is issued must—
 
 (1) A party to an appeal under [section 156F](#DLM6476160) may appeal to the High Court on a question of law.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply to an appeal under subsection (1)—
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 apply to an appeal under subsection (1)—
 
-- (a) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; and
+- (a) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of the District Court Act 2016; and
 - (b) with all necessary modifications.
 
-(3) A party to an appeal under subsection (1) may appeal to the Court of Appeal or the Supreme Court against a determination of the High Court on a question of law, with the leave of the court appealed to, and subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003.
+(3) A party to an appeal under subsection (1) may appeal to the Court of Appeal or the Supreme Court against a determination of the High Court on a question of law, with the leave of the court appealed to, and subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016.
 
 (4) The Court of Appeal or the Supreme Court hearing an appeal under this section has the same power to adjudicate on the appeal as the High Court had.
 
@@ -3786,7 +3817,10 @@ The person to whom a compliance notice is issued must—
 <details><summary>Amendment history</summary>
 
 - Section 156G: inserted, on 10 May 2015, by [section 55](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174879) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 156G(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 156G(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 156G(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 156G(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -4579,13 +4613,20 @@ exceeds any over-recovery of costs in respect of the preceding 2-year period.
 
 (3) If the person is deceased, the notice or other document may be served on or given to the person's personal representatives.
 
-(4) If the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the notice or other document must be served or given in such manner as may be directed by an order of a District Court.
+(4) If the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the notice or other document must be served or given in such manner as may be directed by an order of the District Court.
 
 (5) If any such notice or other document is sent to any person by post, it is, unless the contrary is shown, deemed to have been delivered to the person on the 7th day after the day on which it was posted; and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
 
-(6) Despite anything in subsections (1) to (5), a District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving of the notice or document.
+(6) Despite anything in subsections (1) to (5), the District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving of the notice or document.
 
 (7) This section does not apply to notices or other documents served or given in any proceedings in any court.
+
+<details><summary>Amendment history</summary>
+
+- Section 185(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 185(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Transitional provisions
 
@@ -5342,7 +5383,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Animal Welfare Amendment Act (No 2) 2015](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174801) (2015 No 49)
 
