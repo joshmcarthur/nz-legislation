@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Former title:** Superannuation Act 1956
 
@@ -4835,30 +4835,35 @@ In this Part, unless the context otherwise requires,—
 
 **Judge** means—
 
-- (a) a Judge of the High Court appointed under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
+- (a) a Judge of the High Court appointed under [section 100](../2016/48-senior-courts-act-2016.md#DLM5759446) of the Senior Courts Act 2016:
 - (b) a Judge of the Employment Court appointed under [section 200](../2000/24-employment-relations-act-2000.md#DLM61400) of the Employment Relations Act 2000:
 - (c) a Judge of the Compensation Court appointed under section 41 of the Workers' Compensation Act 1956:
 - (d) a Judge of the Maori Land Court appointed under [section 7](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290518) of Te Ture Whenua Maori Act 1993:
-- (e) a Chief Judge of the District Court appointed under [section 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
-- (f) a Judge of the District Court appointed under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947
+- (e) a Chief Judge of the District Court appointed under [section 24](../2016/49-district-court-act-2016.md#DLM6942302) of the District Court Act 2016:
+- (f) a Judge of the District Court appointed under [section 11](../2016/49-district-court-act-2016.md#DLM6942287) of the District Court Act 2016
 
 **judicial service** means any service as a Judge; and where such service is not continuous shall be the aggregate of all such periods of service
 
 **temporary Judge** means—
 
-- (a) a Judge of the High Court appointed under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
+- (a) a Judge of the High Court appointed under [section 113](../2016/48-senior-courts-act-2016.md#DLM5759460) of the Senior Courts Act 2016:
 - (b) a Judge of the Employment Court appointed under [section 207](../2000/24-employment-relations-act-2000.md#DLM61413) of the Employment Relations Act 2000:
 - (c) a Judge of the Compensation Court appointed under section 43 of the Workers' Compensation Act 1956:
 - (d) a Judge of the Maori Land Court appointed under [section 9](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290530) of Te Ture Whenua Maori Act 1993:
-- (e) a Judge of the District Court appointed under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [section 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+- (e) a Judge of the District Court appointed under [section 31](../2016/49-district-court-act-2016.md#DLM6942313) of the District Court Act 2016.
 
 <details><summary>Amendment history</summary>
 
 - Section 72: replaced, on 1 January 1981, by section 2 of the Government Superannuation Fund Amendment Act 1980 (1980 No 163).
+- Section 72 **Judge** paragraph (a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 72 **Judge** paragraph (b): amended, on 2 October 2000, pursuant to [section 241](../2000/24-employment-relations-act-2000.md#DLM61488) of the Employment Relations Act 2000 (2000 No 24).
 - Section 72 **Judge** paragraph (d): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 72 **Judge** paragraph (e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 72 **Judge** paragraph (f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 72 **temporary Judge** paragraph (a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 72 **temporary Judge** paragraph (b): amended, on 2 October 2000, pursuant to [section 241](../2000/24-employment-relations-act-2000.md#DLM61488) of the Employment Relations Act 2000 (2000 No 24).
 - Section 72 **temporary Judge** paragraph (d): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 72 **temporary Judge** paragraph (e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -5439,11 +5444,11 @@ In this Part, unless the context otherwise requires,—
 
 **Judge** means—
 
-- (a) a Judge of the High Court appointed under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
+- (a) a Judge of the High Court appointed under [section 100](../2016/48-senior-courts-act-2016.md#DLM5759446) of the Senior Courts Act 2016:
 - (b) a Judge of the Employment Court appointed under [section 200](../2000/24-employment-relations-act-2000.md#DLM61400) of the Employment Relations Act 2000 or deemed to have been appointed under that Act by subsection (1) or subsection (2) of [section 253](../2000/24-employment-relations-act-2000.md#DLM61701) of that Act:
 - (c) a Judge of the Compensation Court appointed under section 41 of the Workers' Compensation Act 1956:
 - (d) a Judge of the Maori Land Court appointed under [section 7](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290518) of Te Ture Whenua Maori Act 1993:
-- (e) a Judge of the District Court appointed under [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [section 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947,—
+- (e) a Judge of the District Court appointed under [section 11](../2016/49-district-court-act-2016.md#DLM6942287) or [24](../2016/49-district-court-act-2016.md#DLM6942302) of the District Court Act 2016,—
 
 and includes, for the purpose of calculating any retiring allowance, annuity, other allowance, or payment that is payable under this Part, any person to whom this Part has applied and who has ceased to be a Judge
 
@@ -5456,19 +5461,23 @@ and, where such service is not continuous, shall be the aggregate of all such pe
 
 **temporary Judge** means—
 
-- (a) a Judge of the High Court appointed under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
+- (a) a Judge of the High Court appointed under [section 113](../2016/48-senior-courts-act-2016.md#DLM5759460) of the Senior Courts Act 2016:
 - (b) a Judge of the Employment Court appointed under [section 207](../2000/24-employment-relations-act-2000.md#DLM61413) of the Employment Relations Act 2000:
 - (c) a Judge of the Compensation Court appointed under section 43 of the Workers' Compensation Act 1956:
 - (d) a Judge of the Maori Land Court appointed under [section 9](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290530) of Te Ture Whenua Maori Act 1993:
-- (e) a Judge of the District Court appointed under [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+- (e) a Judge of the District Court appointed under [section 31](../2016/49-district-court-act-2016.md#DLM6942313) of the District Court Act 2016.
 
 <details><summary>Amendment history</summary>
 
 - Section 81A: inserted (with effect on 1 April 1988), on 8 May 1989, by [section 4](../1989/23-government-superannuation-fund-amendment-act-1989.md#DLM147082) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
+- Section 81A **Judge** paragraph (a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 81A **Judge** paragraph (b): replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 81A **Judge** paragraph (d): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 81A **Judge** paragraph (e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 81A **temporary Judge** paragraph (a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 81A **temporary Judge** paragraph (b): replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 81A **temporary Judge** paragraph (d): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 81A **temporary Judge** paragraph (e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6103,7 +6112,7 @@ the Solicitor-General shall be deemed to be entitled to a retiring allowance as 
 
 In this Part, unless the context otherwise requires,—
 
-**Associate Judge** means an Associate Judge of the High Court appointed or deemed to have been appointed under [section 26C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
+**Associate Judge** means an Associate Judge of the High Court appointed or deemed to have been appointed under [section 100](../2016/48-senior-courts-act-2016.md#DLM5759446) of the Senior Courts Act 2016
 
 **Judge** has the same meaning as in [Part 5A](#DLM447398).
 
@@ -6111,6 +6120,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 81X: inserted (with effect on 1 April 1988), on 8 May 1989, by [section 4](../1989/23-government-superannuation-fund-amendment-act-1989.md#DLM147082) of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).
 - Section 81X **Associate Judge**: inserted on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 81X **Associate Judge**: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 81X **Master**: repealed, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
 
 </details>
@@ -11941,6 +11951,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
