@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Court of Appeal (Civil) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 Silvia Cartwright, Governor-General
 
@@ -255,7 +255,7 @@ SR 2004/199 [r 10](../2004/199-supreme-court-rules-2004.md#DLM270843)
 (3) Affidavits in the Court of Appeal may be sworn before—
 
 - (a) the Registrar; or
-- (b) any of the persons authorised to take affidavits under [rule 9.85](../2016/225-high-court-rules-2016.md#DLM6951971) of the High Court Rules 2016.
+- (b) any of the persons authorised to take affidavits under [rule 9.85](../2016/225-high-court-rules-2016.md#DLM6951966) of the High Court Rules 2016.
 
 SR 1997/180 r 16
 
@@ -640,15 +640,17 @@ SR 2004/199 [r 24](../2004/199-supreme-court-rules-2004.md#DLM270858)
 (2) When this rule applies, the application for leave to appeal is to be treated as abandoned on the expiry of 2 months from the later of the date of the determination of—
 
 - (a) the Registrar, under [regulation 5](../2001/309-court-of-appeal-fees-regulations-2001.md#DLM87801) of the Court of Appeal Fees Regulations 2001; or
-- (b) the Judge, under [section 100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, in circumstances where the applicant for leave to appeal exercised the right to review the Registrar's decision.
+- (b) the Judge, under [section 160](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759517) of the Senior Courts Act 2016, in circumstances where the applicant for leave to appeal exercised the right to review the Registrar's decision.
 
 (3) A Judge, on application made within 20 working days of the date on which the application for leave to appeal was treated as abandoned under subclause (2), may, if the interests of justice so require, reinstate the application for leave to appeal, but only if the fee has been paid before the application under this subclause is made.
 
-(4) This rule is subject to [section 100B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 but overrides [rules 5(2)](#DLM319777) and [6](#DLM319778).
+(4) This rule is subject to [section 160](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759517) of the Senior Courts Act 2016 but overrides [rules 5(2)](#DLM319777) and [6](#DLM319778).
 
 <details><summary>Amendment history</summary>
 
 - Rule 26B: inserted, on 1 January 2011, by [rule 4](../2010/392-court-of-appeal-civil-amendment-rules-2010.md#DLM3328511) of the Court of Appeal (Civil) Amendment Rules 2010 (SR 2010/392).
+- Rule 26B(2)(b): amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 26B(4): amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -781,9 +783,15 @@ This Part applies to—
 
 (4) If the appeal relates only to a part of the decision concerned, that part must be identified in the notice of appeal.
 
-(5) A notice of appeal is not required if the proceeding is a case stated under the authority of an enactment or is a proceeding removed from the High Court under [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+(5) A notice of appeal is not required if the proceeding is a case stated under the authority of an enactment or is a proceeding removed from the High Court under [section 59](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759375) of the Senior Courts Act 2016.
 
 SR 1997/180 r 7
+
+<details><summary>Amendment history</summary>
+
+- Rule 31(5): amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM320319"></a>
 
@@ -1895,7 +1903,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Court of Appeal (Civil) Amendment Rules 2014](../2014/126-court-of-appeal-civil-amendment-rules-2014.md#DLM5956004) (LI 2014/126)
 
