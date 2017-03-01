@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 3 December 1985
 
@@ -5848,7 +5848,7 @@ provided that where any such Act or regulation prescribes or determines either a
 
 provided further that this subsection shall not apply to any fee, charge, or other amount prescribed or determined which is required by virtue of that Act or regulation to be paid by any public authority to any person other than a public authority.
 
-(4) Where any alteration in the law takes place so as to operate retrospectively from any date, this section shall also apply retrospectively in the same manner and from the same date, and [section 94A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 shall apply to any money paid by a recipient to a supplier in excess of the amount which by virtue of the application of this section is properly payable in respect of that agreement, contract, Act or regulation, notwithstanding section 94A(2) of the Judicature Act 1908.
+(4) Where any alteration in the law takes place so as to operate retrospectively from any date, this section shall also apply retrospectively in the same manner and from the same date, and [section 74A(1)](../2007/91-property-law-act-2007.md#DLM969230) of the Property Law Act 2007 shall apply to any money paid by a recipient to a supplier in excess of the amount which by virtue of the application of this section is properly payable in respect of that agreement, contract, Act or regulation, notwithstanding [section 74A(2)](../2007/91-property-law-act-2007.md#DLM7140346) of the Property Law Act 2007.
 
 (5) Where any supply is or becomes charged with tax pursuant to this Act, the amount of any increase in consideration in respect of that supply attributable to the tax charged on that supply shall be recoverable by the supplier from the recipient of the taxable supply.
 
@@ -5869,6 +5869,7 @@ provided further that this subsection shall not apply to any fee, charge, or oth
 - Section 78(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 34(3)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 78(4): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 78(5): substituted (with effect on 3 December 1985), on 8 August 1986, by section 34(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 78(6): added, on 25 November 2003, by [section 168](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232965) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
@@ -7333,6 +7334,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 182–207](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824)
 
