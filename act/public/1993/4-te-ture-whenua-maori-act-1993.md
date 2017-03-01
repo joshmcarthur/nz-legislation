@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2016
+**Version as at:** 1 March 2017
 
 **Other title:** Maori Land Act 1993
 
@@ -122,6 +122,8 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Judge** means the Chief Judge of the Maori Land Court
 
+**Chief Justice** has the meaning given by [section 4(1)](../2016/48-senior-courts-act-2016.md#DLM5759270) of the Senior Courts Act 2016
+
 **Chief Surveyor** has the meaning given to that term by section 2 of the Survey Act 1986
 
 **common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
@@ -152,6 +154,8 @@ In this Act, unless the context otherwise requires,—
   - (i) Māori land, General land, and Crown land that is on the landward side of mean high water springs; and
   - (ii) Māori freehold land that is on the seaward side of mean high water springs; but
 - (b) does not include the common marine and coastal area
+
+**lawyer** has the meaning given by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **lease** includes a tenancy at will, and any other tenancy that confers a leasehold interest upon the tenant, whether at law or in equity; and the terms **sublease**, **lessee**, and **sublessee** have corresponding meanings
 
@@ -253,6 +257,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **alienation** paragraph (c)(iv): amended, on 11 April 2001, by [section 3(1)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89682) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 4 **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 **Chief Justice**: inserted, on 1 March 2017, by [section 4](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944808) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 **financial statements**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **forestry right**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
@@ -261,6 +266,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **kaitiaki**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **land**: substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 **land** paragraph (b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 4 **lawyer**: inserted, on 1 March 2017, by [section 4](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944808) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 **long-term lease**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **Maori reserve**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 **Māori Trustee**: substituted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
@@ -320,15 +326,28 @@ This Act shall bind the Crown.
 
 (2A) A person must not be appointed a Judge unless the person is suitable, having regard to the person’s knowledge and experience of te reo Maori, tikanga Maori, and the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
-(3) No person shall be appointed a Judge unless that person has held a practising certificate as a barrister or solicitor for at least 7 years.
+(3) A person may be appointed a Judge only if—
+
+- (a) that person has for at least 7 years held a New Zealand practising certificate as a barrister or as a barrister and solicitor; or
+- (b) that person—
+  - (i) holds a degree in law granted or issued by any university within New Zealand; and
+  - (ii) has been admitted as a barrister and solicitor of the High Court; and
+  - (iii) has held a practising certificate in a jurisdiction specified by Order in Council—
+    - (A) for at least 7 years; or
+    - (B) for a lesser number of years but when that number of years is added to the number of years the person has held a New Zealand practising certificate the total number of years is at least 7.
 
 (4) No person shall be appointed a Judge after attaining the age of 70 years.
 
 (5) Every Judge shall, by virtue of that office, be a Justice of the Peace for New Zealand.
 
-(6) A Judge must not undertake any other paid employment or any other office (whether paid or not) unless the Chief Judge is satisfied that the employment or other office is compatible with judicial office.
+(6) The Attorney-General must publish information explaining his or her process for—
 
-(7) No Judge shall practise as a barrister or solicitor.
+- (a) seeking expressions of interest for the appointment of Judges of the court; and
+- (b) nominating a person for appointment as a Judge of the court.
+
+(7) If the Attorney-General is not for the time being responsible for recommending the appointment of Judges of the court, he or she must publish information explaining the responsible Minister's process for doing the things referred to in subsection (6).
+
+(8) A Judge must not practise as a lawyer.
 
 1953 No 94 s 16; 1974 No 73 s 43(1)
 
@@ -338,8 +357,44 @@ This Act shall bind the Crown.
 - Section 7(2): amended, on 13 December 2006, by [section 4](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398281) of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
 - Section 7(2AA): inserted, on 20 May 2004, by [section 3(1)](../2004/48-te-ture-whenua-maori-amendment-act-2004.md#DLM294383) of Te Ture Whenua Maori Amendment Act 2004 (2004 No 48).
 - Section 7(2A): inserted, on 1 July 2002, by [section 6](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143854) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 7(3): replaced, on 1 March 2017, by [section 5(1)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 7(4): amended, on 6 March 2007, by [section 4](../2007/4-te-ture-whenua-maori-amendment-act-2007.md#DLM405102) of Te Ture Whenua Maori Amendment Act 2007 (2007 No 4).
-- Section 7(6): substituted, on 20 May 2004, by [section 3(2)](../2004/48-te-ture-whenua-maori-amendment-act-2004.md#DLM294383) of Te Ture Whenua Maori Amendment Act 2004 (2004 No 48).
+- Section 7(6): replaced, on 1 March 2017, by [section 5(2)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7(7): replaced, on 1 March 2017, by [section 5(2)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7(8): inserted, on 1 March 2017, by [section 5(2)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+
+</details>
+
+<a id="DLM7144359"></a>
+
+#### 7AA Judge not to undertake other employment or hold other office
+
+(1) A Judge of the court must not undertake any other paid employment or hold any other office (whether paid or not) without the approval of the Chief Judge.
+
+(2) An approval under subsection (1) may be given only if the Chief Judge is satisfied that undertaking the employment or holding the office is consistent with the Judge's judicial office.
+
+(3) However, subsection (1) does not apply to another office if an enactment permits or requires the office to be held by a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 7AA: inserted, on 1 March 2017, by [section 6](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944814) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+
+</details>
+
+<a id="DLM7144361"></a>
+
+#### 7AB Protocol relating to activities of Judges
+
+(1) The Chief Justice must develop and publish a protocol containing guidance on—
+
+- (a) the employment, or types of employment, that he or she considers may be undertaken consistent with being a Judge; and
+- (b) the offices, or types of offices, that he or she considers may be held consistent with being a Judge.
+
+(2) The Chief Justice may develop and publish a protocol under subsection (1) only after consultation with the Chief Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 7AB: inserted, on 1 March 2017, by [section 6](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944814) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -414,7 +469,7 @@ This Act shall bind the Crown.
 
 #### 9 Appointment of temporary Judges
 
-(1) Subject to [section 11](#DLM290534), the Governor-General may whenever in his or her opinion, it is necessary or expedient to make a temporary appointment, appoint 1 or more temporary Judges of the Māori Land Court to hold office for such period as is specified in the warrant of appointment.
+(1) Subject to [section 11](#DLM290534), the Governor-General may, whenever in his or her opinion it is necessary or expedient to make a temporary appointment, appoint 1 or more temporary Judges of the Māori Land Court to hold office for such period as is specified in the warrant of appointment.
 
 (2) The period specified must not exceed 2 years.
 
@@ -430,10 +485,16 @@ This Act shall bind the Crown.
 
 (8) A person appointed under this section is to be paid, during the term of the appointment, the salary and allowances payable under [section 13](#DLM290539) to a Judge other than the Chief Judge and the Deputy Chief Judge.
 
+(9) A superannuation subsidy must not be paid to a person who is appointed as a temporary Judge under this section.
+
+(10) Subsection (9) does not apply to a compulsory employer contribution within the meaning of [section 101A](../2006/40-kiwisaver-act-2006.md#DLM1233469) of the KiwiSaver Act 2006.
+
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 9(5): amended, on 6 March 2007, by [section 5](../2007/4-te-ture-whenua-maori-amendment-act-2007.md#DLM405103) of Te Ture Whenua Maori Amendment Act 2007 (2007 No 4).
+- Section 9(9): inserted, on 1 March 2017, by [section 7](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944817) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 9(10): inserted, on 1 March 2017, by [section 7](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944817) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -447,9 +508,20 @@ This Act shall bind the Crown.
 
 (3) Every former Judge appointed under this section shall, during each period when the former Judge acts as a Judge, but not otherwise, be paid a salary at the rate for the time being payable by law to a Judge other than the Chief Judge and the Deputy Chief Judge, and shall also be paid such travelling allowances or other incidental or minor allowances as may be fixed from time to time by the Governor-General.
 
+(3A) A superannuation subsidy must not be paid to a person who is appointed as an acting Judge under this section.
+
+(3B) Subsection (3A) does not apply to a compulsory employer contribution within the meaning of [section 101A](../2006/40-kiwisaver-act-2006.md#DLM1233469) of the KiwiSaver Act 2006.
+
 (4) Every former Judge appointed under this section shall, during each period when the former Judge acts as a Judge, have all the jurisdiction, powers, protections, privileges, and immunities of a Judge.
 
 1908 No 89 [s 11A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); 1981 No 40 [s 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/40-judicature-amendment-act-1981.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3A): inserted, on 1 March 2017, by [section 8](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944818) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 10(3B): inserted, on 1 March 2017, by [section 8](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944818) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+
+</details>
 
 <a id="DLM290534"></a>
 
@@ -630,7 +702,7 @@ The Ministry of Justice shall be responsible for all matters relating to the adm
 
 #### 20 Jurisdiction in actions for recovery of land
 
-Notwithstanding anything to the contrary in the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the court shall have jurisdiction to hear and determine any proceeding for the recovery of Maori freehold land in the following cases:
+Notwithstanding anything to the contrary in the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the court shall have jurisdiction to hear and determine any proceeding for the recovery of Maori freehold land in the following cases:
 
 - (a) where—
   - (i) the term and interest of the lessee of any Maori freehold land has ended or been terminated, either by the lessor or by the lessee, and whether the lessee is or is not liable for the payment of any rent; and
@@ -638,6 +710,12 @@ Notwithstanding anything to the contrary in the [District Courts Act 1947](https
 - (b) where the occupier of any Maori freehold land under a lease or licence, either written or verbal, is in arrear in the payment of rent for such period that the lessor or licensor is entitled to exercise a right of re-entry under the terms of the lease or licence:
 - (c) where the occupier of any Maori freehold land under a lease or licence, either written or verbal, is in arrear in the payment of rent, and deserts the land leaving it uncultivated or unoccupied so that no remedy of forfeiture is available:
 - (d) where any person without right, title, or licence is in possession of any Maori freehold land.
+
+<details><summary>Amendment history</summary>
+
+- Section 20: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM290552"></a>
 
@@ -2188,11 +2266,12 @@ Successive appeals to the Maori Appellate Court may be brought in respect of the
 
 (2) On an appeal under subsection (1), the Supreme Court may make any order or determination it thinks fit.
 
-(3) This section is subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+(3) This section is subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
 
 <details><summary>Amendment history</summary>
 
 - Section 58B: inserted, on 1 January 2004, by [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 58B(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -2541,7 +2620,7 @@ Every order of the court affecting the title to Maori land or any interest in an
 
 #### 81 Enforcement of orders for payment of money
 
-(1) For the purpose of enforcing any order made by the court for the payment of money, a Judge may, on the application of any party or of the Judge’s own motion, transmit a copy of the order, under the Judge’s hand and the seal of the court by which the order was made, to a District Court, where it shall be filed as of record in that court.
+(1) For the purpose of enforcing any order made by the court for the payment of money, a Judge may, on the application of any party or of the Judge’s own motion, transmit a copy of the order, under the Judge’s hand and the seal of the court by which the order was made, to the District Court, where it shall be filed as of record in that court.
 
 (2) On the filing of a copy of any such order, the order shall, so long as it remains in force, be deemed to be a judgment of the District Court in an action for the recovery of a debt, and may be enforced accordingly as if the order had been made in a proceeding of the District Court.
 
@@ -2553,6 +2632,7 @@ Every order of the court affecting the title to Maori land or any interest in an
 
 <details><summary>Amendment history</summary>
 
+- Section 81(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 81(2): amended, on 16 September 2011, by [section 6](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009811) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
@@ -2716,21 +2796,28 @@ On the application of an owner of Maori freehold land, the Registrar may by orde
 
 <a id="DLM290988"></a>
 
-#### 90 Power to remove for contempt
+#### 90 Contempt of court
 
-If any person—
+(1) This section applies if any person—
 
-- (a) wilfully insults the court or any member of it or any officer of the court, during a sitting of the court, or in going to or returning from any sitting; or
-- (b) wilfully interrupts the proceedings of the court or otherwise misbehaves while the court is sitting; or
-- (c) wilfully and without lawful excuse disobeys any order or direction of the Judge in the course of any proceedings before the court,—
+- (a) wilfully insults a judicial officer, Registrar, officer of the court, or any witness, during his or her sitting or attendance in court, or in going to or returning from the court; or
+- (b) wilfully interrupts the proceedings of a court or otherwise misbehaves in court; or
+- (c) wilfully and without lawful excuse disobeys any order or direction of the court in the course of the hearing of any proceedings.
 
-any officer of the court, with or without the assistance of any constable or other person, may, by order of the Judge, take the offender into custody and detain the offender until the rising of the court.
+(2) If this section applies,—
 
-1977 No 121 s 142
+- (a) any constable or officer of the court, with or without the assistance of any other person, may, by order of a Judge, take the person into custody and detain him or her until the rising of the court; and
+- (b) the Judge may, if he or she thinks fit, sentence the person to—
+  - (i) imprisonment for a period not exceeding 3 months; or
+  - (ii) a fine not exceeding $1,000 for each offence.
+
+(3) Nothing in this section limits or affects any power or authority of the court to punish any person for contempt of court in any case to which this section does not apply.
+
+2011 No 81 [s 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580)
 
 <details><summary>Amendment history</summary>
 
-- Section 90: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 90: replaced, on 1 March 2017, by [section 9](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944819) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -2911,6 +2998,129 @@ The Chief Judge, with the concurrence of at least 2 other Judges, may from time 
 - Section 98(7): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 98(9)(aa): inserted, on 1 July 2002, by [section 13](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143875) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 98(9)(ab): inserted, on 1 July 2002, by [section 13](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143875) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+
+</details>
+
+<a id="DLM7144371"></a>
+
+#### 98A Information regarding reserved judgments
+
+The Chief Judge must, in consultation with the Chief Justice,—
+
+- (a) publish information about the process by which parties to proceedings before the court may obtain information about the status of any reserved judgment in those proceedings; and
+- (b) periodically publish information about the number of judgments of the court that he or she considers are outstanding beyond a reasonable time for delivery; and
+- (c) publish information about reserved judgments that he or she considers is useful.
+
+<details><summary>Amendment history</summary>
+
+- Section 98A: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+
+</details>
+
+<a id="DLM7144373"></a>
+
+#### 98B Recusal guidelines
+
+The Chief Judge must, in consultation with the Chief Justice, develop and publish guidelines to assist Judges to decide if they should recuse themselves from a proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 98B: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+
+</details>
+
+<a id="DLM7144328"></a>
+
+#### 98C Judge may make order restricting commencement or continuation of proceeding
+
+(1) A Judge may make an order restricting a person from commencing or continuing proceedings in the court.
+
+(2) The order may have—
+
+- (a) a limited effect (a **limited order**); or
+- (b) an extended effect (an **extended order**).
+
+(3) A limited order restrains a party from commencing or continuing proceedings on a particular matter in the court.
+
+(4) An extended order restrains a party from commencing or continuing proceedings on a particular or related matter in the court.
+
+(5) Nothing in this section limits the court’s inherent power to control its own proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 98C: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+
+</details>
+
+<a id="DLM7144376"></a>
+
+#### 98D Grounds for making section 98C order
+
+(1) A Judge may make a limited order under [section 98C](#DLM7144328) if, in proceedings about the same matter in the court, the Judge considers that at least 2 or more of the proceedings are or were totally without merit.
+
+(2) A Judge may make an extended order under [section 98C](#DLM7144328) if, in at least 2 proceedings about any matter considered by the court, the Judge considers that the proceedings are or were totally without merit.
+
+(3) In determining whether the proceedings are or were totally without merit, the Judge may take into account the nature of any other interlocutory application or appeal involving the party to be restrained, but is not limited to those considerations.
+
+(4) The proceedings concerned must be proceedings commenced or continued by the party to be restrained, whether against the same person or different persons.
+
+(5) For the purpose of this section and [sections 98E](#DLM7144331) and [98F](#DLM7144379), an appeal in a proceeding must be treated as part of that proceeding and not as a distinct proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 98D: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+
+</details>
+
+<a id="DLM7144331"></a>
+
+#### 98E Terms of section 98C order
+
+(1) An order made under [section 98C](#DLM7144328) may restrain a party from commencing or continuing any proceeding (whether generally or against any particular person or persons) of any type specified in the order without first obtaining the leave of the court.
+
+(2) An order made under [section 98C](#DLM7144328), whether limited or extended, has effect for a period of up to 3 years as specified by the Judge, but the Judge making it may specify a longer period (which must not exceed 5 years) if he or she is satisfied that there are exceptional circumstances justifying the longer period.
+
+<details><summary>Amendment history</summary>
+
+- Section 98E: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+
+</details>
+
+<a id="DLM7144379"></a>
+
+#### 98F Procedure and appeals relating to section 98C orders
+
+(1) A party to any proceeding may apply for a limited order or an extended order.
+
+(2) A Judge may make an order under [section 98C](#DLM7144328) (a **section 98C order**) either on an application under subsection (1) or on his or her own initiative.
+
+(3) An application for leave to continue or commence a civil proceeding by a party subject to a [section 98C](#DLM7144328) order may be made without notice, but the court may direct that the application for leave be served on any specified person.
+
+(4) An application for leave must be determined on the papers, unless the Judge considers that an oral hearing should be conducted because there are exceptional circumstances and it is appropriate to do so in the interests of justice.
+
+(5) A Judge’s determination of an application under subsection (3) for leave is final.
+
+(6) The party against whom a [section 98C](#DLM7144328) order is made may appeal against the order to the Maori Appellate Court.
+
+(7) The appellant in an appeal under subsection (6) or the applicant for the [section 98C](#DLM7144328) order concerned may, with the leave of the Maori Appellate Court, appeal against the determination of that appeal to the Court of Appeal.
+
+(8) A court determining an appeal under this section has the same powers as the court appealed from has to determine an application or appeal, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 98F: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+
+</details>
+
+<a id="DLM7144381"></a>
+
+#### 98G References to Judge in sections 98C to 98F
+
+The functions and powers of a Judge under [sections 98C to 98F](#DLM7144328) are exercisable by individual Judges of the Maori Land Court, and are exercisable also by the Judges acting as the Maori Appellate Court as if references in those sections to a Judge were references to the Judges acting as that court.
+
+<details><summary>Amendment history</summary>
+
+- Section 98G: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -8325,7 +8535,7 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 (2) Before issuing a recommendation that a Maori reservation (that is not a wahi tapu) be held for the common use and benefit of the people of New Zealand, the court shall be satisfied that this course is in accordance with the views of the owners, and that the local authority consents to it.
 
-(3) In appointing trustees for any Maori reservation that is not a wahi tapu that is held for the common use and benefit of the people of New Zealand, the court may, on the nomination of the local authority, appoint a person or persons to represent the local authority.
+(3) In appointing trustees for any Maori reservation (that is not a wahi tapu) that is held for the common use and benefit of the people of New Zealand, the court may, on the nomination of the local authority, appoint a person or persons to represent the local authority.
 
 1953 No 94 s 439(12)–(14); 1972 No 135 [s 11(2)](../1972/135-maori-purposes-act-1972.md#DLM409104)
 
@@ -9054,6 +9264,12 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Te Ture Whenua Maori Amendment Act 2016](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944802) (2016 No 69)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
@@ -9079,8 +9295,6 @@ Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
-
-Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 21(2)–(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404069)
 
