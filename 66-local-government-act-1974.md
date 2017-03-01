@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 8 November 1974
 
@@ -7485,7 +7485,7 @@ Every assessment made by the principal administrative officer under this Part sh
 
 #### 192 Appeal against assessment
 
-(1) Within 14 days after a demand for the tax is made by the principal administrative officer in accordance with his assessment, the wholesale distributor may appeal to a District Court, by way of originating application, against the assessment.
+(1) Within 14 days after a demand for the tax is made by the principal administrative officer in accordance with his assessment, the wholesale distributor may appeal to the District Court, by way of originating application, against the assessment.
 
 (2) On the hearing of the appeal, the court, whose decision shall be final, may confirm or amend the assessment made by the principal administrative officer.
 
@@ -7494,8 +7494,8 @@ Every assessment made by the principal administrative officer under this Part sh
 <details><summary>Amendment history</summary>
 
 - Section 192: replaced, on 1 April 1978, by [section 2](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18549) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
+- Section 192(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 192(1): amended, on 19 January 1981, pursuant to[section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 192(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 192(2): amended, on 19 January 1981, pursuant to[section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
 
 </details>
@@ -10988,7 +10988,7 @@ provided that no such construction, erection, laying out, or planting shall be c
 
 (3) Where any such objection is received by the council, the council shall forthwith inquire into and dispose of the objection.
 
-(4) Where on inquiry into the objection the council reaffirms its requirements, the council shall apply to a District Court for an order confirming the notice.
+(4) Where on inquiry into the objection the council reaffirms its requirements, the council shall apply to the District Court for an order confirming the notice.
 
 (5) On the hearing of the application, the court, whose decision shall be final, may—
 
@@ -11017,7 +11017,7 @@ the council may construct the crossing and recover the cost from him.
 
 - Section 335: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 335(1): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 335(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 335(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 335(9): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
 
 </details>
@@ -11778,7 +11778,7 @@ The council shall take all sufficient precautions for the general safety of the 
 - (b) to cut down or grub up, as the council directs, and remove all obstructions to traffic or drainage arising from the growth of plants or the spreading of roots upon or under the road up to the middle line thereof along the whole frontage of the land occupied or owned by him:
 - (c) to remove, lower, or trim to the satisfaction of the council any tree or hedge, or to lower any fence or wall, if in the opinion of the council the tree, hedge, fence, or wall is likely, by reason of its obstructing the view, to cause danger to the traffic on that or any other road.
 
-(2) Within 10 days after service of the notice, the owner may apply to a District Court for an order setting aside the notice.
+(2) Within 10 days after service of the notice, the owner may apply to the District Court for an order setting aside the notice.
 
 (3) On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
@@ -11788,11 +11788,11 @@ The council shall take all sufficient precautions for the general safety of the 
 
 (6) In any case where the council might give any such notice as aforesaid in respect of any land, any resident of the district may, by notice in writing, request the council to do so.
 
-(7) If for the space of 28 days after the receipt of the last-mentioned notice the council fails to comply therewith, the resident making the request may apply to a District Court for an order requiring the council to comply with that notice.
+(7) If for the space of 28 days after the receipt of the last-mentioned notice the council fails to comply therewith, the resident making the request may apply to the District Court for an order requiring the council to comply with that notice.
 
 (8) On the hearing of the application, the court shall determine whether and to what extent the notice shall be complied with by the council, and the decision of the court shall be final.
 
-(9) The council may remove, lower, cut down, grub up, or trim, as the case may be, any fence, wall, tree, hedge, or plant to which subsection (1) applies, after giving oral notice to the occupier, or, where there is no occupier, to the owner, of the land, if life, property, or any road is in imminent danger. The cost of the work shall be a charge against the land as if notice had been given under subsection (1) and had not been set aside by a District Court.
+(9) The council may remove, lower, cut down, grub up, or trim, as the case may be, any fence, wall, tree, hedge, or plant to which subsection (1) applies, after giving oral notice to the occupier, or, where there is no occupier, to the owner, of the land, if life, property, or any road is in imminent danger. The cost of the work shall be a charge against the land as if notice had been given under subsection (1) and had not been set aside by the District Court.
 
 (10) For the purposes of this section the term **cut down** means cutting down and keeping cut down or removing or controlling by chemical means the stem and roots of any plants so as to prevent their throwing out any leaf, offshoot, or flower.
 
@@ -11802,10 +11802,10 @@ The council shall take all sufficient precautions for the general safety of the 
 
 - Section 355: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 355(1): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 355(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 355(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 355(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 355(7): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 355(9): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 355(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 355(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -13308,7 +13308,7 @@ provided that this subsection shall not apply in any case in which the nuisance 
 
 (6) The council must not vote on a motion to undertake the proposed work until at least 20 working days after the summary of proposal is first publicised under subsection (5)(d).
 
-(7) An owner or occupier of land who may be affected by the work may apply to a District Court for an order under subsection (8) at any time between the publicising of the summary of proposal under subsection (5)(d) and 10 days after a resolution of the council is made under subsection (6).
+(7) An owner or occupier of land who may be affected by the work may apply to the District Court for an order under subsection (8) at any time between the publicising of the summary of proposal under subsection (5)(d) and 10 days after a resolution of the council is made under subsection (6).
 
 (8) The court may make an order or orders—
 
@@ -13326,6 +13326,7 @@ provided that this subsection shall not apply in any case in which the nuisance 
 - Section 446(5): replaced, on 7 July 2004, by [section 15](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304001) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(6): replaced, on 7 July 2004, by [section 15](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304001) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(7): replaced, on 7 July 2004, by [section 15](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304001) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 446(8): replaced, on 7 July 2004, by [section 15](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304001) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(9): replaced, on 7 July 2004, by [section 15](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304001) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(9): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -13586,7 +13587,7 @@ and those rights, upon a certificate being furnished by the principal administra
 - (a) particulars of the certificate given by the principal administrative officer; and
 - (b) a memorandum that there are attached to the land the rights specified in subsection (1).
 
-(3) If any question arises as to the liability of any owner or occupier under any provision of subsection (1), a District Court shall have jurisdiction to hear and determine the question, and the decision of the court shall be final.
+(3) If any question arises as to the liability of any owner or occupier under any provision of subsection (1), the District Court shall have jurisdiction to hear and determine the question, and the decision of the court shall be final.
 
 1954 No 76 s 227; 1956 No 64 s 254
 
@@ -13597,7 +13598,7 @@ and those rights, upon a certificate being furnished by the principal administra
 - Section 461(1): amended, on 19 January 1981, by [section 39](../1980/82-local-government-amendment-act-1980.md#DLM39451) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 461(2): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 461(2)(a): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 461(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 461(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -13709,7 +13710,7 @@ and those rights, upon a certificate being furnished by the principal administra
 
 (1) The council may, by notice in writing under the hand of the chairman or the principal administrative officer, require the occupier or, in any case where there is no occupier, the owner of any land within the district to cut down or remove any tree on that land, or any specified part of any such tree, the roots of which in the opinion of the council enter or are likely to enter any public drain.
 
-(2) Within 10 days after service of the notice, the occupier or owner, as the case may be, may apply to a District Court for an order setting aside the notice.
+(2) Within 10 days after service of the notice, the occupier or owner, as the case may be, may apply to the District Court for an order setting aside the notice.
 
 (3) On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
@@ -13717,7 +13718,7 @@ and those rights, upon a certificate being furnished by the principal administra
 
 (5) The said cost shall be a charge upon the land.
 
-(6) The council may remove, cut down, or grub up, as the case may be, any tree to which subsection (1) applies, or, as the case may be, any specified part of any such tree, after the giving of oral notice by the principal administrative officer or other authorised officer of the council to the occupier, or, where there is no occupier, to the owner, of the land, if life, property, or any road is in imminent danger. The cost of the work shall be a charge against the land as if notice had been given under subsection (1) and had not been set aside by a District Court.
+(6) The council may remove, cut down, or grub up, as the case may be, any tree to which subsection (1) applies, or, as the case may be, any specified part of any such tree, after the giving of oral notice by the principal administrative officer or other authorised officer of the council to the occupier, or, where there is no occupier, to the owner, of the land, if life, property, or any road is in imminent danger. The cost of the work shall be a charge against the land as if notice had been given under subsection (1) and had not been set aside by the District Court.
 
 (7) For the purposes of this section the term **cut down** means cutting down and keeping cut down or removing or controlling by chemical means the stem and roots of any tree so as to prevent its throwing out any leaf, offshoot, or flower.
 
@@ -13727,10 +13728,10 @@ and those rights, upon a certificate being furnished by the principal administra
 
 - Section 468: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 468(1): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 468(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 468(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 468(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 468(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 468(6): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
-- Section 468(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -14541,7 +14542,7 @@ Subject to [section 238](#DLM419783), the council shall have the power to inspec
 
 the council may, by notice in writing, require the occupier or, if there is no occupier, the owner of the land on the banks of the drainage channel or watercourse within the district to remove the obstruction from the drainage channel or watercourse and from the banks of the drainage channel or watercourse to a distance not exceeding 3 metres from the nearest margin of the drainage channel or watercourse.
 
-(2) Within 10 days after service of the notice, the occupier or owner to whom the notice is given may apply to a District Court for an order setting aside the notice.
+(2) Within 10 days after service of the notice, the occupier or owner to whom the notice is given may apply to the District Court for an order setting aside the notice.
 
 (3) On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
@@ -14570,7 +14571,7 @@ the council may, by notice in writing, require the occupier or, if there is no o
 <details><summary>Amendment history</summary>
 
 - Section 511: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 511(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 511(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 511(5A): inserted, on 15 October 1999, by section 8(1) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
 - Section 511(6): amended, on 15 October 1999, by section 8(2) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
 
@@ -14582,7 +14583,7 @@ the council may, by notice in writing, require the occupier or, if there is no o
 
 (1) In any case where the council might give any notice under [section 511(1)](#DLM421478) in respect of any land, any resident of the district may, by notice in writing, request the council to do so.
 
-(2) If for the space of 1 month after the receipt of the last-mentioned notice the council fails to comply therewith, the resident making the request may apply to a District Court for an order requiring the council to comply with that notice.
+(2) If for the space of 1 month after the receipt of the last-mentioned notice the council fails to comply therewith, the resident making the request may apply to the District Court for an order requiring the council to comply with that notice.
 
 (3) On the hearing of the application, the court shall determine whether and to what extent the notice shall be complied with by the council, and the decision of the court shall be final.
 
@@ -14591,7 +14592,7 @@ the council may, by notice in writing, require the occupier or, if there is no o
 <details><summary>Amendment history</summary>
 
 - Section 512: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 512(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 512(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -14599,7 +14600,7 @@ the council may, by notice in writing, require the occupier or, if there is no o
 
 #### 513 Order of court on application under section 511 or section 512
 
-Where under [section 511(2)](#DLM421478) or [section 512(2)](#DLM421485) application is made to a District Court for an order setting aside a notice under subsection (1) of the said section 511 or, as the case may be, an order requiring the council to comply with a notice under subsection (1) of the said section 512, then, notwithstanding anything in the said section 511 or section 512, the court may, in its discretion,—
+Where under [section 511(2)](#DLM421478) or [section 512(2)](#DLM421485) application is made to the District Court for an order setting aside a notice under subsection (1) of the said section 511 or, as the case may be, an order requiring the council to comply with a notice under subsection (1) of the said section 512, then, notwithstanding anything in the said section 511 or section 512, the court may, in its discretion,—
 
 - (a) direct that—
   - (i) a portion of the cost of removing the obstruction; and
@@ -14615,7 +14616,7 @@ Where under [section 511(2)](#DLM421478) or [section 512(2)](#DLM421485) applica
 <details><summary>Amendment history</summary>
 
 - Section 513: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
-- Section 513: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 513: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 513(a): replaced, on 15 October 1999, by [section 9](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45527) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
 
 </details>
@@ -18867,7 +18868,7 @@ and each of those expressions includes all necessary approaches and means of ent
 
 (5) In this section the term **trunk main** means a main used for the purpose of conveying water from a source of supply to a filter or reservoir, or from one filter or reservoir to another filter or reservoir, or for the purpose of conveying water in bulk from one part of the limits of supply to another part of those limits, or for the purpose of giving or taking a supply of water in bulk.
 
-(6) Where the council is dissatisfied with any decision of the New Zealand Fire Service Commission under this section, it may, within 1 month after receiving notice of the decision, appeal against that decision to a District Court, whose decision shall be final.
+(6) Where the council is dissatisfied with any decision of the New Zealand Fire Service Commission under this section, it may, within 1 month after receiving notice of the decision, appeal against that decision to the District Court, whose decision shall be final.
 
 1954 No 76 s 257; 1956 No 64 s 285; 1972 No 131 s 12; 1972 No 132 s 23
 
@@ -18875,7 +18876,7 @@ and each of those expressions includes all necessary approaches and means of ent
 
 - Section 647: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 647(1): amended, on 7 July 2004, by [section 20](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304011) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
-- Section 647(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 647(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -20411,7 +20412,7 @@ and each of those expressions includes all necessary approaches and means of ent
 
 (2) Where any order is made under this Act by any court directing the execution of any work or the doing of any act (other than the payment of a sum of money under a conviction, whether as a fine or otherwise) and no punishment for disobedience to the order is otherwise provided by this Act, every person disobeying the order commits an offence against this Act.
 
-(3) Where a person commits a continuing breach of any provision of this Act which is an offence to which this section applies, then, notwithstanding anything in any other Act, a District Court may, on application by the council, grant an injunction restraining the further continuance of the breach by that person.
+(3) Where a person commits a continuing breach of any provision of this Act which is an offence to which this section applies, then, notwithstanding anything in any other Act, the District Court may, on application by the council, grant an injunction restraining the further continuance of the breach by that person.
 
 (4) An injunction may be granted under subsection (3),—
 
@@ -20428,7 +20429,7 @@ and each of those expressions includes all necessary approaches and means of ent
 
 - Section 698: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 698(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 698(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 698(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -23320,11 +23321,11 @@ Before interfering with any road or other work that is not under the control of 
 
 #### 2
 
-If that local authority or body objects to the interference, the matter shall be referred to a District Court, and the decision of the court shall be final.
+If that local authority or body objects to the interference, the matter shall be referred to the District Court, and the decision of the court shall be final.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14 clause 2: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Schedule 14 clause 2: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -23555,6 +23556,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Local Government Act 1974 Amendment Act 2015](../2015/20-local-government-act-1974-amendment-act-2015.md#DLM6403802) (2015 No 20)
 
