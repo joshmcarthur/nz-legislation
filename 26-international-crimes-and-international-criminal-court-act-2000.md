@@ -9,9 +9,9 @@ assent: "2000-09-06"
 
 # International Crimes and International Criminal Court Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 6 September 2000
 
@@ -788,7 +788,7 @@ After receiving a request under [section 33](#DLM64195), the District Court Judg
 
 #### 39 Procedure following arrest
 
-(1) A person arrested on a warrant issued under [section 34](#DLM64196) or [section 36](#DLM64199) must, unless sooner discharged, be brought before a District Court as soon as possible.
+(1) A person arrested on a warrant issued under [section 34](#DLM64196) or [section 36](#DLM64199) must, unless sooner discharged, be brought before the District Court as soon as possible.
 
 (2) The person—
 
@@ -809,6 +809,7 @@ After receiving a request under [section 33](#DLM64195), the District Court Judg
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 39(3): substituted, on 19 December 2002, by [section 3](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169017) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
 - Section 39(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -834,13 +835,13 @@ After receiving a request under [section 33](#DLM64195), the District Court Judg
 
 (1) In proceedings under this Part, except as expressly provided in this Act or in regulations made under [section 179](#DLM65513) or [section 180](#DLM65514),—
 
-- (a) a District Court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the person were charged with a category 1 or 2 offence alleged to have been committed within the jurisdiction of New Zealand; and
+- (a) the District Court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the person were charged with a category 1 or 2 offence alleged to have been committed within the jurisdiction of New Zealand; and
 - (b) the following provisions apply to the proceedings, so far as applicable and with the necessary modifications:
   - (i) [subparts 1](../2011/81-criminal-procedure-act-2011.md#DLM3360170) and [3](../2011/81-criminal-procedure-act-2011.md#DLM3360190) of Part 4, [Part 5](../2011/81-criminal-procedure-act-2011.md#DLM3360198), and [sections 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580) and [379](../2011/81-criminal-procedure-act-2011.md#DLM3360596) of the Criminal Procedure Act 2011:
   - (ii) [Parts 1](38-bail-act-2000.md#DLM68901) (except [sections 9 to 12](38-bail-act-2000.md#DLM68906)), [2](38-bail-act-2000.md#DLM68930), and [3](38-bail-act-2000.md#DLM68938) of the Bail Act 2000:
   - (iii) [sections 38 to 44](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224509) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
-(2) In accordance with [section 355](../2011/81-criminal-procedure-act-2011.md#DLM3360560) of the Criminal Procedure Act 2011, a District Court presided over by 1 or more Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
+(2) In accordance with [section 355](../2011/81-criminal-procedure-act-2011.md#DLM3360560) of the Criminal Procedure Act 2011, the District Court presided over by 1 or more Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
 
 (3) Despite [section 168(1) and (2)](../2011/81-criminal-procedure-act-2011.md#DLM3360288) of the Criminal Procedure Act 2011, a decision to remand a person in custody or on bail may be made only by a Judge.
 
@@ -854,10 +855,12 @@ After receiving a request under [section 33](#DLM64195), the District Court Judg
 
 <details><summary>Amendment history</summary>
 
+- Section 41(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 41(1)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(1)(b): substituted, on 19 December 2002, by [section 4(1)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
 - Section 41(1)(b)(i): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(1)(b)(iii): substituted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 41(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 41(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(4): repealed, on 19 December 2002, by [section 4(3)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
@@ -894,7 +897,7 @@ After receiving a request under [section 33](#DLM64195), the District Court Judg
 
 #### 43 Determination of eligibility for surrender
 
-(1) If a person is brought before a District Court under this Part, the District Court must determine whether the person is eligible for surrender in relation to the international crime or crimes for which surrender is sought.
+(1) If a person is brought before the District Court under this Part, the District Court must determine whether the person is eligible for surrender in relation to the international crime or crimes for which surrender is sought.
 
 (2) Subsection (1) applies subject to [sections 38](#DLM64401) and [45](#DLM64417).
 
@@ -915,6 +918,12 @@ After receiving a request under [section 33](#DLM64195), the District Court Judg
 - (b) in the case of a person accused of an offence, nothing in this section requires evidence to be produced or given at the hearing to establish, according to the law of New Zealand, that the trial of the person would be justified if the conduct constituting the offence had occurred within the jurisdiction of New Zealand.
 
 1999 No 55 [s 45](../1999/55-extradition-act-1999.md#DLM26286); Statute art 59(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM64416"></a>
 
@@ -1339,7 +1348,7 @@ Statute art 98
 
 #### 67 Appeal on question of law only
 
-(1) This section applies if a District Court determines under [section 43](#DLM64415) that a person is or is not eligible for surrender in relation to any crime for which surrender is sought, and either party considers the determination erroneous in point of law.
+(1) This section applies if the District Court determines under [section 43](#DLM64415) that a person is or is not eligible for surrender in relation to any crime for which surrender is sought, and either party considers the determination erroneous in point of law.
 
 (2) If this section applies, the party may appeal against the determination to the High Court on a question of law only.
 
@@ -1348,6 +1357,7 @@ Statute art 98
 <details><summary>Amendment history</summary>
 
 - Section 67: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 67(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1355,13 +1365,14 @@ Statute art 98
 
 #### 68 Application to appeal of Bail Act 2000 and Criminal Procedure Act 2011
 
-(1) [Section 59](38-bail-act-2000.md#DLM69603) of the Bail Act 2000 (which relates to the surrender of an appellant released on bail) applies with any necessary modifications to an appeal under this Part as if it were an appeal under [subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 against the determination by a District Court of a charge for an offence.
+(1) [Section 59](38-bail-act-2000.md#DLM69603) of the Bail Act 2000 (which relates to the surrender of an appellant released on bail) applies with any necessary modifications to an appeal under this Part as if it were an appeal under [subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 against the determination by the District Court of a charge for an offence.
 
 (2) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 68: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 68(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1369,19 +1380,27 @@ Statute art 98
 
 #### 69 Custody pending determination of appeal
 
-(1) A District Court may order that the person who is the subject of the determination continue to be detained or, as the case may be, issue a warrant for the arrest and detention of the person, pending the determination of the appeal if—
+(1) The District Court may order that the person who is the subject of the determination continue to be detained or, as the case may be, issue a warrant for the arrest and detention of the person, pending the determination of the appeal if—
 
 - (a) the District Court makes a determination under [section 43](#DLM64415); and
 - (b) immediately after the District Court makes the determination, either party informs the District Court that the party intends to appeal against the determination.
 
-(2) Any District Court or the High Court may order that the person who is the subject of the determination continue to be detained or, as the case may be, issue a warrant for the arrest and detention of the person, pending the determination of the appeal if—
+(2) The District Court or the High Court may order that the person who is the subject of the determination continue to be detained or, as the case may be, issue a warrant for the arrest and detention of the person, pending the determination of the appeal if—
 
-- (a) a District Court makes a determination under [section 43](#DLM64415); and
+- (a) the District Court makes a determination under [section 43](#DLM64415); and
 - (b) either party files a notice of appeal against the determination.
 
 (3) If a person is detained under an order made under this section or is arrested and detained under a warrant issued under this section, [sections 39 to 42](#DLM64403) apply to the detention of the person with any necessary modifications as if the appeal proceedings were proceedings under [section 43](#DLM64415) to determine whether or not the person is eligible for surrender.
 
 1999 No 55 [s 70](../1999/55-extradition-act-1999.md#DLM26755)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 69(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 69(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM64449"></a>
 
@@ -1430,12 +1449,18 @@ Without limiting [section 45](#DLM64417), a person whose surrender is sought may
 
 (4) If the appeal is against a determination that a person is not eligible for surrender, and the High Court determines that the determination includes an error of law, the High Court may—
 
-- (a) exercise the powers of a District Court under [section 46](#DLM64418) as if it were a District Court, although subsection (2)(c) of that section does not apply:
+- (a) exercise the powers of the District Court under [section 46](#DLM64418) as if it were the District Court, although subsection (2)(c) of that section does not apply:
 - (b) if it remits the determination to the District Court, issue a warrant for the arrest and detention of the person pending the District Court’s reconsideration of the determination or rehearing of the proceedings to determine whether the person is eligible for surrender; and [section 69(3)](#DLM64448) applies to any warrant issued under this paragraph as if the warrant were issued under that section.
 
 (5) Subsections (1), (2), and (4) do not limit [section 71](#DLM64450).
 
 1999 No 55 [s 73](../1999/55-extradition-act-1999.md#DLM26758)
+
+<details><summary>Amendment history</summary>
+
+- Section 72(4)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Discharge of person
 
@@ -2770,19 +2795,21 @@ Statute arts 75(5), 109(3)
 (2) If the aircraft or ship that transports a transferee lands or calls at any place in New Zealand,—
 
 - (a) the person holding the transferee in custody before the landing or call is made may hold the transferee in his or her custody or in Police custody for a period not exceeding 96 hours; and
-- (b) a District Court may, on the application of a constable, order that the transferee be held in custody for such further period or periods as the court considers reasonably necessary to facilitate the transportation of the transferee to the ICC or to another State, as the case may be.
+- (b) the District Court may, on the application of a constable, order that the transferee be held in custody for such further period or periods as the court considers reasonably necessary to facilitate the transportation of the transferee to the ICC or to another State, as the case may be.
 
 (3) If an unscheduled landing occurs and the ICC is required under [section 136(6)](#DLM64952) to submit a request for transit, the transferee must be held in custody under subsection (2).
 
 (4) If subsection (3) applies, the period of detention of the transferee may not be extended beyond 96 hours from the time of the unscheduled landing, unless the request for transit from the ICC is received within that time.
 
-(5) If a District Court orders, under subsection (2)(b), that a transferee be held in custody, the transferee may be detained in a prison or any other place in which a person could be detained under [section 42](#DLM64413).
+(5) If the District Court orders, under subsection (2)(b), that a transferee be held in custody, the transferee may be detained in a prison or any other place in which a person could be detained under [section 42](#DLM64413).
 
 1999 No 55 [s 90(4)](../1999/55-extradition-act-1999.md#DLM26779); Statute art 89(3)
 
 <details><summary>Amendment history</summary>
 
+- Section 137(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 137(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 137(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3360,9 +3387,15 @@ The ICC may, at any sitting of the ICC in New Zealand, administer an oath or aff
 
 #### 170 Orders made by ICC not subject to review
 
-No application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 and no application for an order of mandamus or prohibition or certiorari or for a declaration or injunction may be brought in respect of any judgment or order or determination of the ICC that is made or given at a sitting of the ICC in New Zealand.
+No application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) and no application for an order of mandamus or prohibition or certiorari or for a declaration or injunction may be brought in respect of any judgment or order or determination of the ICC that is made or given at a sitting of the ICC in New Zealand.
 
 1995 No 27 [s 39](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365917)
+
+<details><summary>Amendment history</summary>
+
+- Section 170: amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 <a id="DLM65501"></a>
 
@@ -5265,6 +5298,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
