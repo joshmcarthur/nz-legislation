@@ -2,16 +2,16 @@
 title: "Crimes Act 1961"
 work: "act/public/1961/43"
 number: "1961 No 43"
-assent: "1961-11-01"
+assent: "1961-10-31"
 ---
 
 <a id="DLM327381"></a>
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 1 November 1961
 
@@ -122,7 +122,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **to injure** means to cause actual bodily harm
 
-**Judge**, in relation to a District Court, or **District Court Judge** means a Judge who holds a warrant under [section 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to conduct jury trials
+**Judge**, in relation to the District Court, or **District Court Judge** means a Judge who holds a warrant under [section 14](../2016/49-district-court-act-2016.md#DLM6942290) of the District Court Act 2016 to conduct jury trials
 
 **justified**, in relation to any person, means not guilty of an offence and not liable to any civil proceeding
 
@@ -161,7 +161,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 **Registrar**—
 
 - (a) for the purposes of [Part 12](#DLM331214), means any Registrar of the trial court; and includes any Deputy Registrar of that court:
-- (b) for any other purpose, means any Registrar of the High Court or of a District Court, as the case may require; and includes any Deputy Registrar
+- (b) for any other purpose, means any Registrar of the High Court or of the District Court, as the case may require; and includes any Deputy Registrar
 
 **serious violent offence** means any offence—
 
@@ -184,7 +184,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **ship** means every description of vessel used in navigation, however propelled; and includes any barge, lighter, dinghy, raft, or like vessel; and also includes any ship belonging to or used as a ship of the armed forces of any country
 
-**Supreme Court** means the Supreme Court of New Zealand established by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003
+**Supreme Court** means the Supreme Court of New Zealand established by [section 66](../2016/48-senior-courts-act-2016.md#DLM5759403) of the Senior Courts Act 2016
 
 **territorial waters**, in relation to any country other than New Zealand, means such part of the sea adjacent to the coast of that country as is within the territorial sovereignty of that country; and includes ports, harbours, rivers, and other places in which at the commencement of this Act the Admiralty of England has jurisdiction (whether exclusive or not) in respect of offences of any kind committed on board Commonwealth ships
 
@@ -217,7 +217,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **firearm**: inserted, on 28 October 1986, by section 2 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
 - Section 2(1) **for a material benefit**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 2(1) **genitalia**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
-- Section 2(1) **Judge**: replaced, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 2(1) **Judge**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **is liable**: amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **New Zealand**: replaced, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
@@ -231,10 +231,12 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **property**: amended, on 1 October 2003, by [section 4(3)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **prosecutor**: inserted, on 1 March 1996, by [section 2(1)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371232) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
 - Section 2(1) **Registrar**: replaced, on 1 March 1996, by [section 2(2)](../1995/68-crimes-amendment-act-no-2-1995.md#DLM371232) of the Crimes Amendment Act (No 2) 1995 (1995 No 68).
+- Section 2(1) **Registrar** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **serious violent offence**: inserted, on 18 April 2012, by [section 325(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 2(1) **sexual connection**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 2(1) **Superintendent**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 2(1) **Supreme Court**: inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 2(1) **Supreme Court**: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 2(1) **territorial waters**: amended, on 1 January 1966, by section 11 of the Territorial Sea and Fishing Zone Act 1965 (1965 No 11).
 - Section 2(1) **trial Judge**: repealed, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 2(1) **unlawful act**: inserted, on 19 March 2012, by [section 4(1)](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650013) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
@@ -675,16 +677,16 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 - (a) the maximum term of imprisonment to which the offender was liable on the conviction; or
 - (b) a period of 2 years.
 
-(6) If the High Court enforces 1 or more fines under this section, the court may, at the same time, enforce any outstanding fine or fines imposed on the offender by a District Court.
+(6) If the High Court enforces 1 or more fines under this section, the court may, at the same time, enforce any outstanding fine or fines imposed on the offender by the District Court.
 
 (7) For the purposes of subsection (6), the outstanding fine or fines imposed by the District Court must be treated as if the fine or fines were imposed by the High Court and, in accordance with subsection (1), [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 applies to the fine or fines, subject to—
 
 - (a) any necessary modifications; and
 - (b) the modifications in subsections (2) and (4), but not the modification in subsection (5), if the outstanding fine or fines were imposed in the District Court.
 
-(8) A Registrar of a District Court or of the High Court may exercise any jurisdiction and powers conferred on a Registrar of a District Court by [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 in respect of the fine or fines imposed by the High Court to which, under subsection (1), that Part applies.
+(8) A Registrar of the District Court or of the High Court may exercise any jurisdiction and powers conferred on a Registrar of the District Court by [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 in respect of the fine or fines imposed by the High Court to which, under subsection (1), that Part applies.
 
-(9) A bailiff of a District Court may exercise any jurisdiction and powers conferred on a bailiff of a District Court by [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 in respect of the fine or fines imposed by the High Court to which, under subsection (1), that Part applies.
+(9) A bailiff of the District Court may exercise any jurisdiction and powers conferred on a bailiff of the District Court by [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 in respect of the fine or fines imposed by the High Court to which, under subsection (1), that Part applies.
 
 (10) The amount of the fee payable if default is made in the payment of 1 or more fines imposed by the High Court to which, under subsection (1), [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957 applies is the same as that prescribed by regulations, made under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), in respect of enforcement action taken under that Act to enforce the fine or fines.
 
@@ -694,7 +696,7 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 - (a) a court is, unless the context otherwise requires, taken to be a reference to the High Court; and
 - (b) a District Court Judge is, unless the context otherwise requires, taken to be a reference to a High Court Judge; and
-- (c) a Registrar is, unless the context otherwise requires, taken to be a reference to a Registrar of the High Court or of a District Court and includes a Deputy Registrar.
+- (c) a Registrar is, unless the context otherwise requires, taken to be a reference to a Registrar of the High Court or of the District Court and includes a Deputy Registrar.
 
 (13) In this section, **fine** has the meaning given to it in [section 79](../1957/87-summary-proceedings-act-1957.md#DLM311866) of the Summary Proceedings Act 1957.
 
@@ -702,7 +704,11 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 
 - Section 19: replaced, on 13 February 2012, by [section 4](../2011/34-crimes-amendment-act-no-2-2011.md#DLM3556003) of the Crimes Amendment Act (No 2) 2011 (2011 No 34).
 - Section 19(4)(b): replaced, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 19(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(7): replaced, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 19(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 19(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 19(12)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -9518,7 +9524,7 @@ No civil remedy for any act or omission shall be suspended by reason that such a
 
 (1) Nothing in this Act shall affect the prerogative of mercy, but the Governor-General in Council, on the consideration of any application for the exercise of the mercy of the Crown having reference to the conviction of any person by any court or to the sentence (other than a sentence fixed by law) passed on any person, may at any time if he or she thinks fit, whether or not that person has appealed or had the right to appeal against the conviction or sentence, either—
 
-- (a) refer the question of the conviction or sentence to the Court of Appeal or, where the person's right of appeal against conviction under [section 229](../2011/81-criminal-procedure-act-2011.md#DLM3360397) of the Criminal Procedure Act 2011 was to a District Court or the High Court, to the High Court, and the question so referred shall then be heard and determined by the court to which it is referred as in the case of an appeal by that person against conviction or sentence or both, as the case may require; or
+- (a) refer the question of the conviction or sentence to the Court of Appeal or, where the person's right of appeal against conviction under [section 229](../2011/81-criminal-procedure-act-2011.md#DLM3360397) of the Criminal Procedure Act 2011 was to the District Court or the High Court, to the High Court, and the question so referred shall then be heard and determined by the court to which it is referred as in the case of an appeal by that person against conviction or sentence or both, as the case may require; or
 - (b) if he or she desires the assistance of the Court of Appeal on any point arising in the case with a view to the determination of the application, refer that point to the Court of Appeal for its opinion thereon, and the court shall consider the point so referred and furnish the Governor-General with its opinion thereon accordingly.
 
 (2) A reference under this section must be published in the *Gazette*.
@@ -9527,6 +9533,7 @@ No civil remedy for any act or omission shall be suspended by reason that such a
 
 <details><summary>Amendment history</summary>
 
+- Section 406(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 406(1)(a): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 406(1)(a): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 406(2): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -9543,11 +9550,12 @@ No civil remedy for any act or omission shall be suspended by reason that such a
 
 (3) With the leave of the Supreme Court, a party to an appeal to the Court of Appeal under subsection (1) may appeal to the Supreme Court against the Court of Appeal's determination of the appeal.
 
-(4) Subsection (1) is subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+(4) Subsection (1) is subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
 
 <details><summary>Amendment history</summary>
 
 - Section 406A: inserted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 406A(4): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -10325,6 +10333,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Crimes Amendment Act 2015](../2015/95-crimes-amendment-act-2015.md#DLM6150601) (2015 No 95)
 
