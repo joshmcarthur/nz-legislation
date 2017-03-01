@@ -9,9 +9,9 @@ assent: "2001-05-25"
 
 # Habeas Corpus Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/31-habeas-corpus-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/31/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/31-habeas-corpus-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/31/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 25 May 2001
 
@@ -108,11 +108,12 @@ An application to challenge the legality of a person's detention may be made by 
 
 (6) No fee is payable to the High Court for filing any document in respect of an application.
 
-(7) [Section 51E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 does not apply in respect of the form and manner of any application made under this Act.
+(7) [Section 153](../2016/48-senior-courts-act-2016.md#DLM5759509) of the Senior Courts Act 2016 does not apply in respect of the form and manner of any application made under this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 7(1): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 7(7): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -221,15 +222,17 @@ A defendant may be described in an application by reference only to the defendan
 
 #### 13 Powers if person detained is young person
 
-(1) In dealing with an application in relation to a detained person who is under the age of 18 years, the High Court may exercise the powers that are conferred on a Family Court by the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232).
+(1) In dealing with an application in relation to a detained person who is under the age of 18 years, the High Court may exercise the powers that are conferred on the Family Court by the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232).
 
-(2) If the substantive issue in an application is the welfare of a person under the age of 16 years, the High Court may, on its own initiative or at the request of a party to the proceeding, transfer the application to a Family Court.
+(2) If the substantive issue in an application is the welfare of a person under the age of 16 years, the High Court may, on its own initiative or at the request of a party to the proceeding, transfer the application to the Family Court.
 
 (3) An application referred under subsection (2) must be dealt with by the Family Court in all respects as if it were an application to that court under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232).
 
 <details><summary>Amendment history</summary>
 
+- Section 13(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 13(1): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 13(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 13(3): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
@@ -283,7 +286,7 @@ To avoid doubt, an application for a writ of habeas corpus is a civil proceeding
 
 #### 15 Finality of determinations
 
-(1) Subject to the rights of appeal conferred by [section 16](#DLM91796) of this Act and to [sections 7 to 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003, the determination of an application is final and no further application can be made by any person either to the same or to a different Judge on grounds requiring a re-examination by the court of substantially the same questions as those considered by the court when the earlier application was refused.
+(1) Subject to the rights of appeal conferred by [section 16](#DLM91796) of this Act and to [sections 68 to 71](../2016/48-senior-courts-act-2016.md#DLM5759406) of the Senior Courts Act 2016, the determination of an application is final and no further application can be made by any person either to the same or to a different Judge on grounds requiring a re-examination by the court of substantially the same questions as those considered by the court when the earlier application was refused.
 
 (2) A person who has been released from detention in accordance with a writ of habeas corpus must not be re-arrested or detained again on substantially the same grounds as those considered by the court when the earlier release was ordered.
 
@@ -291,6 +294,7 @@ To avoid doubt, an application for a writ of habeas corpus is a civil proceeding
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 15(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -301,7 +305,7 @@ To avoid doubt, an application for a writ of habeas corpus is a civil proceeding
 
 #### 16 Certain unsuccessful parties may appeal
 
-(1) The provisions of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to appeals to the Court of Appeal against decisions of the High Court in civil cases—
+(1) The provisions of the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) relating to appeals to the Court of Appeal against decisions of the High Court in civil cases—
 
 - (a) apply with respect to a determination refusing an application for the issue of a writ of habeas corpus; but
 - (b) do not apply to a final determination that orders the release from detention of a detained person unless the substantive issue is the welfare of a person under the age of 16 years.
@@ -317,6 +321,7 @@ To avoid doubt, an application for a writ of habeas corpus is a civil proceeding
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 16(1A): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 16(3): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
@@ -377,14 +382,16 @@ It is declared for the avoidance of doubt that all writs of habeas corpus other 
 
 #### 20 Rules
 
-(1) Rules not inconsistent with this Act may be made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 regulating the practice and procedure of the High Court and the Court of Appeal and the Supreme Court in relation to applications under this Act.
+(1) Rules not inconsistent with this Act may be made under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016 regulating the practice and procedure of the High Court and the Court of Appeal and the Supreme Court in relation to applications under this Act.
 
-(2) Without limiting subsection (1), rules may be made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 that amend the form in the [Schedule](#DLM92210) or replace the form.
+(2) Without limiting subsection (1), rules may be made under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016 that amend the form in the [Schedule](#DLM92210) or replace the form.
 
 <details><summary>Amendment history</summary>
 
+- Section 20(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 20(1): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 20(2): replaced, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 9](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290417) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
+- Section 20(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -462,7 +469,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Habeas Corpus Amendment Act 2013](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290400) (2013 No 9)
 
