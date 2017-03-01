@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 1 December 1982
 
@@ -1576,7 +1576,7 @@ Friendly Societies Act 1912 s 31 (NSW)
 
 shall be decided in the manner directed by the rules of the society or branch (including the appointment of an arbitrator or umpire); and the decision so made shall be binding and conclusive on all parties.
 
-(3) Where the rules of a registered society or branch direct that disputes shall be referred to Justices, or to a District Court Judge, or to a District Court, the dispute shall be determined by way of action in a District Court; and the decision of that court shall be final.
+(3) Where the rules of a registered society or branch direct that disputes must be referred to Justices, or to a District Court Judge, or to the District Court, the dispute must be determined by way of action in the District Court, and the decision of that court is final.
 
 1909 No 12 s 72(1), (4); Friendly Societies Act 1974 s 76(4) (UK)
 
@@ -1584,6 +1584,7 @@ shall be decided in the manner directed by the rules of the society or branch (i
 
 - Section 78(2)(a): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 78(2)(b): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 78(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1626,13 +1627,14 @@ shall be decided in the manner directed by the rules of the society or branch (i
 
 (2) In the case of a society with branches, the period of 40 days referred to in subsection (1) shall not begin to run until application has been made in succession to all the bodies entitled to determine the dispute under the rules of the society or branch; but the rules of the society or branch shall not require a greater delay than 3 months between each successive determination of a dispute by the bodies entitled under the rules to determine the dispute.
 
-(3) For the purposes of this section, the term **court** includes a Disputes Tribunal established under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281).
+(3) For the purposes of this section, the term **court** includes the Disputes Tribunal established under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281).
 
 1909 No 12 s 72(5); Friendly Societies Act 1974 s 79 (UK)
 
 <details><summary>Amendment history</summary>
 
 - Section 81(3): substituted, on 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 81(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1957,7 +1959,7 @@ Friendly Societies Act 1974 s 88 (UK)
 
 (3) If any member of a registered friendly society or branch in respect of which an instrument of dissolution has been registered in accordance with [section 94](#DLM60276), or if any person claiming any relief, annuity, or other benefit from the funds of such a society or branch is dissatisfied with the provision made for satisfying his claim, he may within the period of 3 months referred to in subsection (6) of that section, make an application to any court of competent jurisdiction, and the court to which the application is made may hear and determine the matter.
 
-(4) For the purposes of subsection (3), the term **court** includes a Disputes Tribunal established under the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281).
+(4) For the purposes of subsection (3), the term **court** includes the Disputes Tribunal established under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281).
 
 (5) If, as a result of the dissolution of any registered friendly society or branch, any annuity ceases or would cease to be paid or any contract for the payment of an annuity fails or would fail either in whole or in part, no payment shall be made out of the funds of the society or branch to the annuitant or person entitled to the benefit of the contract; but any sum which would otherwise have been paid to that person shall be applied in purchasing for the benefit of the annuitant an annuity (for a similar term and subject to similar conditions against surrender, commutation, or assignment) from any person lawfully carrying on a business in New Zealand of granting annuities on human life.
 
@@ -1966,6 +1968,7 @@ Friendly Societies Act 1974 s 88 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 93(4): substituted, on 1 March 1989, by [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169) of the Disputes Tribunals Act 1988 (1988 No 110).
+- Section 93(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3799,6 +3802,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Friendly Societies and Credit Unions Amendment Act 2015](../2015/13-friendly-societies-and-credit-unions-amendment-act-2015.md#DLM6402702) (2015 No 13)
 
