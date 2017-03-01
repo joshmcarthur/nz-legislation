@@ -9,9 +9,9 @@ assent: "2010-04-19"
 
 # Unit Titles Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 19 April 2010
 
@@ -1175,7 +1175,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 - (a) the body corporate has by special resolution resolved to acquire the interest in land; and
 - (b) the interest in land is transferred free from any registered mortgage, encumbrance, charge, lease, or sublease; and
-- (c) either—
+- (c) either,—
   - (i) in a case where a stratum estate in freehold exists in the units shown on the plan, the transfer is of an estate in fee simple in the land to which it relates; or
   - (ii) in a case where a stratum estate in leasehold or licence exists in the units shown on the plan, the transfer is of an estate as lessee or licensee in the land to which it relates under a lease or licence from the grantor of the lease or licence of the base land.
 
@@ -1408,7 +1408,7 @@ The amendment to the unit plan required by [section 65](#DLM2319263) must—
 
 (2) In addition to the provisions referred to in [section 31(2)(a)](#DLM2319250), [sections 32(2)(a)](#DLM2319251) and [35 to 37](#DLM2319254) apply in respect of a new plan.
 
-(3) The application to deposit the plan must be accompanied by a certificate from a registered valuer—
+(3) The application to deposit the plan must be accompanied by a certificate from a registered valuer,—
 
 - (a) in the case of a subdivision into 2 or more new units, enlarged units, or reduced units, showing the ownership interest of the former unit or units included in the redevelopment apportioned among the new units; and
 - (b) in the case where a redevelopment involves the inclusion in a unit of part of the common property, the transfer into the common property of a unit or part of a unit, or the erection of 1 or more units on the common property, reassessing the ownership interests of all units in the unit title development.
@@ -2879,7 +2879,7 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 (4) None of the following releases, exonerates, or in any way affects the liability of any owner under subsection (1) or (2):
 
 - (a) neglect or forbearance of the lessor in endeavouring to obtain payment of the rent or other money payable under the lease; or
-- (b) neglect to enforce the performance or observance of the covenants, agreements, or stipulations contained or implied in the lease by the body corporate; and
+- (b) neglect to enforce the performance or observance of the covenants, agreements, or stipulations contained or implied in the lease by the body corporate; or
 - (c) time or other indulgence that may be given to the body corporate by the lessor.
 
 (5) If the owner of a unit pays to the lessor any sum that he or she is liable to pay under this section, that owner is entitled to recover the sum from the body corporate as a debt in any court of competent jurisdiction.
@@ -3105,15 +3105,24 @@ The owner of a future development unit in a unit title development to which this
 
 <a id="DLM1160797"></a>
 
-#### 172 Jurisdiction of District Courts
+#### 172 Jurisdiction of District Court
 
-(1) A District Court has jurisdiction to hear and determine a unit title dispute if the order sought requires any person or body to pay any sum, or to do any work to a value, or otherwise incur expenditure, in excess of $50,000 but not more than $200,000.
+(1) The District Court has jurisdiction to hear and determine a unit title dispute if the order sought requires any person or body to pay any sum, or to do any work to a value, or otherwise incur expenditure, in excess of $50,000 but not more than $350,000.
 
-(2) In addition to the jurisdiction conferred under subsection (1), a District Court also has jurisdiction to hear and determine a unit title dispute relating to the application of insurance money under [section 136(4)](#DLM1160729) for amounts up to and including $50,000.
+(2) In addition to the jurisdiction conferred under subsection (1), the District Court also has jurisdiction to hear and determine a unit title dispute relating to the application of insurance money under [section 136(4)](#DLM1160729) for amounts up to and including $50,000.
 
-(3) A District Court does not have jurisdiction to hear any dispute relating to the title of land.
+(3) The District Court does not have jurisdiction to hear any dispute relating to the title of land.
 
 (4) Any provision of any agreement that purports to exclude or limit the jurisdiction of the District Court is of no effect.
+
+<details><summary>Amendment history</summary>
+
+- section 172 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- section 172(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- section 172(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- section 172(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM1160798"></a>
 
@@ -3121,7 +3130,7 @@ The owner of a future development unit in a unit title development to which this
 
 (1) The High Court has jurisdiction to hear and determine any unit title dispute if—
 
-- (a) the order sought requires any person or body to pay any sum, or to do any work to a value, or otherwise incur expenditure, in excess of $200,000; or
+- (a) the order sought requires any person or body to pay any sum, or to do any work to a value, or otherwise incur expenditure, in excess of $350,000; or
 - (b) the dispute relates to the title of land.
 
 (1A) In addition to the jurisdiction conferred under subsection (1), the High Court also has jurisdiction to hear and determine a unit title dispute relating to the application of insurance money under [section 136(4)](#DLM1160729) for amounts in excess of $50,000.
@@ -3130,6 +3139,7 @@ The owner of a future development unit in a unit title development to which this
 
 <details><summary>Amendment history</summary>
 
+- Section 173(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 173(1A): inserted, on 5 December 2013, by [section 21](../2013/140-unit-titles-amendment-act-2013.md#DLM5265556) of the Unit Titles Amendment Act 2013 (2013 No 140).
 
 </details>
@@ -3222,7 +3232,7 @@ The cancellation of a unit plan is effected when the Registrar has entered the c
 
 <a id="DLM2319285"></a>
 
-#### 180 Effect of cancellation of unit plan—standard unit title development or head unit title development
+#### 180 Effect of cancellation of unit plan: standard unit title development or head unit title development
 
 (1) This section applies to a unit plan for a standard unit title development or a head unit title development.
 
@@ -4042,19 +4052,19 @@ Compiler for Weathertight Home Resolution Services Act 2006 — see section 220 
 
 #### Example 1—Standard unit title development
 
-![Image](22-unit-titles-act-2010/unitsch1g1v3.jpg)
+![graphic](22-unit-titles-act-2010/unitsch1g1v3.jpg)
 
 <a id="DLM1160870"></a>
 
 #### Example 2—Layered unit title development
 
-![Image](22-unit-titles-act-2010/unitsch1g2v4.jpg)
+![graphic](22-unit-titles-act-2010/unitsch1g2v4.jpg)
 
 <a id="DLM1160872"></a>
 
 #### Example 3—Layered unit title development
 
-![Image](22-unit-titles-act-2010/unitsch1g3v4.jpg)
+![graphic](22-unit-titles-act-2010/unitsch1g3v4.jpg)
 
 <a id="DLM2319310"></a>
 
@@ -4077,8 +4087,6 @@ Subsection (1): insert in their appropriate alphabetical order:
 > **timeshare resort** means a unit title development comprising, or including, a timeshare unit or timeshare units; and may include principal units that are not timeshare units
 >
 > **timeshare unit** means a unit owned, either wholly or as to a share, by a timeshare owner
-
-.
 
 <a id="DLM2319322"></a>
 
@@ -4126,7 +4134,7 @@ Omit this section and substitute the following section:
 >
 > (2) An extraordinary general meeting of a body corporate—
 >
-> - (a) must be called by the chairperson in accordance with the regulations if a notice asking for an extraordinary general meeting to consider and decide motions proposed in the notice is—
+> - (a) must be called by the chairperson in accordance with the regulations if a notice asking for an extraordinary general meeting to consider and decide motions proposed in the notice is,—
 >   - (i) in the case of—
 >     - (A) a timeshare resort comprising both timeshare units and principal units that are not timeshare units, signed by or for not less than 20% of the timeshare owners and signed by or for the unit owners of not less than 20% of the non-timeshare units; or
 >     - (B) a timeshare resort comprising timeshare units only, signed by or for the timeshare unit owners of not less than 20% of the timeshare units; and
@@ -4348,8 +4356,6 @@ Definition of **unit plan** in [section 2(1)](../1991/69-resource-management-act
 
 > **unit plan** has the same meaning as in section 5(1) of the Unit Titles Act 2010
 
-.
-
 [Section 224(e)](../1991/69-resource-management-act-1991.md#DLM237221): omit “Unit Titles Act 1972 and the Unit Titles Amendment Act 1979” and substitute “Unit Titles Act 2010”.
 
 [Section 226(1)(c)](../1991/69-resource-management-act-1991.md#DLM237238): omit “Unit Titles Act 1972” and substitute “Unit Titles Act 2010”.
@@ -4448,6 +4454,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Unit Titles Amendment Act 2013](../2013/140-unit-titles-amendment-act-2013.md#DLM5265560) (2013 No 140)
 
