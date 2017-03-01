@@ -9,15 +9,15 @@ assent: "2007-03-05"
 
 # Unsolicited Electronic Messages Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/7/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/7/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 5 March 2007
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -620,18 +620,24 @@ Spam Act 2003 Sch 3, cl 8 (Aust)
 - (a) is issued with a civil infringement notice; and
 - (b) fails to pay all, or any part, of the penalty specified in the notice by the time specified in the notice.
 
-(2) The consequence is that an enforcement officer may recover from the person, as a debt due to the enforcement department, in a District Court,—
+(2) The consequence is that an enforcement officer may recover from the person, as a debt due to the enforcement department, in the District Court,—
 
 - (a) the unpaid portion of the penalty; and
 - (b) the actual and reasonable costs of recovery awarded against the person by that court.
 
 (3) In any proceedings for the recovery of a debt under this section, the District Court must not enter judgment in favour of the enforcement department unless it is satisfied that the circumstances in subsection (1) exist.
 
+<details><summary>Amendment history</summary>
+
+- Section 31(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM405238"></a>
 
 #### 32 Right to appeal
 
-(1) A person may appeal to a District Court if the person is dissatisfied with a decision of an enforcement officer to—
+(1) A person may appeal to the District Court if the person is dissatisfied with a decision of an enforcement officer to—
 
 - (a) turn down the person's objection to a civil infringement notice; or
 - (b) alter a civil infringement notice.
@@ -640,11 +646,17 @@ Spam Act 2003 Sch 3, cl 8 (Aust)
 
 (3) An appeal under subsection (1) does not operate as a stay of the civil infringement notice.
 
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM405239"></a>
 
 #### 33 Decision on appeal
 
-(1) A District Court must determine an appeal under [section 32](#DLM405238) by dismissing or allowing the appeal.
+(1) The District Court must determine an appeal under [section 32](#DLM405238) by dismissing or allowing the appeal.
 
 (2) If the District Court dismisses an appeal, the dismissal must be taken to be an order for the payment of the penalty specified in the civil infringement notice to which the decision under appeal relates.
 
@@ -652,6 +664,12 @@ Spam Act 2003 Sch 3, cl 8 (Aust)
 
 - (a) is varied or cancelled; or
 - (b) is to be refunded to the person, if the appeal is allowed after the penalty was paid to the enforcement department or was recovered as a debt due to the enforcement department under [section 31](#DLM405237).
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Enforceable undertakings
 
@@ -706,9 +724,9 @@ Spam Act 2003 s 40 (Aust)
 
 <a id="DLM405246"></a>
 
-#### 37 Jurisdiction of District Courts
+#### 37 Jurisdiction of District Court
 
-(1) In accordance with this Act, District Courts may hear and determine the following matters:
+(1) In accordance with this Act, the District Court may hear and determine the following matters:
 
 - (a) recovery of an unpaid penalty specified in a civil infringement notice under [section 31](#DLM405237):
 - (b) appeals from civil infringement notices under [sections 32](#DLM405238) and [33](#DLM405239):
@@ -718,13 +736,24 @@ Spam Act 2003 s 40 (Aust)
 - (f) applications for joining of parties or proceedings under [section 47](#DLM405258):
 - (g) applications for a search warrant to search a place or thing under [section 51](#DLM405263).
 
-(2) In the exercise of its jurisdiction under this section, a District Court must not—
+(2) In the exercise of its jurisdiction under this section, the District Court must not—
 
-- (a) make an order under [section 35](#DLM405242) directing a person to pay a sum that exceeds $200,000:
-- (b) make an order under [section 45](#DLM405256) requiring a person to pay a pecuniary penalty that exceeds $200,000:
-- (c) make an order under [section 46](#DLM405257) requiring a person to pay compensation or damages that, in total, exceed $200,000.
+- (a) make an order under [section 35](#DLM405242) directing a person to pay a sum that exceeds $350,000:
+- (b) make an order under [section 45](#DLM405256) requiring a person to pay a pecuniary penalty that exceeds $350,000:
+- (c) make an order under [section 46](#DLM405257) requiring a person to pay compensation or damages that, in total, exceed $350,000.
 
 1986 No 121 [ss 38](../1986/121-fair-trading-act-1986.md#DLM96984), [43(3)](../1986/121-fair-trading-act-1986.md#DLM97304)
+
+<details><summary>Amendment history</summary>
+
+- Section 37 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(2)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM405247"></a>
 
@@ -1082,13 +1111,15 @@ This is a reprint of the Unsolicited Electronic Messages Act 2007 that incorpora
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Unsolicited Electronic Messages Amendment Act 2013](../2013/137-unsolicited-electronic-messages-amendment-act-2013.md#DLM5628400) (2013 No 137)
 
