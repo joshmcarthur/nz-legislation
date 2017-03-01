@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 17 October 2002
 
@@ -837,7 +837,13 @@ A designation under [section 20](#DLM152750)—
   - (i) by a notice (in the prescribed form (if any)) indicating that it has been made being given (in the prescribed manner (if any)) with all reasonable speed to the designated entity, if practicable, where that entity or a representative of it is in New Zealand; and
   - (ii) by a notice indicating that it has been made being given to any other persons or bodies, as the Prime Minister directs under [section 28(2)](#DLM152760):
 - (e) expires on the close of the 30th day after the day on which it is made, unless it has earlier been revoked by the Prime Minister under [section 34](#DLM152771), or by the making of a final designation in respect of the entity concerned, under [section 22](#DLM152753):
-- (f) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court and is not sooner revoked under [section 23(b)](#DLM152754) or [section 34](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
+- (f) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court and is not sooner revoked under [section 23(b)](#DLM152754) or [section 34](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(f): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 ### Final designation
 
@@ -879,11 +885,12 @@ A designation under [section 22](#DLM152753)—
   - (i) by a notice (in the prescribed form (if any)) indicating that it has been made being given (in the prescribed manner (if any)) with all reasonable speed to the designated entity, if practicable, where that entity or a representative of it is in New Zealand; and
   - (ii) by a notice indicating that it has been made being given to any other persons or bodies, as the Prime Minister directs under [section 28(2)](#DLM152760):
 - (g) *\[Repealed\]*
-- (h) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court and is not sooner revoked under [section 34](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
+- (h) operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court and is not sooner revoked under [section 34](#DLM152771), continues to operate until those proceedings are withdrawn or finally determined.
 
 <details><summary>Amendment history</summary>
 
 - Section 23(g): repealed, on 20 November 2007, by [section 16(a)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034445) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 23(h): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 23(h): amended, on 20 November 2007, by [section 16(b)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034445) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
@@ -1056,7 +1063,13 @@ In considering whether to make or to revoke a designation under [section 20](#DL
 
 #### 33 Judicial review of designations
 
-Nothing in this Act prevents a person from bringing any judicial review (whether under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court arising out of, or relating to, the making of a designation under this Act.
+Nothing in this Act prevents a person from bringing any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court arising out of, or relating to, the making of a designation under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 <a id="DLM152771"></a>
 
@@ -1210,12 +1223,18 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 #### 42 Notification of revocation, expiry, or invalidity of designations
 
-(1) If a designation under this Act expires or is revoked or is found to be or to have been invalid, under [section 34](#DLM152771) or [section 35](#DLM152772) or by virtue of any judicial review (whether under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court, the Prime Minister must—
+(1) If a designation under this Act expires or is revoked or is found to be or to have been invalid, under [section 34](#DLM152771) or [section 35](#DLM152772) or by virtue of any judicial review (whether under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) or otherwise) or other proceedings before a court, the Prime Minister must—
 
 - (a) ensure that notice of the revocation or expiry or invalidity is published in the *Gazette* as soon as practicable; and
 - (b) take all reasonable steps to ensure that notice of the revocation or expiry or invalidity is given, in the manner and form required by [section 21(d)](#DLM152751) or [section 23(f)](#DLM152754), to every person and body specified in subsection (2) who is not already aware of it.
 
 (2) The persons and bodies referred to in subsection (1)(b) are every person or body to whom notice of the making of the designation was given under [section 21(d)](#DLM152751) or [section 23(f)](#DLM152754).
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 ### Duty to report suspicions relating to property
 
@@ -1784,12 +1803,13 @@ The following sections of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-
 
 (2) Subject to [sections 38](#DLM152775) and [40](#DLM152778), the procedure for the appeal must be in accordance with rules of court.
 
-(3) For the avoidance of doubt, an appeal under subsection (1) is a civil proceeding for the purposes of the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md).
+(3) For the avoidance of doubt, an appeal under subsection (1) is a civil proceeding for the purposes of the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202).
 
 <details><summary>Amendment history</summary>
 
 - Section 58(2): amended, on 20 November 2007, by [section 31](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034462) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 58(3): added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 58(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -3164,6 +3184,22 @@ Levels of Physical Protection to be Applied in International Transport of Nuclea
 
 ### Annex 2
 
+<a id="DLM7241800"></a>
+
+##### TABLE: CATEGORIZATION OF NUCLEAR MATERIAL
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| **Material** | **Form** | **Category** |  |  |
+| **I** | **II** | **III<sup>c/</sup>** |  |  |
+| 1. Plutonium<sup>a/</sup> | Unirradiated<sup>b/</sup> | 2 kg or more | Less than 2 kg but more than 500 g | 500 g or less but more than 15 g |
+| 2. Uranium-235 | Unirradiated<sup>b/</sup><br> |  |  |  |
+|  | - uranium enriched to 20% <sup>235</sup>U or more | 5 kg or more | Less than 5 kg but more than 1 kg | 1 kg or less but more than 15 g |
+|  | - uranium enriched to 10% <sup>235</sup>U but less than 20% |  | 10 kg or more | Less than 10 kg but more than 1 kg |
+|  | - uranium enriched above natural, but less than 10% <sup>235</sup>U |  |  | 10 kg or more |
+| 3. Uranium-233 | Unirradiated<sup>b/</sup> | 2 kg or more | Less than 2 kg but more than 500 g | 500 g or less but more than 15 g |
+| 4. Irradiated fuel |  |  | Depleted or natural uranium, thorium or low-enriched fuel (less than 10% fissile content)<sup>d/e/</sup> |  |
+
 - (a.) All plutonium except that with isotopic concentration exceeding 80% in plutonium-238.
 - (b/) Material not irradiated in a reactor or material irradiated in a reactor but with a radiation level equal to or less than 1 gray/hour (100 rads/hour) at one metre unshielded.
 - (c.) Quantities not falling in Category III and natural uranium should be protected in accordance with prudent management practice,
@@ -3377,7 +3413,7 @@ Table:
 | para-Mononitrololuene (p-MNT) | C7H7NO2 | 137 | 0.5% by mass |
 | ortho-Mononitrolouene (o-MNT) | C7H7NO2 | 137 | 0.5% by mass |
 
-Any explosive which, as a result of its normal formulation contains any of the designated dectection agents at or above the required minimum concentration level shall be deemed to be marked.
+Any explosive which, as a result of its normal formulation contains any of the designated detection agents at or above the required minimum concentration level shall be deemed to be marked.
 
 <a id="DLM1108482"></a>
 
@@ -4193,6 +4229,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Radiation Safety Act 2016 (2016 No 6): [section 98](../2016/6-radiation-safety-act-2016.md#DLM6339758)
 
