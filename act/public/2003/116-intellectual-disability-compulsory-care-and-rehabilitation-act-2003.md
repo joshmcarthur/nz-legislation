@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/116/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 30 October 2003
 
@@ -676,7 +676,7 @@ Whenever practicable, a specialist assessor who practises in the field of child 
 
 - (a) the period while the person concerned is assessed under this subpart:
 - (b) the period while the needs assessment of the person concerned is conducted under [Part 3](#DLM225190):
-- (c) the period while an application for a compulsory care order in respect of the person concerned is pending before a Family Court.
+- (c) the period while an application for a compulsory care order in respect of the person concerned is pending before the Family Court.
 
 (2) Unless notice is given under subsection (1), a prisoner who is being assessed in a facility continues to be in legal custody under the Corrections Act 2004, even though the prisoner is absent from the prison.
 
@@ -687,6 +687,7 @@ Whenever practicable, a specialist assessor who practises in the field of child 
 <details><summary>Amendment history</summary>
 
 - Section 35(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 35(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 35(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 35(3): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 
@@ -1936,7 +1937,7 @@ A constable who enters a place under [section 112](#DLM225954) or [section 113](
 
 #### 116 Jurisdiction of Family Court
 
-(1) Every application under any of [sections 45](#DLM225456) and [84 to 87](#DLM225912) must be heard and determined in a Family Court.
+(1) Every application under any of [sections 45](#DLM225456) and [84 to 87](#DLM225912) must be heard and determined in the Family Court.
 
 (2) If an application under any section referred to in subsection (1) needs to be determined within a particular period, and it is not practicable to have the application determined in that period by a Family Court Judge, any District Court Judge may exercise the jurisdiction of the Family Court—
 
@@ -1944,6 +1945,12 @@ A constable who enters a place under [section 112](#DLM225954) or [section 113](
 - (b) by determining the application.
 
 1992 No 46 [s 17](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263030)
+
+<details><summary>Amendment history</summary>
+
+- Section 116(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Persons entitled to be heard
 
@@ -1986,9 +1993,15 @@ A care recipient's care manager and a specialist assessor who has completed the 
 
 #### 119 Entitlement to be served with application
 
-(1) When an application under this Act is filed in a Family Court, every person (other than the applicant) who is entitled to appear at a hearing of the application is entitled to be served with a copy of the application and any affidavit filed in support of the application.
+(1) When an application under this Act is filed in the Family Court, every person (other than the applicant) who is entitled to appear at a hearing of the application is entitled to be served with a copy of the application and any affidavit filed in support of the application.
 
 (2) If a person cannot be served with a copy of an application in accordance with subsection (1), the Family Court may, on such terms and conditions as it thinks fit, dispense with service on that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 119(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM225968"></a>
 
@@ -2148,14 +2161,16 @@ In a proceeding on an application under this Act, whether at first instance or o
 
 #### 130 Publication of reports of proceedings
 
-[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act—
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Court Act 1980 apply to the publication of a report of any proceedings under this Act—
 
-- (a) in a Family Court:
+- (a) in the Family Court:
 - (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
 - Section 130: substituted, on 18 May 2009, by [section 4](../2008/81-intellectual-disability-compulsory-care-and-rehabilitation-amendment-act-2008.md#DLM1303507) of the Intellectual Disability (Compulsory Care and Rehabilitation) Amendment Act 2008 (2008 No 81).
+- Section 130: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 130(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2177,13 +2192,13 @@ After a court has made an order on an application under this Act, the Registrar 
 
 <a id="DLM225982"></a>
 
-#### 133 Appeals from decisions of Family Courts
+#### 133 Appeals from decisions of Family Court
 
-(1) Where, in a proceeding under this Act, a Family Court has made or has refused to make an order, or has otherwise determined or has dismissed the proceeding, a party to the proceeding may, within 28 days after the making of the order or decision or within such further time as the High Court may allow, appeal to the High Court.
+(1) Where, in a proceeding under this Act, the Family Court has made or has refused to make an order, or has otherwise determined or has dismissed the proceeding, a party to the proceeding may, within 28 days after the making of the order or decision or within such further time as the High Court may allow, appeal to the High Court.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 128](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(3) Despite subsection (2), on the appellant's application without notice, the Family Court may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
+(3) Despite subsection (2), on the appellant's application without notice, the Family Court may order that the appellant must not be required under [section 126(1)](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 to give the Registrar of the High Court security for costs.
 
 (4) The decision of the High Court on an appeal to that court under subsection (1) is final unless [section 134](#DLM225983) applies.
 
@@ -2191,7 +2206,10 @@ After a court has made an order on an application under this Act, the Registrar 
 
 <details><summary>Amendment history</summary>
 
-- Section 133(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 133 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 133(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 133(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 133(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2426,7 +2444,13 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 #### 149 Rules
 
-Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980 regulating the practice and procedure of Family Courts in proceedings under this Act.
+Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 regulating the practice and procedure of the Family Court in proceedings under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 149: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM226205"></a>
 
@@ -2458,7 +2482,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
