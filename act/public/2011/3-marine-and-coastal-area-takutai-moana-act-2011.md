@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 31 March 2011
 
@@ -2378,7 +2378,13 @@ In hearing an application for a recognition order, the Court may receive as evid
 
 #### 108 Rules governing procedure
 
-Rules not inconsistent with this Act may be made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 to regulate the practice and procedure of the Court or the Court of Appeal or the Supreme Court in relation to any application to the Court under this Act.
+Rules not inconsistent with this Act may be made under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016 to regulate the practice and procedure of the Court or the Court of Appeal or the Supreme Court in relation to any application to the Court under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 108: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Recognition orders
 
@@ -3871,7 +3877,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
