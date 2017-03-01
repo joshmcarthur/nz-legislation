@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -1328,7 +1328,7 @@ All Government roads declared as such under this Act, the [Public Works Act 1981
 - (g) a statement of the owner's or occupier's rights under subsection (6); and
 - (h) the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-(6) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the court may thereupon summon the Minister or officer to appear before the court at a time and place to be named in the summons.
+(6) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the office of the District Court nearest to the land concerned, and the court may thereupon summon the Minister or officer to appear before the court at a time and place to be named in the summons.
 
 (7) If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
@@ -1346,6 +1346,7 @@ and all persons concerned shall be bound by any such order.
 - Section 48(2): amended, on 17 December 2016, by [section 52](../2016/104-statutes-amendment-act-2016.md#DLM6623815) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 48(3A): inserted, on 6 August 2010, by [section 22](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924936) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 48(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 48(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 48(8): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -1366,7 +1367,7 @@ For the purpose of erecting or removing any swing gate or cattle stop across any
 
 (2) Nothing in subsection (1) shall apply in respect of any mining operations carried out pursuant to a mining permit within the meaning of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
-(3) Any person dissatisfied with the requirements of any such notice may, within 10 working days after receiving it, appeal against the requirements to a District Court.
+(3) Any person dissatisfied with the requirements of any such notice may, within 10 working days after receiving it, appeal against the requirements to the District Court.
 
 (4) Every person so appealing, and the Agency or Minister, either personally or by their counsel, shall be entitled to be present and to be heard at the hearing of the appeal.
 
@@ -1380,6 +1381,7 @@ For the purpose of erecting or removing any swing gate or cattle stop across any
 
 - Section 50(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 50(2): replaced, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
+- Section 50(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 50(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 50(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1522,7 +1524,7 @@ the utility authority shall remove the structure within such period as may be sp
 
 (4) Subject to any agreement to the contrary, the reasonable costs incurred by a utility authority in so removing any structure and (where reasonably necessary) in re-erecting the structure (or an equivalent structure provided by the utility authority at its expense), including compensation payable to the owners and occupiers of the alternative site and a reasonable sum for proper overhead charges, shall, subject to subsection (5), be borne by the controlling authority and the utility authority in equal shares, and the amount payable to the utility authority may be recovered as a debt.
 
-(5) A controlling authority or a utility authority may apply to a District Court to vary the proportions in which the costs and compensation shall be borne; and, in exceptional circumstances where it is reasonable to do so, the District Court may, after hearing the parties, vary those proportions, and the decision of the District Court shall be final and binding on all parties.
+(5) A controlling authority or a utility authority may apply to the District Court to vary the proportions in which the costs and compensation shall be borne; and, in exceptional circumstances where it is reasonable to do so, the District Court may, after hearing the parties, vary those proportions, and the decision of the District Court shall be final and binding on all parties.
 
 (6) Any dispute as to—
 
@@ -1531,11 +1533,11 @@ the utility authority shall remove the structure within such period as may be sp
 - (c) whether any structure is unsafe or likely to become unsafe because of any work undertaken or proposed to be undertaken for the improvement of the road; or
 - (d) where a structure removed under this section (or any equivalent structure) may be re-erected or placed in relation to the road—
 
-shall be heard and determined by a District Court on application made to it in that behalf; and the decision of the District Court shall be final and binding on all parties. The costs and expenses of determining any dispute under this subsection shall be borne as the District Court may direct.
+shall be heard and determined by the District Court on application made to it in that behalf; and the decision of the District Court shall be final and binding on all parties. The costs and expenses of determining any dispute under this subsection shall be borne as the District Court may direct.
 
-(7) Notwithstanding anything to the contrary in subsection (6), the period within which any structure is required to be so removed may from time to time be extended by agreement between the parties or by a District Court on application made to it in that behalf.
+(7) Notwithstanding anything to the contrary in subsection (6), the period within which any structure is required to be so removed may from time to time be extended by agreement between the parties or by the District Court on application made to it in that behalf.
 
-(8) If the utility authority, after receiving notice under subsection (2), fails within the period so determined to remove the structure that is the subject of the notice, the controlling authority, after giving 10 working days' further notice of its intention to do so, may apply to a District Court for an order requiring the utility authority to remove the structure within such period as may be specified in the order; and in any such case, if the District Court orders the removal of the structure, the whole cost of carrying out the removal and re-erection of the structure shall be borne by the utility authority and shall be recoverable from it by the controlling authority as a debt.
+(8) If the utility authority, after receiving notice under subsection (2), fails within the period so determined to remove the structure that is the subject of the notice, the controlling authority, after giving 10 working days' further notice of its intention to do so, may apply to the District Court for an order requiring the utility authority to remove the structure within such period as may be specified in the order; and in any such case, if the District Court orders the removal of the structure, the whole cost of carrying out the removal and re-erection of the structure shall be borne by the utility authority and shall be recoverable from it by the controlling authority as a debt.
 
 (9) Nothing in the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) or in any other Act or any rule of law shall cause or be deemed to have caused the right or title of the controlling authority of the road or of the authority in which the road is vested to be extinguished by reason of the road being occupied by any structure, and nothing in this or in any other Act or any rule of law shall entitle any utility authority to compensation otherwise than under this section for the removal of any structure from any road or in respect of the re-erection of any such structure (or equivalent structure), or in respect of any alteration of any road that necessitates any such removal or re-erection.
 
@@ -1544,6 +1546,10 @@ shall be heard and determined by a District Court on application made to it in t
 <details><summary>Amendment history</summary>
 
 - Section 54(1) **controlling authority**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 54(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 54(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 54(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 54(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 54(9): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
@@ -1574,7 +1580,7 @@ and, in relation to a road, means the authority having control of the road
 - (e) to cut down, lower, or trim any tree, hedge, or shrub or to lower or remove any wall, fence, or other structure, that in the opinion of the responsible authority wholly or partially obscures visibility at any bend of a road, or at any road or railway crossing, or at any road intersection, or that causes any danger to the traffic on any road:
 - (f) to remove any structure that encroaches either wholly or partially on to a road or on to any land used for a public work, unless the encroachment has been authorised under [section 51](#DLM175285) and notice of termination has not been issued.
 
-(3) Within 10 working days after service of a notice under subsection (2), the owner or occupier may apply to the District Court nearest to the land for an order setting aside the notice.
+(3) Within 10 working days after service of a notice under subsection (2), the owner or occupier may apply to the office of the District Court nearest to the land for an order setting aside the notice.
 
 (4) A copy of any such application shall be served on the responsible authority either before or immediately after it is lodged with the court.
 
@@ -1598,6 +1604,7 @@ whichever is the later, and shall be liable on conviction to a fine not exceedin
 
 <details><summary>Amendment history</summary>
 
+- Section 55(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 55(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1722,7 +1729,7 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 - (g) a statement of the owner's or occupier's rights under subsection (8); and
 - (h) the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-(8) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Agency or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the court may thereupon summon the Agency, through any officer, or the officer, to appear before the court at a time and place to be named in the summons.
+(8) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Agency or officer of the owner's intention to do so, apply to the office of the District Court nearest to the land concerned, and the court may thereupon summon the Agency, through any officer, or the officer, to appear before the court at a time and place to be named in the summons.
 
 (9) If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
@@ -1756,6 +1763,7 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 - Section 61(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(5A): inserted, on 6 August 2010, by [section 24](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924938) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 61(7): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 61(8): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(10): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -2059,7 +2067,7 @@ Subject to the restrictions specified in this Part and subject to [section 17](#
 - (d) a statement of the owner or occupier's rights under subsection (3); and
 - (e) the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-(3) The owner or occupier may, within 10 working days after receiving such a notice, and after giving notice to the engineer or other person of his or her intention to do so, apply to the District Court nearest to the land concerned for the issue of a summons requiring the engineer or other person to appear before the court at a time and place to be named in the summons; and upon any such application the court may issue a summons accordingly.
+(3) The owner or occupier may, within 10 working days after receiving such a notice, and after giving notice to the engineer or other person of his or her intention to do so, apply to the office of the District Court nearest to the land concerned for the issue of a summons requiring the engineer or other person to appear before the court at a time and place to be named in the summons; and upon any such application the court may issue a summons accordingly.
 
 (4) If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
@@ -2073,6 +2081,7 @@ and all persons concerned shall be bound by any such order.
 <details><summary>Amendment history</summary>
 
 - Section 74(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 74(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2119,7 +2128,7 @@ and the Agency has not provided access to the land so cut off or between the pie
 
 (3) Where the Agency is satisfied that alternative access has become available to any land that has been granted an access under this section, the Agency may close any access provided under this section on giving not less than 3 months' notice in writing to the owner and occupier of the land affected.
 
-(4) If the owner or occupier of the land to which subsection (1) applies objects to any decision of the Agency under this section, the Agency shall appoint a competent person to confer with the owner and, if possible, to agree with the owner as to the matter in dispute; and if no agreement can be reached between the parties the matter shall be referred to the nearest District Court, and the decision of the court thereon shall be final.
+(4) If the owner or occupier of the land to which subsection (1) applies objects to any decision of the Agency under this section, the Agency shall appoint a competent person to confer with the owner and, if possible, to agree with the owner as to the matter in dispute; and if no agreement can be reached between the parties the matter shall be referred to the nearest office of the District Court, and the decision of the court thereon shall be final.
 
 1981 No 35 [s 143](../1981/35-public-works-act-1981.md#DLM47399)
 
@@ -2127,6 +2136,7 @@ and the Agency has not provided access to the land so cut off or between the pie
 
 - Section 76(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 76(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 76(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 76(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 76(4): amended, on 1 January 2004, by [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
@@ -2143,7 +2153,7 @@ and the Agency has not provided access to the land so cut off or between the pie
 
 (2) Before commencing any such alteration, the Agency shall cause a plan of it to be prepared and to be submitted to the local authority having the control of the work proposed to be altered, or to the owner of the water supply pipe or gas supply pipe, power supply, or link, or other work, as the case may be.
 
-(3) If the local authority or owner objects to the proposed alteration, the Agency shall appoint a competent person to confer with the local authority or owner, and, if possible, to agree with the local authority or the owner as to the manner in which the alteration shall be made; and if no agreement can be reached between the parties, the matter shall be referred to the District Court nearest to the work in question, and the decision of the court thereon shall be final.
+(3) If the local authority or owner objects to the proposed alteration, the Agency shall appoint a competent person to confer with the local authority or owner, and, if possible, to agree with the local authority or the owner as to the manner in which the alteration shall be made; and if no agreement can be reached between the parties, the matter shall be referred to the office of the District Court nearest to the work in question, and the decision of the court thereon shall be final.
 
 (4) The Agency may at any time interfere with any such road, public work, pipe, power supply, or link so far as is necessary to effect all necessary repairs on any motorway lawfully constructed thereon, but shall give to such local authority or owner not less than 10 working days' notice of its intention to do so, except in the circumstances set out in subsection (5).
 
@@ -2154,6 +2164,7 @@ and the Agency has not provided access to the land so cut off or between the pie
 <details><summary>Amendment history</summary>
 
 - Section 77(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 77(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 77(3): amended, on 1 January 2004, by [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 - Section 77(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2809,7 +2820,7 @@ The Secretary, the Agency and every local authority shall upon request by any of
 
 (1) Every person who commits a breach of any bylaw made or deemed to have been made under this Act is liable to a fine not exceeding $500.
 
-(2) Where a person commits a continuing breach of any bylaw, then, notwithstanding anything in any other Act, a District Court, on application by the Agency or by a territorial authority where the bylaw was made by the territorial authority acting pursuant to a delegation under [section 62](#DLM175425), may grant an injunction restraining the further continuance of the breach by that person.
+(2) Where a person commits a continuing breach of any bylaw, then, notwithstanding anything in any other Act, the District Court, on application by the Agency or by a territorial authority where the bylaw was made by the territorial authority acting pursuant to a delegation under [section 62](#DLM175425), may grant an injunction restraining the further continuance of the breach by that person.
 
 (3) An injunction may be granted under subsection (2),—
 
@@ -2820,6 +2831,7 @@ The Secretary, the Agency and every local authority shall upon request by any of
 
 <details><summary>Amendment history</summary>
 
+- Section 109(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 109(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -3267,6 +3279,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 13](../2016/104-statutes-amendment-act-2016.md#DLM6623812)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Land Transport Management Amendment Act 2013 (2013 No 35): [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359)
 
