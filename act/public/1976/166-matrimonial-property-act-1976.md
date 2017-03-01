@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Former title:** Matrimonial Property Act 1976
 
@@ -411,7 +411,7 @@ In this Act, unless the context otherwise requires,—
 
 **court** means—
 
-- (a) a Family Court; or
+- (a) the Family Court; or
 - (b) if another court has jurisdiction in the proceedings, that court
 
 **de facto partner** has the meaning given to it by [section 2C](#DLM441110); and includes a former de facto partner
@@ -522,6 +522,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2: replaced, on 1 February 2002, by [section 8](../2001/5-property-relationships-amendment-act-2001.md#DLM86816) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 2 **child of the civil union**: inserted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **child of the marriage** paragraph (c): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 2 **court** paragraph (a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **family chattels** paragraph (a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **family chattels** paragraph (b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **family home** paragraph (a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -2458,7 +2459,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 #### 22 Jurisdiction
 
-(1) Every application under this Act must be heard and determined in a Family Court.
+(1) Every application under this Act must be heard and determined in the Family Court.
 
 (2) This section is subject to any other provision of this Act that confers jurisdiction on any other court.
 
@@ -2471,6 +2472,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 <details><summary>Amendment history</summary>
 
 - Section 22: replaced, on 1 February 2002, by [section 23](../2001/5-property-relationships-amendment-act-2001.md#DLM87219) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 22(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 22(3): repealed, on 31 March 2014, by [section 4](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617408) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
 - Section 22(4): repealed, on 31 March 2014, by [section 4](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617408) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
 - Section 22(5): repealed, on 31 March 2014, by [section 4](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617408) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
@@ -2643,7 +2645,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 (3) An order made under subsection (1) against a spouse or partner shall be enforceable against the personal representative of the person against whom it is made, unless the court otherwise directs.
 
-(4) An order made under subsection (1) by a District Court or a Family Court shall be enforceable as if it were an order for recovery of land made pursuant to [section 31(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(4) An order made under subsection (1) by the District Court or the Family Court is enforceable as if it were an order for recovery of land made pursuant to [section 79(2)(c)](../2016/49-district-court-act-2016.md#DLM6942376) of the District Court Act 2016.
 
 (5) In proceedings commenced after the death of one of the spouses or partners, this section is modified by [section 91](#DLM442094).
 
@@ -2661,8 +2663,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 - Section 27(3): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 27(3): amended, on 1 February 2002, by [section 26(3)(a)](../2001/5-property-relationships-amendment-act-2001.md#DLM87231) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 27(3): amended, on 1 February 2002, by [section 26(3)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87231) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 27(4): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
-- Section 27(4): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 27(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 27(5): inserted, on 1 February 2002, by [section 26(4)](../2001/5-property-relationships-amendment-act-2001.md#DLM87231) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 27(5): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
@@ -3002,9 +3003,9 @@ Where application is made to the court for any order under any provision of this
 
 #### 35 Attendance at hearings
 
-[Section 11A](../1980/161-family-courts-act-1980.md#DLM2061202) of the Family Courts Act 1980 applies to the hearing of any application or appeal under this Act—
+[Section 11A](../1980/161-family-courts-act-1980.md#DLM2061202) of the Family Court Act 1980 applies to the hearing of any application or appeal under this Act—
 
-- (a) in a Family Court:
+- (a) in the Family Court:
 - (b) in any other court, in which case—
   - (i) references in that section to the Family Court or court must be read as references to that other court; and
   - (ii) references in that section to the Family Court Judge or the Judge must be read as references to the Judge presiding at the hearing.
@@ -3012,6 +3013,8 @@ Where application is made to the court for any order under any provision of this
 <details><summary>Amendment history</summary>
 
 - Section 35: replaced, on 18 May 2009, by [section 5](../2008/83-property-relationships-amendment-act-2008.md#DLM1303807) of the Property (Relationships) Amendment Act 2008 (2008 No 83).
+- Section 35: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 35(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3019,14 +3022,16 @@ Where application is made to the court for any order under any provision of this
 
 #### 35A Publication of reports of proceedings
 
-[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act—
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Court Act 1980 apply to the publication of a report of any proceedings under this Act—
 
-- (a) in a Family Court:
+- (a) in the Family Court:
 - (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
 - Section 35A: replaced, on 18 May 2009, by [section 6](../2008/83-property-relationships-amendment-act-2008.md#DLM1303809) of the Property (Relationships) Amendment Act 2008 (2008 No 83).
+- Section 35A: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 35A(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3067,7 +3072,7 @@ Where application is made to the court for any order under any provision of this
 
 (2) Fees payable to a lawyer appointed under subsection (1), and reasonable expenses incurred,—
 
-- (a) must be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) must be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
 - (b) must be paid by 1 or more of the parties to the proceedings as ordered by the court.
 
 (3) *\[Repealed\]*
@@ -3079,6 +3084,7 @@ Where application is made to the court for any order under any provision of this
 - Section 37A: inserted, on 1 February 2002, by [section 41](../2001/5-property-relationships-amendment-act-2001.md#DLM87259) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 37A(1): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 37A(2)(a): replaced, on 31 March 2014, by [section 5](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617409) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
+- Section 37A(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 37A(3): repealed, on 15 July 2014, by [section 4](../2013/48-property-relationships-amendment-act-2013.md#DLM5301308) of the Property (Relationships) Amendment Act 2013 (2013 No 48).
 - Section 37A(4): repealed, on 15 July 2014, by [section 4](../2013/48-property-relationships-amendment-act-2013.md#DLM5301308) of the Property (Relationships) Amendment Act 2013 (2013 No 48).
 
@@ -3099,7 +3105,7 @@ Where application is made to the court for any order under any provision of this
 - (a) may be determined in accordance with regulations made under this Act; and
 - (b) are payable out of public money appropriated by Parliament for the purpose:
 
-provided that, if the court thinks proper, it may order any party to refund to the Crown such amount as the court specifies in respect of those fees and expenses, and that amount shall be a debt due to the Crown by that party and, in default of payment of the amount, payment thereof may be enforced, by order of a District Court or the High Court as the case may require, in the same manner as a judgment of that court.
+provided that, if the court thinks proper, it may order any party to refund to the Crown such amount as the court specifies in respect of those fees and expenses, and that amount shall be a debt due to the Crown by that party and, in default of payment of the amount, payment thereof may be enforced, by order of the District Court or the High Court as the case may require, in the same manner as a judgment of that court.
 
 <details><summary>Amendment history</summary>
 
@@ -3107,6 +3113,7 @@ provided that, if the court thinks proper, it may order any party to refund to t
 - Section 38(2): amended, on 1 February 2002, by [section 42(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87261) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 38(4): replaced, on 1 July 1994, by section 4 of the Matrimonial Property Amendment Act 1994 (1994 No 45).
 - Section 38(4)(b): replaced, on 3 June 1998, by section 3 of the Matrimonial Property Amendment Act 1998 (1998 No 54).
+- Section 38(4) proviso: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3155,7 +3162,7 @@ provided that, if the court thinks proper, it may order any party to refund to t
 
 #### 39 Right of appeal to High Court
 
-(1) This subsection applies to a decision of a Family Court or District Court, in proceedings under this Act, to—
+(1) This subsection applies to a decision of the Family Court or the District Court, in proceedings under this Act, to—
 
 - (a) make or refuse to make an order; or
 - (b) dismiss the proceedings; or
@@ -3163,9 +3170,9 @@ provided that, if the court thinks proper, it may order any party to refund to t
 
 (2) A party to proceedings in which there is made a decision to which subsection (1) applies, or any other person prejudicially affected by the decision, may appeal to the High Court against the decision.
 
-(3) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (2) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(3) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (2) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(4) On the *ex parte* application of the appellant, the Family Court or District Court (as the case requires) may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
+(4) On the *ex parte* application of the appellant, the Family Court or District Court (as the case requires) may order that the appellant must not be required under [section 126(1)](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 to give the Registrar of the High Court security for costs.
 
 (5) Subsection (4) overrides subsection (3).
 
@@ -3174,7 +3181,9 @@ provided that, if the court thinks proper, it may order any party to refund to t
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 39(3): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 39(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 39(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 39(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 39(6): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -3195,7 +3204,7 @@ provided that, if the court thinks proper, it may order any party to refund to t
 
 #### 39B Appeals to Court of Appeal
 
-(1) The provisions of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to appeals to the Court of Appeal against a decision of the High Court apply to an order or decision of the High Court under this Act.
+(1) The provisions of the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) relating to appeals to the Court of Appeal against a decision of the High Court apply to an order or decision of the High Court under this Act.
 
 (2) *\[Repealed\]*
 
@@ -3208,6 +3217,7 @@ provided that, if the court thinks proper, it may order any party to refund to t
 
 - Section 39B: inserted, on 1 February 2002, by [section 43](../2001/5-property-relationships-amendment-act-2001.md#DLM87262) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 39B heading: amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 39B(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 39B(2): repealed, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -3278,8 +3288,8 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 (3) Every notice so lodged shall have effect as if it were a caveat lodged pursuant to [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and the provisions of that Act, except subsections (3) and (4) of [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), shall apply subject to the following modifications:
 
-- (a) any application under [section 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [section 145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act in respect of any notice under this section may be made to a Family Court or a District Court or the High Court; and
-- (b) an order under [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act authorising the receipt of a second notice under this section may be made by a Family Court or a District Court or the High Court.
+- (a) any application under [section 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [section 145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act in respect of any notice under this section may be made to the Family Court or the District Court or the High Court; and
+- (b) an order under [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act authorising the receipt of a second notice under this section may be made by the Family Court or the District Court or the High Court.
 
 (4) In the case of land that is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), notice of a claim to an interest pursuant to this Act may be registered in the manner in which deeds and other instruments affecting the land may be registered.
 
@@ -3290,8 +3300,10 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 - Section 42(2): amended, on 1 February 2002, by [section 48(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM87273) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 42(3): amended, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 42(3): amended, on 4 November 1982, by section 3 of the Land Transfer Amendment Act 1982 (1982 No 22).
+- Section 42(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 42(3)(a): amended, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 42(3)(a): amended, on 1 February 2002, by [section 48(2)(a)](../2001/5-property-relationships-amendment-act-2001.md#DLM87273) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 42(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 42(3)(b): amended, on 1 February 2002, by [section 48(2)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87273) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 
 </details>
@@ -3300,7 +3312,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 #### 43 Dispositions may be restrained
 
-(1) Where it appears to the High Court or a District Court or a Family Court that any disposition of property is about to be made, whether for value or not, by or on behalf of or by direction of or in the interests of any person in order to defeat the claim or rights of any other person (**party B**) under this Act, the court may, on such notice being given as the court may direct, by order restrain the making of the disposition or may order any proceeds of the disposition to be paid into court to be dealt with as the court directs.
+(1) Where it appears to the High Court or the District Court or the Family Court that any disposition of property is about to be made, whether for value or not, by or on behalf of or by direction of or in the interests of any person in order to defeat the claim or rights of any other person (**party B**) under this Act, the court may, on such notice being given as the court may direct, by order restrain the making of the disposition or may order any proceeds of the disposition to be paid into court to be dealt with as the court directs.
 
 (1A) The court may make an order under this section on the application of party B, or (in any proceedings under this Act or otherwise) on its own initiative.
 
@@ -3310,6 +3322,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 43(1): amended, on 1 February 2002, by [section 49(1)(a)](../2001/5-property-relationships-amendment-act-2001.md#DLM87274) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 43(1): amended, on 1 February 2002, by [section 49(1)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87274) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 43(1): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
@@ -3322,7 +3335,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 #### 44 Dispositions may be set aside
 
-(1) Where the High Court or a District Court or a Family Court is satisfied that any disposition of property has been made, whether for value or not, by or on behalf of or by direction of or in the interests of any person in order to defeat the claim or rights of any person (**party B**) under this Act, the court may make any order under subsection (2).
+(1) Where the High Court or the District Court or the Family Court is satisfied that any disposition of property has been made, whether for value or not, by or on behalf of or by direction of or in the interests of any person in order to defeat the claim or rights of any person (**party B**) under this Act, the court may make any order under subsection (2).
 
 (1A) The court may make an order under this section on the application of party B, or (in any proceedings under this Act or otherwise) on its own initiative.
 
@@ -3340,6 +3353,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 <details><summary>Amendment history</summary>
 
+- Section 44(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 44(1): amended, on 1 February 2002, by [section 50(1)(a)](../2001/5-property-relationships-amendment-act-2001.md#DLM87276) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 44(1): amended, on 1 February 2002, by [section 50(1)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87276) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 44(1): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
@@ -3646,7 +3660,7 @@ As from the commencement of this Act, no restriction upon anticipation or aliena
 
 (4) In an action to which this section applies, judgment by default shall not be entered except with the leave of the court. An application for the grant of such leave must be served on the defendant.
 
-(5) In this section the term **court** means the High Court, a District Court, or a Family Court; but a District Court shall not exercise any power which could be exercised on an application under this Act unless it is empowered to do so under any enactment (other than this section).
+(5) In this section the term **court** means the High Court, the District Court, or the Family Court, but the District Court must not exercise any power which could be exercised on an application under this Act unless it is empowered to do so under any enactment (other than this section).
 
 1963 No 72 s 4(1)–(4)
 
@@ -3656,6 +3670,7 @@ As from the commencement of this Act, no restriction upon anticipation or aliena
 - Section 51(2): amended, on 26 April 2005, by [section 3(3)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 51(2): amended, on 1 February 2002, by [section 57](../2001/5-property-relationships-amendment-act-2001.md#DLM87299) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 51(5): inserted, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 51(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3737,11 +3752,11 @@ Notwithstanding any enactment or rule of law, a minor who is or has been married
 
 #### 53 Rules of court and regulations
 
-(1) Rules may from time to time be made in the manner prescribed by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to the procedure of the High Court under this Act and to appeals to the Court of Appeal under this Act.
+(1) Rules may from time to time be made in the manner prescribed by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) relating to the procedure of the High Court under this Act and to appeals to the Court of Appeal under this Act.
 
-(1A) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980 relating to the practice and procedure of Family Courts in proceedings under this Act.
+(1A) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 relating to the practice and procedure of the Family Court in proceedings under this Act.
 
-(2) The Governor-General may from time to time, by Order in Council, make regulations under [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 for the purposes of this Act.
+(2) The Governor-General may from time to time, by Order in Council, make regulations under [section 156](../2016/48-senior-courts-act-2016.md#DLM5759513) of the Senior Courts Act 2016 for the purposes of this Act.
 
 (2A) The Governor-General may from time to time, by Order in Council, make regulations—
 
@@ -3750,24 +3765,29 @@ Notwithstanding any enactment or rule of law, a minor who is or has been married
 - (ba) requiring the personal representative of a deceased spouse or partner to provide the surviving spouse or partner with information about the estate of the deceased spouse or partner; and providing for the enforcement of any such requirement (including, without limitation, providing for the court, on the application of the surviving spouse or partner, to order the personal representative to provide all or any of the relevant information):
 - (c) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-(3) In addition to all other powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may from time to time, by Order in Council, make rules regulating the procedure of District Courts in proceedings under this Act, and providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and its due administration.
+(3) In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may from time to time, by Order in Council, make rules regulating the procedure of the District Court in proceedings under this Act, and providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and its due administration.
 
-(3A) Without limiting the generality of the powers conferred by subsections (1) and (3) or [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980, rules made under any of those provisions may require any party to proceedings under this Act to supply to the other party to the proceedings particulars of the nature and value of the property of the first-mentioned party that could be the subject of any order in those proceedings.
+(3A) Without limiting the generality of the powers conferred by subsections (1) and (3) or [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980, rules made under any of those provisions may require any party to proceedings under this Act to supply to the other party to the proceedings particulars of the nature and value of the property of the first-mentioned party that could be the subject of any order in those proceedings.
 
-(4) In the absence of any rules under this section, or in any situation not covered by those rules, the rules in relation to civil proceedings for the time being in force under the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) apply with all necessary modifications to proceedings under this Act that are brought or dealt with in the High Court.
+(4) In the absence of any rules under this section, or in any situation not covered by those rules, the rules in relation to civil proceedings for the time being in force under the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) apply with all necessary modifications to proceedings under this Act that are brought or dealt with in the High Court.
 
 <details><summary>Amendment history</summary>
 
+- Section 53(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 53(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 53(1A): inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 53(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 53(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 53(2A): inserted, on 1 July 1994, by section 5 of the Matrimonial Property Amendment Act 1994 (1994 No 45).
 - Section 53(2A)(a): repealed, on 31 March 2014, by [section 7](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617413) of the Property (Relationships) Amendment Act (No 2) 2013 (2013 No 82).
 - Section 53(2A)(ba): inserted, on 1 February 2002, by [section 59(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87504) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Section 53(2A)(ba): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 53(3): replaced, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
-- Section 53(3): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 53(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 53(3A): replaced, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 53(3A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 53(4): replaced, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 53(4): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -5092,7 +5112,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Property (Relationships) Amendment Act (No 2) 2013](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617403) (2013 No 82)
 
@@ -5141,7 +5163,5 @@ Matrimonial Property Amendment Act (No 2) 1983 (1983 No 145)
 Land Transfer Amendment Act 1982 (1982 No 22): section 3
 
 Family Courts Act 1980 (1980 No 161): [sections 17(1)](../1980/161-family-courts-act-1980.md#DLM43501), [17A(h)](../1980/161-family-courts-act-1980.md#DLM6025517)
-
-District Courts Amendment Act 1979 (1979 No 125): [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
