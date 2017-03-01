@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 20 February 2012
 
@@ -1544,9 +1544,15 @@ Following a vehicle inspection of a RUC vehicle, the vehicle inspector must repo
 
 #### 68 Appeal to District Court against notice issued under section 55(5)(a)
 
-(1) A person may appeal to a District Court against a notice issued by the RUC collector under [section 55(5)(a)](#DLM3395018) that confirms or reduces an assessment of unpaid road user charges.
+(1) A person may appeal to the District Court against a notice issued by the RUC collector under [section 55(5)(a)](#DLM3395018) that confirms or reduces an assessment of unpaid road user charges.
 
 (2) If an appeal is made under subsection (1), the District Court must determine whether the notice issued by the RUC collector is appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM3395039"></a>
 
@@ -1556,16 +1562,23 @@ Following a vehicle inspection of a RUC vehicle, the vehicle inspector must repo
 
 (2) In considering an appeal,—
 
-- (a) a District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the Court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the Court; and
+- (a) the District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the Court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the Court; and
 - (b) the Court may—
   - (i) confirm, reverse, or modify the decision appealed against, and make the orders and give the directions to the RUC collector that may be necessary to give effect to the court’s decision; or
   - (ii) refer the matter back to the RUC collector with directions to reconsider the whole or any part of the matter.
 
-(3) Except as provided in this section, the appeal must be made and determined in accordance with the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+(3) Except as provided in this section, the appeal must be made and determined in accordance with the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
 (4) Subject to [sections 70](#DLM3395041) and [71](#DLM3395042), the decision of the District Court on an appeal under [section 68](#DLM3758327) is final.
 
 1989 No 74 [s 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 69(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Further appeals
 
@@ -1575,13 +1588,13 @@ Following a vehicle inspection of a RUC vehicle, the vehicle inspector must repo
 
 (1) A party to an appeal under [section 68](#DLM3758327) who is dissatisfied with the decision of the District Court on the ground that it is wrong in law may appeal to the High Court on that question of law.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) to [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](#DLM3395043) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
 1989 No 74 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 70(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 70(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1593,7 +1606,13 @@ Following a vehicle inspection of a RUC vehicle, the vehicle inspector must repo
 
 (2) On an appeal under this section, the Court of Appeal or the Supreme Court has the same power to adjudicate on the proceedings as the High Court had.
 
-(3) Subsection (1) is subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+(3) Subsection (1) is subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+
+<details><summary>Amendment history</summary>
+
+- Section 71(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM3395043"></a>
 
@@ -2434,7 +2453,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
