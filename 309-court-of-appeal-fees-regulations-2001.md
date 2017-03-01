@@ -10,9 +10,9 @@ gazetted: "2001-10-11"
 
 # Court of Appeal Fees Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/309/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2016
+**Version as at:** 1 March 2017
 
 Silvia Cartwright, Governor-General
 
@@ -50,7 +50,7 @@ These regulations come into force on 15 October 2001.
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+**Act** means the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202)
 
 **actual hearing fee** means any fee payable under item 4 or 5 (as applicable) of the fees table in respect of the actual hearing time
 
@@ -72,6 +72,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **Act**: replaced, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Regulation 3 **actual hearing fee**: inserted, on 1 July 2013, by [regulation 4](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200201) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
 - Regulation 3 **estimated hearing fee**: inserted, on 1 July 2013, by [regulation 4](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200201) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
 - Regulation 3 **estimated hearing time**: inserted, on 1 July 2013, by [regulation 4](../2013/210-court-of-appeal-fees-amendment-regulations-2013.md#DLM5200201) of the Court of Appeal Fees Amendment Regulations 2013 (SR 2013/210).
@@ -390,6 +391,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Court of Appeal Fees Amendment Regulations 2016](../2016/230-court-of-appeal-fees-amendment-regulations-2016.md#DLM6978322) (LI 2016/230)
 
