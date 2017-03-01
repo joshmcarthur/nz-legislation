@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 29 November 1983
 
@@ -1950,7 +1950,7 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 
 (3) If the person is deceased, the notice or other document may be served on or given to that person's personal representatives.
 
-(4) If the person is absent from New Zealand and his or her place of abode or business outside New Zealand is not known to the person by whom the notice or other document is to be served or given, the notice or other document shall (unless it can be served on or given to an agent in New Zealand of the person who is absent from New Zealand) be served or given in such manner as may be directed by an order of a District Court.
+(4) If the person is absent from New Zealand and his or her place of abode or business outside New Zealand is not known to the person by whom the notice or other document is to be served or given, the notice or other document shall (unless it can be served on or given to an agent in New Zealand of the person who is absent from New Zealand) be served or given in such manner as may be directed by an order of the District Court.
 
 (5) Where any notice or other document is sent by post in accordance with subsection (1)(c),—
 
@@ -1958,13 +1958,15 @@ No action, claim, or demand whatsoever shall lie or be made or allowed by or in 
 - (b) it shall, if sent to an address outside New Zealand, be deemed in the absence of evidence to the contrary, to have been served or given on the 60th working day after the date on which it was posted; and
 - (c) in proving service, it shall be sufficient to prove that the letter was properly addressed and posted.
 
-(6) Notwithstanding anything in the foregoing provisions of this section, a District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving thereof.
+(6) Notwithstanding anything in the foregoing provisions of this section, the District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving thereof.
 
 (7) This section does not apply to notices or other documents served or given in any proceedings in any court.
 
 <details><summary>Amendment history</summary>
 
 - Section 72A: inserted, on 1 November 1992, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 72A(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 72A(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2238,6 +2240,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
