@@ -9,9 +9,9 @@ assent: "1988-03-09"
 
 # Independent Police Conduct Authority Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/2-police-complaints-authority-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/2/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/2-police-complaints-authority-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/2-police-complaints-authority-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/2/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Former title:** Police Complaints Authority Act 1988
 
@@ -406,7 +406,7 @@ Where a Police employee acting in the execution of his or her duty causes, or ap
 
 (2) A complaint made orally shall be reduced to writing as soon as practicable.
 
-(3) A complaint may be made to the Authority, to any Police employee, to an Ombudsman, or, where the complaint is in writing, to the Registrar or Deputy Registrar of any District Court.
+(3) A complaint may be made to the Authority, to any Police employee, to an Ombudsman, or, where the complaint is in writing, to a Registrar or Deputy Registrar of the District Court.
 
 (4) Any Ombudsman or Registrar or Deputy Registrar to whom a complaint is made shall forward it to the Authority as soon as practicable.
 
@@ -419,6 +419,7 @@ is addressed to the Authority, the person for the time being in charge of the pl
 
 <details><summary>Amendment history</summary>
 
+- Section 14(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 14(3): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 14(5)(b): amended, on 29 November 2007, by [section 15](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967952) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
@@ -1023,6 +1024,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
