@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 17 October 2002
 
@@ -1584,9 +1584,9 @@ If a state of emergency came into force at 9.35 am on 1 January, it would expire
 
 #### 77 Appeal against requirement to give information
 
-(1) A person who is required to give information under [section 76](#DLM150789) (including as applied and modified by [section 94I(2)](#DLM7053586)) may appeal to a District Court on the grounds that the requirement is unreasonable.
+(1) A person who is required to give information under [section 76](#DLM150789) (including as applied and modified by [section 94I(2)](#DLM7053586)) may appeal to the District Court on the grounds that the requirement is unreasonable.
 
-(2) The appeal must be brought within 10 working days after the date on which the requirement to give information was imposed, or within any further time that a District Court may allow.
+(2) The appeal must be brought within 10 working days after the date on which the requirement to give information was imposed, or within any further time that the District Court may allow.
 
 (3) The court must inquire into the circumstances of the requirement and may vary, rescind, or confirm it.
 
@@ -1594,7 +1594,9 @@ If a state of emergency came into force at 9.35 am on 1 January, it would expire
 
 <details><summary>Amendment history</summary>
 
+- Section 77(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 77(1): amended, at 9.59 pm on 29 November 2016, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 77(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3273,6 +3275,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Civil Defence Emergency Management Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) (2016 No 88) (as amended by [Civil Defence Emergency Management Amendment Act 2016 Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/92-civil-defence-emergency-management-amendment-act-2016-amendment-act-2016.md) (2016 No 92))
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
