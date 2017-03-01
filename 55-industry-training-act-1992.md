@@ -9,9 +9,9 @@ assent: "1992-06-19"
 
 # Industry Training and Apprenticeships Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/55-industry-training-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/55-industry-training-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/55/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/55-industry-training-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/55-industry-training-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/55/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2017
 
 **Former title:** Industry Training Act 1992
 
@@ -1494,15 +1494,17 @@ Every person who receives commercially sensitive information for the purposes of
 
 #### 50 Appeals to District Court
 
-(1) If a dispute is unresolved following arbitration or mediation in accordance with the method specified in the levy order, or if a party wishes to appeal a decision of an arbitrator or mediator, the dispute may be referred, or the decision may be appealed, to a District Court.
+(1) If a dispute is unresolved following arbitration or mediation in accordance with the method specified in the levy order, or if a party wishes to appeal a decision of an arbitrator or mediator, the dispute may be referred, or the decision may be appealed, to the District Court.
 
 (2) A determination by the Commission under [section 49](#DLM266979) may be appealed on grounds of procedural error only.
 
-(3) An appeal under subsection (2) may be made to a District Court by the person disputing membership of the levy group or by the industry training organisation that is proposing to impose, or responsible for administering, the levy.
+(3) An appeal under subsection (2) may be made to the District Court by the person disputing membership of the levy group or by the industry training organisation that is proposing to impose, or responsible for administering, the levy.
 
 <details><summary>Amendment history</summary>
 
 - Section 50: added, on 1 January 2003, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/51-industry-training-amendment-act-2002.md) of the Industry Training Amendment Act 2002 (2002 No 51).
+- Section 50(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 50(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1876,6 +1878,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
