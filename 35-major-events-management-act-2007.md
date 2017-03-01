@@ -9,9 +9,9 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 28 August 2007
 
@@ -738,9 +738,15 @@ Every person commits an offence who, without the written authorisation of the Ne
 
 (1) The New Zealand Olympic Committee Incorporated must make a decision on an application for its written authorisation for a person to take an action described in [section 28](#DLM413084) within 10 working days after receipt of the information it considers necessary to make that decision, and if it fails to do so the Committee is to be treated as having given the written authorisation sought in the application.
 
-(2) A decision of the New Zealand Olympic Committee Incorporated under subsection (1) is an exercise of a statutory power of decision for the purposes of the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md).
+(2) A decision of the New Zealand Olympic Committee Incorporated under subsection (1) is an exercise of a statutory power of decision for the purposes of the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104).
 
 1981 No 47 [s 20A](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52236)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 <a id="DLM413086"></a>
 
@@ -789,7 +795,7 @@ It is a defence to a prosecution for an offence against [section 28](#DLM413084)
 
 #### 33 Injunction for breach of section 28
 
-(1) The New Zealand Olympic Committee Incorporated may apply to the court or a District Court for an injunction under this section.
+(1) The New Zealand Olympic Committee Incorporated may apply to the court or the District Court for an injunction under this section.
 
 (2) On an application under subsection (1), if the court is satisfied that a person has committed an offence against [section 28](#DLM413084), whether or not it appears to the court that the person intends to engage again, or to continue to engage, in that conduct, the court may—
 
@@ -804,6 +810,12 @@ It is a defence to a prosecution for an offence against [section 28](#DLM413084)
 (4) The court may at any time rescind or vary an injunction granted under this section.
 
 1981 No 47 [s 20B](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52241)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM413091"></a>
 
@@ -1685,6 +1697,13 @@ Olympic Games
 
 Olympic Gold
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 clause 1: amended, on 1 April 2016, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2016/24-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM6730206) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016 (LI 2016/24).
+- Schedule Part 2 clause 1: amended, on 7 June 2012, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (SR 2012/80).
+
+</details>
+
 <a id="DLM1190472"></a>
 
 #### 2 Any abbreviation, extension, or derivation of the names in [clause 1](#DLM1190431).
@@ -1692,13 +1711,6 @@ Olympic Gold
 <a id="DLM1190473"></a>
 
 #### 3 Names that have the same meaning as, or a similar meaning to, the names in [clause 1](#DLM1190431).
-
-<details><summary>Amendment history</summary>
-
-- Schedule Part 2 clause 1: amended, on 1 April 2016, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2016/24-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM6730206) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016 (LI 2016/24).
-- Schedule Part 2 clause 1: amended, on 7 June 2012, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (SR 2012/80).
-
-</details>
 
 <a id="DLM1190440"></a>
 
@@ -1762,6 +1774,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016](../../../secondary-legislation/pco-drafted/2016/24-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM6730200) (LI 2016/24)
 
