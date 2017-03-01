@@ -9,15 +9,15 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 9 April 2003
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1593,9 +1593,9 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 #### 88 Rights of appeal
 
-(1) A person may appeal to a District Court against any decision or direction of the Board under this Act that adversely affects him or her (not being a decision or direction affecting a person only because he or she is a person of a particular kind or description).
+(1) A person may appeal to the District Court against any decision or direction of the Board under this Act that adversely affects him or her (not being a decision or direction affecting a person only because he or she is a person of a particular kind or description).
 
-(2) A person may appeal to a District Court against the whole or any part of a decision or order made in relation to him or her under [Part 4](#DLM190236) (other than a determination of a complaints assessment committee).
+(2) A person may appeal to the District Court against the whole or any part of a decision or order made in relation to him or her under [Part 4](#DLM190236) (other than a determination of a complaints assessment committee).
 
 (3) For the purposes of subsection (2),—
 
@@ -1607,6 +1607,13 @@ A complaints assessment committee that lays a charge before the Tribunal may rec
 
 - (a) must be brought by way of notice of appeal in accordance with rules of court; and
 - (b) must be lodged within 20 working days after notice of the decision or order is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 88(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM190273"></a>
 
@@ -1626,7 +1633,7 @@ A decision or order against which an appeal is lodged under this Part continues 
 
 (1) An appeal under this Part must be heard as soon as is reasonably practicable after it is lodged.
 
-(2) On hearing the appeal, a District Court—
+(2) On hearing the appeal, the District Court—
 
 - (a) may confirm, reverse, or modify the decision or order appealed against; and
 - (b) may make any other decision or order that the person or body that made the decision or order appealed against could have made.
@@ -1636,19 +1643,31 @@ A decision or order against which an appeal is lodged under this Part continues 
 - (a) any part of a decision or order not appealed against; or
 - (b) any decision or order not appealed against at all.
 
+<details><summary>Amendment history</summary>
+
+- Section 91(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM190276"></a>
 
 #### 92 Court's decision final
 
-(1) A District Court's decision on an appeal under this Part is final.
+(1) The District Court's decision on an appeal under this Part is final.
 
 (2) Subsection (1) is subject to [section 96](#DLM190280).
+
+<details><summary>Amendment history</summary>
+
+- Section 92(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM190277"></a>
 
 #### 93 Court may refer matter back for reconsideration
 
-(1) Instead of determining an appeal under this Part, a District Court may direct the person or body whose decision or order is appealed against to reconsider, either generally or in respect of any specified aspect, the whole or any part of it.
+(1) Instead of determining an appeal under this Part, the District Court may direct the person or body whose decision or order is appealed against to reconsider, either generally or in respect of any specified aspect, the whole or any part of it.
 
 (2) The court—
 
@@ -1662,22 +1681,40 @@ A decision or order against which an appeal is lodged under this Part continues 
   - (i) take the court's reasons into account; and
   - (ii) give effect to the court's directions.
 
+<details><summary>Amendment history</summary>
+
+- Section 93(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM190278"></a>
 
 #### 94 Orders as to costs
 
-On any appeal under this Part, a District Court may order the person or body whose decision or order is appealed against, or the appellant, to pay the costs incurred in respect of the appeal by the other party to the appeal.
+On any appeal under this Part, the District Court may order the person or body whose decision or order is appealed against, or the appellant, to pay the costs incurred in respect of the appeal by the other party to the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Section 94: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM190279"></a>
 
 #### 95 Orders as to publication of names
 
-(1) On any appeal under this Part, a District Court may, if in its opinion it is proper to do so, prohibit the publication of the name or particulars of the affairs of a registered social worker or any other person.
+(1) On any appeal under this Part, the District Court may, if in its opinion it is proper to do so, prohibit the publication of the name or particulars of the affairs of a registered social worker or any other person.
 
 (2) In deciding whether to make an order under subsection (1), the court must have regard to—
 
 - (a) the interests of any person (including, without limitation, the privacy of any complainant); and
 - (b) the public interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 95(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM190280"></a>
 
@@ -3545,7 +3582,13 @@ The enactments specified in [Schedule 3](#DLM191216) are amended in the manner i
 
 (1) Every person has the same privileges in relation to giving information to the Tribunal, answering questions put by the Tribunal, and the production of papers, documents, records, and things to the Tribunal as witnesses have in courts of law.
 
-(2) Witnesses and counsel appearing before the Tribunal have the same privileges and immunities as witnesses and counsel have in proceedings in a District Court.
+(2) Witnesses and counsel appearing before the Tribunal have the same privileges and immunities as witnesses and counsel have in proceedings in the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM191210"></a>
 
@@ -3667,13 +3710,15 @@ This is a reprint of the Social Workers Registration Act 2003 that incorporates 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
