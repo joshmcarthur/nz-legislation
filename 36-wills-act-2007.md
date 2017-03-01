@@ -9,15 +9,15 @@ assent: "2007-08-28"
 
 # Wills Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/36-wills-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/36-wills-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/36-wills-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/36/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/36-wills-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/36-wills-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/36-wills-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/36/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 28 August 2007
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -175,7 +175,7 @@ Wills Act 1837 [ss 1](../../imperial/1837/26-wills-act-1837-uk.md#DLM11566), [3]
 - (a) is not married, in a civil union, or in a de facto relationship; and
 - (b) has never been married, in a civil union, or in a de facto relationship; and
 - (c) has not agreed with another person to marry him or her or enter a civil union with him or her; and
-- (d) satisfies a Family Court that he or she understands the effect of—
+- (d) satisfies the Family Court that he or she understands the effect of—
   - (i) making, changing, revoking, and reviving a will; or
   - (ii) doing whichever of those actions he or she asked the court to approve; and
 - (e) has an approval given by the Family Court, with or without conditions, to his or her—
@@ -189,6 +189,12 @@ Wills Act 1837 [ss 1](../../imperial/1837/26-wills-act-1837-uk.md#DLM11566), [3]
 - (c) is about to comply with an order to join a ship as a seafarer.
 
 1955 No 94 [s 6(b), (c)](../1955/94-wills-amendment-act-1955.md#DLM293388); 1969 No 40 [s 2(1)–(3)](../1969/40-wills-amendment-act-1969.md#DLM392342); 2005 No 25 [s 6](../2005/25-wills-amendment-act-2005.md#DLM338022)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM413517"></a>
 
@@ -841,18 +847,12 @@ Informal testamentary actions may be proved by any evidence that the High Court 
   - (ii) it said “making or revoking a will”, not—
     > - (i) making, changing, revoking, and reviving a will; or
     > - (ii) doing whichever of those actions he or she asked the court to approve
-
-    ; and
-
 - (f) [section 9(3)(e)](#DLM413516) must be read as if—
   - (i) it said “District Court or Public Trust”, not “Family Court”; and
   - (ii) it did not contain the words “, with or without conditions,”; and
   - (iii) it said “making or revoking a will”, not—
     > - (i) making, changing, revoking, or reviving a will; or
     > - (ii) doing whichever of those actions he or she asked the court to approve
-
-    ; and
-
 - (g) [section 9(4)](#DLM413516) must be read as if it said “of 16 or 17 years”, not “under 18 years”; and
 - (h) [section 10](#DLM413517) does not apply; and
 - (i) *\[Repealed\]*
@@ -947,8 +947,6 @@ Section 11(1): insert after paragraph (gc):
 
 > - (gd) the Wills Act 2007:
 
-.
-
 <a id="DLM1283913"></a>
 
 #### Life Insurance Act 1908 (1908 No 105)
@@ -956,8 +954,6 @@ Section 11(1): insert after paragraph (gc):
 Section 66C(1)(a)(iii): omit and substitute:
 
 > - (iii) dispose of the policy by will in accordance with section 9 or 10 of the Wills Act 2007 or section 2 of the Wills Amendment Act 1969 or section 6 of the Wills Amendment Act 1955:
-
-.
 
 <a id="DLM1283914"></a>
 
@@ -1021,8 +1017,6 @@ Section 3(1)(e) to (h): omit and substitute:
 >   - (ii) a gift by the testator to any of the testator's issue who has died as described or has already died in the testator's life time (**donee**) takes effect under section 33 if any of the donee's issue is living at the testator's death and is not a person who has died as described; and
 >   - (iii) subparagraphs (i) and (ii) do not apply if the testator's will shows a contrary intention:
 
-.
-
 <a id="DLM1283919"></a>
 
 #### Trustee Companies Act 1967 (1967 No 35)
@@ -1039,13 +1033,15 @@ This is a reprint of the Wills Act 2007 that incorporates all the amendments to 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Wills Amendment Act 2013](../2013/138-wills-amendment-act-2013.md#DLM5628500) (2013 No 138)
 
