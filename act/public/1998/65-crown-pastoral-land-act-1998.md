@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Crown Pastoral Land Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 23 June 1998
 
@@ -511,9 +511,9 @@ An occupation licence gives the holder the exclusive right of pasturage over the
 
 #### 19 Breaches of statutory or contractual provisions
 
-(1) The Commissioner may apply to a District Court for the examination of anything the Commissioner alleges to be a breach of a reviewable instrument committed after the commencement of this Act.
+(1) The Commissioner may apply to the District Court for the examination of anything the Commissioner alleges to be a breach of a reviewable instrument committed after the commencement of this Act.
 
-(2) If satisfied on application under subsection (1) that the holder of a reviewable instrument has after the commencement of this Act committed a breach, a District Court may—
+(2) If satisfied on application under subsection (1) that the holder of a reviewable instrument has after the commencement of this Act committed a breach, the District Court may—
 
 - (a) order the holder—
   - (i) to take actions (specified by the court) to remedy the breach; or
@@ -544,6 +544,8 @@ An occupation licence gives the holder the exclusive right of pasturage over the
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 19(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(4): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 
 </details>
@@ -1086,17 +1088,19 @@ The Governor-General may, on the recommendation of the Minister, make regulation
 
 (3) If the person is deceased, the notice or other document may be served on or given to the person's personal representatives.
 
-(4) If the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the notice or other document must be served or given in such manner as may be directed by an order of a District Court.
+(4) If the person is not known, or is absent from New Zealand and has no known agent in New Zealand, or is deceased and has no personal representatives, the notice or other document must be served or given in such manner as may be directed by an order of the District Court.
 
 (5) If any such notice or other document is sent to any person by post, it is, unless the contrary is shown, deemed to have been delivered to the person on the seventh day after the day on which it was posted; and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
 
-(6) Despite anything in subsections (1) to (5), a District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving of the notice or document.
+(6) Despite anything in subsections (1) to (5), the District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving of the notice or document.
 
 (7) This section does not apply to notices or other documents served or given in any proceedings in any court.
 
 <details><summary>Amendment history</summary>
 
 - Section 23Q: inserted, on 6 July 2012, by [section 6](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404640) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 23Q(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 23Q(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2368,6 +2372,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
