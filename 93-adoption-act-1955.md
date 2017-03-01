@@ -2,16 +2,16 @@
 title: "Adoption Act 1955"
 work: "act/public/1955/93"
 number: "1955 No 93"
-assent: "1955-10-27"
+assent: "1955-10-26"
 ---
 
 <a id="DLM292660"></a>
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 27 October 1955
 
@@ -57,7 +57,7 @@ In this Act, unless the context otherwise requires,—
 
 **Commonwealth representative** means an Ambassador, High Commissioner, Minister, Chargé d'Affaires, Consular Officer, Trade Commissioner, or Tourist Commissioner of a Commonwealth country (including New Zealand); and includes any person lawfully acting for any such officer; and also includes any diplomatic secretary on the staff of any such Ambassador, High Commissioner, Minister, or Chargé d'Affaires
 
-**court** means a Family Court or a District Court of civil jurisdiction; and includes the High Court acting in its jurisdiction on appeal under this Act
+**court** means the Family Court or the District Court in its civil jurisdiction; and includes the High Court acting in its jurisdiction on appeal under this Act
 
 **department** means the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
@@ -94,6 +94,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **child**: amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
 - Section 2 **child welfare officer**: repealed, on 1 April 1972, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 2 **court**: replaced, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 2 **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **department**: inserted, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **Director-General**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **father**: repealed, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
@@ -229,7 +230,7 @@ provided also that nothing in this subsection shall relieve the parent from any 
 
 (8) Except where it is given by the chief executive, a document signifying consent to an adoption shall not be admissible unless,—
 
-- (a) if given in New Zealand, it is witnessed by a District Court Judge, a Registrar of the High Court or of a District Court, or a solicitor, or a Judge or Commissioner or Registrar of the Maori Land Court:
+- (a) if given in New Zealand, it is witnessed by a District Court Judge, a Registrar of the High Court or of the District Court, or a solicitor, or a Judge or Commissioner or Registrar of the Maori Land Court:
 - (aa) if given in the Cook Islands or Niue, it is witnessed by—
   - (i) the New Zealand Representative; or
   - (ii) a Judge, Registrar, or Deputy Registrar, of the High Court of the Cook Islands or the High Court of Niue (as the case requires); or
@@ -253,6 +254,7 @@ provided also that nothing in this subsection shall relieve the parent from any 
 - Section 7(4): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(5): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(8): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 7(8)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(8)(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(8)(a): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 7(8)(aa): replaced, on 25 March 1987, by section 2(1) of the Adoption Amendment Act 1987 (1987 No 19).
@@ -278,7 +280,7 @@ provided also that nothing in this subsection shall relieve the parent from any 
 
 (5) In any case where a mentally disordered person is a parent or guardian of a child in respect of whom an application for an adoption order has been made, service of notice of the application on the manager or administrator of the estate of the parent or guardian, or on the person with whom the parent or guardian resides or under whose care he is, shall (unless the court otherwise orders) be sufficient service thereof for the purposes of this section.
 
-(5A) In any case where a District Court has refused to make an order dispensing with the consent of any parent or guardian or spouse, the person or persons who sought the dispensation may, within 1 month after the date of the refusal, appeal to the High Court against the refusal; and the High Court may dispense with the consent if it thinks fit.
+(5A) In any case where the District Court has refused to make an order dispensing with the consent of any parent or guardian or spouse, the person or persons who sought the dispensation may, within 1 month after the date of the refusal, appeal to the High Court against the refusal; and the High Court may dispense with the consent if it thinks fit.
 
 (6) Any person whose consent is dispensed with under this section may, on notice to every applicant for an adoption order in respect of the child and within 1 month after the making of the order dispensing with consent, make application for the revocation of that order and of any consequential interim order to the High Court; and the court to which the application is so made may in its discretion revoke any such order.
 
@@ -294,7 +296,7 @@ provided also that nothing in this subsection shall relieve the parent from any 
 - Section 8(5): amended, on 1 April 1970, pursuant to section 129(4) of the Mental Health Act 1969 (1969 No 16).
 - Section 8(5): amended, on 1 April 1970, pursuant to section 129(7) of the Mental Health Act 1969 (1969 No 16).
 - Section 8(5A): inserted, on 24 September 1965, by section 3 of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 8(5A): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 8(5A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8(5A): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 8(6): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 8(6): amended, on 1 April 1963, by [section 4(1)](../1962/134-adoption-amendment-act-1962.md#DLM341184) of the Adoption Amendment Act 1962 (1962 No 134).
@@ -368,7 +370,7 @@ Before making any interim order or adoption order in respect of any child, the c
 
 (1) On the application of any person, the court may in its discretion revoke an interim order in respect of any child on such terms as the court thinks fit, including an order for the refund by some person specified in the order of money spent by any proposed adopter for the child's benefit.
 
-(1A) Where on the application of any person a District Court has refused to revoke an interim order in respect of any child, that person may, within 1 month after the date of the refusal, appeal to the High Court against the refusal; and the High Court may in its discretion make any order which the District Court could have made under subsection (1).
+(1A) Where on the application of any person the District Court has refused to revoke an interim order in respect of any child, that person may, within 1 month after the date of the refusal, appeal to the High Court against the refusal; and the High Court may in its discretion make any order which the District Court could have made under subsection (1).
 
 (1B) Where any interim order has been revoked as aforesaid, the person or persons in whose favour the interim order was made may, within 1 month after the date of the revocation, appeal to the High Court against the revocation or against the terms of the revocation; and the High Court may, if it thinks fit, cancel the revocation or vary the terms thereof.
 
@@ -377,6 +379,7 @@ Before making any interim order or adoption order in respect of any child, the c
 <details><summary>Amendment history</summary>
 
 - Section 12(1A): inserted, on 24 September 1965, by section 4 of the Adoption Amendment Act 1965 (1965 No 32).
+- Section 12(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 12(1A): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 12(1A): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 12(1B): inserted, on 24 September 1965, by section 4 of the Adoption Amendment Act 1965 (1965 No 32).
@@ -403,8 +406,8 @@ provided that no order under this subsection shall be made without a hearing by 
 
 - (a) a social worker has filed a report recommending that an adoption order be issued;
 - (b) the interim order did not require the application to be dealt with by the court;
-- (c) no proceedings for the revocation of the interim order are pending in a District Court or on an appeal to the High Court; and
-- (d) a District Court has not, within the immediately preceding month, refused to revoke the interim order,—
+- (c) no proceedings for the revocation of the interim order are pending in the District Court or on an appeal to the High Court; and
+- (d) the District Court has not, within the immediately preceding month, refused to revoke the interim order,—
 
 but the adoption order shall not be issued without a further hearing in any other case.
 
@@ -426,10 +429,10 @@ but the adoption order shall not be issued without a further hearing in any othe
 - Section 13(3)(a): amended, on 1 April 1972, by [section 23(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 13(3)(b): amended, on 24 September 1965, by section 5(3) of the Adoption Amendment Act 1965 (1965 No 32).
 - Section 13(3)(c): replaced, on 24 September 1965, by section 5(4) of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 13(3)(c): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 13(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 13(3)(c): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 13(3)(d): inserted, on 24 September 1965, by section 5(4) of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 13(3)(d): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 13(3)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 13(4): replaced, on 1 April 1963, by [section 5](../1962/134-adoption-amendment-act-1962.md#DLM341185) of the Adoption Amendment Act 1962 (1962 No 134).
 - Section 13(4)(a): amended, on 1 April 1972, by [section 23(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 13(4)(b): amended, on 1 April 1972, by [section 23(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
@@ -442,12 +445,12 @@ but the adoption order shall not be issued without a further hearing in any othe
 
 #### 13A Appeal against refusal to make interim order or adoption order
 
-In any case where a District Court has refused to make an interim order or an adoption order in respect of any child, the person or persons who applied for the order may, within 1 month after the date of the refusal, appeal to the High Court against the decision; and the High Court may, if it thinks fit, grant the order that is sought.
+In any case where the District Court has refused to make an interim order or an adoption order in respect of any child, the person or persons who applied for the order may, within 1 month after the date of the refusal, appeal to the High Court against the decision; and the High Court may, if it thinks fit, grant the order that is sought.
 
 <details><summary>Amendment history</summary>
 
 - Section 13A: inserted, on 24 September 1965, by section 5(1) of the Adoption Amendment Act 1965 (1965 No 32).
-- Section 13A: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 13A: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 13A: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -731,14 +734,16 @@ An adoption order may be made under this Act on the application of any person, w
 
 #### 22A Publication of reports of proceedings
 
-[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act—
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Court Act 1980 apply to the publication of a report of any proceedings under this Act—
 
-- (a) in a Family Court:
+- (a) in the Family Court:
 - (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
 - Section 22A: inserted, on 18 May 2009, by [section 4](../2008/73-adoption-amendment-act-2008.md#DLM1230109) of the Adoption Amendment Act 2008 (2008 No 73).
+- Section 22A: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 22A(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -758,7 +763,7 @@ An adoption order may be made under this Act on the application of any person, w
 (3) Adoption records shall not be available for production or open to inspection except—
 
 - (a) to the extent authorised by subsections (1), (2), or (2A) of this section or by [section 11(4)(b)](../1985/127-adult-adoption-information-act-1985.md#DLM80568) of the Adult Adoption Information Act 1985; or
-- (b) on the order of a Family Court, a District Court, or the High Court, made—
+- (b) on the order of the Family Court, the District Court, or the High Court, made—
   - (i) for the purposes of a prosecution for making a false statement; or
   - (ii) in the event of any question as to the validity or effect of any interim order or adoption order; or
   - (iii) on any other special ground.
@@ -770,6 +775,7 @@ An adoption order may be made under this Act on the application of any person, w
 - Section 23(2)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 23(2A): inserted, on 15 November 2000, by [section 3(1)](../2000/49-adoption-amendment-act-2000.md#DLM75089) of the Adoption Amendment Act 2000 (2000 No 49).
 - Section 23(3)(a): amended, on 15 November 2000, by [section 3(2)](../2000/49-adoption-amendment-act-2000.md#DLM75089) of the Adoption Amendment Act 2000 (2000 No 49).
+- Section 23(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -982,13 +988,16 @@ Adoption Act 1950 s 38 (UK)
 
 Rules may be made regulating the practice and procedure of courts in proceedings under this Act,—
 
-- (a) in the case of the High Court, under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
-- (b) in the case of District Courts, under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
-- (c) in the case of Family Courts, under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980.
+- (a) in the case of the High Court, under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016:
+- (b) in the case of the District Court, under [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016:
+- (c) in the case of the Family Court, under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980.
 
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 28A(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 28A(b): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28A(c): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1126,6 +1135,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
