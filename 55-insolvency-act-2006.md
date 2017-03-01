@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 7 November 2006
 
@@ -155,14 +155,25 @@ This Act binds the Crown.
 
 #### 6 Corporations and other entities not subject to Act
 
-A corporation, association, or company incorporated or registered under any Act must not—
+(1) A corporation, association, or company incorporated or registered under any Act must not—
 
 - (a) be adjudicated bankrupt:
 - (b) make a proposal to its creditors:
 - (c) be the subject of a summary instalment order under this Act:
 - (d) be admitted to the no asset procedure.
 
+(2) However,—
+
+- (a) [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 applies to the liquidation of companies, overseas companies, and associations within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of that Act; and
+- (b) other bodies corporate may be put into liquidation under or in accordance with the Acts under which they are incorporated or registered.
+
 1967 No 54 [s 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2): inserted, on 1 March 2017, by [section 4](../2016/64-insolvency-amendment-act-2016.md#DLM6944608) of the Insolvency Amendment Act 2016 (2016 No 64).
+
+</details>
 
 <a id="DLM385864"></a>
 
@@ -553,8 +564,8 @@ In [sections 31 to 34](#DLM385905), **execution process** means any of the follo
 - (a) issuing or proceeding with any of the following writs or warrants under a judgment or order obtained against the debtor in any court in its civil jurisdiction (except a judgment or order for possession of any land or building obtained on the ground that the debtor is a trespasser or that the debtor's tenancy has expired):
   - (i) a writ or warrant for the possession, seizure, or sale of any property:
   - (ii) a writ of attachment:
-- (b) obtaining a garnishee order in favour of a judgment creditor under [rule 638](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992:
-- (c) obtaining an order that a judgment creditor may sue a subdebtor under [rule 639(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992:
+- (b) obtaining a garnishee order in favour of a judgment creditor under [rule 19.78](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6124360) of the District Court Rules 2014:
+- (c) obtaining an order that a judgment creditor may sue a subdebtor under [rule 19.79(3)(c)](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6124358) of the District Court Rules 2014:
 - (d) having an interim charging order made final under [rule 17.59](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952332) of the High Court Rules 2016:
 - (e) beginning or continuing proceedings in any court for the appointment of a receiver of any property, except an application for the appointment of the Assignee as receiver and manager under [section 50](#DLM385933):
 - (f) exercising any power of re-entry under a lease, or any power terminating a lease:
@@ -564,8 +575,8 @@ In [sections 31 to 34](#DLM385905), **execution process** means any of the follo
 
 <details><summary>Amendment history</summary>
 
-- Section 35(b): amended, on 3 December 2007, pursuant to [rule 676](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 (SR 1992/109).
-- Section 35(c): amended, on 3 December 2007, pursuant to [rule 676](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 (SR 1992/109).
+- Section 35(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 35(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 35(d): substituted, on 7 July 2010, by [section 4](../2010/69-insolvency-amendment-act-2010.md#DLM3042605) of the Insolvency Amendment Act 2010 (2010 No 69).
 - Section 35(d): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
@@ -2145,9 +2156,15 @@ If the bankrupt defaults in making a payment required under [section 147](#DLM38
 
 (1) The Assignee may require the bankrupt and any of his or her relatives to vacate any land or building that is part of the property vested in the Assignee under the bankruptcy.
 
-(2) If the Assignee's demand is not complied with, the Assignee may apply to a District Court for an order for possession of the land or building.
+(2) If the Assignee's demand is not complied with, the Assignee may apply to the District Court for an order for possession of the land or building.
 
 1967 No 54 [s 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 152(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM386487"></a>
 
@@ -3417,11 +3434,11 @@ If the Assignee rejects a creditor's claim, or part of it, the Assignee must, as
 
 #### 241 Which court may hear application in relation to creditor's claim
 
-(1) If the creditor's claim is for a sum of not more than $200,000, an application under [section 237](#DLM387219), [238](#DLM387220), or [239](#DLM387221) may be made to the District Court.
+(1) If the creditor's claim is for a sum of not more than $350,000, an application under [section 237](#DLM387219), [238](#DLM387220), or [239](#DLM387221) may be made to the District Court.
 
-(2) In that case, the provisions of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) as to appeals and the transfer of proceedings to the High Court apply as if the application were an action and the amount of the creditor's claim in dispute were the amount of a claim in the action.
+(2) In that case, the provisions of the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) as to appeals and the transfer of proceedings to the High Court apply as if the application were an action and the amount of the creditor's claim in dispute were the amount of a claim in the action.
 
-(3) If the creditor's claim is for a sum of more than $200,000, an application under [section 237](#DLM387219), [238](#DLM387220), or [239](#DLM387221) may be made to the High Court.
+(3) If the creditor's claim is for a sum of more than $350,000, an application under [section 237](#DLM387219), [238](#DLM387220), or [239](#DLM387221) may be made to the High Court.
 
 (4) In that case, the decision of the High Court may be taken on appeal to the Court of Appeal by—
 
@@ -3429,6 +3446,14 @@ If the Assignee rejects a creditor's claim, or part of it, the Assignee must, as
 - (b) any aggrieved person.
 
 1967 No 54 [s 89(8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 241(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 241(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 241(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM387224"></a>
 
@@ -5109,12 +5134,18 @@ All instalments payable under a summary instalment order must be paid in the pre
 - (a) the Assignee gives permission for a creditor to begin or continue the proceeding (in which case the Assignee may impose any conditions that the Assignee thinks appropriate); or
 - (b) the debtor is in default under the order.
 
-(3) In the case of a proceeding in a District Court, unless subsection (2) applies, the court—
+(3) In the case of a proceeding in the District Court, unless subsection (2) applies, the court—
 
 - (a) must halt the proceeding on receiving notice of the order; and
 - (b) may award all or part of the creditor's costs incurred up to the time of the court's notification, and may certify accordingly for the purpose of the creditor proving the debt under this subpart.
 
 1967 No 54 [s 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 352(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM387598"></a>
 
@@ -5198,7 +5229,7 @@ A summary instalment order is not current if it has been discharged or all the i
 - (a) been able to pay the sum from the date of the order; and
 - (b) refused or neglected to pay it.
 
-(2) If the debtor defaults in making payment in accordance with the order, unless a District Court orders otherwise,—
+(2) If the debtor defaults in making payment in accordance with the order, unless the District Court orders otherwise,—
 
 - (a) a proceeding that has been halted under [section 352](#DLM387596) may begin or continue:
 - (b) any period during which a proceeding was halted under [section 352](#DLM387596) must be added to any period of limitation that applies to the proceeding.
@@ -5206,6 +5237,12 @@ A summary instalment order is not current if it has been discharged or all the i
 (3) The supervisor must notify the Assignee as soon as practicable of a default by the debtor in making payment in accordance with the order.
 
 1967 No 54 [s 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 359(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM387705"></a>
 
@@ -6551,7 +6588,7 @@ No action may be taken against the Assignee for malicious prosecution in relatio
 
 #### 442 Rules
 
-(1) Rules may be made from time to time under the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)—
+(1) Rules may be made from time to time under the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202)—
 
 - (a) relating to the procedure of the court under this Act:
 - (b) relating to appeals to the Court of Appeal under this Act:
@@ -6581,6 +6618,12 @@ No action may be taken against the Assignee for malicious prosecution in relatio
 - (t) matters necessary for the administration of this Act or necessary for giving it full effect.
 
 1967 No 54 [s 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 442(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM387849"></a>
 
@@ -7516,7 +7559,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+[Insolvency Amendment Act 2016](../2016/64-insolvency-amendment-act-2016.md#DLM6944602) (2016 No 64)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Insolvency (CPI Adjustments) Amendment Order 2016](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735821) (LI 2016/33)
 
@@ -7551,5 +7598,3 @@ Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act
 [Insolvency Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/332-insolvency-act-2006-commencement-order-2007.md#DLM981315) (SR 2007/332)
 
 Weathertight Homes Resolution Services Act 2006 (2006 No 84): [section 127(3)](84-weathertight-homes-resolution-services-act-2006.md#DLM404184)
-
-District Courts Rules 1992 (SR 1992/109): [rule 676](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
