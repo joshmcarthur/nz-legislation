@@ -9,17 +9,17 @@ assent: "1992-10-01"
 
 # Ship Registration Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 1 October 1992
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Transport.
 
@@ -601,11 +601,17 @@ Shipping Registration Act 1981 s 68 (Aust)
 
 #### 17 Appeals from decisions under section 16
 
-(1) Any person who is dissatisfied with a decision of the Registrar under subsection (1) or subsection (2) or subsection (5)(a) of [section 16](#DLM275026) may appeal to a District Court within 21 days after being notified of that decision, or within such further time as the court may allow.
+(1) Any person who is dissatisfied with a decision of the Registrar under subsection (1) or subsection (2) or subsection (5)(a) of [section 16](#DLM275026) may appeal to the District Court within 21 days after being notified of that decision, or within such further time as the court may allow.
 
 (2) On hearing the appeal, the court may, subject to subsection (3), confirm the decision or give such directions or make such other determination in the matter as the court thinks fit.
 
 (3) The court shall not give any direction or make any determination that is inconsistent with the provisions of [section 16](#DLM275963).
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM275965"></a>
 
@@ -812,7 +818,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 - (a) the name and address of each person who is, for the time being, authorised to be master of the ship; and
 - (b) the serial numbers of the maritime document held, in compliance with the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) and any regulations or rules made under that Act, by each master in relation to the competence of that master.
 
-(2) An endorsement under subsection (1) shall be made or cancelled, as the case may be, upon lodgment with the Registrar or the Director of—
+(2) An endorsement under subsection (1) shall be made or cancelled, as the case may be, upon lodgement with the Registrar or the Director of—
 
 - (a) the certificate of registry; and
 - (b) a request in writing signed by the owner or representative person.
@@ -1104,12 +1110,12 @@ This Part applies only in relation to ships registered in Part A of the Register
 
 (1) Subject to [section 36](#DLM275997), a ship, or any share in a ship, shall be transferred by a bill of sale made in the prescribed form.
 
-(2) Where a ship or share in a ship is so transferred, the Registrar shall, as soon as practicable after the lodgment of the bill of sale together with a declaration of transfer made by the transferee in accordance with [section 37](#DLM275998),—
+(2) Where a ship or share in a ship is so transferred, the Registrar shall, as soon as practicable after the lodgement of the bill of sale together with a declaration of transfer made by the transferee in accordance with [section 37](#DLM275998),—
 
 - (a) register the bill of sale by entering in the Register the name of the transferee as owner of the ship or share; and
 - (b) endorse on the bill of sale the fact of the entry having been made, together with the date and time of the making of the entry.
 
-(3) The transferee of any bill of sale made under this section shall lodge the bill of sale with the Registrar within 3 months after the date on which the transfer takes effect, and bills of sale lodged under this section shall be registered in the order of their lodgment.
+(3) The transferee of any bill of sale made under this section shall lodge the bill of sale with the Registrar within 3 months after the date on which the transfer takes effect, and bills of sale lodged under this section shall be registered in the order of their lodgement.
 
 (4) Every transferee commits an offence and is liable on conviction to a fine not exceeding $2,000 who fails to lodge a bill of sale in accordance with subsection (3).
 
@@ -1125,7 +1131,7 @@ This Part applies only in relation to ships registered in Part A of the Register
 
 #### 36 Transmission of ship or share in ship by operation of law
 
-Subject to [section 81](#DLM276660), where a ship, or any share in a ship, passes by transmission to a person by any lawful means other than by a transfer under [section 35](#DLM275996), the Registrar shall, as soon as practicable after the lodgment of—
+Subject to [section 81](#DLM276660), where a ship, or any share in a ship, passes by transmission to a person by any lawful means other than by a transfer under [section 35](#DLM275996), the Registrar shall, as soon as practicable after the lodgement of—
 
 - (a) a declaration of transmission made by that person in accordance with [section 37](#DLM275998); and
 - (b) such evidence of the transmission as the Registrar may require,—
@@ -1173,12 +1179,12 @@ Every declaration of transfer or declaration of transmission shall be made in th
 
 (2) The instrument of mortgage shall be made in the prescribed form.
 
-(3) As soon as practicable after the lodgment of a mortgage instrument so made, the Registrar shall—
+(3) As soon as practicable after the lodgement of a mortgage instrument so made, the Registrar shall—
 
 - (a) register the mortgage by entering in the Register particulars of the mortgage; and
 - (b) endorse on the instrument the fact of the entry having been made, together with the date and time of the making of the entry.
 
-(4) Mortgage instruments lodged under this section shall be registered in the order of their lodgment.
+(4) Mortgage instruments lodged under this section shall be registered in the order of their lodgement.
 
 1952 No 49 s 418; Shipping Registration Act 1981 s 38 (Aust)
 
@@ -1231,7 +1237,7 @@ Every declaration of transfer or declaration of transmission shall be made in th
 
 (1) A mortgage of a ship or of a share in a ship may be transferred by an instrument of transfer made in the prescribed form.
 
-(2) Where a mortgage is so transferred, the Registrar shall, as soon as practicable after the lodgment of the instrument of transfer, together with the mortgage instrument to which it relates,—
+(2) Where a mortgage is so transferred, the Registrar shall, as soon as practicable after the lodgement of the instrument of transfer, together with the mortgage instrument to which it relates,—
 
 - (a) enter in the Register the name of the transferee as the mortgagee of the ship or share that is the subject of the mortgage; and
 - (b) endorse on the mortgage instrument the fact of the entry having been made, together with the date and time of the making of the entry.
@@ -1242,7 +1248,7 @@ Every declaration of transfer or declaration of transmission shall be made in th
 
 #### 44 Transmission of mortgage by operation of law
 
-Subject to [section 81](#DLM276660), where the interest of a mortgagee in the mortgage of a ship or of a share in a ship passes by transmission to a person by any lawful means other than by a transfer under [section 43](#DLM276605), the Registrar shall, as soon as practicable after the lodgment of—
+Subject to [section 81](#DLM276660), where the interest of a mortgagee in the mortgage of a ship or of a share in a ship passes by transmission to a person by any lawful means other than by a transfer under [section 43](#DLM276605), the Registrar shall, as soon as practicable after the lodgement of—
 
 - (a) a declaration of transmission by that person in the prescribed form; and
 - (b) such evidence of the transmission as the Registrar may require,—
@@ -1257,8 +1263,8 @@ enter in the Register the name of that person as mortgagee of the ship or share 
 
 (1) Where a mortgage is discharged, waived, or extinguished by operation of law (including forfeiture), the Registrar must make an entry in the Register, to the effect specified in subsection (2), as soon as practicable after—
 
-- (a) the lodgment of the mortgage instrument endorsed with a receipt for the mortgage money duly signed and attested; or
-- (b) the lodgment of the mortgage instrument endorsed with an appropriate waiver or discharge duly signed and attested; or
+- (a) the lodgement of the mortgage instrument endorsed with a receipt for the mortgage money duly signed and attested; or
+- (b) the lodgement of the mortgage instrument endorsed with an appropriate waiver or discharge duly signed and attested; or
 - (c) the receipt of an order of a court directing that the ship be forfeit or an office copy of the order; or
 - (d) the receipt of such particulars as the Registrar may reasonably require for the purposes of this section.
 
@@ -2248,50 +2254,23 @@ Notwithstanding the repeal of sections 383 and 383A of the Shipping and Seamen A
 
 *Amendment(s) incorporated in the [Act(s)](../1940/18-statutes-amendment-act-1940.md#DLM229681).*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Ship Registration Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ship Registration Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
