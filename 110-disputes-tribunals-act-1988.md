@@ -1,5 +1,5 @@
 ---
-title: "Disputes Tribunals Act 1988"
+title: "Disputes Tribunal Act 1988"
 work: "act/public/1988/110"
 number: "1988 No 110"
 assent: "1988-07-28"
@@ -7,11 +7,13 @@ assent: "1988-07-28"
 
 <a id="DLM133281"></a>
 
-# Disputes Tribunals Act 1988
+# Disputes Tribunal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2015
+**Version as at:** 1 March 2017
+
+**Former title:** Disputes Tribunals Act 1988
 
 **Assent:** 28 July 1988
 
@@ -23,15 +25,44 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by the Ministry of Justice.
 
-An Act to consolidate and amend the Small Claims Tribunals Act 1976
+<details><summary>Amendment history</summary>
+
+- Act name: amended, on 1 March 2017, by [section 257(a)](../2016/49-district-court-act-2016.md#DLM6942674) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 1 March 2017, by [section 258](../2016/49-district-court-act-2016.md#DLM6942675) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133286"></a>
 
-#### 1 Short Title and commencement
+#### 1 Title and commencement
 
-(1) This Act may be cited as the Disputes Tribunals Act 1988.
+(1) This Act is the Disputes Tribunal Act 1988.
 
 (2) This Act shall come into force on 1 March 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 1 heading: amended, on 1 March 2017, by [section 259(1)](../2016/49-district-court-act-2016.md#DLM6942676) of the District Court Act 2016 (2016 No 49).
+- Section 1(1): amended, on 1 March 2017, by [section 259(2)](../2016/49-district-court-act-2016.md#DLM6942676) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="DLM7150512"></a>
+
+#### 1A Purpose
+
+The purpose of this Act is to consolidate and amend the Small Claims Tribunals Act 1976.
+
+<details><summary>Amendment history</summary>
+
+- Section 1A: inserted, on 1 March 2017, by [section 260](../2016/49-district-court-act-2016.md#DLM6942677) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133287"></a>
 
@@ -39,18 +70,18 @@ An Act to consolidate and amend the Small Claims Tribunals Act 1976
 
 In this Act, unless the context otherwise requires,—
 
-**applicant** means a person who lodges a claim with a Tribunal or who claims relief in any proceedings transferred to a Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686); and includes any person who becomes a party to proceedings on any claim in the capacity of an applicant
+**applicant** means a person who lodges a claim with the Tribunal or who claims relief in any proceedings transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686); and includes any person who becomes a party to proceedings on any claim in the capacity of an applicant
 
 **claim** means a cause of action in respect of which—
 
-- (a) a Tribunal has jurisdiction under [sections 10 to 13](#DLM133638); and
+- (a) the Tribunal has jurisdiction under [sections 10 to 13](#DLM133638); and
 - (b) proceedings have been—
-  - (i) commenced in a Tribunal under [section 24(1)](#DLM133667); or
-  - (ii) transferred to a Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686)
+  - (i) commenced in the Tribunal under [section 24(1)](#DLM133667); or
+  - (ii) transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686)
 
 **intellectual property** means any property right constituted by the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000), the [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070), the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239), the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633), or the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md)
 
-**Investigator** means a person appointed under [section 41(1)](#DLM133691) to inquire into, and report to a Tribunal upon, any matter of fact
+**Investigator** means a person appointed under [section 41(1)](#DLM133691) to inquire into, and report to the Tribunal upon, any matter of fact
 
 **Minister** means the Minister of Justice
 
@@ -62,20 +93,27 @@ In this Act, unless the context otherwise requires,—
 
 **Referee** means a person holding office as such under [section 7](#DLM133630)
 
-**Registrar** means the Registrar of the District Court of which the Tribunal is a division pursuant to [section 4(4)](#DLM133619); and includes any Deputy Registrar of that court
+**Registrar** means a Registrar of the District Court; and includes any Deputy Registrar of that court
 
 **respondent** means any person against whom a claim is made, and any person who becomes a party to the proceedings on that claim in the capacity of a respondent
 
-**Tribunal** means a Disputes Tribunal established under [section 4](#DLM133619)
+**Tribunal** means the Disputes Tribunal established as a division of the District Court under [section 4](#DLM133619)
 
 **work order** means an order to make good a defect in any property, or a deficiency in the performance of services, by doing such work or attending to such matters (including the replacement of any property) as may be specified in the order.
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **applicant**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **claim** paragraph (a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **claim** paragraph (b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **claim** paragraph (b)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **intellectual property**: amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 2 **intellectual property**: amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 **intellectual property**: amended, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
+- Section 2 **Investigator**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **Principal Disputes Referee**: inserted, on 3 July 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 2 **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **Tribunal**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -87,33 +125,40 @@ This Act binds the Crown.
 
 <a id="DLM133618"></a>
 
-## Part 1 Establishment of Tribunals
-
-<a id="DLM133619"></a>
-
-#### 4 Establishment of Tribunals
-
-(1) The Minister of the Crown who is responsible for the Ministry of Justice may from time to time, by notice in the *Gazette*, establish such number of tribunals as the Minister of the Crown who is responsible for the Ministry of Justice thinks fit to exercise the jurisdiction created by this Act.
-
-(2) The tribunals established under subsection (1) shall be known as Disputes Tribunals.
-
-(3) Each Disputes Tribunal shall be a division of a District Court.
-
-(4) A notice under subsection (1) establishing a Disputes Tribunal shall specify the District Court of which the Tribunal is to be a division.
-
-(5) The Minister of the Crown who is responsible for the Ministry of Justice may at any time, by notice in the *Gazette*,—
-
-- (a) disestablish a Disputes Tribunal; and
-- (b) direct how the records of that Tribunal shall be dealt with.
-
-1976 No 35 s 4
+## Part 1 Establishment of Tribunal
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 4(1): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 4(5): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 4(5): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Part 1 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="DLM133619"></a>
+
+#### 4 Disputes Tribunal is division of District Court
+
+(1) The District Court has a division known as the Disputes Tribunal.
+
+(2) Each Disputes Tribunal that is in existence immediately before this section comes into force ceases to be a division of the District Court and is constituted an office of the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="DLM7150525"></a>
+
+#### 4A Offices of Tribunal
+
+The Minister may from time to time, by notice in the *Gazette*,—
+
+- (a) establish such offices of the Tribunal as that Minister thinks fit; and
+- (b) disestablish an office of the Tribunal and direct how the records of that office must be dealt with.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -121,23 +166,30 @@ This Act binds the Crown.
 
 #### 5 Exercise of Tribunal's jurisdiction
 
-(1) The jurisdiction of a Tribunal shall be exercised by a Referee holding office under [section 7](#DLM133630).
+(1) The jurisdiction of the Tribunal shall be exercised by a Referee holding office under [section 7](#DLM133630).
 
 (2) If the Referee hearing any proceedings in respect of a claim dies, or becomes incapacitated, or is for any other reason unable or unavailable to complete the hearing or dispose of the proceedings, they shall be heard afresh by another Referee, unless the parties agree that the proceedings be disposed of in another way.
 
 1976 No 35 s 5
 
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM133622"></a>
 
 #### 6 Rostering and training of Referees
 
-(1) Subject to any directions given under subsection (2) by the Chief District Court Judge, the days, times, and places of the regular sittings of a Tribunal are to be determined by the Registrar.
+(1) Subject to any directions given under subsection (2), a Registrar must determine the days, times, and places of the regular sessions of the Tribunal.
 
 (2) The Chief District Court Judge is responsible for the rostering and training of Referees and may, after consultation with the Principal Disputes Referee, give such directions as he or she considers necessary for the purpose.
 
 <details><summary>Amendment history</summary>
 
 - Section 6: substituted, on 3 July 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 6(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -191,7 +243,7 @@ This Act binds the Crown.
 
 - (a) to undertake appropriate measures to ensure that the integrity of the office of Referee is maintained and that Referees operate effectively and efficiently:
 - (b) to oversee and maintain the integrity of the selection process for Referees:
-- (c) to oversee the administrative performance of the Tribunals and of Referees:
+- (c) to oversee the administrative performance of the Tribunal and of Referees:
 - (d) to give legal advice to Referees, as appropriate, to enhance the consistency of decision making:
 - (e) to advise the Chief District Court Judge on the assessment and fulfilment of the training needs of Referees:
 - (f) to advise the Chief District Court Judge on the rostering of Referees:
@@ -206,6 +258,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 6C: inserted, on 3 July 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 6C(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -257,7 +310,7 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 (2) Every assessment panel appointed under subsection (1)(b) shall consist of—
 
-- (a) a Registrar of a District Court; and
+- (a) a Registrar; and
 - (b) a Referee; and
 - (c) not more than 2 other persons, who shall be appointed to the panel by the chief executive of the responsible department by reason of their expertise, training, and experience.
 
@@ -270,6 +323,7 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 - Section 8(1): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 8(1)(a): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 8(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8(2)(c): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
@@ -299,13 +353,19 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 <a id="DLM133637"></a>
 
-## Part 2 Jurisdiction, functions, and orders of Tribunals
+## Part 2 Jurisdiction, functions, and orders of Tribunal
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133638"></a>
 
-#### 10 Jurisdiction of Tribunals
+#### 10 Jurisdiction of Tribunal
 
-(1) Subject to this section and to [sections 11](#DLM133642) and [12](#DLM133647), a Tribunal shall have jurisdiction in respect of—
+(1) Subject to this section and to [sections 11](#DLM133642) and [12](#DLM133647), the Tribunal shall have jurisdiction in respect of—
 
 - (a) a claim founded on contract or quasi-contract; and
 - (b) a claim for a declaration that a person is not liable to another person in respect of a claim or demand, founded on contract or quasi-contract, made against that person by that other person; and
@@ -314,14 +374,14 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
   - (ii) any damage or injury to any property:
   - (iii) the recovery of any property.
 
-(1A) A Tribunal has jurisdiction to exercise any power conferred on a court by any enactment listed in [Part 1](#DLM134177) of Schedule 1 if—
+(1A) The Tribunal has jurisdiction to exercise any power conferred on a court by any enactment listed in [Part 1](#DLM134177) of Schedule 1 if—
 
 - (a) the occasion for the exercise of the power arises in the course of proceedings properly before the Tribunal; and
 - (b) subject to [section 13](#DLM133648), the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000.
 
-(2) A Tribunal shall have such other jurisdiction as is conferred upon it by any of the enactments specified in [Part 2](#DLM134178) of Schedule 1.
+(2) The Tribunal shall have such other jurisdiction as is conferred upon it by any of the enactments specified in [Part 2](#DLM134178) of Schedule 1.
 
-(3) Subject to [section 13](#DLM133648), for the purposes of subsection (1), a claim is within the jurisdiction of a Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000, including,—
+(3) Subject to [section 13](#DLM133648), for the purposes of subsection (1), a claim is within the jurisdiction of the Tribunal only if the total amount in respect of which an order of the Tribunal is sought does not exceed $15,000, including,—
 
 - (a) where a claim is made for the recovery of property, the value of that property; and
 - (b) where a claim is made for a work order, the value of the work sought to be included in the order.
@@ -334,9 +394,14 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 <details><summary>Amendment history</summary>
 
+- Section 10 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(1A): inserted, on 19 December 2002, by [section 3(1)](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169827) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 10(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(1A)(b): amended, on 1 August 2009, by [section 4](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919611) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 10(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(2): amended, on 19 December 2002, by [section 3(2)](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169827) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 10(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(3): amended, on 1 August 2009, by [section 4](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919611) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 10(5): substituted, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
@@ -350,14 +415,14 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 - (a) the applicant satisfies the Registrar, before the claim is lodged in the Tribunal, that the claim, or a part of the claim, is in dispute; or
 - (b) the applicant either—
-  - (i) satisfies the Registrar before the claim is lodged in a Tribunal; or
+  - (i) satisfies the Registrar before the claim is lodged in the Tribunal; or
   - (ii) not having lodged or attempted to lodge the claim pursuant to subparagraph (i), satisfies the Tribunal at a hearing—
 
   that the claim is in the nature of a counterclaim by a respondent against an applicant; or
 
-- (c) the claim is transferred to a Tribunal pursuant to [section 37](#DLM133686).
+- (c) the claim is transferred to the Tribunal pursuant to [section 37](#DLM133686).
 
-(2) Notwithstanding subsection (1), a Tribunal may,—
+(2) Notwithstanding subsection (1), the Tribunal may,—
 
 - (a) where a respondent raises a debt or liquidated demand as a defence by way of set-off, give effect to that defence:
 - (b) where it dismisses a claim for a declaration under [section 10(1)(b)](#DLM133638) in respect of a debt or liquidated demand, make an order under [section 19(1)(a)](#DLM133657) requiring the applicant to pay the debt or liquidated demand, or part of the debt or liquidated demand, to the respondent.
@@ -366,7 +431,7 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 (4) Nothing in subsection (3) shall apply in respect of any claim under this Act to recover any damages in excess of the amount ordered to be paid to the applicant under any sentence of reparation.
 
-(5) Except as provided in an enactment referred to in [section 10(1A) or (2)](#DLM133638), a Tribunal shall have no jurisdiction in respect of any claim—
+(5) Except as provided in an enactment referred to in [section 10(1A) or (2)](#DLM133638), the Tribunal shall have no jurisdiction in respect of any claim—
 
 - (a) for the recovery of land or any estate or interest in any land:
 - (b) in which the title to any land, or any estate or interest in any land, or to any franchise is in question:
@@ -378,19 +443,25 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 (6) In subsection (5) **land** does not include fixtures.
 
-(7) Without limiting [section 10(1A) or (2)](#DLM133638), nothing in subsection (1) of that section in so far as it confers jurisdiction in quasi-contract on a Tribunal shall be construed as authorising a claim in respect of money due under any enactment.
+(7) Without limiting [section 10(1A) or (2)](#DLM133638), nothing in subsection (1) of that section in so far as it confers jurisdiction in quasi-contract on the Tribunal shall be construed as authorising a claim in respect of money due under any enactment.
 
 (8) In subsection (7) **enactment** means a provision of any Act or of any other instrument that has legislative effect and that is authorised by or pursuant to any Act.
 
-(9) A Tribunal may hear and determine a claim in the nature of a counterclaim to which subsection (1)(b) applies notwithstanding that the original claim is withdrawn, abandoned, or struck out.
+(9) The Tribunal may hear and determine a claim in the nature of a counterclaim to which subsection (1)(b) applies notwithstanding that the original claim is withdrawn, abandoned, or struck out.
 
 1976 No 35 s 10; 1985 No 38 s 3
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 11(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 11(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 11(3): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 11(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 11(5): amended, on 19 December 2002, by [section 4(1)](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169828) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 11(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 11(7): amended, on 19 December 2002, by [section 4(2)](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169828) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 11(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -398,22 +469,29 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 #### 12 Recovery of consequential loss
 
-(1) Any claim under [section 10(1)(c)](#DLM133638) that is lodged with a Tribunal, or transferred to a Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), before 1 June 1991 shall, subject to subsection (2), be limited to the recovery of the property in question or, as the case may require, the cost of repairing or replacing the property, and shall not include any loss or damage of a consequential nature.
+(1) Any claim under [section 10(1)(c)](#DLM133638) that is lodged with the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), before 1 June 1991 shall, subject to subsection (2), be limited to the recovery of the property in question or, as the case may require, the cost of repairing or replacing the property, and shall not include any loss or damage of a consequential nature.
 
 (2) Notwithstanding anything in subsection (1), a claim to which that subsection applies may include—
 
 - (a) the loss of a no claims bonus:
 - (b) in the case of a claim in respect of the destruction or loss of, or any damage or injury to, any means of transportation, the reasonable cost of using an alternative means of transportation until the means of transportation that was destroyed, lost, damaged, or injured is replaced or, as the case may require, repaired or treated, where that cost is over and above the costs that would have been incurred if that destruction, loss, damage, or injury had not occurred.
 
-(3) Any claim under [section 10(1)(c)](#DLM133638) that is lodged with a Tribunal, or transferred to a Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), on or after 1 June 1991 may include loss or damage of a consequential nature.
+(3) Any claim under [section 10(1)(c)](#DLM133638) that is lodged with the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), on or after 1 June 1991 may include loss or damage of a consequential nature.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 12(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133648"></a>
 
 #### 13 Extension of jurisdiction by agreement between the parties
 
-(1) If, but for the amount or value of the subject matter claimed or in issue, a claim would be within the jurisdiction conferred by [section 10(1), (1A), or (2)](#DLM133638), and the parties, by memorandum signed by them or by their respective agents, agree that a Tribunal shall have jurisdiction to hear and determine the claim, a Tribunal shall, notwithstanding anything in subsection (3) of that section or in any other enactment, but subject to subsection (2) of this section, have jurisdiction to hear and determine the claim.
+(1) If, but for the amount or value of the subject matter claimed or in issue, a claim would be within the jurisdiction conferred by [section 10(1), (1A), or (2)](#DLM133638), and the parties, by memorandum signed by them or by their respective agents, agree that the Tribunal shall have jurisdiction to hear and determine the claim, the Tribunal shall, notwithstanding anything in subsection (3) of that section or in any other enactment, but subject to subsection (2) of this section, have jurisdiction to hear and determine the claim.
 
-(2) No agreement made pursuant to subsection (1) may confer jurisdiction on a Tribunal to hear and determine any claim where the total amount in respect of which an order of the Tribunal is sought exceeds $20,000, including,—
+(2) No agreement made pursuant to subsection (1) may confer jurisdiction on the Tribunal to hear and determine any claim where the total amount in respect of which an order of the Tribunal is sought exceeds $20,000, including,—
 
 - (a) where a claim is made for the recovery of any property, the value of that property; and
 - (b) where a claim is made for a work order, the value of the work sought to be included in that order.
@@ -426,7 +504,9 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 <details><summary>Amendment history</summary>
 
+- Section 13(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 13(1): amended, on 19 December 2002, by [section 5](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169829) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 13(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 13(2): amended, on 1 August 2009, by [section 5](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919612) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
@@ -435,7 +515,7 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 #### 14 Abandonment to bring claim within jurisdiction
 
-A person may abandon so much of a claim as exceeds $15,000 in order to bring the claim within the jurisdiction of a Tribunal; and in that event the approval of an agreed settlement under [section 18(3)](#DLM133656) or, as the case may require, an order of the Tribunal under this Act or any other enactment, in relation to the claim, shall operate to discharge from liability in respect of the amount so abandoned any other person—
+A person may abandon so much of a claim as exceeds $15,000 in order to bring the claim within the jurisdiction of the Tribunal; and in that event the approval of an agreed settlement under [section 18(3)](#DLM133656) or, as the case may require, an order of the Tribunal under this Act or any other enactment, in relation to the claim, shall operate to discharge from liability in respect of the amount so abandoned any other person—
 
 - (a) who is a party to that agreed settlement; or
 - (b) against whom the claim and the subsequent order are made.
@@ -444,6 +524,7 @@ A person may abandon so much of a claim as exceeds $15,000 in order to bring the
 
 <details><summary>Amendment history</summary>
 
+- Section 14: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 14: amended, on 1 August 2009, by [section 6](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919613) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
@@ -452,9 +533,15 @@ A person may abandon so much of a claim as exceeds $15,000 in order to bring the
 
 #### 15 Cause of action not to be divided
 
-A cause of action shall not be divided into 2 or more claims for the purpose of bringing it within the jurisdiction of a Tribunal.
+A cause of action shall not be divided into 2 or more claims for the purpose of bringing it within the jurisdiction of the Tribunal.
 
 1976 No 35 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133654"></a>
 
@@ -462,25 +549,28 @@ A cause of action shall not be divided into 2 or more claims for the purpose of 
 
 (1) A provision in any agreement (including one made before the commencement of this Act) to exclude or limit—
 
-- (a) the jurisdiction of a Tribunal; or
+- (a) the jurisdiction of the Tribunal; or
 - (b) the right of any person to invoke that jurisdiction—
 
 shall be of no effect.
 
-(2) Without limiting the generality of subsection (1), a Tribunal shall have jurisdiction in respect of a claim notwithstanding any agreement relating to that claim that provides for—
+(2) Without limiting the generality of subsection (1), the Tribunal shall have jurisdiction in respect of a claim notwithstanding any agreement relating to that claim that provides for—
 
 - (a) the submission to arbitration of any dispute or difference; or
 - (b) the making of an award upon such a submission to be a condition precedent to any cause of action accruing to a party to the agreement.
 
 (3) Subsection (1) does not apply where a cause of action has accrued, or is believed to have accrued, to a person and that person has agreed to the settlement or compromise of the claim based on that cause of action.
 
-(4) Despite subsection (2), a Tribunal does not have jurisdiction in respect of a claim if [section 11(1)](../1996/99-arbitration-act-1996.md#DLM405701) of the Arbitration Act 1996 applies.
+(4) Despite subsection (2), the Tribunal does not have jurisdiction in respect of a claim if [section 11(1)](../1996/99-arbitration-act-1996.md#DLM405701) of the Arbitration Act 1996 applies.
 
 1976 No 35 s 13
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 16(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 16(4): added, on 18 October 2007, by [section 11](../2007/94-arbitration-amendment-act-2007.md#DLM970264) of the Arbitration Amendment Act 2007 (2007 No 94).
+- Section 16(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -488,15 +578,22 @@ shall be of no effect.
 
 #### 17 Exclusion of other jurisdictions
 
-(1) Where a claim is lodged with a Tribunal, or transferred to a Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), and the claim is within the Tribunal's jurisdiction, the issues in dispute in that claim (whether as shown in the initial claim or as emerging in the course of the hearing) shall not be the subject of proceedings between the same parties in any other court or tribunal unless—
+(1) Where a claim is lodged with the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), and the claim is within the Tribunal's jurisdiction, the issues in dispute in that claim (whether as shown in the initial claim or as emerging in the course of the hearing) shall not be the subject of proceedings between the same parties in any other court or tribunal unless—
 
 - (a) any order is made under [section 34(1)(e)](#DLM133679) or under subsection (2) or subsection (3) of [section 36](#DLM133682) or under [section 53(1)(b)](#DLM134105); or
 - (b) the proceedings before that other court or tribunal were commenced before the claim was lodged with or transferred to the Tribunal; or
 - (c) the claim before the Tribunal is withdrawn, abandoned, or struck out.
 
-(2) Where subsection (1)(b) applies to proceedings before another court or tribunal, the issues in dispute in the claim to which those proceedings relate (whether as shown in the initial claim or emerging in the course of the hearing) shall not be the subject of proceedings between the same parties in a Tribunal unless the proceedings are transferred to a Tribunal under [section 37](#DLM133686) or the claim before the other court or tribunal is withdrawn, abandoned, or struck out.
+(2) Where subsection (1)(b) applies to proceedings before another court or tribunal, the issues in dispute in the claim to which those proceedings relate (whether as shown in the initial claim or emerging in the course of the hearing) shall not be the subject of proceedings between the same parties in the Tribunal unless the proceedings are transferred to the Tribunal under [section 37](#DLM133686) or the claim before the other court or tribunal is withdrawn, abandoned, or struck out.
 
 1976 No 35 s 14
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 17(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133656"></a>
 
@@ -508,9 +605,9 @@ shall be of no effect.
 
 (3) Where the parties reach an agreed settlement, the Tribunal may approve the settlement, and the settlement shall then take effect as if it were an order of the Tribunal made under subsection (8), and shall be enforceable in accordance with [section 47](#DLM133698).
 
-(4) In approving an agreed settlement pursuant to subsection (3), a Tribunal shall not be bound by the monetary restrictions provided for by subsections (4) to (7) of [section 19](#DLM133657).
+(4) In approving an agreed settlement pursuant to subsection (3), the Tribunal shall not be bound by the monetary restrictions provided for by subsections (4) to (7) of [section 19](#DLM133657).
 
-(4A) An agreed settlement approved by the Tribunal under subsection (3) may include the terms of any agreement between the parties for payment of any amount specified in the agreed settlement to be enforced by way of an attachment order made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(4A) An agreed settlement approved by the Tribunal under subsection (3) may include the terms of any agreement between the parties for payment of any amount specified in the agreed settlement to be enforced by way of an attachment order made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
 (4B) If subsection (4A) applies, then [section 19(1A) to (1C)](#DLM133657) apply.
 
@@ -524,7 +621,7 @@ the Tribunal shall proceed to determine the dispute.
 
 (6) The Tribunal shall determine the dispute according to the substantial merits and justice of the case, and in doing so shall have regard to the law but shall not be bound to give effect to strict legal rights or obligations or to legal forms or technicalities.
 
-(7) Without limiting the generality of subsection (6), a Tribunal may, in respect of any agreement or document that directly or indirectly bears upon the dispute between the parties, disregard any provision in that agreement or document that excludes or limits—
+(7) Without limiting the generality of subsection (6), the Tribunal may, in respect of any agreement or document that directly or indirectly bears upon the dispute between the parties, disregard any provision in that agreement or document that excludes or limits—
 
 - (a) conditions, warranties, or undertakings; or
 - (b) any right, duty, liability, or remedy that would arise or accrue in the circumstances of the dispute if there were no such exclusion or limitation.
@@ -535,8 +632,11 @@ the Tribunal shall proceed to determine the dispute.
 
 <details><summary>Amendment history</summary>
 
+- Section 18(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 18(4A): inserted, on 14 April 2014, by [section 4](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556303) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 18(4A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 18(4B): inserted, on 14 April 2014, by [section 4](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556303) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 18(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -544,7 +644,7 @@ the Tribunal shall proceed to determine the dispute.
 
 #### 19 Orders of Tribunal
 
-(1) A Tribunal may, as regards any claim within its jurisdiction, make 1 or more of the following orders:
+(1) The Tribunal may, as regards any claim within its jurisdiction, make 1 or more of the following orders:
 
 - (a) the Tribunal may order a party to the proceedings to pay money to any other party:
 - (b) the Tribunal may make an order declaring that a person is not liable to another in respect of a claim or demand described in [section 10(1)(b)](#DLM133638):
@@ -554,7 +654,7 @@ the Tribunal shall proceed to determine the dispute.
 - (f) where it appears to the Tribunal that an agreement between the parties has been induced by fraud, misrepresentation, or mistake, or any writing purporting to express the agreement between the parties does not accord with their true agreement, the Tribunal may make an order varying, or setting aside, the agreement or the writing (either wholly or in part):
 - (g) the Tribunal may make an order dismissing the claim.
 
-(1A) The Tribunal may record in an order made under subsection (1)(a) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) if—
+(1A) The Tribunal may record in an order made under subsection (1)(a) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) if—
 
 - (a) the money order was made at a hearing at which both parties were present; and
 - (b) the party ordered to pay money consented to the payment of the money being enforced by way of an attachment order; and
@@ -569,17 +669,17 @@ the Tribunal shall proceed to determine the dispute.
 - (e) the name and address of the person to whom the amounts deducted are to be paid; and
 - (f) that the attachment order is to remain in force until the amount specified in the money order has been paid in full or, if the attachment order is to remain in force for a fixed period, that period.
 
-(1C) Nothing in subsection (1B)(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from [section 84I(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(1C) Nothing in subsection (1B)(d) allows the parties to agree on a net amount to be paid for an earnings period that would otherwise derogate from [section 157(3)](../2016/49-district-court-act-2016.md#DLM6942502) of the District Court Act 2016.
 
-(1D) If subsection (1B) is complied with, the money order may be filed in any District Court and, if so filed, [sections 79(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and [84F to 84N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply to the extent they are applicable and subject to any necessary modifications.
+(1D) If subsection (1B) is complied with, the money order may be filed in the District Court and, if so filed, [sections 139(2)](../2016/49-district-court-act-2016.md#DLM6942467) and [154 to 162](../2016/49-district-court-act-2016.md#DLM6942492) of the District Court Act 2016 apply to the extent they are applicable and subject to any necessary modifications.
 
-(1E) In this section, **employer** and **salary or wages** have the same meanings as in [section 84F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(1E) In this section, **employer** and **salary or wages** have the same meanings as in [section 154](../2016/49-district-court-act-2016.md#DLM6942492) of the District Court Act 2016.
 
-(2) Any order made by a Tribunal may be unconditional, or subject to such conditions (whether as to the time for, or mode of, compliance, or otherwise) as the Tribunal thinks fit to impose.
+(2) Any order made by the Tribunal may be unconditional, or subject to such conditions (whether as to the time for, or mode of, compliance, or otherwise) as the Tribunal thinks fit to impose.
 
-(3) Where a Tribunal makes a work order against a party, it shall, where the order is made under [section 18(8)](#DLM133656) or [section 46(2)](#DLM133697), at the same time make an order under subsection (1)(a) of this section to be complied with as an alternative to compliance with the work order.
+(3) Where the Tribunal makes a work order against a party, it shall, where the order is made under [section 18(8)](#DLM133656) or [section 46(2)](#DLM133697), at the same time make an order under subsection (1)(a) of this section to be complied with as an alternative to compliance with the work order.
 
-(4) Subject to [section 20](#DLM133659), a Tribunal shall not make an order under this Act that exceeds any of the monetary restrictions specified in subsection (5), and any order that exceeds any such restriction shall be entirely of no effect.
+(4) Subject to [section 20](#DLM133659), the Tribunal shall not make an order under this Act that exceeds any of the monetary restrictions specified in subsection (5), and any order that exceeds any such restriction shall be entirely of no effect.
 
 (5) Subject to subsection (7), the monetary restrictions that apply for the purposes of subsection (4) are as follows:
 
@@ -589,29 +689,40 @@ the Tribunal shall proceed to determine the dispute.
 - (d) the work to be done or matters to be attended to under a work order shall not exceed $15,000 in value:
 - (e) an order under paragraph (e) or paragraph (f) of subsection (1) shall not be made in respect of an agreement if the total amount in respect of which an order of the Tribunal is sought exceeds $15,000.
 
-(6) Except as provided in subsection (3), and subject to subsection (7), a Tribunal shall not, in respect of a claim, make more than 1 of the orders authorised by paragraphs (a) to (d) of subsection (1), or by any other enactment, if the aggregate amount or value of those orders exceeds $15,000, and every order so made contrary to this subsection shall be entirely of no effect.
+(6) Except as provided in subsection (3), and subject to subsection (7), the Tribunal shall not, in respect of a claim, make more than 1 of the orders authorised by paragraphs (a) to (d) of subsection (1), or by any other enactment, if the aggregate amount or value of those orders exceeds $15,000, and every order so made contrary to this subsection shall be entirely of no effect.
 
-(7) Where, in respect of any claim, the jurisdiction of a Tribunal has been extended under an agreement made pursuant to [section 13](#DLM133648), subsections (5) and (6) shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
+(7) Where, in respect of any claim, the jurisdiction of the Tribunal has been extended under an agreement made pursuant to [section 13](#DLM133648), subsections (5) and (6) shall be read as if every reference in those subsections to $15,000 were a reference to $20,000.
 
-(8) Nothing in subsection (1) shall restrict the making by a Tribunal of any order that it is authorised to make by any other enactment.
+(8) Nothing in subsection (1) shall restrict the making by the Tribunal of any order that it is authorised to make by any other enactment.
 
 1976 No 35 s 16; 1985 No 38 s 2
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(1A): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(1B): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
 - Section 19(1C): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1C): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(1D): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1D): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(1E): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
+- Section 19(1E): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 19(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 19(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 19(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(5)(a): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(5)(b): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(5)(c): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(5)(d): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(5)(e): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(6): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(7): amended, on 1 August 2009, by [section 7(1)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 19(7): amended, on 1 August 2009, by [section 7(2)](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919614) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 19(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -619,14 +730,14 @@ the Tribunal shall proceed to determine the dispute.
 
 #### 20 Power of Tribunal to award interest
 
-(1) Subject to subsection (2), where a Tribunal makes an order under [section 19(1)(a)](#DLM133657) or [section 47(3)(b)](#DLM133698) that a party to the proceedings pay money to another party to the proceedings, the Tribunal may, if it thinks fit, order that there shall be included in the amount so ordered to be paid interest at such rate, not exceeding the prescribed rate, as it thinks fit on the whole or any part of that amount for the whole or any part of the period between the date when the cause of action arose and the date of the making of the order.
+(1) Subject to subsection (2), where the Tribunal makes an order under [section 19(1)(a)](#DLM133657) or [section 47(3)(b)](#DLM133698) that a party to the proceedings pay money to another party to the proceedings, the Tribunal may, if it thinks fit, order that there shall be included in the amount so ordered to be paid interest at such rate, not exceeding the prescribed rate, as it thinks fit on the whole or any part of that amount for the whole or any part of the period between the date when the cause of action arose and the date of the making of the order.
 
 (2) Subsection (1) does not—
 
 - (a) authorise the giving of interest upon interest; or
 - (b) apply in relation to any debt upon which interest is payable as of right, whether by virtue of any agreement, enactment, or rule of law, or otherwise.
 
-(3) Where a Tribunal makes an order under [section 19(1)(a)](#DLM133657) in respect of a debt upon which interest is payable as of right, and in respect of which the rate of interest is not agreed upon, prescribed, or ascertained under any agreement, enactment, or rule of law, or otherwise, there shall be included in the amount ordered to be paid interest at such rate, not exceeding the prescribed rate, as the Tribunal thinks fit for the period between the date as from which interest became payable and the date of the making of the order.
+(3) Where the Tribunal makes an order under [section 19(1)(a)](#DLM133657) in respect of a debt upon which interest is payable as of right, and in respect of which the rate of interest is not agreed upon, prescribed, or ascertained under any agreement, enactment, or rule of law, or otherwise, there shall be included in the amount ordered to be paid interest at such rate, not exceeding the prescribed rate, as the Tribunal thinks fit for the period between the date as from which interest became payable and the date of the making of the order.
 
 (4) The monetary restrictions provided for by [section 10(1A) and (3)](#DLM133638), [section 13(2)](#DLM133648), and subsections (4) to (7) of [section 19](#DLM133657) do not apply in respect of any interest claimed, payable, or ordered to be paid under this section.
 
@@ -636,6 +747,8 @@ the Tribunal shall proceed to determine the dispute.
 
 <details><summary>Amendment history</summary>
 
+- Section 20(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 20(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 20(4): amended, on 19 December 2002, by [section 6](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169830) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
 - Section 20(5): 5.0% per year prescribed as the rate for the purposes of section 20(5), on 1 July 2011, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/175-disputes-tribunals-prescribed-rate-of-interest-order-2011.md) of the Disputes Tribunals (Prescribed Rate of Interest) Order 2011 (SR 2011/175).
 
@@ -645,14 +758,14 @@ the Tribunal shall proceed to determine the dispute.
 
 #### 21 Reasons for decisions
 
-(1) A Tribunal shall in all proceedings give its reasons for its final decision in the proceedings.
+(1) The Tribunal shall in all proceedings give its reasons for its final decision in the proceedings.
 
-(2) A Tribunal shall give its reasons for its final decision—
+(2) The Tribunal shall give its reasons for its final decision—
 
 - (a) orally, at the conclusion of the hearing; or
 - (b) in writing, as soon as practicable after the conclusion of the hearing.
 
-(3) Where a Tribunal gives its reasons for its final decision orally, the Tribunal may of its own motion, and shall if any party to the proceedings so requests, record those reasons in writing.
+(3) Where the Tribunal gives its reasons for its final decision orally, the Tribunal may of its own motion, and shall if any party to the proceedings so requests, record those reasons in writing.
 
 (4) A request made by a party under subsection (3),—
 
@@ -661,13 +774,22 @@ the Tribunal shall proceed to determine the dispute.
   - (i) in writing; and
   - (ii) within 28 days of the conclusion of the hearing, or within such further time as a District Court Judge may, on application, allow.
 
-(5) Where, pursuant to subsection (2) or subsection (3), a Tribunal gives its reasons for its final decision in writing, every party to the proceedings shall, on request, be entitled to a copy of those reasons.
+(5) Where, pursuant to subsection (2) or subsection (3), the Tribunal gives its reasons for its final decision in writing, every party to the proceedings shall, on request, be entitled to a copy of those reasons.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 21(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 21(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 21(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133663"></a>
 
 #### 22 Orders and approved settlements to be recorded in writing
 
-(1) A Tribunal shall make or cause to be made a written record of the terms of—
+(1) The Tribunal shall make or cause to be made a written record of the terms of—
 
 - (a) every agreed settlement approved by it under [section 18(3)](#DLM133656):
 - (b) every order made by it under [section 18(8)](#DLM133656) or [section 34(1)](#DLM133679) or [section 46(2)](#DLM133697) or [section 47(3)(b)](#DLM133698):
@@ -677,17 +799,35 @@ the Tribunal shall proceed to determine the dispute.
 
 (3) The Registrar shall send a copy of every record made under subsection (1) in any proceedings to every party to those proceedings who is not present at the hearing.
 
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM133664"></a>
 
 #### 23 Decisions of Tribunal to be final
 
-Every agreed settlement approved by a Tribunal under [section 18(3)](#DLM133656), and every order made by a Tribunal under section 18(8) or [section 46(2)](#DLM133697) or [section 47(3)(b)](#DLM133698), and every variation of a term of an agreed settlement under section 47(3)(a), shall be final and binding on all parties to the proceedings in which that settlement is approved or the order or variation is made, as the case may require, and, except as provided in [section 50](#DLM134102), no appeal shall lie in respect of any such order or variation or approved settlement.
+Every agreed settlement approved by the Tribunal under [section 18(3)](#DLM133656), and every order made by the Tribunal under section 18(8) or [section 46(2)](#DLM133697) or [section 47(3)(b)](#DLM133698), and every variation of a term of an agreed settlement under section 47(3)(a), shall be final and binding on all parties to the proceedings in which that settlement is approved or the order or variation is made, as the case may require, and, except as provided in [section 50](#DLM134102), no appeal shall lie in respect of any such order or variation or approved settlement.
 
 1976 No 35 s 17
 
+<details><summary>Amendment history</summary>
+
+- Section 23: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM133665"></a>
 
-## Part 3 Proceedings of Tribunals
+## Part 3 Proceedings of Tribunal
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Claims
 
@@ -695,15 +835,24 @@ Every agreed settlement approved by a Tribunal under [section 18(3)](#DLM133656)
 
 #### 24 Lodging of claims
 
-(1) Proceedings shall be commenced by the lodging of a claim in the prescribed form, together with the prescribed fee, with the appropriate Tribunal.
+(1) Proceedings shall be commenced by the lodging of a claim in the prescribed form, together with the prescribed fee, with the appropriate office of the Tribunal.
 
-(2) Subject to subsections (3) and (4), the appropriate Tribunal for the purpose of subsection (1) is that which is nearest by the most practicable route to the place where the applicant resides.
+(2) Subject to subsections (3) and (4), the appropriate office of the Tribunal for the purpose of subsection (1) is that which is nearest by the most practicable route to the place where the applicant resides.
 
-(3) Where a claim is lodged with a Tribunal, or transferred to a Tribunal under [section 37](#DLM133686), and the Tribunal is satisfied that the claim can be more conveniently or fairly heard in some other Tribunal, the Tribunal may order that the proceedings be transferred to that other Tribunal.
+(3) Where a claim is lodged with an office of the Tribunal, or transferred to that office under [section 37](#DLM133686), and the Tribunal is satisfied that the claim can be more conveniently or fairly heard in some other office of the Tribunal, the Tribunal may order that the proceedings be transferred to that other office.
 
-(4) Where a claim is lodged with a Tribunal, or transferred to a Tribunal under [section 37](#DLM133686), the Registrar may, on the application of any party, if all the parties to the claim consent, order that the proceedings be transferred to another Tribunal.
+(4) Where a claim is lodged with an office of the Tribunal, or transferred to that office under [section 37](#DLM133686), the Registrar may, on the application of any party, if all the parties to the claim consent, order that the proceedings be transferred to another office of the Tribunal.
 
 1976 No 35 s 18
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133668"></a>
 
@@ -716,7 +865,7 @@ Every agreed settlement approved by a Tribunal under [section 18(3)](#DLM133656)
   - (i) the respondent; and
   - (ii) every other person who appears to the Registrar to have a sufficient connection with the proceedings on the claim in the capacity of an applicant or a respondent.
 
-(2) Where a Tribunal finds that a person who appears to it to have a sufficient connection with the proceedings on a claim in the capacity of an applicant or a respondent has not been given notice of the proceedings, it may direct the Registrar to give, and the Registrar shall give, to such person notice of the claim, and of the time and place for hearing.
+(2) Where the Tribunal finds that a person who appears to it to have a sufficient connection with the proceedings on a claim in the capacity of an applicant or a respondent has not been given notice of the proceedings, it may direct the Registrar to give, and the Registrar shall give, to such person notice of the claim, and of the time and place for hearing.
 
 (3) For the purposes of this section, a person has a sufficient connection with the proceedings on a claim if that person's presence as an applicant or a respondent is necessary to enable the Tribunal to effectually and completely determine the questions in dispute in the claim or to grant the relief that it considers to be due.
 
@@ -724,23 +873,35 @@ Every agreed settlement approved by a Tribunal under [section 18(3)](#DLM133656)
 
 1976 No 35 s 19
 
+<details><summary>Amendment history</summary>
+
+- Section 25(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM133669"></a>
 
 #### 26 Parties
 
 (1) Subject to subsection (2), the applicant, the respondent, and every person to whom notice of a claim has been given under [section 25(1)(b)(ii)](#DLM133668) or section 25(2) shall be the parties to the proceedings on that claim.
 
-(2) A Tribunal may, at any time, order that the name of a person who appears to it to have been improperly joined as a party be struck out from the proceedings.
+(2) The Tribunal may, at any time, order that the name of a person who appears to it to have been improperly joined as a party be struck out from the proceedings.
 
 1976 No 35 s 20
+
+<details><summary>Amendment history</summary>
+
+- Section 26(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133670"></a>
 
 #### 27 Minors
 
-(1) Subject to this section, a minor may be a party to, and shall be bound by, proceedings in a Tribunal as if the minor were a person of full age and capacity.
+(1) Subject to this section, a minor may be a party to, and shall be bound by, proceedings in the Tribunal as if the minor were a person of full age and capacity.
 
-(2) Where a minor who has not attained the age of 18 years is a party to any proceedings in a Tribunal, the Tribunal may, if it considers that it would be in the interests of the minor to do so,—
+(2) Where a minor who has not attained the age of 18 years is a party to any proceedings in the Tribunal, the Tribunal may, if it considers that it would be in the interests of the minor to do so,—
 
 - (a) at any time appoint to represent the minor a person who is willing to do so and who is not disqualified by [section 38(7)](#DLM133688), and authorise that person to control the conduct of the minor's case; or
 - (b) when approving a representative under [section 38(3)](#DLM133688), or at any time thereafter, authorise that representative to control the conduct of the minor's case.
@@ -752,17 +913,27 @@ Every agreed settlement approved by a Tribunal under [section 18(3)](#DLM133656)
 - (a) any settlement agreed to by, or on behalf of, a minor; or
 - (b) any payment made or proposed to be made by, or on behalf of, or to, or for the benefit of, a minor—
 
-after proceedings have been commenced in a Tribunal.
+after proceedings have been commenced in the Tribunal.
 
-(5) In this section **proceedings in a Tribunal** means—
+(5) In this section **proceedings in the Tribunal** means—
 
-- (a) proceedings in a Tribunal or on appeal from a Tribunal:
+- (a) proceedings in the Tribunal or on appeal from the Tribunal:
 - (b) a settlement agreed to in the course of proceedings referred to in paragraph (a):
 - (c) proceedings under [section 45(1)](#DLM133696) or [section 47(1)](#DLM133698) for enforcement of an order or the term of an agreed settlement—
 
 and includes any order made in proceedings as so defined.
 
 1976 No 35 s 24
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 27(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 27(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 27(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 27(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Special provisions relating to claims where applicant or respondent insured
 
@@ -772,38 +943,54 @@ and includes any order made in proceedings as so defined.
 
 (1) This section applies to any claim for relief made by an applicant who has been, or is entitled to be, or seeks to be, indemnified (whether in whole or in part) by an insurer (in this section and in [sections 29 to 34](#DLM133674) referred to as the applicant's insurer) for any loss caused by or arising out of the act, omission, or event on which the claim is based.
 
-(2) Where, in any proceedings lodged in a Tribunal, or transferred to a Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), the applicant makes a claim for relief to which this section applies, the applicant shall, at the time when the claim is lodged, or, in the case of a claim that is transferred to the Tribunal, as soon as practicable after the claim is transferred, notify the Registrar of the name and address of the applicant's insurer.
+(2) Where, in any proceedings lodged in the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), the applicant makes a claim for relief to which this section applies, the applicant shall, at the time when the claim is lodged, or, in the case of a claim that is transferred to the Tribunal, as soon as practicable after the claim is transferred, notify the Registrar of the name and address of the applicant's insurer.
 
-(3) Subject to [sections 25(4)](#DLM133668) and [29(3)](#DLM133674), where, in any proceedings before a Tribunal, a Registrar receives notice of the name and address of the applicant's insurer under subsection (2), the Registrar shall give notice of the proceedings to that insurer in accordance with section 25(1)(b)(ii).
+(3) Subject to [sections 25(4)](#DLM133668) and [29(3)](#DLM133674), where, in any proceedings before the Tribunal, a Registrar receives notice of the name and address of the applicant's insurer under subsection (2), the Registrar shall give notice of the proceedings to that insurer in accordance with section 25(1)(b)(ii).
 
-(4) Where, pursuant to subsection (3), an insurer receives notice of any proceedings before a Tribunal, that insurer shall be deemed, for the purposes of this Act, to be a party to those proceedings.
+(4) Where, pursuant to subsection (3), an insurer receives notice of any proceedings before the Tribunal, that insurer shall be deemed, for the purposes of this Act, to be a party to those proceedings.
 
 (5) Where—
 
-- (a) any claim for relief to which this section applies is made in any proceedings before a Tribunal; and
+- (a) any claim for relief to which this section applies is made in any proceedings before the Tribunal; and
 - (b) the applicant's insurer has not received notice of those proceedings pursuant to subsection (3); and
 - (c) an acknowledgement signed by the applicant and the applicant's insurer has not been lodged with the Tribunal pursuant to [section 29(1)](#DLM133674),—
 
 the Tribunal or a Registrar shall, on the application of the applicant's insurer, order that that insurer be joined as a party to the proceedings.
 
+<details><summary>Amendment history</summary>
+
+- Section 28(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM133674"></a>
 
 #### 29 Insurer may waive notice of proceedings
 
-(1) Where, in any proceedings lodged in a Tribunal, or transferred to a Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), the applicant makes a claim for relief to which [section 28](#DLM133673) applies, the applicant may, at the time when the claim is lodged, or, in the case of a claim that is transferred to the Tribunal, as soon as practicable after the claim is transferred, lodge with the Tribunal an acknowledgement from the applicant's insurer that that insurer does not require notice of the proceedings under [section 25](#DLM133668).
+(1) Where, in any proceedings lodged in the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), the applicant makes a claim for relief to which [section 28](#DLM133673) applies, the applicant may, at the time when the claim is lodged, or, in the case of a claim that is transferred to the Tribunal, as soon as practicable after the claim is transferred, lodge with the Tribunal an acknowledgement from the applicant's insurer that that insurer does not require notice of the proceedings under [section 25](#DLM133668).
 
 (2) Every acknowledgement lodged under subsection (1) shall be in the prescribed form, and shall be signed by the applicant and by the applicant's insurer.
 
-(3) Where, in any proceedings before a Tribunal, an acknowledgement from the applicant's insurer is lodged pursuant to subsection (1),—
+(3) Where, in any proceedings before the Tribunal, an acknowledgement from the applicant's insurer is lodged pursuant to subsection (1),—
 
 - (a) notwithstanding anything in [section 28(3)](#DLM133673), the Registrar shall not be required to give notice of those proceedings to that insurer; and
 - (b) that insurer shall be deemed, for the purposes of this Act, to be a party to those proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 29(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133675"></a>
 
 #### 30 Insurer may abandon rights of subrogation
 
-(1) In any acknowledgement lodged with a Tribunal under [section 29(1)](#DLM133674) an insurer may, in respect of such sum as is specified in the acknowledgement, abandon the exercise of its rights of subrogation in relation to the cause of action that is the subject of the claim.
+(1) In any acknowledgement lodged with the Tribunal under [section 29(1)](#DLM133674) an insurer may, in respect of such sum as is specified in the acknowledgement, abandon the exercise of its rights of subrogation in relation to the cause of action that is the subject of the claim.
 
 (2) Where, pursuant to subsection (1), an insurer abandons its rights of subrogation in respect of a specified sum,—
 
@@ -812,17 +999,29 @@ the Tribunal or a Registrar shall, on the application of the applicant's insurer
   - (i) the applicant, so far as the applicant might otherwise be liable to the applicant's insurer for that amount; and
   - (ii) any other person who is a party to that agreed settlement, or against whom the claim and the subsequent order are made, as the case may require.
 
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM133676"></a>
 
 #### 31 Applicant to control conduct of case where insurer a party
 
-Where, in any proceedings before a Tribunal, a claim for relief to which [section 28](#DLM133673) applies is made, the applicant shall, subject to [section 27](#DLM133670) and [sections 32 to 34](#DLM133677), be entitled to control the conduct of the applicant's case, notwithstanding that the applicant's insurer becomes a party to those proceedings pursuant to section 28(4) or (5) or [section 29(3)](#DLM133674).
+Where, in any proceedings before the Tribunal, a claim for relief to which [section 28](#DLM133673) applies is made, the applicant shall, subject to [section 27](#DLM133670) and [sections 32 to 34](#DLM133677), be entitled to control the conduct of the applicant's case, notwithstanding that the applicant's insurer becomes a party to those proceedings pursuant to section 28(4) or (5) or [section 29(3)](#DLM133674).
+
+<details><summary>Amendment history</summary>
+
+- Section 31: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133677"></a>
 
 #### 32 Insurer may prove amount of loss
 
-Notwithstanding anything in [section 31](#DLM133676), where, in any proceedings before a Tribunal,—
+Notwithstanding anything in [section 31](#DLM133676), where, in any proceedings before the Tribunal,—
 
 - (a) a claim for relief to which [section 28](#DLM133673) applies is made; and
 - (b) the applicant's insurer becomes a party to those proceedings pursuant to [section 28(4) or (5)](#DLM133673) or [section 29(3)](#DLM133674),—
@@ -832,11 +1031,17 @@ the applicant's insurer shall, subject to this Act, be entitled—
 - (c) to prove, as part of the applicant's claim, any amount, or part of any amount, paid by the insurer to or for the benefit of the applicant as an indemnity for any loss arising out of the cause of action that is the subject of the claim:
 - (d) to apply to the Tribunal for an order that the amount specified in the claim for relief be increased to include the amount to which paragraph (c) applies, where the claim for relief does not include that amount, and the Tribunal shall make such an order.
 
+<details><summary>Amendment history</summary>
+
+- Section 32: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM133678"></a>
 
 #### 33 Applicant to have priority in respect of uninsured loss
 
-(1) Where, in any proceedings before a Tribunal,—
+(1) Where, in any proceedings before the Tribunal,—
 
 - (a) a claim for relief to which [section 28](#DLM133673) applies is made; and
 - (b) the applicant's insurer becomes a party to those proceedings pursuant to [section 28(4) or (5)](#DLM133673) or [section 29(3)](#DLM133674); and
@@ -844,16 +1049,23 @@ the applicant's insurer shall, subject to this Act, be entitled—
 
 the Tribunal, where the evidence before it enables it to do so, shall indicate in that order what part of that amount relates to loss for which the applicant has not been indemnified by the applicant's insurer.
 
-(2) Where, in any order made under [section 19(1)(a)](#DLM133657), a Tribunal indicates that part of the amount ordered to be paid relates to loss for which the applicant has not been indemnified by the applicant's insurer,—
+(2) Where, in any order made under [section 19(1)(a)](#DLM133657), the Tribunal indicates that part of the amount ordered to be paid relates to loss for which the applicant has not been indemnified by the applicant's insurer,—
 
 - (a) that part of that amount shall be paid to the applicant, who shall not be required to account for it to the applicant's insurer; and
 - (b) the applicant's insurer shall not be entitled to any payment under that order unless paragraph (a) has been complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 33(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133679"></a>
 
 #### 34 Insurer may apply for claim to be struck out
 
-(1) Where, in any proceedings before a Tribunal,—
+(1) Where, in any proceedings before the Tribunal,—
 
 - (a) a claim for relief to which [section 28](#DLM133673) applies is made; and
 - (b) the applicant's insurer becomes a party to those proceedings pursuant to [section 28(4) or (5)](#DLM133673) or [section 29(3)](#DLM133674); and
@@ -862,7 +1074,7 @@ the Tribunal, where the evidence before it enables it to do so, shall indicate i
 the Tribunal may,—
 
 - (d) on the application of the applicant's insurer, strike out the claim; or
-- (e) if the parties so agree, order that the proceedings be transferred to a District Court in its ordinary civil jurisdiction.
+- (e) if the parties so agree, order that the proceedings be transferred to the District Court in its ordinary civil jurisdiction.
 
 (2) In striking out a claim pursuant to subsection (1), or in ordering the transfer of a claim pursuant to that subsection, the Tribunal may require the applicant's insurer to give a written undertaking that—
 
@@ -880,11 +1092,18 @@ the Tribunal may,—
 
 (4) Any provision in any agreement (including one made before the commencement of this Act) that is inconsistent with any provision of this section or of [sections 28 to 33](#DLM133673), or that purports to exclude, modify, or restrict the operation of any such provision, shall be of no effect.
 
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 34(1)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM133680"></a>
 
 #### 35 Insured respondent to notify insurer
 
-(1) This section applies to any claim lodged in a Tribunal, or transferred to a Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), that is against a respondent who, if the claim were successful, might be entitled to be indemnified (in whole or in part) in respect of that claim by any insurer (in this section referred to as the respondent's insurer).
+(1) This section applies to any claim lodged in the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), that is against a respondent who, if the claim were successful, might be entitled to be indemnified (in whole or in part) in respect of that claim by any insurer (in this section referred to as the respondent's insurer).
 
 (2) Where any respondent receives notice of a claim to which this section applies, the respondent shall, as soon as practicable after receiving such notice, notify the respondent's insurer of that claim.
 
@@ -892,9 +1111,17 @@ the Tribunal may,—
 
 (4) Where, pursuant to subsection (3), the Tribunal ascertains that the respondent has not notified the respondent's insurer of the claim, the Tribunal may adjourn the proceedings, and upon such adjournment the Registrar shall forthwith notify the respondent's insurer of the claim.
 
-(5) Where a claim is made in the course of any proceedings before a Tribunal, the Tribunal shall ascertain whether the claim is a claim to which this section applies, and if so, may adjourn the proceedings, and upon such adjournment the Registrar shall notify the respondent's insurer of that claim.
+(5) Where a claim is made in the course of any proceedings before the Tribunal, the Tribunal shall ascertain whether the claim is a claim to which this section applies, and if so, may adjourn the proceedings, and upon such adjournment the Registrar shall notify the respondent's insurer of that claim.
 
-(6) Where a claim to which this section applies is made in any proceedings before a Tribunal, the Tribunal or a Registrar shall, on the application of any insurer who is entitled, under this section, to be notified of that claim, order that the insurer be joined as a party to those proceedings.
+(6) Where a claim to which this section applies is made in any proceedings before the Tribunal, the Tribunal or a Registrar shall, on the application of any insurer who is entitled, under this section, to be notified of that claim, order that the insurer be joined as a party to those proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 35(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 35(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Transfer of proceedings
 
@@ -902,19 +1129,16 @@ the Tribunal may,—
 
 #### 36 Transfer of proceedings to District Court, etc
 
-(1) Where any proceedings have been commenced in, or transferred under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686) to, a Tribunal, and the Tribunal has no jurisdiction to hear and determine those proceedings, the Tribunal may, instead of striking out the proceedings, order that they be transferred to a District Court in its ordinary civil jurisdiction.
+(1) Where any proceedings have been commenced in, or transferred under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686) to, the Tribunal, and the Tribunal has no jurisdiction to hear and determine those proceedings, the Tribunal may, instead of striking out the proceedings, order that they be transferred to the District Court in its ordinary civil jurisdiction.
 
-(2) Where any proceedings have been commenced in, or transferred under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686) to, a Tribunal, the Tribunal or a Registrar may, on the application of a party (other than an insurer who has become a party to those proceedings pursuant to [section 28(4) or (5)](#DLM133673) or [section 29(3)](#DLM133674) or [section 35(6)](#DLM133680)) or of the Tribunal's or that Registrar's own motion, order that the proceedings be transferred to a District Court in its ordinary civil jurisdiction if, in the opinion of the Tribunal or that Registrar, the proceedings would more properly be determined in a District Court.
+(2) Where any proceedings have been commenced in, or transferred under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686) to, an office of the Tribunal, the Tribunal or a Registrar may, on the application of a party (other than an insurer who has become a party to those proceedings pursuant to [section 28(4) or (5)](#DLM133673) or [section 29(3)](#DLM133674) or [section 35(6)](#DLM133680)) or of the Tribunal's or that Registrar's own motion, order that the proceedings be transferred to the District Court in its ordinary civil jurisdiction if, in the opinion of the Tribunal or that Registrar, the proceedings would more properly be determined in the District Court.
 
-(3) Where any proceedings have been commenced in, or transferred under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686) to, a Tribunal (in this subsection referred to as the original Tribunal), and those proceedings—
+(3) The Tribunal may order that proceedings commenced in, or transferred to, the Tribunal may be transferred to a Motor Vehicle Disputes Tribunal specified by it if the proceedings—
 
-- (a) *\[Repealed\]*
-- (b) are within the jurisdiction of a Motor Vehicle Disputes Tribunal constituted under [section 82](../2003/12-motor-vehicle-sales-act-2003.md#DLM188856) of the Motor Vehicles Sales Act 2003; and
-- (c) would, in the opinion of the original Tribunal, more properly be determined by a Motor Vehicle Disputes Tribunal,—
+- (a) are within the jurisdiction of a Motor Vehicle Disputes Tribunal constituted under [section 82](../2003/12-motor-vehicle-sales-act-2003.md#DLM188856) of the Motor Vehicle Sales Act 2003; and
+- (b) would, in the opinion of the Tribunal, more properly be determined by a Motor Vehicle Disputes Tribunal.
 
-the original Tribunal may, on the application of a party or of its own motion, order that the proceedings be transferred to a Motor Vehicle Disputes Tribunal specified by it.
-
-(4) Any order made by a Tribunal under subsection (3) is to be treated as if it were an application filed at the office of the Motor Vehicle Disputes Tribunal.
+(4) Any order made by the Tribunal under subsection (3) is to be treated as if it were an application filed at the office of the Motor Vehicle Disputes Tribunal.
 
 (5) The Tribunal shall not make an order under subsection (1) or subsection (2) in respect of a claim if any agreement of a kind described in [section 16(2)](#DLM133654) requires that the claim be submitted to arbitration.
 
@@ -922,9 +1146,11 @@ the original Tribunal may, on the application of a party or of its own motion, o
 
 <details><summary>Amendment history</summary>
 
-- Section 36(3)(a): repealed, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Section 36(3)(b): amended, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 36(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 36(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 36(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 36(4): substituted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 36(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -932,13 +1158,21 @@ the original Tribunal may, on the application of a party or of its own motion, o
 
 #### 37 Transfer of proceedings from District Court, etc
 
-(1) Where proceedings within the jurisdiction of a Tribunal have been commenced in a District Court before a claim in respect of the same issues between the same parties has been lodged in a Tribunal, or transferred to a Tribunal under this section, a District Court Judge or Registrar may, on the application of either party or of that Judge's or that Registrar's own motion, order that the proceedings be transferred to a Tribunal.
+(1) Where proceedings within the jurisdiction of the Tribunal have been commenced in the District Court before a claim in respect of the same issues between the same parties has been lodged in the Tribunal, or transferred to the Tribunal under this section, a District Court Judge or Registrar may, on the application of either party or of that Judge's or that Registrar's own motion, order that the proceedings be transferred to the Tribunal.
 
-(2) Where proceedings within the jurisdiction of a Tribunal have been commenced in the High Court before a claim in respect of the same issues between the same parties has been lodged in a Tribunal, or transferred to a Tribunal under this section, that court or a Judge of that court may, on the application of either party or of its or that Judge's own motion, order that the proceedings be transferred to a Tribunal.
+(2) Where proceedings within the jurisdiction of the Tribunal have been commenced in the High Court before a claim in respect of the same issues between the same parties has been lodged in the Tribunal, or transferred to the Tribunal under this section, that court or a Judge of that court may, on the application of either party or of its or that Judge's own motion, order that the proceedings be transferred to the Tribunal.
 
-(3) A Tribunal to which proceedings are transferred under subsection (1) or subsection (2) may have regard to any notes of evidence transmitted to it and it shall not be necessary for that evidence to be given again in the Tribunal unless the Tribunal so requires.
+(3) The Tribunal to which proceedings are transferred under subsection (1) or subsection (2) may have regard to any notes of evidence transmitted to it and it shall not be necessary for that evidence to be given again in the Tribunal unless the Tribunal so requires.
 
 1976 No 35 s 23
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Hearings
 
@@ -958,13 +1192,13 @@ the original Tribunal may, on the application of a party or of its own motion, o
 - (d) a minor, or other person under disability:
 - (e) any other person, if the Tribunal is satisfied that for sufficient cause that person is unable to appear in person or is unable to present his or her case adequately.
 
-(4) Where a representative of a party is proposed for a Tribunal's approval, the Tribunal shall satisfy itself that the person proposed has sufficient knowledge of the case and sufficient authority to bind the party.
+(4) Where a representative of a party is proposed for the Tribunal's approval, the Tribunal shall satisfy itself that the person proposed has sufficient knowledge of the case and sufficient authority to bind the party.
 
-(5) A Tribunal may permit any person nominated by a party to be present at the hearing and to assist the party in the presentation of his or her case if it appears to the Tribunal to be proper in all the circumstances to so permit, and the Tribunal approves such person.
+(5) The Tribunal may permit any person nominated by a party to be present at the hearing and to assist the party in the presentation of his or her case if it appears to the Tribunal to be proper in all the circumstances to so permit, and the Tribunal approves such person.
 
-(6) No person approved by a Tribunal under subsection (5) shall be entitled to be heard at the hearing, and the Tribunal may exclude any such person from the hearing at any time.
+(6) No person approved by the Tribunal under subsection (5) shall be entitled to be heard at the hearing, and the Tribunal may exclude any such person from the hearing at any time.
 
-(7) A Tribunal shall not—
+(7) The Tribunal shall not—
 
 - (a) appoint under [section 27(2)(a)](#DLM133670); or
 - (b) approve as a representative under subsection (2) or subsection (3); or
@@ -975,43 +1209,69 @@ any person who is, or has been, enrolled as a barrister and solicitor, or who, i
 - (d) the person proposed for approval under subsection (3) is a person or one of the persons jointly liable or entitled with another or others; or
 - (e) the party seeking to be represented is a company and the person proposed for approval under subsection (3) is the majority shareholder of the company.
 
-(8) Where a Tribunal appoints any person under [section 27(2)(a)](#DLM133670) or approves any person under subsection (2) or subsection (3) or subsection (5) of this section, the Tribunal may impose in respect of any such appointment or approval such conditions as it considers necessary to ensure that any other party to the proceedings is not substantially disadvantaged by that appointment or approval.
+(8) Where the Tribunal appoints any person under [section 27(2)(a)](#DLM133670) or approves any person under subsection (2) or subsection (3) or subsection (5) of this section, the Tribunal may impose in respect of any such appointment or approval such conditions as it considers necessary to ensure that any other party to the proceedings is not substantially disadvantaged by that appointment or approval.
 
 1976 No 35 s 24; 1986 No 120 [s 93](../1986/120-residential-tenancies-act-1986.md#DLM95903)
+
+<details><summary>Amendment history</summary>
+
+- Section 38(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 38(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 38(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 38(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 38(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133689"></a>
 
 #### 39 Proceedings to be held in private
 
-(1) All proceedings before a Tribunal shall be held in private.
+(1) All proceedings before the Tribunal shall be held in private.
 
-(2) Nothing in subsection (1) shall prevent a Tribunal from hearing 2 or more claims together if it appears to the Tribunal that it would be convenient to the Tribunal and the parties to do so.
+(2) Nothing in subsection (1) shall prevent the Tribunal from hearing 2 or more claims together if it appears to the Tribunal that it would be convenient to the Tribunal and the parties to do so.
 
-(3) Notwithstanding subsection (1), a Tribunal may permit to be present at any proceedings a person who has a genuine and proper interest either in those proceedings or in the proceedings of Tribunals generally.
+(3) Notwithstanding subsection (1), the Tribunal may permit to be present at any proceedings a person who has a genuine and proper interest either in those proceedings or in the proceedings of the Tribunal generally.
 
 1976 No 35 s 25
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 39(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 39(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133690"></a>
 
 #### 40 Evidence
 
-(1) Evidence tendered to a Tribunal by or on behalf of a party to any proceedings need not be given on oath, but the Tribunal may at any stage of the proceedings require that such evidence, or any specified part of such evidence, be given on oath, whether orally or in writing.
+(1) Evidence tendered to the Tribunal by or on behalf of a party to any proceedings need not be given on oath, but the Tribunal may at any stage of the proceedings require that such evidence, or any specified part of such evidence, be given on oath, whether orally or in writing.
 
-(2) A Tribunal may, on its own initiative, seek and receive such other evidence and make such other investigations and inquiries as it thinks fit.
+(2) The Tribunal may, on its own initiative, seek and receive such other evidence and make such other investigations and inquiries as it thinks fit.
 
 (3) All evidence and information received or ascertained under subsection (2) shall be disclosed to every party, and every party shall be given an opportunity to comment on it.
 
-(4) A Tribunal may receive and take into account any relevant evidence or information, whether or not that evidence or information would normally be admissible in a court of law.
+(4) The Tribunal may receive and take into account any relevant evidence or information, whether or not that evidence or information would normally be admissible in a court of law.
 
 1976 No 35 s 26
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 40(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 40(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133691"></a>
 
 #### 41 Investigator may be appointed
 
-(1) A Tribunal may, if it thinks fit, appoint a person to inquire into, and report to it upon, any matter of fact having a bearing on any proceedings and may give such directions as to the nature, scope, and conduct of the inquiry as it thinks fit.
+(1) The Tribunal may, if it thinks fit, appoint a person to inquire into, and report to it upon, any matter of fact having a bearing on any proceedings and may give such directions as to the nature, scope, and conduct of the inquiry as it thinks fit.
 
-(2) Where, in any proceedings before a Tribunal, a person is appointed under subsection (1) to report to the Tribunal on any matter,—
+(2) Where, in any proceedings before the Tribunal, a person is appointed under subsection (1) to report to the Tribunal on any matter,—
 
 - (a) the Registrar shall ensure that a copy of the report is made available to every party to those proceedings as soon as practicable after it is presented to the Tribunal; and
 - (b) the hearing of those proceedings shall not begin or, as the case may require, resume until at least 10 days have elapsed after the date on which the report is made available to the parties.
@@ -1019,6 +1279,13 @@ any person who is, or has been, enrolled as a barrister and solicitor, or who, i
 (3) A person appointed under subsection (1) shall be paid, out of money appropriated by Parliament for the purpose, such fees and expenses as are fixed by the Registrar.
 
 1976 No 35 s 27
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 41(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133692"></a>
 
@@ -1034,7 +1301,7 @@ any person who is, or has been, enrolled as a barrister and solicitor, or who, i
 
 #### 43 Costs
 
-(1) Except as provided in this section, costs shall not be awarded against a party to any proceedings before a Tribunal.
+(1) Except as provided in this section, costs shall not be awarded against a party to any proceedings before the Tribunal.
 
 (2) Where, in the opinion of the Tribunal, a claim made by a party is frivolous or vexatious, it may, subject to any rules made under this Act, order that party to pay—
 
@@ -1043,31 +1310,48 @@ any person who is, or has been, enrolled as a barrister and solicitor, or who, i
 
 (3) Where, in the opinion of the Tribunal, any party has—
 
-- (a) lodged a claim knowing that the claim is not within the jurisdiction of a Tribunal; or
+- (a) lodged a claim knowing that the claim is not within the jurisdiction of the Tribunal; or
 - (b) unnecessarily prolonged any proceedings by engaging in conduct intended to impede the prompt resolution of the proceedings,—
 
 the Tribunal may, subject to any rules made under this Act, order that party to pay to any other party the costs, or part of the costs, of that other party in connection with the proceedings.
 
 (4) Where—
 
-- (a) any proceedings within the jurisdiction of a Tribunal have been commenced in a District Court; and
-- (b) those proceedings have been transferred to a Tribunal under [section 37(1)](#DLM133686); and
-- (c) the Tribunal is satisfied that those proceedings were commenced in that court and not in a Tribunal on account of any act or omission of any party to those proceedings that was intended or likely to induce the party who commenced those proceedings to believe that the proceedings were not within the jurisdiction of a Tribunal,—
+- (a) any proceedings within the jurisdiction of the Tribunal have been commenced in the District Court; and
+- (b) those proceedings have been transferred to the Tribunal under [section 37(1)](#DLM133686); and
+- (c) the Tribunal is satisfied that those proceedings were commenced in that court and not in the Tribunal on account of any act or omission of any party to those proceedings that was intended or likely to induce the party who commenced those proceedings to believe that the proceedings were not within the jurisdiction of the Tribunal,—
 
 the Tribunal may order the first-mentioned party to pay to the party who commenced the proceedings—
 
 - (d) the fee paid by the latter party in respect of the filing of those proceedings in the District Court; and
-- (e) any solicitor's costs incurred by the latter party in respect of the preparation of the documents necessary for the filing of those proceedings, which costs shall not exceed the amount prescribed in relation to that matter under rules made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+- (e) any solicitor's costs incurred by the latter party in respect of the preparation of the documents necessary for the filing of those proceedings, which costs shall not exceed the amount prescribed in relation to that matter under rules made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
 1976 No 35 s 29
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(4)(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(4)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(4)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(4)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133694"></a>
 
 #### 44 Procedure where no provision made
 
-Subject to this Act and to any rules made under this Act, a Tribunal shall adopt such procedure as it thinks best suited to the ends of justice.
+Subject to this Act and to any rules made under this Act, the Tribunal shall adopt such procedure as it thinks best suited to the ends of justice.
 
 1976 No 35 s 30
+
+<details><summary>Amendment history</summary>
+
+- Section 44: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Enforcement of orders
 
@@ -1075,9 +1359,9 @@ Subject to this Act and to any rules made under this Act, a Tribunal shall adopt
 
 #### 45 Enforcement of orders except work orders
 
-(1) Every order made by a Tribunal requiring a party to pay money or deliver specific property to another party shall be deemed to be an order of the District Court of which the Tribunal is a division, and, subject to this section, may be enforced accordingly.
+(1) Every order made by the Tribunal requiring a party to pay money or deliver specific property to another party is taken to be an order of the District Court and, subject to this section, may be enforced accordingly.
 
-(2) Where application is made to a District Court for the issue of any process to enforce an order provided for by [section 19(3)](#DLM133657) (requiring a party to pay money to another as an alternative to compliance with a work order), the Registrar shall give notice of the application to the party against whom enforcement is sought.
+(2) Where application is made to the District Court for the issue of any process to enforce an order provided for by [section 19(3)](#DLM133657) (requiring a party to pay money to another as an alternative to compliance with a work order), the Registrar shall give notice of the application to the party against whom enforcement is sought.
 
 (3) If that party does not file in the court, within the period prescribed for so doing, a notice of objection in the prescribed form, the order may, after the expiry of that period, be enforced pursuant to subsection (1).
 
@@ -1086,6 +1370,13 @@ Subject to this Act and to any rules made under this Act, a Tribunal shall adopt
 (5) If the party against whom enforcement is sought files the notice referred to in subsection (3) within the prescribed time, the Registrar shall refer the matter to the Tribunal to be heard and determined under [section 46(2)](#DLM133697).
 
 1976 No 35 s 31(1)–(5)
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 45(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM133697"></a>
 
@@ -1112,11 +1403,11 @@ the party in whose favour the work order was made may, instead of applying to th
 
 #### 47 Enforcement of agreed settlements
 
-(1) Where a term of an agreed settlement approved by a Tribunal under [section 18(3)](#DLM133656) provides for a party to pay money or deliver specific property to another party, that term shall be deemed to be an order of the District Court of which the Tribunal is a division, and may be enforced accordingly.
+(1) Where a term of an agreed settlement approved by the Tribunal under [section 18(3)](#DLM133656) provides for a party to pay money or deliver specific property to another party, that term is taken to be an order of the District Court and, subject to this section, may be enforced accordingly.
 
 (2) Where—
 
-- (a) a term of an agreed settlement approved by a Tribunal under [section 18(3)](#DLM133656) provides for a party to make good a defect in any property, or a deficiency in the performance of services, by doing such work or attending to such matters (including the replacement of any property) as may be specified in the agreement; and
+- (a) a term of an agreed settlement approved by the Tribunal under [section 18(3)](#DLM133656) provides for a party to make good a defect in any property, or a deficiency in the performance of services, by doing such work or attending to such matters (including the replacement of any property) as may be specified in the agreement; and
 - (b) a party who would benefit by the enforcement of that term considers that the term has not been complied with by the other party,—
 
 the party who would benefit by the enforcement of the term may lodge in the Tribunal a request in the prescribed form for that term to be enforced.
@@ -1126,16 +1417,24 @@ the party who would benefit by the enforcement of the term may lodge in the Trib
 - (a) if the parties so agree, vary the term of the agreed settlement that is sought to be enforced, or any other term of that settlement:
 - (b) strike out the term of the agreed settlement that is sought to be enforced and, subject to [section 19(4)](#DLM133657), order the party against whom enforcement of the term is sought to pay money to the party seeking to enforce it.
 
+<details><summary>Amendment history</summary>
+
+- Section 47(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 47(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM133699"></a>
 
 #### 48 No filing fee payable
 
-Notwithstanding [section 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, no filing fee shall be payable by a person who, pursuant to [section 45(1)](#DLM133696) or [section 47(1)](#DLM133698), seeks to enforce an order or a term of an agreed settlement, but any fee that would otherwise be payable therefor shall be recoverable from the opposite party for the credit of a Crown Bank Account.
+Notwithstanding [section 219](../2016/49-district-court-act-2016.md#DLM6942616) of the District Court Act 2016, no filing fee shall be payable by a person who, pursuant to [section 45(1)](#DLM133696) or [section 47(1)](#DLM133698), seeks to enforce an order or a term of an agreed settlement, but any fee that would otherwise be payable therefor shall be recoverable from the opposite party for the credit of a Crown Bank Account.
 
 1976 No 35 s 31(6)
 
 <details><summary>Amendment history</summary>
 
+- Section 48: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 48: amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -1148,13 +1447,13 @@ Notwithstanding [section 113](https://github.com/joshmcarthur/nz-legislation/blo
 
 #### 49 Rehearings
 
-(1) Subject to subsection (2), a Tribunal may, upon the application of a party to any proceedings, order the rehearing of a claim, to be had upon such terms as it thinks fit.
+(1) Subject to subsection (2), the Tribunal may, upon the application of a party to any proceedings, order the rehearing of a claim, to be had upon such terms as it thinks fit.
 
 (2) A rehearing may be ordered under subsection (1) only—
 
 - (a) where an order has been made under [section 18(8)](#DLM133656); or
 - (b) where an order has been made under [section 46(2)](#DLM133697) or [section 47(3)(b)](#DLM133698), or a term of an agreed settlement has been varied under section 47(3)(a), and, in all such cases, shall be limited to rehearing the enforcement proceedings taken under those sections; or
-- (c) where an agreed settlement has been approved by a Tribunal under [section 18(3)](#DLM133656) and, after the hearing, a party to the settlement discovers facts directly relevant to the dispute that could not, with reasonable diligence, have been obtained before the hearing and that, if known at the time, would have had a bearing on whether that party agreed to the settlement.
+- (c) where an agreed settlement has been approved by the Tribunal under [section 18(3)](#DLM133656) and, after the hearing, a party to the settlement discovers facts directly relevant to the dispute that could not, with reasonable diligence, have been obtained before the hearing and that, if known at the time, would have had a bearing on whether that party agreed to the settlement.
 
 (3) Every application for a rehearing shall be made within 28 days after the Tribunal's order (or, in the case of an agreed settlement, the Tribunal's approval of the settlement or the variation of a term of that settlement under [section 47(3)(a)](#DLM133698), as the case may require) or within such further time as the Tribunal may, on application, allow, and shall be served upon the other parties to the proceedings.
 
@@ -1169,11 +1468,18 @@ Notwithstanding [section 113](https://github.com/joshmcarthur/nz-legislation/blo
 
 1976 No 35 s 33
 
+<details><summary>Amendment history</summary>
+
+- Section 49(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 49(2)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM134102"></a>
 
 #### 50 Appeals
 
-(1) Any party to proceedings before a Tribunal may appeal to a District Court against an order made by the Tribunal under [section 18(8)](#DLM133656) or [section 46(2)](#DLM133697) or [section 47(3)(b)](#DLM133698), or against the approval by the Tribunal of an agreed settlement under section 18(3), or against the variation of a term of an agreed settlement under section 47(3)(a), on the grounds that—
+(1) Any party to proceedings before the Tribunal may appeal to the District Court against an order made by the Tribunal under [section 18(8)](#DLM133656) or [section 46(2)](#DLM133697) or [section 47(3)(b)](#DLM133698), or against the approval by the Tribunal of an agreed settlement under section 18(3), or against the variation of a term of an agreed settlement under section 47(3)(a), on the grounds that—
 
 - (a) the proceedings were conducted by the Referee; or
 - (b) an inquiry was carried out by an Investigator—
@@ -1185,7 +1491,7 @@ in a manner that was unfair to the appellant and prejudicially affected the resu
 - (a) the Referee fails to have regard to any provision of any enactment that is brought to the attention of the Referee at the hearing; and
 - (b) as a result of that failure, the result of the proceedings is unfair to the appellant.
 
-(3) An appeal shall be brought by a party by the filing of a notice of appeal, in the prescribed form, in the District Court of which the Tribunal is a division, within 28 days of the making or giving of the order or approval or variation appealed against, or within such further time as a District Court Judge may, on application, allow.
+(3) An appeal shall be brought by a party by the filing of a notice of appeal, in the prescribed form, in the District Court within 28 days of the making or giving of the order or approval or variation appealed against, or within such further time as a District Court Judge may, on application, allow.
 
 (4) As soon as practicable after such notice of appeal has been filed, the Registrar shall lodge a copy of the notice in the Tribunal's records relating to the proceedings.
 
@@ -1197,13 +1503,20 @@ in a manner that was unfair to the appellant and prejudicially affected the resu
 
 1976 No 35 s 34
 
+<details><summary>Amendment history</summary>
+
+- Section 50(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 50(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM134103"></a>
 
 #### 51 Referee or Investigator to furnish report
 
 (1) Within 28 days after the notice of appeal has been lodged in the Tribunal's records under [section 50(4)](#DLM134102), the Referee who heard the proceedings and, where applicable, the Investigator, shall furnish to the Registrar a report on the manner in which the proceedings were, or where applicable the inquiry was, conducted and the reasons therefor.
 
-(2) A Referee shall keep a record of the proceedings of a Tribunal sufficient to enable that Referee, if required, to furnish a report under subsection (1), and an Investigator shall do likewise in relation to an inquiry conducted by that Investigator.
+(2) A Referee shall keep a record of the proceedings of the Tribunal sufficient to enable that Referee, if required, to furnish a report under subsection (1), and an Investigator shall do likewise in relation to an inquiry conducted by that Investigator.
 
 (3) Where, for any reason, the Referee who heard the proceedings or, where applicable, the Investigator, is unavailable to furnish the report, the report shall be compiled by the Registrar from such information as that Registrar is able to collect from the records of the Tribunal or otherwise.
 
@@ -1211,11 +1524,23 @@ in a manner that was unfair to the appellant and prejudicially affected the resu
 
 1976 No 35 s 35
 
+<details><summary>Amendment history</summary>
+
+- Section 51(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM134104"></a>
 
 #### 52 Right of audience
 
-For the avoidance of doubt, it is hereby declared that [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall apply in respect of the hearing of every appeal under [section 50](#DLM134102).
+For the avoidance of doubt, it is hereby declared that [section 107](../2016/49-district-court-act-2016.md#DLM6942415) of the District Court Act 2016 shall apply in respect of the hearing of every appeal under [section 50](#DLM134102).
+
+<details><summary>Amendment history</summary>
+
+- Section 52: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM134105"></a>
 
@@ -1224,7 +1549,7 @@ For the avoidance of doubt, it is hereby declared that [section 57](https://gith
 (1) On the hearing of the appeal a District Court Judge may—
 
 - (a) quash the order or the approval or the variation, as the case may be, and order a rehearing of the claim in the Tribunal on such terms as the Judge thinks fit; or
-- (b) quash the order or the approval or the variation, as the case may be, and transfer the proceedings to a District Court for hearing; or
+- (b) quash the order or the approval or the variation, as the case may be, and transfer the proceedings to the District Court for hearing; or
 - (c) dismiss the appeal.
 
 (2) In ordering a rehearing under subsection (1)(a), the Judge may give to the Tribunal such directions as the Judge thinks fit as to the conduct of the rehearing.
@@ -1232,6 +1557,12 @@ For the avoidance of doubt, it is hereby declared that [section 57](https://gith
 (3) An appeal under this section shall be heard by a District Court Judge in chambers and, subject to this Act and to any rules made under this Act, the procedure at any such hearing shall be such as the Judge may determine.
 
 1976 No 35 s 36
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM134106"></a>
 
@@ -1241,17 +1572,29 @@ For the avoidance of doubt, it is hereby declared that [section 57](https://gith
 
 #### 54 Want of form
 
-No proceedings of a Tribunal, or order or other document of a Tribunal shall be set aside or quashed for want of form.
+No proceedings of the Tribunal, or order or other document of the Tribunal shall be set aside or quashed for want of form.
 
 1976 No 35 s 37
+
+<details><summary>Amendment history</summary>
+
+- Section 54: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM134108"></a>
 
 #### 55 Registrar to provide assistance
 
-A Registrar shall ensure that assistance is reasonably available, either from that Registrar himself or herself, or from that Registrar's staff, to any person who seeks it in completing the forms required by this Act, or by any rules made under this Act, in relation to the lodging of a claim in a Tribunal, an application for a rehearing, an appeal against an order or approval or variation made or given by a Tribunal, or the enforcement of an order or an agreed settlement in the Tribunal or in a District Court.
+A Registrar shall ensure that assistance is reasonably available, either from that Registrar himself or herself, or from that Registrar's staff, to any person who seeks it in completing the forms required by this Act, or by any rules made under this Act, in relation to the lodging of a claim in the Tribunal, an application for a rehearing, an appeal against an order or approval or variation made or given by the Tribunal, or the enforcement of an order or an agreed settlement in the Tribunal or in the District Court.
 
 1976 No 35 s 38
+
+<details><summary>Amendment history</summary>
+
+- Section 55: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM134109"></a>
 
@@ -1259,18 +1602,23 @@ A Registrar shall ensure that assistance is reasonably available, either from th
 
 (1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
-- (a) wilfully assaults, insults, or obstructs a Referee, or any witness or any officer of a Tribunal during a sitting of a Tribunal or while a Referee, a witness, or an officer is going to, or returning from, a sitting of a Tribunal; or
-- (b) wilfully assaults, insults, or obstructs any person in attendance at a sitting of a Tribunal; or
-- (c) wilfully interrupts, or otherwise misbehaves at, a sitting of a Tribunal; or
-- (d) wilfully and without lawful excuse disobeys any order or direction of a Tribunal (other than an order mentioned in [section 18(3)](#DLM133656) or section 18(8) or [section 46(2)](#DLM133697) or [section 47(3)(b)](#DLM133698)) in the course of the hearing of any proceedings.
+- (a) wilfully assaults, insults, or obstructs a Referee, or any witness or any officer of the Tribunal during a sitting of the Tribunal or while a Referee, a witness, or an officer is going to, or returning from, a sitting of the Tribunal; or
+- (b) wilfully assaults, insults, or obstructs any person in attendance at a sitting of the Tribunal; or
+- (c) wilfully interrupts, or otherwise misbehaves at, a sitting of the Tribunal; or
+- (d) wilfully and without lawful excuse disobeys any order or direction of the Tribunal (other than an order mentioned in [section 18(3)](#DLM133656) or section 18(8) or [section 46(2)](#DLM133697) or [section 47(3)(b)](#DLM133698)) in the course of the hearing of any proceedings.
 
-(2) A Referee may order the exclusion from a sitting of a Tribunal of any person whose behaviour, in the opinion of the Referee, constitutes an offence against subsection (1), whether or not such person is charged with the offence; and any Registrar, or officer under a Registrar's control, or constable may take such steps as are reasonably necessary to enforce such exclusion.
+(2) A Referee may order the exclusion from a sitting of the Tribunal of any person whose behaviour, in the opinion of the Referee, constitutes an offence against subsection (1), whether or not such person is charged with the offence; and any Registrar, or officer under a Registrar's control, or constable may take such steps as are reasonably necessary to enforce such exclusion.
 
 1976 No 35 s 39
 
 <details><summary>Amendment history</summary>
 
 - Section 56(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 56(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 56(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 56(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 56(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1278,9 +1626,15 @@ A Registrar shall ensure that assistance is reasonably available, either from th
 
 #### 57 Publication of orders
 
-The Registrar shall cause to be published, in such manner as the Minister from time to time directs, such particulars relating to proceedings in Tribunals as the Minister specifies in the direction.
+The Registrar shall cause to be published, in such manner as the Minister from time to time directs, such particulars relating to proceedings in the Tribunal as the Minister specifies in the direction.
 
 1976 No 35 s 40
+
+<details><summary>Amendment history</summary>
+
+- Section 57: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM134111"></a>
 
@@ -1288,11 +1642,11 @@ The Registrar shall cause to be published, in such manner as the Minister from t
 
 (1) A Referee, in the performance of his or her duties under this Act, shall have and enjoy the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under [sections 4A to 4F](../1957/89-justices-of-the-peace-act-1957.md#DLM5344702) of the Justices of the Peace Act 1957.
 
-(2) For the avoidance of doubt as to the privileges and immunities of Referees, parties, representatives, and witnesses in the proceedings of a Tribunal it is hereby declared that such proceedings are judicial proceedings.
+(2) For the avoidance of doubt as to the privileges and immunities of Referees, parties, representatives, and witnesses in the proceedings of the Tribunal it is hereby declared that such proceedings are judicial proceedings.
 
 (3) The privileges and immunities referred to in subsection (2) shall extend and apply to—
 
-- (a) a Tribunal acting under [section 40(2)](#DLM133690); and
+- (a) the Tribunal acting under [section 40(2)](#DLM133690); and
 - (b) an Investigator acting under [section 41](#DLM133691); and
 - (c) a person who gives information, or makes any statement, to the Investigator or Tribunal on any such occasion.
 
@@ -1301,6 +1655,8 @@ The Registrar shall cause to be published, in such manner as the Minister from t
 <details><summary>Amendment history</summary>
 
 - Section 58(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 58(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 58(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1324,33 +1680,33 @@ A Referee, while acting as such, is an employee employed by the Crown for the pu
 
 (1) The Governor-General may from time to time, by Order in Council, make rules—
 
-- (a) regulating the practice and procedure of Tribunals:
+- (a) regulating the practice and procedure of the Tribunal:
 - (b) prescribing such things (including fees) as are required by this Act to be prescribed:
 - (c) prescribing such matters as are necessary for carrying out the provisions of this Act.
 
 (2) Without limiting the generality of subsection (1), rules may be made providing for the following:
 
 - (a) the criteria and procedures for assessing candidates for recommendation for appointment or reappointment as Principal Disputes Referee or as Referees:
-- (b) the keeping of records by Tribunals and the form of such records:
-- (c) the form of documents to be issued by Tribunals and the sealing of such documents:
+- (b) the keeping of records by the Tribunal and the form of such records:
+- (c) the form of documents to be issued by the Tribunal and the sealing of such documents:
 - (d) the form and content of documents to be used by parties and intending parties, and the service of documents and the giving of notices by such persons:
-- (e) the functions, powers, and duties of Tribunals and Registrars in relation to—
+- (e) the functions, powers, and duties of the Tribunal and Registrars in relation to—
   - (i) the service of documents and giving of notices:
   - (ii) the enlargement of dates of hearing:
   - (iii) the adjournment of proceedings:
   - (iv) the reports of Investigators:
 - (f) the withdrawal and amendment of claims:
 - (g) the summonsing of witnesses, and the payment of witnesses from public funds or otherwise:
-- (ga) the giving of evidence to Tribunals, including the giving of evidence from a distance (for example by video link or telephone conference):
+- (ga) the giving of evidence to the Tribunal, including the giving of evidence from a distance (for example by video link or telephone conference):
 - (h) the commission of offences by, and punishment of, persons who refuse to give evidence or obey a summons to witness:
 - (i) the functions, powers, and duties of Investigators:
 - (j) the costs that may be awarded under [section 43](#DLM133693):
 - (k) the transfer of proceedings—
-  - (i) from a District Court or the High Court to a Tribunal:
-  - (ii) from a Tribunal to a District Court or a Motor Vehicle Disputes Tribunal referred to in [section 36(3)](#DLM133682):
-  - (iii) from one Tribunal to another:
-- (l) the removal of orders of, or agreed settlements approved by, Tribunals into a District Court for enforcement:
-- (m) the searching of the records of Tribunals.
+  - (i) from the District Court or the High Court to the Tribunal:
+  - (ii) from the Tribunal to the District Court or a Motor Vehicle Disputes Tribunal referred to in [section 36(3)](#DLM133682):
+  - (iii) from one office of the Tribunal to another:
+- (l) the removal of orders of, or agreed settlements approved by, the Tribunal into the District Court for enforcement:
+- (m) the searching of the records of the Tribunal.
 
 (3) Notwithstanding [section 61](#DLM134118), rules made under this section may make particular provision for—
 
@@ -1361,8 +1717,16 @@ A Referee, while acting as such, is an employee employed by the Crown for the pu
 
 <details><summary>Amendment history</summary>
 
+- Section 60(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 60(2)(a): amended, on 3 July 1998, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 60(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 60(2)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 60(2)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 60(2)(ga): inserted, on 30 March 1995, by section 2 of the Disputes Tribunals Amendment Act 1995 (1995 No 8).
+- Section 60(2)(ga): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 60(2)(k): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 60(2)(l): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 60(2)(m): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1642,9 +2006,16 @@ Nothing in this Act shall limit or restrict the operation of the [Crown Proceedi
 
 <a id="DLM134170"></a>
 
-#### 83 References to Small Claims Tribunals, etc, deemed references to Disputes Tribunals
+#### 83 References to Small Claims Tribunals, etc, deemed references to Disputes Tribunal
 
-Every reference to a Small Claims Tribunal in any enactment (other than an enactment to which [sections 62 to 81](#DLM134121) apply or an enactment specified in [Schedule 2](#DLM3552014)) passed before the commencement of this section or in any document executed before that date, shall, after the commencement of this section, be deemed for all purposes to be a reference to a Disputes Tribunal established under this Act, and every reference to a Referee of a Small Claims Tribunal shall, after the commencement of this section, be deemed for all purposes to be a reference to a Referee of a Disputes Tribunal established under this Act.
+Every reference to a Small Claims Tribunal in any enactment (other than an enactment to which [sections 62 to 81](#DLM134121) apply or an enactment specified in [Schedule 2](#DLM3552014)) passed before the commencement of this section or in any document executed before that date, shall, after the commencement of this section, be deemed for all purposes to be a reference to the Disputes Tribunal established under this Act, and every reference to a Referee of a Small Claims Tribunal shall, after the commencement of this section, be deemed for all purposes to be a reference to a Referee of the Disputes Tribunal established under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 83 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 83: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM134171"></a>
 
@@ -1660,19 +2031,26 @@ Every reference to a Small Claims Tribunal in any enactment (other than an enact
 
 <a id="DLM134172"></a>
 
-## Schedule 1 Powers and jurisdiction of Disputes Tribunals
+## Schedule 1 Powers and jurisdiction of Disputes Tribunal
 
 [s 10(1A), (2)](#DLM133638)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: substituted, on 19 December 2002, by [section 8](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169832) of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Schedule 1 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
 <a id="DLM134177"></a>
 
-### Part 1 Enactments under which Disputes Tribunals may exercise powers
+### Part 1 Enactments under which Disputes Tribunal may exercise powers
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 [Contracts (Privity) Act 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/132-contracts-privity-act-1982.md)
 
@@ -1686,7 +2064,13 @@ Every reference to a Small Claims Tribunal in any enactment (other than an enact
 
 <a id="DLM134178"></a>
 
-### Part 2 Enactments that confer jurisdiction on Disputes Tribunals
+### Part 2 Enactments that confer jurisdiction on Disputes Tribunal
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052)
 
@@ -1761,7 +2145,7 @@ Motor Vehicle Securities Act 1989
 
 ### 1 General
 
-This is a reprint of the Disputes Tribunals Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Disputes Tribunal Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -1772,6 +2156,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [sections 257–261](../2016/49-district-court-act-2016.md#DLM6942674)
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
@@ -1793,8 +2179,6 @@ Arbitration Amendment Act 2007 (2007 No 94): [section 11](../2007/94-arbitration
 
 Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532)
 
-State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
-
 Motor Vehicle Sales Act 2003 (2003 No 12): [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945)
 
 Disputes Tribunals Amendment Act 2002 (2002 No 80)
@@ -1813,7 +2197,7 @@ Credit Contracts Amendment Act 1999 (1999 No 2): section 3
 
 Disputes Tribunals Amendment Act 1998 (1998 No 84)
 
-Department of Justice (Restructuring) Act 1995 (1995 No 39): [sections 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md), [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
+Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
 Disputes Tribunals Amendment Act 1995 (1995 No 8)
 
