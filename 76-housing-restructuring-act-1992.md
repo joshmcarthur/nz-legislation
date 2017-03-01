@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2016-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2016
+**Version as at:** 1 March 2017
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -3472,7 +3472,7 @@ A tenant may, in accordance with regulations made under [section 136](#DLM577285
 
 #### 135 Where appeal body established by regulations
 
-If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM5772851) establish a body to dispose of appeals under [sections 132 to 134](#DLM6091027), any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court and in that case,—
+If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM5772851) establish a body to dispose of appeals under [sections 132 to 134](#DLM6091027), any party to any appeal to the body who is dissatisfied with any determination of the body may appeal to the District Court and in that case,—
 
 - (a) within 14 days after the date of the determination, the appellant must—
   - (i) lodge a notice of appeal with the court; and
@@ -3483,6 +3483,7 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 135: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 135: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3503,7 +3504,7 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
 - (a) for the purposes of [section 133](#DLM6091028),—
   - (i) establishing a body to dispose of appeals under that section, prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
   - (ii) providing that such appeals are to be made to the Social Security Appeal Authority established by the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) as if they were appeals against decisions or determinations under that Act, and providing that [sections 12J to 12N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [section 12OA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), and [sections 12P to 12S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act apply, with or without modification, to the hearing and disposal of appeals; or
-  - (iii) providing, if the agency is not the Ministry, that such appeals are to be made to a District Court, and providing that the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals; or
+  - (iii) providing, if the agency is not the Ministry, that such appeals are to be made to the District Court, and providing that the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals; or
 - (b) providing for any other matters contemplated by the provisions of this Part (other than [sections 107 to 113](#DLM6090030)), necessary for their administration, or necessary for giving them full effect.
 
 (2) Any body established under subsection (1)(a)(i) is a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and every member of it is entitled to—
@@ -3519,6 +3520,7 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 136: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 136(1)(a)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4735,7 +4737,7 @@ A community housing provider may, in accordance with regulations made under [sec
 
 #### 186 Where appeal body established by regulations
 
-If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispose of appeals under [sections 183 to 188](#DLM6091713), any party to an appeal to the body who is dissatisfied with any determination of the body may appeal to a District Court and in that case,—
+If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispose of appeals under [sections 183 to 188](#DLM6091713), any party to an appeal to the body who is dissatisfied with any determination of the body may appeal to the District Court and in that case,—
 
 - (a) within 14 days after the date of the determination, the appellant must—
   - (i) lodge a notice of appeal with the court; and
@@ -4746,6 +4748,7 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 <details><summary>Amendment history</summary>
 
 - Section 186: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 186: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4756,7 +4759,7 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 (1) The Governor-General may, by Order in Council, make regulations—
 
 - (a) establishing a body to dispose of appeals under [section 184](#DLM6091714), prescribing how its members are to be appointed, and prescribing how it is to hear and dispose of appeals; or
-- (b) providing that such appeals are to be made to a District Court, and providing that the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals.
+- (b) providing that such appeals are to be made to the District Court, and providing that the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the rules of the District Court apply, with or without modification, to the hearing and disposal of appeals.
 
 (2) Any body established under subsection (1)(a) is a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and every member of it is entitled to—
 
@@ -4766,6 +4769,7 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 <details><summary>Amendment history</summary>
 
 - Section 187: inserted, on 28 November 2013, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 187(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -5671,6 +5675,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2016](../2016/5-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6737602) (2016 No 5)
 
