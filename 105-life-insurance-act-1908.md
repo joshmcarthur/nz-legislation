@@ -9,17 +9,15 @@ assent: "1908-08-04"
 
 # Life Insurance Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 4 August 1908
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate certain enactments of the General Assembly relating to life insurance
 
@@ -1249,11 +1247,12 @@ No policy shall become void by non-payment of premiums so long as the premiums a
 
 #### 66A Insurance by minor who is under the age of 10 years
 
-A minor who is under the age of 10 years may effect a policy on the minor's own life only if the effecting of the policy is in accordance with a contract approved under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969 by a District Court.
+A minor who is under the age of 10 years may effect a policy on the minor's own life only if the effecting of the policy is in accordance with a contract approved under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969 by the District Court.
 
 <details><summary>Amendment history</summary>
 
 - Sections 66A to 66D were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Section 66A: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1287,7 +1286,7 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
   - (ii) give discharges for the money payable under the policy:
   - (iii) dispose of the policy by will in accordance with [section 9](../2007/36-wills-act-2007.md#DLM413516) or [10](../2007/36-wills-act-2007.md#DLM413517) of the Wills Act 2007 or [section 2](../1969/40-wills-amendment-act-1969.md#DLM392342) of the Wills Amendment Act 1969 or [section 6](../1955/94-wills-amendment-act-1955.md#DLM293388) of the Wills Amendment Act 1955:
   - (iv) dispose of the policy or interest therein or deal with the same in any manner authorised by this Act:
-- (b) if under the age of 16 years, may, with the approval of a District Court, do, in relation to the policy, any of the things mentioned in subparagraphs (i), (ii), and (iv) of paragraph (a).
+- (b) if under the age of 16 years, may, with the approval of the District Court, do, in relation to the policy, any of the things mentioned in subparagraphs (i), (ii), and (iv) of paragraph (a).
 
 (2) Subsection (1) shall apply whether or not the policy was effected in the first place by the minor.
 
@@ -1306,6 +1305,7 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 
 - Sections 66A to 66D were inserted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
 - Section 66C(1)(a)(iii): substituted, on 1 November 2007, by [section 41](../2007/36-wills-act-2007.md#DLM413569) of the Wills Act 2007 (2007 No 36).
+- Section 66C(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Subsection (5) was repealed, as from 26 April 2005, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/16-minors-contracts-amendment-act-2005.md) Minors' Contracts Amendment Act 2005.
 
 </details>
@@ -1337,7 +1337,7 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 
 - (a) the parents or guardians of the minor, or one of them:
 - (b) a parent or guardian of the minor and the spouse of that parent or guardian, jointly:
-- (c) any person who has obtained the consent of a District Court to do so.
+- (c) any person who has obtained the consent of the District Court to do so.
 
 (2) Except as provided in subsection (1) of this section or in [section 66A](#DLM170344) or [section 66B](#DLM170346) or [section 67A](#DLM170357) of this Act or in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors' Contracts Act 1969, no person may effect a policy on the life of a minor who is under the age of 16 years.
 
@@ -1348,6 +1348,7 @@ A minor who is under the age of 10 years may effect a policy on the minor's own 
 - In paragraph (b) the words “or to any person to whom payment may be made under the provisions of subsection (2) of section 43B of the Administration Act 1952” were inserted, as from 1 January 1971, by [section 4(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) of the Administration Amendment Act 1964, and the words “or such person” were inserted by [section 4(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) of that Act. The reference to section 65 of the Administration Act 1969 was impliedly substituted, as from 3 November 1964, for section 43B of the Administration Act 1952 by the Administration Amendment Act 1964 (1964 No 24).
 - Paragraph (c) was amended, as from 23 November 1967, by section 2 Life Insurance Amendment Act 1967 (1967 No 90) by omitting the words “and the sum charged by the Registrar of Births and Deaths for each such certificate shall not exceed one shilling”.
 - Section 67 was substituted, as from 1 April 1986, by [section 9](../1985/117-insurance-law-reform-act-1985.md#DLM75993) Insurance Law Reform Act 1985 (1985 No 117).
+- Section 67(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1789,7 +1790,7 @@ Every company which makes default in complying with the requirements of this Par
 
 [s 43(1)](#DLM170306)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.eighth_gph.147_v1.jpg)
+![Small table with 10 columns](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.eighth_gph.147_v1.jpg)
 
 <a id="DLM170740"></a>
 
@@ -1985,7 +1986,7 @@ THE within policy has become vested in A B of  \_\_\_\_ , by virtue of \[*here s
 
 </details>
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_first_gph.162_v1.jpg)
+![Small table with 7 columns](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_first_gph.162_v1.jpg)
 
 <a id="DLM170771"></a>
 
@@ -1993,7 +1994,7 @@ THE within policy has become vested in A B of  \_\_\_\_ , by virtue of \[*here s
 
 [s 44(5)](#DLM170308)
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_second_gph.164_v1.jpg)
+![Small table with 9 columns](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_second_gph.164_v1.jpg)
 
 <a id="DLM170773"></a>
 
@@ -2008,7 +2009,7 @@ THE within policy has become vested in A B of  \_\_\_\_ , by virtue of \[*here s
 
 </details>
 
-![Image](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_third_gph.165_v1.jpg)
+![Small table with 4 columns](105-life-insurance-act-1908/act_nzl_pub.1908_105_end_sch.twenty_third_gph.165_v1.jpg)
 
 <a id="DLM170777"></a>
 
@@ -2115,19 +2116,19 @@ Every reference to section 25 of the principal Act that is in a trust deed at th
 
 </details>
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Life Insurance Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Life Insurance Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
