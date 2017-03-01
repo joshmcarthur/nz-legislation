@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 12 November 2003
 
@@ -4793,7 +4793,7 @@ If a regional council declines to register an exempt service or record in the re
 
 #### 141 Appeals to District Court
 
-(1) A person may appeal to a District Court against an adverse decision relating to that person if the person is an operator of an exempt service or a proposed exempt service that is the subject of the decision.
+(1) A person may appeal to the District Court against an adverse decision relating to that person if the person is an operator of an exempt service or a proposed exempt service that is the subject of the decision.
 
 (2) For the purposes of subsection (1), **adverse decision** means a decision of a regional council to—
 
@@ -4805,6 +4805,7 @@ If a regional council declines to register an exempt service or record in the re
 <details><summary>Amendment history</summary>
 
 - Section 141: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 141(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4812,15 +4813,17 @@ If a regional council declines to register an exempt service or record in the re
 
 #### 142 Procedure for appeals to District Court
 
-(1) An appeal under [section 141](#DLM5285448) must be brought, in accordance with the procedure under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) of the District Courts Rules 2009, no later than 20 working days after the date on which the appellant was notified under this Act of the decision appealed against or within any further period that the District Court may allow.
+(1) An appeal under [section 141](#DLM5285448) must be brought, in accordance with the procedure under [Part 18](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6119661) of the District Court Rules 2014, no later than 20 working days after the date on which the appellant was notified under this Act of the decision appealed against or within any further period that the District Court may allow.
 
-(2) Subject to subsection (1), an appeal must be made and determined in accordance with [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 and the rules of the District Court made under that Act.
+(2) Subject to subsection (1), an appeal must be made and determined in accordance with [Part 9](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM4874548) of the District Court Act 2016 and the rules of the District Court made under that Act.
 
 (3) Subject to [sections 144](#DLM5285451) and [145](#DLM5285452), the decision of the District Court on an appeal under [section 141](#DLM5285448) is final.
 
 <details><summary>Amendment history</summary>
 
 - Section 142: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 142(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 142(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4830,11 +4833,12 @@ If a regional council declines to register an exempt service or record in the re
 
 (1) Subject to subsection (2), a decision of a regional council appealed against under [section 141](#DLM5285448), [144](#DLM5285451), or [145](#DLM5285452) continues in force pending the determination of the appeal, and no person is excused from complying with a provision of this Act on the grounds that an appeal is pending.
 
-(2) Pending the outcome of an appeal, a District Court may suspend the regional council’s decision if the court is satisfied that public safety would not be compromised.
+(2) Pending the outcome of an appeal, the District Court may suspend the regional council’s decision if the court is satisfied that public safety would not be compromised.
 
 <details><summary>Amendment history</summary>
 
 - Section 143: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 143(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4844,12 +4848,12 @@ If a regional council declines to register an exempt service or record in the re
 
 (1) A party to an appeal under [section 141](#DLM5285448) who is dissatisfied with the decision of the District Court on the ground that it is erroneous in law may appeal to the High Court on that question of law.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 144: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 144(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 144(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -5576,6 +5580,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 17](../2016/104-statutes-amendment-act-2016.md#DLM6623832)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
