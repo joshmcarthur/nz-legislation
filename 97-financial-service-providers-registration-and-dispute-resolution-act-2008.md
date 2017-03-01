@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 29 September 2008
 
@@ -1525,19 +1525,22 @@ The purpose of this Part is to promote confidence in financial service providers
 
 (1) A member of an approved dispute resolution scheme must comply with the rules of the scheme.
 
-(2) On the application of the person responsible for the scheme, a District Court may make an order requiring a member of the scheme to do either or both of the following:
+(2) On the application of the person responsible for the scheme, the District Court may make an order requiring a member of the scheme to do either or both of the following:
 
 - (a) comply with the rules of the scheme:
 - (b) comply with a resolution of a complaint that constitutes a binding resolution under those rules (a **binding settlement**).
 
-(3) If a District Court is satisfied that the terms of a binding settlement of a complaint are manifestly unreasonable, the court's order under subsection (2) may modify the terms of the binding settlement.
+(3) If the District Court is satisfied that the terms of a binding settlement of a complaint are manifestly unreasonable, the court's order under subsection (2) may modify the terms of the binding settlement.
 
-(4) If an order requiring a member to comply with a binding settlement includes a requirement that the member pay an amount of money to a person, that order (or part of the order) may be enforced as if it were a judgment by a District Court for the payment of a sum of money.
+(4) If an order requiring a member to comply with a binding settlement includes a requirement that the member pay an amount of money to a person, that order (or part of the order) may be enforced as if it were a judgment by the District Court for the payment of a sum of money.
 
 <details><summary>Amendment history</summary>
 
 - Section 49F: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 49F(1): amended, on 1 July 2014, by [section 29](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109852) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 49F(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 49F(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 49F(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1547,13 +1550,14 @@ The purpose of this Part is to promote confidence in financial service providers
 
 (1) A member of an approved dispute resolution scheme who, knowing that the member is subject to an order made under [section 49F](#DLM3080336), fails to comply with the order, or fails to comply with the order within the time or in the manner required by the order, commits an offence and is liable on conviction to a fine not exceeding $200,000.
 
-(2) Nothing in this section applies to an order or part of an order of a District Court referred to in section [49F(4)](#DLM3080336).
+(2) Nothing in this section applies to an order or part of an order of the District Court referred to in section [49F(4)](#DLM3080336).
 
 <details><summary>Amendment history</summary>
 
 - Section 49G: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 49G(1): amended, on 1 July 2014, by [section 30](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109853) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 49G(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 49G(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2343,6 +2347,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2015](../2015/102-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6603202) (2015 No 102)
 
