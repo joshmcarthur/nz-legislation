@@ -10,7 +10,9 @@ gazetted: "2011-10-13"
 
 # Māori Land Court Rules 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/374/en/2011-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/374/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 10th day of October 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by Te Puni Kōkiri.
 
 Pursuant to [section 95](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290996) of Te Ture Whenua Maori Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Chief Judge of the Māori Land Court and at least 2 of the other members of the Rules Committee, makes the following rules.
 
@@ -1270,7 +1278,7 @@ If the Court considers that a person or a class of persons, whether or not joine
 
 (1) An affidavit, declaration, or affirmation required to be sworn or made for the purpose of an application under these rules may be sworn or made in New Zealand before any of the following persons:
 
-- (a) a Judge or Registrar of any court, including the District Court or any superior court:
+- (a) a Judge or Registrar of any court, including the District Court or any senior court:
 - (b) a Justice of the Peace:
 - (c) a Community Magistrate:
 - (d) subject to [rule 6.19(2)](#DLM4072964), a solicitor of the High Court.
@@ -1288,6 +1296,12 @@ If the Court considers that a person or a class of persons, whether or not joine
 - (g) a practising solicitor, lawyer, or attorney in the country where it is sworn or made.
 
 (4) A person listed in [rule 6.19(1) or (3)](#DLM4072964) before whom an affidavit, declaration, or affirmation is sworn or made must print beneath his or her signature his or her full name, occupation or qualification, and address, and affix his or her seal or stamp of office (if any).
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.19(1)(a): amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM4072133"></a>
 
@@ -4669,8 +4683,14 @@ Before me: \[*name, signature*\]
 
 |  |
 | --- |
-| \*Witness must be a Judge or Registrar of any court, including a District Court or any superior court, or a Justice of the Peace or a Community Magistrate, or a solicitor of the High Court other than a solicitor or member of a firm of solicitors engaged in the proceedings. *See* rule 6.19. |
+| \*Witness must be a Judge or Registrar of any court, including a District Court or any senior court, or a Justice of the Peace or a Community Magistrate, or a solicitor of the High Court other than a solicitor or member of a firm of solicitors engaged in the proceedings. *See* rule 6.19. |
 | †Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 7: amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM4073155"></a>
 
@@ -4767,8 +4787,14 @@ Before me: \[*name, signature*\]
 
 |  |
 | --- |
-| \*Witness must be a Judge or Registrar of any court, including a District Court or any superior court, or a Justice of the Peace or a Community Magistrate, or a solicitor of the High Court other than a solicitor or member of a firm of solicitors engaged in the proceedings. *See* [rule 6.19](#DLM4072964). |
+| \*Witness must be a Judge or Registrar of any court, including a District Court or any senior court, or a Justice of the Peace or a Community Magistrate, or a solicitor of the High Court other than a solicitor or member of a firm of solicitors engaged in the proceedings. *See* [rule 6.19](#DLM4072964). |
 | <sup>†</sup>Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 8: amended, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM4073156"></a>
 
@@ -6162,7 +6188,7 @@ The grounds on which I make this application are that—
 
 - the life tenant/joint tenant\* died on \[*date*\].
 - I wish/the life tenant wishes\* to surrender the life interest.
-- on \[*date*\], the life tenant remarried/entered into a civil union/entered into a de facto relationship as defined by section 2(d) of the Property Relationships Act 1976\*.
+- on \[*date*\], the life tenant remarried/entered into a civil union/entered into a de facto relationship as defined by [section 2(d)](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441012) of the Property Relationships Act 1976\*.
 
   |  |
   | --- |
@@ -8767,16 +8793,24 @@ If you have already paid a lawyer for work on the matter, please provide a copy 
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM4073202"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 December 2011, replace the [Maori Land Court Rules 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md), which are revoked. Provision is made under *[new rule 17.2](#DLM4073146)* for the continuation under the 1994 rules of proceedings commenced and pending or in progress at the date of commencement of these rules.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 October 2011.
 
-These rules are administered by Te Puni Kōkiri.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Māori Land Court Rules 2011 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
