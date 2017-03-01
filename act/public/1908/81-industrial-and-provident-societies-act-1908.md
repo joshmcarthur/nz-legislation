@@ -9,15 +9,15 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 4 August 1908
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-This Act is administered in the Ministry of Commerce.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 An Act to consolidate certain enactments of the General Assembly relating to industrial and provident societies
 
@@ -716,19 +716,21 @@ With respect to officers of registered societies having receipt or charge of mon
 
 With respect to disputes concerning registered societies the following provisions shall have effect:
 
-Every dispute between a member, or person claiming through a member or under the rules of a registered society, and the society or an officer thereof, shall be decided in manner directed by the rules of the society, if they contain any such directions, and the decision so made shall be binding and conclusive on all parties without appeal, and shall not be removable into any Court, or restrainable by injunction; and application for the enforcement thereof may be made to a District Court: Provided as follows:
+Every dispute between a member, or person claiming through a member or under the rules of a registered society, and the society or an officer thereof, shall be decided in manner directed by the rules of the society, if they contain any such directions, and the decision so made shall be binding and conclusive on all parties without appeal, and shall not be removable into any Court, or restrainable by injunction; and application for the enforcement thereof may be made to the District Court: Provided as follows:
 
 - (a) the parties to a dispute in a society may, by consent (unless the rules of the society expressly forbid), refer such dispute to the Registrar, who shall, with the consent of the Governor-General, hear and determine such dispute, and shall have power to order the expenses of determining the same to be paid either out of the funds of the society or by such parties to the dispute as he thinks fit; and such determination and order shall have the same effect and be enforceable in like manner as a decision made in the manner directed by the rules of the society:
 - (b) the Registrar to whom any dispute is referred may administer oaths, and may require the attendance of all parties concerned, and of witnesses, and the production of all books and documents relating to the matter in question; and any person refusing to attend, or to produce any documents, or to give evidence before the Registrar, shall be guilty of an offence against this Act:
-- (c) where the rules of a society direct that disputes shall be referred to Justices, the dispute shall be determined by a District Court:
-- (d) when the rules contain no direction as to disputes, or when no decision is made on a dispute within 40 days after application to the society for reference under its rules, the member or person aggrieved may apply to a District Court, which may hear and determine the matter in dispute:
+- (c) where the rules of a society direct that disputes shall be referred to Justices, the dispute shall be determined by the District Court:
+- (d) when the rules contain no direction as to disputes, or when no decision is made on a dispute within 40 days after application to the society for reference under its rules, the member or person aggrieved may apply to the District Court, which may hear and determine the matter in dispute:
 - (e) the Court or Registrar may at the request of either party state a case for the opinion of the High Court on any question of law, and may also grant to either party such discovery as to documents and otherwise, or such inspection of documents, as might be granted by any Court, such discovery to be made on behalf of the society by such officer of the same as such Court or Registrar determines.
 
 1877 No 11 s 13
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court” were substituted for the words “Magistrate's Court”, as from 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 12: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 12(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 12(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -1004,11 +1006,11 @@ Where a society is registered as a company, or amalgamates with, or transfers al
 
 #### 18 Procedure on application to District Court
 
-(1) Every application authorised or required to be made to a District Court for the settlement of disputes, or for any relief, direction, adjudication, or order, shall be made to such Court in a summary way.
+(1) Every application authorised or required to be made to the District Court for the settlement of disputes, or for any relief, direction, adjudication, or order, shall be made to such Court in a summary way.
 
-(2) Every District Court shall have power to entertain such application, and give such relief, and make such orders and directions in relation to the matter of such application as the case may require.
+(2) The District Court shall have power to entertain such application, and give such relief, and make such orders and directions in relation to the matter of such application as the case may require.
 
-(3) When the order of a District Court is for the payment of money, the same may be enforced in the same manner as the ordinary judgments or orders of such Court are enforced.
+(3) When the order of the District Court is for the payment of money, the same may be enforced in the same manner as the ordinary judgments or orders of such Court are enforced.
 
 (4) Where the order of such Court is for the doing of some act not being the payment of money, the Court may order the party to do such act, and that, in default of his doing it, he shall pay a certain sum of money; and, in case he refuses to do the act required upon demand, the sum of money mentioned in the order may then be recovered and enforced in the same manner as a judgment or order for debt or damages in such Court.
 
@@ -1016,7 +1018,9 @@ Where a society is registered as a company, or amalgamates with, or transfers al
 
 <details><summary>Amendment history</summary>
 
-- The words “District Court” were substituted for the words “Magistrate's Court”, as from 1 April 1980, pursuant to [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- Section 18(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 18(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 18(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1351,6 +1355,8 @@ This is an eprint of the Industrial and Provident Societies Act 1908 that incorp
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
