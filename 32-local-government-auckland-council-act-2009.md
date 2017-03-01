@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2016-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 22 September 2009
 
@@ -1811,17 +1811,20 @@ If work is urgent and necessary because of any defective equipment or other emer
 
 #### 70 Appeals by Auckland water organisation to District Court
 
-(1) An Auckland water organisation may appeal to a District Court against all or any of the conditions imposed under [section 65(2)](#DLM3338641) by the person who has jurisdiction over the road or land.
+(1) An Auckland water organisation may appeal to the District Court against all or any of the conditions imposed under [section 65(2)](#DLM3338641) by the person who has jurisdiction over the road or land.
 
 (2) An appeal must be made not later than 45 working days after the date of notification of the conditions imposed or within any further time that the District Court may allow.
 
-(3) In its determination of any appeal, a District Court may confirm, modify, or cancel any or all of the conditions imposed.
+(3) In its determination of any appeal, the District Court may confirm, modify, or cancel any or all of the conditions imposed.
 
-(4) The decision of a District Court in the determination of an appeal under this section is final.
+(4) The decision of the District Court in the determination of an appeal under this section is final.
 
 <details><summary>Amendment history</summary>
 
 - Section 70: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 70(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 70(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 70(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3342,6 +3345,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Local Government (Auckland Council) Amendment Act 2016](../2016/19-local-government-auckland-council-amendment-act-2016.md#DLM5947600) (2016 No 19)
 
