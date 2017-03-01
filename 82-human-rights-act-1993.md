@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2016-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 10 August 1993
 
@@ -2591,7 +2591,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 
 - (a) in proceedings before the Human Rights Review Tribunal alleging a breach of [Part 1A](#DLM304457), or alleging a breach of [Part 2](#DLM304467) by a person or body referred to in [section 3](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224799) of the New Zealand Bill of Rights Act 1990:
 - (b) in proceedings in any of the following courts in relation to proceedings of a kind referred to in paragraph (a) that are or have been before the Human Rights Review Tribunal:
-  - (i) a District Court:
+  - (i) the District Court:
   - (ii) the High Court:
   - (iii) the Court of Appeal:
   - (iv) the Supreme Court.
@@ -2605,6 +2605,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 <details><summary>Amendment history</summary>
 
 - Section 92G: inserted, on 1 January 2002, by [section 9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 92G(1)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 92G(1)(b)(iv): added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -2617,7 +2618,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 
 - (a) in proceedings before the Human Rights Review Tribunal; and
 - (b) in proceedings in any of the following courts in relation to proceedings that are or have been before the Human Rights Review Tribunal:
-  - (i) a District Court:
+  - (i) the District Court:
   - (ii) the High Court:
   - (iii) the Court of Appeal:
   - (iv) the Supreme Court.
@@ -2636,6 +2637,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 <details><summary>Amendment history</summary>
 
 - Section 92H: inserted, on 1 January 2002, by [section 9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 92H(1)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 92H(1)(b)(iv): added, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -2856,7 +2858,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 
 (1) Proceedings under [section 92B](#DLM304921) or [section 92E](#DLM304929) may be brought before the Human Rights Review Tribunal irrespective of the amount of damages claimed or the value of the property in respect of which any remedy is sought.
 
-(2) However, except as provided in [sections 92R to 92V](#DLM304968), the Tribunal must not award any damages or grant any remedy in any proceedings of that kind if the making of that award or the granting of that remedy would, because of the monetary limits contained in [sections 29 to 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, be beyond the jurisdiction of a District Court.
+(2) However, except as provided in [sections 92R to 92V](#DLM304968), the Tribunal must not award any damages or grant any remedy in any proceedings of that kind if the making of that award or the granting of that remedy would, because of the monetary limits contained in [sections 74 to 79](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016, be beyond the jurisdiction of the District Court.
 
 (3) For the purposes of subsection (2), if civil proceedings under [section 92B](#DLM304921) are brought on behalf of more than 1 complainant or, as the case may be, more than 1 aggrieved person, those proceedings must, for the purpose of applying any monetary limit under subsection (2), be treated as if each complainant or, as the case may be, each aggrieved person on whose behalf those proceedings are brought, were the plaintiff in a separate action against the defendant.
 
@@ -2865,6 +2867,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 <details><summary>Amendment history</summary>
 
 - Section 92Q: inserted, on 1 January 2002, by [section 9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 92Q(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2970,7 +2973,7 @@ The Human Rights Review Tribunal must refer the granting of a remedy in any proc
 
 #### 92V Abandonment to enable Tribunal to make award of damages
 
-(1) This section applies where the Tribunal would have jurisdiction in any proceedings under [section 92B](#DLM304921) or [section 92E](#DLM304929) to make an award of damages in accordance with [section 92M](#DLM304948) if the amount of the award were within the limit for the time being fixed by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (as applied by [section 92Q(2)](#DLM304965)).
+(1) This section applies where the Tribunal would have jurisdiction in any proceedings under [section 92B](#DLM304921) or [section 92E](#DLM304929) to make an award of damages in accordance with [section 92M](#DLM304948) if the amount of the award were within the limit for the time being fixed by [section 74(1)](../2016/49-district-court-act-2016.md#DLM6942370) of the District Court Act 2016 (as applied by [section 92Q(2)](#DLM304965)).
 
 (2) The Tribunal may make an award within that limit if the plaintiff abandons the excess.
 
@@ -2983,6 +2986,7 @@ The Human Rights Review Tribunal must refer the granting of a remedy in any proc
 <details><summary>Amendment history</summary>
 
 - Section 92V: inserted, on 1 January 2002, by [section 9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 92V(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3430,7 +3434,13 @@ The Tribunal must notify the Attorney-General promptly of the bringing of procee
 
 #### 112 Privileges and immunities
 
-Witnesses and counsel appearing before the Tribunal shall have the same privileges and immunities as witnesses and counsel have in proceedings in a District Court.
+Witnesses and counsel appearing before the Tribunal shall have the same privileges and immunities as witnesses and counsel have in proceedings in the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 112: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM305425"></a>
 
@@ -3464,11 +3474,12 @@ Witnesses and counsel appearing before the Tribunal shall have the same privileg
 
 any officer of the Tribunal, with or without the assistance of any constable or other person, may, in accordance with any order given by a member of the Tribunal, take the person into custody and detain him or her for a period expiring not later than 1 hour following the rising of the Tribunal, and the Chairperson may, if he or she thinks fit, by warrant under his or her hand, commit the person to prison for any period not exceeding 10 days or impose a fine not exceeding $1,500.
 
-(2) A warrant under subsection (1) may be filed in any District Court and shall then be enforceable as an order made by that court.
+(2) A warrant under subsection (1) may be filed in the District Court and shall then be enforceable as an order made by that court.
 
 <details><summary>Amendment history</summary>
 
 - Section 114(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 114(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -5104,6 +5115,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Human Rights Amendment Act 2016](../2016/28-human-rights-amendment-act-2016.md#DLM4097502) (2016 No 28)
 
