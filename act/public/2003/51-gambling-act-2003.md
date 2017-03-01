@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2016-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 18 September 2003
 
@@ -3520,13 +3520,20 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
 
 (2) An application for an order must be made to—
 
-- (a) the High Court if the net proceeds from class 4 gambling are, or are estimated to be, more than $200,000; or
-- (b) the District Court if the net proceeds from class 4 gambling are, or are estimated to be, $200,000 or less.
+- (a) the High Court if the net proceeds from class 4 gambling are, or are estimated to be, more than $350,000; or
+- (b) the District Court if the net proceeds from class 4 gambling are, or are estimated to be, $350,000 or less.
 
 (3) On application by the Secretary under this section, the High Court or the District Court may—
 
 - (a) make whatever orders are necessary to recover an amount improperly paid out, applied, or distributed; or
 - (b) order the application or distribution of an amount not yet applied or distributed.
+
+<details><summary>Amendment history</summary>
+
+- Section 112(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 112(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM208680"></a>
 
@@ -6066,12 +6073,13 @@ The following enactments apply to the Gambling Commission:
 
 (3) In this section, **apply for judicial review** means—
 
-- (a) to make an application for review of the decision under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972; or
+- (a) to make an application for review of the decision under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104); or
 - (b) to institute proceedings seeking any writ or order of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction, in respect of that decision.
 
 <details><summary>Amendment history</summary>
 
 - Section 235A: inserted, on 21 October 2015, by [section 28](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117656) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 235A(3)(a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -7729,10 +7737,7 @@ The explanatory note of regulations made under [section 319(1)](#DLM210257) must
 
 (2) The following formula is to be used to assist in estimating the proposed levy rates payable by gambling operators:
 
-|  |  |
-| --- | --- |
-| levy rate = | (((A × W1) + (B × W2)) × C) ± R |
-| D |  |
+levy rate = ({\[(A × W1) + (B × W2)\] × C} ± R) ÷ D
 
 where—
 
@@ -10329,6 +10334,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
