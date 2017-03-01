@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 30 October 2003
 
@@ -1394,12 +1394,12 @@ The disputes panel may conduct the dispute resolution in any manner it thinks fi
 
 (2) When the panel consults the parties on a proposal to exercise any of its powers under subsection (1), the panel must advise the parties of the effect and implications of the proposal.
 
-(3) If the panel refuses to hear, or to continue to hear, a dispute under subsection (1)(b), the panel must refer the dispute to the nearest District Court for hearing.
+(3) If the panel refuses to hear, or to continue to hear, a dispute under subsection (1)(b), the panel must refer the dispute to the nearest office of the District Court for hearing.
 
-(4) A District Court to which a dispute is referred under subsection (3)—
+(4) The District Court to which a dispute is referred under subsection (3)—
 
 - (a) must hear and determine the dispute as if it were a disputes panel, and has all the powers and duties of a disputes panel under this Act:
-- (b) in respect of any matter not otherwise provided for, may hear and determine the dispute in accordance with the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+- (b) in respect of any matter not otherwise provided for, may hear and determine the dispute in accordance with the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
 (5) The panel at its discretion may award costs for the hearing to the point that the panel refuses to continue to hear the dispute, and must take into account the conduct of the parties.
 
@@ -1409,6 +1409,9 @@ The disputes panel may conduct the dispute resolution in any manner it thinks fi
 
 <details><summary>Amendment history</summary>
 
+- Section 66(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 66(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 66(4)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 66(7): added, on 15 December 2005, by [section 7](../2005/113-retirement-villages-amendment-act-2005.md#DLM362601) of the Retirement Villages Amendment Act 2005 (2005 No 113).
 
 </details>
@@ -1504,9 +1507,15 @@ The matters that a disputes panel must take into account in deciding a dispute r
 (4) An order made by a disputes panel—
 
 - (a) has effect and is enforceable as if it were an order of—
-  - (i) the District Court if a District Court had jurisdiction to hear the dispute as a court of first instance; or
+  - (i) the District Court if the District Court had jurisdiction to hear the dispute as a court of first instance; or
   - (ii) the High Court in any other case:
 - (b) if it is an order to pay money, creates a judgment debt.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(4)(a)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM220933"></a>
 
@@ -1543,8 +1552,8 @@ Except in the case of a single member disputes panel, the death, resignation, or
 
 (2) The appeal is to—
 
-- (a) the nearest District Court if a District Court had jurisdiction to hear the dispute as a court of first instance; or
-- (b) in the case of a dispute referred to a District Court under [section 66(3)](#DLM220925), the High Court; or
+- (a) the District Court if the District Court had jurisdiction to hear the dispute as a court of first instance; or
+- (b) in the case of a dispute referred to the District Court under [section 66(3)](#DLM220925), the High Court; or
 - (c) the High Court in any other case.
 
 (3) The appeal must be heard by the court in accordance with the directions made by the court after the appeal has been filed.
@@ -1555,6 +1564,13 @@ Except in the case of a single member disputes panel, the death, resignation, or
 
 (6) The decision of the court hearing the appeal is final, and there is no further appeal.
 
+<details><summary>Amendment history</summary>
+
+- Section 75(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 75(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 ### Enforcement and penalties
 
 <a id="DLM220937"></a>
@@ -1563,11 +1579,17 @@ Except in the case of a single member disputes panel, the death, resignation, or
 
 In accordance with [sections 79 to 86](#DLM220940), the High Court must hear and determine the following matters:
 
-- (a) appeals from criminal proceedings in a District Court for offences against [section 79](#DLM220940):
+- (a) appeals from criminal proceedings in the District Court for offences against [section 79](#DLM220940):
 - (b) applications for injunctions under [section 80](#DLM220941):
 - (c) applications for orders under [sections 81](#DLM220942) and [82](#DLM220944).
 
 1986 No 5 [s 37](../1986/5-commerce-act-1986.md#DLM88290)
+
+<details><summary>Amendment history</summary>
+
+- Section 76(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM220938"></a>
 
@@ -1584,9 +1606,15 @@ In accordance with [sections 79 to 86](#DLM220940), the District Court must hear
 
 #### 78 Jurisdiction of Disputes Tribunal
 
-In accordance with [sections 76 to 83](#DLM220937), a Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988 has jurisdiction to hear and determine applications for orders under [section 82(3)(c) to (e)](#DLM220944).
+In accordance with [sections 76 to 83](#DLM220937), the Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988 has jurisdiction to hear and determine applications for orders under [section 82(3)(c) to (e)](#DLM220944).
 
 1986 No 5 [s 39](../1986/5-commerce-act-1986.md#DLM88401)
+
+<details><summary>Amendment history</summary>
+
+- Section 78: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM220940"></a>
 
@@ -1705,29 +1733,37 @@ In accordance with [sections 76 to 83](#DLM220937), a Disputes Tribunal establis
 
 #### 83 Monetary limits and exercise of jurisdiction
 
-(1) In the exercise of its jurisdiction under [section 82](#DLM220944), a District Court must not—
+(1) In the exercise of its jurisdiction under [section 82](#DLM220944), the District Court must not—
 
-- (a) make any order under [section 82(3)](#DLM220944) in any case where the value of the consideration for the promise or act of any party to the occupation right agreement or collateral arrangement exceeds $200,000:
-- (b) make an order under [section 82(3)(b)](#DLM220944) in any case where the value of the consideration for the promise or act of any party to the occupation right agreement or arrangement exceeds $200,000:
-- (c) make an order under [section 82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $200,000:
-- (d) make an order under [section 82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $200,000:
-- (e) make an order under [section 82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $200,000.
+- (a) make any order under [section 82(3)](#DLM220944) in any case where the value of the consideration for the promise or act of any party to the occupation right agreement or collateral arrangement exceeds $350,000:
+- (b) make an order under [section 82(3)(b)](#DLM220944) in any case where the value of the consideration for the promise or act of any party to the occupation right agreement or arrangement exceeds $350,000:
+- (c) make an order under [section 82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $350,000:
+- (d) make an order under [section 82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $350,000:
+- (e) make an order under [section 82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $350,000.
 
-(2) In the exercise of its jurisdiction under [section 82](#DLM220944), a Disputes Tribunal must not—
+(2) In the exercise of its jurisdiction under [section 82](#DLM220944), the Disputes Tribunal must not—
 
 - (a) make an order under [section 82(3)(c)](#DLM220944) directing a person to refund money or return property if the amount of money or the value of the property exceeds $15,000:
 - (b) make an order under [section 82(3)(d)](#DLM220944) requiring a person to pay an amount exceeding $15,000:
 - (c) make an order under [section 82(3)(e)](#DLM220944) directing a person to supply services if the value of the services exceeds $15,000.
 
-(3) Despite subsection (2), if, in respect of any proceedings properly before a Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made under [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunals Act 1988, subsection (2) must be read as if every reference in that subsection to $15,000 were a reference to $20,000.
+(3) Despite subsection (2), if, in respect of any proceedings properly before the Disputes Tribunal, the jurisdiction of the Tribunal has been extended under an agreement made under [section 13](../1988/110-disputes-tribunals-act-1988.md#DLM133648) of the Disputes Tribunal Act 1988, subsection (2) must be read as if every reference in that subsection to $15,000 were a reference to $20,000.
 
 1986 No 5 [s 43(3), (4), (4A)](../1986/5-commerce-act-1986.md#DLM88405)
 
 <details><summary>Amendment history</summary>
 
+- Section 83(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 83(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 83(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 83(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 83(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 83(1)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 83(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 83(2)(a): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 83(2)(b): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 - Section 83(2)(c): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
+- Section 83(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 83(3): amended, on 1 August 2009, by [section 8](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919616) of the Disputes Tribunals Amendment Act 2009 (2009 No 22).
 
 </details>
@@ -1742,11 +1778,17 @@ In accordance with [sections 76 to 83](#DLM220937), a Disputes Tribunal establis
 
 (3) Nothing in [section 82](#DLM220944) or [section 83](#DLM220945) limits or affects the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
 
-(4) For the purposes of [sections 81](#DLM220942) and [82](#DLM220944), a reference to **court** includes a reference to a District Court and also, for the purposes of section 82, a Disputes Tribunal.
+(4) For the purposes of [sections 81](#DLM220942) and [82](#DLM220944), a reference to **court** includes a reference to the District Court and also, for the purposes of section 82, the Disputes Tribunal.
 
 (5) Nothing in [section 82](#DLM220944) or [section 83](#DLM220945) affects [section 317](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103473) of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
 1986 No 5 [s 43(5)–(9)](../1986/5-commerce-act-1986.md#DLM88405)
+
+<details><summary>Amendment history</summary>
+
+- Section 84(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM220948"></a>
 
@@ -1776,12 +1818,18 @@ In accordance with [sections 76 to 83](#DLM220937), a Disputes Tribunal establis
 
 #### 86 Finding in proceedings to be evidence
 
-In any application for an order against a person under [section 82](#DLM220944), a finding of any fact made in proceedings for an injunction under [section 80](#DLM220941) or for an order under [section 81](#DLM220942) or for an offence under [section 79](#DLM220940) (being proceedings before the High Court or a District Court in which that person was found to have engaged in conduct of the kind referred to in section 82(1)(a) to (e)) is—
+In any application for an order against a person under [section 82](#DLM220944), a finding of any fact made in proceedings for an injunction under [section 80](#DLM220941) or for an order under [section 81](#DLM220942) or for an offence under [section 79](#DLM220940) (being proceedings before the High Court or the District Court in which that person was found to have engaged in conduct of the kind referred to in section 82(1)(a) to (e)) is—
 
 - (a) prima facie evidence of that fact; and
 - (b) may be proved by production of a document under the seal of the High Court or District Court, as the case may be, in which the finding was made.
 
 1986 No 5 [s 46](../1986/5-commerce-act-1986.md#DLM88416)
+
+<details><summary>Amendment history</summary>
+
+- Section 86: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM220951"></a>
 
@@ -2809,6 +2857,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
