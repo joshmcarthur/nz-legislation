@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2016-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 July 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 4 June 1996
 
@@ -4275,11 +4275,11 @@ the chief executive shall be taken to have surrendered the charge to the Officia
 
 (2) In the case of an individual who is declared bankrupt, the amount of any duty to which this section applies shall be paid in accordance with the requirements of [section 274(5)](../2006/55-insolvency-act-2006.md#DLM387286) of the Insolvency Act 2006.
 
-(3) In the case of a company that is in liquidation, the amount of any duty to which this section applies shall be paid in accordance with the requirements of [section 312](../1993/105-companies-act-1993.md#DLM322807) of, and [Schedule 7](../1993/105-companies-act-1993.md#DLM323545) of, the Companies Act 1993.
+(3) In the case of a company that is in liquidation, the amount of any duty to which this section applies shall be paid in accordance with the requirements of [section 312](../1993/105-companies-act-1993.md#DLM322807) of the Companies Act 1993.
 
 (4) In the case of a company in respect of the property of which a receiver is appointed in circumstances to which [section 30](../1993/122-receiverships-act-1993.md#DLM327741) of the Receiverships Act 1993 applies, the amount of duty to which this section applies shall be paid in accordance with the requirements of section 30(2) of the Receiverships Act 1993.
 
-(5) In the case of an unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) that is put into liquidation, the amount of any duty to which this section applies shall be paid in accordance with [section 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+(5) In the case of an unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) that is put into liquidation, the amount of any duty to which this section applies shall be paid in accordance with the requirements of [section 312](../1993/105-companies-act-1993.md#DLM322807) of the Companies Act 1993 (as applied by [section 240B](../1993/105-companies-act-1993.md#DLM7144917) of that Act).
 
 (6) In the case of an unincorporated body of persons (including a partnership or a joint venture or the trustees of a trust) in respect of the property of which a receiver is appointed by the High Court, the amount of duty to which this section applies shall be paid in accordance with the directions of the court.
 
@@ -4292,7 +4292,9 @@ the chief executive shall be taken to have surrendered the charge to the Officia
 <details><summary>Amendment history</summary>
 
 - Section 101(2): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 101(3): amended, on 1 March 2017, by [section 10(2)](../2016/57-companies-amendment-act-2016.md#DLM6945118) of the Companies Amendment Act 2016 (2016 No 57).
 - Section 101(3): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 101(5): amended, on 1 March 2017, by [section 10(3)](../2016/57-companies-amendment-act-2016.md#DLM6945118) of the Companies Amendment Act 2016 (2016 No 57).
 
 </details>
 
@@ -4435,9 +4437,16 @@ The liability of a person under a provision of this Act for the payment of duty 
 
 (3) A person liable for the payment of the duty who is dissatisfied with a decision of the chief executive under this section may, within 20 working days after the date on which notice of the decision is given, appeal to a Customs Appeal Authority against that decision.
 
-(4) [Section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 or [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, as the case may be, extends and applies in relation to a notice under this section as if it were a proceeding for the recovery of duty made in the ordinary course.
+(4) [Section 210](../2016/49-district-court-act-2016.md#DLM6942597) of the District Court Act 2016 or [section 40](../2016/48-senior-courts-act-2016.md#DLM5759350) of the Senior Courts Act 2016, as the case may be, extends and applies in relation to a notice under this section as if it were a proceeding for the recovery of duty made in the ordinary course.
 
 1966 No 19 s 112; 1986 No 44 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 110(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 110(4): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Refunds, remissions, and drawbacks of duty
 
@@ -8864,7 +8873,13 @@ Where under this Act a person is entitled to appeal to a Customs Appeal Authorit
 
 #### 259 Authority's powers
 
-For the purposes of dealing with the matters before it, an Authority shall have the powers of a District Court, in the exercise of its civil jurisdiction, in respect of citing parties and conducting and maintaining order at the hearings of the Authority.
+For the purposes of dealing with the matters before it, an Authority shall have the powers of the District Court, in the exercise of its civil jurisdiction, in respect of citing parties and conducting and maintaining order at the hearings of the Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 259: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM379965"></a>
 
@@ -12897,6 +12912,12 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Companies Amendment Act 2016 (2016 No 57): [section 10](../2016/57-companies-amendment-act-2016.md#DLM6945118)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016 (LI 2016/148): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/148-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md)
 
