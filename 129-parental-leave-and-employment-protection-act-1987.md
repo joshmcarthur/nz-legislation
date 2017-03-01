@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 10 July 1987
 
@@ -2082,11 +2082,17 @@ Where the remedy of reinstatement is provided by the Employment Relations Author
 
 #### 70 Enforcement of judgments
 
-(1) A certificate under the hand of the Registrar of the court, specifying the amount payable under any order for the payment of money made under this Act by the court, and the persons by whom and to whom it is payable, may be filed in any District Court, and, subject to subsection (2), shall then be enforceable in the same manner as a judgment given by a District Court in an action for the recovery of a debt.
+(1) A certificate under the hand of the Registrar of the court, specifying the amount payable under any order for the payment of money made under this Act by the court, and the persons by whom and to whom it is payable, may be filed in the District Court, and, subject to subsection (2), shall then be enforceable in the same manner as a judgment given by the District Court in an action for the recovery of a debt.
 
 (2) No proceedings shall be taken under the [Imprisonment for Debt Limitation Act 1908](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143557) against any person for failing or refusing to pay any penalty imposed on that person under this Act.
 
 1980 No 162 s 46
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Role of Labour Inspectors in relation to employees
 
@@ -2945,7 +2951,7 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 - Section 71M: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71M(1): amended, on 1 April 2016, by [section 69(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1)(a): $527.72 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2016, pursuant to section 71N(5). As from 1 July 2016 adjustments to the rate of parental leave payment payable to any eligible employee will be published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1)(a): $527.72 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2016, pursuant to [section 71N(5)](#DLM121724). As from 1 July 2016 adjustments to the rate of parental leave payment payable to any eligible employee will be published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1)(a): amended, on 1 April 2016, by [section 69(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1)(a): $516.85 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2015, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1)(a): amended, on 1 July 2006, by [section 36(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -2955,14 +2961,14 @@ A person is not entitled to a parental leave payment in respect of a child if—
 - Section 71M(1)(b)(ii): amended, on 1 April 2016, by [section 69(5)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1A): amended, on 1 April 2016, by [section 69(7)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 71M(1A)(a): $527.72 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2016, pursuant to section 71N(5). As from 1 July 2016 adjustments to the rate of parental leave payment payable to any eligible self-employed person will be published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1A)(a): $527.72 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2016, pursuant to [section 71N(5)](#DLM121724). As from 1 July 2016 adjustments to the rate of parental leave payment payable to any eligible self-employed person will be published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1A)(a): amended, on 1 April 2016, by [section 69(8)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(a): $516.85 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2015, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1A)(b)(i): amended, on 1 April 2016, by [section 69(9)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(b)(ii): amended, on 1 April 2016, by [section 69(10)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(b)(ii): $147.50 is the minimum amount of parental leave payment for a self-employed person for the purposes of section 71M(1A)(b)(ii), on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1B): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71M(1B): $527.72 is the adjusted amount for the purposes of section 71M(1B), on 1 July 2016, pursuant to section 71N(5). As from 1 July 2016 adjustments to the rate of parental leave payment, which may not be exceeded, payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person will be published and maintained by the Ministry of Business, Innovation, and Employment.
+- Section 71M(1B): $527.72 is the adjusted amount for the purposes of section 71M(1B), on 1 July 2016, pursuant to [section 71N(5)](#DLM121724). As from 1 July 2016 adjustments to the rate of parental leave payment, which may not be exceeded, payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person will be published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1B): amended, on 1 April 2016, by [section 69(11)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1B): amended, on 1 April 2016, by [section 69(12)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(2): repealed, on 1 July 2006, by [section 36(4)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -3864,6 +3870,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Parental Leave and Employment Protection Amendment Act 2016](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553704) (2016 No 8)
 
