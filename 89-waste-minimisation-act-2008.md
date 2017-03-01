@@ -9,9 +9,9 @@ assent: "2008-09-25"
 
 # Waste Minimisation Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/89-waste-minimisation-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/89-waste-minimisation-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/89/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 25 September 2008
 
@@ -596,10 +596,7 @@ The Secretary must distribute and spend all levy money received by—
 
 (2) A territorial authority’s share is calculated using the following formula:
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| territorial authority’s share | = | (levy collected − levy refunded) |  | <br>× | district’s population |
-|  | 2 |  | total population |  |  |
+territorial authority’s share = \[(levy collected − levy refunded) ÷ 2\] × (district’s population ÷ total population)<br>
 
 |  |  |  |
 | --- | --- | --- |
@@ -1310,7 +1307,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 72 Injunctions restraining commission of offence under section 65(2)
 
-(1) A District Court may, on the application of the Medical Officer of Health, grant an injunction restraining a territorial authority from committing an offence against [section 65(2)](#DLM1235839).
+(1) The District Court may, on the application of the Medical Officer of Health, grant an injunction restraining a territorial authority from committing an offence against [section 65(2)](#DLM1235839).
 
 (2) An injunction may be granted under subsection (1)—
 
@@ -1319,6 +1316,12 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - (c) if a person is convicted of the offence,—
   - (i) in substitution for, or in addition to, any other penalty; or
   - (ii) in subsequent proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Infringement offences
 
@@ -1586,7 +1589,7 @@ A territorial authority may retain the infringement fees received by it for any 
 - (a) the property is not likely to be involved in the offence for which it was seized; and
 - (b) the owner or person has paid, or tenders with the request for payment of, the costs of the Secretary or the territorial authority in seizing, impounding, transporting, and storing the property.
 
-(3) If the Secretary or the territorial authority refuses to return the property, the owner or person from whom it was seized may apply to a District Court to review the Secretary's or the territorial authority's decision.
+(3) If the Secretary or the territorial authority refuses to return the property, the owner or person from whom it was seized may apply to the District Court to review the Secretary's or the territorial authority's decision.
 
 (4) The District Court may—
 
@@ -1596,6 +1599,7 @@ A territorial authority may retain the infringement fees received by it for any 
 <details><summary>Amendment history</summary>
 
 - Section 84(1): amended, on 1 October 2012, by [section 307(6)](../2012/24-search-and-surveillance-act-2012.md#DLM4356910) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 84(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1858,6 +1862,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
