@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 18 December 1991
 
@@ -105,7 +105,7 @@ Title
 
 **employer** has the same meaning as in paragraphs (a) and (b) of the definition of employer in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**Family Court** means a division of a District Court known, in accordance with [section 4](../1980/161-family-courts-act-1980.md#DLM42268) of the Family Courts Act 1980, as a Family Court
+**Family Court** means the division of the District Court known, in accordance with [section 4](../1980/161-family-courts-act-1980.md#DLM42268) of the Family Court Act 1980, as the Family Court
 
 **financial support** means—
 
@@ -207,7 +207,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 
 **source deduction payment** means a PAYE income payment (as defined in [section RD 3](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007)
 
-**step-parent**, in relation to any child, means, in applying any provision of this Act relating to the liability of a person to pay child support, any person who has been declared to be a step-parent of the child by a Family Court under [section 99](#DLM255325)
+**step-parent**, in relation to any child, means, in applying any provision of this Act relating to the liability of a person to pay child support, any person who has been declared to be a step-parent of the child by the Family Court under [section 99](#DLM255325)
 
 **tax year** has the meaning in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -261,6 +261,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **employee**: amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) **employer**: amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **employer**: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 2(1) **Family Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **financial support** paragraph (b): amended, on 26 April 2005, by[section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **financial support** paragraph (c): amended, on 26 April 2005, by[section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **financially independent** paragraph (b): amended, on 1 October 1998, pursuant to [regulation 49](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM260814) of the Student Allowances Regulations 1998 (SR 1998/277).
@@ -304,6 +305,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **social security benefit** paragraph (c)(v): replaced, on 20 August 2012, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 2(1) **source deduction payment**: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **spousal maintenance**: repealed, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 2(1) **step-parent**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **substantially equal sharing of ongoing daily care**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **tax year**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **taxable income**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -460,7 +462,7 @@ child support may not be sought in respect of the child in relation to any perio
 - (e) the person has, at any time in any proceeding before any court in New Zealand, or before any court or public authority in an overseas jurisdiction, or in writing signed by the person, acknowledged that he or she is a parent of the child and a court has not made a finding of paternity of the child that is to the contrary of that acknowledgment; or
 - (f) a court has, under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), made a paternity order against the person in respect of the child; or
 - (g) the person is the natural mother of the child; or
-- (h) the person has been declared to be a step-parent of the child by a Family Court under [section 99](#DLM255325); or
+- (h) the person has been declared to be a step-parent of the child by the Family Court under [section 99](#DLM255325); or
 - (i) a New Zealand court, or a court or public authority of any overseas jurisdiction, has appointed the person to be a guardian of the child, or has declared the person to be a guardian of the child, by reason of being the father of the child, and that appointment has not been cancelled or set aside.
 
 (2) Notwithstanding subsection (1), where the Commissioner is satisfied that a person—
@@ -489,6 +491,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 - Section 7(1)(a): amended, on 26 September 2006, by [section 5(1)](../2006/42-child-support-amendment-act-2006.md#DLM380679) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 7(1)(d): amended, on 26 September 2006, by [section 5(1)](../2006/42-child-support-amendment-act-2006.md#DLM380679) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 7(1)(e): amended, on 26 September 2006, by [section 5(2)](../2006/42-child-support-amendment-act-2006.md#DLM380679) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 7(1)(h): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(1)(i): amended, on 26 September 2006, by [section 5(1)](../2006/42-child-support-amendment-act-2006.md#DLM380679) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 7(4)(a): amended, on 1 July 2005, by [section 16(a)](../2004/91-status-of-children-amendment-act-2004.md#DLM319234) of the Status of Children Amendment Act 2004 (2004 No 91).
 - Section 7(4)(b): amended, on 1 July 2005, by [section 16(b)](../2004/91-status-of-children-amendment-act-2004.md#DLM319234) of the Status of Children Amendment Act 2004 (2004 No 91).
@@ -2265,13 +2268,14 @@ Child Support (Assessment) Act 1989 s 97 (Aust)
 (4) If any such election is made,—
 
 - (a) nothing in this Part or any other provision of this Act shall apply to any money that becomes payable in accordance with the agreement after the date of the election; and
-- (b) any money payable in accordance with the agreement after the date of the election may, without prejudice to any mode of recovery, be recovered by any person in any District Court.
+- (b) any money payable in accordance with the agreement after the date of the election may, without prejudice to any mode of recovery, be recovered by any person in the District Court.
 
 (5) An election made under subsection (1) shall be irrevocable.
 
 <details><summary>Amendment history</summary>
 
 - Section 64(1): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 64(4)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2794,7 +2798,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 
 - (a) object under [section 90](#DLM255121) or [91](#DLM255129) if he or she is aggrieved by any of the particulars of the assessment; and
 - (b) apply to the Commissioner under [Part 6A](#DLM255138); and
-- (c) apply to a Family Court under [Part 7](#DLM255315).
+- (c) apply to the Family Court under [Part 7](#DLM255315).
 
 (5) Despite anything in this section, the Commissioner may omit from a notice of assessment or any related communication the name of any parent or carer if—
 
@@ -2806,6 +2810,7 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 - Section 88: replaced, on 1 April 2015, by [section 17](../2013/12-child-support-amendment-act-2013.md#DLM4071829) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 88(2): replaced, on 25 February 2016, by [section 25](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391545) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 88(2A): inserted, on 25 February 2016, by [section 25](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391545) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88(4)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2890,11 +2895,12 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 (5) The notice must also include, or be accompanied by, statements that specifically draw to the attention of the recipient his or her right to—
 
 - (a) object under [section 90](#DLM255121) or [91](#DLM255129) if he or she is aggrieved by any of the particulars of the assessment; and
-- (b) apply to a Family Court under [Part 7](#DLM255315).
+- (b) apply to the Family Court under [Part 7](#DLM255315).
 
 <details><summary>Amendment history</summary>
 
 - Section 89: replaced, on 1 April 2015, by [section 17](../2013/12-child-support-amendment-act-2013.md#DLM4071829) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89(5)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3526,9 +3532,9 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 
 #### 89X Restriction on publication of reports of proceedings
 
-(1) No person may, without the leave of the Commissioner or a Family Court, publish a report of any proceedings under this subpart.
+(1) No person may, without the leave of the Commissioner or the Family Court, publish a report of any proceedings under this subpart.
 
-(2) The Commissioner or a Family Court may grant leave under subsection (1) with or without conditions.
+(2) The Commissioner or the Family Court may grant leave under subsection (1) with or without conditions.
 
 (3) Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction,—
 
@@ -3542,13 +3548,16 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 
 (5) Nothing in [section 81](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this subpart—
 
-- (a) with the leave of the Commissioner or a Family Court; or
+- (a) with the leave of the Commissioner or the Family Court; or
 - (b) in accordance with subsection (4).
 
 <details><summary>Amendment history</summary>
 
 - Section 89X: substituted, on 18 May 2009, by [section 4](../2008/75-child-support-amendment-act-2008.md#DLM1301675) of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 89X(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 89X(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 89X(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 89X(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3570,7 +3579,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 
 - (a) either—
   - (i) another person has been convicted of a sex offence; or
-  - (ii) another person has been proved to have committed a sex offence before a Youth Court; and
+  - (ii) another person has been proved to have committed a sex offence before the Youth Court; and
 - (b) the liable parent is the victim of that sex offence; and
 - (c) the liable parent believes that the child was conceived as a result of that sex offence.
 
@@ -3583,6 +3592,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 <details><summary>Amendment history</summary>
 
 - Section 89Y: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89Y(1)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3596,14 +3606,14 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 - (b) the Commissioner is satisfied that the liable parent is a victim of a sex offence; and
 - (c) the Commissioner is satisfied that either—
   - (i) another person has been convicted of that sex offence; or
-  - (ii) another person has been proved to have committed that sex offence before a Youth Court; and
+  - (ii) another person has been proved to have committed that sex offence before the Youth Court; and
 - (d) in the opinion of the Commissioner, it is likely that the child was conceived as a result of that sex offence.
 
 (2) If the Commissioner grants an exemption under subsection (1), the period of exemption commences on the day on which the Commissioner received the application for the exemption.
 
 (3) However, the period of exemption commences on the day on which the Commissioner receives a properly completed application for formula assessment under [Part 1](#DLM253513) in relation to the child if—
 
-- (a) that application for formula assessment was made on or after the day on which the person referred to in subsection (1)(c) was convicted of the sex offence or was proved to have committed the sex offence before a Youth Court; and
+- (a) that application for formula assessment was made on or after the day on which the person referred to in subsection (1)(c) was convicted of the sex offence or was proved to have committed the sex offence before the Youth Court; and
 - (b) the liable parent made the application for the exemption under this subpart within 28 days after the date on which notice of the decision under [section 17(1)](#DLM253548) was given by the Commissioner to the liable parent.
 
 (4) The Commissioner may, for the purpose of determining whether a person is eligible for an exemption under this section, obtain information from the Ministry of Justice, the New Zealand Police, or both in accordance with [section 85K](../1994/166-tax-administration-act-1994.md#DLM352885) of the Tax Administration Act 1994.
@@ -3611,7 +3621,9 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 <details><summary>Amendment history</summary>
 
 - Section 89Z: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89Z(1)(c)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 89Z(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 89Z(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3622,7 +3634,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 (1) An exemption granted under [section 89Z(1)](#DLM255106) is void from the beginning if,—
 
 - (a) in the case of an application that is based on a conviction for a sex offence, that conviction is quashed on appeal; or
-- (b) in the case of an application that is based on a finding of a Youth Court that a sex offence has been proved to have been committed, that finding is reversed or set aside.
+- (b) in the case of an application that is based on a finding of the Youth Court that a sex offence has been proved to have been committed, that finding is reversed or set aside.
 
 (2) Subsection (1) does not prevent a liable parent from making a new application under [section 89Y](#DLM255100) if, in the case of a conviction that is quashed,—
 
@@ -3637,6 +3649,7 @@ The Commissioner may, under this subpart, make a determination expressed to be r
 <details><summary>Amendment history</summary>
 
 - Section 89ZA: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89ZA(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3837,7 +3850,13 @@ The Commissioner shall, as soon as practicable, notify the objector in writing�
 
 - (a) whether the objection has been allowed or disallowed:
 - (b) in a case where the objection has been allowed in whole or in part, the effect of allowing the objection, or that part of it:
-- (c) in a case where the objection has been disallowed in whole or in part, that the objector can appeal to a Family Court against that decision.
+- (c) in a case where the objection has been disallowed in whole or in part, that the objector can appeal to the Family Court against that decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 93(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM255133"></a>
 
@@ -3859,7 +3878,7 @@ The determination of an objection under this Part shall relate solely to the dec
 - (b) a ground of the appeal is that the person was not a parent of the child; and
 - (c) there is not a final decision of a court determining that ground of the appeal.
 
-(3) Where an objection has been made under this Part but the objection has not been finally determined, the objector may apply to a Family Court for an order under [section 117](#DLM255382) that the liability imposed on the objector under this Act be suspended in whole or in part, pending the final determination of the objection, and the court may make such order (if any) as it thinks appropriate.
+(3) Where an objection has been made under this Part but the objection has not been finally determined, the objector may apply to the Family Court for an order under [section 117](#DLM255382) that the liability imposed on the objector under this Act be suspended in whole or in part, pending the final determination of the objection, and the court may make such order (if any) as it thinks appropriate.
 
 (4) If, on the final determination of the objection, the court finds that the objector is liable to pay child support or domestic maintenance, that finding shall apply retrospectively to any period during which the liability was suspended, in whole or in part, under this section, unless the court for special reasons orders otherwise.
 
@@ -3868,6 +3887,7 @@ The determination of an objection under this Part shall relate solely to the dec
 - Section 95 heading: amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 95(1): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 95(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 95(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 95(4): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
 </details>
@@ -4186,8 +4206,8 @@ The Commissioner may not make a determination under this Part in relation to an 
 (1) This section applies to a formula assessment of child support if—
 
 - (a) a determination has been made in connection with that formula assessment under this Part or [Part 6B](#DLM255179); or
-- (b) an appeal has been heard by a Family Court under [section 103B](#DLM255336) or [103C](#DLM255338) in connection with that formula assessment; or
-- (c) an application has been heard by a Family Court under [section 104](#DLM255345) in connection with that formula assessment.
+- (b) an appeal has been heard by the Family Court under [section 103B](#DLM255336) or [103C](#DLM255338) in connection with that formula assessment; or
+- (c) an application has been heard by the Family Court under [section 104](#DLM255345) in connection with that formula assessment.
 
 (2) An application may be made under this Part in connection with a formula assessment to which this section applies only if the Commissioner is satisfied, in his or her discretion, after considering the matters referred to in subsection (3), that either—
 
@@ -4208,6 +4228,8 @@ The Commissioner may not make a determination under this Part in relation to an 
 <details><summary>Amendment history</summary>
 
 - Section 96L: substituted, on 26 September 2006, by [section 23](../2006/42-child-support-amendment-act-2006.md#DLM380973) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96L(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 96L(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4265,9 +4287,9 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 
 #### 96P Restriction on publication of reports of proceedings
 
-(1) No person may, without the leave of the Commissioner or a Family Court, publish a report of any proceedings under this Part.
+(1) No person may, without the leave of the Commissioner or the Family Court, publish a report of any proceedings under this Part.
 
-(2) The Commissioner or a Family Court may grant leave under subsection (1) with or without conditions.
+(2) The Commissioner or the Family Court may grant leave under subsection (1) with or without conditions.
 
 (3) Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction,—
 
@@ -4281,13 +4303,16 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 
 (5) Nothing in [section 81](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this Part—
 
-- (a) with the leave of the Commissioner or a Family Court; or
+- (a) with the leave of the Commissioner or the Family Court; or
 - (b) in accordance with subsection (4).
 
 <details><summary>Amendment history</summary>
 
 - Section 96P: substituted, on 18 May 2009, by [section 5](../2008/75-child-support-amendment-act-2008.md#DLM1301677) of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 96P(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 96P(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 96P(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 96P(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4652,9 +4677,9 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 
 #### 96ZF Restriction on publication of reports of proceedings
 
-(1) No person may, without the leave of the Commissioner or a Family Court, publish a report of any proceedings under this Part.
+(1) No person may, without the leave of the Commissioner or the Family Court, publish a report of any proceedings under this Part.
 
-(2) The Commissioner or a Family Court may grant leave under subsection (1) with or without conditions.
+(2) The Commissioner or the Family Court may grant leave under subsection (1) with or without conditions.
 
 (3) Every person who contravenes subsection (1) commits an offence against this Act and is liable on conviction,—
 
@@ -4668,13 +4693,16 @@ The Commissioner may, under this Part, make a determination expressed to be retr
 
 (5) Nothing in [section 81](../1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994 prevents the publication of a report of any proceedings under this Part—
 
-- (a) with the leave of the Commissioner or a Family Court; or
+- (a) with the leave of the Commissioner or the Family Court; or
 - (b) in accordance with subsection (4).
 
 <details><summary>Amendment history</summary>
 
 - Section 96ZF: substituted, on 18 May 2009, by [section 6](../2008/75-child-support-amendment-act-2008.md#DLM1301679) of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 96ZF(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 96ZF(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 96ZF(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 96ZF(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4709,7 +4737,7 @@ The following provisions of [Part 6A](#DLM255138) apply to proceedings under thi
 
 #### 97 Jurisdiction of courts
 
-The Supreme Court, the Court of Appeal, the High Court, District Courts, and Family Courts shall have jurisdiction in proceedings under this Act only where—
+The Supreme Court, the Court of Appeal, the High Court, the District Court, and the Family Court shall have jurisdiction in proceedings under this Act only where—
 
 - (a) any party to the proceeding resides or is domiciled in New Zealand; or
 - (b) any child to whom the proceeding relates resides or is domiciled in New Zealand.
@@ -4718,6 +4746,7 @@ The Supreme Court, the Court of Appeal, the High Court, District Courts, and Fam
 
 <details><summary>Amendment history</summary>
 
+- Section 97: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 97: amended, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -4757,9 +4786,9 @@ The Supreme Court, the Court of Appeal, the High Court, District Courts, and Fam
 
 #### 99 Declarations in respect of step-parents
 
-(1) A parent or carer of a child may apply to a Family Court for a declaration that a specified person is a step-parent of the child.
+(1) A parent or carer of a child may apply to the Family Court for a declaration that a specified person is a step-parent of the child.
 
-(2) Any person who wishes to be declared to be a step-parent of a child for the purposes of this Act may apply to a Family Court for a declaration to that effect.
+(2) Any person who wishes to be declared to be a step-parent of a child for the purposes of this Act may apply to the Family Court for a declaration to that effect.
 
 (3) Subject to [section 125](#DLM256006), the parties to the proceeding are—
 
@@ -4777,14 +4806,17 @@ The Supreme Court, the Court of Appeal, the High Court, District Courts, and Fam
 
 (5) For the purposes of subsection (4)(a), a person shall not be taken to have assumed responsibility for the maintenance of a child by reason only of meeting the child maintenance liabilities of another person who is wholly or partially maintained by him or her.
 
-(6) When a Family Court makes a declaration under this section, the Commissioner shall, as soon as is practicable, take such action (if any) as is necessary to give effect to the decision.
+(6) When the Family Court makes a declaration under this section, the Commissioner shall, as soon as is practicable, take such action (if any) as is necessary to give effect to the decision.
 
 <details><summary>Amendment history</summary>
 
+- Section 99(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 99(1): amended, on 25 February 2016, by [section 37(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391558) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 99(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 99(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 99(3): replaced, on 25 February 2016, by [section 37(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391558) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 99(4)(d): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 99(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4818,7 +4850,7 @@ The Supreme Court, the Court of Appeal, the High Court, District Courts, and Fam
 
 #### 102 Appeals against decisions of Commissioner
 
-(1) Where the Commissioner disallows an objection made under [section 90](#DLM255121), the objector may appeal to a Family Court against that decision.
+(1) Where the Commissioner disallows an objection made under [section 90](#DLM255121), the objector may appeal to the Family Court against that decision.
 
 (2) The appeal must be lodged within 2 months after the date upon which notice of disallowance of the objection is given to the objector by or on behalf of the Commissioner.
 
@@ -4833,6 +4865,7 @@ Child Support (Assessment) Act 1989 s 132 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 102 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 102(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 102(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 102(3): replaced, on 25 February 2016, by [section 38](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391559) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -4842,15 +4875,15 @@ Child Support (Assessment) Act 1989 s 132 (Aust)
 
 #### 103 Appeals against assessments
 
-(1) Where the Commissioner disallows in whole or in part an objection made under [section 91](#DLM255129) to an assessment, the objector may appeal to a Family Court against the assessment.
+(1) Where the Commissioner disallows in whole or in part an objection made under [section 91](#DLM255129) to an assessment, the objector may appeal to an office of the Family Court against the assessment.
 
 (2) The appeal must be lodged within 2 months after the date upon which notice of disallowance of the objection is given to the objector by or on behalf of the Commissioner.
 
 (3) Subject to [section 125](#DLM256006), the parties to the appeal are the objector and the Commissioner.
 
-(4) A Family Court hearing an appeal under this section shall make such order correcting the assessment to which the appeal relates as the circumstances require.
+(4) When hearing an appeal under this section, the Family Court must make such order correcting the assessment to which the appeal relates as the circumstances require.
 
-(5) When a Family Court makes an order under this section, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the decision (whether by amending the assessment or otherwise).
+(5) When the Family Court makes an order under this section, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the decision (whether by amending the assessment or otherwise).
 
 (6) In subsequently making any assessment in relation to a person affected by the assessment that was objected to, the Commissioner shall act on the basis of the decision of the court to the extent to which it is applicable.
 
@@ -4858,8 +4891,11 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 103(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 103(1): amended, on 25 February 2016, by [section 39(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391560) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 103(3): replaced, on 25 February 2016, by [section 39(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391560) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 103(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 103(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 103(6): amended, on 25 February 2016, by [section 39(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391560) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -4876,7 +4912,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 #### 103A Appeal in relation to determination or decision under subpart 3 of Part 5A
 
-(1) A payee or a liable person may appeal to a Family Court against—
+(1) A payee or a liable person may appeal to the Family Court against—
 
 - (a) a determination made by the Commissioner under [subpart 3](#DLM254766) of Part 5A; or
 - (b) a decision made under that subpart to refuse to make a determination.
@@ -4884,7 +4920,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 (2) An appeal under this section must be lodged within—
 
 - (a) 2 months after the date on which the determination or decision is made; or
-- (b) any further time that a Family Court may allow on application made before or after the expiration of that period.
+- (b) any further time that the Family Court may allow on application made before or after the expiration of that period.
 
 (3) The parties to an appeal are—
 
@@ -4897,6 +4933,8 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 103A: inserted, on 26 September 2006, by [section 25](../2006/42-child-support-amendment-act-2006.md#DLM380994) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 103A(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4904,14 +4942,14 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 #### 103B Appeal by respondent from determination under Part 6A
 
-(1) A receiving carer may appeal to a Family Court against a determination made by the Commissioner under [Part 6A](#DLM255138) if the receiving carer is not the person who made the application for the determination under [section 96B](#DLM255143).
+(1) A receiving carer may appeal to the Family Court against a determination made by the Commissioner under [Part 6A](#DLM255138) if the receiving carer is not the person who made the application for the determination under [section 96B](#DLM255143).
 
-(2) A liable parent may appeal to a Family Court against a determination made by the Commissioner under [Part 6A](#DLM255138) if the liable parent is not the person who made the application for the determination under [section 96B](#DLM255143).
+(2) A liable parent may appeal to the Family Court against a determination made by the Commissioner under [Part 6A](#DLM255138) if the liable parent is not the person who made the application for the determination under [section 96B](#DLM255143).
 
 (3) An appeal under this section must be lodged within—
 
 - (a) 2 months after the date on which the determination is made; or
-- (b) any further time that a Family Court may allow on application made before or after the expiration of that period.
+- (b) any further time that the Family Court may allow on application made before or after the expiration of that period.
 
 (4) The parties to an appeal are, subject to [section 125](#DLM256006),—
 
@@ -4923,7 +4961,10 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 103B: inserted, on 26 September 2006, by [section 25](../2006/42-child-support-amendment-act-2006.md#DLM380994) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 103B(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 103B(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 103B(4)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -4932,12 +4973,12 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 #### 103C Appeal from determination under Part 6B
 
-(1) Any party referred to in [section 96Q(2)](#DLM255181) may appeal to a Family Court against a determination made by the Commissioner under [Part 6B](#DLM255179).
+(1) Any party referred to in [section 96Q(2)](#DLM255181) may appeal to the Family Court against a determination made by the Commissioner under [Part 6B](#DLM255179).
 
 (2) An appeal under this section must be lodged within—
 
 - (a) 2 months after the date on which the determination is made; or
-- (b) any further time that a Family Court may allow on application made before or after the expiration of that period.
+- (b) any further time that the Family Court may allow on application made before or after the expiration of that period.
 
 (3) The parties to an appeal are—
 
@@ -4950,7 +4991,9 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 103C: inserted, on 26 September 2006, by [section 25](../2006/42-child-support-amendment-act-2006.md#DLM380994) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103C(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 103C(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103C(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 103C(3)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -4959,7 +5002,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 #### 103D Powers of Family Court on appeal
 
-(1) In determining an appeal under any of [sections 103A to 103C](#DLM255334), a Family Court may—
+(1) In determining an appeal under any of [sections 103A to 103C](#DLM255334), the Family Court may—
 
 - (a) confirm, modify, or reverse any determination or decision appealed against (in whole or in part):
 - (b) make any decision that the Commissioner could have made in respect of the determination or decision appealed against:
@@ -4967,8 +5010,8 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 (2) Without limiting subsection (1),—
 
-- (a) in reversing a decision or part of a decision, a Family Court may make an order that the provisions of this Act relating to the formula assessment of child support should not be departed from:
-- (b) in reversing a decision made under [subpart 3](#DLM254766) of Part 5A to refuse to make a determination, a Family Court may exercise any of the powers that could have been exercised by the Commissioner to make a determination under that subpart.
+- (a) in reversing a decision or part of a decision, the Family Court may make an order that the provisions of this Act relating to the formula assessment of child support should not be departed from:
+- (b) in reversing a decision made under [subpart 3](#DLM254766) of Part 5A to refuse to make a determination, the Family Court may exercise any of the powers that could have been exercised by the Commissioner to make a determination under that subpart.
 
 (3) An order under this section may make different provision in relation to different child support years and in relation to different parts of a child support year.
 
@@ -4979,6 +5022,9 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 103D: inserted, on 26 September 2006, by [section 25](../2006/42-child-support-amendment-act-2006.md#DLM380994) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103D(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 103D(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 103D(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4986,7 +5032,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 #### 103E Implementation of orders
 
-(1) When a decision of a Family Court making an order in determination of an appeal under [section 103D](#DLM255340) becomes final, the Commissioner must, as soon as practicable, take the action necessary to give effect to the decision in relation to any—
+(1) When a decision of the Family Court making an order in determination of an appeal under [section 103D](#DLM255340) becomes final, the Commissioner must, as soon as practicable, take the action necessary to give effect to the decision in relation to any—
 
 - (a) formula assessment that has been made in relation to the child, the receiving carer, and the liable parent concerned (whether by amending the assessment or otherwise); or
 - (b) exemption granted under this Act in relation to the payee and the liable person concerned (whether by amending an assessment or otherwise).
@@ -5001,6 +5047,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 103E: inserted, on 26 September 2006, by [section 25](../2006/42-child-support-amendment-act-2006.md#DLM380994) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 103E(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 103E(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 103E(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 103E(3)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -5013,7 +5060,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 #### 104 Application for departure from formula assessment in special circumstances
 
-(1) A receiving carer or a liable parent may apply to a Family Court for an order that all or some of the provisions of this Act relating to the formula assessment of child support be departed from in relation to a child.
+(1) A receiving carer or a liable parent may apply to the Family Court for an order that all or some of the provisions of this Act relating to the formula assessment of child support be departed from in relation to a child.
 
 (2) An application may be made only if—
 
@@ -5022,7 +5069,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
   - (i) the Commissioner has made a determination under [Part 6A](#DLM255138) in relation to the matter and the person who applies under this section is the person who applied for that determination; or
   - (ii) the Commissioner has refused to make a determination under [Part 6A](#DLM255138) in relation to the matter; or
   - (iia) the Commissioner has refused to make a determination under [Part 6B](#DLM255179) in relation to the matter after having commenced proceedings under that Part; or
-  - (iii) the receiving carer or the liable parent are parties to another application pending in a Family Court and the court is satisfied that it would be appropriate for the court to consider an application made under this section at the same time as it hears the other application; or
+  - (iii) the receiving carer or the liable parent are parties to another application pending in the Family Court and the court is satisfied that it would be appropriate for the court to consider an application made under this section at the same time as it hears the other application; or
   - (iv) the application relates, wholly or in part, to child support payable in the child support year ending on 31 March 1994 or any earlier child support year.
 
 (3) Subject to [section 125](#DLM256006), the parties to the application are the liable parent and the receiving carer.
@@ -5035,12 +5082,14 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 104(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 104(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 104(2): substituted (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 104(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 104(2)(b)(i): amended, on 26 September 2006, by [section 26(1)](../2006/42-child-support-amendment-act-2006.md#DLM381301) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 104(2)(b)(ii): amended, on 26 September 2006, by [section 26(2)](../2006/42-child-support-amendment-act-2006.md#DLM381301) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 104(2)(b)(iia): inserted, on 26 September 2006, by [section 26(3)](../2006/42-child-support-amendment-act-2006.md#DLM381301) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 104(2)(b)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 104(2)(b)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 104(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
@@ -5050,7 +5099,7 @@ Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 #### 105 Matters as to which court must be satisfied before making order
 
-(1) Where an application is made to a Family Court under [section 104](#DLM255345) for an order in relation to a child and the court is satisfied that—
+(1) Where an application is made to the Family Court under [section 104](#DLM255345) for an order in relation to a child and the court is satisfied that—
 
 - (a) 1 or more of the grounds for departure mentioned in subsection (2) exists or exist; and
 - (b) it would be—
@@ -5125,6 +5174,7 @@ Child Support (Assessment) Act 1989 s 117 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 105(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 105(1)(b)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(2)(b)(i): replaced, on 1 April 2015, by [section 25(1)](../2013/12-child-support-amendment-act-2013.md#DLM4837642) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(2)(c)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -5262,14 +5312,14 @@ Child Support (Assessment) Act 1989 s 119 (Aust)
 
 #### 108 Application for order for provision of child support in form of lump sum
 
-(1) Where a receiving carer wants a liable parent to provide, or a liable parent wants to provide, child support for a child otherwise than in the form of periodic amounts paid to the receiving carer, the receiving carer or the liable parent may apply to a Family Court for an order that the liable parent provide child support for the child otherwise than in the form of periodic amounts paid to the receiving carer.
+(1) Where a receiving carer wants a liable parent to provide, or a liable parent wants to provide, child support for a child otherwise than in the form of periodic amounts paid to the receiving carer, the receiving carer or the liable parent may apply to the Family Court for an order that the liable parent provide child support for the child otherwise than in the form of periodic amounts paid to the receiving carer.
 
 (2) An application—
 
 - (a) may be made only if a formula assessment is in force in relation to the child, the receiving carer, and the liable parent; and
 - (b) may be made by the receiving carer or the liable parent.
 
-(3) A Family Court may not hear the application until the following applications, proceedings, or appeals that are still pending have been heard and determined:
+(3) The Family Court may not hear the application until the following applications, proceedings, or appeals that are still pending have been heard and determined:
 
 - (a) an application to the Commissioner under [subpart 3](#DLM254766) of Part 5A:
 - (b) an application to the Commissioner under [section 96B](#DLM255143):
@@ -5283,10 +5333,12 @@ Child Support (Assessment) Act 1989 ss 122, 123 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 108(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 108(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 108(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 108(2)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 108(3): substituted, on 26 September 2006, by [section 27](../2006/42-child-support-amendment-act-2006.md#DLM381302) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 108(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 108(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -5295,7 +5347,7 @@ Child Support (Assessment) Act 1989 ss 122, 123 (Aust)
 
 #### 109 Orders for provision of child support in form of lump sum
 
-(1) Where a receiving carer or a liable parent makes an application to a Family Court under [section 108](#DLM255359) and the court is satisfied that it would be—
+(1) Where a receiving carer or a liable parent makes an application to the Family Court under [section 108](#DLM255359) and the court is satisfied that it would be—
 
 - (a) just and equitable as regards the child, the receiving carer, and the liable parent; and
 - (b) otherwise proper,—
@@ -5323,6 +5375,7 @@ Child Support (Assessment) Act 1989 s 124 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 109(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 109(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 109(1)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 109(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -5379,7 +5432,7 @@ Child Support (Assessment) Act 1989 s 125 (Aust)
 
 #### 111 Effect of lump sum orders on formula assessment of child support
 
-(1) If a Family Court makes an order under [section 109](#DLM255362) that includes a statement that the child support ordered to be provided by the liable parent is to be credited against the liable parent's liability under any relevant formula assessment, when the decision of the court making the order becomes final, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the order in relation to any relevant formula assessment that has been made (whether by amending the assessment or otherwise).
+(1) If the Family Court makes an order under [section 109](#DLM255362) that includes a statement that the child support ordered to be provided by the liable parent is to be credited against the liable parent's liability under any relevant formula assessment, when the decision of the court making the order becomes final, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the order in relation to any relevant formula assessment that has been made (whether by amending the assessment or otherwise).
 
 (2) In subsequently making a relevant formula assessment, the Commissioner shall—
 
@@ -5391,6 +5444,7 @@ Child Support (Assessment) Act 1989 s 127 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 111(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 111(2)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -5401,9 +5455,9 @@ Child Support (Assessment) Act 1989 s 127 (Aust)
 
 #### 112 Discharge, suspension, revival, and variation of orders
 
-(1) A receiving carer or a liable parent or the Commissioner may apply to a Family Court for an order to discharge, suspend, revive, or vary any order made by a Family Court under [section 103D](#DLM255340) or [section 106](#DLM255352) or [section 109](#DLM255362).
+(1) A receiving carer or a liable parent or the Commissioner may apply to the Family Court for an order to discharge, suspend, revive, or vary any order made by the Family Court under [section 103D](#DLM255340) or [section 106](#DLM255352) or [section 109](#DLM255362).
 
-(2) If an order under [section 103D](#DLM255340) or [section 106](#DLM255352) or [section 109](#DLM255362) is in force in relation to a child (whether or not all things ordered to be done by the order have been done), a Family Court may, on receipt of an application made under subsection (1) or where it is satisfied that it ought to do so, by order—
+(2) If an order under [section 103D](#DLM255340) or [section 106](#DLM255352) or [section 109](#DLM255362) is in force in relation to a child (whether or not all things ordered to be done by the order have been done), the Family Court may, on receipt of an application made under subsection (1) or where it is satisfied that it ought to do so, by order—
 
 - (a) discharge the order; or
 - (b) suspend its operation wholly or in part and either until a further order or until a fixed time or the happening of a future event; or
@@ -5442,8 +5496,10 @@ Child Support (Assessment) Act 1989 s 129 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 112(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 112(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 112(1): amended, on 26 September 2006, by [section 29(1)](../2006/42-child-support-amendment-act-2006.md#DLM381304) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 112(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 112(2): amended, on 26 September 2006, by [section 29(2)](../2006/42-child-support-amendment-act-2006.md#DLM381304) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 112(2)(d)(ii): substituted, on 7 November 2001, by [section 5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 112(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -5458,11 +5514,11 @@ Child Support (Assessment) Act 1989 s 129 (Aust)
 
 #### 113 Power to set aside agreements
 
-(1) A Family Court may set aside a voluntary agreement if the court is satisfied, on application by a party to the agreement, that the concurrence of the party was obtained by fraud or undue influence or that the party was influenced in his or her decision to enter into the agreement by a mistake that was material to him or her.
+(1) The Family Court may set aside a voluntary agreement if the court is satisfied, on application by a party to the agreement, that the concurrence of the party was obtained by fraud or undue influence or that the party was influenced in his or her decision to enter into the agreement by a mistake that was material to him or her.
 
 (2) Subject to [section 125](#DLM256006), the parties to a proceeding under subsection (1) of this section are the parties to the agreement.
 
-(3) Where a voluntary agreement is set aside under subsection (1), a Family Court may make such orders as it considers just and equitable for the purpose of preserving or adjusting the rights of the party concerned or, as the case may be, the child concerned or a person who is or was a receiving carer, or a liable parent, in relation to the child.
+(3) Where a voluntary agreement is set aside under subsection (1), the Family Court may make such orders as it considers just and equitable for the purpose of preserving or adjusting the rights of the party concerned or, as the case may be, the child concerned or a person who is or was a receiving carer, or a liable parent, in relation to the child.
 
 (4) An order under subsection (3) may be made in the proceedings in which the order is set aside or in other proceedings brought on the application of a person who is or was a receiving carer, or a liable parent, in relation to the child concerned.
 
@@ -5472,6 +5528,8 @@ Child Support (Assessment) Act 1989 ss 136, 137 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 113(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 113(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 113(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 113(3): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 113(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -5520,7 +5578,7 @@ Child Support (Assessment) Act 1989 s 135 (Aust)
 
 #### 116 Urgent maintenance orders
 
-(1) Where, at any time after an application has been made to the Commissioner for formula assessment of child support for a child (whether or not the Commissioner has accepted or refused to accept the application), a Family Court is of the opinion that the child is in urgent need of financial assistance, the court may order the payment of such periodic or other amount towards the maintenance of the child as the court considers appropriate.
+(1) Where, at any time after an application has been made to the Commissioner for formula assessment of child support for a child (whether or not the Commissioner has accepted or refused to accept the application), the Family Court is of the opinion that the child is in urgent need of financial assistance, the court may order the payment of such periodic or other amount towards the maintenance of the child as the court considers appropriate.
 
 (2) An order under subsection (1) has effect for such period as is specified in the order, other than a period that ends after—
 
@@ -5535,6 +5593,7 @@ Child Support (Assessment) Act 1989 s 139 (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 116(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 116(2)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 116(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
@@ -5544,7 +5603,7 @@ Child Support (Assessment) Act 1989 s 139 (Aust)
 
 #### 117 Suspension orders
 
-(1) Where a proceeding has been instituted in a Family Court or an objection has been made under [Part 6](#DLM255120), a party to the proceeding may apply to the court for an order under this section.
+(1) Where a proceeding has been instituted in the Family Court or an objection has been made under [Part 6](#DLM255120), a party to the proceeding may apply to the court for an order under this section.
 
 (2) If the court considers that it is desirable to do so taking into account the interests of the persons who may be affected by the outcome of the proceeding, the court may make such order suspending or altering the liability of any person to make payments under this Act as the court considers appropriate pending the hearing and final determination of the proceeding.
 
@@ -5558,6 +5617,12 @@ Child Support (Assessment) Act 1989 s 139 (Aust)
 (5) An application under this section may be made and dealt with *ex parte* if the court is satisfied that the delay that would result if service on the payee or on the Commissioner were required would cause hardship to the party instituting the proceeding.
 
 Child Support (Assessment) Act 1989 s 140 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 117(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Provisions relating to court orders
 
@@ -5577,13 +5642,19 @@ Child Support (Assessment) Act 1989 s 140 (Aust)
 - (f) make an order imposing terms and conditions:
 - (g) make an order at any time.
 
-(2) Neither the dismissal of an application or appeal under this Act by a Family Court or a District Court, nor the refusal of a Family Court or a District Court to make an order under this Act, shall be a bar to the making of a further application or appeal in the same matter and against the same or any other respondent by the same or any other applicant or appellant.
+(2) Neither the dismissal of an application or appeal under this Act by the Family Court or the District Court, nor the refusal of the Family Court or the District Court to make an order under this Act, shall be a bar to the making of a further application or appeal in the same matter and against the same or any other respondent by the same or any other applicant or appellant.
 
 (3) Where an order has been made or refused on an application or appeal under this Act, the court may, on the application of the applicant, appellant, or respondent, grant a rehearing of the application or appeal on such conditions as it thinks fit.
 
 (4) Rules of court may make provision with respect to the making of orders under this Act (whether as to their form or otherwise) for the purpose of facilitating their enforcement and the collection of any financial support payable under them.
 
 Child Support (Assessment) Act 1989 s 141 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 118(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM255385"></a>
 
@@ -5626,22 +5697,22 @@ Child Support (Assessment) Act 1989 s 142 (Aust)
 
 #### 120 Appeal from decisions of courts
 
-(1) A party to the proceeding may appeal to the High Court against an order or declaration of a Family Court made under this Act.
+(1) A party to the proceeding may appeal to the High Court against an order or declaration of the Family Court made under this Act.
 
 (1AA) However, no appeal may be made to the High Court under subsection (1) in relation to a decision under—
 
 - (a) [section 226](#DLM257338) to appoint a lawyer to represent a child; or
 - (b) [section 226A](#DLM6026506) to appoint, or to direct the Registrar to appoint, a lawyer to assist the court.
 
-(1A) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(1A) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(2) On the *ex parte* application of the appellant, the Family Court may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
+(2) On the *ex parte* application of the appellant, the Family Court may order that the appellant must not be required under [section 126(1)](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 to give the Registrar of the High Court security for costs.
 
 (2A) Subsection (2) overrides subsection (1A).
 
-(3) The Commissioner may appeal to the High Court, against the decision, against an order or declaration of a Family Court made under this Act in relation to any of the matters specified in [section 102](#DLM255330) or [103](#DLM255331).
+(3) The Commissioner may appeal to the High Court against an order or declaration of the Family Court made under this Act in relation to any of the matters specified in [section 102](#DLM255330) or [103](#DLM255331).
 
-(3A) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 75 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (3) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(3A) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 127 to 130](../2016/49-district-court-act-2016.md#DLM6942450) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (3) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
 (4) With the leave of the Court of Appeal, a party to an appeal under subsection (1) or subsection (3) may appeal to the Court of Appeal against all or part of any determination of the High Court made in the appeal.
 
@@ -5662,16 +5733,17 @@ Child Support (Assessment) Act 1989 s 142 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 120(1): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 120(1AA): inserted, on 31 March 2014, by [section 4](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615609) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
-- Section 120(1A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 120(1A): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 120(1A): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 120(2): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 120(2A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 120(3): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 120(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 120(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 120(3): amended, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 120(3A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 120(3A): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 120(3A): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 120(4): substituted, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 120(6): repealed, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 120(7): repealed, on 1 January 2004, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
@@ -5714,9 +5786,9 @@ shall be a compellable witness for the Commissioner against the person who, in r
 
 (1) The business of courts and of Judges shall, so far as is consistent with the due despatch of business, be arranged in such a manner as may be necessary for the separating of the hearing of proceedings under this Act from other business.
 
-(2) [Section 11A](../1980/161-family-courts-act-1980.md#DLM2061202) of the Family Courts Act 1980 applies to the hearing of any application or appeal under this Act—
+(2) [Section 11A](../1980/161-family-courts-act-1980.md#DLM2061202) of the Family Court Act 1980 applies to the hearing of any application or appeal under this Act—
 
-- (a) in a Family Court:
+- (a) in the Family Court:
 - (b) in any other court, in which case—
   - (i) references in that section to the Family Court or court must be read as references to that other court; and
   - (ii) references in that section to the Family Court Judge or the Judge must be read as references to the Judge presiding at the hearing.
@@ -5730,6 +5802,8 @@ shall be a compellable witness for the Commissioner against the person who, in r
 <details><summary>Amendment history</summary>
 
 - Section 123(2): substituted, on 18 May 2009, by [section 7](../2008/75-child-support-amendment-act-2008.md#DLM1301681) of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 123(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 123(2)(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 123(3): repealed, on 18 May 2009, by [section 7](../2008/75-child-support-amendment-act-2008.md#DLM1301681) of the Child Support Amendment Act 2008 (2008 No 75).
 - Section 123(4): repealed, on 18 May 2009, by [section 7](../2008/75-child-support-amendment-act-2008.md#DLM1301681) of the Child Support Amendment Act 2008 (2008 No 75).
 
@@ -5739,14 +5813,16 @@ shall be a compellable witness for the Commissioner against the person who, in r
 
 #### 124 Publication of reports of proceedings
 
-[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Part—
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Court Act 1980 apply to the publication of a report of any proceedings under this Part—
 
-- (a) in a Family Court:
+- (a) in the Family Court:
 - (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
 - Section 124: substituted, on 18 May 2009, by [section 8](../2008/75-child-support-amendment-act-2008.md#DLM1301682) of the Child Support Amendment Act 2008 (2008 No 75).
+- Section 124: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 124(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -5778,9 +5854,15 @@ Where a court makes an order under this Act, the Registrar or other responsible 
 
 #### 127 Orders by consent
 
-In any proceeding before it under this Act, a Family Court or a District Court may make any order under this Act by the consent of all the parties to the proceeding.
+In any proceeding before it under this Act, the Family Court or the District Court may make any order under this Act by the consent of all the parties to the proceeding.
 
 1980 No 94 [s 170](../1980/94-family-proceedings-act-1980.md#DLM41860)
+
+<details><summary>Amendment history</summary>
+
+- Section 127: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM256009"></a>
 
@@ -7391,7 +7473,7 @@ but, subject to this section, shall have priority over all other mortgages, char
 
 (8) Any charge created by this section which is registered against any property shall operate to secure any amount secured by any prior unregistered charge and unpaid at the time of registration of the charge, and also to secure any amount secured by any charge coming into existence after the registration of the charge, so that the registered charge shall operate to secure the total of all amounts for the time being owing by the payer under all charges created by this section.
 
-(9) If any amount constitutes by virtue of this section a charge on any property, a Family Court or a District Court may make such order as it thinks fit, either for the sale of that property or of any part thereof, or for the appointment of a receiver of the rents, profits, or income thereof, and for the payment of the amount of the charge and the costs of the Commissioner out of the proceeds of the sale or out of the rents, profits, or income.
+(9) If any amount constitutes by virtue of this section a charge on any property, the Family Court or the District Court may make such order as it thinks fit, either for the sale of that property or of any part thereof, or for the appointment of a receiver of the rents, profits, or income thereof, and for the payment of the amount of the charge and the costs of the Commissioner out of the proceeds of the sale or out of the rents, profits, or income.
 
 (10) Where any property has been sold under any such order, the Family Court or, as the case may be, the District Court may, on the application of the purchaser or the Commissioner, make an order vesting the property in the purchaser.
 
@@ -7413,6 +7495,7 @@ but, subject to this section, shall have priority over all other mortgages, char
 - Section 169(6B): inserted, on 25 November 2003, by [section 3](../2003/125-child-support-amendment-act-no-2-2003.md#DLM233710) of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(7): substituted, on 25 November 2003, by [section 3](../2003/125-child-support-amendment-act-no-2-2003.md#DLM233710) of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(7B): inserted, on 25 November 2003, by [section 3](../2003/125-child-support-amendment-act-no-2-2003.md#DLM233710) of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 169(11): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -7607,7 +7690,7 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 
 - (a) ceases to be a debt payable by the liable person to the Crown under this Act; and
 - (b) becomes a debt payable by the liable person to the payee; and
-- (c) without prejudice to any mode of recovery and despite [section 179](#DLM257023), may be recovered by the payee in a District Court.
+- (c) without prejudice to any mode of recovery and despite [section 179](#DLM257023), may be recovered by the payee in the District Court.
 
 (4) An election made under this section is irrevocable from the time that the amount of child support or domestic maintenance is unpaid and in arrear.
 
@@ -7616,6 +7699,7 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 - Section 180: substituted, on 24 July 1999, by [section 31](../1999/81-child-support-amendment-act-1999.md#DLM31261) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 180(1): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 180(2): replaced, on 1 April 2016, by [section 59](../2013/12-child-support-amendment-act-2013.md#DLM5047413) of the Child Support Amendment Act 2013 (2013 No 12) (as amended by section 65 of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1)).
+- Section 180(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 180(4): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
 </details>
@@ -7728,7 +7812,7 @@ the Commissioner—
 
 (2) Every such warrant to seize property shall be in the prescribed form, with any necessary modifications.
 
-(3) Except to the extent that they are modified or varied by this section or by any rules of procedure made under this Act, the provisions of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) that apply to warrants to seize property shall apply, with any necessary modifications, in respect of a warrant to seize property issued under this section.
+(3) Except to the extent that they are modified or varied by this section or by any rules of procedure made under this Act, the provisions of the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) that apply to warrants to seize property shall apply, with any necessary modifications, in respect of a warrant to seize property issued under this section.
 
 (4) For the purpose of executing any warrant to seize property, the bailiff executing it may at any time enter on any premises, by force if necessary, if the bailiff has reasonable cause to believe that the property in respect of which it is issued is on those premises:
 
@@ -7744,7 +7828,7 @@ provided that if any person in actual occupation of the premises requires the ba
 
 (9) No seizure of property made under the authority of this Act shall be deemed unlawful, nor shall any person making the same be deemed a trespasser, by reason of any defect or want of form in the warrant to seize property, nor shall any such person be deemed a trespasser from the beginning by reason of any irregularity afterwards committed by that person; but all persons aggrieved by any such defect or irregularity may recover satisfaction for the special damage by action at law.
 
-(10) [Section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall not apply in relation to a warrant to seize property issued under this section.
+(10) [Section 175](../2016/49-district-court-act-2016.md#DLM6942532) of the District Court Act 2016 does not apply in relation to a warrant to seize property issued under this section.
 
 1980 No 94 [s 103](../1980/94-family-proceedings-act-1980.md#DLM41249)
 
@@ -7753,6 +7837,7 @@ provided that if any person in actual occupation of the premises requires the ba
 - Section 183 heading: replaced, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(1): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(2): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 183(3): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(4): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(5): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
@@ -7760,7 +7845,7 @@ provided that if any person in actual occupation of the premises requires the ba
 - Section 183(7): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(8): repealed, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
 - Section 183(9): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
-- Section 183(10): amended, on 14 April 2014, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/30-district-courts-amendment-act-2011.md) of the District Courts Amendment Act 2011 (2011 No 30).
+- Section 183(10): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7770,7 +7855,7 @@ provided that if any person in actual occupation of the premises requires the ba
 
 #### 184 Charging orders
 
-(1) Where a person has a liability to pay financial support under this Act, a Family Court or a District Court may, in any case, at any time after the commencement of that liability, order that the financial support payable or to become payable under this Act shall be a charge on any property to which the person is entitled.
+(1) Where a person has a liability to pay financial support under this Act, the Family Court or the District Court may, in any case, at any time after the commencement of that liability, order that the financial support payable or to become payable under this Act shall be a charge on any property to which the person is entitled.
 
 (2) Subject in the case of any real property to registration under subsection (6), the property shall become subject to a charge accordingly in favour of the person to whom for the time being and from time to time the money is or becomes payable.
 
@@ -7787,6 +7872,12 @@ provided that if any person in actual occupation of the premises requires the ba
 (8) An order discharging or varying a charging order may be registered or recorded in the same manner as the charging order.
 
 1980 No 94 [s 118](../1980/94-family-proceedings-act-1980.md#DLM41281)
+
+<details><summary>Amendment history</summary>
+
+- Section 184(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM257034"></a>
 
@@ -7839,7 +7930,7 @@ The authority conferred on the court by [section 184](#DLM257033) to make a char
 
 #### 187 Receiving orders
 
-(1) If any amount constitutes, by virtue of [section 184](#DLM257033), a charge on any property, a Family Court or a District Court may make such order as it thinks fit, either for the sale of that property or of any part thereof, or for the appointment of Public Trust or any other person to be the receiver of the whole or any part of that property, or of the rents, profits, or income of the property, or of any part of that property:
+(1) If any amount constitutes, by virtue of [section 184](#DLM257033), a charge on any property, the Family Court or the District Court may make such order as it thinks fit, either for the sale of that property or of any part thereof, or for the appointment of Public Trust or any other person to be the receiver of the whole or any part of that property, or of the rents, profits, or income of the property, or of any part of that property:
 
 provided that neither Public Trust nor any other person shall, unless that person consents, be appointed under this section as a receiver.
 
@@ -7855,6 +7946,7 @@ provided that neither Public Trust nor any other person shall, unless that perso
 
 <details><summary>Amendment history</summary>
 
+- Section 187(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 187(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 187(3): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
@@ -7870,7 +7962,7 @@ provided that neither Public Trust nor any other person shall, unless that perso
 
 (3) A lease granted pursuant to subsection (2) shall remain valid notwithstanding any subsequent discharge of the charge or of the receiving order.
 
-(4) Subject to any directions that may be given by a Family Court or a District Court, the receiver may also pay in respect of any such land all rates, taxes, interest, insurance premiums, and other outgoings (including all instalments of principal and interest under any table mortgage secured over the land) that are due at the time of the receiver's appointment or may fall due while the receiving order continues in force, and the cost of repairing and keeping in good repair and condition all buildings and other improvements on any such land; but the receiver shall not be bound to make any such payment or to repair or keep in good repair and condition any such buildings and improvements.
+(4) Subject to any directions that may be given by the Family Court or the District Court, the receiver may also pay in respect of any such land all rates, taxes, interest, insurance premiums, and other outgoings (including all instalments of principal and interest under any table mortgage secured over the land) that are due at the time of the receiver's appointment or may fall due while the receiving order continues in force, and the cost of repairing and keeping in good repair and condition all buildings and other improvements on any such land; but the receiver shall not be bound to make any such payment or to repair or keep in good repair and condition any such buildings and improvements.
 
 (5) Notwithstanding subsection (4), the receiver shall not expend in any one year (being a year commencing from the date of the receiver's appointment or any subsequent year), in repairing and keeping in good repair and condition all buildings and other improvements on the land, a sum exceeding $2,000, unless the expenditure is first authorised by the court.
 
@@ -7894,14 +7986,16 @@ provided that neither Public Trust nor any other person shall, unless that perso
 
 (12) Despite subsection (11), if the receiver is Public Trust, the remuneration of the receiver is to be determined in accordance with Public Trust's scale of charges.
 
-(13) Subject to this Act, the appointment of a receiver by a Family Court or a District Court under this Part shall have the same effect, and the receiver shall have the same powers, duties, and liabilities, as if the receiver had been appointed by the High Court in the exercise of its jurisdiction in that behalf, and the Family Court or the District Court may give to the receiver any directions and confer upon the receiver any powers that the High Court may give to or confer upon any receiver so appointed by it.
+(13) Subject to this Act, the appointment of a receiver by the Family Court or the District Court under this Part shall have the same effect, and the receiver shall have the same powers, duties, and liabilities, as if the receiver had been appointed by the High Court in the exercise of its jurisdiction in that behalf, and the Family Court or the District Court may give to the receiver any directions and confer upon the receiver any powers that the High Court may give to or confer upon any receiver so appointed by it.
 
 1980 No 94 [s 122](../1980/94-family-proceedings-act-1980.md#DLM41289)
 
 <details><summary>Amendment history</summary>
 
+- Section 188(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 188(10): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 188(12): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 188(13): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7919,7 +8013,7 @@ An order made under this Part for the purpose of enforcing payment of any money 
 
 #### 190 Power to issue summons to appear in court
 
-(1) Where a person who is liable to pay financial support under this Act refuses or fails to make payment of any financial support so payable, the Registrar of the District Court or Family Court nearest to the place where the person resides or carries on business, on the application of the Commissioner, supported by sufficient evidence of default, may, unless the Registrar knows that the person is undergoing a custodial sentence, as defined in [section 4](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280848) of the Criminal Records (Clean Slate) Act 2004, issue a summons in the prescribed form to that person.
+(1) Where a person who is liable to pay financial support under this Act refuses or fails to make payment of any financial support so payable, the Registrar of the District Court or Family Court at the office of the court nearest to the place where the person resides or carries on business, on the application of the Commissioner, supported by sufficient evidence of default, may, unless the Registrar knows that the person is undergoing a custodial sentence, as defined in [section 4](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280848) of the Criminal Records (Clean Slate) Act 2004, issue a summons in the prescribed form to that person.
 
 (2) A summons issued under subsection (1) shall require the person, unless the amount of arrears of financial support (including any penalty or other charge imposed thereon under this Act) due under this Act is sooner paid, to appear at the time and place appointed in the summons to be examined orally by the District Court or Family Court as to the person's means and the reason for the alleged default.
 
@@ -7931,6 +8025,7 @@ An order made under this Part for the purpose of enforcing payment of any money 
 
 <details><summary>Amendment history</summary>
 
+- Section 190(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 190(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -8039,7 +8134,7 @@ Upon completion of an examination under [section 190](#DLM257048), the District 
 
 (8) An order made under subsection (1) shall have effect as if the liable person, following conviction, had been sentenced to community work.
 
-(9) Where a District Court or Family Court, acting under this section, orders a liable person to do community work, the person shall have the same right of appeal to the High Court against the order as the person would have had if the person had been convicted and sentenced by the District Court.
+(9) Where the District Court or Family Court, acting under this section, orders a liable person to do community work, the person shall have the same right of appeal to the High Court against the order as the person would have had if the person had been convicted and sentenced by the District Court.
 
 (10) Doing community work under this section shall not operate to extinguish or affect the liability of the respondent under this Act.
 
@@ -8052,6 +8147,7 @@ Upon completion of an examination under [section 190](#DLM257048), the District 
 - Section 196(1): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 196(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 196(8): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
+- Section 196(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 196(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 196(9): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
 - Section 196(10): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
@@ -8063,13 +8159,14 @@ Upon completion of an examination under [section 190](#DLM257048), the District 
 
 #### 197 Application of Legal Services Act 2000
 
-Every liable person who is summoned or brought before a District Court or Family Court under [section 190](#DLM257048) or [section 196](#DLM257054) of this Act may apply for the grant of legal aid under the Legal Services Act 2000 as if the person had been charged with an offence, and that Act, with the necessary modifications, shall apply accordingly.
+Every liable person who is summoned or brought before the District Court or Family Court under [section 190](#DLM257048) or [section 196](#DLM257054) of this Act may apply for the grant of legal aid under the Legal Services Act 2000 as if the person had been charged with an offence, and that Act, with the necessary modifications, shall apply accordingly.
 
 1980 No 94 [s 131](../1980/94-family-proceedings-act-1980.md#DLM41407)
 
 <details><summary>Amendment history</summary>
 
 - Section 197 heading: amended, on 1 February 2001, pursuant to [section 126(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
+- Section 197: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 197: amended, on 1 February 2001, pursuant to [section 126(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 
 </details>
@@ -8094,7 +8191,7 @@ Every liable person who is summoned or brought before a District Court or Family
 
 (1) Where a District Court Judge or, if a District Court Judge is not available and the case appears to be one of urgency, any Registrar (not being a constable), is satisfied on application in writing made by the Commissioner that there is reasonable cause to believe that any liable person is about to leave New Zealand with intent to avoid payment of any liability under this Act, the District Court Judge or Registrar may issue a warrant for the arrest of the person.
 
-(2) The liable person shall thereupon be brought as soon as possible before a District Court which, if it is satisfied that the liable person is likely to leave New Zealand with intent to avoid payment of any liability under this Act, may make any 1 or more of the following orders:
+(2) The liable person shall thereupon be brought as soon as possible before the District Court which, if it is satisfied that the liable person is likely to leave New Zealand with intent to avoid payment of any liability under this Act, may make any 1 or more of the following orders:
 
 - (a) an order that the liable person give such security (including the provision of sureties) for the payment of that liability as the court specifies:
 - (b) an order that the liable person do not leave New Zealand without the written permission of the court:
@@ -8110,6 +8207,7 @@ Every liable person who is summoned or brought before a District Court or Family
 
 <details><summary>Amendment history</summary>
 
+- Section 199(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 199(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -8203,7 +8301,7 @@ Where a payee has received, from a person who in relation to that payee is a lia
 - (b) the person is not liable, or subsequently becomes not liable, to pay the amount to the Commissioner; and
 - (c) the Commissioner has paid the amount to a payee,—
 
-the amount may be recovered from the payee by the person in a District Court.
+the amount may be recovered from the payee by the person in the District Court.
 
 (2) In a proceeding in a court under this section, the court may make such orders as it considers just and equitable for the purpose of adjusting or giving effect to the rights of the parties and, where appropriate, the child concerned.
 
@@ -8211,6 +8309,7 @@ the amount may be recovered from the payee by the person in a District Court.
 
 <details><summary>Amendment history</summary>
 
+- Section 207(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 207(3): added, on 26 September 2006, by [section 37](../2006/42-child-support-amendment-act-2006.md#DLM381362) of the Child Support Amendment Act 2006 (2006 No 42).
 
 </details>
@@ -8663,7 +8762,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (1) The fees and expenses of a lawyer appointed under [section 226](#DLM257338) or [226A](#DLM6026506) must—
 
-- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
 (2) An invoice rendered by a lawyer appointed under [section 226](#DLM257338) or [226A](#DLM6026506) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
@@ -8680,6 +8779,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 226B: inserted, on 31 March 2014, by [section 5](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615610) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+- Section 226B(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -8722,9 +8822,9 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 226D Enforcement of orders made under section 226C
 
-(1) The amount that a party is ordered to reimburse under [section 226C](#DLM6026508) is a debt due to the Crown by that party and may be enforced in a District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
+(1) The amount that a party is ordered to reimburse under [section 226C](#DLM6026508) is a debt due to the Crown by that party and may be enforced in the District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
 
-(2) Despite section 113 or 123 of the District Courts Act 1947 or [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, no court fee is payable by a person who seeks to enforce, on behalf of the Crown, an order referred to in subsection (1), but the fee that would otherwise be payable—
+(2) Despite [section 219](../2016/49-district-court-act-2016.md#DLM6942616) or [230](../2016/49-district-court-act-2016.md#DLM6942631) of the District Court Act 2016 or [section 156](../2016/48-senior-courts-act-2016.md#DLM5759513) of the Senior Courts Act 2016, no court fee is payable by a person who seeks to enforce, on behalf of the Crown, an order referred to in subsection (1), but the fee that would otherwise be payable—
 
 - (a) is to be added to the amount sought to be enforced; and
 - (b) must be paid to the Registrar of the court out of any proceeds that result from the enforcement.
@@ -8734,6 +8834,9 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 226D: inserted, on 31 March 2014, by [section 5](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615610) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+- Section 226D(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 226D(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 226D(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -8741,11 +8844,18 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 227 Vexatious proceedings
 
-(1) A Family Court or District Court may dismiss any proceeding before it under this Act if it is satisfied that it is frivolous or vexatious or an abuse of the procedure of the court.
+(1) The Family Court or District Court may dismiss any proceeding before it under this Act if it is satisfied that it is frivolous or vexatious or an abuse of the procedure of the court.
 
-(2) A Family Court or District Court may, if it is satisfied that a person has persistently instituted vexatious proceedings under this Act or any former Act (whether against the same person or against different persons), after giving the first-mentioned person an opportunity of being heard, order that no proceeding under this Act, or no such proceeding of any specified kind or against any specified person, shall be commenced by the first-mentioned person without the leave of the court.
+(2) The Family Court or District Court may, if it is satisfied that a person has persistently instituted vexatious proceedings under this Act or any former Act (whether against the same person or against different persons), after giving the first-mentioned person an opportunity of being heard, order that no proceeding under this Act, or no such proceeding of any specified kind or against any specified person, shall be commenced by the first-mentioned person without the leave of the court.
 
 1980 No 94 [s 163](../1980/94-family-proceedings-act-1980.md#DLM41846)
+
+<details><summary>Amendment history</summary>
+
+- Section 227(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 227(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM257340"></a>
 
@@ -8763,7 +8873,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 229 Power of Family Court or District Court to call witnesses
 
-(1) In any proceeding before it under this Act (not being criminal proceedings) a Family Court or District Court may of its own motion call as a witness any person whose evidence may in its opinion be of assistance to the court.
+(1) In any proceeding before it under this Act (not being criminal proceedings) the Family Court or District Court may of its own motion call as a witness any person whose evidence may in its opinion be of assistance to the court.
 
 (2) The power conferred by subsection (1) shall include power to call as a witness any party to the proceeding or the husband or wife of any party to the proceeding.
 
@@ -8779,6 +8889,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 <details><summary>Amendment history</summary>
 
+- Section 229(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 229(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -8831,21 +8942,28 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 
 #### 233 Court fees
 
-(1) Unless otherwise provided by regulations made under [section 235](#DLM257352), no court fees shall be taken by the Registrar of a Family Court or District Court in respect of any proceeding under this Act.
+(1) Unless otherwise provided by regulations made under [section 235](#DLM257352), no court fees shall be taken by a Registrar of the Family Court or District Court in respect of any proceeding under this Act.
 
-(2) Where it appears to the Registrar of a Family Court or District Court that the payment of any fees prescribed as payable in respect of any proceeding under this Act, or of those fees in full, would cause undue hardship to the person liable for their payment, the Registrar may write off the whole or such part of the fees as the Registrar thinks fit, and may, without further appropriation than this section, refund all such fees that have already been paid or any part of such fees.
+(2) Where it appears to a Registrar of the Family Court or District Court that the payment of any fees prescribed as payable in respect of any proceeding under this Act, or of those fees in full, would cause undue hardship to the person liable for their payment, the Registrar may write off the whole or such part of the fees as the Registrar thinks fit, and may, without further appropriation than this section, refund all such fees that have already been paid or any part of such fees.
 
 1980 No 94 [s 186](../1980/94-family-proceedings-act-1980.md#DLM42204)
+
+<details><summary>Amendment history</summary>
+
+- Section 233(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 233(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM257348"></a>
 
 #### 234 Rules of procedure
 
-(1) The Governor-General may from time to time, by Order in Council, make rules and regulations regulating the practice and procedure of District Courts in proceedings under this Act.
+(1) The Governor-General may from time to time, by Order in Council, make rules and regulations regulating the practice and procedure of the District Court in proceedings under this Act.
 
-(1A) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980 regulating the practice and procedure of Family Courts in proceedings under this Act.
+(1A) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 regulating the practice and procedure of the Family Court in proceedings under this Act.
 
-(2) Without limiting the generality of the powers conferred by subsection (1) of this section or [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980, rules made under either of those provisions may—
+(2) Without limiting the generality of the powers conferred by subsection (1) of this section or [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980, rules made under either of those provisions may—
 
 - (a) prescribe such forms as are necessary for the purposes of this Act:
 - (b) prescribe the costs and charges to be paid by one party in the proceeding to the other party, in addition to money paid out of pocket:
@@ -8860,8 +8978,11 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 
 <details><summary>Amendment history</summary>
 
+- Section 234(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 234(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 234(1A): inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 234(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 234(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 234(2): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 
 </details>
@@ -10556,7 +10677,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 220–222](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281)
 
