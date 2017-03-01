@@ -9,11 +9,19 @@ assent: "2016-03-17"
 
 # Employment Relations Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/9-employment-relations-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/9-employment-relations-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/9-employment-relations-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/9/en/2016-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/9-employment-relations-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/9-employment-relations-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/9-employment-relations-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/9/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 17 March 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -318,7 +326,13 @@ After [section 135](../2000/24-employment-relations-act-2000.md#DLM60382), inser
 
 > #### 135A Chief executive or Labour Inspector may enforce payment of penalty
 >
-> The chief executive or a Labour Inspector may recover in a District Court as a debt due to the Crown any penalty ordered by the Authority or the court under section 135 to be paid to the Crown.
+> The chief executive or a Labour Inspector may recover in the District Court as a debt due to the Crown any penalty ordered by the Authority or the court under section 135 to be paid to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- New section 135A: amended, on 1 March 2017, by [section 261](49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM6774147"></a>
 
@@ -473,7 +487,7 @@ After [section 142](../2000/24-employment-relations-act-2000.md#DLM60903), inser
 >
 > #### 142H Chief executive or Labour Inspector may enforce payment of pecuniary penalty
 >
-> The chief executive or a Labour Inspector may recover in a District Court as a debt due to the Crown any pecuniary penalty ordered by the court under section 142E.
+> The chief executive or a Labour Inspector may recover in the District Court as a debt due to the Crown any pecuniary penalty ordered by the court under section 142E.
 >
 > #### 142I Limitation period for actions for pecuniary penalty orders
 >
@@ -582,7 +596,7 @@ After [section 142](../2000/24-employment-relations-act-2000.md#DLM60903), inser
 >
 > #### 142R Offence to breach banning order
 >
-> A person who breaches a banning order commits an offence and is liable on conviction by a District Court or the High Court to a fine not exceeding $200,000, a term of imprisonment not exceeding 3 years, or both.
+> A person who breaches a banning order commits an offence and is liable on conviction by the District Court or the High Court to a fine not exceeding $200,000, a term of imprisonment not exceeding 3 years, or both.
 >
 > ### Standard of proof
 >
@@ -727,6 +741,13 @@ After [section 142](../2000/24-employment-relations-act-2000.md#DLM60903), inser
 >
 > (3) For the purposes of subsection (2)(a), **another person** does not include a director, an employee, or an agent of B.
 
+<details><summary>Amendment history</summary>
+
+- New section 142H: amended, on 1 March 2017, by [section 261](49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- New section 142R: amended, on 1 March 2017, by [section 261](49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM6774204"></a>
 
 #### 20 Section 148A amended (Minimum entitlements)
@@ -826,11 +847,17 @@ After [section 214](../2000/24-employment-relations-act-2000.md#DLM61425), inser
 >
 > (2) An appeal under subsection (1) does not require the leave of the Court of Appeal.
 >
-> (3) Section 66 of the Judicature Act 1908 applies to an appeal under subsection (1).
+> (3) Section 56 of the Senior Courts Act 2016 applies to an appeal under subsection (1).
 >
 > (4) In determining an appeal, the Court of Appeal may confirm, modify, or reverse the decision, or any part of the decision, appealed against.
 >
 > (5) An appeal under subsection (1) does not operate as a stay of proceedings to which the appeal relates unless the Court of Appeal orders otherwise.
+
+<details><summary>Amendment history</summary>
+
+- New section 214AA(3): amended, on 1 March 2017, by [section 183(b)](48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6774215"></a>
 
@@ -1121,12 +1148,22 @@ In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definit
 
 > - (ja) section 235A of the Employment Relations Act 2000; or
 
-**Legislative history**
+**Reprints notes**
 
-2016-03-08 Divided from Employment Standards Legislation Bill (Bill 53–2) as Bill 53–3B
+### 1 General
 
-2016-03-10 Third reading
+This is a reprint of the Employment Relations Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-03-17 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](48-senior-courts-act-2016.md#DLM5759564)
