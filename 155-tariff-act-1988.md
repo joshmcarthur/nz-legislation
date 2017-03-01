@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 29 November 1988
 
@@ -297,12 +297,12 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 
 (3) For the purposes of this section,—
 
-**court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
+**court** includes the Supreme Court, the Court of Appeal, the High Court, and the District Court
 
 **District Court** includes—
 
-- (a) a Family Court; and
-- (b) a Youth Court
+- (a) the Family Court; and
+- (b) the Youth Court
 
 **person acting judicially** means any person having in New Zealand by law authority to hear, receive, and examine evidence
 
@@ -314,6 +314,8 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 <details><summary>Amendment history</summary>
 
 - Section 7B: inserted, on 1 January 2010, by [section 6](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176053) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
+- Section 7B(3) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 7B(3) **District Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1109,6 +1111,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
