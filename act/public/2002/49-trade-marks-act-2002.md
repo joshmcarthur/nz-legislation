@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 4 December 2002
 
@@ -146,7 +146,7 @@ In this Act,—
 **court**—
 
 - (a) means the High Court; and
-- (b) for the purposes of [sections 126 to 134](#DLM165035), and [134T to 134V](#DLM4124747), includes a District Court or a Judge of that court
+- (b) for the purposes of [sections 126 to 134](#DLM165035), and [134T to 134V](#DLM4124747), includes the District Court or a Judge of that court
 
 **Customs officer** has the meaning set out in [section 135](#DLM165046)
 
@@ -290,6 +290,7 @@ In this Act,—
 - Section 5(1) **applicant** paragraph (d): inserted, on 16 September 2011, by [section 4(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **chief executive**: replaced, on 16 September 2011, by [section 4(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **court**: replaced, on 16 September 2011, by [section 4(5)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 5(1) **court** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 5(1) **document**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **International Bureau**: inserted, on 16 September 2011, by [section 4(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 5(1) **licensee**: replaced, on 16 September 2011, by [section 4(6)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290008) of the Trade Marks Amendment Act 2011 (2011 No 71).
@@ -2265,7 +2266,7 @@ An enforcement officer must, to the extent that is reasonably practicable, promo
 
 (1) An enforcement officer or a constable may apply for a search warrant to search a place or thing.
 
-(2) Any District Court Judge, Justice of the Peace, Community Magistrate, or any Registrar of a District Court (not being a constable) (the **issuing officer**) may, on an application by an enforcement officer or a constable, issue a search warrant to search a place or thing if the issuing officer is satisfied that there are reasonable grounds for believing that—
+(2) Any District Court Judge, Justice of the Peace, Community Magistrate, or any Registrar of the District Court (not being a constable) (the **issuing officer**) may, on an application by an enforcement officer or a constable, issue a search warrant to search a place or thing if the issuing officer is satisfied that there are reasonable grounds for believing that—
 
 - (a) an offence under this Act has been, or is being, committed at the place or involving the thing; or
 - (b) there is at, in, on, over, or under the place or thing, any thing that is—
@@ -2277,6 +2278,7 @@ An enforcement officer must, to the extent that is reasonably practicable, promo
 <details><summary>Amendment history</summary>
 
 - Section 134F: inserted, on 7 October 2011, by [section 18](../2011/71-trade-marks-amendment-act-2011.md#DLM2290055) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 134F(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2390,10 +2392,10 @@ If it is not possible for the person charged with executing the warrant to have 
 
 #### 134K Retention of documents
 
-(1) A copy of every written application for a search warrant or, in the case of a verbal application, the written record of the application made by the issuing officer, must be retained at the District Court at which, or the District Court that is closest to the place at which, the application was made, until,—
+(1) A copy of every written application for a search warrant or, in the case of a verbal application, the written record of the application made by the issuing officer must be retained at the office of the District Court at which, or the office of the District Court that is closest to the place at which, the application was made, until,—
 
 - (a) in a case where a search warrant is issued, the completion of any proceedings in respect of which the search warrant may be in issue; and
-- (b) in any other case, the expiry of 2 years after the documents were first retained by the District Court.
+- (b) in any other case, the expiry of 2 years after the documents were first retained by that office of the District Court.
 
 (2) An applicant to whom a search warrant is issued must retain the warrant, a copy of the application (if made in written form), and all documents tendered by the applicant in support of the application until,—
 
@@ -2403,6 +2405,8 @@ If it is not possible for the person charged with executing the warrant to have 
 <details><summary>Amendment history</summary>
 
 - Section 134K: inserted, on 7 October 2011, by [section 18](../2011/71-trade-marks-amendment-act-2011.md#DLM2290055) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 134K(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 134K(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3330,10 +3334,10 @@ The court may, on an application by any person, make an order that—
 - (a) be in the prescribed form; and
 - (b) specify the Customs officer to whom the person must produce the document; and
 - (c) specify a reasonable time and place at which the document must be produced; and
-- (d) be served on the person by—
-  - (i) delivering it to him or her in person; or
-  - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
-  - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
+- (d) be served on the person—
+  - (i) by delivering it to him or her in person; or
+  - (ii) by posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
+  - (iii) by sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
   - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
 
 (3) A Customs officer to whom a document is produced for inspection may do 1 or more of the following:
@@ -3361,10 +3365,10 @@ The court may, on an application by any person, make an order that—
 - (a) be in the prescribed form; and
 - (b) specify the Customs officer before whom the person must appear; and
 - (c) specify a reasonable time and place at which the person must appear; and
-- (d) be served on the person by—
-  - (i) delivering it to him or her in person; or
-  - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
-  - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
+- (d) be served on the person—
+  - (i) by delivering it to him or her in person; or
+  - (ii) by posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
+  - (iii) by sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
   - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
 
 <details><summary>Amendment history</summary>
@@ -3438,7 +3442,7 @@ A Customs officer to whom any document is produced for inspection under an order
 
 (1) A Customs officer may apply for a search warrant to search a place or thing.
 
-(2) Any District Court Judge, Justice of the Peace, Community Magistrate, or Registrar of a District Court (the **issuing officer**) may, on an application by a Customs officer, issue a warrant if the issuing officer is satisfied that there are reasonable grounds for believing that there is in, on, over, or under the place or thing any thing that is evidence of, or of significant relevance to the investigation of, an offence against any of [sections 120 to 124](#DLM165024) in respect of imported goods.
+(2) Any District Court Judge, Justice of the Peace, Community Magistrate, or Registrar of the District Court (the **issuing officer**) may, on an application by a Customs officer, issue a warrant if the issuing officer is satisfied that there are reasonable grounds for believing that there is in, on, over, or under the place or thing any thing that is evidence of, or of significant relevance to the investigation of, an offence against any of [sections 120 to 124](#DLM165024) in respect of imported goods.
 
 (3) [Sections 134G to 134S](#DLM4124327) apply with all necessary modifications in respect of every search warrant applied for and issued under this section.
 
@@ -3447,6 +3451,7 @@ A Customs officer to whom any document is produced for inspection under an order
 <details><summary>Amendment history</summary>
 
 - Section 155G: inserted, on 7 October 2011, by [section 23](../2011/71-trade-marks-amendment-act-2011.md#DLM2290110) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 155G(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4599,6 +4604,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
 
