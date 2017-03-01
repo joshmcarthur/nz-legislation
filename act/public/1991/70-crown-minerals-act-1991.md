@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 22 July 1991
 
@@ -2263,7 +2263,13 @@ for the purpose of carrying out a minimum impact activity.
 
 #### 52 Permit holder may obtain order
 
-Where a permit holder or other person authorised to enter on land under [section 49](#DLM246396) has complied with the requirements of that section and, in the exercise of his or her rights under that section, is obstructed, hindered, or interfered with by an owner or occupier of the land, or any other person, the permit holder or person so authorised may apply to a District Court for an order directing that he or she or any other person having rights under section 49 be permitted to exercise those rights.
+Where a permit holder or other person authorised to enter on land under [section 49](#DLM246396) has complied with the requirements of that section and, in the exercise of his or her rights under that section, is obstructed, hindered, or interfered with by an owner or occupier of the land, or any other person, the permit holder or person so authorised may apply to the District Court for an order directing that he or she or any other person having rights under section 49 be permitted to exercise those rights.
+
+<details><summary>Amendment history</summary>
+
+- Section 52: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Access to land other than for minimum impact activity
 
@@ -2371,13 +2377,19 @@ For the purposes of [sections 53](#DLM246703) and [54](#DLM246704), prospecting,
 - (b) any activity is a minimum impact activity; or
 - (c) prospecting, exploration, or mining carried out below the surface of any land constitutes prospecting, exploration, or mining on or in land for the purposes of [section 53](#DLM246703) or [section 54](#DLM246704)—
 
-a party to the dispute may apply to a District Court for that court to determine the matter.
+a party to the dispute may apply to the District Court for that court to determine the matter.
 
 (2) At least 10 days' notice in writing of any such application shall be given by the applicant to every other party to the dispute.
 
 (3) On the receipt of any such application, the Registrar of the District Court shall give notice of the time and place fixed for the hearing of the application to the applicant and every other party to the dispute.
 
 (4) The applicant and every other party to the dispute shall be entitled to be present and to be heard at the hearing of the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 58(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM246712"></a>
 
@@ -2824,7 +2836,7 @@ No person entitled to exercise a right of access by virtue of an access arrangem
 - (a) of unknown whereabouts and has no known agent; or
 - (b) unknown,—
 
-the person seeking the right of access may, after notifying Public Trust, apply to a District Court for an order authorising Public Trust to act as if it were the agent of the owner or occupier; and that court may make such an order.
+the person seeking the right of access may, after notifying Public Trust, apply to the District Court for an order authorising Public Trust to act as if it were the agent of the owner or occupier; and that court may make such an order.
 
 (2) On the making of such an order, Public Trust shall, for the purposes of this Part, be deemed to be the agent of the owner or occupier in respect of whom the order was made, and notwithstanding the provisions of any Act, rule of law, deed, or instrument, may enter into an access arrangement on behalf of the owner or occupier.
 
@@ -2834,6 +2846,7 @@ the person seeking the right of access may, after notifying Public Trust, apply 
 
 <details><summary>Amendment history</summary>
 
+- Section 78(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 78(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 78(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 78(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -3119,7 +3132,7 @@ Any person may, for the purpose of inspection, have access to any document recor
 - (d) the disclosure is in connection with proceedings, or any investigation or inquiry for proceedings, for an offence against this Act or any other enactment; or
 - (e) disclosure is required by another enactment; or
 - (f) disclosure is required by a court of competent jurisdiction; or
-- (g) the information is disclosed to a regulatory agency under [section 90E](#DLM5237042).
+- (g) the information is disclosed to a regulatory agency under [section 90E](#DLM5231040).
 
 (2) Any information that is disclosed under subsection (1)(a) for the purposes of, or in connection with, the Minister's function of attracting permit applications under [section 5(a)](#DLM246098) must be disclosed only to external advisers to the Minister.
 
@@ -3779,7 +3792,7 @@ where—
 
 #### 99L Right of appeal
 
-(1) A permit holder who has made an objection under [section 99K](#DLM5237054) may, in accordance with the rules of court, appeal to a District Court against the chief executive's determination of the objection.
+(1) A permit holder who has made an objection under [section 99K](#DLM5237054) may, in accordance with the rules of court, appeal to the District Court against the chief executive's determination of the objection.
 
 (2) An appeal must be made not later than 20 working days after the date on which the permit holder is notified of the chief executive's decision under [section 99K(6)](#DLM5237054).
 
@@ -3788,7 +3801,7 @@ where—
 - (a) amend the relevant royalty return or default assessment; and
 - (b) specify the amount of any money to be paid by the permit holder to the Crown or to be refunded to the permit holder, as the case may be.
 
-(4) A decision of a District Court under subsection (3) may be appealed to the High Court, but only if—
+(4) A decision of the District Court under subsection (3) may be appealed to the High Court, but only if—
 
 - (a) the ground of the appeal is that the decision is erroneous in point of law; or
 - (b) the District Court has determined that an amount of money is payable to the Crown and the amount is more than $2,000.
@@ -3798,6 +3811,8 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 99L: inserted, on 24 May 2013, by [section 52](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756277) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 99L(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 99L(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4079,8 +4094,8 @@ In [sections 101B](#DLM5237809) and [101C](#DLM5237810),—
 - (e) prescribing the manner in which persons wishing to apply for permits in respect of any land are to mark out or identify the land and prescribing a graticular system for the purpose of defining areas or parts of areas comprised in permits, applications for permits, or extensions of permits:
 - (f) prescribing registers to be kept under this Act, the form of such registers, the matters to be entered therein, and the means by which entries shall be verified:
 - (g) providing for the keeping and provision of records, reports, information, and returns by permit holders for any purpose under this Act, and prescribing the nature of the records, reports, information, and returns, and the form, manner, and times in or at which they shall be kept or provided:
-- (ga) prescribing the information that must be provided under [section 90A](#DLM246779) and the form, manner, and times in or at which that information must be provided:
-- (gb) prescribing the form, manner, and times in or at which the chief executive may publish any or all of the information that must be provided under [section 90A](#DLM246779):
+- (ga) prescribing the information that must be provided under [section 90B](#DLM5231035) and the form, manner, and times in or at which that information must be provided:
+- (gb) prescribing the form, manner, and times in or at which the chief executive may publish any or all of the information that must be provided under [section 90B](#DLM5231035):
 - (h) providing for the keeping by a holder of a permit of cores, specimens, or samples obtained in the course of activities carried out under the permit and for the examination, taking, and retention of such cores, specimens, or samples by authorised persons:
 - (i) prescribing matters in respect of which fees are to be payable under this Act, the amount of the fees, the time and manner of their payment, and the persons liable to pay them, and providing for charges for late payment of fees:
 - (j) authorising the refund or remission of any fees payable under this Act:
@@ -5242,6 +5257,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
