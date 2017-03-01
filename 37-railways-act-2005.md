@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Railways Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 20 April 2005
 
@@ -1875,12 +1875,13 @@ If a body corporate is convicted of an offence against this Act, every director 
 
 #### 68 Appeal to District Court
 
-(1) A person who is dissatisfied with a decision relating to that person made by the Agency may appeal to a District Court against that decision.
+(1) A person who is dissatisfied with a decision relating to that person made by the Agency may appeal to the District Court against that decision.
 
 (2) For the purposes of subsection (1), the exercise of a power conferred on the Agency by a provision of this Act, or a regulation or rule made under this Act, is a decision.
 
 <details><summary>Amendment history</summary>
 
+- Section 68(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 68(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 68(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -1894,18 +1895,20 @@ If a body corporate is convicted of an offence against this Act, every director 
 
 (2) When considering an appeal under [section 68](#DLM342650),—
 
-- (a) a District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the court; and
+- (a) the District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the court; and
 - (b) the court may—
   - (i) confirm, reverse, or modify the decision appealed against, make the orders, and give the directions to the Agency that may be necessary to give effect to the court's decision; or
   - (ii) refer the matter back to the Agency with directions to reconsider the whole or any part of the matter; and
-- (c) subject to this section, an appeal must be made and determined in accordance with the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of the District Court made under that Act.
+- (c) subject to this section, an appeal must be made and determined in accordance with the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the rules of the District Court made under that Act.
 
 (3) Subject to [sections 71](#DLM342653) and [72](#DLM342654), the decision of the District Court on an appeal under [section 68](#DLM342650) is final.
 
 <details><summary>Amendment history</summary>
 
+- Section 69(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 69(2)(b)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 69(2)(b)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 69(2)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1928,11 +1931,11 @@ A decision of the Agency appealed against under [section 68](#DLM342650) or [sec
 
 (1) A party to an appeal under [section 68](#DLM342650) who is dissatisfied with the decision of the District Court on the grounds that it is erroneous in law may appeal to the High Court on that question of law.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 71(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 71(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2102,14 +2105,14 @@ A decision of the Agency appealed against under [section 68](#DLM342650) or [sec
 
 (1) A notice given under [section 76(2)](#DLM342660) or [section 77(3)](#DLM342662)—
 
-- (a) must inform the person concerned of the right to apply to a District Court for an order under subsection (2); and
+- (a) must inform the person concerned of the right to apply to the District Court for an order under subsection (2); and
 - (b) may be given to that person in accordance with [section 94(1)](#DLM342690), or by affixing it in some conspicuous place near the fire, light, structure, source of the signal or radiation, or land to which the notice relates.
 
-(2) Within 10 working days after a notice is given to a person under [section 76(2)](#DLM342660) or [section 77(3)](#DLM342662), the person may apply to a District Court for an order setting the notice aside.
+(2) Within 10 working days after a notice is given to a person under [section 76(2)](#DLM342660) or [section 77(3)](#DLM342662), the person may apply to the District Court for an order setting the notice aside.
 
 (3) On the hearing of the application, the District Court, whose decision is final, must determine whether the notice should be set aside.
 
-(4) If a District Court sets a notice aside, the notice is void.
+(4) If the District Court sets a notice aside, the notice is void.
 
 (5) If a notice given under [section 76(2)](#DLM342660) is not set aside and the person concerned neglects, for a period of 10 working days, to extinguish, remove, or screen effectively the fire, light, structure, signal, or radiation specified in the notice, the licensed access provider may, after giving reasonable notice to that person,—
 
@@ -2122,6 +2125,14 @@ A decision of the Agency appealed against under [section 68](#DLM342650) or [sec
 - (b) recover the cost of doing so as a charge upon the land.
 
 (7) A person entering on land on behalf of a licensed access provider or railway premises owner under this section must carry authorisation and produce it on initial entry and, if requested, at any subsequent time.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 78(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 78(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM342664"></a>
 
@@ -2326,15 +2337,23 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 #### 89 Appeals in relation to conditions imposed
 
-(1) An infrastructure owner or licensed access provider has a right to appeal to a District Court against all or any of the conditions imposed under [section 87(2)](#DLM342680).
+(1) An infrastructure owner or licensed access provider has a right to appeal to the District Court against all or any of the conditions imposed under [section 87(2)](#DLM342680).
 
 (2) An appeal must be made by giving notice of an appeal within 40 working days after the date of notification of the conditions imposed.
 
-(3) In its determination of an appeal under this section, a District Court may confirm or modify or cancel all or any of the conditions imposed.
+(3) In its determination of an appeal under this section, the District Court may confirm or modify or cancel all or any of the conditions imposed.
 
-(4) Subject to [section 90](#DLM342683), the decision of a District Court on an appeal under this section is final.
+(4) Subject to [section 90](#DLM342683), the decision of the District Court on an appeal under this section is final.
 
 1992 No 111 ss 20, 21
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 89(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 89(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM342683"></a>
 
@@ -2342,7 +2361,7 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 
 (1) If a party to an appeal under [section 89](#DLM342682) is dissatisfied with the decision of the District Court as being erroneous in point of law, that party may appeal to the High Court on the question of law only.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
 (3) [Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to every appeal under this section.
 
@@ -2351,7 +2370,7 @@ Except to the extent that a deed or agreement provides otherwise, no person has 
 <details><summary>Amendment history</summary>
 
 - Section 90(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 90(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 90(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 90(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2920,6 +2939,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
