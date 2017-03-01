@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 2 May 1996
 
@@ -839,9 +839,15 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 #### 27 Appeal to District Court
 
-(1) Any person who has lodged an objection under [section 26](#DLM374858) and is dissatisfied with the decision of the territorial authority may, within 14 days of the date on which notice of that decision is, under section 26(4), given to that person, appeal to a District Court against that decision.
+(1) Any person who has lodged an objection under [section 26](#DLM374858) and is dissatisfied with the decision of the territorial authority may, within 14 days of the date on which notice of that decision is, under section 26(4), given to that person, appeal to the District Court against that decision.
 
 (2) The District Court, in hearing the appeal, shall consider the matters specified in [section 26(3)](#DLM374858) and any submission by the territorial authority in support of its decision, and may uphold the determination, bring forward the date of termination, or immediately terminate the disqualification.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM374860"></a>
 
@@ -861,7 +867,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 
 (3) Where any person has, within 14 days after the date on which the notice of disqualification under [section 25(4)](#DLM374853) is given to that person, lodged an objection under [section 26](#DLM374858), subsection (1) of this section shall apply in relation to that person as if the reference in that subsection to section 25(4) were a reference to section 26(4).
 
-(4) Where any person has, within 14 days after the date on which the notice under [section 26(4)](#DLM374858) is given to that person in respect of an objection to which subsection (3) of this section refers, lodged an appeal under [section 27](#DLM374859), subsection (1) of this section shall apply in relation to that person as if the reference in that subsection to the date on which the notice under [section 25(4)](#DLM374853) was given to that person were a reference to the date of the decision of a District Court on that appeal.
+(4) Where any person has, within 14 days after the date on which the notice under [section 26(4)](#DLM374858) is given to that person in respect of an objection to which subsection (3) of this section refers, lodged an appeal under [section 27](#DLM374859), subsection (1) of this section shall apply in relation to that person as if the reference in that subsection to the date on which the notice under [section 25(4)](#DLM374853) was given to that person were a reference to the date of the decision of the District Court on that appeal.
 
 (5) Every person commits an offence and is liable on conviction to a fine not exceeding $3,000 who—
 
@@ -879,6 +885,7 @@ may seize and impound the dog and, in the case of a constable, may arrest that p
 - Section 28(1): substituted, on 1 December 2003, by [section 15(1)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 28(2): amended, on 1 December 2003, by [section 15(2)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 28(3): amended, on 1 December 2003, by [section 15(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 28(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 28(4): amended, on 1 December 2003, by [section 15(4)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 28(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 28(5): amended, on 1 December 2003, by [section 15(5)](../2003/119-dog-control-amendment-act-2003.md#DLM229353) of the Dog Control Amendment Act 2003 (2003 No 119).
@@ -2235,7 +2242,7 @@ may forthwith either seize or destroy that dog.
 
 #### 61 Orders relating to dog seen worrying stock
 
-(1) Where complaint is made to a District Court by the owner of any stock or poultry, or the occupier of any land on which there is stock or poultry, that any dog has been seen at large among that stock or poultry, the court, if it is satisfied as to the grounds of the complaint, may order the owner to keep the dog under proper restraint or make an order for the destruction of the dog.
+(1) Where complaint is made to the District Court by the owner of any stock or poultry, or the occupier of any land on which there is stock or poultry, that any dog has been seen at large among that stock or poultry, the court, if it is satisfied as to the grounds of the complaint, may order the owner to keep the dog under proper restraint or make an order for the destruction of the dog.
 
 (2) Every person who fails to comply with an order made under subsection (1) requiring that person to keep a dog under proper restraint commits an offence and is liable on conviction to a fine not exceeding $150 for every day during which the default has continued; and, in addition, the court may make an order for the destruction of the dog.
 
@@ -2243,6 +2250,7 @@ may forthwith either seize or destroy that dog.
 
 <details><summary>Amendment history</summary>
 
+- Section 61(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 61(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2309,7 +2317,7 @@ may forthwith either seize or destroy that dog.
 
 #### 64 Procedure where order made for destruction of dog
 
-(1) If a District Court makes an order for the destruction of any dog, any person having custody or control of the dog must—
+(1) If the District Court makes an order for the destruction of any dog, any person having custody or control of the dog must—
 
 - (a) cause the dog to be destroyed immediately; and
 - (b) produce to the territorial authority within 1 month a certificate issued by a veterinarian, or a dog control officer or dog ranger, certifying that the dog has been destroyed.
@@ -2329,6 +2337,7 @@ may forthwith either seize or destroy that dog.
 <details><summary>Amendment history</summary>
 
 - Section 64(1): substituted, on 1 December 2003, by [section 40(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230403) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 64(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 64(1)(b): amended, on 28 June 2006, by [section 29(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 64(6): added, on 1 December 2003, by [section 40(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230403) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 64(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -2500,7 +2509,7 @@ Every territorial authority, either singly or jointly with any 1 or more other t
 
 (3) Where application is made under subsection (2) and the territorial authority is satisfied the return of the dog will not result in a resumption of the nuisance, the territorial authority shall, subject to subsection (6), return the dog.
 
-(4) Any person who has sought the return of a dog under subsection (2) and is dissatisfied with the decision of the territorial authority may appeal to a District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (3) and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
+(4) Any person who has sought the return of a dog under subsection (2) and is dissatisfied with the decision of the territorial authority may appeal to the District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (3) and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
 
 (5) Subject to subsection (6), unless a dog is earlier returned pursuant to subsection (3) or subsection (4), the territorial authority shall keep the dog in custody until such time as it is satisfied—
 
@@ -2519,6 +2528,7 @@ the territorial authority may dispose of the dog in the manner authorised by [se
 <details><summary>Amendment history</summary>
 
 - Section 70(1): amended, on 28 June 2006, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/23-dog-control-amendment-act-2006.md) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 70(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2541,7 +2551,7 @@ the territorial authority may dispose of the dog in the manner authorised by [se
 
 (5) Where application is made under subsection (4) and the territorial authority is satisfied that the release of the dog will not threaten the safety of any person, stock, poultry, domestic pet, or protected wildlife, the territorial authority shall, subject to subsection (7), return the dog.
 
-(6) Any person who has sought the return of a dog under subsection (4) and is dissatisfied with the decision of the territorial authority may appeal to a District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (5) and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
+(6) Any person who has sought the return of a dog under subsection (4) and is dissatisfied with the decision of the territorial authority may appeal to the District Court against that decision, and the District Court, in hearing the appeal, shall consider the matters specified in subsection (5) and any submission by the territorial authority in support of its decision and may uphold that decision or order the return of the dog.
 
 (7) Where the territorial authority has, under [section 68(1)(b)](#DLM375441), set fees for the sustenance of impounded dogs, the territorial authority may apply those fees to the sustenance of any dog kept in custody under this section and may require the payment of those fees before any dog is returned under subsection (5) or, unless the District Court orders otherwise, subsection (2) or subsection (6).
 
@@ -2551,6 +2561,7 @@ the territorial authority may dispose of the dog in the manner authorised by [se
 
 - Section 71(1)(a): amended, on 1 December 2003, by [section 43(1)](../2003/119-dog-control-amendment-act-2003.md#DLM230407) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 71(1)(b): amended, on 1 December 2003, by [section 43(2)](../2003/119-dog-control-amendment-act-2003.md#DLM230407) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 71(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3133,6 +3144,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
