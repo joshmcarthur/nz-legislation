@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2017-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 January 2017
+**Version as at:** 1 March 2017
 
 **Assent:** 25 October 1956
 
@@ -1226,7 +1226,7 @@ The provisions of this Act relating to nuisances, including any regulations or b
 
 #### 33 Proceedings in respect of nuisances
 
-(1) All proceedings under this Act in respect of nuisances shall be heard and determined by a District Court presided over by a District Court Judge alone.
+(1) All proceedings under this Act in respect of nuisances shall be heard and determined by the District Court presided over by a District Court Judge alone.
 
 (2) The court, if satisfied that a nuisance exists on the premises, or that, though abated, it is likely to recur, may by order—
 
@@ -1255,6 +1255,7 @@ The provisions of this Act relating to nuisances, including any regulations or b
 
 <details><summary>Amendment history</summary>
 
+- Section 33(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 33(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 33(10): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
@@ -1423,20 +1424,20 @@ In any case where it appears that a nuisance existing within the district of a l
 
 #### 43 Appeal against closing order
 
-(1) The owner or occupier of any premises in respect of which a closing order is issued, or any person having a registered interest in the land under any mortgage or other encumbrance, may appeal against the closing order by applying to a District Court, within 14 days after the service on him of the closing order, or, as the case may be, the copy of the closing order, for an order cancelling or modifying the closing order.
+(1) The owner or occupier of any premises in respect of which a closing order is issued, or any person having a registered interest in the land under any mortgage or other encumbrance, may appeal against the closing order by applying to the District Court, within 14 days after the service on him of the closing order, or, as the case may be, the copy of the closing order, for an order cancelling or modifying the closing order.
 
 (2) Pending the determination of any such application the closing order shall be deemed to be suspended.
 
 (3) On the hearing of the application the court, whose decision shall be final, may cancel the closing order, or may confirm it either absolutely or subject to such modifications and conditions as the court thinks fit.
 
-(4) Every application to the court under this section shall be made and dealt with by way of originating application, on notice, under the rules of procedure for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and the provisions of those rules shall apply accordingly.
+(4) Every application to the court under this section shall be made and dealt with by way of originating application, on notice, under the rules of procedure for the time being in force under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), and the provisions of those rules shall apply accordingly.
 
 1920 No 45 ss 41, 42, 43
 
 <details><summary>Amendment history</summary>
 
-- Section 43(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 43(4): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 43(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 43(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1462,7 +1463,7 @@ In any case where it appears that a nuisance existing within the district of a l
 
 (1) As soon as the repairs, alterations, or works specified in a closing order have been carried out to the satisfaction of the Engineer or other authorised officer of the local authority or, as the case may require, the medical officer of health, the local authority or medical officer of health shall cancel the closing order, which shall then cease to have any force or effect.
 
-(2) Every person aggrieved by any refusal or failure of the local authority or medical officer of health to cancel a closing order under this section may appeal against that refusal or failure by applying to a District Court for an order cancelling the closing order.
+(2) Every person aggrieved by any refusal or failure of the local authority or medical officer of health to cancel a closing order under this section may appeal against that refusal or failure by applying to the District Court for an order cancelling the closing order.
 
 (3) Every such application to the court shall be made and dealt with in the same manner as if it were an appeal against the issue of a closing order.
 
@@ -1472,7 +1473,7 @@ In any case where it appears that a nuisance existing within the district of a l
 
 <details><summary>Amendment history</summary>
 
-- Section 45(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 45(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4313,7 +4314,7 @@ This Part does not apply to any water—
   - (iii) personnel involved in loading, moving, unloading, distributing, erecting, or otherwise dealing with anything transported or to be transported under subparagraph (i) or subparagraph (ii):
 - (c) by requisition in writing served on the occupier of any premises or on any person for the time being in charge of any premises, require to be delivered to him or in accordance with his order such drugs and articles of food or drink, and such other materials, as he deems necessary for the treatment of patients.
 
-(2) Every person who suffers any loss or damage by the exercise of any of the powers conferred on the medical officer of health by this section shall be entitled to compensation to be determined in case of dispute by a District Court, whose decision shall be final.
+(2) Every person who suffers any loss or damage by the exercise of any of the powers conferred on the medical officer of health by this section shall be entitled to compensation to be determined in case of dispute by the District Court, whose decision shall be final.
 
 (3) Every person who refuses or fails to comply with any requisition under this section, or who counsels, procures, aids, or incites any other person so to do, or who interferes with or obstructs the medical officer of health or any person acting under the authority of the medical officer of health in the exercise of any powers under this section, commits an offence and is liable on conviction before a District Court Judge to a fine not exceeding $1,000.
 
@@ -4327,7 +4328,7 @@ This Part does not apply to any water—
 - Section 71(1)(a): replaced, on 19 December 2006, by [section 6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) of the Health Amendment Act 2006 (2006 No 86).
 - Section 71(1)(ab): inserted, on 19 December 2006, by [section 6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) of the Health Amendment Act 2006 (2006 No 86).
 - Section 71(1)(b): replaced, on 19 December 2006, by [section 6(2)](../2006/86-health-amendment-act-2006.md#DLM404630) of the Health Amendment Act 2006 (2006 No 86).
-- Section 71(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 71(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 71(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 71(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 71(3): amended, on 30 November 1979, by section 9 of the Health Amendment Act 1979 (1979 No 64).
@@ -4778,14 +4779,14 @@ Where any article dealt with by a local authority or any environmental health of
 
 (5) If the destruction was necessary in the interests of public health, and without any such breach or neglect as aforesaid, the compensation shall be payable out of money to be appropriated by Parliament for the purpose.
 
-(6) All questions and disputes relating to claims for compensation shall be heard and determined by a District Court, whose decision shall be final.
+(6) All questions and disputes relating to claims for compensation shall be heard and determined by the District Court, whose decision shall be final.
 
 1920 No 45 s 94
 
 <details><summary>Amendment history</summary>
 
 - Section 87(1): amended, on 26 July 1988, pursuant to [section 2(5)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
-- Section 87(6): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 87(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -8314,7 +8315,7 @@ provided that no meeting of the board shall be held unless all the members of th
 
 #### 126 Infirm and neglected persons
 
-(1) If any aged, infirm, incurable, or destitute person is found to be living in insanitary conditions or without proper care or attention, a District Court may, on the application of the medical officer of health, make an order for the committal of that person to any appropriate hospital or institution available for the reception of such persons.
+(1) If any aged, infirm, incurable, or destitute person is found to be living in insanitary conditions or without proper care or attention, the District Court may, on the application of the medical officer of health, make an order for the committal of that person to any appropriate hospital or institution available for the reception of such persons.
 
 (2) An order under this section may be made in respect of any such person who habitually lives in any such conditions as aforesaid, notwithstanding that at the time of the application or of the order he may have been temporarily removed from such conditions or such conditions may have been temporarily remedied.
 
@@ -8324,8 +8325,8 @@ provided that no meeting of the board shall be held unless all the members of th
 
 <details><summary>Amendment history</summary>
 
+- Section 126(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 126(1): amended, on 1 July 1993, by [section 36](../1993/24-health-amendment-act-1993.md#DLM296635) of the Health Amendment Act 1993 (1993 No 24).
-- Section 126(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 126(3): amended, on 26 July 1988, pursuant to [section 2(4)](../1988/99-health-amendment-act-1988.md#DLM132546) of the Health Amendment Act 1988 (1988 No 99).
 
 </details>
@@ -8479,7 +8480,7 @@ For the purposes of this Act any medical officer of health, or any health protec
 
 Where by this Act any money is declared to be a charge on any land the following provisions shall apply:
 
-- (a) if any question or dispute arises as to the fact or amount of the charge, or as to the land subject thereto, or as to the persons liable to pay the amount of the charge, it shall be determined by a District Court on the application of any interested party, and the court's decision shall be final:
+- (a) if any question or dispute arises as to the fact or amount of the charge, or as to the land subject thereto, or as to the persons liable to pay the amount of the charge, it shall be determined by the District Court on the application of any interested party, and the court's decision shall be final:
 - (b) subject to any decision of the court, a certificate under the hand of the medical officer of health or of the mayor, chairperson, or chief executive of the local authority is sufficient evidence of the amount of the charge, the land subject to the charge, and the persons liable to pay the amount of the charge:
 - (c) the charge may be registered under the provisions of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md):
 - (d) except as hereinafter provided, the charge shall, on registration, have priority over all existing or subsequent mortgages, charges, or encumbrances howsoever created. Notwithstanding anything to the contrary in any other Act, if any land subject to the charge is also subject to a charge created by that other Act, the charges shall rank equally with each other unless by virtue of that other Act the charge created thereby would be deferred to the charge created by this Act.
@@ -8488,7 +8489,7 @@ Where by this Act any money is declared to be a charge on any land the following
 
 <details><summary>Amendment history</summary>
 
-- Section 132(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 132(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 132(b): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -9630,6 +9631,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
 [Health (Protection) Amendment Act 2016](../2016/35-health-protection-amendment-act-2016.md#DLM6223002) (2016 No 35)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
@@ -9768,7 +9771,7 @@ Summary Offences Act 1981 (1981 No 113): [section 51(3)](../1981/113-summary-off
 
 Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604)
 
-District Courts Amendment Act 1979 (1979 No 125): [sections 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md), [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
