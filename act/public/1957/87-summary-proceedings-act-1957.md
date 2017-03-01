@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 24 October 1957
 
@@ -75,7 +75,7 @@ Title
 
 **conviction** includes an order; and **convicted** has a corresponding meaning
 
-**court** means a District Court constituted under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+**court** means the District Court constituted under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200)
 
 **Crown organisation** has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002
 
@@ -127,8 +127,7 @@ Title
 - Section 2(1) **benefit** paragraph (b)(iv): replaced, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 2(1) **committal for trial**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) **constable**: replaced, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) **court**: amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 2(1) **court**: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 2(1) **court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **court nearest to the committing court**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) **Crown organisation**: inserted, on 18 October 2002, by [section 29(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157108) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 2(1) **defendant**: replaced, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
@@ -2666,7 +2665,7 @@ the Registrar may require the chief executive of the department for the time bei
 
 (1) This section applies if—
 
-- (a) a defendant has been ordered by a court (other than a Youth Court) to pay any fine; and
+- (a) a defendant has been ordered by a court (other than the Youth Court) to pay any fine; and
 - (b) the defendant has not made any payment in respect of the fine for at least 3 months before the date on which the Registrar proposes to arrange the publication of a notice under subsection (2) relating to the defendant; and
 - (c) the defendant owes not less than $500 in 1 or more unpaid fines; and
 - (d) either the fine is not subject to any arrangement under [section 81(1)(a)](#DLM311883) or [86](#DLM312217) or [86C](#DLM4289560) allowing payment of the fine over a specified period or the fine is subject to such an arrangement but the defendant is not for the time being observing the terms of the arrangement; and
@@ -2687,6 +2686,7 @@ the Registrar may require the chief executive of the department for the time bei
 
 - Section 87A: inserted, on 1 April 1996, by [section 12](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371098) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 - Section 87A heading: amended, on 13 February 2012, by [section 46](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557920) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87A(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 87A(1)(c): amended, on 13 February 2012, by [section 46](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557920) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87A(1)(d): amended, on 13 February 2012, by [section 21](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556276) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87A(2): amended, on 13 February 2012, by [section 46](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557920) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
@@ -3096,16 +3096,18 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 
 (2) The order deemed to have been made under subsection (1) may be enforced as if that order were a final order for the payment of money and as if the Registrar were the relevant judgment creditor.
 
-(3) The Registrar may take steps, under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, to have the order deemed to have been made under subsection (1) removed into the High Court.
+(3) The Registrar may take steps, under [section 120](../2016/49-district-court-act-2016.md#DLM6942432) of the District Court Act 2016, to have the order deemed to have been made under subsection (1) removed into the High Court.
 
 (4) Action to enforce the order deemed to have been made under subsection (1) must be taken—
 
-- (a) under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) unless that order is removed into the High Court; or
+- (a) under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) unless that order is removed into the High Court; or
 - (b) under the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) if that order is removed into the High Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 88A: replaced, on 13 February 2012, by [section 27](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558631) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88A(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 88A(4)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 88A(4)(b): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -4613,13 +4615,15 @@ For the purpose of determining the means of any defendant for the purposes of th
 
 <a id="DLM312638"></a>
 
-#### 106D Transfer of enforcement to another District Court
+#### 106D Transfer of enforcement to another office of District Court
 
-If a fine has been ordered to be paid or an order has been made by a court or the Registrar of that court under this Part, that fine or order (as the case may be) is enforceable in another District Court.
+If a fine has been ordered to be paid or an order has been made by a court or the Registrar of that court under this Part, that fine or order (as the case may be) is enforceable in another office of the District Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 106D: replaced, on 1 November 1998, by [section 29](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428871) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 106D heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 106D: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7132,14 +7136,14 @@ Unless otherwise stated in [section 78B](#DLM311858) or [Part 3](#DLM311863), th
 
 #### 204 Proceedings not to be questioned for want of form
 
-No summons, sentence, order, bond, warrant, or other document under this Act, and no process or proceeding under this Act shall be quashed, set aside, or held invalid by any District Court or by any other court by reason only of any defect, irregularity, omission, or want of form unless the court is satisfied that there has been a miscarriage of justice.
+No summons, sentence, order, bond, warrant, or other document under this Act, and no process or proceeding under this Act shall be quashed, set aside, or held invalid by the District Court or by any other court by reason only of any defect, irregularity, omission, or want of form unless the court is satisfied that there has been a miscarriage of justice.
 
 1909 No 13 [ss 4–6](../1909/13-inferior-courts-procedure-act-1909.md#DLM176598); 1927 No 37 ss 79, 373; 1952 No 41 s 11
 
 <details><summary>Amendment history</summary>
 
+- Section 204: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 204: amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 204: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -7576,6 +7580,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
