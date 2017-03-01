@@ -9,9 +9,9 @@ assent: "1966-10-18"
 
 # Airport Authorities Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/51-airport-authorities-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/51-airport-authorities-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/51-airport-authorities-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/51/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 19 October 1966
 
@@ -530,7 +530,7 @@ provided that an airport authority which is an airport company shall not have th
 
 (8) Every person who commits a breach of any bylaw in force under this section is liable on conviction to a fine not exceeding $500 and, where the breach is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the breach has continued.
 
-(9) Where a person commits a continuing breach of any bylaw, then, notwithstanding anything in any other Act, a District Court may, on application by the airport authority, grant an injunction restraining the further continuance of the breach by that person.
+(9) Where a person commits a continuing breach of any bylaw, then, notwithstanding anything in any other Act, the District Court may, on application by the airport authority, grant an injunction restraining the further continuance of the breach by that person.
 
 (10) An injunction may be granted under subsection (9),—
 
@@ -559,6 +559,7 @@ provided that an airport authority which is an airport company shall not have th
 - Section 9(8): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 9(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 9(9): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
+- Section 9(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 9(10): inserted, on 18 December 1986, by section 7(2) of the Airport Authorities Amendment Act 1986 (1986 No 128).
 
 </details>
@@ -708,6 +709,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 2](../2016/104-statutes-amendment-act-2016.md#DLM7017908)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
