@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2016-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 22 July 1991
 
@@ -365,6 +365,8 @@ but does not include any production land
 - (c) in a national environmental standard dealing with a territorial authority function under [section 31](#DLM232574) or a district rule, includes the surface of water in a lake or river
 
 **land use consent** has the meaning set out in [section 87(a)](#DLM233848)
+
+**lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
 **local authority** means a regional council or territorial authority
 
@@ -722,6 +724,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **kaitiakitanga**: replaced, on 17 December 1997, by [section 2(4)](../1997/104-resource-management-amendment-act-1997.md#DLM419398) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 2(1) **lake**: amended, on 7 July 1993, by [section 2(12)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **land**: replaced, on 1 October 2009, by [section 4(11)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 2(1) **lawyer**: inserted, on 1 March 2017, by [section 4](../2016/68-resource-management-amendment-act-2016.md#DLM6944908) of the Resource Management Amendment Act 2016 (2016 No 68).
 - Section 2(1) **local board**: inserted, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 2(1) **management plan**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -9912,9 +9915,9 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 (5) No appeal may be made to the Court of Appeal from a determination of the High Court under this section.
 
-(6) However, a party may apply to the Supreme Court for leave to bring an appeal to that court against a determination of the High Court and, for this purpose, [sections 12 to 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 apply with any necessary modifications.
+(6) However, a party may apply to the Supreme Court for leave to bring an appeal to that court against a determination of the High Court and, for this purpose, [sections 73 to 76](../2016/48-senior-courts-act-2016.md#DLM5759412) of the Senior Courts Act 2016 apply with any necessary modifications.
 
-(7) If the Supreme Court refuses to give leave for an appeal (on the grounds that exceptional circumstances have not been established under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003), but considers that a further appeal from the determination of the High Court is justified, the court may remit the proposed appeal to the Court of Appeal.
+(7) If the Supreme Court refuses to give leave for an appeal (on the grounds that exceptional circumstances have not been established under [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016), but considers that a further appeal from the determination of the High Court is justified, the court may remit the proposed appeal to the Court of Appeal.
 
 (8) No appeal may be made from any appeal determined by the Court of Appeal in accordance with subsection (7).
 
@@ -9927,6 +9930,8 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - Section 149V: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 149V(3)(c): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 149V(6): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 149V(7): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -15595,6 +15600,13 @@ The Environment Court shall consist of the following members:
 - (b) an Environment Judge who is acting on a part-time basis counts as an appropriate fraction of 1:
 - (c) the aggregate number (for example, 7.5) must not exceed the maximum number of Environment Judges that is for the time being permitted.
 
+(5) The Attorney-General must publish information explaining his or her process for—
+
+- (a) seeking expressions of interest for the appointment of Environment Judges and alternate Environment Judges; and
+- (b) nominating a person for appointment as an Environment Judge or an alternate Environment Judge.
+
+(6) Environment Judges and alternate Environment Judges must not practise as lawyers.
+
 <details><summary>Amendment history</summary>
 
 - Section 250 heading: amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -15605,6 +15617,41 @@ The Environment Court shall consist of the following members:
 - Section 250(3)(a): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 250(3)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 250(4): inserted, on 20 May 2004, by [section 3(2)](../2004/46-resource-management-amendment-act-2004.md#DLM294356) of the Resource Management Amendment Act 2004 (2004 No 46).
+- Section 250(5): inserted, on 1 March 2017, by [section 5](../2016/68-resource-management-amendment-act-2016.md#DLM6944911) of the Resource Management Amendment Act 2016 (2016 No 68).
+- Section 250(6): inserted, on 1 March 2017, by [section 5](../2016/68-resource-management-amendment-act-2016.md#DLM6944911) of the Resource Management Amendment Act 2016 (2016 No 68).
+
+</details>
+
+<a id="DLM7145407"></a>
+
+#### 250A Judge not to undertake other employment or hold other office
+
+(1) Environment Judges and alternate Environment Judges must not undertake any other paid employment or hold any other office (whether paid or not) without the approval of the Principal Environment Judge.
+
+(2) An approval under subsection (1) may be given only if the Principal Environment Judge is satisfied that undertaking the employment or holding the office is consistent with the Judge's judicial office.
+
+(3) However, subsection (1) does not apply to another office if an enactment permits or requires the office to be held by a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 250A: inserted, on 1 March 2017, by [section 6](../2016/68-resource-management-amendment-act-2016.md#DLM6944912) of the Resource Management Amendment Act 2016 (2016 No 68).
+
+</details>
+
+<a id="DLM7145409"></a>
+
+#### 250B Protocol relating to activities of Judges
+
+(1) The Chief Justice must develop and publish a protocol containing guidance on—
+
+- (a) the employment, or types of employment, that he or she considers may be undertaken consistent with being an Environment Judge or alternate Environment Judge; and
+- (b) the offices, or types of offices, that he or she considers may be held consistent with being an Environment Judge or alternate Environment Judge.
+
+(2) The Chief Justice may develop and publish a protocol under subsection (1) only after consultation with the Principal Environment Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 250B: inserted, on 1 March 2017, by [section 6](../2016/68-resource-management-amendment-act-2016.md#DLM6944912) of the Resource Management Amendment Act 2016 (2016 No 68).
 
 </details>
 
@@ -15860,7 +15907,7 @@ An Environment Judge, alternate Environment Judge, Environment Commissioner, or 
 
 (1) No action lies against any member of the Environment Court for anything they say, do, or omit to say or do, while acting in good faith in the performance of their duties.
 
-(2) In addition, a member of the Environment Court who is a District Court Judge also has the immunities conferred by [section 119](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 (which confers on District Court Judges, at all times, the same immunities as a Judge of the High Court).
+(2) In addition, a member of the Environment Court who is a District Court Judge also has the immunities conferred by [section 23](../2016/49-district-court-act-2016.md#DLM6942300) of the District Court Act 2016 (which confers on District Court Judges, at all times, the same immunities as a Judge of the High Court).
 
 (3) No action lies against the Registrar for anything the Registrar says or does, or omits to say or do, while acting in good faith under [section 278(3)](#DLM237771), [section 281(5)](#DLM237795), or [section 281A](#DLM238200).
 
@@ -15868,6 +15915,7 @@ An Environment Judge, alternate Environment Judge, Environment Commissioner, or 
 
 - Section 261(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 261(2): inserted, on 20 May 2004, by [section 7](../2004/46-resource-management-amendment-act-2004.md#DLM294360) of the Resource Management Amendment Act 2004 (2004 No 46).
+- Section 261(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 261(3): inserted, on 10 August 2005, by [section 97](../2005/87-resource-management-amendment-act-2005.md#DLM360185) of the Resource Management Amendment Act 2005 (2005 No 87).
 
 </details>
@@ -16289,11 +16337,11 @@ if it considers that the reasons for doing so outweigh the public interest in a 
 
 <a id="DLM237771"></a>
 
-#### 278 Environment Court has powers of a District Court
+#### 278 Environment Court has powers of District Court
 
-(1) The Environment Court and Environment Judges have the same powers that a District Court has in the exercise of its civil jurisdiction, including, without limitation, the power to commission a report from an independent expert on any matter raised in an appeal, as provided for by [rules 342 to 348](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992.
+(1) The Environment Court and Environment Judges have the same powers that the District Court has in the exercise of its civil jurisdiction, including, without limitation, the power to commission a report from an independent expert on any matter raised in an appeal, as provided for by [subpart 4](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM4874594) of Part 9 of the District Court Rules 2014.
 
-(1A) Despite [rule 346](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992, an independent expert from whom a report is commissioned under subsection (1) must be available to be cross-examined by any party.
+(1A) Despite [rule 9.31](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM4874601) of the District Court Rules 2014, an independent expert from whom a report is commissioned under subsection (1) must be available to be cross-examined by any party.
 
 (2) An application for an order for discovery or production of documents may be made only with the leave of an Environment Judge.
 
@@ -16309,10 +16357,13 @@ if it considers that the reasons for doing so outweigh the public interest in a 
 
 <details><summary>Amendment history</summary>
 
+- Section 278 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 278 heading: amended, on 2 September 1996, by [section 14](../1996/160-resource-management-amendment-act-1996.md#DLM407473) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 278(1): replaced, on 2 September 1996, by [section 14](../1996/160-resource-management-amendment-act-1996.md#DLM407473) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 278(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 278(1): amended, on 10 August 2005, by [section 101(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 278(1A): inserted, on 10 August 2005, by [section 101(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 278(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 278(2): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 278(3): replaced, on 10 August 2005, by [section 101(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 278(4): inserted, on 10 August 2005, by [section 101(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360189) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -16491,26 +16542,28 @@ or may decline to make any such order.
 
 <a id="DLM238204"></a>
 
-#### 282 Power to commit for contempt
+#### 282 Contempt of court
 
-(1) If any person—
+(1) This section applies if any person—
 
-- (a) wilfully insults, assaults, threatens, or intimidates the court or any member of it or any special advisor to or officer of the court, during a sitting of the court, or in going to or returning from any sitting; or
-- (b) wilfully interrupts the proceedings of the court or otherwise misbehaves while the court is sitting; or
-- (c) wilfully and without lawful excuse disobeys an order or direction of a member of the court in the course of any proceedings before the court—
+- (a) wilfully insults an Environment Judge, an alternate Environment Judge, an Environment Commissioner, a Registrar of the court, any other officer of the court, any special adviser to the court, or any witness during his or her sitting or attendance in court, or in going to or returning from the court; or
+- (b) wilfully interrupts the proceedings of the court or otherwise misbehaves in court; or
+- (c) wilfully and without lawful excuse disobeys any order or direction of the court in the course of any proceedings.
 
-any officer of the court, with or without the assistance of any constable or other person, may, in accordance with an order given by a member of the court, take the person into custody and detain him or her for a period expiring not later than 1 hour following the rising of the court, and an Environment Judge, may, if he or she thinks fit, by warrant under his or her hand, commit the person to prison for any period not exceeding 10 days or impose a fine not exceeding $1,500.
+(2) If this section applies,—
 
-(2) A warrant under subsection (1) may be filed in any District Court and shall then be enforceable as an order made by that court.
+- (a) any constable or officer of the court, with or without the assistance of any other person, may, by order of an Environment Judge, take the person into custody and detain him or her until the rising of the court; and
+- (b) the Environment Judge may, if he or she thinks fit, sentence the person to—
+  - (i) imprisonment for a period not exceeding 3 months; or
+  - (ii) a fine not exceeding $1,000 for each offence.
+
+(3) Nothing in this section limits or affects any power or authority of the court to punish any person for contempt of court in any case to which this section does not apply.
+
+2011 No 81 [s 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580)
 
 <details><summary>Amendment history</summary>
 
-- Section 282(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 282(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 282(1): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 282(1)(a): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 282(1)(b): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 282(1)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 282: replaced, on 1 March 2017, by [section 7](../2016/68-resource-management-amendment-act-2016.md#DLM6944915) of the Resource Management Amendment Act 2016 (2016 No 68).
 
 </details>
 
@@ -16524,7 +16577,7 @@ any officer of the court, with or without the assistance of any constable or oth
 - (b) refuse to be sworn or give evidence at proceedings before the court; or
 - (c) refuse to answer any questions put by a member of the court during proceedings before the court.
 
-(2) A person need not comply with subsection (1) if he or she was not given travelling expenses in accordance with the scale for witnesses in civil cases under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) either—
+(2) A person need not comply with subsection (1) if he or she was not given travelling expenses in accordance with the scale for witnesses in civil cases under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) either—
 
 - (a) at the time the summons was served; or
 - (b) at some reasonable time before the hearing.
@@ -16535,6 +16588,7 @@ any officer of the court, with or without the assistance of any constable or oth
 - Section 283(1)(a): amended, on 2 September 1996, pursuant to [section 6(2)(c)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 283(1)(b): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 283(1)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 283(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -16544,7 +16598,7 @@ any officer of the court, with or without the assistance of any constable or oth
 
 (1) A witness attending the Environment Court in accordance with a summons is entitled to be paid, by the party requiring his or her attendance, expenses for travelling and maintenance while absent from his or her usual residence.
 
-(2) Payment of expenses shall be made in accordance with the scale of allowances for witnesses in civil cases under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(2) Payment of expenses shall be made in accordance with the scale of allowances for witnesses in civil cases under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
 (3) When a witness is called or evidence is obtained by the court, the court may direct that the expenses incurred—
 
@@ -16554,6 +16608,7 @@ any officer of the court, with or without the assistance of any constable or oth
 <details><summary>Amendment history</summary>
 
 - Section 284(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 284(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 284(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -16607,10 +16662,11 @@ any officer of the court, with or without the assistance of any constable or oth
 
 #### 286 Enforcing orders for costs
 
-An order for costs made by the Environment Court may be filed in the District Court of the district named in the order and then becomes enforceable as a judgment of the District Court in its civil jurisdiction.
+An order for costs made by the Environment Court may be filed in the District Court at the office of the court named in the order and then becomes enforceable as a judgment of the District Court in its civil jurisdiction.
 
 <details><summary>Amendment history</summary>
 
+- Section 286: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 286: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -16647,11 +16703,125 @@ An order for costs made by the Environment Court may be filed in the District Co
 
 #### 288 Privileges and immunities
 
-Witnesses and counsel appearing before the Environment Court have the same privileges and immunities as they have when they appear in the same capacity in proceedings in a District Court.
+Witnesses and counsel appearing before the Environment Court have the same privileges and immunities as they have when they appear in the same capacity in proceedings in the District Court.
 
 <details><summary>Amendment history</summary>
 
+- Section 288: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 288: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+
+</details>
+
+<a id="DLM7146000"></a>
+
+#### 288A Information regarding reserved judgments
+
+The Principal Environment Judge must, in consultation with the Chief Justice,—
+
+- (a) publish information about the process by which parties to proceedings before the court may obtain information about the status of any reserved judgment in those proceedings; and
+- (b) periodically publish information about the number of judgments of the court that he or she considers are outstanding beyond a reasonable time for delivery; and
+- (c) publish information about reserved judgments that he or she considers is useful.
+
+<details><summary>Amendment history</summary>
+
+- Section 288A: inserted, on 1 March 2017, by [section 8](../2016/68-resource-management-amendment-act-2016.md#DLM6944917) of the Resource Management Amendment Act 2016 (2016 No 68).
+
+</details>
+
+<a id="DLM7146001"></a>
+
+#### 288B Recusal guidelines
+
+The Principal Environment Judge must, in consultation with the Chief Justice, develop and publish guidelines to assist Judges to decide if they should recuse themselves from a proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 288B: inserted, on 1 March 2017, by [section 8](../2016/68-resource-management-amendment-act-2016.md#DLM6944917) of the Resource Management Amendment Act 2016 (2016 No 68).
+
+</details>
+
+<a id="DLM7146002"></a>
+
+#### 288C Judge may make order restricting commencement or continuation of proceeding
+
+(1) A Judge may make an order restricting a person from commencing or continuing civil proceedings in the Environment Court.
+
+(2) The order may have—
+
+- (a) a limited effect (a **limited order**); or
+- (b) an extended effect (an **extended order**).
+
+(3) A limited order restrains a party from continuing or commencing civil proceedings on a particular matter in the Environment Court.
+
+(4) An extended order restrains a party from continuing or commencing civil proceedings on a particular or related matter in the Environment Court.
+
+(5) Nothing in this section limits the court’s inherent power to control its own proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 288C: inserted, on 1 March 2017, by [section 8](../2016/68-resource-management-amendment-act-2016.md#DLM6944917) of the Resource Management Amendment Act 2016 (2016 No 68).
+
+</details>
+
+<a id="DLM7146005"></a>
+
+#### 288D Grounds for making section 288C order
+
+(1) A Judge may make a limited order under [section 288C](#DLM7146002) if, in proceedings about the same matter in the court, the Judge considers that at least 2 or more of the proceedings are or were totally without merit.
+
+(2) A Judge may make an extended order under [section 288C](#DLM7146002) if, in at least 2 proceedings about any matter considered by the court, the Judge considers that the proceedings are or were totally without merit.
+
+(3) In determining whether the proceedings are or were totally without merit, the Judge may take into account the nature of any other interlocutory application, appeals, or criminal prosecutions involving the party to be restrained, but is not limited to those considerations.
+
+(4) The proceedings concerned must be proceedings commenced or continued by the party to be restrained, whether against the same person or different persons.
+
+(5) For the purpose of this section and [sections 288E](#DLM7146006) and [288F](#DLM7146007), an appeal in a civil proceeding must be treated as part of that proceeding and not as a distinct proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Section 288D: inserted, on 1 March 2017, by [section 8](../2016/68-resource-management-amendment-act-2016.md#DLM6944917) of the Resource Management Amendment Act 2016 (2016 No 68).
+
+</details>
+
+<a id="DLM7146006"></a>
+
+#### 288E Terms of section 288C order
+
+(1) An order made under [section 288C](#DLM7146002) may restrain a party from commencing or continuing any civil proceeding (whether generally or against any particular person or persons) of any type specified in the order without first obtaining the leave of the court.
+
+(2) An order made under [section 288C](#DLM7146002), whether limited or extended, has effect for a period of up to 3 years as specified by the Judge, but the Judge making it may specify a longer period (which must not exceed 5 years) if he or she is satisfied that there are exceptional circumstances justifying the longer period.
+
+<details><summary>Amendment history</summary>
+
+- Section 288E: inserted, on 1 March 2017, by [section 8](../2016/68-resource-management-amendment-act-2016.md#DLM6944917) of the Resource Management Amendment Act 2016 (2016 No 68).
+
+</details>
+
+<a id="DLM7146007"></a>
+
+#### 288F Procedure and appeals relating to section 288C orders
+
+(1) A party to any proceeding may apply for a limited order or an extended order.
+
+(2) A Judge may make an order under [section 288C](#DLM7146002) (a **section 288C order**) either on an application under subsection (1) or on his or her own initiative.
+
+(3) An application for leave to continue or commence a civil proceeding by a party subject to a [section 288C](#DLM7146002) order may be made without notice, but the court may direct that the application for leave be served on any specified person.
+
+(4) An application for leave must be determined on the papers, unless the Judge considers that an oral hearing should be conducted because there are exceptional circumstances and it is appropriate to do so in the interests of justice.
+
+(5) A Judge’s determination of an application for leave is final.
+
+(6) A [section 288C](#DLM7146002) order does not prevent or affect the commencement of a private criminal prosecution in any case.
+
+(7) The party against whom a [section 288C](#DLM7146002) order is made may appeal against the order to the High Court.
+
+(8) The appellant in an appeal under subsection (7) or the applicant for the [section 288C](#DLM7146002) order concerned may, with the leave of the High Court, appeal against the determination of that appeal to the Court of Appeal.
+
+(9) A court determining an appeal under this section has the same powers as the court appealed from has to determine an application or appeal, as the case may be.
+
+<details><summary>Amendment history</summary>
+
+- Section 288F: inserted, on 1 March 2017, by [section 8](../2016/68-resource-management-amendment-act-2016.md#DLM6944917) of the Resource Management Amendment Act 2016 (2016 No 68).
 
 </details>
 
@@ -16883,7 +17053,7 @@ A decision of the Environment Court under this Act, or another Act, or regulatio
 
 If there is a right to refer any matter for inquiry to the Environment Court or to appeal to the court against a decision of a local authority, consent authority or any person under this Act or under any other Act or regulation—
 
-- (a) no application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 may be made; and
+- (a) no application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) may be made; and
 - (b) no proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, may be heard by the High Court—
 
 unless the right has been exercised by the applicant in the proceedings and the court has made a decision.
@@ -16891,6 +17061,7 @@ unless the right has been exercised by the applicant in the proceedings and the 
 <details><summary>Amendment history</summary>
 
 - Section 296: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 296(a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -18443,7 +18614,7 @@ the agent of the ship shall be civilly liable to pay to the Crown or, if the pro
 
 (3) Every agent of a ship who, under this section, pays the whole or part of any fine or other monetary penalty imposed on the master or owner of the ship shall be entitled to recover the amount so paid from that master or owner as a debt or deduct that amount out of or from any money which is or becomes payable by that agent to that master or owner; and any amount so paid by the agent shall, for the purposes of [section 4(1)(p)](../1973/119-admiralty-act-1973.md#DLM411646) of the Admiralty Act 1973, be deemed to be a disbursement made on account of the ship.
 
-(4) Any District Court shall have jurisdiction to hear and determine proceedings for the recovery, in accordance with this section, of any money from any agent or master or owner of a ship whatever the amount of money involved.
+(4) The District Court has jurisdiction to hear and determine proceedings for the recovery, in accordance with this section, of any money from any agent or master or owner of a ship whatever the amount of money involved.
 
 (5) This section shall apply notwithstanding any enactment or rule of law.
 
@@ -18451,6 +18622,7 @@ the agent of the ship shall be civilly liable to pay to the Crown or, if the pro
 
 - Section 339C: inserted, on 20 August 1998, by [section 21](../1994/105-resource-management-amendment-act-1994.md#DLM341422) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 339C(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 339C(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -18797,6 +18969,8 @@ A local authority shall be entitled to retain all infringement fees received by 
 - (g) by sending it to the email address that the person has specified as an address for service; or
 - (h) by serving it in the manner that the Environment Court directs in the particular case.
 
+(1A) Nothing in subsection (1) overrides the provisions of the [Electronic Courts and Tribunals Act 2016](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943505).
+
 (2) Where a notice or other document is to be served on a Minister of the Crown for the purposes of this Act, service on the chief executive of the appropriate department of the Public Service in accordance with subsection (1) shall be deemed to be service on the Minister.
 
 (3) Where a notice or other document is to be served on a body (whether incorporated or not) for the purposes of this Act, service on an officer of the body, or on the registered office of the body, in accordance with subsection (1) shall be deemed to be service on the body.
@@ -18820,6 +18994,7 @@ A local authority shall be entitled to retain all infringement fees received by 
 - Section 352(1)(f): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 352(1)(g): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 352(1)(h): inserted, on 1 October 2009, by [section 141(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 352(1A): inserted, on 1 March 2017, by [section 36(2)](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943563) of the Electronic Courts and Tribunals Act 2016 (2016 No 52).
 - Section 352(4A): inserted, on 1 October 2009, by [section 141(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 352(5): amended, on 1 October 2009, by [section 141(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 352(5): amended, on 7 July 1993, by [section 157(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303586) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -18846,7 +19021,7 @@ A local authority shall be entitled to retain all infringement fees received by 
 
 (4) In this section,—
 
-**District Court Judge** means a District Court Judge appointed under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+**District Court Judge** means a District Court Judge appointed under the District Court Act 2016
 
 **Justice** has the same meaning as in [section 2](../1957/89-justices-of-the-peace-act-1957.md#DLM316197) of the Justice of the Peace Act 1957
 
@@ -18862,6 +19037,7 @@ A local authority shall be entitled to retain all infringement fees received by 
 - Section 352A(2): amended, on 10 August 2005, by [section 122(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 352A(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 352A(4): replaced, on 10 August 2005, by [section 122(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360616) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 352A(4) **District Court Judge**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 352A(4) **Registrar**: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -20063,7 +20239,7 @@ to determine the extent to which a coastal permit authorising occupation is requ
 
 (7) The Minister of Transport shall approve the draft coastal permit and any plan, with or without modification, but the proposed expiry date shall not be altered.
 
-(8) The Minister of Transport's decision, which shall be a coastal permit, shall be sent to the Minister of Conservation, the appropriate regional council, territorial authority, and port company before 31 March 1994; and that decision shall be final unless an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972, or proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, is made.
+(8) The Minister of Transport's decision, which shall be a coastal permit, shall be sent to the Minister of Conservation, the appropriate regional council, territorial authority, and port company before 31 March 1994; and that decision shall be final unless an application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157), or proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, is made.
 
 (9) The appropriate regional council shall ensure that a record of the coastal permit, as decided by the Minister of Transport, is available to the public as required under [section 35](#DLM233009).
 
@@ -20087,6 +20263,7 @@ provided that, where the application is made by a person who owns or has an inte
 <details><summary>Amendment history</summary>
 
 - Section 384A: inserted, on 7 July 1993, by [section 177](../1993/65-resource-management-amendment-act-1993.md#DLM303707) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 384A(8): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 384A(11) **occupy**: repealed, on 1 January 2005, by [section 22](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323994) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 384A(12): inserted, on 2 September 1996, by [section 20](../1996/160-resource-management-amendment-act-1996.md#DLM407479) of the Resource Management Amendment Act 1996 (1996 No 160).
 
@@ -25066,7 +25243,15 @@ Ngāruahine Claims Settlement Act 2016 (2016 No 93): [section 42](../2016/93-nga
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+[Resource Management Amendment Act 2016](../2016/68-resource-management-amendment-act-2016.md#DLM6944900) (2016 No 68)
+
+Electronic Courts and Tribunals Act 2016 (2016 No 52): [section 36](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943563)
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b),(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Hineuru Claims Settlement Act 2016 (2016 No 33): [section 46](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491800)
 
