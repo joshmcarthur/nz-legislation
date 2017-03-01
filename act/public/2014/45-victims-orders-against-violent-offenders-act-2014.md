@@ -9,11 +9,19 @@ assent: "2014-06-30"
 
 # Victims' Orders Against Violent Offenders Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/45/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/45/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 30 June 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -52,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 **child** means a boy or girl under the age of 14 years
 
-**court** means a District Court, and includes a District Court Judge
+**court** means the District Court, and includes a District Court Judge
 
 **encourage** includes to incite, counsel, or procure
 
@@ -98,6 +106,12 @@ In this Act, unless the context otherwise requires,—
 **violent offender** or **offender** has the meaning given to it by [section 5](#DLM5228084)
 
 **young person** means a boy or girl of or over the age of 14 years but under 17 years, but does not include a person who is or has been married or is in a civil union.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5228084"></a>
 
@@ -458,17 +472,26 @@ In any proceedings under this Act (other than criminal proceedings), and whether
 
 #### 28 Rules of court
 
-(1) In addition to all the other powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may from time to time, by Order in Council, make rules—
+(1) In addition to all the other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may from time to time, by Order in Council, make rules—
 
-- (a) regulating the practice and procedure of District Courts in proceedings under this Act:
+- (a) regulating the practice and procedure of the District Court in proceedings under this Act:
 - (b) providing for such matters as are contemplated by this Act or necessary for giving full effect to its provisions and for its due administration.
 
 (2) Without limiting subsection (1), rules made under that subsection may—
 
 - (a) prescribe such forms as are necessary for the purposes of this Act, or authorise any specified person or persons to prescribe or approve forms, and require the use of such forms:
-- (b) apply, with or without modification, provisions of the [District Courts Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
+- (b) apply, with or without modification, provisions of [the District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
-(3) In the absence of any rules under this section or in any situation not covered by such rules, the [District Courts Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) apply, with all necessary modifications, to proceedings under this Act.
+(3) In the absence of any rules under this section or in any situation not covered by such rules, [the District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566) apply, with all necessary modifications, to proceedings under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Sharing of information relating to criminal proceedings
 
@@ -496,26 +519,26 @@ In any proceedings under this Act (other than criminal proceedings), and whether
 
 > |  |  |  |
 > | --- | --- | --- |
-> | Non-contact orders | Details of non-contact orders made under the Victims' Orders Against Violent Offenders Act 2014 | Department of Corrections (access is limited to obtaining information about any offender who is subject to a non-contact order while also subject to—<br>- (a) a full-time custodial sentence (including while released on parole or subject to an extended supervision order made under section 107I of the Parole Act 2002 or to conditions imposed under section 93 of the Sentencing Act 2002); or<br>- (b) a sentence of intensive supervision, community detention, community work, or supervision; or<br>- (c) a non-association order; or<br>- (d) a sentence of home detention (including while subject to post-detention conditions).<br>Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any non-contact order.) |
+> | Non-contact orders | Details of non-contact orders made under the Victims' Orders Against Violent Offenders Act 2014 | Department of Corrections (access is limited to obtaining information about any offender who is subject to a non-contact order while also subject to—<br>- (a) a full-time custodial sentence (including while released on parole or subject to an extended supervision order made under [section 107I](../2002/10-parole-act-2002.md#DLM139630) of the Parole Act 2002 or to conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002); or<br>- (b) a sentence of intensive supervision, community detention, community work, or supervision; or<br>- (c) a non-association order; or<br>- (d) a sentence of home detention (including while subject to post-detention conditions).<br>Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any non-contact order.) |
 
 2014-12-30
 
 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
-**Legislative history**
+**Reprints notes**
 
-2013-05-27 Introduction (Bill 126–1)
+### 1 General
 
-2013-08-27 First reading and referral to Law and Order Committee
+This is a reprint of the Victims' Orders Against Violent Offenders Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-02-27 Reported from Law and Order Committee (Bill 126–2)
+### 2 Legal status
 
-2014-03-18 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-06-18 Committee of whole House
+### 3 Editorial and format changes
 
-2014-06-24 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2014-06-30 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
