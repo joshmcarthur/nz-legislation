@@ -9,17 +9,17 @@ assent: "1967-07-04"
 
 # Hutt Valley Drainage Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/3/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/3/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 4 July 1967
 
 **Commencement:** 4 July 1967
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 An Act to consolidate and amend the Hutt Valley Drainage Act 1948 and its amendments
 
@@ -257,7 +257,7 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 #### 12 Ouster of office
 
-(1) Upon proof in the first instance, by affidavit or otherwise, that any member of the Board is or has become incapable under this Act of holding his office, any District Court in the district may grant a summons calling upon the person holding such office to show cause why he should not be adjudged to be ousted of the same.
+(1) Upon proof in the first instance, by affidavit or otherwise, that any member of the Board is or has become incapable under this Act of holding his office, any office of the District Court in the district may grant a summons calling upon the person holding such office to show cause why he should not be adjudged to be ousted of the same.
 
 (2) If on the return of such summons it appears to the court, on affidavit or oral evidence on oath, that such person is incapable under this Act of holding the said office, the court may adjudge such person to be ousted of the same, and such person shall be ousted of office accordingly.
 
@@ -269,7 +269,7 @@ In the event of an extraordinary vacancy occurring the appropriate constituent a
 
 <details><summary>Amendment history</summary>
 
-- Section 12(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(1): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 12(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 12(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 12(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
@@ -713,14 +713,14 @@ Every person in control of any premises within the drainage district from which 
 
 (2) On any appeal under this section the court may determine all questions of fact in issue, and in arriving at its decision shall not be bound or limited by any opinion, belief, resolution, or decision which the Board may have reached or taken on the matter.
 
-(3) On any such appeal the court shall have the like jurisdiction, rights, and powers as are vested in the court in the case of an appeal from the decision of a District Court Judge under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(3) On any such appeal the court shall have the like jurisdiction, rights, and powers as are vested in the court in the case of an appeal from the decision of a District Court Judge under the [District Court Act 2016](../../public/2016/49-district-court-act-2016.md#DLM6942200).
 
 (4) On any such appeal if the applicant and the Board so agree or a Judge on the application of either party so orders, each of the parties shall appoint a technical assessor to sit with the Judge for the purpose of hearing and adjudicating on the appeal; and, where assessors are so appointed, the decision of the Judge and at least 1 assessor shall be the decision of the court.
 
 <details><summary>Amendment history</summary>
 
 - Section 45(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 45(3): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 45(3): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 45(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -988,14 +988,14 @@ If any contributing authority is dissatisfied with such estimate or assessment, 
 
 <a id="DLM65239"></a>
 
-#### 62 Jurisdiction of District Courts
+#### 62 Jurisdiction of District Court
 
-The Board may, notwithstanding that the amount sought to be recovered is in excess of the jurisdiction of any District Court, sue for and recover the amount of any such contribution in any such court as a debt.
+The Board may, notwithstanding that the amount sought to be recovered is in excess of the jurisdiction of the District Court, sue for and recover the amount of any such contribution in any such court as a debt.
 
 <details><summary>Amendment history</summary>
 
-- Section 62 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 62: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 62 heading: amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 62: amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1307,12 +1307,12 @@ At any time before or after the day appointed for the holding of any meeting of 
 
 (10) In this section the expression **the court** means—
 
-- (a) in any case where any order or notice relates to any sum of money not exceeding $4,000, or to any property the value of which does not exceed the sum of $14,000, a District Court:
+- (a) in any case where any order or notice relates to any sum of money not exceeding $4,000, or to any property the value of which does not exceed the sum of $14,000, the District Court:
 - (b) in any other case, the High Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 84(10)(a): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 84(10)(a): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 84(10)(b): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -1363,50 +1363,23 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 That portion of the County of Hutt bounded by a line commencing at the north-western corner of the Borough of Petone, being the northern corner of Subdivision 7, Maungaraki Maori Reserve, and proceeding north-easterly generally along the western and northern boundaries of Section 41, the north-western boundaries of Section 40, both of Normandale Settlement, and the north-western boundaries of Sections 329, 330, and 331, Hutt District; thence easterly generally along the northern and eastern boundaries of the said Section 331, the northern boundary of Section 328, Hutt District and its production across a public road, along the western and northern boundaries of Sections 333, 335, 431, 430, and 202 to the south-western corner of Section 200A all of Hutt District; thence north-easterly generally along the north-western boundaries of Sections 200A, 200, and 198, the north-western and north-eastern boundaries of Section 197, the northern boundary of Section 196A, the western and northern boundaries of Section 196 all of Hutt District and the production of the last-mentioned boundary to the right bank of the Hutt River, up that right bank to and along the north-western and north-eastern boundaries of Section 172, the north-western boundaries of Sections 110, 111, 112, 113, 114, and 182 all of Hutt District to the northernmost corner of the last-mentioned section; thence southerly and south-westerly generally along the north-eastern, eastern, and south-eastern boundaries of the said Section 182, the south-eastern boundary of Section 181 to and along the north-western side of National State Highway No 2 to the south-western boundary of Section 112, across the said highway and along the last-mentioned boundary to the easternmost corner of Section 111, along the south-eastern boundaries of Sections 111, 110, 296, and 222, the eastern and south-eastern boundaries of Section 221, the eastern boundaries of Section 124, the eastern and south-eastern boundaries of Section 218 and the south-eastern boundary of Section 148, all the aforesaid sections being of Hutt District, to the Wallaceville Road; thence westerly generally along the northern side of that road to the north-western boundary of Section 150, Hutt District; thence south-westerly along that boundary and the north-western boundaries of Sections 152, 154, 156, 158, 160, 162, and 164, the western boundary of Section 166, the north-eastern and north-western boundaries of Section 168, the north-western boundary of Section 283, the north-eastern and western boundaries of Section 286 to the southernmost corner of Section 206, all the aforesaid sections being of Hutt District; thence north-westerly along the north-eastern side of No 1 Line to a point in line with the south-eastern boundary of Section 251, Hutt District; thence southerly generally to and along that boundary, the north-eastern and eastern boundaries of Section 247 and the eastern and southern boundaries of Section 235 to the eastern boundary of Section 234 all of Hutt District, being a point on the boundary of the City of Lower Hutt as described in the *Gazette*, 1957, at page 2199; thence south-westerly generally along the south-eastern boundaries of that city, being the eastern boundary of Section 234, the eastern and southern boundaries of Sections 233 and 232, the southern boundary of Section 231, all of Hutt District, the south-eastern boundaries of Lot 1, DP 14660, and Lot 2, DP 17433, the southern boundaries of Section 2, Block XV, Belmont Survey District, Section 440, Hutt District, Lots 126, 168, 170, 171, 172, 173, 174, 175, 176, and 177, DP 16690, the production of the last-mentioned boundary across Seddon Street, the southern boundaries of part Section 18, Waddington Settlement, and its production across Judd Crescent and Lots 76 and 77, DP 16551 to the north-eastern corner of Lot 1, DP 4581, the eastern and southern boundaries of that lot to its westernmost corner, a right line to the easternmost corner of Section 27, Hutt District, the south-eastern boundary of that section, part of the south-eastern boundary of Section 23, Hutt District, the northern, eastern, and southern boundaries of Lot 3, DP 7866, the southern boundary of Lot 1, DP 18406, the eastern boundaries of Sections 238 and 239, Hutt District, the eastern and southern boundaries of Section 240, Hutt District, to the eastern side of the Lower Hutt - Wainuiomata Road; thence southerly generally along the eastern side of that road for distances of 4.39 links, 85.3 links, 144.15 links, and 369.38 links, to a road angle; thence south-westerly along the half-angle intersection to the generally western side of the Lower Hutt - Wainuiomata Road; thence southerly along that side of the said road and along the south-eastern boundary of Section 77, Hutt District, to its southernmost corner being a point on the boundary of the City of Lower Hutt aforesaid; thence south-westerly along a right line to the boundary corner of Lot 3, DP 12030, defined by peg XXVIII on DP 3298; thence westerly generally along the southern boundary of Lot 3 aforesaid to a point on the production of the north-western boundary of Lot 2, DP 10393, and along a right line to the northernmost corner of that lot; thence westerly along the eastern and southern boundaries of that lot and the abutment of Howard Road as defined on DP 13855 to its westernmost point, along a right line to the north-eastern corner of Lot 1, DP 7260, along the northern boundary of that lot to the south-eastern side of Eastern Bays Marine Drive; thence south-westerly and easterly along that side and the northern side of the Eastern Bays Marine Drive, to the south-eastern corner of closed road as defined on SO Plan 18368; thence southerly along the production of the eastern boundary of that closed road to the high-water mark as defined on DP 2041; thence westerly along that high-water mark, to and along the mean high-water mark of Port Nicholson as defined on DP 10694 to and north-westerly along the north-western side of the Eastern Bays Marine Drive, portion of which is defined on DP 2041, to the southernmost corner of Section 4, Block XVI, Belmont Survey District; thence northerly generally along the south-western boundary of that section and the south-western and western boundaries of Section 5, Block XVI aforesaid, to and along the mean high-water mark, being the boundaries of the land reclaimed from Port Nicholson as shown on SO Plan 19810, to a point in line with the south-western side of Marine Parade; thence north-westerly along a right line towards the said south-western side of Marine Parade to a point on the right bank of the Hutt River; thence southerly and north-westerly down the right bank of the Hutt River and along the high-water mark of Port Nicholson, crossing the mouth of the Korokoro Stream, to a point in line with the north-eastern boundary of Section 19, Harbour District; thence northerly generally to and along that boundary, the eastern and northern boundaries of that part of Section 78, Hutt District, contained and described in certificate of title, Volume 348, folio 181, Wellington Registry, the western boundary of Section 39, Maungaraki Settlement and the western boundaries of Subdivisions 3, 6, 4, 5, and 7, Maungaraki Maori Reserve to the northern corner of the last-mentioned subdivision being the point of commencement and excluding therefrom the City of Lower Hutt, the City of Upper Hutt, and the Borough of Petone.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Hutt Valley Drainage Act 1967. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Hutt Valley Drainage Act 1967 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+District Court Act 2016 (2016 No 49): [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -1432,7 +1405,7 @@ Local Government Amendment Act 1985 (1985 No 60): [section 39(2), (3)](../../pub
 
 Public Works Act 1981 (1981 No 35): [section 248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604)
 
-District Courts Amendment Act 1979 (1979 No 125): [sections 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md), [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
+District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
