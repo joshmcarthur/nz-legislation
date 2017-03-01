@@ -9,15 +9,15 @@ assent: "1969-08-22"
 
 # Status of Children Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2013-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/18-status-of-children-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/18-status-of-children-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/18-status-of-children-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/18/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 August 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 22 August 1969
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -236,8 +236,8 @@ provided that if it appears to the court that an executor, administrator, or tru
 
 (1) Where an executor, administrator, or trustee is aware of the existence of any claimant or potential claimant who has not, in the opinion of the executor, administrator, or trustee, been able to establish the relationship of father and child, or any other relationship traced in any degree through that relationship, pursuant to paragraph (a) or paragraph (b) of subsection (1) of [section 7](#DLM390699) but who may be able to do so pursuant to the provisions of paragraph (c) of subsection (1), he shall serve on that claimant or potential claimant or on any other person on whom notice is required to be served in accordance with [section 6D(1)](#DLM390694), a notice—
 
-- (a) advising the person served of his or her right to seek to establish the relationship in question by applying to a Family Court or to the High Court under [section 10](#DLM391022) for a declaration of paternity; and
-- (b) warning the person served that, unless such an application to a Family Court or to the High Court is made within 3 months from the date of the service of the notice and thereafter prosecuted with all due diligence, the estate or the property held in trust may be distributed disregarding the claims of the claimant or potential claimant.
+- (a) advising the person served of his or her right to seek to establish the relationship in question by applying to the Family Court or to the High Court under [section 10](#DLM391022) for a declaration of paternity; and
+- (b) warning the person served that, unless such an application to the Family Court or to the High Court is made within 3 months from the date of the service of the notice and thereafter prosecuted with all due diligence, the estate or the property held in trust may be distributed disregarding the claims of the claimant or potential claimant.
 
 (2) Where a person on whom such a notice has been served in accordance with subsection (1) fails to apply as aforesaid for the relevant declaration of paternity, or fails to prosecute with all due diligence an application for such a declaration that is made within the said 3 months, no action shall lie against the executor, administrator, or trustee by reason of his having thereafter made any distribution of the estate or property or any part thereof before it is shown to him that the relevant declaration of paternity has been made.
 
@@ -245,6 +245,8 @@ provided that if it appears to the court that an executor, administrator, or tru
 
 - Section 6C: inserted, on 1 October 1978, by section 2 of the Status of Children Amendment Act 1978 (1978 No 8).
 - Section 6C(1)(a): replaced, on 1 July 2005, by [section 8(1)](../2004/91-status-of-children-amendment-act-2004.md#DLM318351) of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 6C(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 6C(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 6C(1)(b): amended, on 1 July 2005, by [section 8(2)](../2004/91-status-of-children-amendment-act-2004.md#DLM318351) of the Status of Children Amendment Act 2004 (2004 No 91).
 
 </details>
@@ -302,7 +304,7 @@ provided that if it appears to the court that an executor, administrator, or tru
 - (a) it is made in accordance with any trust, power, or authority which is subsisting when the distribution is made and which, irrespective of subsequent events, justifies the distribution at the time when it is made; and
 - (b) it is made either—
   - (i) without notice of the existence of a person who is entitled by reason only of this Act and the provisions of the enactments governing the distribution of intestate estates or the provisions of the will, deed, or other document governing the distribution of the estate or property; or
-  - (ii) after the expiration of any notice under [section 6C(1)](#DLM390689) and without notice of any declaration of paternity made by a Family Court or by the High Court under [section 10](#DLM391022).
+  - (ii) after the expiration of any notice under [section 6C(1)](#DLM390689) and without notice of any declaration of paternity made by the Family Court or by the High Court under [section 10](#DLM391022).
 
 (4) No action shall lie against an executor, administrator, or trustee for any decision that he makes in applying the proviso to paragraph (b) of subsection (2) if he establishes that in making that decision he acted honestly.
 
@@ -313,6 +315,7 @@ provided that if it appears to the court that an executor, administrator, or tru
 - Section 7(2): replaced, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
 - Section 7(3): inserted, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
 - Section 7(3)(b)(ii): replaced, on 1 July 2005, by [section 10](../2004/91-status-of-children-amendment-act-2004.md#DLM318354) of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 7(3)(b)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(4): inserted, on 1 October 1978, by section 3(2) of the Status of Children Amendment Act 1978 (1978 No 8).
 
 </details>
@@ -368,7 +371,7 @@ the name of the father of the child to whom an entry relates has been entered (w
 
 (2A) *\[Repealed\]*
 
-(3) If a Family Court or the High Court makes a declaration under [section 10(2) or (3)](#DLM391022), or a Family Court makes a paternity order under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722),—
+(3) If the Family Court or the High Court makes a declaration under [section 10(2) or (3)](#DLM391022), or the Family Court makes a paternity order under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722),—
 
 - (a) the Registrar of the court must forward a copy of the declaration or order, as the case may require, to the Registrar-General for filing in his or her office under this section; and
 - (b) on receipt of any such copy, the Registrar-General must file it accordingly as if it were an instrument of the kind described in [section 8(2)](#DLM391005).
@@ -381,6 +384,7 @@ the name of the father of the child to whom an entry relates has been entered (w
 - Section 9(2): amended, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2A): repealed, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(3): replaced, on 1 July 2005, by [section 11](../2004/91-status-of-children-amendment-act-2004.md#DLM318355) of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 9(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 9(4): replaced, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 9(4): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -396,7 +400,7 @@ the name of the father of the child to whom an entry relates has been entered (w
 - (b) who alleges that the relationship of father and child exists between the person and another named person; or
 - (c) who wishes to have it determined whether the relationship of father and child exists between 2 named persons, and has a proper interest in the result.
 
-(2) A Family Court or the High Court may make a declaration of paternity (whether the alleged father or the alleged child or both of them are living or dead) if—
+(2) The Family Court or the High Court may make a declaration of paternity (whether the alleged father or the alleged child or both of them are living or dead) if—
 
 - (a) an eligible person applies to the court for the declaration; and
 - (b) it is proved to the court's satisfaction that the relationship exists.
@@ -407,7 +411,7 @@ the name of the father of the child to whom an entry relates has been entered (w
 
 (5) If an application under subsection (2) is made—
 
-- (a) to a Family Court, the provisions of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (except [sections 47 to 50](../1980/94-family-proceedings-act-1980.md#DLM40439)) apply to the application as if it were an application for a paternity order under [section 47](../1980/94-family-proceedings-act-1980.md#DLM40439) of that Act:
+- (a) to the Family Court, the provisions of the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (except [sections 47 to 50](../1980/94-family-proceedings-act-1980.md#DLM40439)) apply to the application as if it were an application for a paternity order under [section 47](../1980/94-family-proceedings-act-1980.md#DLM40439) of that Act:
 - (b) to the High Court, the provisions of the [Declaratory Judgments Act 1908](../1908/220-declaratory-judgments-act-1908.md#DLM176192) apply to the application.
 
 (6) Every question of fact that arises in applying any of subsections (2) to (4) must be decided on a balance of probabilities.
@@ -415,6 +419,8 @@ the name of the father of the child to whom an entry relates has been entered (w
 <details><summary>Amendment history</summary>
 
 - Section 10: replaced, on 1 July 2005, by [section 12](../2004/91-status-of-children-amendment-act-2004.md#DLM318356) of the Status of Children Amendment Act 2004 (2004 No 91).
+- Section 10(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -973,13 +979,15 @@ This is a reprint of the Status of Children Act 1969 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
 
