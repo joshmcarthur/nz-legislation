@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2015-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2015
+**Version as at:** 1 March 2017
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -66,7 +66,13 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of Labour
 
-**principal allowances** means allowances (not being travelling allowances or other incidental or minor allowances)
+**principal allowances**—
+
+- (a) means allowances (not being travelling allowances or other incidental or minor allowances); and
+- (b) to avoid doubt, in relation to any of the following Judges who does not have his or her primary place of residence in Wellington may, if the Remuneration Authority thinks fit, include an amount by way of an allowance for accommodation while that person is in Wellington:
+  - (i) a Judge of the Supreme Court:
+  - (ii) a Judge of the Court of Appeal:
+  - (iii) the Chief High Court Judge
 
 **remuneration** includes—
 
@@ -83,6 +89,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Commission**: repealed, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 2 **health service**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 - Section 2 **junior dental officer**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
+- Section 2 **principal allowances**: replaced, on 1 March 2017, by [section 4](../2016/67-remuneration-authority-amendment-act-2016.md#DLM6944194) of the Remuneration Authority Amendment Act 2016 (2016 No 67).
 - Section 2 **remuneration**: replaced, on 1 April 1988, by section 2(2) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 - Section 2 **resident medical officer**: repealed, on 1 April 1988, by section 2(1) of the Higher Salaries Commission Amendment 1988 (1988 No 24).
 - Section 2 **retirement scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -417,7 +424,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - (c) the Chief Judge of the Employment Court and the other Judges of the Employment Court; and
 - (d) the Chief Judge and the Deputy Chief Judge of the Maori Land Court and the other Judges of the Maori Land Court; and
 - (e) the Associate Judges of the High Court; and
-- (f) the chief coroner and the other coroners (other than a person who (under [section 8(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge).
+- (f) the chief coroner and the other coroners (other than a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge).
 
 (2) The Authority shall have the function of considering and making determinations with respect to—
 
@@ -452,6 +459,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - Section 12B(1)(ba): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 12B(1)(e): replaced, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 12B(1)(f): inserted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 12B(1)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 12B(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(2)(b): replaced, on 1 October 1995, by [section 32(2)](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366272) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 12B(3): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -1369,6 +1377,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Remuneration Authority Amendment Act 2016](../2016/67-remuneration-authority-amendment-act-2016.md#DLM6944188) (2016 No 67)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5): [Part 1](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412208)
 
