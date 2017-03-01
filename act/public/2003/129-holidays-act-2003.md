@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 17 December 2003
 
@@ -1862,11 +1862,11 @@ In determining an appropriate penalty under [section 76](#DLM237184), the Author
 
 #### 76B Chief executive or Labour Inspector may enforce payment of penalty
 
-The chief executive or a Labour Inspector may recover in a District Court as a debt due to the Crown any penalty ordered by the Authority or the court under [section 76](#DLM237184) to be paid to the Crown.
+The chief executive or a Labour Inspector may recover in the District Court as a debt due to the Crown any penalty ordered by the Authority or the court under [section 76](#DLM237184) to be paid to the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 76B: inserted, on 1 April 2016, by [section 7](../2016/10-holidays-amendment-act-2016.md#DLM6773816) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 76B: inserted, on 1 April 2016, by [section 7](../2016/10-holidays-amendment-act-2016.md#DLM6773816) of the Holidays Amendment Act 2016 (2016 No 10) (amended on 1 March 2017 by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49)).
 
 </details>
 
