@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 6 June 2014
 
@@ -3927,7 +3927,7 @@ The explanatory note of regulations made under [section 207](#DLM2996324) must i
 (2) An infringement notice may be cancelled by a food safety officer if—
 
 - (a) the interests of justice require cancellation; and
-- (b) neither the particulars of a reminder notice nor a notice of hearing relating to the infringement notice has been filed in a District Court.
+- (b) neither the particulars of a reminder notice nor a notice of hearing relating to the infringement notice has been filed in the District Court.
 
 (3) An infringement notice is cancelled by the service of a cancellation notice.
 
@@ -3948,6 +3948,12 @@ The explanatory note of regulations made under [section 207](#DLM2996324) must i
   - (iii) the address of the person's last-known place of business.
 
 (6) For the purposes of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), an infringement notice or a cancellation notice served under subsection (5) is treated as having been served on the person when it was posted.
+
+<details><summary>Amendment history</summary>
+
+- Section 219(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2996334"></a>
 
@@ -5969,7 +5975,7 @@ A food safety officer may restrict the use of or close, a place for non-complian
 
 (1) This section applies when a person claims an interest in food or a food-related accessory that has been seized and detained.
 
-(2) The person may apply to a District Court for an order described in [section 318](#DLM2996451).
+(2) The person may apply to the District Court for an order described in [section 318](#DLM2996451).
 
 (3) The application must—
 
@@ -5978,13 +5984,20 @@ A food safety officer may restrict the use of or close, a place for non-complian
 - (c) be served on the respondent on or before the date on which it is filed in the court; and
 - (d) be filed in the office of the court nearest to the place where the food or food-related accessory was seized and detained; and
 - (e) be dealt with as an originating application; and
-- (f) be dealt with under the rules of procedure under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), as modified by paragraphs (a) to (e).
+- (f) be dealt with under the rules of procedure under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), as modified by paragraphs (a) to (e).
+
+<details><summary>Amendment history</summary>
+
+- Section 317(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 317(3)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2996451"></a>
 
 #### 318 District Court may order return of seized food or food-related accessory
 
-(1) This section applies when a person applies to a District Court under [section 317](#DLM2996450).
+(1) This section applies when a person applies to the District Court under [section 317](#DLM2996450).
 
 (2) The court may order that—
 
@@ -6002,6 +6015,12 @@ A food safety officer may restrict the use of or close, a place for non-complian
 (5) The court may impose conditions on an order it makes under subsection (2).
 
 (6) An order under subsection (2) is final and binding on all parties.
+
+<details><summary>Amendment history</summary>
+
+- Section 318(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2996452"></a>
 
@@ -6144,7 +6163,7 @@ Whomever the warrant is directed to, it may be executed by—
 
 (1) In [sections 331 to 342](#DLM2996466), **compliance order**—
 
-- (a) means an order made by a District Court under this section about anything that, in the court’s opinion, breaches or is likely to breach a requirement of this Act; and
+- (a) means an order made by the District Court under this section about anything that, in the court’s opinion, breaches or is likely to breach a requirement of this Act; and
 - (b) to avoid doubt, includes an order that has been confirmed or changed under [section 337](#DLM2996472).
 
 (2) The order may prohibit a person from starting anything that the person—
@@ -6171,11 +6190,17 @@ Whomever the warrant is directed to, it may be executed by—
 - (a) the costs of investigation, supervision, and monitoring; and
 - (b) the costs of actions required to avoid, remedy, or mitigate the adverse effect.
 
+<details><summary>Amendment history</summary>
+
+- Section 330(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM2996466"></a>
 
 #### 331 Application for compliance order
 
-(1) The following may apply to a District Court for a compliance order:
+(1) The following may apply to the District Court for a compliance order:
 
 - (a) the chief executive; or
 - (b) a territorial authority.
@@ -6183,9 +6208,16 @@ Whomever the warrant is directed to, it may be executed by—
 (2) An application under this section—
 
 - (a) must be made by originating application; and
-- (b) is subject to the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md), as modified by—
+- (b) is subject to the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566), as modified by—
   - (i) [sections 333 to 336](#DLM2996468); and
   - (ii) rules made under [section 342](#DLM2996477).
+
+<details><summary>Amendment history</summary>
+
+- Section 331(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 331(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2996467"></a>
 
@@ -6233,7 +6265,7 @@ Whomever the warrant is directed to, it may be executed by—
 
 #### 335 Interim compliance orders
 
-(1) A District Court may make an interim compliance order without—
+(1) The District Court may make an interim compliance order without—
 
 - (a) requiring service under [section 332](#DLM2996467); or
 - (b) holding a hearing.
@@ -6256,6 +6288,12 @@ Whomever the warrant is directed to, it may be executed by—
   - (i) the application for a compliance order is determined; or
   - (ii) the interim order is cancelled under [section 337](#DLM2996472).
 
+<details><summary>Amendment history</summary>
+
+- Section 335(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM2996471"></a>
 
 #### 336 Form and content of interim compliance order or compliance order
@@ -6274,14 +6312,14 @@ An interim compliance order or a compliance order must state—
 
 #### 337 Change or cancellation of interim compliance order or compliance order
 
-(1) A person against whom an interim compliance order has been made without the person having been heard may apply to a District Court to change or cancel the order.
+(1) A person against whom an interim compliance order has been made without the person having been heard may apply to the District Court to change or cancel the order.
 
 (2) The court—
 
 - (a) must hear from the person and the applicant for the order; and
 - (b) may confirm, change, or cancel the interim compliance order.
 
-(3) A person directly affected by a compliance order may apply to a District Court to change or cancel the order.
+(3) A person directly affected by a compliance order may apply to the District Court to change or cancel the order.
 
 (4) The applicant under subsection (3) must serve notice of the application—
 
@@ -6303,6 +6341,13 @@ An interim compliance order or a compliance order must state—
 - (b) refuse to change or cancel the compliance order.
 
 (7) The court hearing an application under this section has the same powers under [section 334](#DLM2996469) as the court that heard the original compliance order had under that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 337(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 337(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2996473"></a>
 
@@ -6326,21 +6371,24 @@ An interim compliance order or a compliance order must state—
 
 #### 339 Appeals to High Court
 
-(1) This section applies to a decision of a District Court under [section 334](#DLM2996469), [335](#DLM2996470), or [337](#DLM2996472).
+(1) This section applies to a decision of the District Court under [section 334](#DLM2996469), [335](#DLM2996470), or [337](#DLM2996472).
 
 (2) The following persons may appeal to the High Court against the decision:
 
 - (a) a party to the application on which the decision was made; or
 - (b) any other person directly affected by the decision.
 
-(3) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply to an appeal under subsection (2)—
+(3) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 apply to an appeal under subsection (2)—
 
-- (a) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; and
+- (a) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of the District Court Act 2016; and
 - (b) with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
+- Section 339(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 339(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 339(3): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 339(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6352,7 +6400,13 @@ An interim compliance order or a compliance order must state—
 
 (2) The Court of Appeal or the Supreme Court hearing an appeal under this section has the same power to adjudicate on the appeal as the High Court had.
 
-(3) Subsection (1) is subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+(3) Subsection (1) is subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+
+<details><summary>Amendment history</summary>
+
+- Section 340(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM2996476"></a>
 
@@ -6372,10 +6426,17 @@ An interim compliance order or a compliance order must state—
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make rules—
 
-- (a) regulating the practice and procedure of District Courts in proceedings under this Act that relate to orders under [sections 334 to 337](#DLM2996469):
+- (a) regulating the practice and procedure of the District Court in proceedings under this Act that relate to orders under [sections 334 to 337](#DLM2996469):
 - (b) providing for matters contemplated by, or necessary for giving full effect to, the provisions of this Act that relate to orders under [sections 334 to 337](#DLM2996469).
 
-(2) The power in subsection (1) is additional to all other powers conferred on the Governor-General by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(2) The power in subsection (1) is additional to all other powers conferred on the Governor-General by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
+
+<details><summary>Amendment history</summary>
+
+- Section 342(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 342(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2996478"></a>
 
@@ -6800,11 +6861,17 @@ Before recommending the making of regulations under [section 345](#DLM2996484), 
   - (i) bad faith on the part of that party; or
   - (ii) allegations or objections by that party that are without substantial merit.
 
-(2) A party in whose favour a direction under subsection (1) is given may enforce that direction by filing it in the prescribed form (if any) in a District Court.
+(2) A party in whose favour a direction under subsection (1) is given may enforce that direction by filing it in the prescribed form (if any) in the District Court.
 
 (3) A direction that is filed under subsection (2) is enforceable in the same manner as a final judgment of the District Court in its civil jurisdiction.
 
 (4) If the reviewer does not give a direction under subsection (1), the parties to the review must bear their own costs and expenses.
+
+<details><summary>Amendment history</summary>
+
+- Section 360(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM3435519"></a>
 
@@ -6818,7 +6885,7 @@ The chief executive must enter the outcome of each review of a decision describe
 
 #### 362 Appeal to District Court against review decision
 
-(1) A person may appeal to a District Court against—
+(1) A person may appeal to the District Court against—
 
 - (a) the outcome of a review of a decision described in [section 354(2) or (4)](#DLM2996497):
 - (b) a requirement to pay costs and expenses under [section 360](#DLM2996503).
@@ -6827,18 +6894,31 @@ The chief executive must enter the outcome of each review of a decision describe
 
 (3) In considering an appeal,—
 
-- (a) a District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the Court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the Court; and
+- (a) the District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the Court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the Court; and
 - (b) the Court may—
   - (i) confirm, reverse, or modify the decision appealed against, and make the orders and give the directions that may be necessary to give effect to the Court’s decision; or
   - (ii) refer the matter back to the reviewer or, as the case may be, the chief executive with a direction to reconsider the whole or any part of the matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 362(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 362(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM3400901"></a>
 
 #### 363 Procedure for appeal
 
-(1) An appeal under [section 362](#DLM3400900) must, subject to that section, be made and determined in accordance with the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md).
+(1) An appeal under [section 362](#DLM3400900) must, subject to that section, be made and determined in accordance with the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
 (2) The decision of the District Court on an appeal under [section 362](#DLM3400900) is final unless [section 364](#DLM3400903) or [365](#DLM3400904) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 363(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Further appeals
 
@@ -6848,11 +6928,11 @@ The chief executive must enter the outcome of each review of a decision describe
 
 (1) A party to an appeal under [section 362](#DLM3400900) who is dissatisfied with the decision of the District Court on the ground that it is wrong in law may appeal to the High Court on that question of law.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 364(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 364(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6864,7 +6944,13 @@ The chief executive must enter the outcome of each review of a decision describe
 
 (2) On an appeal under this section, the Court of Appeal or the Supreme Court has the same power to adjudicate on the proceedings as the High Court had.
 
-(3) Subsection (1) is subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+(3) Subsection (1) is subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+
+<details><summary>Amendment history</summary>
+
+- Section 365(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM3400905"></a>
 
@@ -11243,7 +11329,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Food Regulations 2015 (LI 2015/310): Schedule 1 [clause 7](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md#DLM6684163)
 
