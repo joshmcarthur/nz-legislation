@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Housing Accords and Special Housing Areas Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2016-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 13 September 2013
 
@@ -1510,10 +1510,16 @@ There is no right of appeal or objection against a decision made by the authoris
 
 (2) Unless the person has exercised that right of appeal and a decision has been made on the appeal,—
 
-- (a) no application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 may be made; and
+- (a) no application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104) may be made; and
 - (b) no proceedings seeking a writ of, or in the nature of, mandamus, prohibition, or certiorari, or a declaration or injunction in relation to that decision, may be heard by the High Court.
 
 1991 No 69 [s 296](../1991/69-resource-management-act-1991.md#DLM238263)
+
+<details><summary>Amendment history</summary>
+
+- Section 80(2)(a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 <a id="DLM5204863"></a>
 
@@ -1855,6 +1861,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
 Housing Legislation Amendment Act 2016 (2016 No 41): [Part 1](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949216)
 
