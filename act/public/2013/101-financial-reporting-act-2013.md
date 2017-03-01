@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 3 December 2013
 
@@ -1058,13 +1058,13 @@ If a body corporate (**A**) that is recognised for the purposes of [section 36(1
 
 #### 36P Appeals in respect of recognition or approval matters
 
-(1) A person may appeal to a District Court against any decision of the Institute, an accredited body, an approved association, or the Registrar—
+(1) A person may appeal to the District Court against any decision of the Institute, an accredited body, an approved association, or the Registrar—
 
 - (a) to decline to recognise the person for the purposes of [section 36(1)](#DLM4632946); or
 - (b) to decline to approve the person for the purposes of [section 36(1)(d)](#DLM4632946); or
 - (c) to cancel or suspend that recognition or approval.
 
-(2) An association may appeal to a District Court against any decision of the Registrar—
+(2) An association may appeal to the District Court against any decision of the Registrar—
 
 - (a) to decline to approve the association for the purposes of [section 36(1)(c)(i)](#DLM4632946); or
 - (b) to cancel or suspend that approval.
@@ -1073,7 +1073,7 @@ If a body corporate (**A**) that is recognised for the purposes of [section 36(1
 
 (4) Subsection (1) does not apply to a decision under [sections 36R to 36T](#DLM6521251).
 
-(5) An appeal to a District Court under this section must be brought—
+(5) An appeal to the District Court under this section must be brought—
 
 - (a) in accordance with the rules of court; and
 - (b) within 20 working days after notice of the decision is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
@@ -1081,6 +1081,9 @@ If a body corporate (**A**) that is recognised for the purposes of [section 36(1
 <details><summary>Amendment history</summary>
 
 - Section 36P: inserted, on 1 July 2015, by [section 8](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188180) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 36P(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 36P(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 36P(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1863,6 +1866,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Financial Reporting Amendment Act 2014](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188102) (LI 2014 No 64)
 
