@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2016-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 May 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 16 November 2009
 
@@ -366,7 +366,7 @@ In this Act, unless the context otherwise requires,—
 
 **review proceedings** means proceedings—
 
-- (a) by way of an application for review under the [Judicature Amendment Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md); or
+- (a) by way of an application for review under the [Judicial Review Procedure Act 2016](../2016/50-judicial-review-procedure-act-2016.md#DLM6942104); or
 - (b) by way of an application for certiorari, mandamus, or prohibition; or
 - (c) by way of an application for a declaratory judgment
 
@@ -454,6 +454,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **mass arrival group**: inserted, on 19 June 2013, by [section 4(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 **New Zealand** paragraph (c): amended, on 7 May 2015, by [section 4(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **New Zealand address**: repealed, on 7 May 2015, by [section 4(7)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **review proceedings** paragraph (a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 4 **transit passenger**: inserted, on 6 November 2015, by [section 4(5)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **transit period**: replaced, on 6 November 2015, by [section 4(6)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **warrant of commitment**: replaced, on 19 June 2013, by [section 4(2)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
@@ -5654,7 +5655,7 @@ In any oral hearing for proceedings involving classified information, the Tribun
 
 #### 246 Appeal to Court of Appeal on point of law by leave
 
-(1) Any party to an appeal under [section 245](#DLM1440976) who is dissatisfied with any determination of the High Court in the proceedings as being erroneous in point of law may, with the leave of that court (or, if the High Court refuses leave, with the leave of the Court of Appeal), appeal to the Court of Appeal. [Section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to any such appeal.
+(1) Any party to an appeal under [section 245](#DLM1440976) who is dissatisfied with any determination of the High Court in the proceedings as being erroneous in point of law may, with the leave of that court (or, if the High Court refuses leave, with the leave of the Court of Appeal), appeal to the Court of Appeal. [Section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies to any such appeal.
 
 (2) In determining whether to grant leave to appeal under this section, the court to which the application for leave is made must have regard to whether the question of law involved in the appeal is one that by reason of its general or public importance or for any other reason ought to be submitted to the Court of Appeal for its decision.
 
@@ -5663,6 +5664,12 @@ In any oral hearing for proceedings involving classified information, the Tribun
 (4) Every appeal under this section must be dealt with in accordance with the rules of the court, with any modifications necessary to reflect the provisions of this Act, including any ancillary general practices and procedures developed under [section 260](#DLM1440995).
 
 1987 No 74 [s 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 246(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM1440979"></a>
 
@@ -5675,7 +5682,7 @@ In any oral hearing for proceedings involving classified information, the Tribun
 
 (2) *\[Repealed\]*
 
-(3) In this section, **statutory power of decision** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972.
+(3) In this section, **statutory power of decision** has the same meaning as in [section 4](../2016/50-judicial-review-procedure-act-2016.md#DLM6942109) of the Judicial Review Procedure Act 2016.
 
 (4) Nothing in this section limits the time for bringing review proceedings challenging the vires of any regulations made under this Act.
 
@@ -5685,6 +5692,7 @@ In any oral hearing for proceedings involving classified information, the Tribun
 
 - Section 247(1): replaced, on 7 May 2015, by [section 62](../2015/48-immigration-amendment-act-2015.md#DLM6419105) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 247(2): repealed, on 7 May 2015, by [section 62](../2015/48-immigration-amendment-act-2015.md#DLM6419105) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 247(3): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
 </details>
 
@@ -5754,13 +5762,14 @@ The Minister, the chief executive, or a refugee and protection officer, as the c
 
 (1) This section applies in respect of judicial review proceedings for which leave was granted under [section 249(3)](#DLM1440982).
 
-(2) Any party to the proceedings who is dissatisfied with any determination of the High Court in the proceedings may, with the leave of the High Court (or, if the High Court refuses leave, with the leave of the Court of Appeal), appeal to the Court of Appeal. [Section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to any such appeal.
+(2) Any party to the proceedings who is dissatisfied with any determination of the High Court in the proceedings may, with the leave of the High Court (or, if the High Court refuses leave, with the leave of the Court of Appeal), appeal to the Court of Appeal. [Section 56](../2016/48-senior-courts-act-2016.md#DLM5759372) of the Senior Courts Act 2016 applies to any such appeal.
 
 (3) In determining whether to grant leave to appeal under this section, the court to which the application for leave is made must have regard to whether the issue involved in the appeal is one that, by reason of its general or public importance or for any other reason, ought to be submitted to the Court of Appeal for its decision.
 
 <details><summary>Amendment history</summary>
 
 - Section 249B: inserted, on 7 May 2015, by [section 63](../2015/48-immigration-amendment-act-2015.md#DLM6419106) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 249B(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -5775,9 +5784,15 @@ All courts must hear and determine any appeal or review proceedings relating to 
 
 <a id="DLM2390003"></a>
 
-#### 251 Relationship with Judicature Act 1908 and Supreme Court Act 2003
+#### 251 Relationship with Senior Courts Act 2016
 
-The Judicature Act 1908 and the Supreme Court Act 2003 are subject to [sections 247](#DLM1440979), [248](#DLM1440981), [249](#DLM1440982), [250](#DLM1440983), and[262](#DLM1440997).
+The Senior Courts Act 2016 is subject to [sections 247](#DLM1440979), [248](#DLM1440981), [249](#DLM1440982), [250](#DLM1440983), and [262](#DLM1440997).
+
+<details><summary>Amendment history</summary>
+
+- Section 251: replaced, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### General provisions relating to proceedings involving classified information
 
@@ -13346,6 +13361,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Immigration Amendment Act 2015](../2015/48-immigration-amendment-act-2015.md#DLM5655000) (2015 No 48)
 
