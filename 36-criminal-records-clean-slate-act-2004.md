@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 16 May 2004
 
@@ -123,7 +123,7 @@ In this Act, unless the context otherwise requires,—
 
 **probation officer** has the same meaning as in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002
 
-**registrar** means a registrar of a District Court; and includes a deputy registrar of a District Court
+**registrar** means a registrar of the District Court; and includes a deputy registrar of the District Court
 
 **rehabilitation period**, in relation to an individual, means any period of not less than 7 consecutive years after the date on which the individual was last sentenced, or a specified order was last made, in which the individual has not been convicted of an offence
 
@@ -209,6 +209,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **non-custodial sentence**: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 **offence**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4 **prison officer**: amended, on 1 June 2005, by [section 206](50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4 **registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4 **security officer**: amended, on 1 June 2005, by [section 206](50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4 **specified offence**: substituted, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
 
@@ -272,19 +273,26 @@ This Act binds the Crown.
 
 #### 9 Individual may apply to District Court for order that rehabilitation period need not be completed
 
-(1) An individual who is otherwise eligible under [section 7(1)](#DLM280899) may make an application to a District Court for an order under subsection (2) if—
+(1) An individual who is otherwise eligible under [section 7(1)](#DLM280899) may make an application to the District Court for an order under subsection (2) if—
 
 - (a) the last sentence imposed on the individual was a non-custodial sentence as a result of a conviction for an offence; and
 - (b) that offence has subsequently been abolished and the act that constituted the abolished offence no longer constitutes an offence; and
 - (c) he or she is no longer subject to the non-custodial sentence.
 
-(2) If an application is made to a District Court under subsection (1), a registrar must make an order that an individual need not complete a rehabilitation period for the purposes of [section 7(1)(a)](#DLM280899) if the applicant provides evidence of the matters in subsection (1)(a) to (c).
+(2) If an application is made to the District Court under subsection (1), a registrar must make an order that an individual need not complete a rehabilitation period for the purposes of [section 7(1)(a)](#DLM280899) if the applicant provides evidence of the matters in subsection (1)(a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 9(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM293502"></a>
 
 #### 10 Individual may apply to District Court for order that rehabilitation period need not be completed or conviction be disregarded
 
-(1) An individual who is otherwise eligible under [section 7(1)](#DLM280899) may apply to a District Court for an order under subsection (2) if—
+(1) An individual who is otherwise eligible under [section 7(1)](#DLM280899) may apply to the District Court for an order under subsection (2) if—
 
 - (a) the last sentence imposed on the individual was a custodial sentence as a result of a conviction for an offence; and
 - (b) that offence has subsequently been abolished and the act that constituted the abolished offence no longer constitutes an offence; and
@@ -295,7 +303,7 @@ This Act binds the Crown.
 - (a) that the individual need not complete a rehabilitation period for the purposes of [section 7(1)(a)](#DLM280899); and
 - (b) that the custodial sentence for the offence must be disregarded for the purposes of [section 7(1)(b)](#DLM280899).
 
-(3) An individual who is otherwise eligible under [section 7(1)](#DLM280899) may make an application to a District Court for an order under subsection (4) if a court imposed a non-custodial sentence on the offender for a conviction for a specified offence.
+(3) An individual who is otherwise eligible under [section 7(1)](#DLM280899) may make an application to the District Court for an order under subsection (4) if a court imposed a non-custodial sentence on the offender for a conviction for a specified offence.
 
 (4) The court may order that the conviction for the specified offence must be disregarded for the purposes of [section 7(1)(d)](#DLM280899).
 
@@ -305,7 +313,15 @@ This Act binds the Crown.
 
 (7) On an application under subsection (1) or subsection (3), the court must either make the relevant order under subsection (2) or subsection (4) or decline to do so.
 
-(8) A District Court may transfer an application under this section to the High Court if it considers that it is appropriate to do so.
+(8) The District Court may transfer an application under this section to the High Court if it considers that it is appropriate to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM293503"></a>
 
@@ -322,7 +338,7 @@ This Act binds the Crown.
 
 #### 12 Right of appeal
 
-(1) An individual may appeal to the High Court against the decision of a District Court if the District Court declines to make an order under [section 10](#DLM293502).
+(1) An individual may appeal to the High Court against the decision of the District Court if the District Court declines to make an order under [section 10](#DLM293502).
 
 (2) An individual may appeal to the Court of Appeal against the decision of the High Court if the High Court declines to make an order under [section 10](#DLM293502).
 
@@ -331,6 +347,12 @@ This Act binds the Crown.
 (4) An appeal under this section is by way of rehearing.
 
 (5) On the hearing of an appeal under this section, a court may confirm, reverse, or modify the decision appealed against.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM293505"></a>
 
@@ -459,13 +481,14 @@ This Act binds the Crown.
   - (ii) as a Judge, Justice of the Peace, or Community Magistrate; or
   - (iii) as a Police employee, prison officer, probation officer, or security officer; or
 - (e) the eligible individual has made an application to act in a role predominantly involving the care and protection of, but not predominantly involving the delivery of education to, a child or young person (for example, a foster parent or a caregiver of children or young persons); or
-- (f) the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to an investigation under [section 17](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149470) of the Children, Young Persons, and Their Families Act 1989 of a report of ill-treatment or neglect of a child or young person or in relation to any procedure under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of that Act arising from an investigation of that kind (including, without limitation, holding a family group conference or a Family Court's consideration of an application for a declaration that a child or young person is in need of care or protection); or
+- (f) the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to an investigation under [section 17](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149470) of the Children, Young Persons, and Their Families Act 1989 of a report of ill-treatment or neglect of a child or young person or in relation to any procedure under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of that Act arising from an investigation of that kind (including, without limitation, holding a family group conference or the Family Court’s consideration of an application for a declaration that a child or young person is in need of care or protection); or
 - (g) the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to the undertaking of research that requires access to criminal history information to be given to any employee or person contracted to a government department or law enforcement agency or to any person undertaking research approved by a government department or law enforcement agency.
 
 <details><summary>Amendment history</summary>
 
 - Section 19(3)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)(d)(iii): amended, on 1 October 2008, by [section 123(2)](../2008/72-policing-act-2008.md#DLM1102361) of the Policing Act 2008 (2008 No 72).
+- Section 19(3)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -510,17 +533,29 @@ This Act binds the Crown.
 
 #### 22 Rules
 
-(1) In addition to the powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may, by Order in Council, with the concurrence of the Chief District Court Judge and any 2 or more members of the Rules Committee (established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908) of whom at least 1 is a District Court Judge,—
+(1) In addition to the powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may, by Order in Council, with the concurrence of the Chief District Court Judge and any 2 or more members of the Rules Committee (established under [section 155](../2016/48-senior-courts-act-2016.md#DLM5759511) of the Senior Courts Act 2016) of whom at least 1 is a District Court Judge,—
 
-- (a) make rules regulating the practice and procedure of District Courts under this Act; and
-- (b) without limiting paragraph (a), make rules regulating the manner in which applications may be made to District Courts under [section 9](#DLM293501) and [section 10](#DLM293502).
+- (a) make rules regulating the practice and procedure of the District Court under this Act; and
+- (b) without limiting paragraph (a), make rules regulating the manner in which applications may be made to the District Court under [section 9](#DLM293501) and [section 10](#DLM293502).
 
-(2) In addition to powers conferred by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the Governor-General may, by Order in Council, with the concurrence of the Chief Justice and any 2 or more members of the Rules Committee (established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908) of whom at least 1 is a High Court Judge,—
+(2) In addition to powers conferred by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202), the Governor-General may, by Order in Council, with the concurrence of the Chief Justice and any 2 or more members of the Rules Committee (established under [section 155](../2016/48-senior-courts-act-2016.md#DLM5759511) of the Senior Courts Act 2016) of whom at least 1 is a High Court Judge,—
 
 - (a) make rules regulating the practice and procedure of the High Court and the Court of Appeal under this Act; and
 - (b) without limiting paragraph (a), make rules regulating the manner in which appeals may be brought to the High Court and Court of Appeal under [section 12(1) or (2)](#DLM293504).
 
-(3) In the absence of any rules under this section, or in any situation not covered by any of those rules, the rules in relation to civil proceedings for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (whichever is applicable) apply, with all necessary modifications, to the practice and procedure of courts under this Act.
+(3) In the absence of any rules under this section, or in any situation not covered by any of those rules, the rules in relation to civil proceedings for the time being in force under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) or the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) (whichever is applicable) apply, with all necessary modifications, to the practice and procedure of courts under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 22(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 22(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 22(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 22(2): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 22(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 22(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM293523"></a>
 
@@ -554,6 +589,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Vulnerable Children Act 2014 (2014 No 40): [section 44](../2014/40-vulnerable-children-act-2014.md#DLM5501732)
 
