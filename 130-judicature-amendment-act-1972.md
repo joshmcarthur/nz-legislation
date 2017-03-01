@@ -2,18 +2,28 @@
 title: "Judicature Amendment Act 1972"
 work: "act/public/1972/130"
 number: "1972 No 130"
-assent: "1972-10-20"
+assent: "1972-10-19"
 ---
 
 <a id="DLM408329"></a>
 
 # Judicature Amendment Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/130-judicature-amendment-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/130-judicature-amendment-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/130/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/130-judicature-amendment-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/130-judicature-amendment-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/130/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 20 October 1972
 
-This Act is administered in the Department of Justice.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Judicature Amendment Act 1972: repealed, on 1 March 2017, by [section 22](../2016/50-judicial-review-procedure-act-2016.md#DLM6942154) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 An Act to amend the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
@@ -29,7 +39,7 @@ This Act may be cited as the Judicature Amendment Act 1972, and shall be read to
 
 <a id="DLM408336"></a>
 
-#### 2 Relation to Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of principal Act and commencement of this Part
+#### 2 Relation to Part 1 of principal Act and commencement of this Part
 
 (1) This Part of this Act shall be deemed part of Part [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the principal Act.
 
@@ -304,3 +314,17 @@ Subject to sections [14](#DLM408379) and [15](#DLM408380) of this Act, every ref
 <a id="DLM408387"></a>
 
 #### 21
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Judicature Amendment Act 1972 that incorporates all the amendments to that Act as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 22](../2016/50-judicial-review-procedure-act-2016.md#DLM6942154)
