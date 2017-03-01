@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Evidence Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/69-evidence-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/69-evidence-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/69-evidence-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/69/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2017
+**Version as at:** 1 March 2017
 
 **Assent:** 4 December 2006
 
@@ -94,12 +94,12 @@ This Act binds the Crown.
 
 **country** includes a State, territory, province, or other part of a country
 
-**court** includes the Supreme Court, the Court of Appeal, the High Court, and any District Court
+**court** includes the Supreme Court, the Court of Appeal, the High Court, and the District Court
 
 **District Court** includes—
 
-- (a) a Family Court; and
-- (b) a Youth Court
+- (a) the Family Court; and
+- (b) the Youth Court
 
 **document** means—
 
@@ -223,6 +223,8 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **child witness**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 4(1) **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4(1) **District Court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **lawyer**: amended, on 8 January 2017, by [section 4(2)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **veracity**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
 - Section 4(1) **violent case**: inserted, on 8 January 2017, by [section 4(1)](../2016/44-evidence-amendment-act-2016.md#DLM6488715) of the Evidence Amendment Act 2016 (2016 No 44).
@@ -1154,7 +1156,7 @@ In a proceeding for defamation that is based on a statement to the effect that a
 - (b) a person who is entitled to practise in Australia as a registered trade marks attorney; or
 - (c) a person who is, under the laws of a country other than New Zealand or Australia, entitled to undertake work that, in New Zealand, is normally undertaken by a lawyer or a patent attorney
 
-**registered patent attorney** has the meaning given to it by Part 6 of the Patents Act 2013.
+**registered patent attorney** has the meaning given to it by [Part 6](../2013/68-patents-act-2013.md#DLM7123300) of the Patents Act 2013.
 
 (2) A reference in this subpart to a communication or to any information includes a reference to a communication or to information contained in a document.
 
@@ -2466,8 +2468,8 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 (6) A pre-trial witness anonymity order may be made—
 
-- (a) by a District Court Judge who holds a warrant under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) to conduct jury trials:
-- (b) if the preliminary hearing is held in a Youth Court, by a Judge referred to in [section 274(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153420) of the Children, Young Persons, and Their Families Act 1989:
+- (a) by a District Court Judge who holds a warrant under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) to conduct jury trials:
+- (b) if the preliminary hearing is held in the Youth Court, by a Judge referred to in [section 274(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153420) of the Children, Young Persons, and Their Families Act 1989:
 - (c) by a High Court Judge.
 
 1908 No 56 [s 13B(1)–(5), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md)
@@ -2476,7 +2478,9 @@ If an application for directions is made under [section 103](#DLM393936), before
 
 - Section 110(1): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
 - Section 110(2): replaced, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 110(6)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 110(6)(a): amended, on 1 July 2013, by [section 5](../2011/89-evidence-amendment-act-2011.md#DLM4058409) of the Evidence Amendment Act 2011 (2011 No 89).
+- Section 110(6)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3338,7 +3342,7 @@ In this subpart, unless the context otherwise requires,—
 
 **relevant court**, in relation to leave to serve a New Zealand subpoena on a witness in Australia, or an application under [section 154](#DLM394243) for leave of that kind, means—
 
-- (a) a District Court, if the New Zealand subpoena is issued by a tribunal declared by the Minister of Justice under [section 152](#DLM394240) to be a New Zealand court; and
+- (a) the District Court, if the New Zealand subpoena is issued by a tribunal declared by the Minister of Justice under [section 152](#DLM394240) to be a New Zealand court; and
 - (b) the New Zealand court that issued the subpoena, in every other case
 
 **remote appearance medium** means—
@@ -3378,6 +3382,7 @@ In this subpart, unless the context otherwise requires,—
 - Section 150 **expenses**: amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 - Section 150 **expenses** paragraph (b): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 - Section 150 **relevant court**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 150 **relevant court** paragraph (a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 150 **remote appearance medium**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 - Section 150 **remote evidence**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 - Section 150 **submissions**: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
@@ -3415,9 +3420,15 @@ For the purposes of this subpart, the Minister of Justice may, by notice in the 
 
 #### 153 Act not to apply to certain proceedings in High Court of New Zealand and Federal Court of Australia
 
-Nothing in this subpart applies in relation to any proceedings to which [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies.
+Nothing in this subpart applies in relation to any proceedings to which [Part 3](../2010/108-trans-tasman-proceedings-act-2010.md#DLM7144603) of the Trans-Tasman Proceedings Act 2010 applies.
 
 1994 No 31 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 153: amended, on 1 March 2017, by [section 9(2)](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945040) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
 
 <a id="DLM5675500"></a>
 
@@ -3530,9 +3541,15 @@ A New Zealand subpoena served on a witness in Australia may require the witness 
 - (a) specifying the amount to which the witness is entitled under this section; and
 - (b) requiring the person who obtained the subpoena or the Crown, as the case may be, to pay the amount to the witness.
 
-(5) An order made under subsection (4) by a court which does not have the power to enforce its orders may be filed in any District Court and when filed, is enforceable as a judgment of the District Court.
+(5) An order made under subsection (4) by a court which does not have the power to enforce its orders may be filed in the District Court and when filed, is enforceable as a judgment of the District Court.
 
 1994 No 31 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 158(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM394249"></a>
 
@@ -3748,14 +3765,16 @@ Nothing in this Act limits or affects any right or power conferred by or under a
 
 (3) An order made under subsection (2) by a New Zealand court that does not have the power to enforce its orders—
 
-- (a) may be filed in any District Court; and
-- (b) when so filed, is enforceable as a judgment of that District Court.
+- (a) may be filed in the District Court; and
+- (b) when so filed, is enforceable as a judgment of the District Court.
 
 1994 No 31 [s 19(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/31-evidence-amendment-act-1994.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 168A: inserted, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
+- Section 168A(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 168A(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4332,7 +4351,7 @@ Every witness required to attend for examination by an order made under [section
 
 #### 199 Rules
 
-(1) In the case of the High Court and the Court of Appeal, rules may be made for the purposes of [subpart 1](#DLM394209) of this Part under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 that make provision for or relate to—
+(1) In the case of the High Court and the Court of Appeal, rules may be made for the purposes of [subpart 1](#DLM394209) of this Part under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504)of the Senior Courts Act 2016 that make provision for or relate to—
 
 - (a) the issuing of New Zealand subpoenas and the service of those subpoenas:
 - (b) the hearing or disposal of applications for orders under any specified provisions in this Part:
@@ -4347,6 +4366,7 @@ Every witness required to attend for examination by an order made under [section
 
 <details><summary>Amendment history</summary>
 
+- Section 199(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 199(1)(e): amended, on 11 October 2013, by [section 10(1)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576329) of the Trans-Tasman Proceedings Act 2010 (2010 No 108).
 
 </details>
@@ -4355,7 +4375,7 @@ Every witness required to attend for examination by an order made under [section
 
 #### 200 Rules and regulations
 
-(1) Without limiting [section 199](#DLM394528) or the power to make rules of procedure conferred by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and the [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253),—
+(1) Without limiting [section 199](#DLM394528) or the power to make rules of procedure conferred by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202), the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), and the [Family Court Act 1980](../1980/161-family-courts-act-1980.md#DLM42253),—
 
 - (a) rules may be made under those Acts prescribing anything that is required to be prescribed or necessary for carrying this Part into effect:
 - (b) the Governor-General may, by Order in Council, make regulations prescribing anything that is required to be prescribed or necessary for carrying this Part into effect.
@@ -4367,6 +4387,13 @@ Every witness required to attend for examination by an order made under [section
 - (c) regulating the payment of expenses in respect of expenses incurred in complying with New Zealand subpoenas.
 
 1980 No 27 [s 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 200(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 200(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM394530"></a>
 
@@ -4427,12 +4454,13 @@ The Governor-General may, by Order in Council, make regulations—
 
 (3) The Minister—
 
-- (a) may not set a date later than 1 December 2011 for the commencement of the initial periodic review of this Act under subsection (1) unless the Minister is satisfied that, because of the limited number of cases concerning the provisions of this Act decided by the superior courts of New Zealand or for any other reason, it is appropriate to defer the date of the initial periodic review; and
+- (a) may not set a date later than 1 December 2011 for the commencement of the initial periodic review of this Act under subsection (1) unless the Minister is satisfied that, because of the limited number of cases concerning the provisions of this Act decided by the senior courts of New Zealand or for any other reason, it is appropriate to defer the date of the initial periodic review; and
 - (b) must not set a date later than 1 December 2014 under subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 202(2): amended, on 8 January 2017, by [section 37](../2016/44-evidence-amendment-act-2016.md#DLM6922300) of the Evidence Amendment Act 2016 (2016 No 44).
+- Section 202(3)(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -4949,6 +4977,12 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
+
+Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70): [section 9](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945040)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Evidence Amendment Act 2016](../2016/44-evidence-amendment-act-2016.md#DLM6488702) (2016 No 44)
 
