@@ -9,9 +9,9 @@ assent: "2005-12-21"
 
 # Veterinarians Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 21 December 2005
 
@@ -1412,11 +1412,11 @@ For the purposes of a competence assessment, the Council may inspect a specified
 
 #### 64 Right of appeal
 
-(1) Any person may appeal to a District Court against any decision of the Council to decline to register the person.
+(1) Any person may appeal to the District Court against any decision of the Council to decline to register the person.
 
-(2) A veterinarian may appeal to a District Court against any decision of the Council to decline to register the veterinarian as a specialist.
+(2) A veterinarian may appeal to the District Court against any decision of the Council to decline to register the veterinarian as a specialist.
 
-(3) A specified person may appeal to a District Court against any decision of the Council to—
+(3) A specified person may appeal to the District Court against any decision of the Council to—
 
 - (a) decline to issue a practising certificate to the person; or
 - (b) suspend or cancel his or her registration; or
@@ -1430,6 +1430,14 @@ For the purposes of a competence assessment, the Council may inspect a specified
 - (b) must be lodged within 20 working days after notice of the decision or action is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after that period expires.
 
 1994 No 107 ss 56, 57
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 64(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 64(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM364621"></a>
 
@@ -2456,6 +2464,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
