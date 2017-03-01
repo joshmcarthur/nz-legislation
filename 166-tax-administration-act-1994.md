@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2017
+**Version as at:** 1 March 2017
 
 **Assent:** 20 December 1994
 
@@ -9743,11 +9743,11 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 - (a) whether a particular person—
   - (i) has been convicted of a sex offence; or
-  - (ii) has been proved to have committed a sex offence before a Youth Court; and
+  - (ii) has been proved to have committed a sex offence before the Youth Court; and
 - (b) details of that offence, including the type of offence and the date, or approximate date, when that offence was committed; and
 - (c) whether a particular person is the victim of that offence; and
 - (d) whether a conviction for that offence has been quashed; and
-- (e) whether a finding of a Youth Court that a sex offence has been committed has been reversed or set aside; and
+- (e) whether a finding of the Youth Court that a sex offence has been committed has been reversed or set aside; and
 - (f) whether any court has ordered a new trial in relation to the matter; and
 - (g) any other particulars that the Commissioner considers relevant to the purpose of this section.
 
@@ -9768,6 +9768,8 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 <details><summary>Amendment history</summary>
 
 - Section 85K: inserted, on 26 September 2006, by [section 52](../2006/42-child-support-amendment-act-2006.md#DLM381382) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 85K(3)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 85K(3)(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 85K(5) **authorised officer of the Police**: amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -18021,11 +18023,12 @@ an officer, employee, or agent of that employer or principal to acquire, have ac
 
 (1) A person who fails to comply with the terms of a court order made under [section 17A](#DLM350404) commits an offence against this Act.
 
-(2) A person who is convicted of an offence under subsection (1) is liable to the same penalties that may be imposed under [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 for offences to which that section applies.
+(2) A person who is convicted of an offence under subsection (1) is liable to the same penalties that may be imposed under [section 212](../2016/49-district-court-act-2016.md#DLM6942601) of the District Court Act 2016 for offences to which that section applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 143G: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 143G(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -18477,9 +18480,15 @@ In any proceedings against a person for refusing or failing to provide a tax ret
 
 (1) All unpaid tax shall be recoverable by the Commissioner on behalf of the Crown by suit in the Commissioner's official name.
 
-(2) Notwithstanding anything in the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), any court constituted under that Act shall have jurisdiction to hear and determine proceedings by the Commissioner for the recovery of tax, whatever the amount involved.
+(2) Notwithstanding anything in the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), any court constituted under that Act shall have jurisdiction to hear and determine proceedings by the Commissioner for the recovery of tax, whatever the amount involved.
 
 1976 No 65 s 399
+
+<details><summary>Amendment history</summary>
+
+- Section 156(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM356979"></a>
 
@@ -18702,12 +18711,13 @@ In any action in the High Court for the recovery of tax from a defendant absent 
 
 #### 159 Procedure in District Court where defendant absent from New Zealand
 
-In an action in a District Court for the recovery of tax, if the defendant is absent from New Zealand or cannot after reasonable inquiry be found, service of the notice of claim may, with the leave of a District Court Judge, be effected by delivery of a duplicate or sealed copy of the notice of claim to the defendant in a way described in [section 14F(2)](#DLM6866174).
+In an action in the District Court for the recovery of tax, if the defendant is absent from New Zealand or cannot after reasonable inquiry be found, service of the notice of claim may, with the leave of a District Court Judge, be effected by delivery of a duplicate or sealed copy of the notice of claim to the defendant in a way described in [section 14F(2)](#DLM6866174).
 
 1976 No 65 s 402
 
 <details><summary>Amendment history</summary>
 
+- Section 159: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 159: amended, on 2 June 2016, by [section 173](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516227) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 159: amended, on 29 August 2011, by [section 187](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819763) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -18717,9 +18727,15 @@ In an action in a District Court for the recovery of tax, if the defendant is ab
 
 #### 160 Commissioner may appear in legal proceedings by officer of Public Service
 
-In any action in a District Court for the recovery of tax, the Commissioner may, if the Commissioner thinks fit, appear by some officer in the Public Service, and the statement of any person so appearing that the person is such an officer and that the person appears for the Commissioner shall be sufficient evidence of the facts so stated and of the person's authority in that behalf.
+In any action in the District Court for the recovery of tax, the Commissioner may, if the Commissioner thinks fit, appear by some officer in the Public Service, and the statement of any person so appearing that the person is such an officer and that the person appears for the Commissioner shall be sufficient evidence of the facts so stated and of the person's authority in that behalf.
 
 1976 No 65 s 403
+
+<details><summary>Amendment history</summary>
+
+- Section 160: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM357426"></a>
 
@@ -22697,6 +22713,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [Part 1 subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912429), [Part 3 subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912621)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
