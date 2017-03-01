@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 8 September 1999
 
@@ -2936,7 +2936,7 @@ the officer is entitled, without sampling and testing or examining the other ani
     - (B) have not yet been commenced but are intended to be commenced within a reasonable period; or
   - (ii) the owner of that animal or animals cannot be located.
 
-(2) If this section applies, a District Court, on its own motion or on an application by a constable or an animal product officer, may make an order authorising—
+(2) If this section applies, the District Court, on its own motion or on an application by a constable or an animal product officer, may make an order authorising—
 
 - (a) the sale of the animal or animals; or
 - (b) the placement of the animal or animals with another person; or
@@ -2970,6 +2970,7 @@ the officer is entitled, without sampling and testing or examining the other ani
 <details><summary>Amendment history</summary>
 
 - Section 91A: inserted, on 1 October 2012, by [section 192](../2012/24-search-and-surveillance-act-2012.md#DLM2136912) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 91A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4759,7 +4760,7 @@ Where a body corporate is convicted of an offence against this Act, every direct
 
 #### 146 Compliance orders
 
-(1) A compliance order is an order made by a District Court that may do any 1 or more of the following things:
+(1) A compliance order is an order made by the District Court that may do any 1 or more of the following things:
 
 - (a) require a person to cease, or prohibit a person from commencing, anything done or to be done by or on behalf of that person that, in the opinion of the court, contravenes or is likely to contravene this Act or any requirement imposed by or under this Act, and thus—
   - (i) is likely to endanger the health of humans or animals through the sale of defective or non-complying animal material or product; or
@@ -4774,20 +4775,29 @@ Where a body corporate is convicted of an offence against this Act, every direct
 
 (4) If the court so orders, a compliance order applies to the personal representatives, successors, and assigns of the person to whom the order is addressed to the same extent that it applies to the person.
 
+<details><summary>Amendment history</summary>
+
+- Section 146(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM35775"></a>
 
 #### 147 Application for compliance order
 
-(1) The Director-General may at any time apply to a District Court for a compliance order of a kind specified in [section 146](#DLM35774).
+(1) The Director-General may at any time apply to the District Court for a compliance order of a kind specified in [section 146](#DLM35774).
 
-(2) Every application to a District Court under this section must be made by originating application.
+(2) Every application to the District Court under this section must be made by originating application.
 
-(3) Except as modified—
+(3) Subject to modification by [sections 148 to 156](#DLM35776) and by any rules made under [section 157](#DLM35789), the District Court Rules made under [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016 apply to every application to the court under this section.
 
-- (a) by [sections 148 to 156](#DLM35776); and
-- (b) by any rules made under [section 157](#DLM35789),—
+<details><summary>Amendment history</summary>
 
-the rules relating to the practice and procedure of District Courts for the time being in force under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) apply with respect to every application to the court under this section.
+- Section 147(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 147(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 147(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM35776"></a>
 
@@ -4795,11 +4805,12 @@ the rules relating to the practice and procedure of District Courts for the time
 
 (1) Except as provided in [section 151](#DLM35779) (which relates to interim compliance orders), the Director-General must serve notice of the application on every person directly affected by the application.
 
-(2) The notice must be served within 5 working days after the date on which the application is filed in the District Court, or within such further time as a District Court may allow.
+(2) The notice must be served within 5 working days after the date on which the application is filed in the District Court, or within such further time as the District Court may allow.
 
 <details><summary>Amendment history</summary>
 
 - Section 148(1): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 148(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4848,7 +4859,7 @@ After considering an application for a compliance order, the court may—
 
 #### 152 Change or cancellation of compliance order
 
-(1) Without limiting [section 151(5)](#DLM35779), any person directly affected by a compliance order may at any time apply to a District Court in the prescribed manner to change or cancel the order.
+(1) Without limiting [section 151(5)](#DLM35779), any person directly affected by a compliance order may at any time apply to the District Court in the prescribed manner to change or cancel the order.
 
 (2) The applicant must, within 5 working days after making the application, serve notice of the application in the prescribed manner on the Director-General and on any other person (outside the Ministry) who was directly affected by the original order.
 
@@ -4858,6 +4869,12 @@ After considering an application for a compliance order, the court may—
 
 - (a) change or cancel the compliance order; or
 - (b) refuse the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 152(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM35781"></a>
 
@@ -4877,7 +4894,7 @@ After considering an application for a compliance order, the court may—
 
 #### 154 Appeals to High Court
 
-(1AA) This subsection applies to a decision of a District Court, on an application under [section 147](#DLM35775), to—
+(1AA) This subsection applies to a decision of the District Court, on an application under [section 147](#DLM35775), to—
 
 - (a) make or refuse to make a compliance order; or
 - (b) dismiss the proceedings; or
@@ -4885,16 +4902,16 @@ After considering an application for a compliance order, the court may—
 
 (1) A party to proceedings in which there is made a decision to which subsection (1AA) applies, or any other person prejudicially affected by the decision, may appeal to the High Court against the decision.
 
-(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 154(1AA): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 154(1AA): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 154(1): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 154(2): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
-- Section 154(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 154(2): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 154(3): repealed, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 
 </details>
@@ -4907,11 +4924,12 @@ After considering an application for a compliance order, the court may—
 
 (2) On an appeal under this section, the Court of Appeal or the Supreme Court has the same power to adjudicate on the proceedings as the High Court had.
 
-(3) Subsection (1) is subject to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
+(3) Subsection (1) is subject to [section 75](../2016/48-senior-courts-act-2016.md#DLM5759414) of the Senior Courts Act 2016 (which provides that the Supreme Court must not give leave to appeal directly to it against a decision made in a court other than the Court of Appeal unless it is satisfied that there are exceptional circumstances that justify taking the proposed appeal directly to the Supreme Court).
 
 <details><summary>Amendment history</summary>
 
 - Section 155: substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 155(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -4928,10 +4946,17 @@ Except where the court making the order appealed from otherwise directs,—
 
 #### 157 Rules of court
 
-In addition to all other powers conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the Governor-General may from time to time, by Order in Council, make rules—
+In addition to all other powers conferred by the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the Governor-General may from time to time, by Order in Council, make rules—
 
-- (a) regulating the practice and procedure of District Courts in proceedings under this Act that relate to compliance orders:
+- (a) regulating the practice and procedure of the District Court in proceedings under this Act that relate to compliance orders:
 - (b) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act that relate to compliance orders.
+
+<details><summary>Amendment history</summary>
+
+- Section 157: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 157(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM35790"></a>
 
@@ -5475,7 +5500,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
