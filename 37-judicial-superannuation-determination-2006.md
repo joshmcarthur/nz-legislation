@@ -10,9 +10,9 @@ gazetted: "2006-03-02"
 
 # Judicial Superannuation Determination 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/37/en/2015-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/37/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2015
+**Version as at:** 1 March 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -76,7 +76,7 @@ This determination applies to the following judicial officers:
 
 (1) Inclusive of any income tax payable on it, the maximum subsidy on contributions paid, in any year, to a retirement scheme by a judicial officer to whom this determination applies,—
 
-- (a) for judicial officers holding appointment under [sections 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [26C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) respectively of the Judicature Act 1908, is 37.5% of his or her salary:
+- (a) for Judges of the High Court and Associate Judges of the High Court, is 37.5% of his or her salary:
 - (b) for other judicial officers to whom this determination applies, 33.75% of his or her salary.
 
 (2) However, if the judicial officer is also a contributor to the New GSF Scheme, then the maximum subsidy per year of contributions to the registered scheme, inclusive of any income tax payable on that subsidy, is 23.75% of his or her salary.
@@ -84,6 +84,7 @@ This determination applies to the following judicial officers:
 <details><summary>Amendment history</summary>
 
 - Clause 5(1): amended, on 18 December 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/323-judicial-superannuation-determination-2006-amendment-determination-2015.md) of the Judicial Superannuation Determination 2006 Amendment Determination 2015 (LI 2015/323).
+- Clause 5(1)(a): replaced, on 1 March 2017, by [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Clause 5(2): amended, on 1 January 2006, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/287-judicial-superannuation-amendment-determination-2006.md) of the Judicial Superannuation Amendment Determination 2006 (SR 2006/287).
 
 </details>
@@ -168,6 +169,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Judicial Superannuation Determination 2006 Amendment Determination 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/323-judicial-superannuation-determination-2006-amendment-determination-2015.md) (LI 2015/323)
 
