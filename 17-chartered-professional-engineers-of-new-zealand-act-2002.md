@@ -9,9 +9,9 @@ assent: "2002-05-31"
 
 # Chartered Professional Engineers of New Zealand Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 31 May 2002
 
@@ -517,12 +517,18 @@ If a decision authority, acting in accordance with this Act and the rules in rel
 
 (1) The person to whom the decision relates or, if it is a disciplinary matter, the complainant may appeal to the Council against a decision of the Registration Authority under this Part.
 
-(2) The Registration Authority, the person to whom the decision relates, or, if it is a disciplinary matter, the complainant may appeal to a District Court against a decision of the Council under this Part.
+(2) The Registration Authority, the person to whom the decision relates, or, if it is a disciplinary matter, the complainant may appeal to the District Court against a decision of the Council under this Part.
 
 (3) The appeal of a decision must be made by written notice to the Council or District Court (as the case may be) within—
 
 - (a) 28 days after the person receives notice of the decision from the decision authority; or
 - (b) any further time that the Council or District Court (as the case may be) allows on application made to it before the expiry of the 28-day period.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM144866"></a>
 
@@ -540,7 +546,7 @@ Subject to the order of the Council or District Court (as the case may be), ever
 
 (3) Unless the Council otherwise directs, on the rehearing, the record of the evidence adduced at the hearing before the Registration Authority must be placed before the Council, and it is not permissible to recall witnesses who gave evidence before the Registration Authority or to call other witnesses.
 
-(4) An appeal to a District Court is a rehearing and must be conducted in accordance with the rules under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(4) An appeal to the District Court is a rehearing and must be conducted in accordance with the District Court Rules made under [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016.
 
 (5) The Council or District Court, as the case may be, may—
 
@@ -553,11 +559,17 @@ Subject to the order of the Council or District Court (as the case may be), ever
 
 (7) In reconsidering a decision referred back to it with a direction under this section, the decision authority must take account of the reasons for the direction and give effect to the direction.
 
+<details><summary>Amendment history</summary>
+
+- Section 37(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM144868"></a>
 
 #### 38 Appeal to High Court on questions of law
 
-(1) If, in respect of any appeal to a District Court, a party to the appeal considers that the decision of the District Court Judge is wrong in law, the party may appeal to the High Court on the question of law only.
+(1) If, in respect of any appeal to the District Court, a party to the appeal considers that the decision of the District Court Judge is wrong in law, the party may appeal to the High Court on the question of law only.
 
 (2) Subject to subsection (3), every appeal under this section must be heard and determined by the High Court in accordance with rules of court.
 
@@ -565,6 +577,7 @@ Subject to the order of the Council or District Court (as the case may be), ever
 
 <details><summary>Amendment history</summary>
 
+- Section 38(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 38(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 38(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1723,6 +1736,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
