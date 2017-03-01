@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -62,7 +62,7 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 
 (1) In these rules, unless the context otherwise requires,—
 
-**Act** means the Judicature Act 1908
+**Act** means the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202)
 
 **address for service**, in relation to a party, means the address of a place in New Zealand at which a document may be left for that party, or to which it may be sent by post to that party, under these rules or, if the party is a defendant as defined in [section 4(1)](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576234) of the Trans-Tasman Proceedings Act 2010 who is served in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of that Act with an initiating document for a proceeding, the address of a place in New Zealand or Australia that, under [section 18](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576339) of that Act, is or is to be treated as the defendant's address for service for the proceeding
 
@@ -90,7 +90,7 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 **court** means the High Court; and includes—
 
 - (a) a Judge of the High Court; and
-- (b) an Associate Judge of the High Court exercising the jurisdiction conferred on an Associate Judge by the Act or by rules made under [section 26J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act
+- (b) an Associate Judge of the High Court exercising the jurisdiction conferred on an Associate Judge by the Act or by rules made under [section 148](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759504) of the Act
 
 **court holiday** means a day that is a holiday under [rule 3.2](#DLM6951245)
 
@@ -130,7 +130,7 @@ to **file**, in relation to any document, means to lodge the document in the for
   - (ii) an order striking out the whole or part of a pleading; and
   - (iii) an order varying or rescinding an interlocutory order
 
-**Judge** means a Judge of the High Court; and includes an Associate Judge of the High Court exercising the jurisdiction conferred on an Associate Judge by the Act or by rules made under [section 26J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act
+**Judge** means a Judge of the High Court; and includes an Associate Judge of the High Court exercising the jurisdiction conferred on an Associate Judge by the Act or by rules made under [section 22](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759330) of the Act
 
 **land** includes any estate, right, title, or interest in land
 
@@ -184,8 +184,11 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 <details><summary>Amendment history</summary>
 
+- Rule 1.3(1) **Act**: replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **address for service**: amended, on 11 October 2013, by [rule 4](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501493) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Rule 1.3(1) **case management conference**: amended, on 4 February 2013, by [rule 4](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894884) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 1.3(1) **court** paragraph (b): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 1.3(1) **Judge**: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **these rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **working day** paragraph (b): amended, on 1 July 2015, by [rule 4(1)](../2015/102-high-court-amendment-rules-2015.md#DLM6467607) of the High Court Amendment Rules 2015 (LI 2015/102).
 - Rule 1.3(1) **working day** paragraph (c): inserted, on 1 July 2015, by [rule 4(2)](../2015/102-high-court-amendment-rules-2015.md#DLM6467607) of the High Court Amendment Rules 2015 (LI 2015/102).
@@ -209,14 +212,33 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 (3) These rules are subject to—
 
-- (a) [section 51(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and to [sections 51A to 56C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act:
+- (a) the enactments referred to in [section 146(5)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759503) of the Act:
 - (b) the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462):
 - (c) any statute prescribing the practice and procedure of the court in a proceeding or an appeal or application for leave to appeal under that statute:
-- (d) rules made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act prescribing the procedure applicable in respect of any class of civil proceedings.
+- (d) rules made under [section 148](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759504) of the Act prescribing the procedure applicable in respect of any class of civil proceedings.
 
 (4) If in any civil proceedings any question arises as to the application of any provision of these rules, the court may, either on the application of a party or on its own initiative, determine the question and give any directions it thinks just.
 
 1908 No 89 Schedule 2 r 2
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.4(3)(a): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 1.4(3)(d): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
+<a id="DLM7142215"></a>
+
+#### 1.4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7144572) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.4A: inserted, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951196"></a>
 
@@ -548,58 +570,56 @@ When the time for doing any act at a registry of the court expires on a day on w
 
 (1) An Associate Judge has the jurisdiction and powers of a Judge in chambers conferred by the Act or these rules or another enactment.
 
-(2) The jurisdiction and powers referred to in subclause (1) are in addition to the jurisdiction and powers conferred by [section 26I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act.
+(2) The jurisdiction and powers referred to in subclause (1) are in addition to the jurisdiction and powers conferred by [section 20](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759328) of the Act.
 
-(3) Despite subclause (1), an Associate Judge does not have jurisdiction or powers in respect of the matters specified in—
-
-- (a) [section 26J(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act; or
-- (b) [section 26P(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act.
+(3) Despite subclause (1), an Associate Judge does not have jurisdiction or powers in respect of the matters specified in [section 22(4)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759330) of the Act.
 
 1908 No 89 Schedule 2 r 61A
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.1(2): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 2.1(3): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951230"></a>
 
 #### 2.2 Interim order on transfer of proceeding
 
-An Associate Judge who refers a proceeding or a matter arising in a proceeding to a Judge under [section 26N(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act may, before the final disposal of the proceeding or matter, make any interim order he or she considers just.
+An Associate Judge who refers a proceeding or a matter arising in a proceeding to a Judge under [section 26(1)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759334) of the Act may, before the final disposal of the proceeding or matter, make any interim order he or she considers just.
 
 1908 No 89 Schedule 2 r 61B
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.2: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951231"></a>
 
 #### 2.3 Review of decision
 
-(1) An application for a review, under [section 26P(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act, of an order or a decision made by an Associate Judge must be by interlocutory application, which must fully state the grounds of review and what exactly is challenged by the applicant.
+<details><summary>Amendment history</summary>
 
-(2) Unless a Judge or an Associate Judge directs otherwise, notice of the application must be filed and served,—
+- Rule 2.3: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-- (a) if it is made by a party who was present or represented when the order was made or the decision was given, within 5 working days of the order being made or the decision being given; or
-- (b) if it is made by a party who was not present or represented, within 5 working days after the receipt by that party of notice of the making of the order or the giving of the decision.
+</details>
 
-(3) Unless a Judge or an Associate Judge directs otherwise, the application does not operate as—
-
-- (a) a stay of the proceeding; or
-- (b) a step in the proceeding.
-
-(4) If the order or decision being reviewed was made following a defended hearing and is supported by documented reasons,—
-
-- (a) the review proceeds as a rehearing; and
-- (b) the Judge may, if he or she thinks it is in the interests of justice, rehear the whole or part of the evidence or receive further evidence.
-
-(5) In all other cases,—
-
-- (a) a review proceeds as a full rehearing; and
-- (b) the Judge may give the order or decision the weight he or she thinks appropriate.
-
-1908 No 89 Schedule 2 r 61C
+*\[Revoked\]*
 
 <a id="DLM6951232"></a>
 
 #### 2.4 Appeal to Court of Appeal
 
-The [Court of Appeal (Civil) Rules 2005](../2005/69-court-of-appeal-civil-rules-2005.md#DLM319745) apply, with all necessary modifications, to an appeal under [section 26P(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act brought against an order or a decision of an Associate Judge.
+<details><summary>Amendment history</summary>
 
-1908 No 89 Schedule 2 r 61D
+- Rule 2.4: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6951233"></a>
 
@@ -701,7 +721,7 @@ An order made by a Registrar under [rule 2.5](#DLM6951234) or [2.6](#DLM6951235)
 
 (2) The Judge may, on review, make any orders he or she thinks just.
 
-(3) It is not necessary to apply for an order for an extraordinary remedy under [Part 30](#DLM6952967) or to make an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 when seeking a review under subclause (1)(b) or (c).
+(3) It is not necessary to apply for an order for an extraordinary remedy under [Part 30](#DLM6952967) or to make an application for review under the Judicial Review Procedure Act 2016 when seeking a review under subclause (1)(b) or (c).
 
 (4) Notice of an application for review must be filed,—
 
@@ -711,6 +731,12 @@ An order made by a Registrar under [rule 2.5](#DLM6951234) or [2.6](#DLM6951235)
 (5) An application for review under this rule is not a stay of proceeding or a step in the proceeding, unless a Judge, or a Registrar acting under [rule 2.5](#DLM6951234), so directs.
 
 1908 No 89 Schedule 2 r 276
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.11(3): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951242"></a>
 
@@ -770,9 +796,15 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 (3) If the court sits on a court holiday, it may—
 
 - (a) authorise the receipt or issue of any document complying with these rules; and
-- (b) despite [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act, authorise the service of any document received or issued under paragraph (a).
+- (b) authorise the service of any document received or issued under paragraph (a).
 
 1908 No 89 Schedule 2 r 21
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.3(3)(b): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951247"></a>
 
@@ -1238,12 +1270,15 @@ The number of persons named or joined as parties to a proceeding must be limited
 - (a) 10 working days after the expiry of the time for filing the defendant’s statement of defence; or
 - (b) a longer time given by leave of the court.
 
-(3) A third party notice may be issued only with the leave of the court if—
-
-- (a) an application for judgment is pending under [rule 12.2](#DLM6952070) or [12.3](#DLM6952072); or
-- (b) a proceeding is entered on a commercial list established under [section 24A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act at a registry of the court.
+(3) A third party notice may be issued only with the leave of the court if an application for judgment is pending under [rule 12.2](#DLM6952070) or [12.3](#DLM6952072).
 
 1908 No 89 Schedule 2 r 75(1), (5)
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.4(3): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951304"></a>
 
@@ -1273,9 +1308,15 @@ The number of persons named or joined as parties to a proceeding must be limited
 - (a) the written consent of all existing parties; or
 - (b) the leave of the court made on an application on notice to all existing parties.
 
-(3) [Rule 4.4(3)](#DLM6951302) and [4.5(2)](#DLM6951304) apply, with all necessary modifications, to subsequent party notices.
+(3) [Rules 4.4(3)](#DLM6951302) and [4.5(2)](#DLM6951304) apply, with all necessary modifications, to subsequent party notices.
 
 1908 No 89 Schedule 2 rr 75(2), 162
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.6(3): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951308"></a>
 
@@ -2110,7 +2151,7 @@ In this rule and [rules 4.58 to 4.64](#DLM6951385), unless the context otherwise
 - (b) when no defendant is resident or has a principal place of business in New Zealand, the registry the plaintiff selects:
 - (c) when the Crown is a defendant, the registry nearest to the place where the cause of action or a material part of it arose:
 - (d) despite paragraphs (a) to (c), the court at Wellington in the case of proceedings that consist of or include 1 or more of the following kinds of action or application:
-  - (i) an application for judicial review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 that arises out of, or relates to, the making of a designation under the [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM151490):
+  - (i) an application for judicial review under the [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942104) that arises out of, or relates to, the making of a designation under the [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM151490):
   - (ii) an application for, or in the nature of, an extraordinary remedy under [Part 30](#DLM6952967) of these rules that arises out of, or relates to, the making of a designation under the [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM151490):
   - (iii) an application under [section 35](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM152772), [47E](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM153309), or [55](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM153324) of the Terrorism Suppression Act 2002:
 - (e) despite paragraphs (a) to (c), the court at Wellington or the court at Auckland in the case of applications under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) in proceedings involving classified information.
@@ -2127,6 +2168,7 @@ In this rule and [rules 4.58 to 4.64](#DLM6951385), unless the context otherwise
 
 <details><summary>Amendment history</summary>
 
+- Rule 5.1(1)(d)(i): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 5.1(1)(e): inserted, on 2 December 2010, by [rule 21](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329046) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 
 </details>
@@ -3096,11 +3138,18 @@ If a statement of defence asserts an affirmative defence or contains any positiv
 
 #### 5.64 Application of rules
 
-(1) This subpart applies to every action, counterclaim, and other proceeding transferred to the court from a District Court under an order made under [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), or [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(1) This subpart applies to every action, counterclaim, and other proceeding transferred to the court from a District Court under an order made under any of [sections 86 to 91](../../../act/public/2016/49-district-court-act-2016.md#DLM6942384) of the District Court Act 2016.
 
-(2) However, this subpart does not apply to a proceeding removed to the court by an order made under [section 43(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(2) However, this subpart does not apply to a proceeding removed to the court by an order made under [section 89](../../../act/public/2016/49-district-court-act-2016.md#DLM6942387) of the District Court Act 2016.
 
 1908 No 89 Schedule 2 r 228
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.64(1): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 5.64(2): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951491"></a>
 
@@ -3140,9 +3189,9 @@ If no statement of defence has been filed in the District Court, a statement of 
 
 <a id="DLM6951495"></a>
 
-#### 5.69 Transfer under section 45 of District Courts Act 1947
+#### 5.69 Transfer under section 91 of District Court Act 2016
 
-(1) An application under [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 must be by interlocutory application.
+(1) An application under [section 91](../../../act/public/2016/49-district-court-act-2016.md#DLM6942389) of the District Court Act 2016 must be by interlocutory application.
 
 (2) It must,—
 
@@ -3153,9 +3202,15 @@ If no statement of defence has been filed in the District Court, a statement of 
 
 (4) The order in subclause (3) may be made without notice and subject to any conditions or undertakings that the court thinks just.
 
-(5) If the court orders that the counterclaim or set-off and counterclaim alone be transferred, references in [rules 5.64 to 5.68](#DLM6951490) and in other provisions of these rules to the plaintiff must be read as references to the counterclaimant and references to the defendant must be read as references to the party against whom the counterclaim or set-off and counterclaim is made.
+(5) If the court orders that the counterclaim or set-off and counterclaim alone be transferred, references in these rules to the plaintiff must be read as references to the counterclaimant and references to the defendant must be read as references to the party against whom the counterclaim or set-off and counterclaim is made.
 
-1908 No 89 Schedule 2 r 233
+1908 No 89 [Schedule 2 r 5.69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as substituted by 2008 No 90 s 8)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.69: replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951496"></a>
 
@@ -3220,6 +3275,122 @@ If no statement of defence has been filed in the District Court, a statement of 
 - Rule 5.73A: inserted, on 4 February 2013, by [rule 9](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894890) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
 
 </details>
+
+<a id="DLM7142239"></a>
+
+### Subpart 15 Registration of users for e-filing purposes
+
+<details><summary>Amendment history</summary>
+
+- Subpart 15: revoked, on 1 March 2017 (as inserted on 1 March 2017 by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)), by [rule 4](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125508) of the High Court Rules 2016 Amendment Rules 2017 (LI 2017/27).
+
+</details>
+
+<a id="DLM7142240"></a>
+
+#### 5.74 Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.74: revoked, on 1 March 2017 (as inserted on 1 March 2017 by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)), by [rule 4](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125508) of the High Court Rules 2016 Amendment Rules 2017 (LI 2017/27).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM7142249"></a>
+
+#### 5.75 Registration procedure
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.75: revoked, on 1 March 2017 (as inserted on 1 March 2017 by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)), by [rule 4](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125508) of the High Court Rules 2016 Amendment Rules 2017 (LI 2017/27).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM7142250"></a>
+
+#### 5.76 Effect of registration
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.76: revoked, on 1 March 2017 (as inserted on 1 March 2017 by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)), by [rule 4](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125508) of the High Court Rules 2016 Amendment Rules 2017 (LI 2017/27).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM7142251"></a>
+
+#### 5.77 Renewal of registration
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.77: revoked, on 1 March 2017 (as inserted on 1 March 2017 by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)), by [rule 4](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125508) of the High Court Rules 2016 Amendment Rules 2017 (LI 2017/27).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM7142281"></a>
+
+### Subpart 16 E-filing documents
+
+<details><summary>Amendment history</summary>
+
+- Subpart 16: revoked, on 1 March 2017 (as inserted on 1 March 2017 by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)), by [rule 4](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125508) of the High Court Rules 2016 Amendment Rules 2017 (LI 2017/27).
+
+</details>
+
+<a id="DLM7142282"></a>
+
+#### 5.78 Requirements for e-filing
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.78: revoked, on 1 March 2017 (as inserted on 1 March 2017 by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)), by [rule 4](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125508) of the High Court Rules 2016 Amendment Rules 2017 (LI 2017/27).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM7142283"></a>
+
+#### 5.79 Provisional filing
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.79: revoked, on 1 March 2017 (as inserted on 1 March 2017 by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)), by [rule 4](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125508) of the High Court Rules 2016 Amendment Rules 2017 (LI 2017/27).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM7142284"></a>
+
+#### 5.80 Acceptance of provisionally filed documents
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.80: revoked, on 1 March 2017 (as inserted on 1 March 2017 by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)), by [rule 4](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125508) of the High Court Rules 2016 Amendment Rules 2017 (LI 2017/27).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM7142285"></a>
+
+#### 5.81 Affidavits and formal undertakings
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.81: revoked, on 1 March 2017 (as inserted on 1 March 2017 by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)), by [rule 4](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125508) of the High Court Rules 2016 Amendment Rules 2017 (LI 2017/27).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6951503"></a>
 
@@ -3568,9 +3739,15 @@ A document is treated as served on a person on the date on which the solicitor f
 
 (1) A statement of claim must not be served on Christmas Day, New Year’s Day, or Good Friday.
 
-(2) [Section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act is not affected.
+(2) *\[Revoked\]*
 
 1908 No 89 Schedule 2 r 207
+
+<details><summary>Amendment history</summary>
+
+- Rule 6.19(2): revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951544"></a>
 
@@ -3879,9 +4056,9 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 
 (3) A proceeding commenced by originating application is subject to limited case management through the ability of the parties to seek directions (*see* [rules 19.11](#DLM6952421) and [7.43A](#DLM6951655)).
 
-(4) A proceeding on the commercial list is subject to limited case management through the ability of parties to seek directions (*see* [rules 29.10 to 29.12](#DLM6952954)).
+(4) *\[Revoked\]*
 
-(5) A proceeding under [Part 30](#DLM6952967) may be subject to case management under [rule 7.17](#DLM6951623).
+(5) An application for judicial review may be subject to case management under [section 13](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942143) of the Judicial Review Procedure Act 2016 and any rules relating to the case management of those proceedings.
 
 (6) The following proceedings are not subject to case management:
 
@@ -3893,7 +4070,8 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 <details><summary>Amendment history</summary>
 
 - Rule 7.1AA: inserted, on 11 November 2013, by [rule 10](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618645) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
-- Rule 7.1AA(5): replaced, on 1 January 2015, by [rule 4](../2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312335) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
+- Rule 7.1AA(4): revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 7.1AA(5): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -3930,7 +4108,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 - (d) an application for leave to appeal, or an appeal, under [Part 20](#DLM6952429) (Appeals), [Part 21](#DLM6952478) (Cases stated), or [Part 26](#DLM6952796) (Arbitration Act 1996); or
 - (e) an undefended proceeding; or
 - (f) an application commenced by originating application under [Part 19](#DLM6952397) (originating applications); or
-- (g) a proceeding on the commercial list; or
+- (g) *\[Revoked\]*
 - (h) a proceeding under [Part 30](#DLM6952967).
 
 (6) The proper classification of a proceeding as either an ordinary defended proceeding or a complex defended proceeding in terms of subclause (5) must be—
@@ -3956,7 +4134,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 - Rule 7.1(1)(c): inserted, on 1 January 2015, by [rule 5(1)](../2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312336) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
 - Rule 7.1(2): revoked, on 11 November 2013, by [rule 11(1)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 - Rule 7.1(5)(d): amended, on 11 November 2013, by [rule 11(2)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
-- Rule 7.1(5)(g): amended, on 1 January 2015, by [rule 5(2)](../2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312336) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
+- Rule 7.1(5)(g): revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 7.1(5)(h): inserted, on 1 January 2015, by [rule 5(3)](../2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312336) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
 - Rule 7.1(8): replaced, on 11 November 2013, by [rule 11(3)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
 - Rule 7.1(9): inserted, on 11 November 2013, by [rule 11(3)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618674) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
@@ -4292,7 +4470,7 @@ The Registrar must cause the following lists to be kept:
 
 #### 7.16 Jury notice
 
-If either party to a proceeding to which [section 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act applies requires the proceeding to be tried before a Judge and a jury, the party must give notice to that effect to the court and to the other party not later than—
+If either party to a proceeding to which [section 16](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759322) of the Act applies requires the proceeding to be tried before a Judge and a jury, the party must give notice to that effect to the court and to the other party not later than—
 
 - (a) 5 working days before the close of pleadings date for the proceeding; or
 - (b) a date fixed by a Judge for the purpose.
@@ -4302,6 +4480,7 @@ If either party to a proceeding to which [section 19A](https://github.com/joshmc
 <details><summary>Amendment history</summary>
 
 - Rule 7.16: replaced, on 4 February 2013, by [rule 10](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894893) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.16: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -4821,8 +5000,8 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 (2) A party may not apply under subclause (1) if the order or decision was made or given—
 
 - (a) with the consent of the parties; or
-- (b) on an interlocutory application for summary judgment under [rule 12.4](#DLM6952073); or
-- (c) by an Associate Judge in chambers.
+- (b) on an interlocutory application for summary judgment under [rule 12.4](#DLM6952073).
+- (c) *\[Revoked\]*
 
 (3) Notice of an application under subclause (1) must be filed and served,—
 
@@ -4839,6 +5018,13 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 - (b) on the Judge’s own initiative or on the application of a party, transfer the application to the Court of Appeal.
 
 1908 No 89 Schedule 2 r 259
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.49(2)(b): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 7.49(2)(c): revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951665"></a>
 
@@ -5572,7 +5758,7 @@ Tailored discovery must be ordered when the interests of justice require an orde
 It is to be presumed, unless the Judge is satisfied to the contrary, that the interests of justice require tailored discovery in proceedings—
 
 - (a) where the costs of standard discovery would be disproportionately high in comparison with the matters at issue in the proceeding; or
-- (b) that are on the commercial list; or
+- (b) *\[Revoked\]*
 - (c) that involve 1 or more allegations of fraud or dishonesty; or
 - (d) in which the total of the sums in issue exceeds $2,500,000; or
 - (e) in which the total value of any assets in issue exceeds $2,500,000; or
@@ -5581,7 +5767,7 @@ It is to be presumed, unless the Judge is satisfied to the contrary, that the in
 <details><summary>Amendment history</summary>
 
 - Rule 8.9: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
-- Rule 8.9(b): replaced, on 4 February 2013, by [rule 14](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895518) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 8.9(b): revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -6935,9 +7121,15 @@ When an order is made under [section 100(1)](https://github.com/joshmcarthur/nz-
 
 (1) Unless the court otherwise directs, the party to whom the copy of the report is delivered under [rule 9.31(b)](#DLM6951885) must immediately serve a copy of the report on the person examined or that person’s solicitor and the other parties.
 
-(2) If the order under [section 100(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act was made by the court on its own initiative, the Registrar must, as soon as practicable after the report is furnished to the court, serve a copy of the report on the parties to the proceeding.
+(2) If the order under [section 44(1)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759354) of the Act was made by the court on its own initiative, the Registrar must, as soon as practicable after the report is furnished to the court, serve a copy of the report on the parties to the proceeding.
 
 1908 No 89 Schedule 2 r 320
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.32(2): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951887"></a>
 
@@ -7226,9 +7418,15 @@ Unless otherwise directed by the court or required or authorised by these rules 
 
 #### 9.53 Service of subpoena
 
-The order of subpoena must be served on the witness personally, by leaving a sealed copy of it with the witness, together with any allowances and travelling expenses required by [section 56A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act.
+The order of subpoena must be served on the witness personally, by leaving a sealed copy of it with the witness, together with any allowances and travelling expenses required by [section 41](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759351) of the Act.
 
 1908 No 89 Schedule 2 r 498
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.53: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951916"></a>
 
@@ -8115,7 +8313,7 @@ In this subpart,—
 
 #### 10.24 Judge may preside at hearing of certain matters by video link
 
-(1) For the purposes of [section 26IB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act, a Judge may, by video link, preside at the hearing of any matter referred to in [section 26I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act.
+(1) A Judge may, by video link, preside at the hearing of any matter referred to in [section 20](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759328) of the Act.
 
 (2) A Judge may direct that a matter be heard by video link on the application of 1 or more parties or on the Judge's own initiative.
 
@@ -8126,6 +8324,7 @@ In this subpart,—
 <details><summary>Amendment history</summary>
 
 - Rule 10.24: inserted, on 1 December 2009, by [rule 7](../2009/334-high-court-amendment-rules-no-2-2009.md#DLM2486523) of the High Court Amendment Rules (No 2) 2009 (SR 2009/334).
+- Rule 10.24(1): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -9609,7 +9808,7 @@ For the purposes of [rules 15.19 to 15.25](#DLM6952179), a reference to disconti
 - (a) the court—
   - (i) has granted an interim injunction; or
   - (ii) made an interim order under [rule 30.4](#DLM6952972); or
-  - (iii) made an interim order under [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972; or
+  - (iii) made an interim order under [section 15](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942146) of the Judicial Review Procedure Act 2016; or
 - (b) a party to the proceeding has given an undertaking to the court.
 
 (2) A plaintiff to whom an interim payment has been made, whether voluntarily or under an order made under [rule 7.70](#DLM6951692) or [7.71](#DLM6951693), may discontinue the proceeding only with the written consent of the party by whom the payment was made or with the leave of the court.
@@ -9619,6 +9818,12 @@ For the purposes of [rules 15.19 to 15.25](#DLM6952179), a reference to disconti
 (4) If there is more than 1 defendant in a proceeding, a plaintiff may discontinue a proceeding against a particular defendant only with the consent of every other defendant or with the leave of the court. If the plaintiff files a notice of discontinuance under [rule 15.19(1)(a)](#DLM6952179), the consent of every other defendant must be in writing.
 
 1908 No 89 Schedule 2 r 476
+
+<details><summary>Amendment history</summary>
+
+- Rule 15.20(1)(a)(iii): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6952181"></a>
 
@@ -10718,9 +10923,15 @@ In this subpart, unless the context otherwise requires,—
 
 (1) A charging order charges the estate, right, title, or interest of the liable party in the property described in the order with payment of the amount for which the entitled party may obtain or has obtained judgment.
 
-(2) A charging order may be in [form E 4](#DLM6953184), [form E 5](#DLM6953186), or [form E 6](#DLM6953188).
+(2) A charging order may be in [form E 4](#DLM6953184), [E 5](#DLM6953186), or [E 6](#DLM6953188).
 
 1908 No 89 Schedule 2 r 548
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.40(2): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6952312"></a>
 
@@ -11396,7 +11607,7 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 #### 17.88 Arrest of absconding debtor
 
-(1) The plaintiff may make an application without notice for an order to arrest and imprison a defendant under [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act.
+(1) The plaintiff may make an application without notice for an order to arrest and imprison a defendant under [section 40](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759350) of the Act.
 
 (2) The defendant may at any time before or after arrest apply to the court to rescind or vary the order or to be discharged from custody, or for other relief.
 
@@ -11404,11 +11615,17 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 1908 No 89 Schedule 2 r 611(1)–(3)
 
+<details><summary>Amendment history</summary>
+
+- Rule 17.88(1): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
 <a id="DLM6952366"></a>
 
 #### 17.89 Process for order to arrest and imprison defendant
 
-(1) An order to arrest and imprison a defendant under [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act must be—
+(1) An order to arrest and imprison a defendant under [section 40](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759350) of the Act of the Act must be—
 
 - (a) in [form E 11](#DLM6953198); or
 - (b) if [section 55(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act applies, in [form E 12](#DLM6953200).
@@ -11421,11 +11638,17 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 1908 No 89 Schedule 2 r 611(4)–(7)
 
+<details><summary>Amendment history</summary>
+
+- Rule 17.89(1): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
 <a id="DLM6952367"></a>
 
 #### 17.90 Security by absconding debtor
 
-(1) The security to be given by a defendant to discharge an order to arrest and imprison him or her under [section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act may be—
+(1) The security to be given by a defendant to discharge an order to arrest and imprison him or her under [section 40](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759350) of the Act of the Act may be—
 
 - (a) a deposit in court of the amount mentioned in the order; or
 - (b) a bond to the plaintiff by the defendant and 2 sufficient sureties; or
@@ -11436,6 +11659,12 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 (3) If the plaintiff gives a notice under subclause (2), the Registrar must determine the sufficiency of the security, and the Registrar has the power to award the costs of the reference to either party.
 
 1908 No 89 Schedule 2 r 612
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.90(1): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6952368"></a>
 
@@ -11794,16 +12023,16 @@ Applications to the court under the following enactments must be made by origina
 
 - (a) the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) (other than [article 35](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1 and [clause 5](../../../act/public/1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2 of that Act):
 - (b) [section 21(1)(a) and (b)](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309939) and [Parts 3](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309953), [4](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309966), and [5](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309982) of the Charitable Trusts Act 1957:
-- (c) [sections 228(1)(d)](../../../act/public/1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321176), 233(2)(c), [236](../../../act/public/1993/105-companies-act-1993.md#DLM321187), [290](../../../act/public/1993/105-companies-act-1993.md#DLM321971), [294(5)](../../../act/public/1993/105-companies-act-1993.md#DLM322302), [295](../../../act/public/1993/105-companies-act-1993.md#DLM322303), [299](../../../act/public/1993/105-companies-act-1993.md#DLM322321), and [Part 15A](../../../act/public/1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993:
+- (c) [sections 228(1)(d)](../../../act/public/1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321176), 233(2)(c), [236](../../../act/public/1993/105-companies-act-1993.md#DLM321187), [290](../../../act/public/1993/105-companies-act-1993.md#DLM321971), [294(5)](../../../act/public/1993/105-companies-act-1993.md#DLM322302), [295](../../../act/public/1993/105-companies-act-1993.md#DLM322303), and [299](../../../act/public/1993/105-companies-act-1993.md#DLM322321), and [Part 15A](../../../act/public/1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993:
 - (d) [sections 34](../../../act/public/2006/38-coroners-act-2006.md#DLM377556), [41](../../../act/public/2006/38-coroners-act-2006.md#DLM377574), [95](../../../act/public/2006/38-coroners-act-2006.md#DLM377840), [97](../../../act/public/2006/38-coroners-act-2006.md#DLM377842), and [126](../../../act/public/2006/38-coroners-act-2006.md#DLM377880) of the Coroners Act 2006:
 - (e) [sections 58](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144994) and [59](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144995) of the Corporations (Investigation and Management) Act 1989:
 - (ea) [sections 32](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559905) and [33](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559907) of the Cultural Property (Protection in Armed Conflict) Act 2012:
 - (f) [section 166E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
-- (g) [section 43(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
+- (g) [section 89](../../../act/public/2016/49-district-court-act-2016.md#DLM6942387) of the District Court Act 2016:
 - (h) the [Habeas Corpus Act 2001](../../../act/public/2001/31-habeas-corpus-act-2001.md#DLM91754):
 - (i) [section 23A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) of the Incorporated Societies Act 1908:
 - (j) [section 10A](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144495) of the Industrial and Provident Societies Act 1908:
-- (k) [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908:
+- (k) [section 172](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759542) of the Senior Courts Act 2016:
 - (l) [sections 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [217](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952:
 - (m) [sections 30](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365739), [37](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365748), [52](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365771), [166](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366709), [180](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366723), and [182](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366726) of the Lawyers and Conveyancers Act 2006:
 - (n) [section 9A(3)](../../../act/public/1936/31-law-reform-act-1936.md#DLM219581) of the Law Reform Act 1936:
@@ -11829,7 +12058,10 @@ Applications to the court under the following enactments must be made by origina
 
 <details><summary>Amendment history</summary>
 
+- Rule 19.2(c): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 19.2(ea): inserted, on 1 July 2013, by [rule 4](../2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md#DLM5193613) of the High Court (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013 (SR 2013/196).
+- Rule 19.2(g): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 19.2(k): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 19.2(na): inserted, on 3 November 2011, by [rule 4](../2011/350-high-court-amendment-rules-2011.md#DLM4048018) of the High Court Amendment Rules 2011 (SR 2011/350).
 - Rule 19.2(p): amended, on 13 September 2014, by [rule 7](../2014/127-high-court-amendment-rules-2014.md#DLM6039901) of the High Court Amendment Rules 2014 (LI 2014/127).
 - Rule 19.2(r): replaced, on 1 December 2009, by [rule 4](../2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
@@ -12333,7 +12565,7 @@ where—
 
 (4) Security must be paid to the Registrar at the registry of the court no later than 10 working days after the case management conference, unless the Judge otherwise directs.
 
-(5) Except in the case of an appeal under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (where non-compliance with the security order results in a deemed abandonment of the appeal under [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)), if the security is not paid within the time specified under subclause (4), the respondent may apply for an order dismissing the appeal.
+(5) Except in the case of an appeal under the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200); and (where non-compliance with the security order results in a deemed abandonment of the appeal under [section 126](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759474) of that Act), if the security is not paid within the time specified under subclause (4), the respondent may apply for an order dismissing the appeal.
 
 (6) The Judge must defer the fixing of security until the application for legal aid has been determined if—
 
@@ -12345,6 +12577,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Rule 20.13(1): amended, on 1 July 2013, pursuant to [rule 8](../2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192055) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
+- Rule 20.13(5): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 20.13(6)(a): amended, on 1 July 2013, pursuant to [rule 8](../2013/214-high-court-amendment-rules-no-2-2013.md#DLM5192055) of the High Court Amendment Rules (No 2) 2013 (SR 2013/214).
 
 </details>
@@ -13254,9 +13487,9 @@ In a proceeding for infringement of a patent, no costs are allowed to the partie
 (2) With the exception of subclause (3), this subpart does not apply to, and does not affect—
 
 - (a) the enforcement of judgments at common law by a proceeding commenced under [Part 5](#DLM6951392) or [12](#DLM6952068); or
-- (b) the filing of memorials, and subsequent enforcement, of judgments obtained out of New Zealand ([section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908).
+- (b) the filing of memorials, and subsequent enforcement, of judgments obtained out of New Zealand (*see* [section 172](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759542) of the Senior Courts Act 2016).
 
-(3) An application to the court or a Judge under [section 56(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 for an order that the person against whom the judgment was obtained show cause why enforcement process should not issue must be made by originating application under [Part 19](#DLM6952397).
+(3) An application to the court or a Judge under [section 172(5)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759542) of the Senior Courts Act 2016 for an order that the person against whom the judgment was obtained show cause why enforcement process should not issue must be made by originating application under [Part 19](#DLM6952397).
 
 (4) In this Part, unless the context otherwise requires,—
 
@@ -13271,6 +13504,13 @@ In a proceeding for infringement of a patent, no costs are allowed to the partie
 (5) Unless the context otherwise requires, expressions not defined in this subpart but defined in the Act have the meanings so defined.
 
 1908 No 89 Schedule 2 r 726
+
+<details><summary>Amendment history</summary>
+
+- Rule 23.1(2)(b): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 23.1(3): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6952577"></a>
 
@@ -16996,7 +17236,7 @@ and includes a related interlocutory proceeding and an application for the issue
 
 #### 28.7 Setting aside subpoena issued in New Zealand proceeding
 
-(1) An application to set aside an order of subpoena issued in a New Zealand proceeding and served on a person in Australia under [section 56G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act may be filed by fax.
+(1) An application to set aside an order of subpoena issued in a New Zealand proceeding and served on a person in Australia under [section 84](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM7144615) of the Trans-Tasman Proceedings Act 2010 may be filed by fax.
 
 (2) The Registrar must send to the applicant by fax an acknowledgment of an application that has been filed by fax.
 
@@ -17009,6 +17249,12 @@ and includes a related interlocutory proceeding and an application for the issue
 - (c) the application to be heard in Australia.
 
 1908 No 89 Schedule 2 r 446X
+
+<details><summary>Amendment history</summary>
+
+- Rule 28.7(1): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6952932"></a>
 
@@ -17055,12 +17301,13 @@ The Registrar at the registry at which a document or thing is produced in compli
 (3) A copy of the judgment, order, or injunction must be—
 
 - (a) sealed with the seal of the court; and
-- (b) certified to be a true copy of a judgment, order, or injunction given, made, or issued in a New Zealand proceeding within the meaning of [section 56D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act or an NZ market proceeding within the meaning of section 4 of the Trans-Tasman Proceedings Act 2010 (Aust).
+- (b) certified to be a true copy of a judgment, order, or injunction given, made, or issued in a New Zealand proceeding within the meaning of [section 81](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM7144606) of the Trans-Tasman Proceedings Act 2010 or an NZ market proceeding within the meaning of section 4 of the Trans-Tasman Proceedings Act 2010 (Aust).
 
 1908 No 89 Schedule 2 r 446ZB
 
 <details><summary>Amendment history</summary>
 
+- Rule 28.11(3)(b): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 28.11(3)(b): amended, on 11 October 2013, by [rule 24](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502027) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
@@ -17099,325 +17346,227 @@ The Registrar at the registry at which a document or thing is produced in compli
 
 ## Part 29 Commercial list
 
+<details><summary>Amendment history</summary>
+
+- Part 29: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
 <a id="DLM6952939"></a>
 
 #### 29.1 Interpretation
 
-In this Part, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**commercial list** means a commercial list established under [section 24A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act at a registry of the High Court
+- Rule 29.1: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-**commercial list Judge** means, in relation to a commercial list,—
+</details>
 
-- (a) the commercial list Judge in charge:
-- (b) any Judge nominated under [section 24C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act to assist the commercial list Judge in charge
-
-**commercial list Judge in charge** means, in relation to a commercial list, the Judge nominated from time to time by the Chief Justice under [section 24C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act to supervise that commercial list.
-
-1908 No 89 Schedule 2 r 446A
+*\[Revoked\]*
 
 <a id="DLM6952946"></a>
 
 #### 29.2 Application of this Part
 
-(1) This Part applies in relation to—
+<details><summary>Amendment history</summary>
 
-- (a) commercial lists; and
-- (b) the entry of proceedings on commercial lists; and
-- (c) the making of orders for the removal of proceedings entered on commercial lists; and
-- (d) proceedings entered for the time being on commercial lists.
+- Rule 29.2: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-(2) If, in any civil proceedings, any question arises as to the application of any provision of this Part, the court may, either on the application of any party or on its own initiative, decide the question and give such directions as it thinks just.
+</details>
 
-(3) Subject to any directions of the court, other Parts of these rules apply in relation to any proceedings entered on a commercial list except to the extent that they are modified by or are inconsistent with the Act or this Part.
-
-1908 No 89 Schedule 2 r 446B
+*\[Revoked\]*
 
 <a id="DLM6952947"></a>
 
 #### 29.3 Entry on commercial list by endorsement
 
-(1) If—
+<details><summary>Amendment history</summary>
 
-- (a) a statement of claim or statement of defence in any proceeding referred to in [section 24B(1)(a) to (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act is filed in a registry of the court at which a commercial list is established; and
-- (b) either—
-  - (i) a plaintiff, by endorsement on the statement of claim; or
-  - (ii) a defendant, by endorsement on the statement of defence,—
+- Rule 29.3: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-requires the proceeding to be entered on the commercial list, the proceeding must be entered on that list.
+</details>
 
-(2) A requirement under subclause (1) must be made by a party by endorsing “Commercial List” on the statement of claim or statement of defence, immediately under the reference to the registry in which the proceeding is filed.
-
-(3) The endorsement must be made before the document is filed.
-
-(4) A requirement under subclause (1) must not be made—
-
-- (a) on a statement of claim that is to be served on the defendant with an application for judgment under [rule 12.2](#DLM6952070) or [12.3](#DLM6952072); or
-- (b) on a statement of defence filed by a defendant who has been served with, or who is serving, an application for judgment under [rule 12.2](#DLM6952070) or [12.3](#DLM6952072); or
-- (c) on a counterclaim; or
-- (d) by a defendant to a counterclaim; or
-- (e) by a third or subsequent party.
-
-(5) At the time of endorsement under subclause (1)(b)(i), the plaintiff must file and serve a statement of the essential issues believed to arise in the proceeding.
-
-(6) When filing a statement of defence, the defendant to a proceeding endorsed under subclause (1)(b)(i) must also file a statement of additional issues or affirmative defences believed to arise in the proceeding and not included in the statement required by subclause (5).
-
-(7) A plaintiff or other party to a proceeding endorsed under subclause (1)(b)(ii) must, within 5 working days after receiving the defendant’s statement of defence and statement under subclause (6), file and serve a statement of additional issues or affirmative replies or defences believed to arise in the proceeding and not included in the statement required by subclause (6).
-
-(8) A party subsequently joined in proceedings governed by this Part must, within 5 working days of that joinder, file and serve a statement of additional issues or affirmative defences believed to arise in the proceeding and not included in statements filed under subclauses (5), (6), and (7).
-
-1908 No 89 Schedule 2 r 446C
+*\[Revoked\]*
 
 <a id="DLM6952948"></a>
 
 #### 29.4 Entry on commercial list by order
 
-(1) If a statement of claim that could have been endorsed under [rule 29.3(1)(b)](#DLM6952947) has not been endorsed, the plaintiff may, at any time after the filing of the statement of claim but not later than 10 working days after the day on which a statement of defence in the proceeding is filed, apply to a commercial list Judge for the entry of the proceeding on the commercial list.
+<details><summary>Amendment history</summary>
 
-(2) If a statement of claim that, but for [rule 29.3(4)(a)](#DLM6952947), could have been endorsed under rule 29.3(1)(b) is served with an application for judgment under [rule 12.2](#DLM6952070) or [12.3](#DLM6952072) and an affidavit by or on behalf of the defendant is, in accordance with [rule 12.9](#DLM6952082), filed and served in answer to the affidavit by or on behalf of the plaintiff, the defendant may, at any time before the date for hearing of the application for judgment, make application to a commercial list Judge for the entry of the proceeding on the commercial list.
+- Rule 29.4: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-(3) If a statement of claim that, but for [rule 29.3(4)(a)](#DLM6952947), could have been endorsed under rule 29.3(1)(b) is served with an application for judgment under [rule 12.2](#DLM6952070) or [12.3](#DLM6952072), and that application is subsequently dismissed, the plaintiff may make application to a commercial list Judge for the entry of the proceeding on the commercial list.
+</details>
 
-(4) If the statement of claim in a proceeding that is of a commercial nature but that is not within any of the classes of proceeding specified in paragraphs (a) to (f) of [section 24B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act is filed in a registry of the court at which a commercial list is established, any party to the proceeding may, at any time after the filing of the statement of claim but not later than 10 working days after the day on which a statement of defence in the proceeding is filed, apply to a commercial list Judge for the entry of that proceeding on the commercial list.
-
-(5) If an application is made under subclauses (1) to (4), a commercial list Judge may order that the proceeding be entered on the commercial list.
-
-(6) An application under this rule must be accompanied by a statement concisely stating the nature of the dispute, the issues likely to arise, the contentions of the applicant on those issues, the reasons why the order should be made, and an explanation of the delay in applying.
-
-1908 No 89 Schedule 2 r 446D
+*\[Revoked\]*
 
 <a id="DLM6952949"></a>
 
 #### 29.5 Entry on commercial list of appeals against determinations of Commerce Commission
 
-(1) Any appellant who files a notice of appeal against any determination of the Commerce Commission may, by endorsement of the notice of appeal, require the proceeding to be entered on the commercial list, and the proceeding must immediately be entered on that list.
+<details><summary>Amendment history</summary>
 
-(2) A requirement under subclause (1) must be made by endorsing commercial list on the notice of appeal, immediately under the reference to the registry.
+- Rule 29.5: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-(3) Any party to an appeal against a determination of the Commerce Commission (including any person who participated in any conference held by the Commission relating to the decision appealed against) may, within 10 working days after the day on which that party is served with a copy of the notice of appeal, make an application for the proceeding to be entered on the commercial list.
+</details>
 
-(4) If an application is made under subclause (3), a commercial list Judge may order that the appeal be entered on the commercial list.
-
-1908 No 89 Schedule 2 r 446DA
+*\[Revoked\]*
 
 <a id="DLM6952950"></a>
 
 #### 29.6 Entry on commercial list of applications for directions by liquidators or receivers
 
-(1) A liquidator or receiver who files an originating application for directions under [Part 19](#DLM6952397) may, by endorsement of the originating application, require the proceeding to be entered on the commercial list, and the proceeding must immediately be entered on that list.
+<details><summary>Amendment history</summary>
 
-(2) A requirement under subclause (1) must be made by endorsing commercial list on the originating application, immediately under the reference to the registry in which the proceeding is filed.
+- Rule 29.6: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-(3) A party may, at any time before the date for hearing of the application, apply for the proceeding to be entered on the commercial list.
+</details>
 
-(4) If an application is made under subclause (3), a commercial list Judge may order that the proceeding be entered on the commercial list.
-
-1908 No 89 Schedule 2 r 446DB
+*\[Revoked\]*
 
 <a id="DLM6952951"></a>
 
 #### 29.7 Documents to be served on and filed and served by defendant
 
-If a proceeding is entered on a commercial list before the notice of proceeding is served,—
+<details><summary>Amendment history</summary>
 
-- (a) that notice of proceeding must be in [form CL 1](#DLM6953202); and
-- (b) the defendant is not obliged by [rule 5.47](#DLM6951465) to file and serve a statement of defence but may, within 10 working days after the service on the defendant of the notice of proceeding, file and serve either a statement of defence or an appearance in [form CL 2](#DLM6953203) or in [form G 7](#DLM6953101), [G 8](#DLM6953103), or [G 9](#DLM6953104).
+- Rule 29.7: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-1908 No 89 Schedule 2 r 446E
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6952952"></a>
 
 #### 29.8 Heading of documents
 
-The heading of every document filed or issued in any proceeding that is on a commercial list must show, immediately after the reference to the registry in which the proceeding is filed, the words “Commercial list”.
+<details><summary>Amendment history</summary>
 
-1908 No 89 Schedule 2 r 446F
+- Rule 29.8: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6952953"></a>
 
 #### 29.9 Interlocutory applications
 
-(1) If—
+<details><summary>Amendment history</summary>
 
-- (a) a proceeding is entered on a commercial list; and
-- (b) any party to the proceeding wishes to apply to the court for an order that, unless the court otherwise directs, it is not necessary to draw up or seal,—
+- Rule 29.9: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-that party may make the interlocutory application by sending it to the court and to all other parties intended to be affected by it.
+</details>
 
-(2) An interlocutory application sent under subclause (1) may be sent to the court and to the parties by post, fax, email, or other written communication.
-
-(3) The court’s copy of the application must be addressed to the Registrar for the attention of a commercial list Judge.
-
-(4) No order made or decision given on an interlocutory application in a commercial list proceeding (other than an order or decision made without notice) may be varied or rescinded under [rule 7.49](#DLM6951664).
-
-1908 No 89 Schedule 2 r 446G
+*\[Revoked\]*
 
 <a id="DLM6952954"></a>
 
 #### 29.10 Application for directions
 
-(1) If a proceeding has been entered on the commercial list, the party who required the proceeding to be so entered or the party who obtained the order for the entry of the proceeding on that list, as the case may be, must file, under [rule 7.43A](#DLM6951655), an interlocutory application for directions regarding the proceeding.
-
-(2) The application filed under subclause (1) must state the details of a proposed timetable for the steps leading to the hearing of the proceeding.
-
-(3) If the proceeding has been entered on the commercial list as a result of an endorsement on the statement of claim, an application under subclause (1) may be filed at any time after the statement of claim has been filed but not later than 5 working days after the date on which any defendant files a statement of defence or an appearance in the proceeding, whichever occurs first.
-
-(4) If the proceeding has been entered on the commercial list as a result of an endorsement on an appearance or a statement of defence, the application required by subclause (1) must be filed not later than 5 working days after the date on which the appearance or statement of defence is filed.
-
-(5) If the proceeding has been entered on the commercial list under an order under [rule 29.4(5)](#DLM6952948), an application under subclause (1) must be filed not later than 5 working days after the date of the making of the order.
-
-(6) Despite [rule 7.23](#DLM6951632), every application under subclause (1) must be made on notice.
-
-1908 No 89 Schedule 2 r 446H
-
 <details><summary>Amendment history</summary>
 
-- Rule 29.10(1): amended, on 11 November 2013, by [rule 26](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618686) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Rule 29.10: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6952956"></a>
 
 #### 29.11 Response to application for directions
 
-(1) A party who has been served with an application under [rule 29.10(1)](#DLM6952954) must file, and serve on the applicant and on all other parties affected by the application, a memorandum stating—
+<details><summary>Amendment history</summary>
 
-- (a) the directions to which the party consents:
-- (b) the directions that the party intends to oppose:
-- (c) if the party intends to oppose a direction, a brief statement of the grounds of opposition:
-- (d) whether or not the party intends to oppose the proposed timetable:
-- (e) if the party intends to oppose the proposed timetable, a brief statement of the grounds of opposition:
-- (f) any modifications suggested to the proposed timetable:
-- (g) any other directions sought.
+- Rule 29.11: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-(2) A memorandum under subclause (1) must be filed and served at least 2 working days before the day for the hearing of the application, but the memorandum may, with the leave of a commercial list Judge, be filed and served on that day or less than 2 working days before that day.
+</details>
 
-(3) If a memorandum under subclause (1) is filed and served in accordance with this rule in relation to any application for directions, it is not necessary for that party to file and serve in relation to that application a notice of opposition in [form G 33](#DLM6953158).
-
-1908 No 89 Schedule 2 r 446I
+*\[Revoked\]*
 
 <a id="DLM6952957"></a>
 
 #### 29.12 Hearing of application for directions
 
-(1) On the hearing of an application for directions, a commercial list Judge may give any directions that could be given by a Judge under [rule 7.43A](#DLM6951655) and may give such other directions as the commercial list Judge thinks just (whether or not inconsistent with these rules or any rules made under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act) for the speedy and inexpensive determination of the real questions between the parties to the proceeding.
-
-(2) Without limiting subclause (1), directions under [rule 7.43A](#DLM6951655) may relate to—
-
-- (a) pleadings or points of claim or of defence:
-- (b) counterclaim and third party proceedings:
-- (c) particulars of any claim, defence, or other matter:
-- (d) interrogatories and discovery:
-- (e) the exchange of documents or lists of documents:
-- (f) the formulation and determination of questions of fact or law:
-- (g) an agreed statement of facts:
-- (h) the proof of facts:
-- (i) the giving by any party to the proceeding of notice of trial, the setting of the proceeding down for hearing, and the fixing of a date for trial:
-- (j) the provision of copies of documents for the use of the court at the trial:
-- (k) the exchanging by the parties and supplying to the court of lists of authorities:
-- (l) the preparation of a court book containing the pleadings, issues or questions, and the documents that the parties to the proceeding expect to be relied on at the hearing:
-- (m) the exchange of reports of experts:
-- (n) the determination of any question of fact by a referee:
-- (o) the exercise of the court’s powers under [Schedule 1](../../../act/public/1996/99-arbitration-act-1996.md#DLM405711) of the Arbitration Act 1996:
-- (p) any other matters that the nature of the case or its speedy and inexpensive determination may require.
-
-(3) Without limiting subclauses (1) and (2), a commercial list Judge may dispense with—
-
-- (a) pleadings or further pleadings:
-- (b) any interlocutory proceedings or step:
-- (c) the proof of any fact that is not in dispute.
-
-(4) Nothing in this rule limits [rules 7.7](#DLM6951602) and [7.43A](#DLM6951655).
-
-1908 No 89 Schedule 2 r 446J
-
 <details><summary>Amendment history</summary>
 
-- Rule 29.12(1): amended, on 11 November 2013, by [rule 27(1)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618687) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
-- Rule 29.12(2): amended, on 11 November 2013, by [rule 27(2)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618687) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
-- Rule 29.12(4): amended, on 11 November 2013, by [rule 27(3)](../2013/425-high-court-amendment-rules-no-3-2013.md#DLM5618687) of the High Court Amendment Rules (No 3) 2013 (SR 2013/425).
+- Rule 29.12: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6952961"></a>
 
 #### 29.13 Removal from list
 
-(1) A commercial list Judge may, on the application of any party or on the Judge’s own initiative, at any time remove any proceeding (including a proceeding to which [section 24B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act applies) from the commercial list.
+<details><summary>Amendment history</summary>
 
-(2) If a proceeding is removed from the commercial list, the commercial list Judge making the order must give directions as to the future conduct of the proceeding.
+- Rule 29.13: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-1908 No 89 Schedule 2 r 446K
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6952962"></a>
 
 #### 29.14 Proceedings in other registries
 
-(1) Despite [rule 5.1](#DLM6951394), a plaintiff in a proceeding to which [section 24B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act applies may file that proceeding in a registry of the court at which a commercial list is established.
+<details><summary>Amendment history</summary>
 
-(2) A defendant in a proceeding to which [section 24B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act applies may apply to a commercial list Judge for an order that the proceeding, if it may not be or has not been filed at a registry of the court where a commercial list is established, be transferred to that registry and entered on that list.
+- Rule 29.14: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-(3) If subclause (1) is invoked or an order under subclause (2) is made, a commercial list Judge may give whatever directions the Judge thinks are just to minimise difficulties caused to any party arising from distance from the registry of the court at which the commercial list is established.
+</details>
 
-(4) Without limiting subclause (4), a commercial list Judge may order that the trial, or part of the trial, or any interlocutory application be heard and determined in the registry in which the proceeding was originally commenced or at any other venue.
-
-1908 No 89 Schedule 2 r 446L
+*\[Revoked\]*
 
 <a id="DLM6952963"></a>
 
 #### 29.15 Memorandum that decision will be final
 
-If the parties desire that the decision of a Judge hearing and determining any proceeding entered on the commercial list will be final, a memorandum to that effect executed by the parties to the proceeding must be filed before the trial of the proceeding begins.
+<details><summary>Amendment history</summary>
 
-1908 No 89 Schedule 2 r 446N
+- Rule 29.15: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6952964"></a>
 
 #### 29.16 Additional powers of commercial list Judge
 
-(1) A commercial list Judge may give such directions as the Judge thinks just for the speedy and inexpensive determination of the real questions between the parties to any proceeding entered on a commercial list.
+<details><summary>Amendment history</summary>
 
-(2) Without limiting subclause (1), the Judge may—
+- Rule 29.16: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-- (a) require the parties or counsel to file and exchange memoranda before any hearing of the proceeding in order to clarify the matters in issue in advance of the hearing:
-- (b) when appropriate, deal with applications or hold conferences by way of a teleconference at the expense of 1 or more of the parties:
-- (c) when appropriate, deal with applications by way of email, fax, or courier post at the expense of 1 or more of the parties:
-- (d) give directions to assist the convenience of the parties and witnesses in the case, including directions about the preparation, service, and use of experts’ reports:
-- (e) change the venue of the trial, or adjourn the trial part heard to continue at a different venue:
-- (f) with the consent of counsel, make such use of video tape, film projection, computers, and other equipment as the Judge thinks just in the proceeding, subject to a direction about the costs of so doing:
-- (g) with the consent of counsel, make arrangements for the more speedy and effective recording of evidence, subject to a direction about costs:
-- (h) appoint any person authorised in law to administer an oath to any witness giving evidence under this rule.
+</details>
 
-1908 No 89 Schedule 2 r 446O
+*\[Revoked\]*
 
 <a id="DLM6952965"></a>
 
 #### 29.17 Disputes concerning construction
 
-(1) When a party to a dispute concerning the construction, status, or application of a contract or document wishes to apply to a commercial list Judge under [section 24C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act for the determination of the questions involved in the dispute, that party must file—
+<details><summary>Amendment history</summary>
 
-- (a) a statement of claim setting out the question involved in the dispute; and
-- (b) an affidavit attaching all documents necessary for the commercial list Judge to make a proper determination of the questions involved in the dispute.
+- Rule 29.17: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-(2) The notice of proceeding to a defendant in relation to an application under [section 24C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act must be in [form CL 3](#DLM6953205).
+</details>
 
-(3) The defendant is not obliged by [rule 5.47](#DLM6951465) to file and serve a statement of defence but may, within 10 working days after the service on the defendant of the notice of proceeding or within such shorter time as a commercial list Judge may order, file and serve a statement of defence or an appearance in [form CL 2](#DLM6953203).
-
-(4) The commercial list Judge may hear and determine the question involved in the dispute at such time and on such terms as that Judge considers appropriate.
-
-(5) If the proper determination of the question requires evidence other than that contained in or attached as an exhibit to the affidavit filed under subclause (1)(b) or cross-examination on that affidavit or those exhibits, a commercial list Judge may, on the application of any party or on the Judge’s own initiative, order that the proceeding be placed on the commercial list.
-
-1908 No 89 Schedule 2 r 446P
+*\[Revoked\]*
 
 <a id="DLM6952966"></a>
 
 #### 29.18 Form of documents
 
-(1) Despite [rule 5.8](#DLM6951403), all documents filed in respect of a proceeding entered on the commercial list and all documents filed in relation to an application under [section 24C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act must be filed flat.
+<details><summary>Amendment history</summary>
 
-(2) The party seeking to have a proceeding entered on the commercial list and the party making an application under [section 24C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act must provide a folder or ring-binder of a type approved by the Registrar at that party’s expense for the filing of all documents in the proceeding or in relation to the application.
+- Rule 29.18: revoked, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
-1908 No 89 Schedule 2 r 446Q
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6952967"></a>
 
@@ -17447,15 +17596,22 @@ In this Part, **extraordinary remedy** means—
 
 #### 30.3 Procedure
 
-(1) An application for judicial review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 and an application for an extraordinary remedy must be commenced by statement of claim and notice of proceeding in accordance with [Part 5](#DLM6951392) of the rules.
+(1) An application for judicial review under the [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942104) and an application for an extraordinary remedy must be commenced by statement of claim and notice of proceeding in accordance with [Part 5](#DLM6951392) of the rules.
 
-(2) The heading of an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 must state that it is an application for review.
+(2) The heading of an application for review under the [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942104) must state that it is an application for review.
 
 (3) A statement of claim seeking an extraordinary remedy may claim more than 1 of those remedies and may claim any other relief (including damages) to which the plaintiff may be entitled.
 
 (4) [Section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 applies in respect of an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of that Act as if the reference to a motion were a reference to a notice of proceeding filed in accordance with the rules.
 
 1908 No 89 Schedule 2 r 628
+
+<details><summary>Amendment history</summary>
+
+- Rule 30.3(1): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 30.3(2): amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6952972"></a>
 
@@ -18044,7 +18200,13 @@ A notice under [section 294(1)](../../../act/public/1993/105-companies-act-1993.
 
 #### 31.39 Transitional provision for companies registered under the Companies Act 1955
 
-Part 9A of the High Court Rules as in force immediately before the coming into force of these rules applies, even though it has been repealed, to companies remaining registered under the Companies Act 1955.
+Part 9A of the High Court Rules as in force immediately before the commencement of the Schedule of the [Judicature (High Court Rules) Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) applies, even though it has been repealed, to companies remaining registered under the Companies Act 1955.
+
+<details><summary>Amendment history</summary>
+
+- Rule 31.39: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6953028"></a>
 
@@ -18314,6 +18476,44 @@ The court may make a search order under [rule 33.2](#DLM6953068) only if the cou
 (1) The court may make any order as to costs that it considers just in relation to an order made under this Part.
 
 (2) Without limiting the generality of subclause (1), an order as to costs includes an order as to the costs of any person affected by a search order.
+
+<a id="DLM7144572"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 1.4A](#DLM7142215)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
+<a id="DLM7144573"></a>
+
+## Part 1 Provisions relating to Senior Courts Act 2016 as enacted
+
+<a id="DLM7144574"></a>
+
+#### 1 References to enactments not yet in force
+
+(1) A reference in these rules to an enactment not yet in force (**enactment A**) is, until enactment A comes into force, a reference to the provision that (with or without modification) enactment A will replace or that corresponds to enactment A.
+
+(2) To avoid doubt, subclause (1) does not affect the application of [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (references to repealed enactments).
+
+(3) In this clause, **enactment** means the whole or a part of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202), the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200), the [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md#DLM6942104), the [Interest on Money Claims Act 2016](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943300), the [Electronic Courts and Tribunals Act 2016](../../../act/public/2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943505), or any other Act, regulations, or rules.
+
+<a id="DLM7144577"></a>
+
+#### 2 Other transitional provisions applying
+
+(1) [Part 2](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5760455) of Schedule 5 of the Senior Courts Act 2016 contains further provisions about how proceedings that are begun before the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202) comes into force are to be dealt with, including—
+
+- (a) the High Court Rules under which those proceedings are to be continued, completed, and enforced:
+- (b) the application of Part 2 of the former High Court Rules (which relates to the Commercial List):
+- (c) the continued effect of certain transitional provisions in the former High Court Rules.
+
+(2) In this clause, **former High Court Rules** means the High Court Rules as in force immediately before the commencement of this clause.
 
 <a id="DLM6953078"></a>
 
@@ -19565,7 +19765,7 @@ Fax:
 
 ###### Setting subpoena aside
 
-- (5) You may apply to the High Court of New Zealand to have the subpoena set aside under [section 56G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 of New Zealand. Section 56G of the Judicature Act 1908 provides that, without limiting the grounds on which the order may be set aside, the High Court may set the order aside on any of the following grounds:
+- (5) You may apply to the High Court of New Zealand to have the subpoena set aside under [section 84](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM7144615) of the Trans-Tasman Proceedings Act 2010 of New Zealand. Section 84 of the Trans-Tasman Proceedings Act 2010 provides that, without limiting the grounds on which the order may be set aside, the High Court may set the order aside on any of the following grounds:
   - (a) that the witness does not have, and could not reasonably be expected to obtain, the necessary travel documents:
   - (b) that the witness is liable to be detained for the purpose of serving a sentence:
   - (c) that the witness is liable to prosecution for an offence:
@@ -19586,6 +19786,12 @@ Fax:
 
 If you are in doubt about any matter relating to this subpoena you should obtain legal advice.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 22, paragraph 5: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
 <a id="DLM6953128"></a>
 
 ### G 23 Certificate of non-compliance with subpoena issued in New Zealand proceeding for service in Australia
@@ -19599,11 +19805,11 @@ If you are in doubt about any matter relating to this subpoena you should obtain
 
 **Statement A**
 
-- No application to set aside the subpoena under [section 56G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 of New Zealand has been made to the High Court.
+- No application to set aside the subpoena under [section 84](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM7144615) of the Trans-Tasman Proceedings Act 2010 of New Zealand has been made to the High Court.
 
 **Statement B**
 
-- An application to set aside the subpoena under [section 56G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 of New Zealand has been dismissed. A copy of the reasons for dismissing the application is attached to this certificate.
+- An application to set aside the subpoena under [section 84](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM7144615) of the Trans-Tasman Proceedings Act 2010 of New Zealand has been dismissed. A copy of the reasons for dismissing the application is attached to this certificate.
 
 Date:
 
@@ -19614,6 +19820,13 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form G 23, paragraph 2, statement A: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Schedule 1 form G 23, paragraph 2, statement B: amended, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6953129"></a>
 
@@ -25792,7 +26005,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
+[High Court Rules 2016 Amendment Rules 2017](../2017/27-high-court-rules-2016-amendment-rules-2017.md#DLM7125500) (LI 2017/27)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)[section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17): [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
