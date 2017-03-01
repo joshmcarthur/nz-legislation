@@ -9,11 +9,19 @@ assent: "2008-09-09"
 
 # Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/64/en/2008-09-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/64/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2017
 
 **Assent:** 9 September 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -71,16 +79,12 @@ This Act comes into force on the day after the date on which it receives the Roy
 >   - (i) competence to manage his or her own affairs in relation to his or her property; or
 >   - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare; or
 
-.
-
 (5) [Section 174(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph (b) and substituting the following paragraphs:
 
 > - (b) becomes subject to a property order under the Protection of Personal and Property Rights Act 1988 (other than an order under section 30 of that Act); or
 > - (ba) becomes subject to a personal order under that Act that reflects adversely on his or her—
 >   - (i) competence to manage his or her own affairs in relation to his or her property; or
 >   - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare; or
-
-.
 
 (6) [Section 174](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsections after subsection (3):
 
@@ -111,8 +115,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 (3) [Section 2](../1981/23-juries-act-1981.md#DLM44604) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **disability** includes visual or aural impairment
-
-.
 
 (4) [Section 8(i)](../1981/23-juries-act-1981.md#DLM44673) is repealed.
 
@@ -171,13 +173,17 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 > - (b) becomes subject to a property order made under section 31 of the Protection of Personal and Property Rights Act 1988; or
 
-.
-
-(4) The amendments made by subsections (2) and (3) do not limit the power of a District Court under clause 2 of [Schedule 7](../2002/84-local-government-act-2002.md#DLM175643) of the Local Government Act 2002.
+(4) The amendments made by subsections (2) and (3) do not limit the power of the District Court under clause 2 of [Schedule 7](../2002/84-local-government-act-2002.md#DLM175643) of the Local Government Act 2002.
 
 2008-09-10
 
 [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
+
+<details><summary>Amendment history</summary>
+
+- Section 7(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Amendment to Maori Trust Boards Act 1955
 
@@ -190,8 +196,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 (2) [Section 14(3)](../1955/37-maori-trust-boards-act-1955.md#DLM289391) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) a person who is subject to a personal order or a property order made under the Protection of Personal and Property Rights Act 1988 or for whom a trustee corporation is acting as manager under section 32 or 33 of that Act; or
-
-.
 
 2008-09-10
 
@@ -272,8 +276,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 (2) [Section 5](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407037) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) a person who is subject to a property order made under section 30 or 31 of the Protection of Personal and Property Rights Act 1988:
-
-.
 
 (3) [Section 7](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407040) is amended by inserting the following subsection after subsection (1):
 
@@ -420,8 +422,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 > - (c) is or becomes, due to disability, unable to carry out his or her duties as a member; or
 
-.
-
 (4) [Section 55](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM231644) is amended by adding the following subsection:
 
 > (4) For the purposes of subsection (1)—
@@ -445,8 +445,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 > - (d) becomes subject to a property order made under section 31 of the Protection of Personal and Property Rights Act 1988 or becomes a person for whom a trustee corporation is acting as manager under section 32 or 33 of that Act; or
 
-.
-
 2008-09-10
 
 [Taranaki Scholarships Trust Board Act 1957](../1957/108-taranaki-scholarships-trust-board-act-1957.md#DLM317731)
@@ -464,8 +462,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 (3) [Section 272(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292503) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) a person who is subject to a personal order or a property order made under the Protection of Personal and Property Rights Act 1988 or for whom a trustee corporation is acting as manager under section 32 or 33 of that Act; or
-
-.
 
 (4) [Section 272](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292503) is amended by adding the following subsections:
 
@@ -512,8 +508,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 > (2) However, the deed or declaration of trust has effect for these purposes as if, in place of paragraph (c) of clause 8, there were substituted the following paragraph:
 >
 > > - (c) become subject to a property order made under section 31 of the Protection of Personal and Property Rights Act 1988; or
->
-> .
 
 2008-09-10
 
@@ -552,13 +546,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 > - (c) the manager under any of sections 30 to 33 of the Protection of Personal and Property Rights Act 1988 of the property of a licensee (or of part of it, if the licence relates to that part); or
 
-.
-
 (3) [Regulation 13(1)](../../../secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md#DLM94119) is amended by revoking paragraphs (b) and (c) and substituting the following paragraph:
 
 > - (b) the manager under any of sections 30 to 33 of the Protection of Personal and Property Rights Act 1988 of the property of a licensee (or of part of it, if the licence relates to that part); or
-
-.
 
 2008-09-10
 
@@ -578,20 +568,20 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 [Weights and Measures Regulations 1999](../../../secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md#DLM301527)
 
-**Legislative history**
+**Reprints notes**
 
-2008-07-01 Introduction (Bill 232–1)
+### 1 General
 
-2008-07-22 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2008-08-07 Report of Justice and Electoral Committee presented
+### 2 Legal status
 
-2008-09-02 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2008-09-02 Reported from committee of the whole House
+### 3 Editorial and format changes
 
-2008-09-02 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2008-09-09 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Social Development.
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
