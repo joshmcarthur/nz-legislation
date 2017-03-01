@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2016-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 July 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 5 April 2012
 
@@ -118,7 +118,7 @@ The rest of this Act brought into force. (section 302 and the item in the Schedu
 
 **Customs officer** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-**District Court Judge** means a Judge appointed under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+**District Court Judge** means a Judge appointed under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200)
 
 **enforcement officer** means—
 
@@ -250,6 +250,12 @@ The rest of this Act brought into force. (section 302 and the item in the Schedu
 - (a) with or without access information; and
 - (b) whether or not either or both computers are currently turned on; and
 - (c) whether or not access is currently occurring.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1) **District Court Judge**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942200) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2136631"></a>
 
@@ -769,7 +775,7 @@ The conditions for making an examination order in a non-business context against
 
 - (a) any reference in those provisions to a search warrant were a reference to an examination order; and
 - (b) any reference in those provisions to an issuing officer were a reference to a Judge; and
-- (c) any reference in those provisions to a District Court were a reference to a District Court or a High Court, as the case may be.
+- (c) any reference in those provisions to the District Court were a reference to the District Court or a High Court, as the case may be.
 
 (2) The provisions are—
 
@@ -777,6 +783,12 @@ The conditions for making an examination order in a non-business context against
 - (b) [section 99](#DLM2136790) (relating to verification of application); and
 - (c) [section 100(1), (2), and (4)](#DLM2136791) (relating to mode of application); and
 - (d) [section 101](#DLM2136792) (relating to retention of documents).
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Making examination orders and contents of examination orders
 
@@ -1043,7 +1055,7 @@ The conditions for issuing a surveillance device warrant are that—
 
 - (a) any reference in those provisions to a search warrant were a reference to a surveillance device warrant; and
 - (b) any reference in those provisions to an issuing officer were a reference to a Judge; and
-- (c) any reference in those provisions to a District Court were a reference to a District Court or a High Court, as the case may be.
+- (c) any reference in those provisions to the District Court were a reference to the District Court or a High Court, as the case may be.
 
 (2) The provisions are—
 
@@ -1051,6 +1063,12 @@ The conditions for issuing a surveillance device warrant are that—
 - (b) [section 99](#DLM2136790) (relating to verification of application); and
 - (c) [section 100](#DLM2136791) (relating to mode of application); and
 - (d) [section 101](#DLM2136792) (relating to retention of documents).
+
+<details><summary>Amendment history</summary>
+
+- Section 52(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Issuing of surveillance device warrant
 
@@ -1740,15 +1758,22 @@ An application for a search warrant must contain or be accompanied by a statemen
 
 #### 101 Retention of documents
 
-(1) A copy (whether in electronic form or otherwise) of every written application for a search warrant, or (in the case of an oral application) the record of the application made by the issuing officer, must be retained under the control of the Registrar of the District Court at which, or under the control of the Registrar of the District Court that is closest to the place at which, the application was made, until,—
+(1) A copy (whether in electronic form or otherwise) of every written application for a search warrant, or (in the case of an oral application) the record of the application made by the issuing officer, must be retained under the control of the Registrar of the office of the District Court at which, or under the control of the Registrar of the office of the District Court that is closest to the place at which, the application was made, until,—
 
 - (a) in a case where a search warrant is issued, the completion of any proceedings in respect of which the validity of the warrant may be in issue; or
-- (b) in any other case, the expiry of 2 years after the records were first retained under the control of the Registrar of a District Court.
+- (b) in any other case, the expiry of 2 years after the records were first retained under the control of the Registrar of the District Court.
 
 (2) An applicant to whom a search warrant is issued must retain (whether in electronic form or otherwise) the warrant, a copy of the application (if made in written form), copies of all documents tendered by the applicant in support of the application, and a copy of any search warrant report referred to in [section 104](#DLM2136796) that is required to be prepared, until the later of the following dates:
 
 - (a) the date of completion of any proceedings in respect of which the validity of the warrant may be in issue:
 - (b) the date of destruction or transfer of the warrant and other documents under the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) or any other enactment or rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 101(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 101(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Issuing of search warrant
 
@@ -2790,7 +2815,7 @@ If a photograph or a copy of a seized or produced thing will be adequate for inv
 
 #### 163 Application to District Court to dispose of seized property
 
-(1) Any person who seizes any thing, or to whom any thing is produced, or any other enforcement officer to whom the thing is transferred, may apply to a District Court for an order that the thing be disposed of (by sale or otherwise) in the manner, and at a time, that the court may direct if,—
+(1) Any person who seizes any thing, or to whom any thing is produced, or any other enforcement officer to whom the thing is transferred, may apply to the District Court for an order that the thing be disposed of (by sale or otherwise) in the manner, and at a time, that the court may direct if,—
 
 - (a) in the applicant's opinion,—
   - (i) the thing concerned is perishable or likely to deteriorate; or
@@ -2807,6 +2832,12 @@ If a photograph or a copy of a seized or produced thing will be adequate for inv
 (4) The deductions referred to in subsection (3) are, in a case in which the court orders that the thing be disposed of by sale, the costs of sale and any sums required to be paid to a security holder or other person as a condition of the order for sale.
 
 (5) If the court refuses the order, the applicant or his or her employer or another person to whom the thing is transferred must continue to hold the thing until it is released in accordance with [section 151(2)](#DLM2136863).
+
+<details><summary>Amendment history</summary>
+
+- Section 163(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2136877"></a>
 
@@ -6855,6 +6886,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Coroners Amendment Act 2016 (2016 No 29): [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542)
 
