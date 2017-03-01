@@ -9,9 +9,9 @@ assent: "1998-03-18"
 
 # Postal Services Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/2-postal-services-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/2-postal-services-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/2-postal-services-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/2/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/2-postal-services-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/2-postal-services-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/2-postal-services-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/2/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 18 March 1998
 
@@ -714,20 +714,33 @@ is for all purposes sufficient evidence of the matters specified in the certific
 
 #### 37 Right of appeal
 
-(1) Any person may appeal to a District Court against the following decisions of the Secretary:
+(1) Any person may appeal to the District Court against the following decisions of the Secretary:
 
 - (a) a decision of the Secretary to decline to register that person as a postal operator:
 - (b) a decision of the Secretary to cancel that person's registration as a postal operator.
 
-(2) Every appeal under this section must be made by giving notice of appeal within 20 working days after the date on which notice of the decision was communicated to the appellant, or within such further time as a District Court may allow on application made before or after the expiration of that period.
+(2) Every appeal under this section must be made by giving notice of appeal within 20 working days after the date on which notice of the decision was communicated to the appellant, or within such further time as the District Court may allow on application made before or after the expiration of that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 37(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM423748"></a>
 
 #### 38 Determination of appeals
 
-(1) In determining an appeal under [section 37](#DLM423747), a District Court may confirm or reverse the decision of the Secretary.
+(1) In determining an appeal under [section 37](#DLM423747), the District Court may confirm or reverse the decision of the Secretary.
 
 (2) The District Court's decision in the determination of an appeal under [section 37](#DLM423747) is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM423749"></a>
 
@@ -799,21 +812,33 @@ is for all purposes sufficient evidence of the matters specified in the certific
 
 #### 43 Appeals in relation to conditions imposed
 
-(1) A postal operator may appeal to a District Court against all or any of the conditions imposed pursuant to [section 40(2)](#DLM423753) by the local authority or other body or person having jurisdiction over the road, street, reserve, or public place.
+(1) A postal operator may appeal to the District Court against all or any of the conditions imposed pursuant to [section 40(2)](#DLM423753) by the local authority or other body or person having jurisdiction over the road, street, reserve, or public place.
 
 (2) Every appeal must be made by giving notice of appeal within 40 working days after the date of notification of the conditions imposed, or within such further period as the court allows on application made to it for that purpose either before or after those 40 working days have expired.
 
 1987 No 116 [s 15C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1992 No 122 [s 27](../1992/122-electricity-act-1992.md#DLM282477)
 
+<details><summary>Amendment history</summary>
+
+- Section 43(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM423757"></a>
 
 #### 44 Determination of appeals
 
-(1) In determining any appeal under [section 43](#DLM423756), a District Court may confirm or modify or cancel any or all of the conditions imposed.
+(1) In determining any appeal under [section 43](#DLM423756), the District Court may confirm or modify or cancel any or all of the conditions imposed.
 
 (2) The District Court's decision in the determination of an appeal under [section 43](#DLM423756) is final.
 
 1987 No 116 [s 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1992 No 122 [s 28](../1992/122-electricity-act-1992.md#DLM282478)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Loss or delay of letters
 
@@ -1253,6 +1278,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
