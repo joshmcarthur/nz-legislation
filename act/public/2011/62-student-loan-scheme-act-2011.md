@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2017-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2017
+**Version as at:** 1 March 2017
 
 **Assent:** 29 August 2011
 
@@ -3879,7 +3879,7 @@ where—
 
 (1) A District Court Judge or, if a District Court Judge is not available and the case appears to be urgent, a Registrar may, on an application in writing by the Commissioner, issue a warrant for the arrest of a person (the **liable person**) if the Judge or Registrar (as the case may be) is satisfied that the person has committed the offence in [section 162A](#DLM5991315) and is about to leave or attempt to leave New Zealand.
 
-(2) The liable person must be brought as soon as possible before a District Court, which, if it is satisfied that the person is about to leave or attempt to leave New Zealand without making reasonable efforts to pay the amount in default or without making arrangements with the Inland Revenue Department to pay the amount in default, may order that the liable person—
+(2) The liable person must be brought as soon as possible before the District Court, which, if it is satisfied that the person is about to leave or attempt to leave New Zealand without making reasonable efforts to pay the amount in default or without making arrangements with the Inland Revenue Department to pay the amount in default, may order that the liable person—
 
 - (a) pay the amount in default:
 - (b) make arrangements with the Inland Revenue Department to pay the amount in default:
@@ -3909,6 +3909,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 162B: inserted, on 8 March 2014, by [section 8](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534935) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+- Section 162B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4056,25 +4057,41 @@ Despite anything to the contrary in [section 25](81-criminal-procedure-act-2011.
 
 (2) The objector may, within 30 days after the date on which the chief executive notifies the objector of the decision under [section 170(2)(a)](#DLM3180358), either—
 
-- (a) apply to a Disputes Tribunal for determination of the dispute if the amount in dispute is within the financial jurisdiction of the Disputes Tribunal; or
-- (b) apply to a District Court for determination of the dispute.
+- (a) apply to the Disputes Tribunal for determination of the dispute if the amount in dispute is within the financial jurisdiction of the Disputes Tribunal; or
+- (b) apply to the District Court for determination of the dispute.
 
-(3) A Referee of a Disputes Tribunal or a District Court Judge, as applicable, may extend the time allowed under subsection (2) for applying to a Disputes Tribunal or District Court.
+(3) A Referee of the Disputes Tribunal or a District Court Judge, as applicable, may extend the time allowed under subsection (2) for applying to the Disputes Tribunal or District Court.
 
-(4) No objection to which [section 167](#DLM3180355) or [169](#DLM3180357) applies may be heard and determined by a Disputes Tribunal or a District Court.
+(4) No objection to which [section 167](#DLM3180355) or [169](#DLM3180357) applies may be heard and determined by the Disputes Tribunal or the District Court.
 
 (5) Subsection (4) applies—
 
-- (a) despite anything in the [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) or the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md); but
+- (a) despite anything in the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) or the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200); but
 - (b) subject to subsections (1) and (2).
 
 1992 No 141 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 171(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 171(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 171(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 171(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 171(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM3180361"></a>
 
 #### 172 Notification of Disputes Tribunal's or District Court's decision about objection
 
-The loan manager must, as soon as practicable, notify the Commissioner (in the manner determined by the Commissioner and the loan manager) of a Disputes Tribunal's or District Court's decision in respect of an objection under [section 171](#DLM3180360).
+The loan manager must, as soon as practicable, notify the Commissioner (in the manner determined by the Commissioner and the loan manager) of the Disputes Tribunal's or the District Court's decision in respect of an objection under [section 171](#DLM3180360).
+
+<details><summary>Amendment history</summary>
+
+- Section 172: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM3180362"></a>
 
@@ -4613,10 +4630,16 @@ The Commissioner must, as soon as practicable,—
 - (a) alter the details of a loan advance provided or made available to a borrower under [section 19](#DLM3180079) in accordance with the decision of—
   - (i) the loan manager under [section 168](#DLM3180356); or
   - (ii) the chief executive under [section 170](#DLM3180358); or
-  - (iii) a Referee of a Disputes Tribunal or a District Court Judge, as applicable, under [section 171](#DLM3180360); or
+  - (iii) a Referee of the Disputes Tribunal or a District Court Judge, as applicable, under [section 171](#DLM3180360); or
 - (b) alter any information (other than the details of a loan advance made or charged to the borrower) provided or made available to a borrower under [section 19](#DLM3180079) in accordance with a decision of the Commissioner under [subpart 5 of Part 4](#DLM3180362).
 
 1992 No 141 [s 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 201(a)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM3180411"></a>
 
@@ -6596,6 +6619,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [sections 131–133](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034437)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 224](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516290), [225](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516291)
 
