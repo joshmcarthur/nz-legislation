@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 20 October 1994
 
@@ -1284,7 +1284,7 @@ Nothing in [section 50](#DLM334107) or [section 51](#DLM334110) authorises or pe
 
 - (a) in any proceedings under this Act before the Human Rights Review Tribunal; and
 - (b) in any proceedings in—
-  - (i) a District Court; or
+  - (i) the District Court; or
   - (ii) the High Court; or
   - (iii) the Court of Appeal,—
 
@@ -1316,6 +1316,7 @@ but shall have no greater rights than parties to the proceedings in respect of t
 <details><summary>Amendment history</summary>
 
 - Section 55(1)(a): amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 55(1)(b)(i): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2022,30 +2023,6 @@ Psychologists Act 1981
 
 The income of the Commissioner shall be exempt from income tax.
 
-**Mental Health Commission Amendment Act 2012**
-
-2012-06-06
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Mental Health Commission Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md).
-
-#### 2 Commencement
-
-This Act comes into force on 1 July 2012.
-
-### Other amendments
-
-#### 5 Amendments to Health and Disability Commissioner Act 1994
-
-(1) This section amends the Health and Disability Commissioner Act 1994.
-
-(2)–(5) *Amendment(s) incorporated in the Act(s).*
-
-(6) The person who, immediately before the commencement of this section, was the chairperson of the Mental Health Commission is deemed to have been appointed as the first Mental Health Commissioner until the close of 31 August 2015 and holds that new office on the same terms and conditions as he or she held that former office (as if determined by the Remuneration Authority).
-
 **Reprints notes**
 
 ### 1 General
@@ -2061,6 +2038,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Health and Disability Commissioner Amendment Act 2013](../2013/120-health-and-disability-commissioner-amendment-act-2013.md#DLM5622500) (2013 No 120)
 
