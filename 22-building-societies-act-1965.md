@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 17 September 1965
 
@@ -63,7 +63,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 **building society**, or **society**, means a building society incorporated under this Act or under the Building Societies Act 1908
 
-**court** means a District Court in any case where District Courts have jurisdiction under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) in relation to this Act or to building societies; and in any other case means the High Court or a Judge thereof
+**court** means the District Court in any case where the District Court has jurisdiction under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) in relation to this Act or to building societies, and in any other case means the High Court or a Judge of the High Court
 
 **debt security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
@@ -141,6 +141,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2: replaced, on 1 September 1987, by [section 2](../1987/175-building-societies-amendment-act-1987.md#DLM123666) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 2(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 5(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **appropriate District Registrar of Companies**: repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 2(1) **court**: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(1) **debt security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **financial statements**: inserted, on 1 April 2014, by [section 5(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **financial year**: replaced, on 1 April 2014, by [section 5(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -2660,7 +2661,7 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
 
 #### 113 Statement of case for High Court
 
-(1) At the request of either party to the dispute, the arbitrators, or the District Court Judge where a District Court is hearing the dispute, may state a case for the opinion of the High Court on any question of law.
+(1) At the request of either party to the dispute, the arbitrators, or the District Court Judge where the District Court is hearing the dispute, may state a case for the opinion of the High Court on any question of law.
 
 (2) [Clause 4](../1996/99-arbitration-act-1996.md#DLM405762) of Schedule 2 of the Arbitration Act 1996 shall not apply to any dispute that is so referred.
 
@@ -2669,7 +2670,7 @@ Subject to [section 113](#DLM372304), every determination of a dispute by arbitr
 <details><summary>Amendment history</summary>
 
 - Section 113 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 113(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 113(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 113(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 113(1): amended, on 27 November 1970, by [section 8(2)(d)](../1970/117-building-societies-amendment-act-1970.md#DLM395783) of the Building Societies Amendment Act 1970 (1970 No 117).
 - Section 113(2): replaced, on 1 July 1997, by [section 17](../1996/99-arbitration-act-1996.md#DLM405707) of the Arbitration Act 1996 (1996 No 99).
@@ -3851,6 +3852,24 @@ Every society or person who commits an offence against this Act, or against any 
 
 </details>
 
+<a id="DLM7137306"></a>
+
+#### 136A Jurisdiction of District Court
+
+The District Court has jurisdiction in relation to—
+
+- (a) the settlement of disputes between any building society and its members where the amount involved does not exceed $350,000:
+- (b) the recovery of money and enforcement of claims by or against any building society not exceeding in amount or value the sum of $350,000:
+- (c) all other matters arising under this Act not exceeding in amount or value the sum of $350,000.
+
+1947 No 16 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 136A: inserted, on 1 March 2017, by [section 4](../2016/55-building-societies-amendment-act-2016.md#DLM6943908) of the Building Societies Amendment Act 2016 (2016 No 55).
+
+</details>
+
 <a id="DLM372506"></a>
 
 #### 137 Regulations
@@ -4224,6 +4243,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Building Societies Amendment Act 2016](../2016/55-building-societies-amendment-act-2016.md#DLM6943902) (2016 No 55)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 5–15](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911)
@@ -4269,8 +4292,6 @@ Building Societies Amendment Act 1982 (1982 No 169)
 Income Tax Amendment Act 1981 (1981 No 33): section 12(3)
 
 [Building Societies Amendment Act 1980](../1980/92-building-societies-amendment-act-1980.md#DLM39498) (1980 No 92)
-
-District Courts Amendment Act 1979 (1979 No 125) [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
