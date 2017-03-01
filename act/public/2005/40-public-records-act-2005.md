@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 20 April 2005
 
@@ -281,7 +281,13 @@ This Act does not apply to—
 - (a) ballot papers or voting papers (or any associated electoral materials) sent to the Clerk of the House of Representatives under—
   - (i) [section 187](../1993/87-electoral-act-1993.md#DLM310020) of the Electoral Act 1993; or
   - (ii) [section 50](../2000/48-referenda-postal-voting-act-2000.md#DLM74635) of the Referenda (Postal Voting) Act 2000:
-- (b) voting documents and specified materials received by Registrars of District Courts under [section 89(2)](../2001/35-local-electoral-act-2001.md#DLM94722) of the Local Electoral Act 2001.
+- (b) voting documents and specified materials received by Registrars of the District Court under [section 89(2)](../2001/35-local-electoral-act-2001.md#DLM94722) of the Local Electoral Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM345713"></a>
 
@@ -1579,6 +1585,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Harmful Digital Communications Act 2015 (2015 No 63): [section 28](../2015/63-harmful-digital-communications-act-2015.md#DLM6124419)
 
