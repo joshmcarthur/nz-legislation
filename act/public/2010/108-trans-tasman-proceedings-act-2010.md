@@ -7,17 +7,17 @@ assent: "2010-08-31"
 
 <a id="DLM2576200"></a>
 
-# Trans-Tasman Proceedings <br>Act 2010
+# Trans-Tasman Proceedings Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/108/en/2013-10-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/108/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 October 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 31 August 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -82,11 +82,19 @@ This Act is the Trans-Tasman Proceedings Act 2010.
 
 (6) Subsections (3) to (5), and the guides to [subparts 1 to 8](#DLM2576331) of Part 2, are by way of explanation only. They do not affect any section specified in them.
 
+(7) [Part 3](#DLM7144603) of this Act, which stands apart from [Parts 1](#DLM2576228) and [2](#DLM2576330), sets out special provisions applying to certain proceedings in the High Court of New Zealand and the Federal Court of Australia.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(7): inserted, on 1 March 2017, by [section 4](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945008) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
 <a id="DLM2576234"></a>
 
 #### 4 Interpretation
 
-(1) In this Act, unless the context otherwise requires,—
+(1) In [Parts 1](#DLM2576228) and [2](#DLM2576330), unless the context otherwise requires,—
 
 **adjudicative function**, in relation to a tribunal, means a function of the tribunal of determining the rights or liabilities of a person in a proceeding in which there are 2 or more parties (including determining that those rights or liabilities are altered)
 
@@ -182,7 +190,7 @@ This Act is the Trans-Tasman Proceedings Act 2010.
 
 **plaintiff**, in relation to a proceeding, means the person by whom or on whose behalf the proceeding is brought
 
-**procedural rules**, in relation to a court or tribunal, means rules, or any other laws (other than this Act or any regulations under it),—
+**procedural rules**, in relation to a court or tribunal, means rules, or any other laws (other than [Parts 1](#DLM2576228) and [2](#DLM2576330) or any regulations made under those Parts),—
 
 - (a) defining or governing the exercise of the court's or tribunal's jurisdiction; or
 - (b) regulating the court's or tribunal's practice and procedure
@@ -243,9 +251,17 @@ This Act is the Trans-Tasman Proceedings Act 2010.
 
 (2) The Governor-General may, by Order in Council,—
 
-- (a) specify other kinds of relief the seeking of which in a proceeding in the Federal Court of Australia makes it an Australian trans-Tasman market proceeding for the purposes of this Act and under paragraph (b) of the definition of that term in subsection (1):
+- (a) specify other kinds of relief the seeking of which in a proceeding in the Federal Court of Australia makes it an Australian trans-Tasman market proceeding for the purposes of [Parts 1](#DLM2576228) and [2](#DLM2576330) and under paragraph (b) of the definition of that term in subsection (1):
 - (b) declare an arrangement or matter to be excluded from the operation of [subpart 1](#DLM2576331) or [5](#DLM2576383), or subparts 1 and 5, of Part 2 for the purposes of paragraph (d) of the definition of excluded matter in subsection (1):
 - (c) specify any other Australian law for the purposes of paragraph (d) of the definition of proceeds of crime legislation in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1): amended, on 1 March 2017, by [section 5(1)](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945009) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+- Section 4(1) **procedural rules**: amended, on 1 March 2017, by [section 5(2)](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945009) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+- Section 4(2)(a): amended, on 1 March 2017, by [section 5(3)](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945009) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
 
 <a id="DLM2576323"></a>
 
@@ -259,7 +275,13 @@ A reference in, or in any regulations made under, this Act to a repealed Austral
 
 #### 6 Trans-Tasman market proceedings provisions not affected
 
-Nothing in this Act limits or affects [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (operating in conjunction with Part 8 of the Australian Act).
+<details><summary>Amendment history</summary>
+
+- Section 6: repealed, on 1 March 2017, by [section 6](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945011) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2576325"></a>
 
@@ -814,8 +836,15 @@ A person must not appear remotely from Australia by audio link unless the courtr
 
 (3) An order made under subsection (2) by a tribunal that does not have the power to enforce its orders—
 
-- (a) may be filed in a District Court; and
-- (b) when so filed, is enforceable as a judgment of that District Court.
+- (a) may be filed in the District Court; and
+- (b) when so filed, is enforceable as a judgment of the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 42(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2576373"></a>
 
@@ -965,8 +994,14 @@ An officer of a New Zealand court or tribunal may, at the request of an Australi
 
 (2) By way of explanation, the judgment therefore cannot be enforced by way of—
 
-- (a) a registration or other enforcement process under [Part 1](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216464) of the Reciprocal Enforcement of Judgments Act 1934, [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, or any other enactment in force in New Zealand; or
+- (a) a registration or other enforcement process under [Part 1](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216464) of the Reciprocal Enforcement of Judgments Act 1934, [section 172](../2016/48-senior-courts-act-2016.md#DLM5759542) of the Senior Courts Act 2016, or any other enactment in force in New Zealand; or
 - (b) any common law, or other non-legislative, action or claim to enforce the judgment.
+
+<details><summary>Amendment history</summary>
+
+- Section 53(2)(a): amended, on 1 March 2017, by [section 7](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945012) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
 
 <a id="DLM2576385"></a>
 
@@ -1342,6 +1377,437 @@ This subpart makes certain judgments given by Australian courts in criminal proc
 
 (2) Subsection (1) overrides [section 56](#DLM2576389), which if not overridden would permit the application to be made to a Registrar of a New Zealand court specified or described in section 56(1)(a) or (b).
 
+<a id="DLM7144603"></a>
+
+## Part 3 Special provisions applying to certain proceedings in High Court of New Zealand and Federal Court of Australia
+
+<details><summary>Amendment history</summary>
+
+- Part 3: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144604"></a>
+
+#### 79 Part not limited by Part 1 or 2
+
+This Part is not limited or affected by [Part 1](#DLM2576228) or [2](#DLM2576330).
+
+<details><summary>Amendment history</summary>
+
+- Section 79: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144605"></a>
+
+#### 80 Courts (Remote Participation) Act 2010 does not apply to remote appearances under this Part
+
+Nothing in the [Courts (Remote Participation) Act 2010](94-courts-remote-participation-act-2010.md#DLM2600700) applies to any remote appearance in accordance with this Part.
+
+2010 No 108 [s 36](#DLM3121611)
+
+<details><summary>Amendment history</summary>
+
+- Section 80: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144606"></a>
+
+#### 81 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**Australian proceeding**—
+
+- (a) means a proceeding in which a matter for determination arises, whether or not any other matter arises for determination, under—
+  - (i) any of sections 46A, 155A, and 155B of the Competition and Consumer Act 2010 (Aust); or
+  - (ii) a provision of Part VI or XII of the Competition and Consumer Act 2010 (Aust) in so far as the provision relates to any of sections 46A, 155A, and 155B of that Act; and
+- (b) includes an interlocutory proceeding related to such a proceeding and an application for the issue, execution, or enforcement of a judgment, an order, or an injunction given, made, or granted in such a proceeding
+
+**Federal Court** means the Federal Court of Australia
+
+**New Zealand proceeding**—
+
+- (a) means a proceeding in which a matter for determination arises, whether or not any other matter arises for determination, under—
+  - (i) any of [sections 36A](../1986/5-commerce-act-1986.md#DLM88284), [98H](../1986/5-commerce-act-1986.md#DLM89934), and [99A](../1986/5-commerce-act-1986.md#DLM89941) of the Commerce Act 1986; or
+  - (ii) a provision of [Part 6](../1986/5-commerce-act-1986.md#DLM89401) or [7](../1986/5-commerce-act-1986.md#DLM89916) of the Commerce Act 1986 in so far as the provision relates to any of [sections 36A](../1986/5-commerce-act-1986.md#DLM88284), [98H](../1986/5-commerce-act-1986.md#DLM89934), and [99A](../1986/5-commerce-act-1986.md#DLM89941) of that Act; and
+- (b) includes an interlocutory proceeding related to such a proceeding and an application for the issue, execution, or enforcement of a judgment, an order, or an injunction given, made, or granted in such a proceeding.
+
+1908 No 89 [s 56D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 81: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144613"></a>
+
+#### 82 High Court may order New Zealand proceedings to be heard in Australia
+
+(1) The High Court may, if it is satisfied that a New Zealand proceeding could more conveniently or fairly be tried or heard by the High Court in Australia or that the evidence in a New Zealand proceeding could more conveniently be given in Australia, as the case may be, order that the proceeding be tried or heard in Australia, or that the evidence be taken in Australia, and may sit in Australia for that purpose.
+
+(2) The order must specify—
+
+- (a) the place in Australia where the proceeding will be tried or heard or the evidence taken, as the case may be:
+- (b) the date or dates of the trial or hearing or on which the evidence will be taken, as the case may be:
+- (c) any other matters relating to the trial or the hearing or the taking of the evidence, as the case may be, as the court thinks fit.
+
+(3) Without limiting the powers of the High Court in relation to the proceeding, the High Court may give judgment in, or make any determination for the purposes of, a New Zealand proceeding in Australia.
+
+1908 No 89 [s 56E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 82: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144614"></a>
+
+#### 83 Australian counsel entitled to practise in High Court
+
+A person who is entitled to practise as a barrister or solicitor, or both, in the Federal Court is entitled to practise as a barrister or solicitor, or both, in relation to—
+
+- (a) a New Zealand proceeding before the High Court sitting in Australia:
+- (b) the examination, cross-examination, or re-examination of a witness in Australia whose evidence is being taken by audio link or audiovisual link in a New Zealand proceeding before the High Court in New Zealand:
+- (c) the making of submissions by audio link or audiovisual link to the High Court in New Zealand in a New Zealand proceeding.
+
+1908 No 89 [s 56F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 83: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144615"></a>
+
+#### 84 High Court may set aside subpoena issued in New Zealand proceeding
+
+(1) On application, the High Court may set aside an order of subpoena issued by the High Court requiring the attendance of a person in Australia to give evidence or to produce documents to the High Court for the purposes of a New Zealand proceeding.
+
+(2) An application under subsection (1) must be made by the person served with the order of subpoena and may be made *ex parte*.
+
+(3) Without limiting the grounds on which the order of subpoena may be set aside, the High Court may set the order aside on any of the following grounds:
+
+- (a) that the witness does not have, and cannot reasonably be expected to obtain, the necessary travel documents:
+- (b) that the witness is liable to be detained for the purpose of serving a sentence:
+- (c) that the witness is liable to prosecution for an offence:
+- (d) that the witness is liable to the imposition of a penalty in civil proceedings, not being proceedings for a pecuniary penalty under [section 80](../1986/5-commerce-act-1986.md#DLM89442) or [83](../1986/5-commerce-act-1986.md#DLM89473) of the Commerce Act 1986:
+- (e) that the evidence of the witness can be obtained without significantly greater expense by other means:
+- (f) that compliance with the order of subpoena would cause hardship or serious inconvenience to the witness:
+- (g) in the case of an order of subpoena that requires a witness to produce documents, whether or not it also requires the witness to give evidence, that the court is satisfied that the documents should not be taken out of Australia and that evidence of the contents of the documents can be given by other means.
+
+(4) Every application to set aside an order of subpoena under subsection (1) must be made by affidavit.
+
+(5) The affidavit must—
+
+- (a) be sworn by the applicant; and
+- (b) set out the facts on which the applicant relies; and
+- (c) be filed in the office of the court that issued the order of subpoena.
+
+(6) The Registrar of the court must ensure that a copy of the affidavit is served on the solicitor on the record for the party to the proceedings who obtained the order of subpoena, or, if there is no solicitor on the record, on that party.
+
+1908 No 89 [s 56G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 84: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144616"></a>
+
+#### 85 Injunctions and orders in New Zealand proceedings
+
+Despite any rule of law, the High Court may, in a New Zealand proceeding, make an order or grant an injunction that the court is empowered to make or grant that requires a person to do an act, or refrain from engaging in conduct, in Australia.
+
+1908 No 89 [s 56H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 85: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144617"></a>
+
+#### 86 Issue of subpoenas in New Zealand proceedings
+
+(1) An order of subpoena may, with the leave of a Judge, be obtained in a New Zealand proceeding to require a person in Australia to give evidence, or to produce documents or things, or both, to the High Court at a sitting of that court in New Zealand or in Australia.
+
+(2) An order of subpoena, issued for the purposes of a New Zealand proceeding, that requires a witness in Australia to produce documents or things, but does not require the witness to give evidence, must permit the witness to comply with the order of subpoena by producing the documents or things to a specified registry of the Federal Court.
+
+1908 No 89 [s 56I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 86: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144618"></a>
+
+#### 87 Powers of Federal Court of Australia
+
+(1) The Federal Court of Australia may exercise all the powers of that court—
+
+- (a) at a sitting of that court in New Zealand held for the purposes of an Australian proceeding:
+- (b) at a sitting of that court in Australia held for the purposes of an Australian proceeding at which the evidence of a witness in New Zealand is taken by audio link or audiovisual link or at which submissions are made in New Zealand by a barrister or solicitor, or both, or by a party to the proceedings by audio link or audiovisual link.
+
+(2) Without limiting subsection (1), the Federal Court of Australia Act 1976 (Aust) and the rules of court made under that Act that are applicable in relation to Australian proceedings generally apply to the practice and procedure of the Federal Court at any sitting of that court of the kind referred to in that subsection.
+
+(3) Without limiting subsection (1), the Federal Court may, at any such sitting of the court in New Zealand or in Australia, by order—
+
+- (a) direct that the hearing or any part of the hearing be held in private:
+- (b) require any person to leave the court:
+- (c) prohibit or restrict the publication of evidence or the name of any party or any witness.
+
+(4) Nothing in subsection (1) or (2) applies in relation to—
+
+- (a) the power of the court to punish any person for contempt; or
+- (b) the prosecution of any person for an offence committed as a witness; or
+- (c) the enforcement or execution of any judgment, order, injunction, writ, or declaration given, made, or granted by the court.
+
+(5) An order made under subsection (3) may be enforced by a Judge of the High Court who, for that purpose, has and may exercise the powers, including the power to punish for contempt, that would be available to enforce the order if it had been made by that Judge.
+
+1908 No 89 [s 56J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 87: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144619"></a>
+
+#### 88 Issue of subpoenas in Australian proceedings
+
+(1) An order of subpoena, issued by the Federal Court with the leave of a Judge of that court, requiring the attendance of a person in New Zealand to give evidence or to produce documents for the purposes of an Australian proceeding may be served on that person in New Zealand by leaving a sealed copy of the subpoena with that person personally, together with a statement setting out the rights and obligations of that person, including information as to the manner in which an application may be made to that court to have the subpoena set aside.
+
+(2) A person who has been served with an order of subpoena under subsection (1) may not be compelled to comply with the order unless, at the time of service of the order or at some other reasonable time before the hearing, allowances and travelling expenses or vouchers sufficient to enable that person to comply with the order are tendered or paid to that person.
+
+1908 No 89 [s 56K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 88: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144620"></a>
+
+#### 89 Failure of witness to comply with subpoena issued in Australian proceeding
+
+(1) The High Court may, on receiving a certificate under the seal of the Federal Court stating that a person named in the certificate has failed to comply with an order of subpoena requiring that person to attend as a witness for the purposes of an Australian proceeding, issue a warrant requiring any constable to arrest that person and bring that person before the court.
+
+(2) The High Court may, on the appearance of that person before the court, impose a fine not exceeding $1,000, unless the court is satisfied that the failure to comply with the order of subpoena, the onus of proof of which lies with that person, should be excused.
+
+(3) In determining whether the failure to comply with the order of subpoena should be excused, the High Court may have regard to—
+
+- (a) any matters that were not brought to the attention of the Federal Court if the High Court is satisfied that—
+  - (i) the Federal Court would have been likely to have set aside the order of subpoena if those matters had been brought to the attention of that court; and
+  - (ii) the failure to bring those matters to the attention of the Federal Court was not because of any fault on the part of the person alleged to have failed to comply with the order of subpoena or was because of an omission by that person that should be excused; and
+- (b) any matters to which the High Court would have regard if the order of subpoena had been issued by the High Court.
+
+(4) For the purposes of this section, but subject to subsection (3), a certificate under the seal of the Federal Court is conclusive evidence of the matters stated in it if the certificate states—
+
+- (a) that the order of subpoena was issued by that court:
+- (b) that the witness failed to comply with the order of subpoena:
+- (c) the decision of that court, or any orders or findings of fact made by that court, in relation to any application made to that court to have the order of subpoena set aside.
+
+(5) Subject to subsection (3), no findings of fact made by the Federal Court on an application to that court to have the order of subpoena set aside may be challenged by any person alleged to have failed to comply with the order unless the court was deliberately misled in making those findings of fact.
+
+1908 No 89 [s 56L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 89: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144621"></a>
+
+#### 90 Federal Court of Australia may administer oaths in New Zealand
+
+(1) The Federal Court may administer an oath or affirmation in accordance with the practice and procedure of that court—
+
+- (a) at any sitting of that court in New Zealand held for the purposes of an Australian proceeding; or
+- (b) for the purposes of obtaining the evidence of a person in New Zealand by audio link or audiovisual link at a sitting of that court in Australia.
+
+(2) Evidence given by a person on oath or affirmation administered by the Federal Court under subsection (1) for the purposes of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury) is to be deemed to have been given as evidence in a judicial proceeding on oath.
+
+1908 No 89 [s 56M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 90: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144622"></a>
+
+#### 91 Orders made by Federal Court of Australia not subject to review
+
+No application for review under the [Judicial Review Procedure Act 2016](../1961/43-crimes-act-1961.md#DLM328793) and no application for an order of mandamus, prohibition, or certiorari or for a declaration or injunction may be brought in respect of any judgment, order, or determination of the Federal Court made or given at a sitting of that court in New Zealand in an Australian proceeding.
+
+1908 No 89 [s 56N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 91: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144623"></a>
+
+#### 92 Contempt of Federal Court of Australia
+
+(1) Every person commits an offence who, at any sitting of the Federal Court in New Zealand,—
+
+- (a) assaults, threatens, intimidates, or wilfully insults—
+  - (i) a Judge of that court; or
+  - (ii) a Registrar or an officer of that court; or
+  - (iii) a person appearing as a barrister or solicitor, or both, before that court; or
+  - (iv) a witness in proceedings before that court; or
+- (b) wilfully interrupts or obstructs the proceedings; or
+- (c) wilfully and without lawful excuse disobeys any order or direction of the court in the course of the proceedings.
+
+(2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000.
+
+1908 No 89 [s 56O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 92: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144624"></a>
+
+#### 93 Arrangements to facilitate sittings
+
+(1) The Chief Justice of New Zealand may make arrangements with the Chief Justice of the Federal Court for the purposes of giving effect to this Part.
+
+(2) Without limiting subsection (1), arrangements may be made—
+
+- (a) to enable the High Court to sit in Australia in New Zealand proceedings in the courtrooms of the Federal Court or in other places in Australia:
+- (b) to enable the Federal Court to sit in New Zealand in Australian proceedings in the courtrooms of the High Court or in other places in New Zealand:
+- (c) to enable evidence to be given and submissions of counsel to be made in New Zealand proceedings or in Australian proceedings by audio link or audiovisual link:
+- (d) for the provision of registry facilities and court staff for the purposes of a New Zealand proceeding or an Australian proceeding.
+
+1908 No 89 [s 56P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 93: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144625"></a>
+
+#### 94 Privileges and immunities of Judges, counsel, and witnesses in Australian proceedings
+
+(1) A Judge of the Federal Court sitting as a Judge of that court in New Zealand in an Australian proceeding has all the protections, privileges, and immunities of a Judge of the High Court.
+
+(2) A witness has all the privileges and immunities of a witness in the High Court when the witness gives evidence in an Australian proceeding—
+
+- (a) at a sitting in New Zealand of the Federal Court; or
+- (b) by audio link or audiovisual link at a sitting in Australia of the Federal Court.
+
+(3) A person has all the privileges and immunities of counsel in the High Court when appearing as a barrister or solicitor, or both, in an Australian proceeding—
+
+- (a) at a sitting in New Zealand of the Federal Court; or
+- (b) by audio link or audiovisual link at a sitting in Australia of the Federal Court.
+
+(4) A person has all the privileges and immunities of a party in the High Court when appearing as a party in an Australian proceeding—
+
+- (a) at a sitting in New Zealand of the Federal Court; or
+- (b) by audio link or audiovisual link at a sitting in Australia of the Federal Court.
+
+1908 No 89 [s 56Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 94: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144626"></a>
+
+#### 95 High Court may take evidence at request of Federal Court
+
+(1) The High Court may, at the request of the Federal Court, take evidence in New Zealand for the Federal Court for the purposes of an Australian proceeding and may, by order, make any provision it considers appropriate for the purpose of taking that evidence.
+
+(2) An order may require a specified person to take such steps as the High Court considers appropriate for taking the evidence.
+
+(3) Without limiting subsections (1) and (2), an order may, in particular, make provision for—
+
+- (a) the examination of witnesses, either orally or in writing; or
+- (b) the production of documents or things; or
+- (c) the inspection, photographing, preservation, custody, or detention of any property; or
+- (d) the taking of samples of property and carrying out experiments on or with property.
+
+(4) The High Court may make an order requiring a person to give evidence either orally or by tendering a written document otherwise than on oath or affirmation if the Federal Court requests it to do so.
+
+(5) A person who has been served with an order made under this section may not be compelled to comply with the order unless, at the time of service of the order or at some other reasonable time before the person is required to comply with the order, allowances and travelling expenses or vouchers sufficient to enable the person to comply with the order are tendered or paid to the person.
+
+(6) A person may not be compelled to give evidence pursuant to an order under this section that he or she is not compelled to give in the Australian proceeding to which the request relates.
+
+1908 No 89 [s 56R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 95: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7144627"></a>
+
+#### 96 Power to make rules for purposes of this Part
+
+(1) Rules may be made under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016 for, or in relation to, Australian proceedings and New Zealand proceedings.
+
+(2) Without limiting subsection (1), rules may be made that make provision for, or in relation to,—
+
+- (a) the giving of evidence and the making of submissions in New Zealand proceedings by audio link or audiovisual link:
+- (b) receiving, for the purposes of [subpart 8](../2006/69-evidence-act-2006.md#DLM393970) of Part 3 of the Evidence Act 2006, facsimiles as evidence of documents or things:
+- (c) the issuing of subpoenas for service in Australia for the purposes of New Zealand proceedings and the service of those subpoenas:
+- (d) the payment to witnesses required to comply with orders of subpoena served in Australia for the purposes of New Zealand proceedings of amounts in respect of expenses and loss of income occasioned by compliance with those orders:
+- (e) the lodging of documents or things with the Federal Court in compliance with orders of subpoena issued in New Zealand proceedings that require only the production of documents or things by witnesses:
+- (f) the transmission to the Federal Court of documents (or certified copies of those documents) or things lodged with the High Court in Australian proceedings in compliance with orders of subpoena issued by the Federal Court:
+- (g) the hearing of applications to set aside orders of subpoena under [section 84](#DLM7144615):
+- (h) sittings of the High Court in Australia:
+- (i) giving effect to arrangements made under [section 93](#DLM7144624):
+- (j) the form of certification of judgments, orders, and injunctions in New Zealand proceedings:
+- (k) the taking of evidence under [section 95](#DLM7144626):
+- (l) any other matters as are contemplated by or necessary for giving effect to this Part.
+
+1908 No 89 [s 56S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 96: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
+<a id="DLM7155001"></a>
+
+#### 97 Transitional provision for certain proceedings commenced before commencement of this Part
+
+(1) This section applies to any proceeding commenced, but not yet determined, under [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 before the commencement of this section.
+
+(2) If this section applies, the proceeding must be treated as if it had been commenced under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 97: inserted, on 1 March 2017, by [section 8](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945013) of the Trans-Tasman Proceedings Amendment Act 2016 (2016 No 70).
+
+</details>
+
 <a id="DLM2576415"></a>
 
 ## Schedule 1 Trans-Tasman Agreement
@@ -1633,8 +2099,6 @@ Definition of **expenses** in [section 150](../2006/69-evidence-act-2006.md#DLM3
 > - (b) submissions on whether remote evidence is admitted or admissible; or
 > - (c) other submissions in relation to remote evidence
 
-.
-
 [Section 151](../2006/69-evidence-act-2006.md#DLM394238): repeal and substitute:
 
 > #### 151 Meaning of specified proceeding
@@ -1658,8 +2122,6 @@ New sections 153A and 153B: insert after [section 153](../2006/69-evidence-act-2
 > This subpart is not subject to, and does not override, the Mutual Assistance in Criminal Matters Act 1992.
 >
 > Trans-Tasman Proceedings Act 2010 s 108 (Aust)
-
-.
 
 [Section 154(1)](../2006/69-evidence-act-2006.md#DLM394243): omit “High Court” and substitute “relevant court”.
 
@@ -1712,8 +2174,6 @@ Heading above[section 168](../2006/69-evidence-act-2006.md#DLM394263): omit “*
 >
 > 1994 No 31 s 19(2)–(4)
 
-.
-
 [Section 169](../2006/69-evidence-act-2006.md#DLM394264): omit “submissions by video link or telephone conference” and substitute “examination or submissions by audio link or audiovisual link”.
 
 Heading to [section 170](../2006/69-evidence-act-2006.md#DLM394265): omit “**and submissions by video link**” and substitute “**, examination, and submissions by audiovisual link**”.
@@ -1753,8 +2213,6 @@ Heading to [section 171](../2006/69-evidence-act-2006.md#DLM394266): omit “**a
 >
 > 1994 No 31 s 23
 
-.
-
 Heading above [section 173](../2006/69-evidence-act-2006.md#DLM394269): omit “*Video link and telephone conferences*” and substitute “*Audio links and audiovisual links*”.
 
 [Section 173](../2006/69-evidence-act-2006.md#DLM394269): repeal and substitute:
@@ -1764,8 +2222,6 @@ Heading above [section 173](../2006/69-evidence-act-2006.md#DLM394269): omit “
 > The taking of evidence, or receipt of an examination or submissions, from New Zealand in a proceeding in an Australian court is authorised if it is in accordance with the Trans-Tasman Proceedings Act 2010 (Aust).
 >
 > 1994 No 31 s 24
-
-.
 
 [Section 174](../2006/69-evidence-act-2006.md#DLM394270): insert “examination or” before “submissions” in both places where it appears.
 
@@ -1813,8 +2269,6 @@ New sections 56DB and 56DC: insert after [section 56D](https://github.com/joshmc
 >
 > 2010 No 108 s 36
 
-.
-
 Section 56Q: add:
 
 > (4) A person appearing as a party in an Australian proceeding—
@@ -1837,8 +2291,6 @@ Section 56Q: add:
 > (2) A judgment given by a Court in Australia to enforce a claim in respect of liability incurred under Part II of the Protection of the Sea (Civil Liability) Act 1981 (Aust) (or any later Australian enactments corresponding to section 345 of this Act) must be treated as a registrable Australian judgment for the purposes of subpart 5 of Part 2 of the Trans-Tasman Proceedings Act 2010.
 >
 > 1974 No 14 s 44
-
-.
 
 <a id="DLM2576467"></a>
 
@@ -1914,13 +2366,17 @@ This is a reprint of the Trans-Tasman Proceedings Act 2010 that incorporates all
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Trans-Tasman Proceedings Amendment Act 2016](../2016/70-trans-tasman-proceedings-amendment-act-2016.md#DLM6945002) (2016 No 70)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Trans-Tasman Proceedings Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/342-trans-tasman-proceedings-act-commencement-order-2013.md#DLM5500500) (SR 2013/342)
 
