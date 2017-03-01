@@ -9,9 +9,9 @@ assent: "2015-07-02"
 
 # Harmful Digital Communications Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 2 July 2015
 
@@ -77,7 +77,7 @@ In this Act, unless the context otherwise requires,—
 
 **applicant** means anyone who makes an application under [section 11](#DLM5711845)
 
-**application** means an application to a District Court under [section 15](#DLM5711849)
+**application** means an application to the District Court under [section 15](#DLM5711849)
 
 **Approved Agency** or **Agency** means a person, organisation, department, or entity appointed as an Approved Agency under [section 7](#DLM5711841)
 
@@ -124,6 +124,12 @@ In this Act, unless the context otherwise requires,—
 **professional leader** has the same meaning as in [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **registered school** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **application**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5711836"></a>
 
@@ -267,7 +273,13 @@ A digital communication should not denigrate an individual by reason of his or h
 
 (2) If this section applies, no civil action lies against any employee of the Agency, or against any employee of a delegate of the Agency, for any act done or omitted by the Agency, or by the delegate, or by him or her, in good faith in the performance or intended performance of the functions, duties, or powers of the Agency.
 
-(3) However, subsection (2) does not prevent a person from filing an application for review under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 in relation to the exercise, refusal to exercise, or proposed or purported exercise by the Approved Agency of a statutory power within the meaning of that Act or otherwise affect the operation of that Act.
+(3) However, subsection (2) does not prevent a person from filing an application for review under [section 8](../2016/50-judicial-review-procedure-act-2016.md#DLM6942138) of the Judicial Review Procedure Act 2016 in relation to the exercise, refusal to exercise, or proposed or purported exercise by the Approved Agency of a statutory power within the meaning of that Act or otherwise affect the operation of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+
+</details>
 
 ### Proceedings may be brought in District Court
 
@@ -275,7 +287,7 @@ A digital communication should not denigrate an individual by reason of his or h
 
 #### 11 Who may bring proceedings
 
-(1) Any of the following may apply to a District Court for an order under [section 18](#DLM5711852) or [19](#DLM5711853):
+(1) Any of the following may apply to the District Court for an order under [section 18](#DLM5711852) or [19](#DLM5711853):
 
 - (a) an individual (the **affected individual**) who alleges that he or she has suffered or will suffer harm as a result of a digital communication:
 - (b) a parent or guardian on behalf of the affected individual:
@@ -284,13 +296,19 @@ A digital communication should not denigrate an individual by reason of his or h
 
 (2) The chief coroner may apply for an order under [section 18](#DLM5711852) or [19(1)(a) or (b) or (2)(a)](#DLM5711853) in respect of a digital communication that contravenes a provision of the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056).
 
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM5711846"></a>
 
 #### 12 Threshold for proceedings
 
 (1) An applicant referred to in [section 11(1)(a), (b), or (c)](#DLM5711845) may not apply for an order under [section 18](#DLM5711852) or [19](#DLM5711853) in respect of a digital communication unless the Approved Agency has first received a complaint about the communication and had a reasonable opportunity to assess the complaint and decide what action (if any) to take.
 
-(2) In any case, a District Court must not grant an application from an applicant referred to in [section 11(1)(a), (b), or (c)](#DLM5711845) for an order under [section 18](#DLM5711852) or [19](#DLM5711853) unless it is satisfied that—
+(2) In any case, the District Court must not grant an application from an applicant referred to in [section 11(1)(a), (b), or (c)](#DLM5711845) for an order under [section 18](#DLM5711852) or [19](#DLM5711853) unless it is satisfied that—
 
 - (a) there has been a threatened serious breach, a serious breach, or a repeated breach of 1 or more communication principles; and
 - (b) the breach has caused or is likely to cause harm to an individual.
@@ -299,11 +317,17 @@ A digital communication should not denigrate an individual by reason of his or h
 
 (4) The court may, on its own initiative, dismiss an application under [section 11](#DLM5711845) from the Police if satisfied that, having regard to all the circumstances of the case, the application should be dismissed.
 
+<details><summary>Amendment history</summary>
+
+- Section 12(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM5711847"></a>
 
 #### 13 District Court may refer matter back to Approved Agency
 
-(1) This section applies when a District Court considers an application under [section 11](#DLM5711845) that arises from the subject matter of a complaint that has been received by the Approved Agency (whether or not the complaint has been assessed under [section 12(1)](#DLM5711846)).
+(1) This section applies when the District Court considers an application under [section 11](#DLM5711845) that arises from the subject matter of a complaint that has been received by the Approved Agency (whether or not the complaint has been assessed under [section 12(1)](#DLM5711846)).
 
 (2) The court—
 
@@ -313,13 +337,25 @@ A digital communication should not denigrate an individual by reason of his or h
   - (ii) will not, in the circumstances, be in the public interest; or
   - (iii) will undermine the proceedings before the court.
 
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM6512503"></a>
 
 #### 14 Court may require Approved Agency to provide information
 
-(1) A District Court or any Registrar or Deputy Registrar of the court may require the Approved Agency to provide information for the purposes of satisfying the court of any matters referred to in [sections 12](#DLM5711846) and [13](#DLM5711847).
+(1) The District Court or any Registrar or Deputy Registrar of the court may require the Approved Agency to provide information for the purposes of satisfying the court of any matters referred to in [sections 12](#DLM5711846) and [13](#DLM5711847).
 
 (2) The Approved Agency must provide the information in the form (if any) prescribed by rules of court.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Procedure
 
@@ -329,12 +365,18 @@ A digital communication should not denigrate an individual by reason of his or h
 
 (1) Applications for any orders under [section 18](#DLM5711852) or [19](#DLM5711853) must—
 
-- (a) be filed in a District Court; and
+- (a) be filed in the District Court; and
 - (b) be in the prescribed form (if any).
 
 (2) The court may give directions as to service and, if the court considers it appropriate to do so in the circumstances, having regard to the principles of natural justice, the court may consider an application made on a without notice basis.
 
 (3) No filing fee is payable for an application.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5711850"></a>
 
@@ -359,7 +401,7 @@ A digital communication should not denigrate an individual by reason of his or h
 
 #### 17 Technical advisers
 
-(1) A District Court or the High Court, as the case may be, may appoint a technical adviser to assist it in considering and determining an application for an order under [section 19](#DLM5711853) or any appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+(1) The District Court or the High Court, as the case may be, may appoint a technical adviser to assist it in considering and determining an application for an order under [section 19](#DLM5711853) or any appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of the District Court Act 2016.
 
 (2) The duties of a technical adviser are—
 
@@ -383,13 +425,25 @@ A digital communication should not denigrate an individual by reason of his or h
 
 (7) The chief executive must pay technical advisers the remuneration and allowances determined from time to time by the Minister.
 
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM5711852"></a>
 
 #### 18 Interim orders
 
-(1) A District Court may, if the court considers it is desirable to do so, grant any interim orders pending the determination of the application for orders under [section 19](#DLM5711853).
+(1) The District Court may, if the court considers it is desirable to do so, grant any interim orders pending the determination of the application for orders under [section 19](#DLM5711853).
 
 (2) An interim order under this section may do anything that may be done by order under [section 19](#DLM5711853) and expires when the application under that section is determined.
+
+<details><summary>Amendment history</summary>
+
+- Section 18(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM5711853"></a>
 
@@ -593,13 +647,20 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 27 Rules
 
-(1) The power to make rules of court under [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 and [section 122(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 includes the power to make rules regulating the practice and procedure of courts in the exercise of jurisdiction conferred by this Act.
+(1) The power to make rules of court under [section 148](../2016/48-senior-courts-act-2016.md#DLM5759504) of the Senior Courts Act 2016 and [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016 includes the power to make rules regulating the practice and procedure of courts in the exercise of jurisdiction conferred by this Act.
 
 (2) Without limiting the generality of subsection (1), rules made in accordance with that subsection may—
 
 - (a) prescribe forms for applications and orders under this Act:
 - (b) prescribe a form for the purposes of [section 14](#DLM6512503):
 - (c) prescribe the practice and procedure for the conduct of matters under this Act before the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 27(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6124419"></a>
 
@@ -799,6 +860,12 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Harmful Digital Communications Act Commencement Order (No 2) 2016](../../../secondary-legislation/pco-drafted/2016/226-harmful-digital-communications-act-commencement-order-no-2-2016.md#DLM6978423) (LI 2016/226)
+
+Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Harmful Digital Communications Act Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/90-harmful-digital-communications-act-commencement-order-2016.md#DLM6800204) (LI 2016/90)
 
