@@ -2,22 +2,22 @@
 title: "Impounding Act 1955"
 work: "act/public/1955/108"
 number: "1955 No 108"
-assent: "1955-10-28"
+assent: "1955-10-27"
 ---
 
 <a id="DLM293863"></a>
 
 # Impounding Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/108-impounding-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/108-impounding-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/108-impounding-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/108/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/108-impounding-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/108-impounding-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/108-impounding-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/108/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 28 October 1955
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -314,15 +314,15 @@ Where trespass rates are payable under this Act, the owner of the stock trespass
 
 #### 17 Special trespass rates for entire animals
 
-In any case where trespass rates are payable in respect of the trespass of any entire animal, there shall be payable to the occupier of the land trespassed upon, as a special trespass rate in addition to any other trespass rate prescribed by regulations made under this Act, such sum not exceeding $200 as the court thinks fit to award, to be recoverable by action in a District Court.
+In any case where trespass rates are payable in respect of the trespass of any entire animal, there shall be payable to the occupier of the land trespassed upon, as a special trespass rate in addition to any other trespass rate prescribed by regulations made under this Act, such sum not exceeding $200 as the court thinks fit to award, to be recoverable by action in the District Court.
 
 1908 No 79 s 8
 
 <details><summary>Amendment history</summary>
 
+- Section 17: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 17: amended, on 1 April 1981, by section 9(a) of the Impounding Amendment Act 1980 (1980 No 59).
 - Section 17: amended, on 1 April 1981, by section 10(2) of the Impounding Amendment Act 1980 (1980 No 59).
-- Section 17: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -467,13 +467,13 @@ The occupier of any land trespassed upon by stock whose fence has been damaged b
 
 #### 29 If impounding illegal or excessive trespass rates claimed, owner may pay under protest
 
-The owner of impounded stock may give notice in writing to the local authority that he intends to apply to a District Court for an order declaring that the impounding was illegal under this Act or that the trespass rates demanded exceed the amount payable under this Act; and on the giving of that notice and on payment of trespass rates (where trespass rates are demanded), together with all other authorized fees and charges, the poundkeeper shall release the stock, and the local authority shall retain the trespass rates to abide the order of a District Court as provided in [section 30](#DLM294180).
+The owner of impounded stock may give notice in writing to the local authority that he intends to apply to the District Court for an order declaring that the impounding was illegal under this Act or that the trespass rates demanded exceed the amount payable under this Act; and on the giving of that notice and on payment of trespass rates (where trespass rates are demanded), together with all other authorized fees and charges, the poundkeeper shall release the stock, and the local authority shall retain the trespass rates to abide the order of the District Court as provided in [section 30](#DLM294180).
 
 1908 No 79 s 9
 
 <details><summary>Amendment history</summary>
 
-- Section 29: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 29: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -481,7 +481,7 @@ The owner of impounded stock may give notice in writing to the local authority t
 
 #### 30 Jurisdiction of District Court
 
-(1) Every application under [section 29](#DLM294178) shall be made within 2 months after the giving of the notice in writing to the local authority, and shall be made by way of originating application to a District Court in accordance with the rules of that court, and the fees prescribed by those rules in respect of originating applications shall be payable.
+(1) Every application under [section 29](#DLM294178) shall be made within 2 months after the giving of the notice in writing to the local authority, and shall be made by way of originating application to the District Court in accordance with the rules of that court, and the fees prescribed by those rules in respect of originating applications shall be payable.
 
 (2) If the court finds that the stock was not trespassing, or that the impounding was illegal under this Act, or that the trespass rates demanded are in excess of the amount payable under this Act, it may make an order against the defendant for the amount of damages sustained by the owner of the stock in consequence of the illegal impounding or excessive demand, and for the amount of all other authorized fees and charges paid by the owner to the local authority; and that order shall also be an authority to the local authority to pay the trespass rates retained by it in accordance with the order.
 
@@ -492,7 +492,7 @@ The owner of impounded stock may give notice in writing to the local authority t
 <details><summary>Amendment history</summary>
 
 - Section 30 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 30(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 30(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -696,7 +696,7 @@ the constable may forthwith destroy the stock.
 
 #### 43 Poundkeeper to receive stock tendered for impounding
 
-The poundkeeper of any public pound shall receive all stock tendered for lodgment therein and shall allow the stock to be impounded at any time of the day or night.
+The poundkeeper of any public pound shall receive all stock tendered for lodgement therein and shall allow the stock to be impounded at any time of the day or night.
 
 1908 No 79 s 35(1)
 
@@ -831,21 +831,21 @@ The proceeds of the sale of impounded stock sold under this Act shall be applied
 
 #### 55 Recovery of damages or trespass rates from residue of proceeds
 
-(1) Where the residue of the proceeds of any sale of impounded stock under this Act is not claimed by any person entitled thereto and the owner of the impounded stock is not known to the local authority or to the impounder of the stock or cannot be found, the impounder of the stock, if he has not claimed any trespass rates, may at any time within 6 months after the sale apply to a District Court of civil jurisdiction for an order that the amount of any damages sustained by him in consequence of the trespass be paid to him out of the residue of the proceeds of the sale.
+(1) Where the residue of the proceeds of any sale of impounded stock under this Act is not claimed by any person entitled thereto and the owner of the impounded stock is not known to the local authority or to the impounder of the stock or cannot be found, the impounder of the stock, if he has not claimed any trespass rates, may at any time within 6 months after the sale apply to the District Court in its civil jurisdiction for an order that the amount of any damages sustained by him in consequence of the trespass be paid to him out of the residue of the proceeds of the sale.
 
 (2) Notice of the application shall be published by the applicant in some newspaper circulating in the locality not less than 14 clear days before the time appointed for the hearing thereof, and a copy of the application shall be served by the applicant on the local authority.
 
 (3) On the hearing of the application the court shall determine the amount of the damage sustained by the applicant in consequence of the trespass, and may make an order that that amount, together with the costs and disbursements, or such smaller amount as may have been paid to the local authority as the residue of the proceeds of the sale, shall be paid by the local authority to the applicant.
 
-(4) Every application to a District Court under this section shall be made by way of originating application in accordance with the rules of that court, and the fees prescribed by those rules in respect of originating applications shall be payable.
+(4) Every application to the District Court under this section shall be made by way of originating application in accordance with the rules of that court, and the fees prescribed by those rules in respect of originating applications shall be payable.
 
 1943 No 20 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1943/20-statutes-amendment-act-1943.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 55(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 55(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 55(3): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 55(4): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 55(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1147,13 +1147,15 @@ This is a reprint of the Impounding Act 1955 that incorporates all the amendment
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
