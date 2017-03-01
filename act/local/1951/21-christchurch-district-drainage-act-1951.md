@@ -2,24 +2,24 @@
 title: "Christchurch District Drainage Act 1951"
 work: "act/local/1951/21"
 number: "1951 No 21"
-assent: "1951-12-05"
+assent: "1951-12-04"
 ---
 
 <a id="DLM54088"></a>
 
 # Christchurch District Drainage Act 1951
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 5 December 1951
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 An Act to consolidate and amend certain enactments of the Parliament of New Zealand relating to the drainage and sewerage system of Christchurch and surrounding districts
 
@@ -287,6 +287,12 @@ During any vacancy in the Board the continuing members may act, and no act of th
 #### 13 Acting as member without qualification
 
 Any person who acts as a member of the Board without being duly qualified or after he has become disqualified is liable to a fine not exceeding $100; and in any proceeding for the recovery of any such fine the burden of proving qualification shall be upon the person against whom the proceeding is taken.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: amended, on 10 July 1967, pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964 (1964 No 27).
+
+</details>
 
 <a id="DLM54460"></a>
 
@@ -958,7 +964,7 @@ provided that if the owner or occupier of such land has given notice in writing 
 
 (4) Where on inquiry into the objection the Board reaffirms its requirements, it may enter into an agreement with the occupier or owner, as the case may be, for the cutting down or removal of the tree at the expense, in whole or in part, of the Board.
 
-(5) Where the Board reaffirms its requirements and no such agreement has been entered into, the Board shall apply to a District Court for an order confirming the notice.
+(5) Where the Board reaffirms its requirements and no such agreement has been entered into, the Board shall apply to the District Court for an order confirming the notice.
 
 (6) On the hearing of the application, the court, whose decision shall be final, may—
 
@@ -978,7 +984,7 @@ the Board may enter upon the land and do that act and recover the cost from him.
 <details><summary>Amendment history</summary>
 
 - Section 43A: inserted, on 26 August 1966, by section 7 of the Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L)).
-- Section 43A(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 43A(5): amended, on 1 March 2017, by [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1324,6 +1330,12 @@ Moneys belonging to or held by or in trust for the Board, or for the holders of 
 (2) Such books shall at all reasonable times be open to the inspection of any of the members of the Board, or any ratepayer, or any holder of debentures or other creditor of the Board, without fee or reward, and the members and persons aforesaid or any of them may take copies of or extracts from the said books without paying anything therefor.
 
 (3) Every clerk or other person having the custody of the said books who on the reasonable demand of any member, ratepayer, holder of debentures, or creditor as aforesaid does not permit him to inspect the said books or to take such copies or extracts as aforesaid is liable to a fine not exceeding $10 for every such offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 68(3): amended, on 10 July 1967, pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) of the Decimal Currency Act 1964 (1964 No 27).
+
+</details>
 
 <a id="DLM55256"></a>
 
@@ -1887,50 +1899,23 @@ This Act may be cited as the Christchurch District Drainage Amendment Act 1975, 
 
 (3) Every renewal fund formed under section 55 of the principal Act and in existence immediately before the commencement of this section shall, on and after the commencement of this section, be deemed to be a special fund established under the said section 55 (as substituted by subsection (1)).
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Christchurch District Drainage Act 1951. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Christchurch District Drainage Act 1951 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+District Court Act 2016 (2016 No 49): [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -1979,6 +1964,8 @@ Christchurch District Drainage Amendment Act 1969 (1969 No 1 (L))
 Christchurch District Drainage Amendment Act 1967 (1967 No 14 (L))
 
 Christchurch District Drainage Amendment Act 1966 (1966 No 14 (L))
+
+Decimal Currency Act 1964 (1964 No 27): [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265)
 
 Christchurch District Drainage Amendment Act 1960 (1960 No 4 (L))
 
