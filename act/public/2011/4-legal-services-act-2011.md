@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 11 April 2011
 
@@ -99,7 +99,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 
 - (a) proceedings on an application made under any of [section 54](../2002/9-sentencing-act-2002.md#DLM136028), [68](../2002/9-sentencing-act-2002.md#DLM136064), or [121](../2002/9-sentencing-act-2002.md#DLM136827) of the Sentencing Act 2002:
 - (b) proceedings before a District Court Judge under [sections 88 to 88AG](../1957/87-summary-proceedings-act-1957.md#DLM312264) of the Summary Proceedings Act 1957:
-- (c) proceedings for contempt under [section 84O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
+- (c) proceedings for contempt under [section 163](../2016/49-district-court-act-2016.md#DLM6942517) of the District Court Act 2016:
 - (d) proceedings before a District Court Judge under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) relating to the surrender to a foreign country of the person to whom the proceedings relate
 
 **disposable capital**, in relation to a person, means that person's disposable capital—
@@ -225,6 +225,7 @@ The purpose of this Act is to promote access to justice by establishing a system
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **criminal proceedings** paragraph (b): amended, on 13 February 2012, by [section 26](32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 4(1) **criminal proceedings** paragraph (c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4(1) **prescribed repayment amount**: amended, on 2 September 2013, by [section 4(1)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application**: inserted, on 2 September 2013, by [section 4(2)](../2013/43-legal-services-amendment-act-2013.md#DLM3935423) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 4(1) **specified application** paragraph (ca): inserted, on 12 December 2014, by [section 142(2)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050234) of the Public Safety (Public Protection Orders) Act 2014 (2014 No 68).
@@ -252,7 +253,7 @@ This Act binds the Crown.
 
 Legal aid may be granted in respect of the following criminal matters:
 
-- (a) criminal proceedings in a District Court, a Youth Court, the High Court, the Court of Appeal, or the Supreme Court:
+- (a) criminal proceedings in the District Court, the Youth Court, the High Court, the Court of Appeal, or the Supreme Court:
 - (b) appeals to the Judicial Committee of the Privy Council in criminal proceedings, where the Attorney-General certifies that a question of law of exceptional public importance is involved and that the grant of criminal legal aid is desirable in the public interest:
 - (c) proceedings before the New Zealand Parole Board that—
   - (i) are held under [section 27](../2002/10-parole-act-2002.md#DLM138493), [65](../2002/10-parole-act-2002.md#DLM138890), or [107](../2002/10-parole-act-2002.md#DLM139395) of the Parole Act 2002 (which relate to postponement orders, recall orders, and orders under section 107 of that Act); or
@@ -263,6 +264,7 @@ Legal aid may be granted in respect of the following criminal matters:
 
 <details><summary>Amendment history</summary>
 
+- Section 6(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 6(c): replaced, on 2 September 2013, by [section 5](../2013/43-legal-services-amendment-act-2013.md#DLM3935427) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 6(d): inserted, on 2 September 2013, by [section 5](../2013/43-legal-services-amendment-act-2013.md#DLM3935427) of the Legal Services Amendment Act 2013 (2013 No 43).
 
@@ -274,12 +276,12 @@ Legal aid may be granted in respect of the following criminal matters:
 
 (1) Legal aid may be granted in respect of the following civil matters:
 
-- (a) civil proceedings in a District Court or a Family Court:
+- (a) civil proceedings in the District Court or the Family Court:
 - (b) civil proceedings in the High Court, the Court of Appeal, or the Supreme Court:
 - (c) appeals to the Judicial Committee of the Privy Council in civil proceedings in any case where—
   - (i) the applicant has succeeded in the Court of Appeal and is the respondent in the appeal to the Privy Council, if the grant of aid is approved by the Minister; or
   - (ii) the Attorney-General certifies that a question of law of exceptional public importance is involved and that the grant of aid is desirable in the public interest:
-- (d) proceedings commenced by way of application in a Youth Court under [Part 7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Children, Young Persons, and Their Families Act 1989 or in respect of any review of any determination of, or any order made in, a Youth Court in any such proceedings:
+- (d) proceedings commenced by way of application in the Youth Court under [Part 7](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154308) of the Children, Young Persons, and Their Families Act 1989 or in respect of any review of any determination of, or any order made in, the Youth Court in any such proceedings:
 - (e) in any case where the Commissioner considers that the case is one that requires legal representation (having regard to the nature of the proceedings and to the applicant's personal interest) and considers that the applicant would suffer substantial hardship if aid were not granted, proceedings in—
   - (i) the Māori Land Court; or
   - (ii) the Māori Appellate Court; or
@@ -290,7 +292,7 @@ Legal aid may be granted in respect of the following criminal matters:
 - (g) proceedings before the Social Security Appeal Authority:
 - (h) proceedings before the Tenancy Tribunal:
 - (i) proceedings before a body established under [section 63(1)(a)(i)](../1992/76-housing-restructuring-act-1992.md#DLM269869) of the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under [section 62](../1992/76-housing-restructuring-act-1992.md#DLM269867) of that Act:
-- (ia) proceedings before any body established under the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) to hear appeals under sections 132 to 135 of that Act or proceedings before any body established under that Act to hear appeals under sections 183 to 188 of that Act:
+- (ia) proceedings before any body established under the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) to hear appeals under [sections 132 to 135](../1992/76-housing-restructuring-act-1992.md#DLM6091027) of that Act or proceedings before any body established under that Act to hear appeals under [sections 183 to 188](../1992/76-housing-restructuring-act-1992.md#DLM6091713) of that Act:
 - (j) proceedings before the Immigration and Protection Tribunal, as established by the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), in respect of appeals against decisions to decline to grant recognition as a refugee or a protected person, or decisions to cease to recognise a person as a refugee or a protected person, as provided in [sections 194(1)](../2009/51-immigration-act-2009.md#DLM1440904) and [195](../2009/51-immigration-act-2009.md#DLM1440906) of that Act, or against liability for deportation arising under [section 162](../2009/51-immigration-act-2009.md#DLM1440850) of that Act:
 - (k) the processing, under [Part 5](../2009/51-immigration-act-2009.md#DLM1440774) of the Immigration Act 2009, of any claim for recognition as a refugee or a protected person:
 - (l) any proceedings before the District Court or High Court following an application made under [section 316](../2009/51-immigration-act-2009.md#DLM1441108) or [324](../2009/51-immigration-act-2009.md#DLM1441118) of the Immigration Act 2009:
@@ -308,7 +310,7 @@ Legal aid may be granted in respect of the following criminal matters:
 
 (3) Paragraphs (o) and (p) of subsection (1) do not restrict any other paragraph of that subsection.
 
-(3A) Despite subsection (1), legal aid is only available in proceedings under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) that are to be heard and determined in a Family Court if—
+(3A) Despite subsection (1), legal aid is only available in proceedings under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) that are to be heard and determined in the Family Court if—
 
 - (a) a lawyer is acting in the proceedings as permitted by any of the following sections of that Act:
   - (i) [section 7A(2)](../2004/90-care-of-children-act-2004.md#DLM6027320); or
@@ -350,8 +352,11 @@ Legal aid may be granted in respect of the following criminal matters:
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 7(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(1)(ia): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 7(3A): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
+- Section 7(3A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 7(3B): inserted, on 31 March 2014, by [section 4(1)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 - Section 7(6): inserted, on 31 March 2014, by [section 4(2)](../2013/81-legal-services-amendment-act-no-2-2013.md#DLM5617309) of the Legal Services Amendment Act (No 2) 2013 (2013 No 81).
 
@@ -389,7 +394,13 @@ Legal aid may be granted in respect of the following criminal matters:
 - (a) an appeal; or
 - (b) a proceeding to which [section 6(c)](#DLM3142816) applies.
 
-(5) Despite subsection (1)(a), the Commissioner may not grant legal aid to a child or a young person (as those terms are defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) in respect of any proceedings against that child or young person for an offence, if those proceedings are heard in a Youth Court.
+(5) Despite subsection (1)(a), the Commissioner may not grant legal aid to a child or a young person (as those terms are defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) in respect of any proceedings against that child or young person for an offence, if those proceedings are heard in the Youth Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM3142819"></a>
 
@@ -3777,6 +3788,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 142](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050234)
 
