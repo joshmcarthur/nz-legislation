@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Electronic Identity Verification Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 18 December 2012
 
@@ -444,7 +444,7 @@ An individual may use an electronic identity credential only if—
 - (a) if the individual gives consent for the Service to supply the individual's current electronic identity credential to the participating agency; and
 - (b) if the Service supplies the individual's current electronic identity credential to the participating agency; and
 - (c) even if the requirement does not specify that an individual's electronic identity credential may be used; and
-- (d) for matters that are additional to those addressed by the individual's current electronic identity credential and are the subject of information supplied to the participating agency by the individual,––
+- (d) for matters that are additional to those addressed by the individual's current electronic identity credential and are the subject of information supplied to the participating agency by the individual,—
   - (i) the individual adequately indicates to the participating agency the individual's approval of the information that the individual supplies; and
   - (ii) alterations subsequently made in the information are detectable.
 
@@ -1321,6 +1321,7 @@ The following provisions apply to the relationship between this Act and the [Off
 - (a) a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975:
 - (b) an organisation named in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975:
 - (c) a local organisation named in [Part 3](../1975/9-ombudsmen-act-1975.md#DLM431685) of Schedule 1 of the Ombudsmen Act 1975:
+- (ca) a court or tribunal specified in an order made under [section 6](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943528) of the Electronic Courts and Tribunals Act 2016:
 - (d) any other organisation, whether part of the State services or not:
 - (e) a statutory office or statutory officer established or appointed by or under an Act administered by a body referred to in paragraphs (a) to (d).
 
@@ -1334,6 +1335,12 @@ The following provisions apply to the relationship between this Act and the [Off
 (3) Regulations made under subsection (1) may specify a particular body, office, or officer or a class or classes of bodies, offices, or officers.
 
 (4) Regulations under subsection (2)(d) may be made only on the recommendation of the Minister made in accordance with [section 68](#DLM1777917).
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1)(ca): inserted, on 1 March 2017, by [section 34(2)](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943561) of the Electronic Courts and Tribunals Act 2016 (2016 No 52).
+
+</details>
 
 <a id="DLM1777917"></a>
 
@@ -1725,7 +1732,7 @@ New section 239A: insert:
 
 #### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
 
-[Part 2](../1957/87-summary-proceedings-act-1957.md#DLM314314) of Schedule 1: insert in its appropriate alphabetical order:
+[Part 2](../1957/87-summary-proceedings-act-1957.md#DLM311185) of Schedule 1: insert in its appropriate alphabetical order:
 
 |  |  |  |
 | --- | --- | --- |
@@ -1765,6 +1772,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electronic Courts and Tribunals Act 2016 (2016 No 52): [section 34(2)](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943561)
 
 [Electronic Identity Verification Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/8-electronic-identity-verification-act-commencement-order-2013.md#DLM5018300) (SR 2013/8)
 
