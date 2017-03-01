@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 4 October 2007
 
@@ -737,6 +737,22 @@ A disclaimer of land is not valid unless it is made by deed or by order of a cou
 
 1956 No 23 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/23-contracts-enforcement-act-1956.md), [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/23-contracts-enforcement-act-1956.md)
 
+<a id="DLM7140317"></a>
+
+#### 27A Writing required for discharge of debt by acceptance of part in satisfaction
+
+(1) An acknowledgement in writing by a creditor, or by any person authorised by the creditor in writing, of the receipt of a part of the creditor's debt in satisfaction of the whole debt operates as a discharge of the debt.
+
+(2) This section applies despite anything to the contrary in any rule of law.
+
+1908 No 89 [s 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 1 March 2017, by [section 4](../2016/66-property-law-amendment-act-2016.md#DLM6944708) of the Property Law Amendment Act 2016 (2016 No 66).
+
+</details>
+
 <a id="DLM969148"></a>
 
 ### Subpart 3 Sales and other similar transactions
@@ -1201,6 +1217,76 @@ In this subpart, unless the context otherwise requires,—
 
 An assignment of an amount that will or may be payable in the future under a right already possessed by the assignor (whether the right arises before, on, or after 1 January 2008) is to be treated as an assignment of a thing in action.
 
+<a id="DLM7140320"></a>
+
+### Subpart 5A Assignment of securities and rights of creditor to surety who pays debt
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5A: inserted, on 1 March 2017, by [section 5](../2016/66-property-law-amendment-act-2016.md#DLM6944710) of the Property Law Amendment Act 2016 (2016 No 66).
+
+</details>
+
+<a id="DLM7140321"></a>
+
+#### 53A Interpretation
+
+In this subpart, **debt** and **payment of a debt** have the same meanings as in [section 48](#DLM969182).
+
+<details><summary>Amendment history</summary>
+
+- Section 53A: inserted, on 1 March 2017, by [section 5](../2016/66-property-law-amendment-act-2016.md#DLM6944710) of the Property Law Amendment Act 2016 (2016 No 66).
+
+</details>
+
+<a id="DLM7140324"></a>
+
+#### 53B Surety who pays debt entitled to assignment of all securities held by creditor
+
+(1) Every person (**person A**) who pays the debt of another person (being surety for the debt or liable with another person for the debt) is entitled to have assigned to person A, or a trustee for person A, every judgment, specialty, or other security held by the creditor in respect of the debt.
+
+(2) Subsection (1) applies whether the judgment, specialty, or other security is or is not deemed at law to be satisfied by the payment of the debt.
+
+1908 No 89 [s 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 53B: inserted, on 1 March 2017, by [section 5](../2016/66-property-law-amendment-act-2016.md#DLM6944710) of the Property Law Amendment Act 2016 (2016 No 66).
+
+</details>
+
+<a id="DLM7140326"></a>
+
+#### 53C Rights of surety
+
+(1) Person A is entitled to stand in the place of the creditor, and to use all the remedies, and if need be, and upon a proper indemnity, to use the name of the creditor in any civil proceedings in order to obtain from the principal debtor or any co-surety, co-contractor, or co-debtor, as the case may be, indemnification for the advances made and loss sustained by person A in paying the debt.
+
+(2) The payment by person A may not be pleaded as a defence against any action or other proceeding by person A referred to in subsection (1).
+
+(3) In this section, **person A** means the person referred to as person A in [section 53B](#DLM7140324).
+
+1908 No 89 [s 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 53C: inserted, on 1 March 2017, by [section 5](../2016/66-property-law-amendment-act-2016.md#DLM6944710) of the Property Law Amendment Act 2016 (2016 No 66).
+
+</details>
+
+<a id="DLM7140328"></a>
+
+#### 53D Rights of co-sureties, etc, as between themselves
+
+A co-surety, co-contractor, or co-debtor is not entitled to recover from any other co-surety, co-contractor, or co-debtor (**person B**) by the means referred to in [section 53C](#DLM7140326) more than the proportion to which, as between those parties themselves, person B is liable.
+
+1908 No 89 [s 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 53D: inserted, on 1 March 2017, by [section 5](../2016/66-property-law-amendment-act-2016.md#DLM6944710) of the Property Law Amendment Act 2016 (2016 No 66).
+
+</details>
+
 <a id="DLM969202"></a>
 
 ### Subpart 6 Other transactions
@@ -1511,6 +1597,36 @@ The tort of permissive waste is abolished.
 
 1952 No 51 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
+<a id="DLM7140346"></a>
+
+#### 74A Recovery of payments made under mistake of law
+
+(1) If relief in respect of any payment that has been made under mistake is sought in any court (whether in civil proceedings or by way of defence, set-off, counterclaim, or otherwise) and that relief could be granted if the mistake were wholly one of fact, that relief must not be denied by reason only that the mistake is one of law, whether or not it is in any degree also one of fact.
+
+(2) Nothing in this section enables relief to be given in respect of any payment made at a time when the law required, or allowed, or was commonly understood to require or allow, the payment to be made or enforced, by reason only that the law was subsequently changed or shown not to have been as it was commonly understood to have been at the time of the payment.
+
+1908 No 89 [s 94A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 74A: inserted, on 1 March 2017, by [section 6](../2016/66-property-law-amendment-act-2016.md#DLM6944721) of the Property Law Amendment Act 2016 (2016 No 66).
+
+</details>
+
+<a id="DLM7140347"></a>
+
+#### 74B Payments made under mistake of law or fact not always recoverable
+
+Relief, whether under [section 74A](#DLM7140346) or in equity or otherwise, in respect of any payment made under mistake, whether of law or of fact, must be denied wholly or in part if the person from whom relief is sought received the payment in good faith and has so altered his or her position in reliance on the validity of the payment that in the opinion of the court, having regard to all possible implications in respect of other persons, it is inequitable to grant relief, or to grant relief in full, as the case may be.
+
+1908 No 89 [s 94B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 74B: inserted, on 1 March 2017, by [section 6](../2016/66-property-law-amendment-act-2016.md#DLM6944721) of the Property Law Amendment Act 2016 (2016 No 66).
+
+</details>
+
 <a id="DLM969231"></a>
 
 ## Part 3 Mortgages
@@ -1545,7 +1661,7 @@ The tort of permissive waste is abolished.
 
 #### 77 Non-application of Part to security interests in consumer goods
 
-Nothing in [subparts 3 to 8](#DLM969263) applies to security interests in consumer goods to which Part 3A of the Credit Contracts and Consumer Finance Act 2003 applies.
+Nothing in [subparts 3 to 8](#DLM969263) applies to security interests in consumer goods to which [Part 3A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501334) of the Credit Contracts and Consumer Finance Act 2003 applies.
 
 <details><summary>Amendment history</summary>
 
@@ -6505,26 +6621,43 @@ A notice, cross-notice, or other document is received by a person for the purpos
 
 1952 No 51 [s 152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
-### District Courts’ jurisdiction, regulations, consequential amendments, repeals, etc, and savings and transitional provisions
+### District Court's jurisdiction, regulations, consequential amendments, repeals, etc, and savings and transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM969642"></a>
 
-#### 362 Jurisdiction of District Courts
+#### 362 Jurisdiction of District Court
 
-(1) Every District Court has jurisdiction to hear and determine the following matters, or to make the following orders:
+(1) The District Court has jurisdiction to hear and determine the following matters, or to make the following orders:
 
 - (a) a question or dispute concerning the existence or effect of an easement or a covenant, so far as it can be resolved by the making of an order under [section 313](#DLM969549):
 - (b) an order under [section 317](#DLM969554) modifying or extinguishing an easement or covenant:
 - (c) an order under [section 320](#DLM969561) authorising entry onto or over neighbouring land:
-- (d) an order under [section 323](#DLM969575) granting relief in respect of a wrongly placed structure situated on a single piece, or on 2 or more pieces, of land, if the value of that single piece, or of one of those 2 or more pieces, of land (excluding the value of the wrongly placed structure) does not exceed the amount to which the jurisdiction of District Courts is limited by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947:
+- (d) an order under [section 323](#DLM969575) granting relief in respect of a wrongly placed structure situated on a single piece, or on 2 or more pieces, of land, if the value of that single piece, or of one of those 2 or more pieces, of land (excluding the value of the wrongly placed structure) does not exceed the amount to which the jurisdiction of the District Court is limited by [section 79](../2016/49-district-court-act-2016.md#DLM6942376) of the District Court Act 2016:
 - (e) an order under [section 333](#DLM969592) for the removal or trimming of a tree or the removal or alteration of a structure:
 - (f) an order under [section 357](#DLM969630) dispensing with, or directing the manner of, service.
 
-(2) This section applies despite anything to the contrary in the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+(2) This section applies despite anything to the contrary in the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
-(3) The [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) applies to the jurisdiction of District Courts under this section as if that jurisdiction had been conferred by that Act.
+(3) The [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) applies to the jurisdiction of the District Court under this section as if that jurisdiction had been conferred by that Act.
 
-(4) This section does not affect any jurisdiction that a District Court has, otherwise than under this section, to exercise a power conferred on a court by this Act.
+(4) This section does not affect any jurisdiction that the District Court has, otherwise than under this section, to exercise a power conferred on a court by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 362 heading: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 362(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 362(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 362(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 362(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 362(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM969643"></a>
 
@@ -8554,6 +8687,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Property Law Amendment Act 2016](../2016/66-property-law-amendment-act-2016.md#DLM6944700) (2016 No 66)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
