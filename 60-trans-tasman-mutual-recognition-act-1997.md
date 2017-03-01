@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2014-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 20 August 1997
 
@@ -1233,9 +1233,16 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 #### 67 Privileges and immunities
 
-(1) Witnesses appearing before the Tribunal have the same privileges and immunities as witnesses have in proceedings in a District Court.
+(1) Witnesses appearing before the Tribunal have the same privileges and immunities as witnesses have in proceedings in the District Court.
 
-(2) Counsel and agents appearing before the Tribunal have the same privileges and immunities as counsel have in proceedings in a District Court.
+(2) Counsel and agents appearing before the Tribunal have the same privileges and immunities as counsel have in proceedings in the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 67(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM411357"></a>
 
@@ -1282,7 +1289,13 @@ The Tribunal must conduct any review with as little formality and technicality, 
 
 (1) The Tribunal may order any party to pay to any other party such costs and expenses (including witness expenses) incurred by that other party as the Tribunal considers reasonable.
 
-(2) Any such order as to costs may be filed in a District Court and may be enforced as a judgment of that court.
+(2) Any such order as to costs may be filed in the District Court and may be enforced as a judgment of that court.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM411360"></a>
 
@@ -1595,9 +1608,9 @@ The laws specified or described below are excluded from the operation of this Ac
 
 [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-- ––[section 54](#DLM411342)
-- ––any Order in Council made or deemed to have been made under [section 54](#DLM411342) and in force
-- ––[Schedule 1](#DLM411384)
+- —[section 54](#DLM411342)
+- —any Order in Council made or deemed to have been made under [section 54](#DLM411342) and in force
+- —[Schedule 1](#DLM411384)
 
 [Dumping and Countervailing Duties Act 1988](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM137947)
 
@@ -1784,6 +1797,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Trade (Safeguard Measures) Act 2014 (2014 No 66): [section 31](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587491)
 
