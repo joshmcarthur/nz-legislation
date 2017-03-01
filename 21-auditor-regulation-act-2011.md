@@ -9,9 +9,9 @@ assent: "2011-05-19"
 
 # Auditor Regulation Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 March 2017
 
 **Assent:** 19 May 2011
 
@@ -681,7 +681,7 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 
 #### 24 Appeals in respect of licensing and related matters
 
-(1) A person may appeal to a District Court against any decision of an accredited body or the FMA to—
+(1) A person may appeal to the District Court against any decision of an accredited body or the FMA to—
 
 - (a) decline to issue a licence to the person; or
 - (b) include conditions under [section 15(1)(b) or (c)](#DLM3231449) on the person's licence or proposed licence (or to act under section 15(3)); or
@@ -690,12 +690,20 @@ The FMA must, in considering what conditions to impose under [section 15(1)(c)](
 - (e) issue a direction to the person under [subpart 6](#DLM3231503); or
 - (f) make any other order under [subpart 6](#DLM3231503) or [7](#DLM3231513) in respect of the person.
 
-(2) A person may appeal to a District Court against any decision of a disciplinary body to cancel or suspend his or her licence unless the rules of the accredited body provide for an appeal against the decision to a body established to hear appeals against the decision (for example, the Appeals Council referred to in [section 6(1)(h)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405) of the New Zealand Institute of Chartered Accountants Act 1996).
+(2) A person may appeal to the District Court against any decision of a disciplinary body to cancel or suspend his or her licence unless the rules of the accredited body provide for an appeal against the decision to a body established to hear appeals against the decision (for example, the Appeals Council referred to in [section 6(1)(h)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391405) of the New Zealand Institute of Chartered Accountants Act 1996).
 
-(3) An appeal to a District Court under this section must be brought—
+(3) An appeal to the District Court under this section must be brought—
 
 - (a) in accordance with the rules of court; and
 - (b) within 20 working days after notice of the decision is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM3616755"></a>
 
@@ -840,20 +848,22 @@ The relevant body must not exercise a power referred to in [section 28(2)](#DLM3
 
 #### 31 Appeals in respect of registration matters
 
-(1) An audit firm may appeal to a District Court against any decision of an accredited body or the FMA to—
+(1) An audit firm may appeal to the District Court against any decision of an accredited body or the FMA to—
 
 - (a) decline to authorise the registration of the firm; or
 - (b) include conditions under [section 28](#DLM3444401) on the firm's registration (or to act under section 28(2)); or
 - (c) give notice to the Registrar to cancel or suspend the firm's registration.
 
-(2) An appeal to a District Court under this section must be brought—
+(2) An appeal to the District Court under this section must be brought—
 
 - (a) in accordance with the rules of court; and
 - (b) within 20 working days after notice of the decision is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
 
 <details><summary>Amendment history</summary>
 
+- Section 31(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 31(1)(c): amended, on 1 July 2015, by [section 11](../2014/62-auditor-regulation-amendment-act-2014.md#DLM6187600) of the Auditor Regulation Amendment Act 2014 (2014 No 62).
+- Section 31(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2428,6 +2438,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 [Auditor Regulation Amendment Act 2014](../2014/62-auditor-regulation-amendment-act-2014.md#DLM5765302) (2014 No 62)
 
