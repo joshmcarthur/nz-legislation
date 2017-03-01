@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 3 October 1981
 
@@ -2088,7 +2088,7 @@ then the claimant may advise the Minister or local authority in writing that the
 - (b) of unknown whereabouts and has no known agent; or
 - (c) unknown—
 
-and in the absence of steps taken to appoint a person to represent that person, the Minister or the local authority may, after notifying Public Trust, apply to a District Court for an order authorising Public Trust to act as if it were the legal guardian, manager, trustee, or agent, as the case may require, of that person.
+and in the absence of steps taken to appoint a person to represent that person, the Minister or the local authority may, after notifying Public Trust, apply to the District Court for an order authorising Public Trust to act as if it were the legal guardian, manager, trustee, or agent, as the case may require, of that person.
 
 (2) On the making of such an order Public Trust shall for the purposes of this Act be deemed to be the legal guardian, manager, trustee, or agent of the person in respect of whom the order was made and, notwithstanding the provisions of any Act, rule of law, deed, or other instrument, may enter into an agreement with the Minister or local authority for the acquisition of the land under [section 17](#DLM45778) or [section 18](#DLM45783) or for the payment of the purchase price or compensation.
 
@@ -2103,6 +2103,7 @@ and in the absence of steps taken to appoint a person to represent that person, 
 <details><summary>Amendment history</summary>
 
 - Section 81 heading: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 81(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 81(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -5270,14 +5271,15 @@ the court shall declare such title to be extinguished, and may order that posses
 
 (3) If delivery of the land is not made pursuant to such order the court may issue a warrant authorising and requiring the bailiff of the court or any constable to give possession of the land to the plaintiff.
 
-(4) The provisions of [sections 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and [101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall, so far as they are not repugnant to or inconsistent with this section, apply to any proceedings taken under this section.
+(4) The provisions of [sections 194 to 199](../2016/49-district-court-act-2016.md#DLM6942560) of the District Court Act 2016 shall, so far as they are not repugnant to or inconsistent with this section, apply to any proceedings taken under this section.
 
 1928 No 21 s 334
 
 <details><summary>Amendment history</summary>
 
 - Section 240(1): amended, on 1 April 1988, by section 82 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 240(3): amended, on 1 October 2008, pursuant to section [116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 240(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 240(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6098,6 +6100,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557)
 
