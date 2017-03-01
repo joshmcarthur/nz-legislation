@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -460,7 +460,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (b) includes any person referred to in paragraph (a) who holds an interim practising certificate but only when acting in accordance with any conditions of such interim certificate; and
 - (c) includes a member of any occupational group included in the definition of registered health professional by regulations made under [section 322](#DLM103482)
 
-**Registrar**, in relation to an appeal to a District Court under [Part 5](#DLM101816), means a Registrar of a specified registry; and includes a Deputy Registrar of a specified registry
+**Registrar**, in relation to an appeal to the District Court under [Part 5](#DLM101816), means a Registrar of a specified registry; and includes a Deputy Registrar of a specified registry
 
 **rehabilitation**—
 
@@ -477,7 +477,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 **specified maximum**, in relation to earnings, means the relevant prescribed maximum amount of earnings on which a levy is payable by or in respect of any person
 
-**specified registry**, in relation to an appeal under [Part 5](#DLM101816), means a registry of a District Court that is for the time being specified in regulations made under this Act for the purposes of sending or filing notices of appeal
+**specified registry**, in relation to an appeal under [Part 5](#DLM101816), means a registry of the District Court that is for the time being specified in regulations made under this Act for the purposes of sending or filing notices of appeal
 
 **speech therapist** means a member of the New Zealand Speech Language Therapists Association (Incorporated)
 
@@ -589,11 +589,13 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **registered health professional**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **registered health professional** paragraph (a): amended, on 1 August 2008, by [section 4(2)](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1106395) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
 - Section 6(1) **registered medical practitioner**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 6(1) **Residual Claims Account**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **Residual Claims levy**: repealed, on 3 March 2010, by [section 6(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417511) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 6(1) **scope of practice**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **Self-Employed Work Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **source deduction payment**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) **specified registry**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 6(1) **suffers** paragraph (c): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **tax year**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -3292,7 +3294,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
   - (ii) *\[Repealed\]*
   - (iii) the Corporation, if the Corporation is liable to provide the allowance and the Corporation agrees to the assignment; or
 - (c) [sections 4](../1935/34-native-housing-act-1935.md#DLM219060) and [5](../1935/34-native-housing-act-1935.md#DLM219062) of the Maori Housing Act 1935; or
-- (d) [sections 84F to 84M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947; or
+- (d) [sections 154 to 161](../2016/49-district-court-act-2016.md#DLM6942492) of the District Court Act 2016; or
 - (e) [sections 87(2)(b)](../1957/87-summary-proceedings-act-1957.md#DLM312228), 88AE(1)(a), [103](../1957/87-summary-proceedings-act-1957.md#DLM312591), [104](../1957/87-summary-proceedings-act-1957.md#DLM312596), [105](../1957/87-summary-proceedings-act-1957.md#DLM312606), [106](../1957/87-summary-proceedings-act-1957.md#DLM312616), [106A](../1957/87-summary-proceedings-act-1957.md#DLM312620), and [106B](../1957/87-summary-proceedings-act-1957.md#DLM312627) of the Summary Proceedings Act 1957; or
 - (f) section 27Y of the Social Security Act 1964 (as saved by [section 256(1)](../1991/142-child-support-act-1991.md#DLM257729) of the Child Support Act 1991) or [sections 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and [86A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
 - (g) [sections 105](../1980/94-family-proceedings-act-1980.md#DLM41253), [110](../1980/94-family-proceedings-act-1980.md#DLM41263), [118](../1980/94-family-proceedings-act-1980.md#DLM41281), and [121](../1980/94-family-proceedings-act-1980.md#DLM41287) of the Family Proceedings Act 1980 (as saved by [section 259(1)](../1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991); or
@@ -3307,6 +3309,7 @@ If the Corporation determines under [section 107](#DLM101466) that a claimant ha
 <details><summary>Amendment history</summary>
 
 - Section 123(2)(b)(ii): repealed, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 123(2)(d): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 123(2)(e): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 123(2)(i): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 123(2)(i): amended (with effect on 1 April 2012), on 30 March 2013, by [section 45](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683018) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
@@ -3812,41 +3815,50 @@ The following persons are entitled to be present at the hearing, with a represen
 
 #### 149 Who may appeal against review decision
 
-(1) A claimant may appeal to a District Court against—
+(1) A claimant may appeal to the District Court against—
 
 - (a) a review decision; or
 - (b) a decision as to an award of costs and expenses under [section 148](#DLM101840).
 
-(2) The Corporation may appeal to a District Court against—
+(2) The Corporation may appeal to the District Court against—
 
 - (a) a review decision; or
 - (b) a decision as to an award of costs and expenses under [section 148](#DLM101840).
 
 (3) However, neither a claimant nor the Corporation may appeal to the District Court against a review decision on a decision by the Corporation under the Code on a complaint by the claimant.
 
-(4) The employer may appeal to a District Court against a review decision that an injury is a work-related personal injury.
+(4) The employer may appeal to the District Court against a review decision that an injury is a work-related personal injury.
 
 (5) *\[Repealed\]*
 
-(6) A person who had a right to be present and to be heard at a hearing because of [section 142(d)](#DLM101833) may appeal to a District Court against a review decision that an injury is a work-related personal injury.
+(6) A person who had a right to be present and to be heard at a hearing because of [section 142(d)](#DLM101833) may appeal to the District Court against a review decision that an injury is a work-related personal injury.
 
-(7) Any affected person may appeal to a District Court against a decision on the award of costs and expenses under [section 148](#DLM101840).
+(7) Any affected person may appeal to the District Court against a decision on the award of costs and expenses under [section 148](#DLM101840).
 
 1998 No 114 s 152
 
 <details><summary>Amendment history</summary>
 
+- Section 149(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 149(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 149(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 149(5): repealed, on 1 July 2005, by [section 29](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347214) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 149(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 149(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
 <a id="DLM101844"></a>
 
-#### 150 District Courts rules and this Act apply to appeal
+#### 150 District Court Rules and this Act apply to appeal
 
-An appeal under [section 149](#DLM101842) is dealt with in accordance with the District Courts rules made under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, as modified by this Act and any regulations made under it.
+An appeal under [section 149](#DLM101842) is dealt with in accordance with the District Court Rules made under [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016, as modified by this Act and any regulations made under it.
 
-1998 No 114 s 153
+<details><summary>Amendment history</summary>
+
+- Section 150: replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM101845"></a>
 
@@ -3860,9 +3872,15 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 - (a) within 28 days after the date on which the reviewer gives a copy of the review decision to the appellant; or
 - (b) in the case of a deemed review decision under [section 146](#DLM101838), within 28 days of the date specified in section 146(2); or
-- (c) within any longer time allowed by a District Court.
+- (c) within any longer time allowed by the District Court.
 
 1998 No 114 s 154
+
+<details><summary>Amendment history</summary>
+
+- Section 151(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM101846"></a>
 
@@ -4068,7 +4086,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 #### 162 Appeal to High Court on question of law
 
-(1) A party to an appeal who is dissatisfied with the decision of a District Court as being wrong in law may, with the leave of the District Court, appeal to the High Court.
+(1) A party to an appeal who is dissatisfied with the decision of the District Court as being wrong in law may, with the leave of the District Court, appeal to the High Court.
 
 (2) The leave of the District Court must be sought within 21 days after the District Court's decision.
 
@@ -4076,12 +4094,13 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 (4) The special leave of the High Court must be sought within 21 days after the District Court refused leave.
 
-(5) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(5) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 162: substituted, on 24 November 2003, by [section 4(1)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198333) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
-- Section 162(5): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 162(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 162(5): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -8121,13 +8140,19 @@ For the purposes of this Act, the Governor-General may, on the recommendation of
 For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recommendation of the Minister, by Order in Council, make regulations—
 
 - (a) prescribing rules for the conduct of reviews:
-- (b) prescribing rules for the lodging of notices in District Courts relating to appeals:
+- (b) prescribing rules for the lodging of notices in the District Court relating to appeals:
 - (c) prescribing the form of a notice of appeal:
 - (d) defining specified registry for the purposes of sending or filing notices of appeal:
 - (e) prescribing rules for the conduct of appeals:
 - (f) prescribing a scale of costs for the purposes of [section 148](#DLM101840).
 
 1998 No 114 s 405
+
+<details><summary>Amendment history</summary>
+
+- Section 328(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM103495"></a>
 
@@ -11069,11 +11094,17 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 (1) A claimant must make an election under [clause 52(5) or (8)](#DLM105404) within the period that is the later of the following:
 
 - (a) within 1 month before the date on which the election would take effect; or
-- (b) within 1 month after the claimant has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or a District Court, whichever is applicable in the claimant's case.
+- (b) within 1 month after the claimant has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or the District Court, whichever is applicable in the claimant's case.
 
 (2) The Corporation may allow a claimant to exercise or revoke an election under [clause 52(5) or (8)](#DLM105404) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the claimant's circumstances have changed significantly since the end of the period.
 
 1998 No 114 Schedule 1 cl 26
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 53(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2508268"></a>
 
@@ -11537,7 +11568,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 (1) A surviving spouse or partner must make an election under [clause 68(2) or (5)](#DLM105440) within the period that is the latest of the following:
 
 - (a) within 1 month before the date on which the election would take effect; or
-- (b) within 1 month after the surviving spouse or partner has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or a District Court, whichever is applicable in the surviving spouse's or partner's case; or
+- (b) within 1 month after the surviving spouse or partner has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or the District Court, whichever is applicable in the surviving spouse's or partner's case; or
 - (c) before 1 month before the surviving spouse or partner reaches New Zealand superannuation qualification age.
 
 (2) The Corporation may allow a surviving spouse or partner to exercise or revoke an election under [clause 68(2) or (5)](#DLM105440) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the surviving spouse's or partner's circumstances have changed significantly since the end of the period.
@@ -11547,6 +11578,7 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 69(1): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
+- Schedule 1 clause 69(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Schedule 1 clause 69(1)(b): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 69(1)(b): amended, on 26 April 2005, by [section 8(3)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
 - Schedule 1 clause 69(1)(c): amended, on 26 April 2005, by [section 8(1)](../2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md#DLM335973) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2005 (2005 No 12).
@@ -11641,12 +11673,18 @@ For the purposes of this Part, any child of the claimant who is born within 12 m
 (1) The other dependant must make an election under [clause 72(5) or (8)](#DLM105448) within the period that is the latest of the following:
 
 - (a) within 1 month before the date on which the election would take effect; or
-- (b) within 1 month after the other dependant has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or a District Court, whichever is applicable in the other dependant's case; or
+- (b) within 1 month after the other dependant has been notified of the amount of the weekly compensation by the Corporation, the reviewer, or the District Court, whichever is applicable in the other dependant's case; or
 - (c) before 1 month before the other dependant reaches New Zealand superannuation qualification age.
 
 (2) The Corporation may allow any other dependant to exercise or revoke an election under [clause 72(5) or (8)](#DLM105448) after the period specified in subclause (1) has ended, but only if the Corporation is satisfied that the other dependant's circumstances have changed significantly since the end of the period.
 
 1998 No 114 Schedule 1 cl 73
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 73(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM105450"></a>
 
@@ -13204,7 +13242,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 1](../2016/104-statutes-amendment-act-2016.md#DLM6623736)
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015 (LI 2015/221): [clause 3](../../../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md#DLM6606716)
 
