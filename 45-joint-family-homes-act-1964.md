@@ -2,16 +2,16 @@
 title: "Joint Family Homes Act 1964"
 work: "act/public/1964/45"
 number: "1964 No 45"
-assent: "1964-11-11"
+assent: "1964-11-10"
 ---
 
 <a id="DLM352254"></a>
 
 # Joint Family Homes Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 11 November 1964
 
@@ -390,12 +390,12 @@ provided that no such extension shall be granted unless the application for exte
 (3) No settlement shall be cancelled under paragraph (e) or paragraph (f) of subsection (1)—
 
 - (a) unless the Registrar has, not less than 28 days before the date of the cancellation of the settlement, given notice, by registered letter addressed to the owner or owners of the joint family home, at the said home or any other address known to him, of his intention to cancel the settlement:
-- (b) until every summons to the Registrar under subsection (5) to attend before a District Court to show cause why the settlement should be cancelled has been finally disposed of by that court:
-- (c) in contravention of any order of a District Court under subsection (5).
+- (b) until every summons to the Registrar under subsection (5) to attend before the District Court to show cause why the settlement should be cancelled has been finally disposed of by that court:
+- (c) in contravention of any order of the District Court under subsection (5).
 
 (4) Where a notice is sent by post in the manner prescribed by paragraph (a) of subsection (3), it shall be deemed to have been given at the time at which the letter would have been delivered in the ordinary course of post.
 
-(5) Any owner of a joint family home to whom any such notice has been given may, within 28 days after the date of the service on that owner of the said notice, summon the Registrar to attend before a District Court to show cause why the settlement should be cancelled; and the court may make such order in the premises as it considers just.
+(5) Any owner of a joint family home to whom any such notice has been given may, within 28 days after the date of the service on that owner of the said notice, summon the Registrar to attend before the District Court to show cause why the settlement should be cancelled; and the court may make such order in the premises as it considers just.
 
 (6) The cancellation of any settlement under this Act shall be effected—
 
@@ -423,9 +423,9 @@ provided that no such extension shall be granted unless the application for exte
 - Section 10(2A): amended, on 1 January 1984, by section 12 of the Property (Relationships) Amendment Act (No 2) 1983 (1983 No 145).
 - Section 10(2B): inserted, on 20 October 1972, by section 2(1) of the Joint Family Homes Amendment Act 1972 (1972 No 126).
 - Section 10(2C): inserted, on 20 October 1972, by section 2(1) of the Joint Family Homes Amendment Act 1972 (1972 No 126).
-- Section 10(3)(b): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 10(3)(c): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 10(5): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 10(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(8): inserted, on 8 November 1974, by [section 6(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430496) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 10(9): inserted, on 8 November 1974, by [section 6(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430496) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 
@@ -916,6 +916,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20): [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103)
@@ -941,8 +943,6 @@ Land Transfer Amendment Act 1993 (1993 No 124): [section 4](https://github.com/j
 Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
 Property (Relationships) Amendment Act (No 2) 1983 (1983 No 145): section 12
-
-District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
 
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
