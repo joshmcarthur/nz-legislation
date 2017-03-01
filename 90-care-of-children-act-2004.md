@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 21 November 2004
 
@@ -170,7 +170,7 @@ A court may appoint, or direct the Registrar of the court to appoint, a lawyer t
 
 #### 7A Lawyers acting for parties
 
-(1) A lawyer may act for a party to a proceeding under this Act that is to be heard and determined in a Family Court only as provided in subsections (2) to (6).
+(1) A lawyer may act for a party to a proceeding under this Act that is to be heard and determined in the Family Court only as provided in subsections (2) to (6).
 
 (2) A lawyer may act for a party to a proceeding commenced by an application made under [subpart 4](#DLM317687) of Part 2.
 
@@ -214,6 +214,7 @@ A court may appoint, or direct the Registrar of the court to appoint, a lawyer t
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 31 March 2014, by [section 5](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896290) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 7A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -659,7 +660,7 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 
 #### 25 Appointments under section 23 take effect on approval
 
-(1) An appointment under [section 23](#DLM317431) takes effect only on the Registrar of a Family Court approving the form and declarations referred to in section 23(5).
+(1) An appointment under [section 23](#DLM317431) takes effect only on a Registrar of the Family Court approving the form and declarations referred to in section 23(5).
 
 (2) The Registrar must not approve those documents unless, having made all reasonable inquiries, he or she is satisfied—
 
@@ -669,6 +670,12 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 (3) Nothing in this section requires the Registrar to inquire into details of a conviction in the proposed additional guardian’s criminal record.
 
 (4) **Family Court case-management system** means the system for the time being used by the Ministry of Justice to manage, maintain, and access Family Court case records.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Testamentary guardians and court-appointed guardians
 
@@ -793,27 +800,37 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 (1) The following courts have jurisdiction under [section 31](#DLM317453):
 
 - (a) the High Court:
-- (b) each Family Court.
+- (b) the Family Court.
 
-(2) A Family Court does not have jurisdiction under [section 31](#DLM317453) if—
+(2) The Family Court does not have jurisdiction under [section 31](#DLM317453) if—
 
 - (a) the application is filed in the Family Court; and
 - (b) at the date of filing, proceedings relating to the same matter have commenced in the High Court.
 
-(3) The High Court may order proceedings to be removed to a Family Court if—
+(3) The High Court may order proceedings to be removed to the Family Court if—
 
 - (a) an application is made under [section 31](#DLM317453) to the High Court; and
-- (b) the High Court is satisfied that the proceedings would be more appropriately dealt with in a Family Court.
+- (b) the High Court is satisfied that the proceedings would be more appropriately dealt with in the Family Court.
 
 (4) The High Court must order proceedings to be removed to the High Court if—
 
-- (a) an application is made under [section 31](#DLM317453) to a Family Court; and
+- (a) an application is made under [section 31](#DLM317453) to the Family Court; and
 - (b) a party to the proceedings applies to the High Court to have the proceedings removed to the High Court; and
 - (c) the High Court is satisfied that the proceedings would be more appropriately dealt with in the High Court.
 
 (5) Proceedings removed to the High Court continue in that court as if they had been properly commenced there.
 
 1968 No 63 s 10A
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1)(b): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 30(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 30(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 30(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 30(4)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM317453"></a>
 
@@ -850,8 +867,8 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 (1) This section applies when—
 
 - (a) an application is—
-  - (i) made under [section 31](#DLM317453) to a Family Court; or
-  - (ii) removed under [section 30(3)](#DLM317452) to a Family Court; and
+  - (i) made under [section 31](#DLM317453) to the Family Court; or
+  - (ii) removed under [section 30(3)](#DLM317452) to the Family Court; and
 - (b) neither [section 30(2)](#DLM317452) nor section 30(4) applies to the application; and
 - (c) any of the following applies:
   - (i) the application seeks an order appointing the chief executive to be the agent of the court, either generally or for a particular purpose, in respect of the child who is the subject of the application; or
@@ -872,6 +889,13 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 - (b) on receipt of the notice, the chief executive is entitled to appear and be heard on the matters of the application and the interim order.
 
 1968 No 63 s 10C
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1)(a)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 32(1)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM317458"></a>
 
@@ -914,15 +938,21 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 - (a) direct any child who is of or over the age of 16 years to live with any person unless the circumstances are exceptional; or
 - (b) commit for contempt of court a child or the child’s spouse for marrying without the court’s consent while the child is under the guardianship of the court.
 
-(3) The High Court has all the powers of a Family Court in relation to who has the role of providing day-to-day care for, or contact with, a child who is the subject of an application under [section 31](#DLM317453) or an order under [section 33](#DLM317458). An order of the High Court about providing day-to-day care for, or contact with, any child of that kind may be enforced under this Act as if it were an order of a Family Court.
+(3) The High Court has all the powers of the Family Court in relation to who has the role of providing day-to-day care for, or contact with, a child who is the subject of an application under [section 31](#DLM317453) or an order under [section 33](#DLM317458). An order of the High Court about providing day-to-day care for, or contact with, any child of that kind may be enforced under this Act as if it were an order of the Family Court.
 
 1968 No 63 s 10E
+
+<details><summary>Amendment history</summary>
+
+- Section 34(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM317461"></a>
 
 #### 35 Further provisions relating to powers of court
 
-(1) This section applies to a court if it is a Family Court or the High Court hearing or otherwise dealing with proceedings under [section 31](#DLM317453).
+(1) This section applies to a court if it is the Family Court or the High Court hearing or otherwise dealing with proceedings under [section 31](#DLM317453).
 
 (2) The court may, before or by or after the principal order, make any interim or final order it thinks fit about the role of providing day-to-day care for, or about contact with, or about the upbringing of, a child who is the subject of the proceedings.
 
@@ -933,6 +963,12 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 (5) An order may be made under this section, and an order made under this section may be varied or discharged, even though the court has refused to make the principal order or to give any other relief sought.
 
 1968 No 63 s 12(1), (2)–(5)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Consent to medical procedures
 
@@ -1283,7 +1319,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 
 #### 46F Family dispute resolution after proceedings commenced
 
-(1) This section applies after an application has been made to a Family Court for—
+(1) This section applies after an application has been made to the Family Court for—
 
 - (a) a direction under [section 46R](#DLM6027395); or
 - (b) a parenting order under [section 48](#DLM317610).
@@ -1302,6 +1338,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 <details><summary>Amendment history</summary>
 
 - Section 46F: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 46F(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1317,7 +1354,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 
 #### 46G Counselling after proceedings commenced
 
-(1) This section applies after an application has been made to a Family Court for—
+(1) This section applies after an application has been made to the Family Court for—
 
 - (a) a direction under [section 46R](#DLM6027395); or
 - (b) a parenting order under [section 48](#DLM317610).
@@ -1342,6 +1379,7 @@ In [sections 46E](#DLM6027370) and [46F](#DLM6027371), **family dispute resoluti
 <details><summary>Amendment history</summary>
 
 - Section 46G: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 46G(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1524,11 +1562,11 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 
 (1) If 2 or more guardians of a child are unable to agree on a matter concerning the exercise of their guardianship, any of them may apply to the court for its direction.
 
-(2) An application under subsection (1) must be made to a Family Court unless subsection (3) applies.
+(2) An application under subsection (1) must be made to the Family Court unless subsection (3) applies.
 
 (3) An application under subsection (1) must be made to the High Court, and the High Court has exclusive jurisdiction to settle the dispute, where,—
 
-- (a) under an order of the High Court, 2 or more persons are guardians of, or have the role of providing day-to-day care for, a child, and that order has not been removed into a Family Court under [section 127](#DLM317955); or
+- (a) under an order of the High Court, 2 or more persons are guardians of, or have the role of providing day-to-day care for, a child, and that order has not been removed into the Family Court under [section 127](#DLM317955); or
 - (b) a child is under the guardianship of the High Court.
 
 (4) On an application under subsection (1), the court may make any order relating to the matter that it thinks proper.
@@ -1536,6 +1574,8 @@ The purpose of a settlement conference is to enable a Family Court Judge to—
 <details><summary>Amendment history</summary>
 
 - Section 46R: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 46R(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 46R(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1755,7 +1795,7 @@ If a court proposes to make a parenting order that does not give a parent the ro
 
 #### 53 Orders in proceedings under Family Proceedings Act 1980
 
-(1) This section applies to a court if it is a Family Court hearing or otherwise dealing with proceedings under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) for a separation order, an order declaring a marriage or civil union to be void *ab initio*, or an order dissolving a marriage or civil union.
+(1) This section applies if the Family Court is hearing or otherwise dealing with proceedings under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) for a separation order, an order declaring a marriage or civil union to be void *ab initio*, or an order dissolving a marriage or civil union.
 
 (2) The court may, before or by or after the principal order, make any interim or final order it thinks fit about the role of providing day-to-day care for, or about contact with, or about the upbringing of, a child of the marriage or a child of the civil union (as defined in [section 2](../1980/94-family-proceedings-act-1980.md#DLM39728) of the Family Proceedings Act 1980).
 
@@ -1771,6 +1811,7 @@ If a court proposes to make a parenting order that does not give a parent the ro
 
 <details><summary>Amendment history</summary>
 
+- Section 53(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 53(1): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
 - Section 53(2): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) Care of Children Amendment Act 2005 (2005 No 5).
 
@@ -1883,7 +1924,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 - (a) approved—
   - (i) by the chief executive as a community service under [section 403](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154574) of the Children, Young Persons, and Their Families Act 1989; or
   - (ii) by the Secretary; or
-  - (iii) by an officer of the court appointed under [section 8(2)](../1980/161-family-courts-act-1980.md#DLM42273) of the Family Courts Act 1980; and
+  - (iii) by an officer of the court appointed under [section 8(2)](../1980/161-family-courts-act-1980.md#DLM42273) of the Family Court Act 1980; and
 - (b) nominated by the court or Registrar for the particular case
 
 **supervised contact** means direct (that is, face-to-face) contact between a party and a child, being contact that occurs—
@@ -1894,6 +1935,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 <details><summary>Amendment history</summary>
 
 - Section 58: replaced, on 31 March 2014, by [section 16](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897327) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 58 **approved provider** paragraph (a)(iii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2137,7 +2179,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 - (a) through being a guardian (other than a testamentary guardian) whose role of providing day-to-day care for the child has not been removed by a court order; or
 - (b) under a parenting order, some other order of a New Zealand court, or an overseas parenting order registered under [section 81](#DLM317673).
 
-(2) On an application for the purpose by an eligible person, a Family Court or a District Court may issue a warrant authorising a constable or a social worker or any other person named in the warrant to take the child (using reasonable force if necessary) and to deliver the child—
+(2) On an application for the purpose by an eligible person, the Family Court or the District Court may issue a warrant authorising a constable or a social worker or any other person named in the warrant to take the child (using reasonable force if necessary) and to deliver the child—
 
 - (a) to the eligible person; or
 - (b) to some other person or authority (including a person in or from a prescribed overseas country) named in the warrant on behalf of the eligible person.
@@ -2151,6 +2193,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 <details><summary>Amendment history</summary>
 
+- Section 72(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 72(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2161,7 +2204,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 (1) In this section, **eligible person**, in relation to a child, means a person who, at the time of the application, is entitled to have direct contact with the child under a parenting order, an order for supervised contact, or an overseas parenting order registered under [section 81](#DLM317673).
 
-(2) On an application for the purpose by an eligible person, a Family Court or a District Court may issue a warrant authorising a constable or a social worker or any other person named in the warrant to take the child (using reasonable force if necessary) and to deliver the child—
+(2) On an application for the purpose by an eligible person, the Family Court or the District Court may issue a warrant authorising a constable or a social worker or any other person named in the warrant to take the child (using reasonable force if necessary) and to deliver the child—
 
 - (a) to the eligible person; or
 - (b) to some other person or authority (for example, a person in or from a prescribed overseas country) named in the warrant on behalf of the eligible person.
@@ -2170,6 +2213,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 <details><summary>Amendment history</summary>
 
+- Section 73(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 73(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2185,9 +2229,15 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 - (a) to enforce the role of providing day-to-day care for, or an order for contact with, a child; and
 - (b) that was exercisable by a court immediately before the commencement, on 1 January 1970, of the Guardianship Act 1968.
 
-(3) If a Family Court declines under [section 72](#DLM317658) or [section 73](#DLM317660) or in the exercise of a power to which subsection (2) relates to enforce the role of providing day-to-day care for, or an order for contact with, a child, it may, on its own initiative but subject to [section 83(2) and (3)](#DLM317675), vary or discharge any existing order relating to that role or contact accordingly.
+(3) If the Family Court declines under [section 72](#DLM317658) or [section 73](#DLM317660) or in the exercise of a power to which subsection (2) relates to enforce the role of providing day-to-day care for, or an order for contact with, a child, it may, on its own initiative but subject to [section 83(2) and (3)](#DLM317675), vary or discharge any existing order relating to that role or contact accordingly.
 
 1968 No 63 ss 19(3), (6), 19A
+
+<details><summary>Amendment history</summary>
+
+- Section 74(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM317663"></a>
 
@@ -2253,7 +2303,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 #### 77 Preventing removal of child from New Zealand
 
-(1) In this section and [section 76](#DLM317664), **authority** means a High Court Judge or District Court Judge or Family Court Judge or, if no High Court Judge or District Court Judge or Family Court Judge is available, any Registrar of the High Court or of a District Court (not being a constable).
+(1) In this section and [section 76](#DLM317664), **authority** means a High Court Judge or District Court Judge or Family Court Judge or, if no High Court Judge or District Court Judge or Family Court Judge is available, any Registrar of the High Court or of the District Court (not being a constable).
 
 (2) An authority may, on an application for the purpose by any person, exercise the powers stated in subsection (3) if the authority believes on reasonable grounds that a person may take a child out of New Zealand with intent to, or in circumstances where the taking of the child out of New Zealand would be likely to,—
 
@@ -2283,6 +2333,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 <details><summary>Amendment history</summary>
 
+- Section 77(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 77(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 77(2): amended, on 16 November 2011, by [section 13(1)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315024) of the Care of Children Amendment Act 2011 (2011 No 59).
 - Section 77(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -2311,7 +2362,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 
 (1) On an application for the purpose by any person, a High Court Judge, a District Court Judge, or a Family Court Judge may suspend an order made under [section 77(3)(c)](#DLM317665).
 
-(2) On an application for the purpose, a Registrar of the High Court, or of a District Court, may suspend an order made under [section 77(3)(c)](#DLM317665) if—
+(2) On an application for the purpose, a Registrar of the High Court, or of the District Court, may suspend an order made under [section 77(3)(c)](#DLM317665) if—
 
 - (a) the application is made by a party to the proceedings under [section 77](#DLM317665) in which the order was made (the **earlier proceedings**); and
 - (b) every other person who was a party to the earlier proceedings consents.
@@ -2324,6 +2375,7 @@ In this section and [sections 59](#DLM317638) and [60](#DLM317639),—
 <details><summary>Amendment history</summary>
 
 - Section 77B: inserted, on 16 November 2011, by [section 14](../2011/59-care-of-children-amendment-act-2011.md#DLM3315025) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 77B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2400,7 +2452,7 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 #### 81 Registration of overseas parenting orders
 
-(1) If the following documents are transmitted to the Secretary, he or she must send them to the Registrar of a District Court:
+(1) If the following documents are transmitted to the Secretary, he or she must send them to a Registrar of the District Court:
 
 - (a) a certified copy of an overseas parenting order; and
 - (b) a certificate that—
@@ -2413,9 +2465,16 @@ Every person commits an offence and is liable on conviction to a fine not exceed
 
 (2) The Registrar of the District Court must register the order by filing a certified copy of the order in the court.
 
-(3) A Registrar of a District Court who receives the documents referred to in subsection (1) other than from the Secretary may register the order concerned if the Registrar is satisfied that the nature of the documents is such that, if they had been transmitted to the Secretary, the Secretary would have sent them to the Registrar.
+(3) A Registrar of the District Court who receives the documents referred to in subsection (1) other than from the Secretary may register the order concerned if the Registrar is satisfied that the nature of the documents is such that, if they had been transmitted to the Secretary, the Secretary would have sent them to the Registrar.
 
 1968 No 63 s 22A
+
+<details><summary>Amendment history</summary>
+
+- Section 81(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 81(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM317674"></a>
 
@@ -2502,7 +2561,7 @@ Nothing in [section 81](#DLM317673) prevents a court from receiving evidence of 
 
 #### 88 Evidence
 
-If an application under either [sections 56](#DLM317622) and [81](#DLM317673) or [section 87](#DLM317679) is heard in a District Court,—
+If an application under either [sections 56](#DLM317622) and [81](#DLM317673) or [section 87](#DLM317679) is heard in the District Court,—
 
 - (a) the evidence of a person beyond New Zealand may be taken in accordance with the rules of the High Court covering the examination of witnesses beyond New Zealand; and
 - (b) the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800), as far as they are applicable and with all necessary modifications, apply accordingly.
@@ -2511,6 +2570,7 @@ If an application under either [sections 56](#DLM317622) and [81](#DLM317673) or
 
 <details><summary>Amendment history</summary>
 
+- Section 88: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 88(b): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
@@ -2726,13 +2786,20 @@ Subject to Articles 39 and 40 of the Convention, for the purposes of this subpar
 
 #### 101 Courts having jurisdiction to entertain applications under Convention
 
-(1) The duties, powers, and functions that, under the Convention, are conferred or imposed on the judicial authorities of a Contracting State must, in New Zealand, be exercised or performed by a Family Court or a District Court.
+(1) The duties, powers, and functions that, under the Convention, are conferred or imposed on the judicial authorities of a Contracting State must, in New Zealand, be exercised or performed by the Family Court or the District Court.
 
-(2) Every Family Court and every District Court has the jurisdiction, and has and may exercise the powers, that is or are reasonably necessary or expedient to enable the court to carry out its functions and duties under the Convention.
+(2) The Family Court and the District Court have the jurisdiction, and have and may exercise the powers, that is or are reasonably necessary or expedient to enable the court to carry out its functions and duties under the Convention.
 
 (3) Subsection (2) is subject to this subpart and to any rules made under [section 146(4)](#DLM317980).
 
 1991 No 19 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 101(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 101(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Application for return of child
 
@@ -3008,7 +3075,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 (2) The warrant referred to in subsection (1) is a warrant that authorises a constable or social worker, either by name or generally, to take possession of the child, and to place the child in the care of some suitable person pending the order or further order of the court having jurisdiction in the case.
 
-(3) A Registrar of a District Court (not being a constable) may exercise the power given to a District Court Judge or Family Court Judge by this section (which applies with all necessary modifications), but only if no District Court Judge or Family Court Judge is available.
+(3) A Registrar of the District Court (not being a constable) may exercise the power given to a District Court Judge or Family Court Judge by this section (which applies with all necessary modifications), but only if no District Court Judge or Family Court Judge is available.
 
 (4) [Sections 75](#DLM317663), [76](#DLM317664), and [79](#DLM317669) apply, so far as applicable and with all necessary modifications, to every warrant issued under subsection (1) as if every warrant of that kind were a warrant issued under [section 72](#DLM317658).
 
@@ -3017,6 +3084,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 <details><summary>Amendment history</summary>
 
 - Section 117(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 117(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 117(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3038,7 +3106,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 (3) If a power referred to in subsection (2)(a) or (b) or (c) is exercised, [sections 77(4) and (5)](#DLM317665), [77A](#DLM4169377), and [77B](#DLM4169378), so far as applicable and with all necessary modifications, apply accordingly.
 
-(4) A Registrar of the High Court or of a District Court (not being a constable) may exercise the power given by this section (which applies with all necessary modifications), but only if no High Court Judge or District Court Judge or Family Court Judge is available.
+(4) A Registrar of the High Court or of the District Court (not being a constable) may exercise the power given by this section (which applies with all necessary modifications), but only if no High Court Judge or District Court Judge or Family Court Judge is available.
 
 1991 No 19 s 25
 
@@ -3046,6 +3114,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 - Section 118(3): amended, on 16 November 2011, by [section 15(a)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315028) of the Care of Children Amendment Act 2011 (2011 No 59).
 - Section 118(3): amended, on 16 November 2011, by [section 15(b)](../2011/59-care-of-children-amendment-act-2011.md#DLM3315028) of the Care of Children Amendment Act 2011 (2011 No 59).
+- Section 118(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 118(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3054,7 +3123,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 #### 119 Enforcing order for return of child
 
-(1) If, in proceedings under [section 105](#DLM317928), a court makes an order under section 105(2) for the return of a child, a Family Court or a District Court may, at any time, issue a warrant of the kind referred to in subsection (2), either on its own initiative or on an application for the purpose by a party to the proceedings.
+(1) If, in proceedings under [section 105](#DLM317928), a court makes an order under section 105(2) for the return of a child, the Family Court or the District Court may, at any time, issue a warrant of the kind referred to in subsection (2), either on its own initiative or on an application for the purpose by a party to the proceedings.
 
 (2) The warrant referred to in subsection (1) is a warrant that authorises any constable or any social worker or any other person named in the warrant to take possession of the child and to deliver the child to a person or authority named in the warrant for the purpose of returning the child in accordance with the order.
 
@@ -3066,6 +3135,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 <details><summary>Amendment history</summary>
 
+- Section 119(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 119(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -3091,7 +3161,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 - (a) the court may, on an application by the Authority, order the person who removed the child to New Zealand to refund to the Crown any amount the court specifies in respect of the costs so paid by the Crown; and
 - (b) the amount ordered to be refunded is a debt due to the Crown by that person, and is recoverable accordingly in a court of competent jurisdiction.
 
-(3) Subsection (4) applies to a District Court if—
+(3) Subsection (4) applies to the District Court if—
 
 - (a) an application is made under [section 103](#DLM317926) in respect of a child; and
 - (b) the child is returned voluntarily; and
@@ -3104,6 +3174,12 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 - (b) the amount ordered to be refunded is a debt due to the Crown or, as the case may be, that other person, by the person who removed the child to New Zealand, and is recoverable accordingly in a court of competent jurisdiction.
 
 1991 No 19 s 28(1)–(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 121(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM317947"></a>
 
@@ -3151,7 +3227,7 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 
 (2) If, under this section, the Authority refuses to take any action in respect of an application, the Authority must promptly inform the applicant or, as the case may require, the Central Authority through which the application was transmitted of the grounds for the refusal.
 
-(3) If, under this section, the Authority refuses to take any action in respect of an application, a person aggrieved by that refusal may appeal to a District Court or a Family Court against that refusal.
+(3) If, under this section, the Authority refuses to take any action in respect of an application, a person aggrieved by that refusal may appeal to the District Court or the Family Court against that refusal.
 
 (4) On an appeal under subsection (3), the court may—
 
@@ -3161,6 +3237,12 @@ Every application under [section 102](#DLM317925) or [section 112](#DLM317936) i
 (5) The court’s decision on the appeal is final.
 
 1991 No 19 s 29
+
+<details><summary>Amendment history</summary>
+
+- Section 123(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM317949"></a>
 
@@ -3180,35 +3262,43 @@ Nothing in this subpart prevents a court, at any time, from making an order for 
 
 #### 125 Jurisdiction of courts
 
-(1) Proceedings under this Act must be heard and determined in a Family Court unless—
+(1) Proceedings under this Act must be heard and determined in the Family Court unless—
 
-- (a) the proceedings are criminal proceedings, in which case no Family Court has jurisdiction in respect of them; or
-- (b) under any of the following provisions, the proceedings may or must be heard and determined in a court other than a Family Court:
+- (a) the proceedings are criminal proceedings, in which case the Family Court does not have jurisdiction in respect of them; or
+- (b) under any of the following provisions, the proceedings may or must be heard and determined in a court other than the Family Court:
   - (i) subsection (2) or subsection (4):
   - (ii) [sections 27](#DLM317444), [30](#DLM317452), [35](#DLM317461), [72](#DLM317658), [73](#DLM317660), [76](#DLM317664), and [77](#DLM317665):
   - (iii) [subpart 4](#DLM317687) of Part 2.
 
-(2) A Family Court must not entertain an application in respect of a child (except an application specified in subsection (3))—
+(2) The Family Court must not entertain an application in respect of a child (except an application specified in subsection (3))—
 
-- (a) if an order of the High Court about the guardianship of, or about the role of providing day-to-day care for, or about contact with, the child (other than an order under [section 46R](#DLM6027395)) is in force, and has not been removed into a Family Court under [section 127](#DLM317955); or
+- (a) if an order of the High Court about the guardianship of, or about the role of providing day-to-day care for, or about contact with, the child (other than an order under [section 46R](#DLM6027395)) is in force, and has not been removed into the Family Court under [section 127](#DLM317955); or
 - (b) if the child is under the guardianship of the High Court.
 
-(3) Despite subsection (2), a Family Court may entertain—
+(3) Despite subsection (2), the Family Court may entertain—
 
 - (a) an application for an interim order about the role of providing day-to-day care for, or about contact with, the child; or
 - (b) an application under [section 72](#DLM317658) or [section 73](#DLM317660) or [section 105](#DLM317928)
 
-(4) If a Family Court Judge (or, in proceedings under [subpart 4](#DLM317687) of Part 2 before a District Court, a District Court Judge) is of the opinion that proceedings under this Act, or a question in proceedings under this Act, would be more appropriately or speedily dealt with in the High Court, the Family Court Judge (or District Court Judge) may, on an application by a party to the proceedings or without any application of that kind, in the prescribed manner refer the proceedings or the question to the High Court.
+(4) If a Family Court Judge (or, in proceedings under [subpart 4](#DLM317687) of Part 2 before the District Court, a District Court Judge) is of the opinion that proceedings under this Act, or a question in proceedings under this Act, would be more appropriately or speedily dealt with in the High Court, the Family Court Judge (or District Court Judge) may, on an application by a party to the proceedings or without any application of that kind, in the prescribed manner refer the proceedings or the question to the High Court.
 
 (5) On a reference of that kind, the High Court has the same power to adjudicate on the proceedings or question as the Family Court (or, as the case may require, the District Court) had.
 
-(6) Nothing in this section limits the power of a Family Court to punish a person for contempt of court.
+(6) Nothing in this section limits the power of the Family Court to punish a person for contempt of court.
 
 1968 No 63 s 4
 
 <details><summary>Amendment history</summary>
 
+- Section 125(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 125(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 125(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 125(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 125(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 125(2)(a): amended, on 31 March 2014, by [section 24](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574211) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 125(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 125(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 125(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3241,7 +3331,7 @@ Nothing in this subpart prevents a court, at any time, from making an order for 
 
 #### 127 Removal of High Court orders to Family Court
 
-(1) A party to proceedings in the High Court in which an order has been made about the guardianship of a child, or about the role of providing day-to-day care for a child, or about contact with a child, whether that order was made before or after the commencement of this Act, may apply to the Registrar of the High Court at the place where the order was made to have a copy of the order filed in a Family Court.
+(1) A party to proceedings in the High Court in which an order has been made about the guardianship of a child, or about the role of providing day-to-day care for a child, or about contact with a child, whether that order was made before or after the commencement of this Act, may apply to the Registrar of the High Court at the place where the order was made to have a copy of the order filed in the Family Court.
 
 (2) The party must forward with the application—
 
@@ -3250,14 +3340,22 @@ Nothing in this subpart prevents a court, at any time, from making an order for 
 
 (3) On receiving the application, the Registrar must—
 
-- (a) transmit to the Registrar of the Family Court specified in the application a copy under the seal of the High Court of the order and of every order varying or otherwise affecting it, and
+- (a) transmit to the Registrar of the office of the Family Court specified in the application a copy under the seal of the High Court of the order and of every order varying or otherwise affecting it, and
 - (b) record on the original order a note to the effect that the copy has been so transmitted.
 
 (4) On receiving the copy of an order transmitted under subsection (3), the Registrar of the Family Court must file it.
 
-(5) If an order is removed to a Family Court under this section, the Registrar of the High Court who transmitted a copy of the order must forward to the Registrar of the Family Court a copy under the seal of the court of every order of the High Court varying or otherwise affecting the order removed.
+(5) If an order is removed to the Family Court under this section, the Registrar of the High Court who transmitted a copy of the order must forward to a Registrar of the Family Court a copy under the seal of the court of every order of the High Court varying or otherwise affecting the order removed.
 
 1968 No 63 s 26
+
+<details><summary>Amendment history</summary>
+
+- Section 127(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 127(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 127(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Procedural provisions
 
@@ -3322,7 +3420,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (1) The fees and expenses of a lawyer appointed under [section 7](#DLM317243) or [130](#DLM317960) must—
 
-- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
 (2) An invoice rendered by a lawyer appointed under [section 7](#DLM317243) or [130](#DLM317960) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
@@ -3342,6 +3440,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 131: replaced, on 31 March 2014, by [section 26](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5242823) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 131(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3532,7 +3631,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (1) Fees for the preparation of reports requested under [section 133](#DLM317963), and reasonable expenses incurred, must—
 
-- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Courts Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
 (2) Where in any proceedings a report requested under [section 133](#DLM317963) has been prepared and the fees and expenses relating to that report have been paid under subsection (1), the court must make an order under [section 135A](#DLM6028012) unless the court declines to do so in accordance with that section.
@@ -3540,6 +3639,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 135: replaced, on 31 March 2014, by [section 30](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897367) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 135(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3585,9 +3685,9 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 135B Enforcement of orders made under section 135A
 
-(1) The amount that a party is ordered to reimburse under [section 135A](#DLM6028012) is a debt due to the Crown by that party and may be enforced in a District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
+(1) The amount that a party is ordered to reimburse under [section 135A](#DLM6028012) is a debt due to the Crown by that party and may be enforced in the District Court or the High Court, as the case may require, in the same manner as a judgment of that court.
 
-(2) Despite [section 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) or [123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 or [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, no court fee is payable by a person who seeks to enforce, on behalf of the Crown, an order referred to in subsection (1), but the fee that would otherwise be payable—
+(2) Despite [section 219](../2016/49-district-court-act-2016.md#DLM6942616) or [230](../2016/49-district-court-act-2016.md#DLM6942631) of the District Court Act 2016 or [section 156](../2016/48-senior-courts-act-2016.md#DLM5759513) of the Senior Courts Act 2016, no court fee is payable by a person who seeks to enforce, on behalf of the Crown, an order referred to in subsection (1), but the fee that would otherwise be payable—
 
 - (a) is to be added to the amount sought to be enforced; and
 - (b) must be paid to the Registrar of the court out of any proceeds that result from the enforcement.
@@ -3597,6 +3697,8 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 135B: inserted, on 31 March 2014, by [section 30](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897367) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 135B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 135B(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3682,14 +3784,16 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 139 Publication of reports of proceedings
 
-[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Courts Act 1980 apply to the publication of a report of any proceedings under this Act (other than criminal proceedings)—
+[Sections 11B to 11D](../1980/161-family-courts-act-1980.md#DLM2061203) of the Family Court Act 1980 apply to the publication of a report of any proceedings under this Act (other than criminal proceedings)—
 
-- (a) in a Family Court:
+- (a) in the Family Court:
 - (b) in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 <details><summary>Amendment history</summary>
 
 - Section 139: replaced, on 18 May 2009, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) of the Care of Children Amendment Act 2008 (2008 No 74).
+- Section 139: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 139(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3697,9 +3801,9 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 #### 139A Leave required in certain cases to commence substantially similar proceedings
 
-(1) A proceeding (a **new proceeding**) may not be commenced under [section 46R](#DLM6027395), [48](#DLM317610), or [56](#DLM317622)without the leave of the court if that new proceeding—
+(1) A proceeding (a **new proceeding**) may not be commenced under [section 46R](#DLM6027395), [48](#DLM317610), or [56](#DLM317622) without the leave of the court if that new proceeding—
 
-- (a) is substantially similar to a proceeding previously filed in a Family Court by any person (a **previous proceeding**); and
+- (a) is substantially similar to a proceeding previously filed in the Family Court by any person (a **previous proceeding**); and
 - (b) is to be commenced less than 2 years after the final direction or order was given in the previous proceeding.
 
 (2) The leave of the court may only be given under subsection (1) if, since the final direction or order was given in the previous proceeding, there has been a material change in the circumstances of—
@@ -3721,6 +3825,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 139A: inserted, on 31 March 2014, by [section 33](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897380) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 139A(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3749,14 +3854,14 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 - (a) proceedings under this Act of any kind; or
 - (b) proceedings under this Act of any specified kind or in respect of any specified person or matter.
 
-(3) Nothing in this section limits [section 88B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (which empowers the High Court to make orders restricting the institution or continuation of vexatious proceedings).
+(3) Nothing in this section limits [sections 166 to 169](../2016/48-senior-courts-act-2016.md#DLM5759526) of the Senior Courts Act 2016 (which empowers the High Court to make orders restricting the institution or continuation of vexatious proceedings).
 
 1980 No 94 [s 163](../1980/94-family-proceedings-act-1980.md#DLM41846); 1989 No 24 [s 207](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151672)
 
 <details><summary>Amendment history</summary>
 
 - Section 141 heading: amended, on 31 March 2014, by [section 34](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897382) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
-- Section 141(3): amended, on 15 December 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md) of the Judicature Amendment Act (No 2) 2005 (2005 No 107).
+- Section 141(3): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -3782,7 +3887,7 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 
 #### 143 Appeals to High Court
 
-(1) This subsection applies to a decision of a Family Court or District Court, in proceedings under this Act (other than criminal proceedings), to—
+(1) This subsection applies to a decision of the Family Court or District Court, in proceedings under this Act (other than criminal proceedings), to—
 
 - (a) make or refuse to make an order (other than an interlocutory or interim order); or
 - (b) dismiss the proceedings; or
@@ -3790,7 +3895,7 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 
 (2) A party to proceedings in which there is made a decision to which subsection (1) applies, or a child to whom those proceedings relate, may appeal to the High Court against the decision. However, if the proceedings are under [section 46C](#DLM6027362) or [46R](#DLM6027395), the party or child may appeal only with the leave of the High Court.
 
-(3) A party to proceedings under this Act in a Family Court or District Court in which an interlocutory or interim order is made, or a child to whom those proceedings relate, may, with the leave of the Family Court or District Court (as the case requires), appeal to the High Court against the order.
+(3) A party to proceedings under this Act in the Family Court or District Court in which an interlocutory or interim order is made, or a child to whom those proceedings relate, may, with the leave of the Family Court or District Court (as the case requires), appeal to the High Court against the order.
 
 (3A) However, no appeal may be made to the High Court under subsection (3) in relation to—
 
@@ -3804,9 +3909,9 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
   - (iii) [section 133](#DLM317963) to obtain a written cultural report, medical report, psychiatric report, or psychological report; or
 - (c) a direction under [section 7A(6)](#DLM6027320) that the parties may, or may not, be represented at a settlement conference.
 
-(4) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 73 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(4) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 125 to 130](../2016/49-district-court-act-2016.md#DLM6942448) of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(5) On the *ex parte* application of the appellant, the Family Court or District Court (as the case may be) may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
+(5) On the *ex parte* application of the appellant, the Family Court or District Court (as the case may be) may order that the appellant must not be required under [section 126(1)](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016 to give the Registrar of the High Court security for costs.
 
 (6) Subsection (5) overrides subsection (4).
 
@@ -3814,10 +3919,13 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 
 <details><summary>Amendment history</summary>
 
+- Section 143(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 143(2): amended, on 31 March 2014, by [section 36(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 143(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 143(3): amended, on 31 March 2014, by [section 36(2)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 143(3A): inserted, on 31 March 2014, by [section 36(3)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
-- Section 143(4): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 143(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 143(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3836,7 +3944,7 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 (1) An appeal lies to the Court of Appeal from an order or decision of the High Court under this Act, but—
 
 - (a) no appeal lies from an order or decision under [section 46C](#DLM6027362) or [46R](#DLM6027395):
-- (b) if the order or decision was made on appeal from a Family Court or a District Court, an appeal lies only with the leave of the Court of Appeal.
+- (b) if the order or decision was made on appeal from the Family Court or the District Court, an appeal lies only with the leave of the Court of Appeal.
 
 (2) The Court of Appeal may, in its discretion, if it thinks that the interests of justice so require,—
 
@@ -3848,6 +3956,7 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 <details><summary>Amendment history</summary>
 
 - Section 145(1)(a): amended, on 31 March 2014, by [section 37](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574215) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 145(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3857,22 +3966,26 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 
 #### 146 Rules of court
 
-(1) Rules may be made in the manner prescribed by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to the procedure of the High Court under this Act and to appeals to the Court of Appeal under this Act.
+(1) Rules may be made in the manner prescribed by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) relating to the procedure of the High Court under this Act and to appeals to the Court of Appeal under this Act.
 
-(2) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980 regulating the practice and procedure of Family Courts in proceedings under this Act.
+(2) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 regulating the practice and procedure of the Family Court in proceedings under this Act.
 
 (3) *\[Repealed\]*
 
-(4) In addition to the powers conferred by [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, the Governor-General may, by Order in Council, make rules—
+(4) In addition to the powers conferred by [section 228](../2016/49-district-court-act-2016.md#DLM6942629) of the District Court Act 2016, the Governor-General may, by Order in Council, make rules—
 
-- (a) regulating the practice and procedure of District Courts in proceedings under this Act; and
+- (a) regulating the practice and procedure of the District Court in proceedings under this Act; and
 - (b) providing for any matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 1968 No 63 s 32(1)–(1B), (4)
 
 <details><summary>Amendment history</summary>
 
+- Section 146(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 146(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 146(3): repealed, on 31 March 2014, by [section 38](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574216) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 146(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 146(4)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3880,7 +3993,7 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 
 #### 147 Regulations
 
-(1) The Governor-General may, by Order in Council, make regulations under [section 100A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (that is, in general terms, regulations prescribing fees for the purposes of proceedings before the High Court or the Court of Appeal) for the purposes of this Act.
+(1) The Governor-General may, by Order in Council, make regulations under [section 156](../2016/48-senior-courts-act-2016.md#DLM5759513) of the Senior Courts Act 2016 (that is, in general terms, regulations prescribing fees for the purposes of proceedings before the High Court or the Court of Appeal) for the purposes of this Act.
 
 (2) The Governor-General may, by Order in Council, make regulations—
 
@@ -3914,6 +4027,7 @@ Except as provided in [section 145(1)(b)](#DLM317978), an order or decision of t
 
 <details><summary>Amendment history</summary>
 
+- Section 147(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 147(2)(aa): inserted, on 25 September 2013, by [section 39(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 147(2)(ab): inserted, on 25 September 2013, by [section 39(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 147(2)(ac): inserted, on 25 September 2013, by [section 39(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897383) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
@@ -4753,7 +4867,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41): [section 43](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110589)
 
@@ -4774,8 +4890,6 @@ Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (20
 [Care of Children Amendment Act 2007](../2007/44-care-of-children-amendment-act-2007.md#DLM968099) (2007 No 44)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
-
-Judicature Amendment Act (No 2) 2005 (2005 No 107): [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/107-judicature-amendment-act-no-2-2005.md)
 
 [Care of Children Amendment Act 2005](../2005/5-care-of-children-amendment-act-2005.md#DLM334759) (2005 No 5)
 
