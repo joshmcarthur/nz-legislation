@@ -9,17 +9,15 @@ assent: "1908-08-04"
 
 # Imprisonment for Debt Limitation Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/80-imprisonment-for-debt-limitation-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/80-imprisonment-for-debt-limitation-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/80-imprisonment-for-debt-limitation-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/80/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/80-imprisonment-for-debt-limitation-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/80-imprisonment-for-debt-limitation-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/80-imprisonment-for-debt-limitation-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/80/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 4 August 1908
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This Act is administered in the Ministry of Justice.
+This Act is administered by the Ministry of Justice.
 
 An Act to consolidate certain enactments of the Parliament of New Zealand relating to the limitation of imprisonment for debt
 
@@ -60,7 +58,7 @@ An Act to consolidate certain enactments of the Parliament of New Zealand relati
 (2) There shall be excepted from the operation of the above enactment—
 
 - (a) default in payment of a penalty or sum in the nature of a penalty other than a penalty in respect of any contract:
-- (b) default in payment of any sum recoverable before a District Court under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), or otherwise than under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md):
+- (b) default in payment of any sum recoverable before the District Court under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742), or otherwise than under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200):
 - (c) default by a trustee or person acting in a fiduciary capacity, and ordered to pay by a Court having jurisdiction in the matter any sum in his possession or control:
 - (d) default by a solicitor in payment of costs when ordered to pay costs for misconduct as such, or in payment of a sum of money when ordered to pay the same in his character of an officer of the Court making the order:
 - (e) default in payment for the benefit of creditors of any portion of a salary or other income in respect of the payment of which any Court having jurisdiction in bankruptcy is authorised to make an order:
@@ -71,8 +69,8 @@ provided, first, that in any case excepted as aforesaid no person shall be impri
 
 <details><summary>Amendment history</summary>
 
+- Section 3(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 3(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 3(2)(b): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -280,18 +278,18 @@ provided, first, that in any case excepted as aforesaid no person shall be impri
 
 *Amendment(s) incorporated in the Act(s).*
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Imprisonment for Debt Limitation Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Imprisonment for Debt Limitation Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
