@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # Members of Parliament (Remuneration and Services) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 18 November 2013
 
@@ -878,15 +878,16 @@ A statement setting out, in respect of each former member of Parliament and his 
 
 (5) If a person who claims to be entitled to an annuity or payment referred to in this section is dissatisfied with a decision made by an authorised person under subsection (1), he or she may appeal against the decision to the High Court.
 
-(6) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply, with all necessary modifications, to an appeal under subsection (5) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act against a decision of a District Court.
+(6) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 126 to 130](../2016/49-district-court-act-2016.md#DLM6942449) of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (5) as if it were an appeal under [section 124](../2016/49-district-court-act-2016.md#DLM6942447) of that Act.
 
-(7) The provisions of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to appeals to the Court of Appeal against a decision of the High Court apply to an order or a decision of the High Court on an appeal under subsection (5).
+(7) The provisions of the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) relating to appeals to the Court of Appeal against a decision of the High Court apply to an order or a decision of the High Court on an appeal under subsection (5).
 
 1979 No 33 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 46(6): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 46(6): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 46(7): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -1483,6 +1484,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 18](../2016/104-statutes-amendment-act-2016.md#DLM6623836)
 
-Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5): [Part 2](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412225)
