@@ -9,15 +9,15 @@ assent: "1948-12-01"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 2 December 1948
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -602,21 +602,22 @@ The Commissioner may, under [section 41](https://github.com/joshmcarthur/nz-legi
 
 #### 25 Recovery of possession of Crown land
 
-(1) When any person, without any right, title, or licence, or whose right, title, or licence has expired or been forfeited or cancelled, is in occupation of any Crown land, or of any public reserve not granted to or vested in any local body, trustees, or other persons, the Commissioner, or some person appointed in writing by him, may enter a plaint in any District Court within the district in which the land is situated to recover possession thereof; and the jurisdiction of the court or District Court Judge shall not be ousted on the plea that a question of title is involved in any such case, or that the value of the premises of which possession is sought to be recovered is in excess of the jurisdiction of the court or District Court Judge.
+(1) When any person, without any right, title, or licence, or whose right, title, or licence has expired or been forfeited or cancelled, is in occupation of any Crown land, or of any public reserve not granted to or vested in any local body, trustees, or other persons, the Commissioner, or some person appointed in writing by him, may enter a plaint in the office of the District Court within the district in which the land is situated to recover possession thereof; and the jurisdiction of the court or District Court Judge shall not be ousted on the plea that a question of title is involved in any such case, or that the value of the premises of which possession is sought to be recovered is in excess of the jurisdiction of the court or District Court Judge.
 
 (2) If, on the hearing of the plaint, the defendant does not appear, or appears but fails to establish in himself an absolute right or title to the possession of the land, or if it is shown by or on behalf of the plaintiff, to the satisfaction of the court hearing the plaint, that the title under which the defendant claims has, as between himself and Her Majesty, expired or become liable to forfeiture or cancellation, the court shall declare such title to be extinguished, and may order that possession of the land sought to be recovered be given by the defendant to the plaintiff, either forthwith or on or before such a day as the court thinks fit to name, and that the defendant do pay the costs.
 
 (3) If possession is not given pursuant to that order, the District Court Judge or any Justice may issue a warrant requiring the bailiff of the court, or any constable, to give possession of those lands to the plaintiff.
 
-(4) The provisions of [sections 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and [100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), and of subsection (3) of [section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 shall apply to any proceedings under this section.
+(4) [Sections 194 to 197](../2016/49-district-court-act-2016.md#DLM6942560) and [199](../2016/49-district-court-act-2016.md#DLM6942569) of the District Court Act 2016 apply to any proceedings under this section.
 
 1924 No 31 s 36
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 25(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 25(3): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 25(4): amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 25(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -891,7 +892,7 @@ provided that this subsection shall not affect the jurisdiction of the High Cour
 
 #### 41A State housing land may be declared to be Crown land or set apart as reserves
 
-The Minister of Lands may from time to time, by notice in the *Gazette*, declare any land set apart for the purposes of Part 1 of the Housing Act 1955 to be Crown land subject to this Act as from a date to be specified in the notice, which date may be the date of the notice or any date before or after the date of the notice, and as from the date so specified the land shall be deemed to be Crown land subject to this Act.
+The Minister of Lands may from time to time, by notice in the *Gazette*, declare any land set apart for the purposes of [Part 1](../1955/51-housing-act-1955.md#DLM3596000) of the Housing Act 1955 to be Crown land subject to this Act as from a date to be specified in the notice, which date may be the date of the notice or any date before or after the date of the notice, and as from the date so specified the land shall be deemed to be Crown land subject to this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -4724,13 +4725,15 @@ This is a reprint of the Land Act 1948 that incorporates all the amendments to t
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557)
 
