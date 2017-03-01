@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 17 November 1994
 
@@ -1135,13 +1135,14 @@ A harbourmaster may exercise the powers and perform the duties conferred by this
 - (b) in the case of a body corporate, to a fine not exceeding $100,000:
 - (c) in any case, to an additional penalty under [section 409](#DLM338367).
 
-(7) Any person affected by a direction given under subsection (1)(c) may appeal against that direction to a District Court under [section 424](#DLM338389).
+(7) Any person affected by a direction given under subsection (1)(c) may appeal against that direction to the District Court under [section 424](#DLM338389).
 
 1974 No 66 [ss 650C](../1974/66-local-government-act-1974.md#DLM423533), [650D](../1974/66-local-government-act-1974.md#DLM423535), [650E](../1974/66-local-government-act-1974.md#DLM423537), [650G](../1974/66-local-government-act-1974.md#DLM423541); 2012 No 24 [s 131(1), (2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136838)
 
 <details><summary>Amendment history</summary>
 
 - Section 33F: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33F(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1587,7 +1588,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 - (a) notify the prohibitions or conditions made under this section to the persons he or she considers necessary in the manner the Director considers appropriate in the circumstances:
 - (b) provide the owner or the person for the time being in charge of the port with the reasons, in writing, for the prohibition or conditions.
 
-(5) A person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(5) A person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 (6) Every person who, without reasonable excuse, acts in contravention of or fails to comply with any prohibition or condition imposed under this section commits an offence and is liable,—
 
@@ -1599,6 +1600,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 <details><summary>Amendment history</summary>
 
 - Section 33U: inserted, on 23 October 2013, by [section 7](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698470) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 33U(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1739,7 +1741,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 
 (3) Subject to any maritime rules, a maritime document may be issued or a document may be recognised as a maritime document, as the case may be, by the Director for such period and subject to such conditions as the Director considers appropriate in each particular case.
 
-(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
@@ -1748,6 +1750,7 @@ Port operators must not operate, maintain, or service a port, or cause or permit
 - Section 34(1)(b): amended, on 9 June 1999, by [section 3(a)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30547) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 34(1)(j): amended, on 23 October 2013, by [section 8](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698721) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 34(1)(j): amended, on 9 June 1999, by [section 3(b)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30547) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 34(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -1982,7 +1985,7 @@ In this Part, unless the context otherwise requires,—
 
 **Commissioner** means the Commissioner of Police
 
-**court** means a District Court
+**court** means the District Court
 
 **designated safety, security, or marine environmental duties** means, in relation to a ship, the duties identified as safety, security, or marine environmental duties in any of the following documents:
 
@@ -2030,6 +2033,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 40A: inserted, on 23 October 2013, by [section 12](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698726) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 40A **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2664,11 +2668,17 @@ An enforcement officer may arrest a seafarer without warrant if the officer has 
 
 (5) It shall be a condition of every current maritime document issued or recognised by the Director that the holder shall continue to satisfy the fit and proper person criteria specified in subsection (1)(b)(ii).
 
-(6) Where the Director declines to grant an application under [section 35](#DLM335688), the applicant may appeal against that decision to a District Court under [section 424](#DLM338389).
+(6) Where the Director declines to grant an application under [section 35](#DLM335688), the applicant may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 (7) Nothing in this section applies in respect of any ship, crew, or maritime product in respect of which [section 42](#DLM335707) applies.
 
 1990 No 98 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 41(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM335707"></a>
 
@@ -2732,7 +2742,7 @@ if he or she considers such action necessary in the interests of maritime safety
 
 (6) The whole or any part of a maritime document, or the recognition of the whole or any part of a document recognised as a maritime document, may be suspended under this section.
 
-(7) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(7) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
 
@@ -2742,6 +2752,7 @@ if he or she considers such action necessary in the interests of maritime safety
 - Section 43(4): replaced, on 23 October 2013, by [section 13](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698809) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 43(5): substituted, on 9 June 1999, by [section 5](../1999/68-maritime-transport-amendment-act-1999.md#DLM30550) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 43(5A): inserted, on 9 June 1999, by [section 5](../1999/68-maritime-transport-amendment-act-1999.md#DLM30550) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 43(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2755,13 +2766,14 @@ if he or she considers such action necessary in the interests of maritime safety
 
 (3) Where a maritime document or recognition of a document as a maritime document has been revoked under this section, the holder shall forthwith surrender that document or notification of recognition of that document to the Director.
 
-(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 44(1): amended, on 9 June 1999, by [section 6](../1999/68-maritime-transport-amendment-act-1999.md#DLM30552) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 44(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -2807,9 +2819,15 @@ if he or she considers such action necessary in the interests of maritime safety
 
 (5) Where a fee or charge is payable to the Authority or the Director in respect of an application or the provision of a service, the Authority or the Director, as the case may be, may, unless the safety of any person would be put at risk, decline to process that application or provide that service until the appropriate fee or charge has been paid, or arrangements acceptable to the Authority or the Director, as the case may be, for payment of the fee or charge have been made.
 
-(6) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(6) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 46(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM335714"></a>
 
@@ -3162,7 +3180,7 @@ to undergo or carry out such inspections and such audits as the Director conside
 
 (6) The Director shall, if requested by the owner or the person for the time being in charge of a ship detained or a maritime product seized under subsection (1), provide in writing to the owner or that person the reasons for the detention or seizure.
 
-(7) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(7) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 (8) For the purpose of subsection (1), the Director shall notify any prohibitions or conditions to such persons as he or she considers necessary by such means of communication, whether or not of a permanent nature, as the Director considers appropriate in the circumstances.
 
@@ -3177,6 +3195,7 @@ to undergo or carry out such inspections and such audits as the Director conside
 
 <details><summary>Amendment history</summary>
 
+- Section 55(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 55(10): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3753,11 +3772,17 @@ Where an order is made by a court disqualifying any person for a period from hol
 
 (2) On an application under this section, the court may, having regard to the character of the applicant and the applicant’s conduct subsequent to the order, the nature of the offence, and any other circumstances of the case, remove the disqualification as from such date as may be specified in the order or refuse the application.
 
-(3) In the case of a disqualification ordered by a District Court, every application under this section shall be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
+(3) In the case of a disqualification ordered by the District Court, every application under this section shall be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
 
 (4) Notice of every application under this section shall be served on the Director who shall have a right to appear and be heard in respect of the matter.
 
 1990 No 98 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 77(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM335779"></a>
 
@@ -3771,7 +3796,7 @@ Where a court makes an order under [section 73](#DLM335774) or [section 77](#DLM
 
 #### 79 Appeals
 
-(1) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order of a District Court by which any person is disqualified from holding or obtaining a maritime document shall be deemed to be a sentence or part of a sentence, as the case may be. If a notice of appeal against any such order is filed, the court may, if it thinks fit, defer the operation of the order pending the appeal, but otherwise the order shall have immediate effect.
+(1) For the purposes of [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011, an order of the District Court by which any person is disqualified from holding or obtaining a maritime document shall be deemed to be a sentence or part of a sentence, as the case may be. If a notice of appeal against any such order is filed, the court may, if it thinks fit, defer the operation of the order pending the appeal, but otherwise the order shall have immediate effect.
 
 (2) Any person whose application under [section 77](#DLM335778) to the District Court is refused may appeal against the refusal to the High Court in accordance with [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 and that Part applies with the necessary modifications as if the refusal were a sentence.
 
@@ -3787,6 +3812,7 @@ Where a court makes an order under [section 73](#DLM335774) or [section 77](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 79(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 79(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 79(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -6258,9 +6284,15 @@ In this Part, unless the context otherwise requires,—
 
 **Convention** means the International Convention on Salvage, 1989, as set out in [Schedule 6](#DLM339937)
 
-**court** means the High Court and every District Court
+**court** means the High Court and the District Court
 
 **freight at risk** includes payments due to an owner or charterer for the carriage of cargo.
+
+<details><summary>Amendment history</summary>
+
+- Section 215 **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM336946"></a>
 
@@ -6803,12 +6835,13 @@ unless notice has been given by the master or owner of the ship to the Director 
 
 (1A) The Director may require the owner of the ship, offshore installation, or pipeline to take all necessary steps to rectify the conditions.
 
-(2) Any owner of any ship, offshore installation, or pipeline whom the Director requires to do anything under this section may appeal against that requirement to a District Court under [section 424](#DLM338389).
+(2) Any owner of any ship, offshore installation, or pipeline whom the Director requires to do anything under this section may appeal against that requirement to the District Court under [section 424](#DLM338389).
 
 <details><summary>Amendment history</summary>
 
 - Section 233(1): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 233(1A): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 233(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6818,11 +6851,12 @@ unless notice has been given by the master or owner of the ship to the Director 
 
 (1) The Director may prohibit the transfer of any oil or noxious liquid substance from or to any ship in the internal waters, the territorial sea, or the exclusive economic zone of New Zealand if the Director believes on reasonable grounds that the transfer will pose an unreasonable threat of harm to the marine environment.
 
-(2) The owner may appeal against a prohibition under subsection (1) to a District Court under [section 424](#DLM338389).
+(2) The owner may appeal against a prohibition under subsection (1) to the District Court under [section 424](#DLM338389).
 
 <details><summary>Amendment history</summary>
 
 - Section 233A: inserted, on 23 October 2013, by [section 43](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698863) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 233A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6832,7 +6866,13 @@ unless notice has been given by the master or owner of the ship to the Director 
 
 (1) The Director may from time to time, in respect of a ship from which or to which any oil or noxious liquid substance is being or will be transferred in the internal waters or the territorial sea of New Zealand, take, or require the owner or master of that ship to take, any measures that the Director believes on reasonable grounds will remove, contain, or render harmless, any oil or noxious liquid substance that may be spilt as a result of that transfer.
 
-(2) An owner of a ship whom the Director requires to do anything under this section may appeal against that requirement to a District Court under [section 424](#DLM338389).
+(2) An owner of a ship whom the Director requires to do anything under this section may appeal against that requirement to the District Court under [section 424](#DLM338389).
+
+<details><summary>Amendment history</summary>
+
+- Section 234(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM337295"></a>
 
@@ -7060,7 +7100,13 @@ the Crown may recover as a debt from the agent of the ship such amount of that f
 
 (2) Every agent of a ship who, under subsection (1), pays any fine or other monetary penalty imposed on the master or owner of the ship shall be entitled to recover the amount so paid from that master or owner as a debt or deduct that amount out of or from any money which is or becomes payable by that agent to that master or owner; and any amount so paid by the agent shall, for the purposes of [section 4(1)(p)](../1973/119-admiralty-act-1973.md#DLM411646) of the Admiralty Act 1973, be deemed to be a disbursement made on account of the ship.
 
-(3) Notwithstanding anything in the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), any District Court shall have jurisdiction to hear and determine proceedings for the recovery, in accordance with this section, of any money from any agent or master or owner of a ship whatever the amount of money involved.
+(3) Notwithstanding anything in the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200), the District Court shall have jurisdiction to hear and determine proceedings for the recovery, in accordance with this section, of any money from any agent or master or owner of a ship whatever the amount of money involved.
+
+<details><summary>Amendment history</summary>
+
+- Section 246(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM337315"></a>
 
@@ -7772,11 +7818,17 @@ United Nations Convention on the Law of the Sea art 230
 - (a) issue an equivalent marine protection document under this section; or
 - (b) notify in writing such recognition.
 
-(5) Where the Director declines to grant an application under [section 269](#DLM337600), the applicant may appeal against that decision to a District Court under [section 424](#DLM338389).
+(5) Where the Director declines to grant an application under [section 269](#DLM337600), the applicant may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 (6) Nothing in this section applies in respect of any ship, crew, or marine protection product in respect of which [section 271](#DLM337602) applies.
 
 1990 No 98 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 270(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM337602"></a>
 
@@ -7829,7 +7881,7 @@ if he or she considers such action necessary in the interests of protecting the 
 
 (5) The whole or any part of a marine protection document, or the recognition of the whole or any part of a document recognised as a marine protection document, may be suspended under this section.
 
-(6) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(6) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
 
@@ -7837,6 +7889,7 @@ if he or she considers such action necessary in the interests of protecting the 
 
 - Section 272(1)(e)(v): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 272(1)(e)(vi): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 272(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7850,9 +7903,15 @@ if he or she considers such action necessary in the interests of protecting the 
 
 (3) Where a marine protection document or recognition of a marine protection document has been revoked under this section, the holder shall forthwith surrender that document or notification of recognition of that document to the Director.
 
-(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 273(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM337605"></a>
 
@@ -7871,9 +7930,15 @@ if he or she considers such action necessary in the interests of protecting the 
 
 (5) Where a fee or charge is payable to the Authority or the Director in respect of an application or the provision of a service, the Authority or the Director, as the case may be, may, unless the marine environment would as a result be put at risk, decline to process that application or provide that service until the appropriate fee or charge has been paid, or arrangements acceptable to the Authority or the Director, as the case may be, for payment of the fee or charge have been made.
 
-(6) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(6) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 274(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM337606"></a>
 
@@ -8877,7 +8942,7 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 
 (3) If the chief executive of the New Zealand Customs Service refuses to issue a certificate of clearance where evidence of payment of any levy payable in respect of the ship concerned is not produced, he or she must, upon request, provide reasons in writing for the decision.
 
-(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(4) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 1974 No 14 s 29E; 1977 No 130 s 3
 
@@ -8885,6 +8950,7 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 
 - Section 338(2): substituted, on 15 November 2000, by [section 3](../2000/71-maritime-transport-amendment-act-2000.md#DLM77719) of the Maritime Transport Amendment Act 2000 (2000 No 71).
 - Section 338(3): substituted, on 15 November 2000, by [section 3](../2000/71-maritime-transport-amendment-act-2000.md#DLM77719) of the Maritime Transport Amendment Act 2000 (2000 No 71).
+- Section 338(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -10114,7 +10180,7 @@ The owner and person in charge of a regulated offshore installation each commits
 
 (5) Subject to any marine protection rules, a marine protection document may be issued or a document may be recognised as a marine protection document, as the case may be, by the Director for such specified period and subject to such conditions as the Director considers appropriate in each particular case.
 
-(6) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(6) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
@@ -10122,6 +10188,7 @@ The owner and person in charge of a regulated offshore installation each commits
 
 - Section 387(1)(d): repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 387(4): amended, on 1 October 2014, by [section 98](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644526) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 387(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -10416,7 +10483,7 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 
 (10) For the purpose of subsection (1), the Director shall notify any prohibitions or conditions to such persons as he or she considers necessary by such means of communication, whether or not of a permanent nature, as the Director considers appropriate in the circumstances.
 
-(11) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
+(11) Any person in respect of whom any decision is taken under this section may appeal against that decision to the District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
 
@@ -10426,6 +10493,7 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 - Section 397(2)(b): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(2)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 397(7): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 397(11): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -10879,13 +10947,19 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 #### 424 Rights of appeal
 
-(1) Where any other section of this Act provides that any person has a right of appeal under this section against a decision in respect of that person, that person may appeal to a District Court against that decision in accordance with this Part.
+(1) Where any other section of this Act provides that any person has a right of appeal under this section against a decision in respect of that person, that person may appeal to the District Court against that decision in accordance with this Part.
 
 (2) It is hereby declared that the exercise of any power conferred on the Director by any section that confers a right of appeal of the kind referred to in subsection (1) is, except where that section specifies that the right of appeal applies to a particular decision or decisions, a decision in respect of a person within the meaning of that section and may be appealed against under this section.
 
 (3) The owner of a ship, offshore installation, pipeline, maritime product, marine protection product, or other real or personal property shall, for the purposes of exercising a right of appeal under this section, be the person who is the owner of the ship, offshore installation, pipeline, maritime product, marine protection product, or other real or personal property for the purposes of that Part which contains the section giving rise to the right of appeal.
 
 1990 No 98 [s 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1991 No 116 [s 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/116-civil-aviation-amendment-act-1991.md); 1992 No 75 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 424(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM338390"></a>
 
@@ -10902,7 +10976,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 (3) Any appeal under this section shall be by way of rehearing.
 
-(4) Subject to this section, every such appeal shall be made and determined in accordance with the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the rules of court made under that Act.
+(4) Subject to this section, every such appeal shall be made and determined in accordance with the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) and the rules of court made under that Act.
 
 (5) Subject to [section 427](#DLM338392), the decision of the District Court shall be final.
 
@@ -10912,6 +10986,7 @@ Notwithstanding any other enactment, where a person is convicted of an offence a
 
 - Section 425(2)(b)(i): amended, on 23 October 2013, by [section 73](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039331) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 425(2)(b)(ii): amended, on 23 October 2013, by [section 73](../2013/84-maritime-transport-amendment-act-2013.md#DLM5039331) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 425(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -14680,6 +14755,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
