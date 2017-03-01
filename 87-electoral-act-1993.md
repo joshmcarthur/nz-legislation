@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 17 August 1993
 
@@ -3713,7 +3713,7 @@ If a Registrar receives, during an inquiry under [section 89D(1)](#DLM6011672), 
 
 notice in writing of the objection, which notice shall include both the name of the objector and the particulars specified by the objector (being particulars sufficient to inform the person objected to of the ground for the objection and the reason or reasons supporting the ground for objection).
 
-(2) Any notice issued under subsection (1) shall be served personally in accordance with the rules governing personal service contained in the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+(2) Any notice issued under subsection (1) shall be served personally in accordance with the rules governing personal service contained in [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
 (3) The notice issued by the Registrar under subsection (1) shall also inform the person objected to—
 
@@ -3726,6 +3726,7 @@ notice in writing of the objection, which notice shall include both the name of 
 <details><summary>Amendment history</summary>
 
 - Section 95A: inserted, on 6 December 1995, by [section 28](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370835) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 95A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 95A(4): amended, on 1 July 2012, by [section 52(17)(k)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 95A(4): amended, on 18 March 2002, by [section 29](../2002/1-electoral-amendment-act-2002.md#DLM130253) of the Electoral Amendment Act 2002 (2002 No 1).
 
@@ -3776,15 +3777,17 @@ provides the Registrar with evidence that satisfies the Registrar that the perso
 - (a) within 14 days after the day on which a notice under [section 95A(1)](#DLM309108) or [section 96(2)](#DLM309117) is served on the person objected to, the objection is withdrawn; or
 - (b) the name of the person who is objected to is removed from the roll under [section 95B](#DLM309111) or retained on the roll under [section 95C](#DLM309113),—
 
-the Registrar shall refer the objection to a District Court, and shall notify the parties of the time and place appointed for the hearing.
+the Registrar shall refer the objection to the District Court, and shall notify the parties of the time and place appointed for the hearing.
 
-(2) Subject to subsection (3), where any party notifies the Registrar that the party is dissatisfied with a decision of the Registrar made under [section 95B](#DLM309111) or [section 95C](#DLM309113), the Registrar shall refer the objection to a District Court, and shall notify the parties of the time and place appointed for the hearing.
+(2) Subject to subsection (3), where any party notifies the Registrar that the party is dissatisfied with a decision of the Registrar made under [section 95B](#DLM309111) or [section 95C](#DLM309113), the Registrar shall refer the objection to the District Court, and shall notify the parties of the time and place appointed for the hearing.
 
 (3) Any notification given by a party under subsection (2) shall be in writing and shall be given within 14 days after the day on which the party is notified by the Registrar under [section 95B](#DLM309111) or [section 95C](#DLM309113), as the case may be.
 
 <details><summary>Amendment history</summary>
 
 - Section 95D: inserted, on 6 December 1995, by [section 28](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370835) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 95D(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 95D(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -3802,7 +3805,7 @@ the Registrar shall refer the objection to a District Court, and shall notify th
 
 notice in writing of the objection and of such particulars of the objection as are sufficient to inform the person objected to of the ground for the objection and the reason or reasons supporting the ground for objection.
 
-(3) The notice issued by the Registrar under subsection (2) shall be served personally in accordance with the rules governing personal service contained in the [District Courts Rules 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md).
+(3) The notice issued by the Registrar under subsection (2) shall be served personally in accordance with the rules governing personal service contained in the [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md#DLM6129566).
 
 (4) The notice issued by the Registrar under subsection (1) shall also inform the person objected to—
 
@@ -3817,6 +3820,7 @@ notice in writing of the objection and of such particulars of the objection as a
 <details><summary>Amendment history</summary>
 
 - Section 96: substituted, on 6 December 1995, by [section 28](../1995/61-electoral-amendment-act-no-2-1995.md#DLM370835) of the Electoral Amendment Act (No 2) 1995 (1995 No 61).
+- Section 96(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 96(5): amended, on 1 July 2012, by [section 52(17)(l)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 96(5): amended, on 18 March 2002, by [section 30](../2002/1-electoral-amendment-act-2002.md#DLM130254) of the Electoral Amendment Act 2002 (2002 No 1).
 
@@ -3826,7 +3830,7 @@ notice in writing of the objection and of such particulars of the objection as a
 
 #### 97 Procedure on reference of application or objection to District Court
 
-(1) The following provisions of this section shall apply with respect to proceedings on the reference to a District Court of an objection under [section 95](#DLM309106) or [section 96](#DLM309117).
+(1) The following provisions of this section shall apply with respect to proceedings on the reference to the District Court of an objection under [section 95](#DLM309106) or [section 96](#DLM309117).
 
 (2) The Registrar of Electors, any objector, and the person objected to may appear before the court either in person or by some person appointed by him or her in writing or by a barrister or solicitor.
 
@@ -3850,6 +3854,7 @@ notice in writing of the objection and of such particulars of the objection as a
 
 <details><summary>Amendment history</summary>
 
+- Section 97(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 97(3A): inserted, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
@@ -8860,7 +8865,7 @@ Every person is guilty of—
 
 #### 205I Leave to pay claim after time limitation
 
-(1) On the application of a claimant or a candidate, a District Court may make an order granting leave to the candidate to pay—
+(1) On the application of a claimant or a candidate, the District Court may make an order granting leave to the candidate to pay—
 
 - (a) a claim for election expenses sent after the period specified in [section 205G(1)](#DLM1867449); or
 - (b) a claim not paid in the period specified in [section 205G(2)](#DLM1867449); or
@@ -8873,6 +8878,7 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 205I: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 205I(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -9290,7 +9296,7 @@ Every person is guilty of—
 
 #### 206G Leave to pay claim after time limitation
 
-(1) On the application of a claimant or a party, a District Court may make an order granting leave to a party to pay—
+(1) On the application of a claimant or a party, the District Court may make an order granting leave to a party to pay—
 
 - (a) a claim for election expenses sent after the period specified in [section 206E(1)](#DLM1867470); or
 - (b) a claim not paid in the period specified in [section 206E(2)](#DLM1867470); or
@@ -9303,6 +9309,7 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206G: inserted, on 1 March 2009, by [section 6](../2009/1-electoral-amendment-act-2009.md#DLM1833631) of the Electoral Amendment Act 2009 (2009 No 1).
+- Section 206G(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -9715,7 +9722,7 @@ Every person is guilty of—
 
 #### 206ZA Leave to pay claim after time limitation
 
-(1) On the application of a claimant or a registered promoter, a District Court may make an order granting leave to the registered promoter to pay—
+(1) On the application of a claimant or a registered promoter, the District Court may make an order granting leave to the registered promoter to pay—
 
 - (a) a claim for election expenses sent after the period specified in [section 206Y(1)](#DLM3489724); or
 - (b) a claim not paid in the period specified in [section 206Y(2)](#DLM3489724); or
@@ -9728,6 +9735,7 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206ZA: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 206ZA(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -11804,11 +11812,17 @@ Where more petitions than 1 are presented relating to the same election or retur
 
 #### 234 Rules of court
 
-(1) Rules of court may be made in the manner prescribed by the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) for the purposes of this Part.
+(1) Rules of court may be made in the manner prescribed by [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) for the purposes of this Part.
 
 (2) All rules made under this section shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which they are made.
 
 1956 No 107 s 160; 1986 No 116 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 234(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Trial of election petition
 
@@ -14059,6 +14073,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Electoral (Expenditure Limit) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/103-electoral-expenditure-limit-order-2016.md) (LI 2016/103)
 
