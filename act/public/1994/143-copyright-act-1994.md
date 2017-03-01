@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2016-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 15 December 1994
 
@@ -3860,7 +3860,7 @@ Copyright, Designs and Patents Act 1988 s 99 (UK)
 (4) After an enforcement notice is issued to an alleged infringer, the rights owner may take enforcement action by seeking the following orders against the alleged infringer:
 
 - (a) an order from the Tribunal for a sum of up to $15,000:
-- (b) an order from a District Court requiring the IPAP to suspend the account holder's Internet account for up to 6 months.
+- (b) an order from the District Court requiring the IPAP to suspend the account holder's Internet account for up to 6 months.
 
 (5) Time limits apply to all stages of the regime.
 
@@ -3869,6 +3869,7 @@ Copyright, Designs and Patents Act 1988 s 99 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 122B: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 122B(4)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4071,13 +4072,14 @@ A detection notice is issued on Monday, 1 March. A challenge is received by the 
 (1) A rights owner may take enforcement action against an account holder who has been issued with an enforcement notice in respect of infringements against the rights owner by doing either or both of the following:
 
 - (a) applying to the Tribunal for an order under [section 122O](#DLM3976096) against the account holder:
-- (b) applying to a District Court for an order under [section 122P](#DLM3976097) against the account holder.
+- (b) applying to the District Court for an order under [section 122P](#DLM3976097) against the account holder.
 
 (2) Nothing in [sections 122A to 122U](#DLM3976056) affects the rights and remedies of rights owners under any other provision of this Part in relation to any infringement of copyright, whether or not the infringement has been included in an infringement notice.
 
 <details><summary>Amendment history</summary>
 
 - Section 122I: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 122I(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4245,13 +4247,14 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 (5) Despite subsection (1), the Tribunal may decline to make the order required by that subsection if, in the circumstances of the case, the Tribunal is satisfied that making the order would be manifestly unjust to the account holder.
 
-(6) An order made under this section may be enforced as if it were a judgment for a sum of money made by a District Court.
+(6) An order made under this section may be enforced as if it were a judgment for a sum of money made by the District Court.
 
 (7) The Tribunal may award costs against a party to the proceedings only if the Tribunal is satisfied that the party has engaged in conduct intended to impede the prompt determination of the proceedings.
 
 <details><summary>Amendment history</summary>
 
 - Section 122O: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 122O(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4259,7 +4262,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 #### 122P Court order suspending account holder's account
 
-(1) A District Court may make a suspension order requiring an IPAP to suspend the Internet account of an account holder.
+(1) The District Court may make a suspension order requiring an IPAP to suspend the Internet account of an account holder.
 
 (2) A suspension order may be for any period up to 6 months.
 
@@ -4276,7 +4279,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 - (c) any other matter that may be specified in regulations; and
 - (d) whether it would be manifestly unjust to suspend the account holder's account.
 
-(5) An application to a District Court for an order under this section must be made—
+(5) An application to the District Court for an order under this section must be made—
 
 - (a) by the rights owner whose copyright is alleged to have been infringed; and
 - (b) no later than 1 month after the rights owner receives the contact details of an account holder from an IPAP following an order made under [section 122Q(2)](#DLM3976098).
@@ -4284,6 +4287,8 @@ An enforcement notice is issued on Monday, 1 March, and—
 <details><summary>Amendment history</summary>
 
 - Section 122P: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 122P(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 122P(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4293,7 +4298,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 (1) This section applies if a rights owner wishes to apply for an order under [section 122P](#DLM3976097) against an account holder, but does not know the identity of the account holder.
 
-(2) A District Court may make an order requiring an IPAP to disclose to a rights owner, as soon as practicable, the name and contact details of an account holder if—
+(2) The District Court may make an order requiring an IPAP to disclose to a rights owner, as soon as practicable, the name and contact details of an account holder if—
 
 - (a) the rights owner applies to the District Court for an order under this section; and
 - (b) the District Court is satisfied, on the basis of information included in the application, that an enforcement notice has been sent to the account holder in accordance with this Act in relation to infringements against the rights owner; and
@@ -4302,6 +4307,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 <details><summary>Amendment history</summary>
 
 - Section 122Q: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 122Q(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4309,13 +4315,14 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 #### 122R Suspension orders and orders under section 122Q not available until date set by Order in Council
 
-(1) No person may apply to a District Court for a suspension order under [section 122P](#DLM3976097), or for an order under [section 122Q](#DLM3976098), until after the date set by Order in Council under this section.
+(1) No person may apply to the District Court for a suspension order under [section 122P](#DLM3976097), or for an order under [section 122Q](#DLM3976098), until after the date set by Order in Council under this section.
 
 (2) The Governor-General may, by Order in Council made on the recommendation of the Minister, set a date after which applications for orders under [sections 122P](#DLM3976097) and [122Q](#DLM3976098) may be made.
 
 <details><summary>Amendment history</summary>
 
 - Section 122R: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
+- Section 122R(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -4887,7 +4894,7 @@ An enforcement officer must, to the extent that is reasonably practicable, promo
 
 (1) An enforcement officer or a member of the Police may apply for a search warrant to search a place or thing.
 
-(2) Any District Court Judge, Justice of the Peace, Community Magistrate, or any Registrar of a District Court (not being a member of the Police) (the **issuing officer**) may, on an application by an enforcement officer or a member of the Police, issue a search warrant to search a place or thing if the issuing officer is satisfied that there are reasonable grounds for believing that—
+(2) Any District Court Judge, Justice of the Peace, Community Magistrate, or any Registrar of the District Court (not being a member of the Police) (the **issuing officer**) may, on an application by an enforcement officer or a member of the Police, issue a search warrant to search a place or thing if the issuing officer is satisfied that there are reasonable grounds for believing that—
 
 - (a) an offence under this Act has been, or is being, committed at the place or involving the thing; or
 - (b) there is at, in, on, over, or under the place or thing, any thing that is—
@@ -4899,6 +4906,7 @@ An enforcement officer must, to the extent that is reasonably practicable, promo
 <details><summary>Amendment history</summary>
 
 - Section 134F: inserted, on 7 October 2011, by [section 6](../2011/72-copyright-amendment-act-2011.md#DLM3987420) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 134F(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -6036,7 +6044,7 @@ A Customs officer to whom any document is produced for inspection under an order
 
 (1) A Customs officer may apply for a search warrant to search a place or thing.
 
-(2) Any District Court Judge, Justice of the Peace, Community Magistrate, or Registrar of a District Court (the **issuing officer**) may, on an application by a Customs officer, issue a warrant if the issuing officer is satisfied that there are reasonable grounds for believing that there is in, on, over, or under the place or thing any thing that is evidence of, or of significant relevance to the investigation of, an offence against [section 131](#DLM346602), [198](#DLM346860), or [226C](#DLM1705882) in respect of imported goods.
+(2) Any District Court Judge, Justice of the Peace, Community Magistrate, or Registrar of the District Court (the **issuing officer**) may, on an application by a Customs officer, issue a warrant if the issuing officer is satisfied that there are reasonable grounds for believing that there is in, on, over, or under the place or thing any thing that is evidence of, or of significant relevance to the investigation of, an offence against [section 131](#DLM346602), [198](#DLM346860), or [226C](#DLM1705882) in respect of imported goods.
 
 (3) [Sections 134G to 134S](#DLM4126997) apply with all necessary modifications in respect of every search warrant applied for and issued under this section.
 
@@ -6045,6 +6053,7 @@ A Customs officer to whom any document is produced for inspection under an order
 <details><summary>Amendment history</summary>
 
 - Section 144F: inserted, on 7 October 2011, by [section 10](../2011/72-copyright-amendment-act-2011.md#DLM3987481) of the Copyright Amendment Act 2011 (2011 No 72).
+- Section 144F(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
 
@@ -7711,11 +7720,18 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 #### 219 Privileges and immunities
 
-(1) Witnesses appearing before the Tribunal shall have the same privileges and immunities as witnesses have in proceedings in a District Court.
+(1) Witnesses appearing before the Tribunal shall have the same privileges and immunities as witnesses have in proceedings in the District Court.
 
-(2) Counsel and agents appearing before the Tribunal shall have the same privileges and immunities as counsel have in proceedings in a District Court.
+(2) Counsel and agents appearing before the Tribunal shall have the same privileges and immunities as counsel have in proceedings in the District Court.
 
 1993 No 82 [s 112](../1993/82-human-rights-act-1993.md#DLM305424)
+
+<details><summary>Amendment history</summary>
+
+- Section 219(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 219(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM346891"></a>
 
@@ -7764,9 +7780,15 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (1) The Tribunal, in any proceedings before it under this Act, may make such order as to costs as it thinks fit.
 
-(2) Any such order as to costs may be filed in a District Court and may be enforced as a judgment of that court.
+(2) Any such order as to costs may be filed in the District Court and may be enforced as a judgment of that court.
 
 1962 No 33 s 46
+
+<details><summary>Amendment history</summary>
+
+- Section 222(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM346894"></a>
 
@@ -9243,6 +9265,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 44](../2015/91-standards-and-accreditation-act-2015.md#DLM6203033)
 
