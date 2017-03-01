@@ -9,17 +9,17 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 3 September 1981
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -82,7 +82,7 @@ In this Act, unless the context otherwise requires,—
 - (b) a Crown entity within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; or
 - (c) a statutory public body or board (including, without limitation, a local authority)
 
-**Registrar** means a Registrar of the High Court; and includes a Deputy Registrar of that court; and, in relation to a jury district constituted under [section 5(2)](#DLM44660), means the Registrar and a Deputy Registrar of the District Court in that district
+**Registrar** means a Registrar of the High Court; and includes a Deputy Registrar of that court; and, in relation to a jury district constituted under [section 5(2)](#DLM44660), means the Registrar and a Deputy Registrar of the office of the District Court in that district
 
 **traffic officer** means an enforcement officer under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
 
@@ -113,6 +113,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **probation officer**: repealed, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
 - Section 2 **protected particulars**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
 - Section 2 **public prosecution**: inserted, on 29 April 2013, by [section 15](../2012/75-juries-jury-service-and-protection-of-particulars-of-jury-list-information.md#DLM3608428) of the Juries (Jury Service and Protection of Particulars of Jury List Information) Amendment Act 2012 (2012 No 75).
+- Section 2 **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **traffic officer**: replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
@@ -127,7 +128,13 @@ This Act binds the Crown.
 
 #### 4 Application
 
-Except as expressly provided in this Act, the provisions of this Act apply to all juries, whether for civil or criminal cases, and whether in the High Court or a District Court.
+Except as expressly provided in this Act, the provisions of this Act apply to all juries, whether for civil or criminal cases, and whether in the High Court or the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM44660"></a>
 
@@ -135,7 +142,7 @@ Except as expressly provided in this Act, the provisions of this Act apply to al
 
 (1) For every city or town (in this section referred to as a court town) at which sittings of the High Court are held there shall be a jury district (in this section referred to as a High Court jury district).
 
-(2) For every city or town (in this section also referred to as a court town) at which jury trials are held before a District Court there shall be a jury district (in this section referred to as a District Court jury district).
+(2) For every city or town (in this section also referred to as a court town) at which jury trials are held before an office of the District Court there shall be a jury district (in this section referred to as a District Court jury district).
 
 (3) Every jury district comprises every place that is within—
 
@@ -160,6 +167,7 @@ Except as expressly provided in this Act, the provisions of this Act apply to al
 <details><summary>Amendment history</summary>
 
 - Section 5(1): amended (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(1AA)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 5(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 5(3): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(1)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(3A): repealed (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(1)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 5(4): replaced (with effect on 4 April 2010 for the constitution of jury lists and the preparation of new jury lists), on 4 October 2010, by [section 4(3)](../2008/40-juries-amendment-act-2008.md#DLM1379214) of the Juries Amendment Act 2008 (2008 No 40).
@@ -210,14 +218,14 @@ The following persons shall not serve on any jury in any court on any occasion:
 - (b) members of the House of Representatives:
 - (c) Judges of the High Court, Masters of the High Court, Judges of the Employment Court, Judges and Commissioners of the Maori Land Court, District Court Judges, and Community Magistrates:
 - (d) visiting Justices under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), and members of the Parole Board:
-- (e) Justices who have agreed to make themselves available from time to time to exercise the summary jurisdiction of District Courts:
+- (e) Justices who have agreed to make themselves available from time to time to exercise the summary jurisdiction of the District Court:
 - (f) lawyers within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938):
 - (g) employees of the Police, and traffic officers:
 - (h) an employee of the Public Service who is employed—
   - (i) in the Ministry of Justice; or
   - (ii) in the Department of Corrections; or
   - (iii) *\[Repealed\]*
-  - (iv) as an officer of the High Court or of a District Court; or
+  - (iv) as an officer of the High Court or of the District Court; or
 - (haa) *\[Repealed\]*
 - (ha) a party to a prison management contract entered into under [section 198(1)](../2004/50-corrections-act-2004.md#DLM297118) of the Corrections Act 2004 or to a security contract entered into under [section 166](../2004/50-corrections-act-2004.md#DLM296556) of the Corrections Act 2004; or
 - (hb) a security officer within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004:
@@ -235,10 +243,12 @@ The following persons shall not serve on any jury in any court on any occasion:
 - Section 8(c): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 8(d): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 8(d): amended, on 1 October 1985, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 8(e): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8(f): replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 8(g): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 8(h): replaced, on 30 July 2000, by [section 6(2)](../2000/2-juries-amendment-act-2000.md#DLM53425) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(h)(iii): repealed, on 1 October 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 8(h)(iv): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8(haa): repealed, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 8(ha): inserted, on 30 July 2000, by [section 6(2)](../2000/2-juries-amendment-act-2000.md#DLM53425) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 8(ha): amended, on 8 December 2009, by [section 8(2)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
@@ -1293,9 +1303,13 @@ No verdict shall be in any way affected merely because—
 
 #### 34 District from which jury to be summoned for Court of Appeal
 
-Where a jury is directed to be summoned under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (relating to the Court of Appeal), the High Court shall direct from what jury district the jury shall be summoned.
+<details><summary>Amendment history</summary>
 
-1908 No 90 s 182
+- Section 34: repealed, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM44843"></a>
 
@@ -1517,50 +1531,25 @@ Section 25(3)
 
 Section 13
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Juries Act 1981. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Juries Act 1981 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Juries Amendment Act 2013](../2013/30-juries-amendment-act-2013.md#DLM5189094) (2013 No 30)
 
