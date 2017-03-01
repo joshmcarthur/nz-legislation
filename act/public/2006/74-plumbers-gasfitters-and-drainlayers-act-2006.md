@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 March 2017
 
 **Assent:** 4 December 2006
 
@@ -821,9 +821,15 @@ An individual is entitled to be registered under this subpart if the individual 
 (2) If the Board is not satisfied that the applicant is entitled to be registered under this subpart, the Board must notify the applicant of—
 
 - (a) the Board’s decision; and
-- (b) the applicant’s right of appeal to a District Court against the decision.
+- (b) the applicant’s right of appeal to the District Court against the decision.
 
 (3) As soon as practicable after receiving the Board’s direction under subsection (1), the Registrar must enter the details of the registration in the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM397124"></a>
 
@@ -906,9 +912,15 @@ A registered person is entitled to be issued with a practising licence under thi
 (2) If the Board is not satisfied that the applicant is entitled to be issued with a practising licence under this subpart, the Board must notify the applicant of—
 
 - (a) the Board’s decision; and
-- (b) the applicant’s right of appeal to a District Court against the decision.
+- (b) the applicant’s right of appeal to the District Court against the decision.
 
 (3) As soon as practicable after receiving the Board’s direction under subsection (1), the Registrar must enter the details of the practising licence in the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM397131"></a>
 
@@ -982,13 +994,19 @@ A registered person is entitled to be issued with a practising licence under thi
 (3) If the Board is not satisfied that the registered person is entitled to a renewal of his or her practising licence, the Board must notify the person of—
 
 - (a) the Board’s decision; and
-- (b) the person’s right of appeal to a District Court against the decision.
+- (b) the person’s right of appeal to the District Court against the decision.
 
 (4) For the purposes of subsection (1)(c), the Board may, if it thinks fit, disregard a breach of a term or condition of the practising licence.
 
 (5) The Board may require a registered person to complete a competence programme before it renews that person’s practising licence (regardless of whether or not the Board is satisfied of the matters referred to in subsection (1)(a) to (d)) if the person is required to complete a competence programme when applying for a renewal of the licence in accordance with a condition or requirement imposed by a notice published under [section 30](#DLM397111).
 
 (6) Despite subsection (1), if any fee or other money payable to the Board under this Act by the registered person has not been paid, the Board may refuse to renew that person’s practising licence until that fee or other money is paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 51(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 ### Exemptions from registration and licensing requirements and conditions
 
@@ -2877,7 +2895,7 @@ The provisions set out in [Schedule 1](#DLM398202) apply to the Board, its membe
 
 #### 162 Appeals
 
-(1) A person who is dissatisfied with the whole or any part of any of the following decisions, directions, or orders may appeal to a District Court against the decision, direction, or order:
+(1) A person who is dissatisfied with the whole or any part of any of the following decisions, directions, or orders may appeal to the District Court against the decision, direction, or order:
 
 - (a) any decision of the Board to decline to register the person or to decline to issue a licence to the person or to decline to renew the licence of the person:
 - (b) any decision of the Board to decline to issue a limited certificate under [section 14](#DLM397087) to the person or to decline to renew the limited certificate of the person:
@@ -2890,6 +2908,12 @@ The provisions set out in [Schedule 1](#DLM398202) apply to the Board, its membe
 
 (3) Subsection (1) does not confer a right to appeal against a decision under any of [sections 28 to 35](#DLM397108).
 
+<details><summary>Amendment history</summary>
+
+- Section 162(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM397772"></a>
 
 #### 163 Time for lodging appeal
@@ -2897,7 +2921,13 @@ The provisions set out in [Schedule 1](#DLM398202) apply to the Board, its membe
 An appeal under [section 162](#DLM397771) must be brought within—
 
 - (a) 20 working days after notice of the decision, direction, or order was given to, or served on, the appellant; or
-- (b) any further time that a District Court may allow on application made before or after the expiration of that period.
+- (b) any further time that the District Court may allow on application made before or after the expiration of that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 163(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM397773"></a>
 
@@ -2910,15 +2940,22 @@ An appeal under [section 162](#DLM397771) must be brought within—
 - (a) confirm, reverse, or modify the decision, direction, or order of the Board or the Registrar; or
 - (b) give any decision, or make any direction or order, that the Board or the Registrar could have given or made in respect of the matter.
 
-(3) Nothing in this section gives a District Court power to review any part of the decision, direction, or order of the Board or the Registrar other than the part against which the appellant has appealed.
+(3) Nothing in this section gives the District Court power to review any part of the decision, direction, or order of the Board or the Registrar other than the part against which the appellant has appealed.
 
-(4) Subject to [section 169](#DLM397778), the decision of a District Court on any appeal under [section 162](#DLM397771) is final.
+(4) Subject to [section 169](#DLM397778), the decision of the District Court on any appeal under [section 162](#DLM397771) is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 164(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 164(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM397774"></a>
 
 #### 165 Court may refer appeals back for reconsideration
 
-(1) A District Court may in any case, instead of determining any appeal under [section 162](#DLM397771), direct the Board or the Registrar to reconsider, either generally or in respect of any specified matters, the whole or any part of the matter to which the appeal relates.
+(1) The District Court may in any case, instead of determining any appeal under [section 162](#DLM397771), direct the Board or the Registrar to reconsider, either generally or in respect of any specified matters, the whole or any part of the matter to which the appeal relates.
 
 (2) In giving any direction under subsection (1), the District Court must—
 
@@ -2927,22 +2964,35 @@ An appeal under [section 162](#DLM397771) must be brought within—
 
 (3) In reconsidering any matter referred back to the Board or the Registrar under subsection (1), the Board or the Registrar must have regard to the District Court’s reasons for giving a direction under that subsection, and to the court’s directions under subsection (2).
 
+<details><summary>Amendment history</summary>
+
+- Section 165(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
 <a id="DLM397775"></a>
 
 #### 166 Costs
 
-On any appeal under [section 162](#DLM397771), a District Court may make an order for the payment, by the Board or the Registrar or the appellant, of the costs incurred in respect of the appeal by the other party to the appeal.
+On any appeal under [section 162](#DLM397771), the District Court may make an order for the payment, by the Board or the Registrar or the appellant, of the costs incurred in respect of the appeal by the other party to the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Section 166: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM397776"></a>
 
 #### 167 Power of court to prohibit publication of person’s name or affairs
 
-(1) On any appeal under [section 162](#DLM397771), a District Court may, if in the court’s opinion it is proper to do so having regard to the interests of any person and to the public interest, make an order prohibiting the publication of the name or particulars of the affairs of any person.
+(1) On any appeal under [section 162](#DLM397771), the District Court may, if in the court’s opinion it is proper to do so having regard to the interests of any person and to the public interest, make an order prohibiting the publication of the name or particulars of the affairs of any person.
 
 (2) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who commits a breach of any order made under subsection (1) or evades or attempts to evade the order.
 
 <details><summary>Amendment history</summary>
 
+- Section 167(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 167(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3661,6 +3711,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
