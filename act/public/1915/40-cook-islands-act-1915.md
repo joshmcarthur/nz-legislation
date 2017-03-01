@@ -9,17 +9,15 @@ assent: "1915-10-10"
 
 # Cook Islands Act 1915
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/40-cook-islands-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/40-cook-islands-act-1915.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1915/40-cook-islands-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/40/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/40-cook-islands-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/40-cook-islands-act-1915.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1915/40-cook-islands-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/40/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 March 2017
 
 **Assent:** 11 October 1915
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This Act is administered in the Ministry of Foreign Affairs and Trade.
+This Act is administered by the Ministry of Foreign Affairs and Trade.
 
 An Act to make better provision with respect to the government and laws of the Cook Islands
 
@@ -184,7 +182,7 @@ Each island forming part of the Cook Islands shall for all purposes be deemed to
 
 <a id="DLM182333"></a>
 
-#### 7 Officers agsisting the Secretary
+#### 7 Officers assisting the Secretary
 
 <details><summary>Amendment history</summary>
 
@@ -304,7 +302,7 @@ Each island forming part of the Cook Islands shall for all purposes be deemed to
 
 <a id="DLM182353"></a>
 
-#### 17 Payment from Publio Aooount and Cook Islands Treasury
+#### 17 Payment from Public Account and Cook Islands Treasury
 
 <details><summary>Amendment history</summary>
 
@@ -2390,10 +2388,11 @@ Any proceedings in the High Court of New Zealand in the jurisdiction conferred o
 
 #### 175 Commissioners of the High Court may be appointed in the Cook Islands
 
-[Sections 47 to 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (relating to Commissioners to administer oaths) shall in New Zealand be construed and operate as if the Cook Islands were a place beyond the jurisdiction of the High Court within the meaning of section 47 aforesaid, and Commissioners in the Cook Islands may be appointed by a Judge of the High Court accordingly.
+[Sections 30 to 32](../2016/48-senior-courts-act-2016.md#DLM5759338) of the Senior Courts Act 2016 (relating to Commissioners to administer oaths) shall in New Zealand be construed and operate as if the Cook Islands were a place beyond the jurisdiction of the High Court of New Zealand, and Commissioners in the Cook Islands may be appointed by a Judge of the High Court of New Zealand accordingly.
 
 <details><summary>Amendment history</summary>
 
+- Section 175: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 175: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -4631,7 +4630,7 @@ Any person in lawful custody on any ground whatever in any island forming part o
 - (b) every reference in that Act to the Court, or to the High Court or a Judge thereof, or to a District Court Judge or Justice, shall be read as a reference to the High Court of the Cook Islands or a Judge of that Court:
 - (c) every reference in that Act to the Minister of Justice shall be read, in relation to the Cook Islands, as a reference to the Minister in Charge of the Justice Department of the Cook Islands:
 - (d) the reference in the definition of the expression **extradition offence** in subsection (1) of section 2 of that Act to the crimes described in Schedule 1 to that Act shall be read as a reference to such of the criminal offences described in [Part 5](#DLM183022) of this Act as correspond to the crimes described in Part 1 of that Schedule, and also as a reference to such of the enactments specified in Part 2 of that Schedule as are in force in the Cook Islands:
-- (e) the references in subsection (2) of section 2 of that Act to [sections 310](../1961/43-crimes-act-1961.md#DLM330794), [311](../1961/43-crimes-act-1961.md#DLM330795), and [312](../1961/43-crimes-act-1961.md#DLM330796) of the Crimes Act 196 shall be read as references to [sections 263](#DLM183596), [264](#DLM183598), [265](#DLM183700), [268](#DLM183706), and [268B](#DLM183710) of this Act, as the case may require:
+- (e) the references in subsection (2) of section 2 of that Act to [sections 310](../1961/43-crimes-act-1961.md#DLM330794), [311](../1961/43-crimes-act-1961.md#DLM330795), and [312](../1961/43-crimes-act-1961.md#DLM330796) of the Crimes Act 1961 shall be read as references to [sections 263](#DLM183596), [264](#DLM183598), [265](#DLM183700), [268](#DLM183706), and [268B](#DLM183710) of this Act, as the case may require:
 - (f) the references in subsections (3) and (4) of section 5 of that Act (as amended by section 5(2) of the Criminal Justice Amendment Act 1969) to Part 5A of the Criminal Justice Act 1954 and Part 4 of the Mental Health Act 1969 shall be read as references to [sections 591](#DLM185652) and [593](#DLM185657) of this Act, as the case may require:
 - (g) the references in sections 8 and 15 of that Act to the preliminary hearing of an information for an indictable offence shall be read as references to the trial of an offence punishable by the High Court in the ordinary course of its criminal jurisdiction and procedure:
 - (h) the reference in section 8 of that Act to the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) shall be read as a reference to this Act, and the reference in that section (as amended by section 5(2) of the Criminal Justice Amendment Act 1969) to Part 5A of the Criminal Justice Act 1954 shall be construed as a reference to [sections 590](#DLM185650), [592](#DLM185654), and [593](#DLM185657) of this Act:
@@ -5052,7 +5051,7 @@ Any person in lawful custody on any ground whatever in any island forming part o
 
 <a id="DLM184296"></a>
 
-#### 380 Exercise of supplementray jurisdiction
+#### 380 Exercise of supplementary jurisdiction
 
 <details><summary>Amendment history</summary>
 
@@ -8955,19 +8954,19 @@ Judge of the High Court of the Cook Islands \[*or* High Commissioner of the Cook
 
 </details>
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Cook Islands Act 1915. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Cook Islands Act 1915 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
