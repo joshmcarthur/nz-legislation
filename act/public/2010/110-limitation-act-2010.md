@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Limitation Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 1 March 2017
 
 **Assent:** 7 September 2010
 
@@ -90,8 +90,8 @@ In this Act, unless the context otherwise requires,—
 
 **Disputes Tribunal** means—
 
-- (a) a Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunals Act 1988; or
-- (b) a Motor Vehicle Disputes Tribunal exercising under [section 89(1)(b)(iii) or (iv)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188866) of the Motor Vehicle Sales Act 2003 a Disputes Tribunal's jurisdiction under—
+- (a) the Disputes Tribunal established under [section 4](../1988/110-disputes-tribunals-act-1988.md#DLM133619) of the Disputes Tribunal Act 1988; or
+- (b) a Motor Vehicle Disputes Tribunal exercising under [section 89(1)(b)(iii) or (iv)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188866) of the Motor Vehicle Sales Act 2003 the Disputes Tribunal’s jurisdiction under—
   - (i) [section 39](../1993/91-consumer-guarantees-act-1993.md#DLM312853) or [47](../1993/91-consumer-guarantees-act-1993.md#DLM312870) of the Consumer Guarantees Act 1993; or
   - (ii) [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) of the Contractual Remedies Act 1979
 
@@ -144,7 +144,7 @@ In this Act, unless the context otherwise requires,—
 
 **specified court or tribunal** means—
 
-- (a) the High Court, a District Court, a Family Court, or a Disputes Tribunal; or
+- (a) the High Court, the District Court, the Family Court, or a Disputes Tribunal; or
 - (b) the Employment Court, the Environment Court, or the Maori Land Court
 
 **start date**, in relation to a period prescribed by this Act for a claim, means the date—adjusted in accordance with all relevant exceptions and modifications (if any) set out in this Act—on or after which the period starts
@@ -152,6 +152,14 @@ In this Act, unless the context otherwise requires,—
 **trust** and **trustee** have the same meanings respectively as in the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as for the time being extended by any other enactment.
 
 1950 No 65 [ss 2(1), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **Disputes Tribunal** paragraph (a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4 **Disputes Tribunal** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4 **specified court or tribunal** paragraph (a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
 
 <a id="DLM2033190"></a>
 
@@ -276,7 +284,13 @@ Every defence prescribed by this Act—
 
 #### 13 Damages as well as, or in substitution for, injunction or specific performance
 
-Nothing in [section 11](#DLM2033200) applies to damages under [section 16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908.
+Nothing in [section 11](#DLM2033200) applies to damages under [section 13](../2016/48-senior-courts-act-2016.md#DLM5759319) of the Senior Courts Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM2033207"></a>
 
@@ -1149,8 +1163,6 @@ Item relating to the Limitation Act 1950 in [Schedule 4](../1996/99-arbitration-
 >
 > 1976 No 65 s 406
 
-.
-
 <a id="DLM2033294"></a>
 
 #### Civil Aviation Act 1990 (1990 No 98)
@@ -1196,8 +1208,6 @@ Item relating to the Limitation Act 1950 in [Schedule 4](../1996/99-arbitration-
 >
 > 1908 No 34 s 37
 
-.
-
 <a id="DLM2033299"></a>
 
 #### Customs and Excise Act 1996 (1996 No 27)
@@ -1212,8 +1222,6 @@ Insert before [section 275](https://github.com/joshmcarthur/nz-legislation/blob/
 > - (b) any other enactment that prescribes a limitation period or other limitation defence.
 >
 > 1950 No 65 proviso to s 32
-
-.
 
 Item relating to the Limitation Act 1950 in [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): omit.
 
@@ -1393,8 +1401,6 @@ Item relating to the Limitation Act 1950 in [Schedule 4](../1957/87-summary-proc
 >
 > 1976 No 65 s 406
 
-.
-
 <a id="DLM2033320"></a>
 
 #### Te Ture Whenua Maori Act 1993 (1993 No 4)
@@ -1408,8 +1414,6 @@ Item relating to the Limitation Act 1950 in [Schedule 4](../1957/87-summary-proc
 > (2) This section overrides the Limitation Act 2010 and all other enactments that impose on claims a limitation period or other limitation defence.
 >
 > 1953 No 94 s 458
-
-.
 
 [Sections 360](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293023) and [361](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293024): repeal.
 
@@ -1442,5 +1446,9 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
