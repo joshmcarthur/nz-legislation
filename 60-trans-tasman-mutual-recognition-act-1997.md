@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 7 March 2017
 
 **Assent:** 20 August 1997
 
@@ -1725,7 +1725,7 @@ Explosives Act 1957, to the extent that it deals with any requirement described 
 
 [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115), to the extent that it deals with any requirement described in [section 10(2)](#DLM411288) applicable to the sale of any protected New Zealand object (within the meaning of the Protected Objects Act 1975)
 
-[Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md), to the extent that it deals with any requirement described in [section 10(2)](#DLM411288) applicable to the sale of any radioactive material (within the meaning of the Radiation Protection Act 1965)
+[Radiation Safety Act 2016](../2016/6-radiation-safety-act-2016.md#DLM6339500), to the extent that it deals with any requirement described in [section 10(2)](#DLM411288) applicable to the sale of any radioactive material (within the meaning of [section 5(1)](../2016/6-radiation-safety-act-2016.md#DLM6339526) of the Radiation Safety Act 2016)
 
 Radiocommunications Regulations 2001, [regulation 32](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md#DLM71579), to the extent that it deals with any requirement described in [section 10(2)](#DLM411288) applicable to radiocommunications equipment
 
@@ -1744,6 +1744,7 @@ to the extent that it deals with any requirement described in [section 10(2)](#D
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Schedule 2: amended, on 30 April 2010, by [regulation 3](../../../secondary-legislation/pco-drafted/2010/85-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions.md#DLM2840958) of the Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions) Regulations 2010 (SR 2010/85).
 - Schedule 2: amended, on 1 May 2009, by [regulation 3(2)](../../../secondary-legislation/pco-drafted/2009/71-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions-and.md#DLM1933806) of the Trans-Tasman Mutual Recognition (Changes to Permanent and Special Exemptions and Special Exemptions Extension) Regulations 2009 (SR 2009/71).
 - Schedule 2: amended, on 1 November 2006, by [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605) of the Protected Objects Amendment Act 2006 (2006 No 37).
@@ -1799,6 +1800,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Radiation Safety Act 2016 (2016 No 6): [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763)
 
 Trade (Safeguard Measures) Act 2014 (2014 No 66): [section 31](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587491)
 
