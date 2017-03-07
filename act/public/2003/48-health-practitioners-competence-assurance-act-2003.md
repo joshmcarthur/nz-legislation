@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 7 March 2017
 
 **Assent:** 18 September 2003
 
@@ -1210,6 +1210,10 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 
 (5) The Director-General of Health may from time to time, by notice in the *Gazette*, state requirements relating to the form, content, and quality standards of an application under subsection (1); and such requirements may, without limitation, require statements in the application to be verified by statutory declaration.
 
+2022-09-22
+
+[Health Practitioners (Protected Quality Assurance Activity—SATURN) Notice 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/270-health-practitioners-protected-quality-assurance-activitysaturn-notice-2017.md) [Health Practitioners (Protected Quality Assurance Activity—ANZGOSA Audit) Notice 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/271-health-practitioners-protected-quality-assurance-activityanzgosa-audit-notice.md) [Health Practitioners (Protected Quality Assurance Activity—Royal Australian and New Zealand College of Obstetricians and Gynaecologists Practice Visit Programme) Notice 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/272-health-practitioners-protected-quality-assurance-activityroyal-australian-and.md) [Health Practitioners (Protected Quality Assurance Activity—New Zealand Family Planning Association Incorporated) Notice 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/273-health-practitioners-protected-quality-assurance-activitynew-zealand-family.md)
+
 2018-04-02
 
 [Health Practitioners (Quality Assurance Activity—Anaesthesia Auckland Limited) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/98-health-practitioners-quality-assurance-activityanaesthesia-auckland-limited.md) [Health Practitioners (Quality Assurance Activities—Boulcott Hospital) Notice 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/99-health-practitioners-quality-assurance-activitiesboulcott-hospital-notice-2013.md)
@@ -1564,7 +1568,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
   - (ix) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
   - (x) the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
   - (xi) the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
-  - (xii) the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md).
+  - (xii) the [Radiation Safety Act 2016](../2016/6-radiation-safety-act-2016.md#DLM6339500).
 
 1995 No 95 s 85
 
@@ -1573,6 +1577,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 - Section 67(b)(i): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 67(b)(iv): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 67(b)(vii): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+- Section 67(b)(xii): replaced, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 
 </details>
 
@@ -2215,7 +2220,7 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
   - (ix) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
   - (x) the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
   - (xi) the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
-  - (xii) the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md); or
+  - (xii) the [Radiation Safety Act 2016](../2016/6-radiation-safety-act-2016.md#DLM6339500); or
   - (xiii) this Act; or
 - (b) has been entered by any court in New Zealand or elsewhere for an offence punishable by imprisonment for a term of 3 months or longer.
 
@@ -2230,6 +2235,7 @@ The provisions set out in [Schedule 1](#DLM205210) apply to the Tribunal and its
 - Section 100(2)(a)(i): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 100(2)(a)(iv): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 100(2)(a)(vii): amended, on 1 November 2008, pursuant to [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+- Section 100(2)(a)(xii): replaced, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 
 </details>
 
@@ -5592,6 +5598,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2016 (2016 No 104): [Part 15](../2016/104-statutes-amendment-act-2016.md#DLM6623821)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Radiation Safety Act 2016 (2016 No 6): [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
