@@ -9,9 +9,9 @@ assent: "1979-11-14"
 
 # Carriage of Goods Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/43-carriage-of-goods-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/43-carriage-of-goods-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/43/en/2014-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/43-carriage-of-goods-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1979/43-carriage-of-goods-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/43/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 June 2014
+**Version as at:** 7 March 2017
 
 **Assent:** 14 November 1979
 
@@ -595,9 +595,15 @@ Subject, in the case of a contract for carriage by sea, to section 11 of the Sea
 
 #### 30 Certain other Acts not affected
 
-Nothing in this Act shall limit or affect any of the provisions of the Explosives Act 1957, the Restricted Drugs Act 1960, the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md), the Dangerous Goods Act 1974, or any other enactment relating to goods of a particular nature or class; and in any case where any of the provisions of this Act are inconsistent with any of the provisions of any such other enactment, the provisions of that other enactment shall prevail.
+Nothing in this Act shall limit or affect any of the provisions of the Explosives Act 1957, the Restricted Drugs Act 1960, the [Radiation Safety Act 2016](../2016/6-radiation-safety-act-2016.md#DLM6339500), the Dangerous Goods Act 1974, or any other enactment relating to goods of a particular nature or class; and in any case where any of the provisions of this Act are inconsistent with any of the provisions of any such other enactment, the provisions of that other enactment shall prevail.
 
 1967 No 151 s 44
+
+<details><summary>Amendment history</summary>
+
+- Section 30: amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
+
+</details>
 
 <a id="DLM34086"></a>
 
@@ -684,6 +690,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Radiation Safety Act 2016 (2016 No 6): [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763)
 
 [Carriage of Goods Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/147-carriage-of-goods-amendment-act-2013.md) (2013 No 147)
 
