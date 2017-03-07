@@ -2,6 +2,7 @@
 title: "Radiation Protection Amendment Regulations 1998"
 work: "secondary-legislation/pco-drafted/1998/354"
 number: "SR 1998/354"
+made: "1998-11-16"
 gazetted: "1998-11-19"
 ---
 
@@ -9,9 +10,17 @@ gazetted: "1998-11-19"
 
 # Radiation Protection Amendment Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/354-radiation-protection-amendment-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/354-radiation-protection-amendment-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/354-radiation-protection-amendment-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/354/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/354-radiation-protection-amendment-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/354-radiation-protection-amendment-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/354-radiation-protection-amendment-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/354/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 These regulations are administered in the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Radiation Protection Amendment Regulations 1998: revoked, on 7 March 2017, pursuant to [section 97(c)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339756) of the Radiation Safety Act 2016 (2016 No 6).
+
+</details>
 
 PURSUANT to section [31(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following order.
 
@@ -87,6 +96,20 @@ In addition, a further fee of $180 is prescribed for applications likely to be r
 
 All fees are inclusive of goods and services tax.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 19 November 1998.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Radiation Protection Amendment Regulations 1998 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Radiation Safety Act 2016 (2016 No 6) : [section 97(c)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339756)
