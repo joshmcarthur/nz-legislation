@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 7 March 2017
 
 **Assent:** 3 September 2012
 
@@ -311,7 +311,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **publicly notifiable activity** means a discretionary activity other than emergency dumping or a non-notified activity
 
-**radioactive waste or other radioactive matter** means any waste or other matter that contains any radioactive material within the meaning of the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md)
+**radioactive waste or other radioactive matter** means any waste or other matter that contains any radioactive material within the meaning of the [Radiation Safety Act 2016](../2016/6-radiation-safety-act-2016.md#DLM6339500)
 
 **regional council**—
 
@@ -396,6 +396,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - Section 4(1) **protected customary rights group**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **publicly notifiable activity**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **radioactive waste or other radioactive matter**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **radioactive waste or other radioactive matter**: amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 4(1) **ship**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **structure** paragraph (b): replaced, on 31 October 2015, by [section 5(5)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **toxic or hazardous waste**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -5087,6 +5088,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
+
+Radiation Safety Act 2016 (2016 No 6): [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
