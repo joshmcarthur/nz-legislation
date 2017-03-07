@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 7 March 2017
 
 **Assent:** 23 October 1981
 
@@ -362,7 +362,7 @@ and **sale** has a corresponding meaning
 - (c) does not include—
   - (i) a medical device; or
   - (ii) any food within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981; or
-  - (iii) any radioactive material within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Radiation Protection Act 1965; or
+  - (iii) any radioactive material within the meaning of [section 5(1)](../2016/6-radiation-safety-act-2016.md#DLM6339526) of the Radiation Safety Act 2016; or
   - (iv) any animal food in which a medicine (within the meaning of paragraph (a) or (b)) is incorporated; or
   - (v) any animal remedy; or
   - (vi) any substance or article of a kind or belonging to a class that is declared by regulations not to be a medicine for the purposes of this Act.
@@ -412,6 +412,7 @@ Medicines Act 1968 s 130(1), (3), (5), (7) (UK)
 <details><summary>Amendment history</summary>
 
 - Section 3(1): replaced, on 1 July 2014, by [section 5(1)](../2013/141-medicines-amendment-act-2013.md#DLM4096143) of the Medicines Amendment Act 2013 (2013 No 141).
+- Section 3(1)(c)(iii): amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 3(2): repealed, on 1 July 2014, by [section 5(1)](../2013/141-medicines-amendment-act-2013.md#DLM4096143) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 3(3) **pharmacy-only medicine**: substituted, on 22 October 2003, by [section 4(1)](../2003/84-medicines-amendment-act-no-3-2003.md#DLM217678) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 3(3) **prescription medicine**: replaced, on 1 July 2014, by [section 5(3)](../2013/141-medicines-amendment-act-2013.md#DLM4096143) of the Medicines Amendment Act 2013 (2013 No 141).
@@ -1617,7 +1618,7 @@ Medicines Act 1968 s 28, Schedule 2 (UK)
 
 (1) For the purposes of this section,—
 
-- (a) the term **medical device** includes an irradiating apparatus within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Radiation Protection Act 1965:
+- (a) the term **medical device** includes an irradiating apparatus within the meaning of [section 5(1)](../2016/6-radiation-safety-act-2016.md#DLM6339526) of the Radiation Safety Act 2016:
 - (b) a medical device is unsafe if the use of that device may be injurious to the health of the person using it or the person in respect of whom it is used:
 - (c) 2 or more medical devices shall be deemed to be of the same kind, notwithstanding any minor differences or any difference in any name, if they are—
   - (i) substantially similar to one another; and
@@ -1643,6 +1644,7 @@ Medicines Act 1968 s 28, Schedule 2 (UK)
 
 <details><summary>Amendment history</summary>
 
+- Section 38(1)(a): amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 38(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4307,6 +4309,8 @@ Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82):
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Medicines (Deferral of Expiry of Part 7A) Order 2016 (LI 2016/186): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/186-medicines-deferral-of-expiry-of-part-7a-order-2016.md)
+
+Radiation Safety Act 2016 (2016 No 6): [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
