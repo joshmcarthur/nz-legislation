@@ -2,6 +2,7 @@
 title: "Radiation Protection (Appeals) Regulations 1974"
 work: "secondary-legislation/pco-drafted/1974/319"
 number: "SR 1974/319"
+made: "1974-12-16"
 gazetted: "1974-12-19"
 ---
 
@@ -9,11 +10,33 @@ gazetted: "1974-12-19"
 
 # Radiation Protection (Appeals) Regulations 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/319-radiation-protection-appeals-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/319-radiation-protection-appeals-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/319-radiation-protection-appeals-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/319/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/319-radiation-protection-appeals-regulations-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1974/319-radiation-protection-appeals-regulations-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1974/319-radiation-protection-appeals-regulations-1974.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1974/319/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Health Department.
+**Version as at:** 7 March 2017
 
-PURSUANT to the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Denis Blundell, Governor-General
+
+**Order in Council**
+
+At the Government House at Wellington this 16th day of December 1974
+
+Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Radiation Protection (Appeals) Regulations 1974: revoked, on 7 March 2017, by [section 97(b)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339756) of the Radiation Safety Act 2016 (2016 No 6).
+
+</details>
+
+Pursuant to the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+
+**Regulations**
 
 <a id="DLM45647"></a>
 
@@ -27,7 +50,7 @@ PURSUANT to the [Radiation Protection Act 1965](https://github.com/joshmcarthur/
 
 #### 2 Interpretation
 
-In these regulations, the expression **the Act** means the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md).
+In these regulations, the expression the **Act** means the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md).
 
 <a id="DLM45650"></a>
 
@@ -35,11 +58,11 @@ In these regulations, the expression **the Act** means the [Radiation Protection
 
 Where the Director-General—
 
-- (a) Refuses to grant any person a licence under section [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act; or
-- (b) Grants any such licence subject to any conditions, or varies, adds to, or revokes any condition so imposed, under section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act; or
-- (c) Makes any decision adverse to an applicant for a licence in respect of any provision of section [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act; or
-- (d) Cancels or suspends any such licence under section [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act; or
-- (e) Refuses to grant a renewal of any such licence under section [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act,—
+- (a) refuses to grant any person a licence under [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act; or
+- (b) grants any such licence subject to any conditions, or varies, adds to, or revokes any condition so imposed, under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act; or
+- (c) makes any decision adverse to an applicant for a licence in respect of any provision of [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act; or
+- (d) cancels or suspends any such licence under [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act; or
+- (e) refuses to grant a renewal of any such licence under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act,—
 
 the Director-General shall forthwith give notice in writing of his decision and of the reasons therefor to the applicant for the licence or the licensee, as the case may be.
 
@@ -47,7 +70,7 @@ the Director-General shall forthwith give notice in writing of his decision and 
 
 #### 4 Notice of appeal and of name of assessor appointed by appellant
 
-Where the applicant for the licence or the licensee to whom that notice is given wishes to appeal from the decision to which the notice relates, he shall, within the time prescribed by subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of section 23 of the Act, give to the Minister notice of appeal in the form in the [Schedule](#DLM45668) hereto, and shall specify therein the name of the person whom he has appointed to act as assessor on his behalf on the Board of Appeal, and that assessor shall give in writing his consent to act.
+Where the applicant for the licence or the licensee to whom that notice is given wishes to appeal from the decision to which the notice relates, he shall, within the time prescribed by subsection (1) of [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act, give to the Minister notice of appeal in the form in the [Schedule](#DLM45668), and shall specify therein the name of the person whom he has appointed to act as assessor on his behalf on the Board of Appeal, and that assessor shall give in writing his consent to act.
 
 <a id="DLM45652"></a>
 
@@ -57,45 +80,83 @@ The assessor to be appointed on behalf of the Director-General on the Board of A
 
 <a id="DLM45653"></a>
 
-#### 6 Notice of names of assessor appointed by Director-General and of presiding Magistrate
+#### 6 Notice of names of assessor appointed by Director-General and of presiding District Court Judge
 
-Within 31 days after receiving the notice of appeal, the Minister shall inform the appellant of the name of the person appointed to act as assessor on behalf of the Director-General on the Board of Appeal and of the name of the Magistrate who will be a member and the Chairman of the Board of Appeal, and shall at the same time send to the Magistrate a copy of the decision of the Director-General and of the notice of appeal.
+Within 31 days after receiving the notice of appeal, the Minister shall inform the appellant of the name of the person appointed to act as assessor on behalf of the Director-General on the Board of Appeal and of the name of the District Court Judge who will be a member and the Chairman of the Board of Appeal, and shall at the same time send to the District Court Judge a copy of the decision of the Director-General and of the notice of appeal.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Regulation 6: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM45654"></a>
 
-#### 7 Power of another Magistrate to act
+#### 7 Power of another District Court Judge to act
 
-If by reason of death, sickness, resignation, absence, or any other cause the Magistrate named as provided by regulation [6](#DLM45653) of these regulations is unable to perform the preliminary duties hereinafter referred to, or is not present at the time and place fixed for the hearing of the appeal, any other Magistrate may act in the place of the Magistrate so named, and, if no other Magistrate is available for the hearing of the appeal, the assessors may from time to time adjourn the hearing for such period not exceeding 14 days and to such place as they think fit.
+If by reason of death, sickness, resignation, absence, or any other cause the District Court Judge named as provided by [regulation 6](#DLM45653) is unable to perform the preliminary duties hereinafter referred to, or is not present at the time and place fixed for the hearing of the appeal, any other District Court Judge may act in the place of the District Court Judge so named, and, if no other District Court Judge is available for the hearing of the appeal, the assessors may from time to time adjourn the hearing for such period not exceeding 14 days and to such place as they think fit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7 heading: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Regulation 7: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM45655"></a>
 
 #### 8 Appointment of other assessors
 
-If by reason of death, sickness, or any other cause any assessor appointed as aforesaid is not able to be present at the time and place fixed for the hearing of the appeal, the Director-General or the appellant, as the case may be, shall either at the hearing or previously thereto make a fresh appointment of an assessor and give notice in writing thereof forthwith to the Magistrate and to the other party, and the Magistrate may adjourn the hearing of the appeal for such period not exceeding 14 days as he thinks fit.
+If by reason of death, sickness, or any other cause any assessor appointed as aforesaid is not able to be present at the time and place fixed for the hearing of the appeal, the Director-General or the appellant, as the case may be, shall either at the hearing or previously thereto make a fresh appointment of an assessor and give notice in writing thereof forthwith to the District Court Judge and to the other party, and the District Court Judge may adjourn the hearing of the appeal for such period not exceeding 14 days as he thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM45656"></a>
 
 #### 9 Place and time of hearing
 
-The Board of Appeal shall hear and determine the appeal at such convenient place and time as may be decided by the Magistrate.
+The Board of Appeal shall hear and determine the appeal at such convenient place and time as may be decided by the District Court Judge.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM45657"></a>
 
 #### 10 Notice of place and time of hearing
 
-The Magistrate shall cause at least 7 days' previous notice of the place and time of the hearing to be given to the assessors, the Director-General, and the appellant.
+The District Court Judge shall cause at least 7 days' previous notice of the place and time of the hearing to be given to the assessors, the Director-General, and the appellant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM45658"></a>
 
 #### 11 Evidence
 
-The Board of Appeal may, in its discretion, receive any evidence it thinks fit (whether on oath or otherwise), and may act on any statement, document, information, or matter which in the opinion of the Board of Appeal may assist it to deal with the matters before it, whether the same would be legally admissible in a Court of law or not.
+The Board of Appeal may, in its discretion, receive any evidence it thinks fit (whether on oath or otherwise), and may act on any statement, document, information, or matter which in the opinion of the Board of Appeal may assist it to deal with the matters before it, whether the same would be legally admissible in a court of law or not.
 
 <a id="DLM45659"></a>
 
 #### 12 Procedure
 
-In matters not expressly provided for in the Act or by these regulations, the Board of Appeal shall follow such procedure as the Magistrate may determine.
+In matters not expressly provided for in the Act or by these regulations, the Board of Appeal shall follow such procedure as the District Court Judge may determine.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM45660"></a>
 
@@ -119,13 +180,25 @@ If the appellant or his representative appears at the hearing, the evidence shal
 
 #### 16 Decision of Board of Appeal
 
-The order made by the Board of Appeal in respect of the appeal shall be in writing signed by the Magistrate and at least one of the assessors. A copy of the order shall be given to the appellant and a copy shall also be given to the Director-General, who shall forthwith give effect to the order.
+The order made by the Board of Appeal in respect of the appeal shall be in writing signed by the District Court Judge and at least 1 of the assessors. A copy of the order shall be given to the appellant and a copy shall also be given to the Director-General, who shall forthwith give effect to the order.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM45664"></a>
 
 #### 17 Costs
 
-The costs that may be allowed by the Board of Appeal under subsection [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of section 23 of the Act may include allowances to witnesses at a rate not exceeding the scale of allowances to witnesses for the time being in force under the [Magistrates' Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md).
+The costs that may be allowed by the Board of Appeal under subsection (4) of [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Act may include allowances to witnesses at a rate not exceeding the scale of allowances to witnesses for the time being in force under the District Courts Act 1947.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: amended, on 1 April 1980, pursuant to [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+
+</details>
 
 <a id="DLM45665"></a>
 
@@ -137,28 +210,52 @@ Any notice required by these regulations to be given to any person may be given 
 
 #### 19 Revocation
 
-The Radioactive Substances Appeals Regulations 1954 (footnote: SR 1954/69) are hereby revoked.
+The Radioactive Substances Appeals Regulations 1954 (SR 1954/69) are hereby revoked.
 
 <a id="DLM45668"></a>
 
 ## Schedule Notice of appeal
 
-Reg [4](#DLM45651)
+[r 4](#DLM45651)
 
-![Image](319-radiation-protection-appeals-regulations-1974/reg_nzl_pub.1974_319_end_sch_frm.2_gph.3_v1.jpg) To the Minister of Health Take notice that I, ...... of ....... hereby appeal under section 23 of the Radiation Protection Act 1965 against the decision of the Director-General of Health conveyed to me by letter dated the...... day of...... 19.... I make my appeal on the following grounds:...... And I hereby appoint...... of...... as assessor on my behalf for the purposes of this appeal. Dated at...... this...... day of...... 19.... Signature of Appellant:...... I hereby consent to act as assessor for the purposes of this appeal. Signature of Assessor:.......
+**To** the Minister of Health
 
-P G MILLEN,
+Take notice that I, \[*full name, address*\] hereby appeal under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Radiation Protection Act 1965 against the decision of the Director-General of Health conveyed to me by letter dated \[*date*\].
 
-Clerk of the Executive Council.
+I make my appeal on the following grounds: \[*specify*\].
 
-<a id="DLM45672"></a>
+And I hereby appoint \[*full name, address*\] as assessor on my behalf for the purposes of this appeal.
 
-## Explanatory note
+Dated at \[*place, date*\]
 
-*This note is not part of the regulations, but is intended to indicate their general effect*.
+Signature of appellant:
 
-These regulations provide for the procedure on appeals from decisions of the Director-General of Health under the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md).
+I hereby consent to act as assessor for the purposes of this appeal.
 
-Issued under the authority of the Regulations Act 1936.
+Signature of assessor:
+
+P G Millen,<br>Clerk of the Executive Council.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 19 December 1974.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Radiation Protection (Appeals) Regulations 1974 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Radiation Safety Act 2016 (2016 No 6): [section 97(b)](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339756)
+
+District Courts Amendment Act 1979 (1979 No 125): [sections 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md), [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
