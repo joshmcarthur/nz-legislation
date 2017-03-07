@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/388/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2016
+**Version as at:** 7 March 2017
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003
 
@@ -83,14 +83,22 @@ In these regulations, unless the context otherwise requires,—
 
 **public health acute services** has the same meaning as in [regulation 4](../2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md#DLM116613) of the Injury Prevention, Rehabilitation, and Compensation (Public Health Acute Services) Regulations 2002
 
-**radiologist** means a medical practitioner who holds a licence, appropriate to the treatment for which payment is sought, under the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md)
+**radiologist** means —
+
+- (a) a medical practitioner who is registered in the diagnostic and interventional radiology scope of practice by the Medical Council of New Zealand; or
+- (b) a medical practitioner who—
+  - (i) is registered in a general scope of practice by the Medical Council of New Zealand; and
+  - (ii) holds a licence under the [Radiation Safety Act 2016](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339500) to use X-ray equipment for the purposes of radiology; or
+- (c) a medical practitioner who—
+  - (i) is registered in the general practice vocational scope of practice by the Medical Council of New Zealand; and
+  - (ii) holds a licence under the [Radiation Safety Act 2016](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339500) to use X-ray equipment for the purposes of general practice
 
 **recognised branch of medicine** means any of the following branches of medicine:
 
 - (a) anaesthetics:
 - (b) cardiothoracic surgery:
 - (c) dermatology:
-- (d) diagnostic radiology:
+- (d) diagnostic and interventional radiology:
 - (e) emergency medicine:
 - (f) general surgery:
 - (g) internal medicine:
@@ -122,7 +130,8 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 3 **Act**: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Regulation 3 **nurse**: revoked, on 19 September 2004, by [regulation 3(1)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287584) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
-- Regulation 3 **radiologist**: amended, on 19 September 2004, by [regulation 3(2)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287584) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
+- Regulation 3 **radiologist**: replaced, on 7 March 2017, by [section 99](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
+- Regulation 3 **recognised branch of medicine** paragraph (d): replaced, on 7 March 2017, by [section 99](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Regulation 3 **registered specialist**: revoked, on 19 September 2004, by [regulation 3(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287584) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 3 **scope of practice**: inserted, on 19 September 2004, by [regulation 3(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287584) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
 - Regulation 3 **specialist**: inserted, on 19 September 2004, by [regulation 3(3)](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287584) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
@@ -273,14 +282,11 @@ In these regulations, unless the context otherwise requires,—
 
 (1) This regulation applies to the treatments specified in the [Schedule](#DLM236570) under the heading “Radiologists' costs”.
 
-(2) If a claimant receives treatment from a radiologist, the Corporation is liable to pay—
-
-- (a) the amount specified for the treatment, if the radiologist's scope of practice includes the branch of medicine known as diagnostic radiology; or
-- (b) in any other case, 60% of the amount specified for the treatment.
+(2) If a claimant receives treatment from a radiologist whose scope of practice includes the branch of medicine known as diagnostic and interventional radiology, the Corporation is liable to pay the amount specified for the treatment.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(2)(a): amended, on 19 September 2004, by [regulation 4](../2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md#DLM287589) of the Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004 (SR 2004/318).
+- Regulation 12(2): replaced, on 7 March 2017, by [section 99](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 
 </details>
 
@@ -978,6 +984,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2016](../2016/236-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#DLM6977945) (LI 2016/236)
+
+Radiation Safety Act 2016 (2016 No 6): [section 99](../../../act/public/2016/6-radiation-safety-act-2016.md#DLM6339763)
 
 [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2015](../2015/81-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md#DLM6454816) (LI 2015/81)
 
