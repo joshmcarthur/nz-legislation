@@ -9,11 +9,19 @@ assent: "2016-09-14"
 
 # Child Protection (Child Sex Offender Government Agency Registration) Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2016-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2017-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 March 2017
 
 **Assent:** 14 September 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the New Zealand Police.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -96,15 +104,26 @@ In this Act, unless the context otherwise requires,—
 
 **registration order** means an order imposed by a court under [section 9](#DLM6463978)
 
+**release conditions** has the meaning given in [section 4](../2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002
+
 **relevant personal information** means the information specified in [section 16(1)](#DLM6463991)
 
 **reporting obligations**, in relation to a registrable offender, means the obligations imposed on the person by [subpart 2](#DLM6463984) of Part 2
 
 **reporting period** means the period, as determined under [sections 34 to 38](#DLM6464016), during which a registrable offender must comply with the offender’s reporting obligations
 
+**sentence expiry date** has the meaning given in [section 4](../2002/10-parole-act-2002.md#DLM137641) of the Parole Act 2002
+
 **specified agency** has the meaning given in [section 43(2)](#DLM6464026)
 
 **telecommunications service** has the meaning given in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **release conditions**: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 4](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146414) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Section 4 **sentence expiry date**: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 4](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146414) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+
+</details>
 
 <a id="DLM6775606"></a>
 
@@ -147,12 +166,20 @@ Child Protection (Offenders Registration) Act 2000 ss 3A(1), (4), 3B (NSW); Sex 
 
 #### 8 Who is a corresponding registrable offender?
 
-A **corresponding registrable offender** is a person who has been convicted of a corresponding offence in a foreign jurisdiction and,—
+A **corresponding registrable offender** is a person who, as a consequence of a conviction in a foreign jurisdiction for a corresponding offence,—
 
-- (a) in respect of that offence, has been sentenced to imprisonment; or
-- (b) as a consequence, has been required to report in that jurisdiction information about himself or herself to a person or body exercising functions substantially similar to those of the Commissioner under this Act, and to keep that information current for a particular period (and would, if the person were currently in that jurisdiction, still be required to report that information).
+- (a) has been sentenced to imprisonment; or
+- (b) has been required to report in that jurisdiction information about himself or herself to a person or body exercising functions substantially similar to those of the Commissioner under this Act, and to keep that information current for a particular period (and would, if the person were currently in that jurisdiction, still be required to report that information).
 
 Child Protection (Offenders Registration) Act 2000 s 19BB(1), (4) (NSW)
+
+<details><summary>Amendment history</summary>
+
+- Section 8: amended (with effect on 14 October 2016), on 8 March 2017, by [section 5(1)](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146419) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Section 8(a): amended (with effect on 14 October 2016), on 8 March 2017, by [section 5(2)](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146419) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Section 8(b): amended (with effect on 14 October 2016), on 8 March 2017, by [section 5(3)](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146419) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+
+</details>
 
 ### Registration orders
 
@@ -160,7 +187,9 @@ Child Protection (Offenders Registration) Act 2000 s 19BB(1), (4) (NSW)
 
 #### 9 Court may make registration order
 
-(1) If a court convicts a person of a qualifying offence and imposes a non-custodial sentence in respect of that offence, the court may order that the person must be placed on the register and must comply with the reporting obligations of this Act.
+(1) If a court imposes on a person a non-custodial sentence in respect of a conviction for a qualifying offence, the court may order that the person must be placed on the register and must comply with the reporting obligations of this Act.
+
+(1A) For the purposes of subsection (1), the date on which the person was charged with the offence is irrelevant.
 
 (2) A court may make an order under this section (a **registration order**) only if the court is satisfied that the person poses a risk to the lives or sexual safety of 1 or more children, or of children generally.
 
@@ -184,6 +213,13 @@ Child Protection (Offenders Registration) Act 2000 s 19BB(1), (4) (NSW)
 (6) The provisions of [subparts 4](../2011/81-criminal-procedure-act-2011.md#DLM3360417) and [12](../2011/81-criminal-procedure-act-2011.md#DLM3360509) of Part 6 of the Criminal Procedure Act 2011, so far as they are applicable and with the necessary modifications, apply to an appeal in respect of a registration order.
 
 Child Protection (Offenders Registration) Act 2000 s 3D(1), (2) (NSW)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended (with effect on 14 October 2016), on 8 March 2017, by [section 6(1)](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146420) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Section 9(1A): inserted (with effect on 14 October 2016), on 8 March 2017, by [section 6(2)](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146420) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+
+</details>
 
 <a id="DLM6463980"></a>
 
@@ -1051,7 +1087,7 @@ The Governor-General may, by Order in Council, make regulations for any of the f
 
 #### 56 Corrections Act 2004 amended
 
-[Sections 57](../2004/50-corrections-act-2004.md#DLM295472) and [58](../2004/50-corrections-act-2004.md#DLM295473) amend the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848).
+[Sections 57](#DLM6464044) and [58](#DLM6464045) amend the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848).
 
 2016-10-14
 
@@ -1121,36 +1157,102 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
 
 #### 1 Retrospective application
 
-(1) This Act applies to registrable offenders who, on the date this Act comes into force, are, in respect of a qualifying offence,—
+(1) This clause applies to a person who, on 14 October 2016, is, in respect of a qualifying offence,—
 
 - (a) serving, in custody, the sentence of imprisonment that was imposed for that offence; or
-- (b) serving, on parole or other form of conditional release from custody, the sentence of imprisonment that was imposed for that offence; or
-- (c) subject to an extended supervision order or an interim supervision order following that sentence; or
-- (d) subject to a public protection order or an interim detention order following that sentence.
+- (b) serving, on parole or on release from custody on release conditions, the sentence of imprisonment that was imposed for that offence; or
+- (c) subject to an extended supervision order or an interim supervision order following the sentence of imprisonment that was imposed for that offence; or
+- (d) subject to a public protection order or an interim detention order following the sentence of imprisonment that was imposed for that offence; or
+- (e) no longer serving the sentence of imprisonment that was imposed for that offence, but still subject to release conditions following the sentence expiry date of that sentence.
 
-(2) This Act also applies to registrable offenders who, on the date this Act comes into force,—
+(2) This clause applies to a person who—
 
-- (a) are residents of New Zealand or have demonstrated an intention to remain in New Zealand for 30 days or longer; and
-- (b) satisfy the definition of corresponding registrable offender in [section 8](#DLM6463975) (the relevant conviction for a corresponding offence being one that occurred before the date on which this Act comes into force).
+- (a) was convicted before 14 October 2016 of a qualifying offence; and
+- (b) on or after 14 October 2016, in respect of that conviction,—
+  - (i) was or is sentenced to imprisonment; or
+  - (ii) was or is sentenced to a non-custodial sentence and made subject to a registration order.
 
-(3) As soon as practicable after this Act comes into force, the chief executive of the Department of Corrections must cause written notice to be given to every registrable offender referred to in subclause (1)(a) of—
+(3) This clause applies to a person who—
+
+- (a) was convicted before 14 October 2016 of a corresponding offence in a foreign jurisdiction; and
+- (b) as a consequence of that conviction, on or after 14 October 2016,—
+  - (i) was or is sentenced to imprisonment; or
+  - (ii) was or is required to report in that jurisdiction information about himself or herself to a person or body performing functions substantially similar to those of the Commissioner under this Act, and to keep that information current for a particular period (and would, if the person were currently in that jurisdiction, still be required to report that information); or
+  - (iii) was or is deported from that jurisdiction.
+
+(4) A person to whom this clause applies—
+
+- (a) is a registrable offender for the purposes of [section 7(1)](#DLM6463973) and this schedule (if subclause (1) or (2) applies); and
+- (b) is a corresponding registrable offender for the purposes of [section 8](#DLM6463975) and a registrable offender for the purposes of [section 7(2)](#DLM6463973) and this schedule (if subclause (3) applies); and
+- (c) is subject to all other provisions of this Act with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 1: replaced (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+
+</details>
+
+<a id="DLM7156405"></a>
+
+#### 2 Notices to be given
+
+(1) As soon as practicable after 14 October 2016, the chief executive of the Department of Corrections must cause written notice to be given to every registrable offender referred to in [clause 1(1)(a)](#DLM6747700) of—
 
 - (a) the offender’s reporting obligations; and
 - (b) the penalties for failing to comply with those obligations.
 
-(4) As soon as practicable after this Act comes into force, the Commissioner must cause written notice to be given to every registrable offender referred to in subclauses (1)(b), (c), and (d) and (2) of—
+(2) Before, or as soon as practicable after, 13 March 2017, the Commissioner must cause written notice to be given to every registrable offender referred to in [clause 1(1)(b) to (e)](#DLM6747700) of—
 
 - (a) the offender’s reporting obligations; and
 - (b) the penalties for failing to comply with those obligations.
 
-(5) A registrable offender referred to in subclause (1)(b), (c), and (d) or (2) must make an initial report to the Commissioner of all relevant personal information within 72 hours of receiving notice under subclause (4), or within such longer period as may be specified in the notice.
+(3) Before, or as soon as practicable after, 13 March 2017, the Commissioner must cause written notice to be given to every registrable offender referred to in [clause 1(2) and (3)](#DLM6747700) who has not already been given notice under [section 12](#DLM6463986), [14](#DLM6463988), or [15](#DLM6463989) of—
 
-(6) Despite [section 34](#DLM6464016), in the case of a registrable offender referred to in subclause (1)(b), (c), and (d) or (2),—
+- (a) the offender’s reporting obligations; and
+- (b) the penalties for failing to comply with those obligations.
 
-- (a) the offender’s reporting obligations begin when the offender receives notice under subclause (4); and
-- (b) for the purpose of calculating the length of the reporting period, the offender’s reporting period is taken to have begun on the later of the following events:
-  - (i) when the person was sentenced for a qualifying offence or a corresponding offence:
-  - (ii) when the person ceased to be in custody in relation to a qualifying offence or a corresponding offence.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 2: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+
+</details>
+
+<a id="DLM7156406"></a>
+
+#### 3 Reporting obligations
+
+(1) A registrable offender who receives a notice under [clause 2(2) or (3)](#DLM7156405) must make an initial report to the Commissioner of all relevant personal information within 72 hours of receiving the notice or within any longer period specified in the notice.
+
+(2) Despite [section 34](#DLM6464016),—
+
+- (a) the offender’s reporting obligations begin when the offender receives the notice; and
+- (b) for the purpose of calculating the length of the reporting period, the offender’s reporting period is taken to have begun on the later of the following:
+  - (i) the date on which the person was sentenced for a qualifying offence or a corresponding offence:
+  - (ii) the date on which the person ceased to be in custody in relation to a qualifying offence or a corresponding offence.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 3: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+
+</details>
+
+<a id="DLM7156407"></a>
+
+#### 4 Application for registration order
+
+(1) This clause applies in respect of a person who was or is sentenced after 14 October 2016 and before 13 March 2017 to a non-custodial sentence for a qualifying offence (and regardless of the date on which the person was charged with and convicted of that offence).
+
+(2) Despite [section 9(4)](#DLM6463978), the Commissioner may, in respect of a person described in subclause (1), apply to the court that imposed the sentence for a registration order.
+
+(3) However, subclause (2) does not apply if, at the time of sentencing, the court declined to make a registration order because it was not satisfied that the person posed a risk to the lives or sexual safety of 1 or more children, or of children generally.
+
+(4) [Section 9](#DLM6463978) applies, with any necessary modifications, to an application made under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 4: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+
+</details>
 
 <a id="DLM6464048"></a>
 
@@ -1206,20 +1308,20 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
   - (q) [section 144AB(1)](../1961/43-crimes-act-1961.md#DLM6469009) (party or accessory to sexual conduct with child or young person outside New Zealand) in relation to an offence specified in paragraph (o) of this clause.
 - (4) An offence that relates to the same or substantially similar conduct as an offence against any provision referred to in clause 1, 2, or 3, but that was committed against a provision of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) that has been repealed, or against another enactment that has been repealed, is a qualifying offence.
 
-**Legislative history**
+**Reprints notes**
 
-2015-08-13 Introduction (Bill 16–1)
+### 1 General
 
-2015-09-15 First reading and referral to Social Services Committee
+This is a reprint of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-03-14 Reported from Social Services Committee (Bill 16–2)
+### 2 Legal status
 
-2016-06-02 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-08-23 Committee of the whole House (Bill 16–3)
+### 3 Editorial and format changes
 
-2016-09-08 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-09-14 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the New Zealand Police.
+[Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146402) (2017 No 6)
