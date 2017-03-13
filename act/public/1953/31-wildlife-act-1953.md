@@ -9,9 +9,9 @@ assent: "1953-10-30"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2017-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 13 March 2017
 
 **Assent:** 31 October 1953
 
@@ -185,7 +185,7 @@ and **permit holder** has a corresponding meaning
 
 **sale** includes barter and exchange for consideration; and also includes offering or attempting to sell, or receiving for sale, or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and **sell** has a corresponding meaning
 
-**take**, and all references thereto, include taking, catching, or pursuing by any means or device, and also include the attempt to take
+**take**, and all references thereto, includes taking, catching, or pursuing by any means or device, and also includes the attempt to take
 
 **threatened species** means any marine wildlife that is for the time being declared by a notice under subsection (1A) to be a threatened species
 
@@ -1516,7 +1516,9 @@ Every fish and game ranger shall, by virtue of his or her office, be deemed to b
 - (b) seize all nets, traps, firearms, ammunition, boats, vehicles, engines, instruments, appliances, or devices that are being used or are intended to be used or have been used in breach of this Act, or that he reasonably believes are so being used or are intended to be so used or have been so used:
 - (c) seize any bag, container, or other article (including any coat or other similar article of clothing) that is being used for the purpose of carrying any animal or any part of any animal or any egg or nest thereof illegally taken or had in possession or that he reasonably believes is being so used:
 - (d) stop any vehicle, or any riding or pack animal, or any boat, launch, or other vessel, or any aircraft while on the ground or on the water, or any other device for carriage or transportation, or stop in transit any parcel, package, case, bag, luggage, or other container that is or that he reasonably believes to be in the possession of the owner or of any other person (including any carrier or forwarding agent, whether by land, sea, or air), if he has reason to believe or suspect that any breach of this Act or of any regulations under this Act has been committed by the owner or by the person in possession thereof or by any other person, and, in the presence of the owner or other person as aforesaid or of any servant of any of them, search any such vehicle, riding or pack animal, boat, launch, or other vessel, or aircraft, or other device for carriage or transportation, and in such presence as aforesaid open and search any such parcel, package, case, bag, luggage, or other container:
-- (e) while in lawful execution of his duty, call upon any male person, not being under the age of 18 years, to aid or assist him when reasonable necessity exists for calling that assistance, and every person aiding or assisting any ranger pursuant to any such call shall while doing so be deemed to be and shall have all the powers of a ranger duly appointed under this Act:
+- (e) call on any person for assistance, and the person is authorised to assist the ranger—
+  - (i) in the exercise of a search power in accordance with [section 113](../2012/24-search-and-surveillance-act-2012.md#DLM2136806) of the Search and Surveillance Act 2012; or
+  - (ii) in the exercise of any other power if the person acts under the direction and supervision of the ranger:
 - (f) at all times, without let or hindrance—
   - (i) by any means whatever, enter upon, pass through, or remain on any land (other than a dwellinghouse or the enclosed garden or curtilage of any dwellinghouse) or any hut, tent, caravan, bach, or other erection (not being a permanent residence), or any shop, warehouse, factory, bond store, office, or any other premises of any description, or into or upon any lake, river, pond, lagoon, or other water (whether natural or artificially constructed):
   - (ii) enter any vehicle, boat, launch, other vessel, or aircraft that is being used or is intended to be used or has been used in breach of this Act or that he reasonably believes is being or is intended to be or has been so used:
@@ -1526,34 +1528,159 @@ provided that any issuing officer (within the meaning of [section 3](../2012/24-
 
 (2) The production by a ranger of his warrant of appointment shall be sufficient evidence of that appointment.
 
-(3) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
+(3) *\[Repealed\]*
 
 1921–22 No 57 s 36(1), (2)
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1)(e): replaced, on 13 March 2017, by [section 4(1)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667616) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 39(1)(f) proviso: amended, on 1 October 2012, by [section 309(2)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM2137090) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 39(1)(f) proviso: amended, on 1 October 2012, by [section 309(2)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM2137090) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 39(3): inserted, on 1 October 2012, by [section 309(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2137090) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 39(3): repealed, on 13 March 2017, by [section 4(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667616) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+
+</details>
+
+<a id="DLM7188903"></a>
+
+#### 39A Certain rangers to have additional powers
+
+(1) This section applies to a ranger who is not—
+
+- (a) a fish and game ranger; or
+- (b) a ranger appointed under [section 38(2)](#DLM277803); or
+- (c) an honorary fishery officer, within the meaning given in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996.
+
+(2) A ranger to whom this section applies may exercise the powers provided in [sections 39B to 39D](#DLM7188904).
+
+<details><summary>Amendment history</summary>
+
+- Section 39A: inserted, on 13 March 2017, by [section 5](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667617) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+
+</details>
+
+<a id="DLM7188904"></a>
+
+#### 39B Power to seize evidential material
+
+A ranger to whom [section 39A](#DLM7188903) applies may seize any evidential material (as defined in [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) that he or she reasonably believes relates to the investigation of a suspected offence against this Act or any regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 39B: inserted, on 13 March 2017, by [section 5](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667617) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+
+</details>
+
+<a id="DLM7188905"></a>
+
+#### 39C Powers to require people to stop and to stop things or articles in transit
+
+(1) In exercising a power or duty under this Act, a ranger to whom [section 39A](#DLM7188903) applies who is investigating a suspected offence against this Act or any regulations made under this Act may, if there is reasonable cause,—
+
+- (a) require a person to stop and to remain stopped for a period that is no longer than is reasonable in the circumstances; and
+- (b) stop, and keep stopped for a period that is no longer than is reasonable in the circumstances, any thing or any article in transit.
+
+(2) This section does not limit the power in [section 39(1)(d)](#DLM277812).
+
+<details><summary>Amendment history</summary>
+
+- Section 39C: inserted, on 13 March 2017, by [section 5](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667617) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+
+</details>
+
+<a id="DLM7188906"></a>
+
+#### 39D Power to intervene to prevent offending
+
+(1) A ranger to whom [section 39A](#DLM7188903) applies who believes on reasonable grounds that a person is committing or is about to commit an offence against this Act or any regulations made under this Act may intervene, in a manner that is reasonable in the circumstances, to prevent the offence.
+
+(2) This section does not affect the power in [section 39(1)(f)](#DLM277812).
+
+<details><summary>Amendment history</summary>
+
+- Section 39D: inserted, on 13 March 2017, by [section 5](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667617) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+
+</details>
+
+<a id="DLM7188907"></a>
+
+#### 39E Certain people to have power of arrest
+
+(1) The Director-General may issue to a ranger to whom [section 39A](#DLM7188903) applies a written authority stating that the ranger is authorised to exercise the power of arrest under [section 39F](#DLM7188908).
+
+(2) The following people may also exercise the power of arrest under [section 39F](#DLM7188908):
+
+- (a) every constable:
+- (b) every officer in command of any vessel, aircraft, or unit of the New Zealand Defence Force:
+- (c) every Customs officer (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996):
+- (d) every fishery officer appointed under [section 196(1)](../1996/88-fisheries-act-1996.md#DLM398601) of the Fisheries Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Section 39E: inserted, on 13 March 2017, by [section 5](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667617) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+
+</details>
+
+<a id="DLM7188908"></a>
+
+#### 39F Power of arrest
+
+(1) A person authorised under [section 39E](#DLM7188907) (an **arresting officer**) may arrest a person without warrant if—
+
+- (a) the arresting officer believes on reasonable grounds that the person has committed or is committing an offence against a provision listed in [section 67A(2)](#DLM278179) (which contains offences in respect of absolutely protected wildlife); or
+- (b) the arresting officer believes on reasonable grounds that the person has committed or is committing an offence in relation to absolutely protected wildlife against [section 56(4)](#DLM278106) (which relates to liberating wildlife) or [section 63A](#DLM278144) (which relates to hunting, killing, buying, or selling marine wildlife, or robbing or disturbing the nest of marine wildlife); or
+- (c) the arresting officer believes on reasonable grounds that the person is obstructing the investigation of an offence referred to in paragraph (a) or (b).
+
+(2) At the time of arrest, the arresting officer must, unless it is impracticable to do so,—
+
+- (a) identify himself or herself; and
+- (b) produce evidence that he or she is authorised under [section 39E](#DLM7188907); and
+- (c) tell the person that the power is being exercised under this Act; and
+- (d) tell the person the reason for the arrest.
+
+(3) If the arresting officer is not a constable, the arresting officer must deliver the arrested person into the custody of a constable as soon as is reasonably practicable (unless the person is sooner released).
+
+<details><summary>Amendment history</summary>
+
+- Section 39F: inserted, on 13 March 2017, by [section 5](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667617) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+
+</details>
+
+<a id="DLM7188910"></a>
+
+#### 39G Application of Search and Surveillance Act 2012
+
+[Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 applies, with any necessary modifications, in relation to the exercise of a power under [section 39(1)](#DLM277812) or any of [sections 39B to 39F](#DLM7188904).
+
+<details><summary>Amendment history</summary>
+
+- Section 39G: inserted, on 13 March 2017, by [section 5](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667617) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 
 </details>
 
 <a id="DLM277814"></a>
 
-#### 40 Obstructing rangers
+#### 40 Obstructing persons acting under this Act
 
-(1) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67D](#DLM278185) who wilfully resists, impedes, or obstructs, or incites or encourages any other person to resist, impede, or obstruct, any ranger, or any person acting by his order and in his aid, in the execution of the powers conferred on that ranger by this Act, or by a warrant under this Act, or who wilfully uses abusive or threatening language or behaves in a threatening manner to any such ranger or person in the execution of those powers, or who wilfully fails to comply with the lawful demands of a ranger. For the purpose of this subsection any person who wilfully refuses to allow any ranger or other person acting by his order and in his aid to exercise any of the powers conferred by the last preceding section shall be deemed to obstruct that ranger or person.
+(1) A person must not—
 
-(2) *\[Repealed\]*
+- (a) wilfully resist, impede, or obstruct a person acting under this Act; or
+- (b) wilfully incite or encourage another person to resist, impede, or obstruct a person acting under this Act; or
+- (c) wilfully use abusive or threatening language to, or behave in a threatening manner to, a person acting under this Act; or
+- (d) wilfully fail to comply with a lawful demand made by a person acting under this Act (including a requirement under [section 39C(1)(a)](#DLM7188905)); or
+- (e) wilfully refuse to allow a person acting under this Act to exercise a power conferred on that person by or under this Act.
 
-1921–22 No 57 s 36(3)
+(2) A person who does not comply with this section commits an offence and is liable on conviction to the penalty set out in [section 67D](#DLM278185).
+
+(3) In this section, **a person acting under this Act** means—
+
+- (a) a ranger exercising a power conferred on that ranger by or under this Act; and
+- (b) a person assisting a ranger under [section 39(1)(e)](#DLM277812); and
+- (c) a person authorised under [section 39E(2)](#DLM7188907) who is exercising the power of arrest in [section 39F](#DLM7188908).
 
 <details><summary>Amendment history</summary>
 
-- Section 40 heading: amended, on 6 December 1983, by section 9 of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 40(1): amended, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 40(1): amended, on 6 December 1983, by section 9 of the Wildlife Amendment Act 1983 (1983 No 48).
-- Section 40(2): repealed, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 40: replaced, on 13 March 2017, by [section 6](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6972502) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 
 </details>
 
@@ -2248,11 +2375,12 @@ provided further that nothing in this subsection shall have effect so as to impo
 
 #### 60 Protection of rangers and others
 
-A person who does any act in pursuance or intended pursuance of any of the functions conferred on him by or under this Act shall not be under any civil or criminal liability in respect thereof, whether on the ground of want of jurisdiction, or mistake of law or fact, or on any other ground, unless he has acted, or omitted to act, in bad faith or without reasonable cause.
+A person who does any act in pursuance or intended pursuance of any of the functions or powers conferred on him by or under this Act shall not be under any civil or criminal liability in respect thereof, whether on the ground of want of jurisdiction, or mistake of law or fact, or on any other ground, unless he has acted, or omitted to act, in bad faith or without reasonable cause.
 
 <details><summary>Amendment history</summary>
 
 - Section 60: replaced, on 6 December 1983, by section 12 of the Wildlife Amendment Act 1983 (1983 No 48).
+- Section 60: amended, on 13 March 2017, by [section 7](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6972505) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 
 </details>
 
@@ -2461,23 +2589,55 @@ Every person who, without lawful authority, breaches or fails to comply with any
 
 <a id="DLM278161"></a>
 
-#### 66 Offenders to give name and address to rangers, etc
+#### 66 Continuing offence after being required to desist
 
-(1) Where any person is found offending against this Act or against any regulations or notification under or pursuant to this Act, it shall be lawful for any authorised person as defined in subsection (3) of [section 61](#DLM278131) to require the offender forthwith to desist from the offence and also to tell his real Christian name, surname, and place of abode.
+(1) Where any person is found offending against this Act or against any regulations or notification under or pursuant to this Act, it shall be lawful for any authorised person as defined in subsection (3) of [section 61](#DLM278131) to require the offender forthwith to desist from the offence.
 
 (2) Every person who, after being required to desist from offending under subsection (1), wilfully continues the offence commits a further offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189).
 
-(3) Every person commits an offence against this Act and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189) who, after being required to give his or her Christian name, surname, and place of abode under subsection (1),—
-
-- (a) fails to give his or her real Christian name, or surname, or place of abode:
-- (b) gives a false name or place of abode.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 66 heading: replaced, on 13 March 2017, by [section 8(1)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667625) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+- Section 66(1): amended, on 13 March 2017, by [section 8(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667625) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 66(2): replaced, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
 - Section 66(2): amended, on 25 October 2013, by [section 27](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469525) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
-- Section 66(3): inserted, on 15 October 2000, by [section 8](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73804) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 66(3): amended, on 25 October 2013, by [section 27](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469525) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 66(3): repealed, on 13 March 2017, by [section 8(3)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667625) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+
+</details>
+
+<a id="DLM7188952"></a>
+
+#### 66A Offenders to give identifying information
+
+(1) A ranger or an authorised person who believes on reasonable grounds that a person has committed, is committing, or is about to commit an offence against this Act or any regulations made under this Act may require the person to give information or produce evidence as follows:
+
+| **Type of ranger or authorised person** | **Information or evidence that ranger or authorised person may require** |
+| --- | --- |
+| Authorised person who is not a ranger | The person’s full name and residential address |
+| Honorary fish and game ranger, honorary fishery officer, or ranger appointed under [section 38(2)](#DLM277803) | The person’s full name and residential address |
+| Fish and game ranger, other than an honorary fish and game ranger | The person’s full name, residential address, and date of birth |
+| All other rangers | The person’s full name, residential address, and date of birth, and evidence of that information |
+
+(2) A person who is required to give information or produce evidence under subsection (1) must—
+
+- (a) give the information:
+- (b) produce the evidence within a reasonable time.
+
+(3) A person who contravenes subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 67F(5)](#DLM278189).
+
+(4) In this section,—
+
+**authorised person** has the meaning given in [section 61(3)](#DLM278131)
+
+**honorary fish and game ranger** means a person appointed to be a fish and game ranger in an honorary capacity under [section 26FA(2)](../1987/65-conservation-act-1987.md#DLM104989) of the Conservation Act 1987
+
+**honorary fishery officer** has the meaning given in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Section 66A: inserted, on 13 March 2017, by [section 9](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667626) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 
 </details>
 
@@ -2693,7 +2853,7 @@ A person convicted of an offence under [section 40(1)](#DLM277814) (which relate
 - (e) [section 61(6)](#DLM278131) (which relates to failing to produce various items):
 - (f) [section 65(1)](#DLM278152) (which provides for various miscellaneous offences):
 - (g) [section 66(2)](#DLM278161) (which relates to wilfully continuing an offence):
-- (h) [section 66(3)](#DLM278161) (which relates to failing to give a name, or giving a false name or address).
+- (h) [section 66A(3)](#DLM7188952) (which relates to failing to give or produce evidence of identifying information or giving false identifying information).
 
 (7) Every person who commits an offence against any of the provisions listed in subsection (8) is liable on conviction to,—
 
@@ -2723,6 +2883,7 @@ A person convicted of an offence under [section 40(1)](#DLM277814) (which relate
 - Section 67F(4)(h): repealed, on 25 October 2013, by [section 32(2)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 67F(5): inserted, on 25 October 2013, by [section 32(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 67F(6): inserted, on 25 October 2013, by [section 32(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 67F(6)(h): replaced, on 13 March 2017, by [section 10](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667629) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 67F(7): inserted, on 25 October 2013, by [section 32(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 67F(8): inserted, on 25 October 2013, by [section 32(3)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469528) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 
@@ -2837,13 +2998,16 @@ Notwithstanding anything to the contrary in [section 25](../2011/81-criminal-pro
 - (d) [section 59(5A)](#DLM278125) (which relates to interfering with vehicles, animals, equipment, or supplies brought onto land):
 - (e) [section 59(6)](#DLM278125) (which relates to obstructing the Director-General or an authorised officer in the exercise of powers):
 - (f) [section 65(2)](#DLM278152) (which relates to receiving wildlife):
-- (g) [section 66(2)](#DLM278161) (which relates to failing to give a name and address, or giving a false name and address).
+- (g) [section 66(2)](#DLM278161) (which relates to wilfully continuing an offence):
+- (h) [section 66A(3)](#DLM7188952) (which relates to failing to give or produce evidence of identifying information or giving false identifying information).
 
 (6) [Sections 63A](#DLM278144) and [63B](#DLM278147) continue to apply as if this section had not been enacted.
 
 <details><summary>Amendment history</summary>
 
 - Section 68AB: inserted, on 15 October 2000, by [section 7](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73802) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
+- Section 68AB(5)(g): replaced, on 13 March 2017, by [section 11](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667630) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
+- Section 68AB(5)(h): inserted, on 13 March 2017, by [section 11](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667630) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 
 </details>
 
@@ -3804,6 +3968,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Wildlife (Powers) Amendment Act 2017](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667603) (2017 No 2)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 29](../2016/104-statutes-amendment-act-2016.md#DLM6623920)
 
