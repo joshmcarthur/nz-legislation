@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2017-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 13 March 2017
 
 **Assent:** 31 March 1987
 
@@ -5926,7 +5926,7 @@ every person to whom any powers are delegated under subsection (1) may exercise 
 
 (8) The Director-General shall give every warranted officer a written warrant, signed by or on behalf of the Director-General, evidencing the appointment; and the production of the warrant shall, in the absence of proof to the contrary, be conclusive evidence of the appointment.
 
-(9) Every person who is a constable, or a ranger appointed under [section 38(1)](../1953/31-wildlife-act-1953.md#DLM277803) of the Wildlife Act 1953, [section 8(1)](../1977/66-reserves-act-1977.md#DLM444464) of the Reserves Act 1977, or [section 40(1)](../1980/66-national-parks-act-1980.md#DLM37984) of the National Parks Act 1980, or any person who is a fishery officer or an honorary fishery officer appointed under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 to exercise powers in relation to freshwater fisheries, shall be deemed to be a warranted officer; but, where such a person has been so appointed in respect of part of New Zealand only, the person shall be deemed to have been appointed a warranted officer for that part.
+(9) Every person who is a constable, or a ranger appointed under [section 38(1)](../1953/31-wildlife-act-1953.md#DLM277803) of the Wildlife Act 1953, [section 8(1)](../1977/66-reserves-act-1977.md#DLM444464) of the Reserves Act 1977, or [section 40(1)](../1980/66-national-parks-act-1980.md#DLM37984) of the National Parks Act 1980, or any person who is a fishery officer or an honorary fishery officer appointed under [Part 11](../1996/88-fisheries-act-1996.md#DLM398399) of the Fisheries Act 1996 to exercise powers in relation to freshwater fisheries, shall be deemed to be a warranted officer; but, where such a person has been so appointed in respect of part of New Zealand only, the person shall be deemed to have been appointed a warranted officer for that part.
 
 (10) There may be paid to any warranted officer appointed under subsection (2), out of money appropriated by Parliament for the purpose, reimbursement of actual and reasonable expenses incurred in the course of acting as a warranted officer, if the Director-General has given prior authorisation and has subsequently approved the amount of the expenses.
 
@@ -5935,6 +5935,7 @@ every person to whom any powers are delegated under subsection (1) may exercise 
 - Section 59(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 59(3A): inserted, on 10 April 1990, by[section 31(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208742) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 59(7): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 59(9): amended, on 13 March 2017, by [section 12(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6972514) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 59(9): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 59(9): amended, on 10 April 1990, by [section 31(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208742) of the Conservation Law Reform Act 1990 (1990 No 31).
 
@@ -7159,6 +7160,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Wildlife (Powers) Amendment Act 2017 (2017 No 2): [section 12(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6972514)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 8](../2016/104-statutes-amendment-act-2016.md#DLM6623775)
 
