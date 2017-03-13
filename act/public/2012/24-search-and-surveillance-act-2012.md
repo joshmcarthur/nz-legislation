@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2017-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2017
+**Version as at:** 13 March 2017
 
 **Assent:** 5 April 2012
 
@@ -6846,7 +6846,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [13(1)](../1977/111-wild-animal-control-act-1977.md#DLM17241) | Warranted officer may exercise variety of entry and search powers for purpose of enforcing, or preventing or detecting offences against, [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) | All (except [subparts 2](#DLM4355336) and [3](#DLM2136781) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [13(6) and (7)](../1977/111-wild-animal-control-act-1977.md#DLM17241) | Warranted officer may exercise variety of entry and search powers for purpose of enforcing, or preventing or detecting offences against, [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) and may obtain a warrant to enter a dwellinghouse | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [14(1) and (2)](../1977/111-wild-animal-control-act-1977.md#DLM17256) | Warranted officer may obtain and execute warrant to enter dwellinghouse for purpose of detecting offence if issuing officer is satisfied that there is probable cause to suspect that offence against [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) has been, or is being, committed there | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
-| [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) | [39(1)](../1953/31-wildlife-act-1953.md#DLM277812) | Ranger may exercise variety of entry, seizure, stopping, and related powers in connection with enforcement of [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+| [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) | [39(1)](../1953/31-wildlife-act-1953.md#DLM277812), [39B to 39F](../1953/31-wildlife-act-1953.md#DLM7188904) | Ranger may exercise variety of entry, seizure, stopping, and related powers in connection with enforcement of [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813). Specifically warranted rangers and specified enforcement officers from other government agencies may exercise arrest power | All |
 | [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) | [62(1) and (2)](../2003/114-wine-act-2003.md#DLM223209) | Wine officer may enter any premises (other than dwellinghouse or marae) for purposes of determining whether [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) is being complied with | [Subparts 1](#DLM2136771), [4](#DLM2136801), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) (except sections 118 and 119) |
 |  | [63(1)(a) and (b)](../2003/114-wine-act-2003.md#DLM223210) | Wine officer may exercise range of examination and inquiry powers at any place he or she may enter under [section 62](../2003/114-wine-act-2003.md#DLM223209) of Wine Act 2003 | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), and [8](#DLM2136883) and [sections 118](#DLM2136813)and [119](#DLM2136815)) |
 |  | [65(1)](../2003/114-wine-act-2003.md#DLM223212) | Wine officer or constable may obtain and execute search warrant at any place if issuing officer is satisfied that there are reasonable grounds for believing that there is at place a thing in respect of which offence under [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) has been, or is being, committed or thing that is being used, or is intended for use, in commission of such offence, or that is evidence of such offence | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
@@ -6854,6 +6854,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 13 March 2017, by [section 13(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667631) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Schedule: amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Schedule: amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
 - Schedule: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -6886,6 +6887,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Wildlife (Powers) Amendment Act 2017 (2017 No 2): [section 13(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667631)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
