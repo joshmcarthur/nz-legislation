@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2017-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 16 March 2017
 
 **Assent:** 12 March 1988
 
@@ -1228,7 +1228,7 @@ shall be a charge upon the property, but so that no right of sale during the lif
 (8) Without limiting the provisions of [section 111](#DLM127597), rules of court may be made for all or any of the following purposes:
 
 - (a) giving effect to the provisions of this section:
-- (b) compelling information to be furnished respecting, and production of, testamentary dispositions, and their lodgment in court:
+- (b) compelling information to be furnished respecting, and production of, testamentary dispositions, and their lodgement in court:
 - (c) making representation orders.
 
 <details><summary>Amendment history</summary>
@@ -2067,10 +2067,10 @@ If it appears to the manager of a person subject to a property order in New Zeal
 - (b) an officer or employee of a trustee corporation authorised by the corporation for the purposes of this subsection; or
 - (c) a legal executive who meets the requirements of subsection (9).
 
-(4A) If 2 people appoint each other as attorney, a witness to the signature of one person as donor (**witness A**) does not fail to be independent for the purposes of subsection (4) by reason only that the witness of the other person as donor (witness B)—
+(4A) If 2 people appoint each other as attorney, the witness to the signature of one person as donor (**witness A**) does not fail to be independent for the purposes of subsection (4) by reason only that the witness to the signature of the other person as donor—
 
-- (a) is a lawyer or legal executive in the same firm as witness A; or
-- (b) is an officer or employee of the same trustee corporation as witness A.
+- (a) is a lawyer or legal executive in the same firm, or an officer or employee of the same trustee corporation, as witness A; or
+- (b) is the same person as witness A, if, having regard to the matters listed in subsection (7)(a) to (b), the witness is satisfied that witnessing both signatures does not constitute more than a negligible risk of a conflict of interest.
 
 (5) The signature of an attorney must be witnessed by a person other than the donor or the donor's witness.
 
@@ -2082,11 +2082,21 @@ If it appears to the manager of a person subject to a property order in New Zeal
   - (i) the donor's right to appoint more than 1 attorney, or a trustee corporation, as attorney; and
   - (ii) the donor's right to stipulate whether and, if so, how the attorney's dealings with the donor's property are to be monitored.
 
-(7) The witness to the donor's signature must certify on the prescribed form that—
+(6A) If regulations made under [section 112(bab)](#DLM128101) prescribe a form of standard explanation for any of the matters required to be explained to a donor under subsection (6), the witness to the donor’s signature may give the explanation by—
+
+- (a) giving a copy of the form to the donor; and
+- (b) following any instructions in the form for giving a verbal explanation to the donor; and
+- (c) if the form and the instructions do not cover all of the matters in subsection (6), using other appropriate means to fulfil all of the requirements of that subsection.
+
+(7) The witness to the donor's signature must certify on the prescribed form for the certificate referred to in subsection (2)(b) that—
 
 - (a) the requirements of subsection (6) have been met; and
+- (ab) in the case of an enduring power of attorney signed by the donor after the commencement of this paragraph, the witness believes on reasonable grounds that the donor—
+  - (i) understands the nature of the instrument; and
+  - (ii) understands the potential risks and consequences of the instrument; and
+  - (iii) is not acting under undue pressure or duress; and
 - (b) the witness has no reason to suspect that the donor was or may have been mentally incapable at the time the donor signed the instrument; and
-- (c) the witness is independent of the attorney (or of each attorney) or that subsection (8)(a) or (b) applies.
+- (c) the witness is independent of the attorney (or of each attorney) or that subsection (8)(a) or (b) applies or, if subsection (4A)(b) applies, the witness is satisfied that no more than a negligible risk of a conflict of interest arises.
 
 (8) Despite subsection (4),—
 
@@ -2103,7 +2113,11 @@ If it appears to the manager of a person subject to a property order in New Zeal
 <details><summary>Amendment history</summary>
 
 - Section 94A: inserted, on 25 September 2008, by [section 7](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968911) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 94A(4A): inserted, on 7 July 2010, by [section 4](../2010/77-protection-of-personal-and-property-rights-amendment-act-2010.md#DLM3043405) of the Protection of Personal and Property Rights Amendment Act 2010 (2010 No 77).
+- Section 94A(4A): replaced on 16 March 2017, by [section 77(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623860) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 94A(6A): inserted, on 16 March 2017, by [section 77(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623860) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 94A(7): amended, on 16 March 2017, by [section 77(3)](../2016/104-statutes-amendment-act-2016.md#DLM6623860) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 94A(7)(ab): inserted, on 16 March 2017, by [section 77(4)](../2016/104-statutes-amendment-act-2016.md#DLM6623860) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 94A(7)(c): amended, on 16 March 2017, by [section 77(5)](../2016/104-statutes-amendment-act-2016.md#DLM6623860) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -2133,6 +2147,29 @@ If it appears to the manager of a person subject to a property order in New Zeal
 
 - Section 95(1): substituted, on 25 September 2008, by [section 8(1)](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968922) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 - Section 95(2): substituted, on 25 September 2008, by [section 8(2)](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968922) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+
+</details>
+
+<a id="DLM7188714"></a>
+
+#### 95A Notice revoking earlier enduring power of attorney
+
+(1) If an enduring power of attorney states that it revokes an earlier enduring power of attorney and both powers of attorney are of the same kind, they both continue to have effect until the earlier power of attorney is revoked by notice given in the manner set out in subsection (2) or ceases to have effect by any of the other ways listed in [section 106(1)](#DLM127569).
+
+(2) Notice revoking an earlier power of attorney is given when a copy of the later power of attorney is given to the attorney or attorneys appointed under the earlier power of attorney and, to avoid doubt, the notice may be given by a person other than the donor, for example, the donor’s lawyer or one of the attorneys appointed under the later power of attorney, including in the event that the donor becomes mentally incapable.
+
+(3) This section applies to any enduring power of attorney, whether executed before or after this section comes into force.
+
+(4) For the purposes of this section, **of the same kind**, in relation to 2 enduring powers of attorney, means—
+
+- (a) that both powers of attorney relate to—
+  - (i) the donor’s property; or
+  - (ii) the donor’s personal care and welfare; or
+- (b) if the earlier power of attorney relates to the donor’s property or the donor’s personal care and welfare, or both, the later power of attorney relates to both the donor’s property and the donor’s personal care and welfare.
+
+<details><summary>Amendment history</summary>
+
+- Section 95A: inserted, on 16 March 2017, by [section 78](../2016/104-statutes-amendment-act-2016.md#DLM6623862) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -2277,7 +2314,9 @@ An enduring power of attorney shall not be revoked by the donor's subsequent men
 (1) When acting under an enduring power of attorney, the attorney must, as far as is practicable, consult—
 
 - (a) the donor; and
-- (b) in relation to any particular matter, any person specified in the enduring power of attorney to be consulted, generally, in respect of matters of that kind, or in respect of that matter.
+- (b) in relation to any particular matter, any person specified in the enduring power of attorney to be consulted, generally, in respect of matters of that kind, or in respect of that matter; and
+- (c) any other attorney appointed by the donor under the enduring power of attorney (other than a successive attorney whose appointment has not taken effect); and
+- (d) any other attorney appointed by the donor under another enduring power of attorney (other than a successive attorney whose appointment has not taken effect).
 
 (2) An attorney acting under an enduring power of attorney in relation to the donor's personal care and welfare may, subject to any consultation under subsection (1), have regard to any advance directive given by the donor except to the extent that the directive would require the attorney to act in a manner contrary to [section 98(4)](#DLM127561).
 
@@ -2291,9 +2330,15 @@ An enduring power of attorney shall not be revoked by the donor's subsequent men
 
 (7) If a donor has, under an enduring power of attorney, appointed one attorney in relation to his or her property and another attorney in relation to his or her personal care and welfare, both attorneys must consult each other regularly to ensure that the donor's interests are not prejudiced through any breakdown in communication between them.
 
+(8) To avoid doubt, if the same attorney must be consulted under subsection (1)(c) or (d) and subsection (7), the requirements of both subsections must be met in relation to that attorney.
+
 <details><summary>Amendment history</summary>
 
 - Section 99A: inserted, on 25 September 2008, by [section 14](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968931) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 99A(1)(b): amended, on 16 March 2017, by [section 79(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623865) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 99A(1)(c): inserted, on 16 March 2017, by [section 79(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623865) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 99A(1)(d): inserted, on 16 March 2017, by [section 79(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623865) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 99A(8): inserted, on 16 March 2017, by [section 79(3)](../2016/104-statutes-amendment-act-2016.md#DLM6623865) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -2331,10 +2376,10 @@ An attorney must promptly comply with any request for information relating to th
 
 #### 99D Medical certification of incapacity
 
-(1) A certificate of the donor's mental incapacity under this Part must be—
+(1) A certificate of the donor’s mental incapacity under this Part must—
 
-- (a) in the prescribed form; or
-- (b) if the certificate is issued outside New Zealand, in a form acceptable to the competent authority of the State concerned.
+- (a) contain the prescribed information; or
+- (b) if the certificate is issued outside New Zealand, be in a form acceptable to the competent authority of the State concerned.
 
 (2) The donor may specify in an enduring power of attorney that the assessment of his or her mental capacity for the purposes of this Part be undertaken by a health practitioner with a specified scope of practice, but only if the scope of practice specified includes the assessment of a person's mental capacity.
 
@@ -2343,6 +2388,7 @@ An attorney must promptly comply with any request for information relating to th
 <details><summary>Amendment history</summary>
 
 - Section 99D: inserted, on 25 September 2008, by [section 14](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968931) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 99D(1): replaced on 16 March 2017, by [section 80](../2016/104-statutes-amendment-act-2016.md#DLM6623866) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -2578,22 +2624,50 @@ A person dealing with an attorney acting under an enduring power of attorney in 
 
 <a id="DLM127569"></a>
 
-#### 106 Circumstances in which enduring power of attorney shall cease to have effect
+#### 106 Circumstances in which enduring power of attorney ceases to have effect
 
 (1) An enduring power of attorney shall cease to have effect when—
 
 - (a) the donor, by notice in writing to the attorney, revokes the power while mentally capable of doing so; or
+- (ab) it is revoked by notice given in the manner set out in [section 95A](#DLM7188714) to the attorney or attorneys; or
 - (b) the donor dies; or
+- (ba) the donor, by notice in writing to the attorney, revokes the appointment of the attorney while mentally capable of doing so; or
+- (bb) in the case of an enduring power of attorney that appoints more than 1 attorney with joint but not several authority, the donor, by notice in writing to one of the attorneys, revokes the appointment of that attorney while mentally capable of doing so; or
 - (c) the attorney gives notice of disclaimer in accordance with [section 104](#DLM127567); or
-- (d) the attorney dies, or is adjudged bankrupt, or becomes a special or committed patient under the Mental Health Act 1969, or becomes subject to a personal order or a property order, or otherwise becomes incapable of acting; or
-- (e) in the case of an enduring power of attorney that appoints more than 1 attorney with joint but not several authority, one of the attorneys dies, or is adjudged bankrupt, or becomes a special or committed patient under the Mental Health Act 1969, or becomes subject to a personal order or a property order, or otherwise becomes incapable of acting; or
+- (d) the attorney dies, or is adjudged bankrupt, or becomes subject to compulsory treatment or a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175), or becomes subject to a personal order or a property order, or otherwise becomes incapable of acting; or
+- (e) in the case of an enduring power of attorney that appoints more than 1 attorney with joint but not several authority, one of the attorneys dies, or is adjudged bankrupt, or becomes subject to compulsory treatment or a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175), or becomes subject to a personal order or a property order, or otherwise becomes incapable of acting; or
+- (ea) in the case of an enduring power of attorney that appoints more than 1 attorney with several authority or with joint and several authority, the last remaining attorney—
+  - (i) has his or her appointment revoked by the donor under [section 106A(1)](#DLM7189010); or
+  - (ii) dies, is adjudged bankrupt, becomes subject to compulsory treatment or a special patient under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175), is subject to a personal order or a property order, or otherwise becomes incapable of acting; or
 - (f) a court revokes the appointment of the attorney pursuant to [section 105](#DLM127568).
 
-(2) In any case where the enduring power of attorney provides for successive attorneys, the appointment of one being conditional upon the cessation of the appointment of another, the provisions of paragraphs (c) to (f) of subsection (1) shall apply only in respect of the last such attorney.
+(2) In any case where the enduring power of attorney provides for successive attorneys, the appointment of one being conditional upon the cessation of the appointment of another, subsection (1)(ba) to (f) applies only in respect of the last such attorney.
 
 <details><summary>Amendment history</summary>
 
+- Section 106 heading: amended, on 16 March 2017, by [section 81(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623867) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 106(1)(a): amended, on 25 September 2008, by [section 21](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968949) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 106(1)(ab): inserted, on 16 March 2017, by [section 81(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623867) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 106(1)(ba): inserted, on 16 March 2017, by [section 81(3)](../2016/104-statutes-amendment-act-2016.md#DLM6623867) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 106(1)(bb): inserted, on 16 March 2017, by [section 81(3)](../2016/104-statutes-amendment-act-2016.md#DLM6623867) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 106(1)(d): amended, on 16 March 2017, by [section 81(4)](../2016/104-statutes-amendment-act-2016.md#DLM6623867) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 106(1)(e): amended, on 16 March 2017, by [section 81(4)](../2016/104-statutes-amendment-act-2016.md#DLM6623867) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 106(1)(ea): inserted, on 16 March 2017, by [section 81(5)](../2016/104-statutes-amendment-act-2016.md#DLM6623867) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 106(2): amended, on 16 March 2017, by [section 81(6)](../2016/104-statutes-amendment-act-2016.md#DLM6623867) of the Statutes Amendment Act 2016 (2016 No 104).
+
+</details>
+
+<a id="DLM7189010"></a>
+
+#### 106A Revocation of appointment of attorneys with several authority
+
+(1) If an enduring power of attorney appoints more than 1 attorney with several authority or with joint and several authority, the donor may, by notice in writing to 1 or more of the attorneys, revoke the appointment of that attorney or those attorneys while mentally capable of doing so.
+
+(2) To avoid doubt, if a donor revokes the appointment of 1 or more attorneys under subsection (1), the enduring power of attorney remains in effect if there is at least 1 remaining attorney.
+
+<details><summary>Amendment history</summary>
+
+- Section 106A: inserted, on 16 March 2017, by [section 82](../2016/104-statutes-amendment-act-2016.md#DLM6623868) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
 
@@ -2890,8 +2964,9 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (a) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of professional services provided by lawyers appointed under [section 65](#DLM127087), which fees and expenses may differ according to the complexity of the proceedings and the time spent, and according to whether or not professional services are to be provided in a specified number of proceedings during a specified period:
 - (b) making provision for the determination of the amount of fees and expenses, including minimum and maximum amounts, payable in respect of the preparation of reports requested pursuant to [section 76](#DLM127504), which fees and expenses may differ according to the type of report and the time spent, and according to whether or not professional services are to be available in a specified number of proceedings during a specified period:
 - (ba) prescribing forms for enduring powers of attorney for the purposes of [Part 9](#DLM127554):
+- (bab) prescribing a form of standard explanation for the purpose of explaining the effects and implications of an enduring power of attorney to a donor (which may include requirements for the content of the explanation and the manner in which it is to be given) under [section 94A(6)](#DLM1634655) and (6A):
 - (bb) prescribing forms for certificates for the purposes of the witnessing requirements in [section 94A(7)](#DLM1634655):
-- (bc) prescribing forms for certificates for the purposes of any medical examination or assessment under [Part 9](#DLM127554):
+- (bc) prescribing information required for certificates for the purposes of any medical examination or assessment under [Part 9](#DLM127554):
 - (bd) prescribing forms that may be used for the suspension and revocation of enduring powers of attorney for the purposes of [Part 9](#DLM127554):
 - (be) prescribing the form for the certificate of non-revocation and non-suspension of the enduring power of attorney for the purposes of [section 103C(6)](#DLM1634907):
 - (c) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
@@ -2901,8 +2976,9 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 112: substituted, on 1 July 1994, by section 12 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 112(a): amended, on 31 March 2014, by [section 10](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617516) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 112(ba): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(bab): inserted, on 16 March 2017, by [section 83(1)](../2016/104-statutes-amendment-act-2016.md#DLM6623870) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 112(bb): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
-- Section 112(bc): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 112(bc): replaced on 16 March 2017, by [section 83(2)](../2016/104-statutes-amendment-act-2016.md#DLM6623870) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 112(bd): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 - Section 112(be): inserted, on 26 September 2007, by [section 24](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968956) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 
@@ -3255,6 +3331,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Amendment Act 2016 (2016 No 104): [Part 23](../2016/104-statutes-amendment-act-2016.md#DLM6623857)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
@@ -3266,8 +3344,6 @@ Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-fin
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-[Protection of Personal and Property Rights Amendment Act 2010](../2010/77-protection-of-personal-and-property-rights-amendment-act-2010.md#DLM3043400) (2010 No 77)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1), (2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
