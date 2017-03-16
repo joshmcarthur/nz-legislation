@@ -1,5 +1,5 @@
 ---
-title: "Protection of Personal and Property Rights (Enduring Powers of Attorney Forms) Regulations 2008"
+title: "Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Regulations 2008"
 work: "secondary-legislation/pco-drafted/2008/310"
 number: "SR 2008/310"
 made: "2008-09-15"
@@ -8,9 +8,13 @@ gazetted: "2008-09-18"
 
 <a id="DLM1597943"></a>
 
-# Protection of Personal and Property Rights (Enduring Powers of Attorney Forms) Regulations 2008
+# Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/310/en/2008-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/310/en/2017-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 March 2017
+
+**Former title:** Protection of Personal and Property Rights (Enduring Powers of Attorney Forms) Regulations 2008
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,6 +24,18 @@ At Wellington this 15th day of September 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Regulations name: amended, on 16 March 2017, by [regulation 4(1)](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144408) of the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017 (LI 2017/44).
+
+</details>
+
 Pursuant to [section 112](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128101) of the Protection of Personal and Property Rights Act 1988, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
@@ -28,7 +44,13 @@ Pursuant to [section 112](../../../act/public/1988/4-protection-of-personal-and-
 
 #### 1 Title
 
-These regulations are the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms) Regulations 2008.
+These regulations are the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Regulations 2008.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: amended, on 16 March 2017, by [regulation 4(2)](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144408) of the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017 (LI 2017/44).
+
+</details>
 
 <a id="DLM1597948"></a>
 
@@ -48,6 +70,38 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 
 The forms set out in the [Schedule](#DLM1597901) are the forms that must be used in respect of the matters under the Act to which those forms relate.
 
+<a id="DLM7189203"></a>
+
+#### 5 Prescribed information for certificates of mental incapacity
+
+(1) A health practitioner’s certificate of mental incapacity under [section 97(5)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127559), [98(3)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127561), or [100A(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634692) of the Act must include the following information:
+
+- (a) the full name, address, and registration number of the health practitioner giving the certificate (the **certifying practitioner**):
+- (b) the health profession in which the certifying practitioner is registered or deemed to be registered under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) and the name of the responsible registration authority:
+- (c) that the certifying practitioner’s scope of practice includes assessment of a person’s mental capacity:
+- (d) if the enduring power of attorney to which the certificate relates requires that the donor’s mental capacity be assessed by a health practitioner with a specified scope of practice, that the certifying practitioner’s scope of practice includes the one specified:
+- (e) that the certifying practitioner examined or assessed the donor for the purpose of assessing his or her mental capacity, and the date of that examination or assessment:
+- (f) the full name of the donor, and the date of the enduring power of attorney:
+- (g) the certifying practitioner’s opinion under subclause (2):
+- (h) the reasons for the certifying practitioner’s opinion:
+- (i) the certifying practitioner’s signature:
+- (j) the date of the certificate.
+
+(2) The certificate of mental incapacity must include the following opinion:
+
+- (a) in a certificate to be used in connection with an enduring power of attorney in relation to property under [section 97(5)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127559) or [100A(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634692), the certifying practitioner’s opinion that the donor is mentally incapable because he or she is not wholly competent to manage his or her own affairs in relation to his or her property; or
+- (b) in a certificate to be used in connection with an enduring power of attorney in relation to personal care and welfare under [section 98(3)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127561) or [section 100A(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634692), the certifying practitioner’s opinion that the donor is mentally incapable, specifying 1 or more of the following particulars:
+  - (i) that the donor lacks the capacity to make a decision about a matter relating to the donor’s personal care and welfare in respect of which a decision is made, or is proposed to be made:
+  - (ii) that the donor lacks the capacity to understand the nature of decisions about a matter relating to the donor’s personal care and welfare in respect of which a decision is made, or is proposed to be made:
+  - (iii) that the donor lacks the capacity to foresee the consequences of decisions about a matter relating to the donor’s personal care and welfare in respect of which a decision is made, or is proposed to be made, or to foresee the consequences of any failure to make such decisions:
+  - (iv) that the donor lacks capacity to communicate decisions about a matter relating to the donor’s personal care and welfare in respect of which a decision is made, or is proposed to be made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: inserted, on 16 March 2017, by [regulation 5](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144409) of the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017 (LI 2017/44).
+
+</details>
+
 <a id="DLM1597901"></a>
 
 ## Schedule Forms
@@ -56,976 +110,1747 @@ The forms set out in the [Schedule](#DLM1597901) are the forms that must be used
 
 <a id="DLM1597951"></a>
 
-### 1 Enduring power of attorney in relation to property
+### 1 Enduring power of attorney (EPA) in relation to property
 
-Section 94A(2), Protection of Personal and Property Rights Act 1988
+[Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-###### Appointment of attorney
+###### Notes to enduring power of attorney
 
-- (1) I, \[*full name, address, occupation of donor*\], appoint \[*full name, address, occupation of each attorney*\] to be my attorney/attorneys\* in relation to my property affairs for the purposes of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126582) of the Protection of Personal and Property Rights Act 1988.
+Please read these notes **before** completing the form.
 
-  |  |
-  | --- |
-  | \*Select one. |
+In these notes, attorney includes each attorney (if you have appointed more than 1) and a successor attorney whose appointment has come into effect. (*See* the glossary of terms at the end of these notes for the meaning of attorney and other terms.)
 
-###### Property affairs subject to enduring power of attorney
+###### Setting up your EPA
 
-- (2) *For this paragraph select the statement that applies.*
+- (1) Your EPA in relation to property authorises the attorney that you, the donor, have appointed to make decisions on your behalf about your property affairs, particularly when you cannot do so for yourself because you have become mentally incapable. Your attorney can act for you while you are mentally capable if you authorise them to do so. You can appoint more than 1 attorney. You can also appoint a successor attorney to be your attorney if the previous attorney’s appointment ends. You can appoint more than 1 successor attorney.
+- (2) Your attorney can be anyone you trust to understand and respect your wishes and feelings and who is able to manage your property, provided they are aged 20 or older, not bankrupt, and not mentally incapable themselves. This can be a friend or family member, a work colleague, or a professional person, for example, a lawyer or an accountant. An attorney for property can also be a trustee corporation.
+- (3) Your EPA should be filled in, signed, and witnessed in the presence of your lawyer or another authorised witness, who must explain the effects and implications of the EPA and answer any questions you may have. The signature of each attorney (and successor attorney) you appoint needs to be witnessed by someone other than you or your witness. The witness must be an adult and should not be a relative of the attorney or of the attorney’s spouse or partner or live at the same address as the attorney.
+- (4) Your EPA will not be valid until signed by all parties. This includes you and your attorney.
 
-  *Statement A*
+###### Options in your EPA
 
-  I authorise my attorney/attorneys\* to act on my behalf in relation to all of my property affairs.
+- (5) There are various options that you can have in your EPA. For example, if you appoint more than 1 attorney, you can say whether they must act together (jointly) or can act separately (severally). You can also appoint successor attorneys, cancel (revoke) previous EPAs, determine the extent of your attorneys’ authority to act, and say who they must consult. *See* sections B to M of the EPA form for these options.
 
-  |  |
-  | --- |
-  | \*Select one. |
+###### You and your attorney need to understand what an attorney’s role is
 
-  *Statement B*
+- (6) An attorney’s authority under the EPA is governed by both the EPA and the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (the **Act**). These notes are a summary of the main requirements of the Act. Attorneys and successor attorneys should ask a lawyer for legal advice on their role if they are unclear about how to act.
 
-  I authorise my attorney/attorneys\* to act on my behalf only in relation to the following of my property affairs: \[*specify*\].
+###### When an attorney can act
 
-  |  |
-  | --- |
-  | \*Select one. |
+- (7) You can choose that your EPA comes into effect only if you become mentally incapable. If you do, your attorney can act under the EPA only if a medical certificate states, or the Family Court decides, that you are mentally incapable.
+- (8) If you choose that your EPA comes into effect while you are mentally capable, your attorney can act under it as soon as it is signed and witnessed and can continue to act if you become mentally incapable.
+- (9) Your attorney cannot act after they receive notice that the EPA is terminated, their appointment is ended, or their authority to act is suspended (*see* note 19).
 
-###### Extent of attorney's authority
+###### What an attorney must do
 
-- (3) *For this paragraph select the statement that applies.*
+- (10) Your attorney must use your property to promote and protect your best interests. Wherever possible, your attorney must encourage you to maintain or develop your own competence to manage your property affairs.
+- (11) When acting on your behalf, your attorney must, as far as practicable, consult you and the persons you have asked to be consulted in section I of the EPA form before making decisions. Your attorney must also consult any other attorney under any other EPA you have given (other than a successor attorney whose appointment has not come into effect). Your attorney is entitled to follow advice received from consultation if they act in good faith and with reasonable care. Your attorney can also apply to the Family Court for directions on how to act (for example, if they receive conflicting advice from consultation).
+- (12) If you have appointed someone else to be your attorney for your personal care and welfare, your attorneys must regularly consult each other to ensure that your interests are not disadvantaged by any breakdown in communication between them. Your property attorney should provide your personal care and welfare attorney with any financial support (out of your property) needed for your personal care and welfare.
+- (13) If you have named someone in section J of your EPA to be given information, your attorney must promptly give them that information when asked for it.
 
-  *Statement A*
+###### How your property can be used
 
-  I authorise my attorney/attorneys\* to act on my behalf generally in respect of the property affairs referred to in paragraph 2.
+- (14) Your attorney must not act to the benefit of any person other than you unless you have explicitly stated in your EPA that your attorney can do so. However, unless you have explicitly stated in your EPA that they cannot do so, your attorney can, out of your property,—
+  - recover reasonable out-of-pocket expenses:
+  - recover reasonable professional fees and expenses (if your attorney has accepted appointment or done work related to your property in a professional capacity):
+  - deal with any property that you and your attorney jointly own if you and your attorney are married or in a civil union or de facto relationship, are living together, and are sharing your incomes:
+  - make a loan, advance, or other investment of your property that a trustee could make under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
 
-  |  |
-  | --- |
-  | \*Select one. |
+  If you have authorised your attorney to make celebratory gifts or donations, your attorney must consider whether you can afford to make them, having regard to your overall financial circumstances and commitments.
 
-  *Statement B*
+###### Attorneys must keep records
 
-  I authorise my attorney/attorneys\* to act on my behalf in respect of the property affairs referred to in paragraph 2 in the following ways only: \[*specify*\].
+- (15) Your attorney must keep records of each financial transaction they enter into on your behalf while you are mentally incapable. Failure to do so is an offence for which they can be prosecuted and fined. If an application is made to the Family Court under the Act about you or your EPA, your attorney must supply these records on request to the lawyer (if any) appointed by the court to represent your interests.
+- (16) If you have named someone in section J of your EPA to be given information that includes records of financial transactions, your attorney must promptly give them that information when asked for it.
 
-  |  |
-  | --- |
-  | \*Select one. |
+###### Cancelling or suspending an EPA
 
-###### When enduring power of attorney takes effect
+- (17) While you are mentally capable, you can cancel (revoke) your EPA or an attorney's appointment at any time by giving written notice to your attorney (you should also give notice to any successor attorneys).
+- (18) If you choose to revoke your previous EPAs in relation to property, but do not give notice of revocation to the previous attorneys, your attorney under this EPA or your lawyer can give your previous attorney that notice by providing them with a copy of this EPA before or after you become mentally incapable.
+- (19) If you become mentally incapable but recover your mental capacity, you can suspend your attorney’s authority to act by giving them written notice. The EPA is only put on hold by the suspension, which means your attorney cannot act under it again unless a medical certificate states, or the Family Court declares, that you are mentally incapable again.
+- (20) If you are mentally incapable and your attorney’s authority is questioned, the attorney can certify on a prescribed form (available on the Ministry of Justice website) that they have not received any notice that the EPA is terminated, their appointment is ended, or their authority to act is suspended. This means they can continue to act as your attorney.
 
-- (4) *For this paragraph select the statement that applies.*
+###### Involving the Family Court
 
-  *Statement A*
+- (21) The Family Court can be asked to review your attorney’s actions under the EPA if you or someone else has concerns about them. An application to the court is required for this purpose. The court must appoint a lawyer to represent your interests.
+- (22) Your attorney may apply to the Family Court for directions if they are not sure about the most suitable action to take in your best interests (for example, where consultation has resulted in conflicting advice).
+- (23) Unless you have expressly stated in your EPA that your attorney cannot do so, your attorney may apply to the Family Court for authorisation to sign a will for you (in a form approved by the court) if you are not capable of making a will.
+- (24) For matters involving the Family Court, an application to the Family Court is required. The application form can be found at the Ministry of Justice website.
 
-  I authorise my attorney/attorneys\* to act while I am mentally capable and to continue to act if I become mentally incapable.
+###### Glossary of terms
 
-  |  |
-  | --- |
-  | \*Select one. |
+**Act**: the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527). [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Act sets out the law on EPAs
 
-  *Statement B*
+**act to the benefit**: in relation to a person other than the donor, give that person a profit or advantage (for example, by allowing them to live in or use the donor’s house without paying rent, or by using the donor’s money to pay for goods or services for them)
 
-  I authorise my attorney/attorneys\* to act only if I become mentally incapable.
+**attorney**: a person or persons appointed by the donor to act on behalf of the donor on some or all of the donor’s property affairs. This includes a successor attorney whose appointment has taken effect (unless the context makes it clear that this is not intended)
 
-  |  |
-  | --- |
-  | \*Select one. |
+**authorised witness**: a person who witnesses a donor’s signature to an EPA. The signature must be witnessed by one of the following:
 
-###### Optional provisions
+- a lawyer:
+- a legal executive who is a member of, and holds a current annual registration certificate issued by, The New Zealand Institute of Legal Executives Incorporated, has 12 or more months’ experience as a legal executive, and is employed by and supervised by a lawyer:
+- an authorised officer or employee of a trustee corporation.
 
-###### *Omit any or all of paragraphs 5 to 12 if not required and renumber.*
+If the attorney is a lawyer appointed in his or her capacity as a lawyer, the witness may belong to the same firm as the attorney.
 
-###### Conditions and restrictions on attorney's power
+If the attorney is a trustee corporation, the witness may be an officer or employee of that corporation.
 
-- (5) The authority of my attorney/attorneys\* is subject to the following conditions and restrictions: \[*specify*\].
+In any other case, the witness must be independent of the attorney and any successor attorney named in the EPA.
 
-  |  |
-  | --- |
-  | \*Select one. |
+The requirement that the witness must be independent of the attorney is modified where 2 people appoint each other as attorney in order to allow—
 
-###### Attorneys may have joint or several authority
+- the witnesses to belong to the same legal firm or the same trustee corporation:
+- the same person to witness both donors’ signatures if the witness is satisfied and certifies that doing so does not constitute more than a negligible risk of conflict of interest
 
-- (6) *If more than one attorney is appointed, for this paragraph select the statement that applies.*
+**capable of making a will**: the law requires that anyone making a will must have testamentary capacity; that is, they must understand the nature and effect of what they are doing, who might have a claim to their estate, what they are disposing of, and how they are disposing of it
 
-  *Statement A*
+**consult**: to ask for advice and give that advice proper consideration before making a decision in the donor’s best interests. This includes making sure the person being asked for advice has all the information they need to base their advice on
 
-  My attorneys have joint authority to act.
+**donor**: the person setting up the EPA giving the appointed attorney(s) authority to act for them
 
-  *Statement B*
+**ends**: an attorney’s appointment under the EPA ends when any of the following events occurs:
 
-  My attorneys have several authority to act.
+- the donor (while mentally capable) revokes the attorney’s appointment by written notice to the attorney:
+- the attorney gives written notice to the donor (or to the Family Court if the donor is mentally incapable) that the attorney disclaims the right to act under the EPA:
+- the attorney dies or becomes bankrupt:
+- the attorney becomes subject to compulsory treatment or special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
+- the Family Court makes a personal or property order under the Act in respect of the attorney:
+- the attorney becomes unable to act (for example, because of serious illness):
+- the Family Court makes an order revoking the attorney’s appointment
 
-###### Appointment of successor attorney
+**EPA**: an enduring power of attorney in relation to property made under [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Act (unless the context makes it clear that another kind of enduring power of attorney is intended)
 
-- (7) *For this paragraph select the statement that applies.*
+**medical certificate**: a certificate given by a relevant health practitioner on whether the donor is mentally incapable. The certificate must contain the information required by regulations under the Act
 
-  *Statement A (if appointing one successor attorney to succeed sole attorney or an attorney having several authority)*
+**mentally incapable**: under the Act, donors are mentally incapable in relation to property if they are not wholly competent to manage their own property affairs. Everyone is presumed to be competent to manage their property affairs until the contrary is shown, and is not to be presumed to lack competence just because the person makes imprudent decisions or is subject to compulsory treatment or has special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
 
-  If the appointment of my attorney/any of my attorneys having several authority\* ceases, I appoint \[*full name, address, occupation of successor attorney*\] to act as my successor attorney in place of the attorney whose appointment has ceased and is succeeded.
+**out-of-pocket expenses**: things that your attorney needs to pay for from their own resources in order to carry out their role, such as postage and stationery costs, bank fees, travel costs, telephone bills, and legal fees. These expenses do not include lost wages or payment for your attorney’s time
 
-  |  |
-  | --- |
-  | \*Select one. |
+**personal care and welfare**: the donor’s health, well-being, and enjoyment of life, including matters such as where the donor lives and medical treatment they may need
 
-  *Statement B (if appointing one successor attorney to succeed attorneys having joint authority)*
+**prescribed form**: a form set out in the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Regulations 2008
 
-  If the appointment of my joint attorneys ceases, I appoint \[*full name, address, occupation of successor attorney*\] to act as my successor attorney in place of my joint attorneys whose appointments have ceased and are succeeded.
+**property**: anything the donor owns, leases, hires, or holds on hire purchase. Property includes any land or buildings, money, investments, goods, shares, stock, machinery, businesses, household effects, or items such as vehicles, boats, aircraft, and caravans, and any interest in any of those things or right in respect of them
 
-  *Statement C (if appointing more than one successor attorney to succeed sole attorney or an attorney having several authority)*
+**relevant health practitioner**: a health practitioner in New Zealand who is authorised to make assessments of mental capacity (for example, a New Zealand general medical practitioner (GP)). In relation to a medical certificate given overseas, a registered medical practitioner in the country where the certificate is issued who is authorised to make assessments of mental capacity
 
-  If the appointment of my attorney/any of my attorneys having several authority\* ceases, I appoint \[*full name, address, occupation of each successor attorney*\] to act in succession as my successor attorneys, each of whom is to act in place of the last attorney whose appointment has ceased and is succeeded.
+**revoke**: to cancel (end the validity of) an EPA or an attorney’s appointment—
 
-  |  |
-  | --- |
-  | \*Select one. |
+- by sending a written notice to the attorney stating that the EPA or the appointment is revoked; or
+- by an order of the Family Court
 
-  *Statement D (if appointing more than one successor attorney to succeed attorneys having joint authority)*
+**successor attorney**: a person appointed by the donor to be their attorney if a previous attorney’s appointment ends
 
-  If the appointment of my joint attorneys ceases, I appoint \[*full name, address, occupation of each successor attorney*\] to act in succession as my successor attorneys, each of whom is to act in place of my joint attorneys and the last attorney whose appointment has ceased and is succeeded.
+**suspend**: the donor of an EPA who was, but is no longer, mentally incapable may suspend the attorney’s authority to act by giving written notice to the attorney. The EPA is not revoked by the suspension but the attorney cannot act again unless and until a relevant health practitioner has certified, or the court has determined, that the donor is (again) mentally incapable
 
-###### Attorney to consult with others
+**terminated**: an EPA is terminated by any of the following events:
 
-- (8) When acting on my behalf in relation to my property affairs, my attorney/attorneys\* must consult, as far as is practicable, with the following person/persons\* in addition to myself in relation to the matters specified: \[*full name, address, and occupation of every person who must be consulted and, in respect of each person, specify that the person is to be consulted on all matters, or specify the kinds of matters or particular matters in respect of which the person is to be consulted*\].
+- the donor (while mentally capable) revokes the EPA by written notice to the attorney:
+- the donor dies:
+- if the EPA appoints 1 attorney, the attorney’s appointment ends, and there is no successor attorney who can act:
+- if the EPA appoints more than 1 attorney to act jointly, the appointment of any of the attorneys ends, and there is no successor attorney who can act:
+- if the EPA appoints more than 1 attorney to act severally, or jointly and severally, the last remaining attorney’s appointment ends, and there is no successor attorney who can act
 
-  |  |
-  | --- |
-  | \*Select one. |
+**trustee corporation**: the Māori Trustee, Public Trust, and every trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179).
 
-###### Execution of will on behalf of donor
+###### Enduring power of attorney (EPA) in relation to property under the Protection of Personal and Property Rights Act 1988
 
-- (9) *For this paragraph select the statement that applies.*
+###### A My details (donor)
 
-  *Statement A*
+- Title:
 
-  I consent to my attorney/attorneys\* executing a will for and on my behalf if I lack the capacity to make a will.
+  Full name:
 
-  |  |
-  | --- |
-  | \*Select one. |
+  Any other name(s) by which I am known:
 
-  *Statement B*
+  Address:
 
-  I do not consent to my attorney/any of my attorneys\* executing a will for and on my behalf if I lack the capacity to make a will.
+  Email:
 
-  |  |
-  | --- |
-  | \*Select one. |
+  Telephone:
 
-###### Attorney's power to benefit self and others
+###### B Previous EPAs—revocation, continuance
 
-- (10) *For this paragraph select the statement(s) that apply.*
+- *If you have 1 or more previous EPAs in relation to your property, you may choose to revoke them, or specify below that 1 or more of them will continue. If you specify that you want a previous EPA to continue, you need to make sure the authority to act under the previous EPA is not inconsistent with your attorney(s) authority to act under this EPA, otherwise it may not be clear what each attorney’s duties are. If the EPAs relate to different things, this will not be a problem. If you have a previous EPA that is being revoked, you should send notice to the attorney(s) named in the EPA that you have done this. Until notice is received, the attorney(s) named in the EPA can continue to act.*
 
-  *Statement A*
+  Do you want to continue any previous EPA(s)? (tick first box only, or both)
 
-  I authorise my attorney/attorneys\* to do the following when acting on my behalf when I am mentally incapable: \[*select one or more of the following*\]
+  - (□) I revoke all previous EPAs in relation to my property that I may have given except those specified below (if any).
+  - (□) I want to continue only the previous EPA(s) in relation to my property that are specified below. \[*List details of any EPA in relation to property that is to continue. If none, you may leave the space blank or specify “None”*.\]
 
-  - (•) act to the benefit of himself/herself/themselves\* to the extent that \[*specify*\]:
-  - (•) act to the benefit of any person other than myself to the extent that \[*specify*\]:
-  - (•) recover any expenses from my property to the extent that \[*specify*\].
+###### C Attorney details
 
-  |  |
-  | --- |
-  | \*Select one. |
+- *You can appoint 1 or more attorneys to act for you on property matters. These can be individuals or a trustee corporation.*
+- *This form allows for 2 attorneys, but you can appoint more if you wish.*
+- *An attorney must be at least 20 years old and not bankrupt or mentally incapable themselves (see paragraph 2 of the notes to this form) or be a trustee corporation.*
+- I appoint the following person(s) as my attorney(s).
 
-  *Statement B*
+  *Details of attorney(s) (if individual(s))*
 
-  I do not authorise my attorney/any of my attorneys\* to do the following when acting on my behalf when I am mentally incapable: \[*select one or more of the following*\]
+  *Attorney 1*
 
-  - (•) take any action in respect of real or personal property that the attorney and I own jointly and not as tenants in common \[*include this only if the donor is married to, or in a civil union or de facto relationship with, the attorney and the donor and attorney are living together and sharing incomes*\]:
-  - (•) make payments in respect of out-of-pocket expenses incurred by my attorney:
-  - (•) make payments in respect of professional fees incurred by my attorney in any professional capacity:
-  - (•) make a loan, advance, or other investment of my property that a trustee could make of trust funds under [section 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+  Title:
 
-  |  |
-  | --- |
-  | \*Select one. |
+  Full name:
 
-###### Attorney to provide information on exercise of powers
+  Relationship to donor:
 
-- (11) My attorney must provide the following person/persons\* with the specified kinds of information relating to the exercise of the attorney's powers under the enduring power of attorney if that person/those persons\* should request it: \[*full name, address, and occupation of each person who is to be provided with information relating to the exercise of the attorney's powers under the enduring power of attorney if the person requests it and specify the kind of information that is to be provided to each such person*\].
+  Address:
 
-  |  |
-  | --- |
-  | \*Select one. |
+  Email:
 
-###### Assessment of mental capacity
+  Telephone:
 
-- (12) Any assessment of my mental capacity for the purposes of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988 is to be undertaken by \[*specify type of health practitioner and that health practitioner's scope of practice, for example, a medical practioner registered with a general scope of practice*\].
+  *Attorney 2 (if applicable)*
 
-Date:
+  Full name:
 
-###### Signature of donor
+  Relationship to donor:
 
-Signed by \[*name of donor*\]
+  Address:
 
-in the presence of:
+  Email:
 
-\[*full name of witness*\]
+  Telephone:
 
-\[*name of city, town, or locality where witness ordinarily resides*\]
+  \[*Provide similar details for any other individual attorney(s)*.\]
 
-\[*occupation or description of witness*\]
+- *Details of attorney (if a trustee corporation)*
 
-***or***
+  Name of trustee corporation:
 
-Signed by \[*full name*\] in the presence of \[*full name of donor*\] and by the direction of \[*full name of donor*\]
+  Street address:
 
-in the presence of:
+  PO Box:
 
-\[*full name of witness*\]
+  Town/city:
 
-\[*name of city, town, or locality where witness ordinarily resides*\]
+  Email:
 
-\[*occupation or description of witness*\]
+  Telephone:
 
-###### Signature of attorney
+###### D When your EPA comes into effect
 
-\*Signed by \[*name of attorney*\]
+- *You must decide when you want your EPA to come into effect; that is, whether you want your attorney to act for you only if you become mentally incapable, or while you are mentally capable and continuing if you become mentally incapable.*
+- This enduring power of attorney comes into effect (tick one)—
+  - (□) only if I become mentally incapable
+  - (□) while I am mentally capable, and continues in effect if I become mentally incapable.
 
-in the presence of:
+###### E Successor attorney details (optional)
 
-\[*full name of witness*\]
+- *You have the option to appoint 1 or more successor attorneys to act if your attorney’s appointment ends. This form allows for 2 successor attorneys, but you can name as many as you like.*
+- *If your attorneys are to act jointly (and there is no successor attorney), if one of your attorneys dies or is unable to act, your EPA will come to an end.*
+- Do you want to appoint 1 or more successor attorneys? (tick one)
+  - (□) No—go to section F.
+  - (□) Yes—if the appointment of an attorney named in section C ends, I appoint as my first successor attorney the person named below.
+- *First successor attorney (if an individual)*
 
-\[*name of city, town, or locality where witness ordinarily resides*\]
+  Title:
 
-\[*occupation or description of witness*\]
+  Full name:
 
-|  |
-| --- |
-| \**If one or more successor attorneys are appointed, add provision for signature by each successor attorney and by the witness to each successor attorney's signature*. |
+  Relationship to donor:
 
-###### Notes
+  Address:
 
-The effect of the enduring power of attorney is to authorise the person(s) you (the **donor**) have named as your attorney(s) to act on your behalf in relation to your property affairs.
+  Email:
 
-You can authorise your attorney to act on your behalf while you are mentally capable, and to continue to act if you become mentally incapable. Alternatively, you can authorise your attorney to act on your behalf only if you become mentally incapable.
+  Telephone:
 
-**Mentally incapable** is defined in [section 94(1)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127555) of the Protection of Personal and Property Rights Act 1988 (the **Act**). That section provides that a donor of an enduring power of attorney is mentally incapable in relation to property if the donor is not wholly competent to manage his or her own affairs in relation to his or her property.
+  *First successor attorney (if a trustee corporation)*
 
-An assessment of mental capacity must take into account the presumption of competence in [section 93B](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127553) of the Act. Every person is presumed, until the contrary is shown, to be competent to manage his or her own affairs in relation to his or her property. A person must not be presumed to lack that competence just because—
+  Name of trustee corporation:
 
-- the person manages, or intends to manage, his or her own affairs in relation to his or her property in a way that a person exercising ordinary prudence would not do in the same circumstances; or
-- the person is subject to compulsory treatment or has special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
+  Street address:
 
-In these notes, the term **attorney** refers, if you have appointed more than one attorney, to all attorneys.
+  PO Box:
 
-The following notes refer to the numbered paragraphs in the form.
+  Town/city:
 
-###### 1 Appointment of attorney
+  Email:
 
-- You can appoint one or more attorneys.
+  Telephone:
 
-  You can appoint an individual or a trustee corporation as an attorney.
+- Do you want to appoint a second successor attorney? (tick one)
+  - (□) No—go to section F.
+  - (□) Yes—if the appointment of an attorney named in section C ends or the appointment of my first successor attorney ends, I appoint as my second successor attorney the person named below.
+- *Second successor attorney (if an individual)*
 
-  An individual appointed as an attorney must be at least 20 years of age, not bankrupt, and not subject to a personal order or a property order under the Act.
+  Title:
 
-  A trustee corporation is the Maori Trustee, the Public Trust, and any trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179).
+  Full name:
 
-###### 2 Property affairs subject to enduring power of attorney
+  Relationship to donor:
 
-- You can authorise your attorney to act on your behalf in relation to all of your property affairs, or only some of your property affairs. If you want your attorney to act only in relation to some of your property affairs, you must specify what those affairs are.
+  Address:
 
-###### 3 Extent of attorney's authority
+  Email:
 
-- You can authorise your attorney to act generally on your behalf in relation to your property affairs, or to act on your behalf in certain ways only.
+  Telephone:
 
-  Under [section 97A(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127559) of the Act, your attorney's paramount consideration when you are mentally incapable is to use your property in the promotion and protection of your best interests, while seeking at all times to encourage you to develop our own competence to manage your own affairs in relation to your property.
+  *Second successor attorney (if a trustee corporation)*
 
-###### 4 When enduring power of attorney takes effect
+  Name of trustee corporation:
 
-- You can authorise your attorney to act immediately, while you are mentally capable, and to continue to act if you become mentally incapable. Alternatively, you can authorise your attorney to act under the enduring power of attorney only if you become mentally incapable. Under this option your attorney must not act in relation to your property unless a relevant health practitioner has certified, or the Family Court has determined, that you are mentally incapable.
+  Street address:
 
-  A **relevant health practitioner** is a person—
+  PO Box:
 
-  - (•) who is, or is deemed to be, registered with a registration authority appointed by or under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of a particular health profession; and
-  - (•) whose scope of practice enables him or her to assess a person's mental capacity; and
-  - (•) who is competent to undertake an assessment of that kind.
+  Town/city:
 
-  In the case of a certificate of mental incapacity issued outside New Zealand, a relevant health practitioner is a person registered as a medical practitioner by the competent authority of the country concerned and whose scope of practice includes the assessment of a person's mental capacity.
+  Email:
 
-  A donor may specify in an enduring power of attorney that an assessment of his or her mental capacity be undertaken by a health practitioner with a specified scope of practice (for example, a medical practitioner registered with a general scope of practice, or a nurse whose registered scope of practice is nurse practitioner). Provided health practitioners who have that scope of practice are able to assess a person's mental capacity, then only a health practitioner with the scope of practice specified by the donor and who is competent to do so may assess the donor's mental capacity and complete the certificate.
+  Telephone:
 
-###### Optional provisions
+  \[*Provide similar details for any further successor attorney*.\]
 
-###### 5 Conditions and restrictions on attorney's power
+###### F How your attorneys are to act
 
-- If you want to place conditions or restrictions on your attorney's authority, you must specify what those conditions or restrictions are.
+- *If you appoint more than 1 attorney in your EPA, you must state whether they are authorised to act—*
+  - *jointly—where they must act together to manage your affairs and agree on all decisions:*
+  - *severally—where each attorney has a separate authority and can act individually without the agreement of the other:*
+  - *jointly and severally—where they can act together or individually.*
+- I have appointed more than 1 attorney and they are authorised to act (tick one)—
+  - (□) jointly
+  - (□) severally
+  - (□) jointly and severally.
 
-###### 6 Attorneys may have joint or several authority
+###### G What your attorney(s) can act on
 
-- If you have appointed more than one attorney, you can specify that your attorneys must act jointly (they must make decisions and act together), or that they may act severally (each can act independently). Note that if your attorneys have joint authority and the appointment of one of them ceases, none will have authority to act.
+- *Do you want your attorney(s) to act for you on all your property affairs, or only on part of your property affairs? If only on part of your property affairs, you must specify what part.*
+- *You can also state any conditions or restrictions you want to place on your attorney’s authority to act.*
+- My attorney(s) can act on my behalf on (tick one)—
+  - (□) all my property affairs
+  - (□) only the part of my property affairs I have specified: \[*specify part of property affairs*\]
+  - (□) only the following specified things: \[*specify the things relating to your property*\].
+- My attorney’s authority to act is subject to the following conditions or restrictions (optional): \[*List any conditions or restrictions. If none, you may leave the space blank or specify “None”*.\]
 
-###### 7 Appointment of successor attorney
+###### H Authorising a will
 
-- You can appoint another individual or individuals or a trustee corporation to be your attorney in the event that your original attorney’s appointment ceases. [Section 106(1)(c)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127569) to (f) of the Act sets out the circumstances when an attorney's appointment ceases, as follows:
-  - (•) the attorney gives notice of disclaimer in accordance with [section 104](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127567) of the Act. Disclaimer means that the attorney refuses to accept or continue the responsibility as your attorney; or
-  - (•) the attorney dies, or is adjudged bankrupt, or becomes a patient within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) detained in a hospital under that Act, or becomes subject to a personal order or a property order under the Act, or otherwise becomes incapable of acting; or
-  - (•) if you have appointed attorneys with joint authority, one of them dies, or is adjudged bankrupt, or becomes a patient within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) detained in a hospital under that Act, or becomes subject to a personal order or a property order under the Act, or otherwise becomes incapable of acting; or
-  - (•) a Family Court revokes the appointment of the attorney pursuant to [section 105](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127568) of the Act.
+- *If you are not capable of making a will, your attorney(s) may apply to the Family Court to get authorisation to sign a will on your behalf (in a form that the court approves). Indicate whether or not you wish to authorise this.*
+- *Unless you clearly specify otherwise, the Family Court will be able to authorise your attorney(s) to make a will for you if you are no longer capable of making one.*
+- Do you want the Family Court to be able to authorise your attorney(s) to make a will for you when you are no longer capable of making one? (tick one)
+  - (□) No—I do not want my attorney(s) to be authorised to sign a will for me.
+  - (□) Yes—I want the Family Court to be free to authorise my attorney(s) to sign a will for me if the court thinks fit.
 
-###### 8 Attorney to consult with others
+###### I Consultation (optional)
 
-- When acting on your behalf under the enduring power of attorney, your attorney must, as far as is practicable, consult with you.
+- *You have the option to name 1 or more people who, as far as practicable, your attorney(s) must seek advice from (consult) about your property affairs before making decisions.*
+- *Your attorney(s) can consult only on the matters you specified in section G.*
+- *This form allows for 2 names but you can name as many people as you like. You also have the option to limit the consultation requirement to your successor attorney(s).*
+- Do you want to name any person(s) that your attorney(s) or successor attorney(s) must consult about your property matters? (tick one)
+  - (□) No—go to section J.
+  - (□) Yes—the person(s) I have named below are to be consulted about the matters I have indicated.
 
-  You may specify one or more persons with whom your attorney must, as far as is practicable, also consult when making decisions under the enduring power of attorney.
+  The duty to consult applies to (tick one)—
 
-  In respect of each of these persons, you must state the matters related to your property affairs on which your attorney is required to consult with them.
+  - (□) both my attorney(s) and my successor attorney(s)
+  - (□) my successor attorney(s) only.
 
-  You may wish your attorney to consult with these persons on all matters, or only in respect of certain kinds of matters or particular matters.
+  *Person 1*
 
-  If you appoint a separate attorney in relation to your personal care and welfare, your attorneys must consult each other regularly to ensure that your interests are not prejudiced through any breakdown in communication between them. An attorney's duty to consult is set out in [section 99A](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127562) of the Act.
+  Title:
 
-###### 9 Execution of will on behalf of donor
+  Full name:
 
-- The Family Court can authorise your property attorney to execute a will for and on your behalf if you do not have the capacity to make a will, unless you say otherwise in your enduring power of attorney. If an application is made to the Court for this authority, the Court decides provisionally on the form of the will and hears from all interested parties before it makes a decision to authorise your attorney to execute it.
+  Relationship to donor:
 
-###### 10 Attorney's power to benefit self and others
+  Address:
 
-- You should consider very carefully whether you want to give your attorney(s) the right, when you are mentally incapable, to act to their own benefit or to the benefit of other persons. Acting to the benefit means that your attorney may use, or authorise someone else to use, your property or make loans or gifts from it. If you do not expressly state otherwise in your enduring power of attorney, your attorney will be able to do any of the following things set out in [section 107(1)(c)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127570) of the Act:
-  - (•) if you and the attorney are married or are in a civil union or a de facto relationship with each other and you live together and share your incomes, act in respect of real property (land and buildings) or personal property you own jointly and not as tenants in common:
-  - (•) make payments for out-of-pocket expenses (but not for lost wages or remuneration) reasonably incurred by an attorney if the attorney produces receipts or other evidence:
-  - (•) pay professional fees and expenses reasonably incurred by an attorney who has accepted the appointment in a professional capacity (for example, a lawyer) or has done work in a professional capacity to give effect to decisions taken under the enduring power of attorney:
-  - (•) make a loan or advance or other investment of your property of the kind that a trustee could make of trust funds under [section 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+  Email:
 
-###### 11 Attorney to provide information on exercise of powers
+  Telephone:
 
-- You can specify one or more persons who are to be provided with information relating to the exercise of the attorney's powers under the enduring power of attorney on request. In respect of each person, you must specify the kind of information to be provided to that person.
+  Person 1 must be consulted about (tick one)—
 
-  Under [section 99B](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127562) of the Act, your attorney is required to promptly comply with a request made by any of those persons for information relating to the exercise of the attorney's powers if the information requested is of the kind that you have specified that that person can request.
+  - (□) all my property affairs for which my attorney(s) has/have authority under section G
+  - (□) only the property affairs listed here: \[*list property affairs*\].
 
-###### 12 Assessment of mental capacity
+  *Person 2*
 
-- You can specify that any assessment of your mental capacity be undertaken by a health practitioner with a specified scope of practice. The scope of practice must include the assessment of mental capacity. Note that if you were to become mentally incapable while overseas, special provisions apply to assessment of capacity.
+  Title:
 
-###### Other matters
+  Full name:
 
-###### *Signing this document*
+  Relationship to donor:
 
-Before signing this document, you must receive an explanation of the effects and implications of it and other matters from the person who witnesses your signature, and that person must also give a certificate as to certain matters. The witness must be a lawyer, an authorised officer of a trustee corporation, or a qualified legal executive who is independent of the attorney. However, if the attorney is appointed in his or her capacity as a lawyer, another lawyer or qualified legal executive in the lawyer’s firm can witness your signature. Likewise, if the attorney is a trustee corporation, an authorised officer of the corporation can witness your signature.
+  Address:
 
-A qualified legal executive must be a member of, and hold a current annual registration certificate issued by, the New Zealand Institute of Legal Executives Inc, have at least 12 months experience as a legal executive, and be employed by, and under the direct supervision of, a lawyer.
+  Email:
 
-Your attorney’s signature to this document must be witnessed by a person who is not the same person who witnessed your signature to the enduring power of attorney. You cannot act as witness to the attorney’s signature.
+  Telephone:
 
-If you appoint a successor attorney, he or she must also sign the document, and the signature must also be witnessed by a person who is not the witness to your signature. You cannot act as witness to the successor attorney’s signature.
+  Person 2 must be consulted about (tick one)—
 
-###### *Your right to revoke*
+  - (□) all my property affairs for which my attorney(s) has/have authority under section G
+  - (□) only the property affairs listed here: \[*list property affairs*\].
 
-Once this document is signed, you can revoke it at any time by giving notice in writing to the attorney and to any successor attorney.
+  \[*Provide similar details for any other person*.\]
 
-###### *Your right to suspend*
+###### J Providing information (optional)
 
-If you become mentally incapable and subsequently recover capacity, you are entitled to suspend your attorney’s power to act under the enduring power of attorney by giving the attorney written notice. The suspension does not revoke the enduring power of attorney, and your attorney will be able to act under it again if you are again certified as (or the Family Court decides you are) mentally incapable.
+- *You have the option to name 1 or more people to keep an eye on your attorneys’ actions. This form allows for 2 names, but you can name as many people as you like.*
+- *Your attorney(s) must provide them with the information (as listed) about how the attorney(s) are carrying out their EPA duties.*
+- *The information is about your attorneys’ decisions and actions on your property affairs (for example, a copy of the records of financial transactions that your attorney(s) must keep). This information must be provided straight away when requested.*
+- Do you want to name someone to whom your attorney(s) need to give information about how they are carrying out their role as your attorney(s)? (tick one)
+  - (□) No—go to section K.
+  - (□) Yes—my attorney(s) must give to the person(s) I have named below the information I have indicated.
 
-Forms that may be used to give notice of revocation or notice of suspension are set out in the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms) Regulations 2008.
+  *Person 1*
 
-###### *Telling people that you have appointed an attorney*
+  Title:
 
-You should send a copy of this document to people or organisations that the attorney may have dealings with under the enduring power of attorney (for example, your bank or lawyer).
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+  Information to be given to person 1: \[*list items*\]
+
+  *Person 2*
+
+  Title:
+
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+  Information to be given to person 2: \[*list items*\]
+
+  \[*Provide similar details for any other person*.\]
+
+###### K Attorney’s and other benefits (optional)
+
+- *You should think very carefully about what rights you want to give your attorney(s) to act for their own benefit or for the benefit of other persons when you are mentally incapable. It is recommended that you clearly state here what your attorney(s) can or cannot do.*
+- *Unless your EPA states otherwise, your attorney(s) is/are authorised to—*
+  - *recover from your property their out-of-pocket expenses and their professional fees and expenses:*
+  - *deal with any property that you and the attorney own jointly (and not as tenants in common) if you and an attorney are married, in a civil union, or in a de facto relationship and you live together and share your incomes.*
+- Do you want to give your attorney(s) authority to use your property for their own benefit or for the benefit of any other person? (tick all those that apply)
+  - (□) No—go to section M.
+  - (□) Yes—my attorney(s) can act to their own benefit as stated here: \[*list details*\].
+  - (□) Yes—my attorney(s) can act to the benefit of the following persons as specified.
+
+  *Person 1*
+
+  Title:
+
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+  My attorney can give person 1 the following benefits: \[*list benefits*\]
+
+  *Person 2*
+
+  Title:
+
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+  My attorney can give person 2 the following benefits: \[*list benefits*\]
+
+  \[*Provide similar details for any other person*.\]
+
+###### L Celebratory gifts and donations (optional)
+
+- *You can authorise your attorney(s) to provide, out of your property, celebratory gifts to children and grandchildren, etc, and to make modest charitable donations. Your attorney(s) is/are not required to make these gifts or donations and should only do so having regard to your overall financial circumstances and commitments.*
+- Do you want your attorney(s) to use your property to provide celebratory gifts or charitable donations? (tick one)
+  - (□) No—go to section M.
+  - (□) Yes—I authorise my attorney(s) to provide out of my property celebratory gifts of not more than the following maximum value to the following people, including any that are born after the date on which this EPA is signed (tick all those that apply):
+    - (□) my children
+    - (□) my grandchildren
+    - (□) my nieces and nephews
+    - (□) my great-grandchildren
+    - (□) other people: \[*specify*\]
+
+    Maximum value of each gift: \[*specify amount $*\]
+
+  - (□) I authorise my attorney(s) to make out of my property annual donations of the following amounts to the following charities:
+
+    \[*Amount $*\] to \[*name of charity*\]
+
+    \[*Amount $*\] to \[*name of charity*\]
+
+    \[*Amount $*\] to \[*name of charity*\]
+
+    \[*Amount $*\] to \[*name of charity*\]
+
+    \[*Amount $*\] to \[*name of charity*\]
+
+  \[*Provide similar details for any other charity*.\]
+
+###### M Additional terms and conditions (optional)
+
+- *You have the option to specify additional terms and conditions of your EPA.*
+- My EPA is subject to the following additional terms and conditions: \[*list additional terms and conditions*\]
+
+###### N Signatures
+
+- *The donor’s signature must be witnessed by an authorised witness (a lawyer, a legal executive who meets certain requirements, or an authorised officer or employee of a trustee corporation).*
+
+  *An attorney’s (or successor attorney’s) signature can be witnessed by any person who is not the donor or the person who witnessed the donor’s signature.*
+
+- **Donor**
+
+  I am the donor. I appoint the attorney(s) and successor attorney(s) described in this EPA as my attorney(s) in relation to my property affairs for the purposes of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988, the appointment of any successor attorney being conditional upon the ending of the appointment of my attorney and (if more than 1 successor attorney is described) any prior successor attorney.
+
+  Date: \[*insert date*\]
+
+  \[*Signature of donor*\]
+
+  **Witness for donor**
+
+  I confirm that I am an authorised witness, that the donor signed this EPA in my presence, and that I have completed the relevant certification (attached).
+
+  \[*Witness signature*\]
+
+  Full name:
+
+  Occupation:
+
+  Address:
+
+  **Attorney 1 (if an individual)**
+
+  I am the attorney named in section C of this form. I accept the appointment as attorney in this EPA. I have read and understood the notes about what is expected of me in this role.
+
+  \[*Signature of attorney*\]
+
+  **Attorney 1 (if a trustee corporation)**
+
+  \[*Name of trustee corporation*\] is the attorney named in section C of this form. It accepts the appointment as attorney in this EPA. Its authorised representative has read and understood the notes about what is expected of it in this role.
+
+  \[*The common seal of trustee corporation*\]
+
+  **Witness to affixing of seal**
+
+  \[*Witness signature*\]
+
+  (Director/Secretary/\[*specify position in corporation*\])
+
+  **Witness for attorney 1**
+
+  In the presence of: \[*witness signature*\]
+
+  Full name:
+
+  Occupation:
+
+  Address:
+
+  **Attorney 2 (if applicable)**
+
+  I am the attorney named in section C of this form. I accept the appointment as attorney in this EPA. I have read and understood the notes about what is expected of me in this role.
+
+  \[*Signature of attorney 2*\]
+
+  **Witness for attorney 2**
+
+  In the presence of: \[*witness signature*\]
+
+  Full name:
+
+  Occupation:
+
+  Address:
+
+  \[*Provide similar details for any other attorney appointed*.\]
+
+  **First successor attorney (if an individual)**
+
+  I am the first successor attorney named in section E of this form. I accept the appointment as successor attorney in this EPA. I acknowledge that my appointment does not come into effect unless the appointment of an attorney named above ends. I have read and understood the notes about what is expected of me in this role.
+
+  \[*Signature of first successor attorney*\]
+
+  **First successor attorney (if a trustee corporation)**
+
+  \[*Name of trustee corporation*\] is the first successor attorney named in section E of this form. It accepts the appointment as successor attorney in this EPA. Its authorised representative has read and understood the notes about what is expected of it in this role.
+
+  \[*The common seal of trustee corporation*\]
+
+  **Witness to affixing of seal**
+
+  \[*Witness signature*\]
+
+  (Director/Secretary/\[*specify position in corporation*\])
+
+  **Witness for first successor attorney**
+
+  In the presence of: \[*witness signature*\]
+
+  Full name:
+
+  Occupation:
+
+  Address:
+
+  **Second successor attorney (if an individual)**
+
+  I am the second successor attorney named in section E of this form. I accept the appointment as successor attorney in this EPA. I acknowledge that my appointment does not come into effect unless the appointments of 2 previous attorneys named above have ended. I have read and understood the notes about what is expected of me in this role.
+
+  \[*Signature of second successor attorney*\]
+
+  **Second successor attorney (if a trustee corporation)**
+
+  \[*Name of trustee corporation*\] is the second successor attorney named in section E of this form. It accepts the appointment as successor attorney in this EPA. Its authorised representative has read and understood the notes about what is expected of it in this role.
+
+  \[*The common seal of trustee corporation*\]
+
+  **Witness to affixing of seal**
+
+  \[*Witness signature*\]
+
+  (Director/Secretary/\[*specify position in corporation*\])
+
+  **Witness for second successor attorney**
+
+  In the presence of: \[*witness signature*\]
+
+  Full name:
+
+  Occupation:
+
+  Address:
+
+  \[*Provide similar details for any further successor attorney appointed*.\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 1: replaced, on 16 March 2017, by [regulation 6](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144412) of the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017 (LI 2017/44).
+
+</details>
 
 <a id="DLM1597952"></a>
 
-### 2 Enduring power of attorney in relation to personal care and welfare
+### 2 Standard explanation of effects and implications of enduring power of attorney in relation to property
 
-Section 94A(2), Protection of Personal and Property Rights Act 1988
+[Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-###### Appointment of attorney
+###### About this document
 
-- (1) I, \[*full name, address, occupation of donor*\], appoint \[*full name, address, occupation of attorney*\] to be my attorney in relation to my personal care and welfare for the purposes of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988.
+This document is intended for a witness to an enduring power of attorney (**EPA**) in relation to property to use with a person who is considering creating such an EPA. It has 3 parts, entitled as follows:
 
-###### Personal care and welfare matters subject to enduring power of attorney
+- Standard explanation of effects and implications of EPA:
+- Instructions for authorised witness:
+- Glossary of terms.
 
-- (2) *For this paragraph select the statement that applies.*
+The witness should refer first to the second part, entitled “*Instructions for authorised witness*”. *See* the third part, entitled “*Glossary of terms*”, for the meanings of words and expressions in this document.
 
-  *Statement A*
+###### Standard explanation of effects and implications of EPA
 
-  I authorise my attorney authority to act on my behalf in relation to all of my personal care and welfare matters.
+###### What does it mean to have an EPA?
 
-  *Statement B*
+Your EPA authorises the person (or people) you name as your attorney to make decisions on your behalf about your property affairs.
 
-  I authorise my attorney authority to act on my behalf in relation to the following of my personal care and welfare matters: \[*specify*\].
+There are various options that you can have in your EPA. For example, if you appoint more than 1 attorney, you can say whether they must act together (jointly) or can act separately (severally). You can also appoint successor attorneys, cancel (revoke) previous EPAs, determine the extent of your attorney’s authority to act, and say who they must consult. *See* sections B to M of the EPA form for these options.
 
-###### Optional provisions
+Your attorney can make decisions only on the property matters you specify in the EPA. Your attorney has to follow any conditions and restrictions in your EPA and in the Act.
 
-###### *Omit any or all of paragraphs 3 to 7 if not required and renumber.*
+Unlike an ordinary power of attorney, an EPA stays in force if you become mentally incapable and your attorney’s decisions apply as if you made them.
 
-###### Conditions and restrictions on attorney's power
+###### When does your EPA take effect?
 
-- (3) The authority of my attorney referred to in paragraph 2 is subject to the following conditions and restrictions in addition to the limitations referred to in [section 98(4)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127561) of the Protection of Personal and Property Rights Act 1988: \[*specify*\].
+You can choose whether your EPA comes into effect while you are still mentally capable or only if you become mentally incapable.
 
-###### Appointment of successor attorney
+If you choose to have your EPA take effect while you are still mentally capable, it will remain in effect if you later become mentally incapable.
 
-- (4) *For this paragraph select the statement that applies.*
+If you choose to have your EPA take effect only if you become mentally incapable, your attorney can act only if a relevant health practitioner has issued a medical certificate stating that you are mentally incapable or if the court has decided that you are mentally incapable.
 
-  *Statement A (if appointing one successor attorney)*
+Anyone can rely on decisions or actions made by your attorney if they are dealing with your attorney in good faith and do not know that the EPA has been terminated, the attorney’s appointment has ended, or the attorney’s authority to act has been suspended. Your attorney can give people who are dealing with them a certificate stating that they have not received any notice that the EPA is terminated, their appointment is ended, or their authority to act is suspended.
 
-  If the appointment of my attorney ceases, I appoint \[*full name, address, occupation of successor attorney*\] to act as my successor attorney in place of the attorney whose appointment has ceased and is succeeded.
+###### What are your attorney’s responsibilities?
 
-  *Statement B (if appointing more than one successor attorney)*
+If you are mentally incapable, the overriding consideration of your attorney is to use your property to promote and protect your best interests.
 
-  If the appointment of my attorney ceases, I appoint \[*full name, address, occupation of each successor attorney*\] to act in succession as my successor attorneys, each of whom is to act in place of the last attorney whose appointment has ceased and is succeeded.
+Your attorney must encourage you to develop your own competence to act on your own behalf as much as you possibly can.
 
-###### Attorney to consult with others
+If you have a separate EPA for your personal care and welfare, your attorney must provide your personal care and welfare attorney with any financial support (from your property) that that attorney requires to carry out their duties in relation to your personal care and welfare (subject to any conditions in your EPA or any direction of the court).
 
-- (5) When acting on my behalf in relation to my personal care and welfare matters, my attorney must consult, as far as is practicable, with the following person/persons\* in addition to myself in relation to the matters specified: \[*full name, address, occupation of every person who must be consulted and, in respect of each person, specify that the person is to be consulted on all matters, or specify the kinds of matters or particular matters in respect of which the person is to be consulted*\].
+Your attorney must keep records of each financial transaction the attorney enters into under your EPA while you are mentally incapable. If any application under the Act is made to the court concerning you or your EPA, your attorney must supply those records to the lawyer appointed by the court to represent your interests.
 
-  |  |
-  | --- |
-  | \*Select one. |
+Your attorney must follow any court orders under the Act that relate to your EPA and any personal order or property order under the Act, even if there is a conflict between the order and your EPA.
 
-###### Attorney to provide information on exercise of powers
+###### Is there anything your attorney cannot do?
 
-- (6) My attorney must provide the following person/persons\* with the specified kinds of information relating to the exercise of the attorney's powers under the enduring power of attorney if that person/those persons\* should request it: \[*full name, address, and occupation of each person who is to be provided with information relating to the exercise of the attorney's powers under the enduring power of attorney if the person requests it and specify the kind of information that is to be provided to each such person*\].
+Yes. There are some things that the law says can only be done personally (for example, making an oath or a declaration). No one can do these things on your behalf. Your attorney is also restricted by any conditions and restrictions that you specify in your EPA.
 
-  |  |
-  | --- |
-  | \*Select one. |
+To avoid a conflict of interest between your attorney’s duties under the EPA and their own interests, or the interests of someone close to them, an attorney cannot take any action to benefit themselves or other people while you are mentally incapable, unless—
 
-###### Assessment of mental capacity
+- your EPA specifies that the action can be taken; or
+- the court authorises the action.
 
-- (7) Any assessment of my mental capacity for the purposes of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988 is to be undertaken by \[*specify type of health practitioner and that health practitioner's scope of practice, for example, a medical practioner registered with a general scope of practice*\].
+However, unless your EPA specifically states otherwise, your attorney can—
 
-Date:
+- deal with property they own jointly with you (if your attorney is your spouse or civil union or de facto partner and you share your incomes):
+- reimburse, out of your property, their own out-of-pocket expenses that have been reasonably incurred:
+- receive from your property reasonable professional fees and expenses, if your attorney was appointed as a professional person (for example, a lawyer or an accountant) or did professional work to give effect to your attorney’s decisions:
+- make loans, advances, and investments of your property that a trustee could make in relation to trust property.
 
-###### Signature of donor
+###### Who does your attorney need to consult?
 
-Signed by \[*name of donor*\]
+When acting under the EPA, your attorney must, as far as is practicable, seek advice from you and from anyone named in your EPA as someone who must be consulted (either on all matters or on the specific matters you have stated in your EPA).
 
-in the presence of:
+If you have appointed someone else to be your attorney for your personal care and welfare, your attorneys must regularly consult each other to ensure that your interests are not disadvantaged by any breakdown in communication between them. Your property attorney should provide your personal care and welfare attorney with any financial support (out of your property) needed for your personal care and welfare.
 
-\[*full name of witness*\]
+Your attorney must also consult any other attorney you have appointed under any other EPA that continues in effect, except a successor attorney whose appointment has not yet taken effect.
 
-\[*name of city, town, or locality where witness ordinarily resides*\]
+Your attorney may follow any advice received in consultation, provided that they act in good faith and with reasonable care. Your attorney has the option to apply to the court for directions if the attorney receives conflicting advice from consultation.
 
-\[*occupation or description of witness*\]
+###### Your attorney’s actions can be supervised
 
-***or***
+You can name a person or people in your EPA to oversee your attorney’s actions and state what information about the exercise of your attorney’s powers is to be given to them. Your attorney must promptly give this information to them when they ask for it.
 
-Signed by \[*full name*\] in the presence of \[*full name of donor*\] and by the direction of \[*full name of donor*\]
+###### Your attorney’s actions can be challenged
 
-in the presence of:
+Some people have the automatic right to apply to the court to review any decision your attorney makes while acting under your EPA.
 
-\[*full name of witness*\]
+These people include—
 
-\[*name of city, town, or locality where witness ordinarily resides*\]
+- you:
+- any relative of yours:
+- medical practitioners:
+- the manager of any hospital, rest home, or residential care facility that you are receiving care in:
+- a person from a government-funded abuse and neglect prevention service:
+- a social worker.
 
-\[*occupation or description of witness*\]
+Any other person can apply to the court to review your attorney’s decisions, but they need the permission (leave) of the court to do so.
 
-###### Signature of attorney
+An application for review of your attorney’s decisions can be made at any time, including after the EPA has ceased to have effect. If an application for review is made, you will need a lawyer to represent you. The court will appoint a lawyer to act for you if you do not already have one.
 
-\*Signed by \[*name of attorney*\]
+The court can make any order it thinks fit.
 
-in the presence of:
+###### What other powers does the court have in respect of the EPA?
 
-\[*full name of witness*\]
+Your attorney has the option to apply to the court at any time for directions about how the attorney should use their powers.
 
-\[*name of city, town, or locality where witness ordinarily resides*\]
+The court can also decide whether your EPA is valid and whether you are mentally incapable.
 
-\[*occupation or description of witness*\]
+If you have become mentally incapable, the court can also—
 
-|  |
-| --- |
-| \**If one or more successor attorneys are appointed, add provision for signature by each successor attorney and by the witness to each successor attorney's signature*. |
+- decide the meaning or effect of your EPA, if it is unclear:
+- decide if your EPA has ceased to have effect:
+- give directions about—
+  - the management and disposal of your property and affairs:
+  - the providing of accounts and producing of records by your attorney:
+  - your attorney’s remuneration and expenses:
+  - any other matter on which directions are sought:
+- modify the scope of your EPA by including or excluding a part of your property or any powers:
+- require your attorney to provide any information they hold as your attorney:
+- give any consent or authorisation on your behalf:
+- authorise your attorney to act to the benefit of your attorney or persons other than you, but subject to any conditions or restrictions in your EPA:
+- authorise your attorney to make any loan or advance of your property, subject to any conditions or restrictions in your EPA:
+- decide if the EPA was obtained by fraud or undue influence:
+- decide if your attorney is suitable to be your attorney:
+- unless your EPA states otherwise, authorise your attorney to execute a will for you (in a form approved by the court):
+- revoke your attorney’s appointment, especially if they are not complying with their obligations to act in your best interests, consult, or provide information. If the court decides that your EPA was obtained by fraud or undue influence or that your attorney is not suitable, it must revoke your attorney’s appointment.
 
-###### Notes
+###### How can you suspend your attorney’s authority to act?
 
-The effect of the enduring power of attorney is to authorise the person you (the **donor**) have named as your attorney to act on your behalf in relation to your personal care and welfare if you become mentally incapable.
+If you were mentally incapable but recover your mental capacity, you can suspend your attorney’s authority to act by giving written notice to your attorney.
 
-**Mentally incapable** is defined in [section 94(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127555) of the Protection of Personal and Property Rights Act 1988 (the **Act**). This section provides that a donor of an enduring power of attorney is mentally incapable in relation to personal care and welfare if the donor—
+Once your attorney’s appointment is suspended, the attorney may not act again until you are certified or declared mentally incapable again (*see* “**When does your EPA take effect?**”).
 
-- (a) lacks the capacity—
-  - (i) to make a decision about a matter relating to his or her personal care and welfare; or
-  - (ii) to understand the nature of decisions about matters relating to his or her personal care and welfare; or
-  - (iii) to foresee the consequences of decisions about matters relating to his or her personal care and welfare or of any failure to make such decisions; or
-- (b) lacks the capacity to communicate decisions about matters relating to his or her personal care and welfare.
+Suspending your attorney’s authority to act does not revoke your EPA.
 
-An assessment of your mental capacity must take into account the presumption of competence in [section 93B](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127553) of the Act. Every person is presumed, until the contrary is shown, to have the capacity—
+###### How long may an attorney act under an EPA?
 
-- to understand the nature of decisions about matters relating to his or her personal care and welfare; and
-- to foresee the consequences of decisions about matters relating to his or her personal care and welfare or of any failure to make such decisions; and
-- to communicate decisions about such matters.
+Once your EPA has come into effect, it remains in place until your attorney receives notice that the EPA is terminated, their appointment is ended, or their authority to act is suspended.
 
-A person must not be presumed to lack mental capacity just because the person makes or intends to make a decision about his or her personal care and welfare that a person exercising ordinary prudence would not make in the same circumstances.
+Anything your attorney does in accordance with the EPA and in good faith before receiving such a notice still has effect.
 
-Also, a person must not be presumed to lack mental capacity just because he or she is subject to compulsory treatment or has special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
+If your EPA appoints a successor attorney, they will become your new attorney for all purposes if your attorney’s appointment ends, whether your EPA has already taken effect or not. The successor attorney has the same authority to act as your attorney had. If you have appointed a second successor attorney, they will become your attorney only after the appointments of 2 of your previous attorneys have ended.
 
-Your attorney will be able to act under the enduring power of attorney only if you become mentally incapable.
+###### Validity of your EPA and transactions
 
-Under [section 98](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127561) of the Act,—
+Even if your EPA is invalid because of a failure to meet any of the requirements of the Act relating to its creation, anything done by your attorney in good faith with no knowledge of the failure is valid. Any transaction entered into by your attorney is also valid if the other party entered into it in good faith with no knowledge of the failure.
 
-- an attorney must not act in respect of a **significant matter relating to the donor's personal care and welfare** unless,—
-  - at the time a decision relating to the matter is being, or is proposed to be, made, and in relation to that matter, a relevant health practitioner has certified, or the Family Court has determined, that the donor is mentally incapable; or
-  - a relevant health practitioner has previously certified that the donor is mentally incapable because of a health condition that is likely to continue indefinitely; or
-  - a relevant health practitioner has previously certified that the donor is mentally incapable because of a health condition that is likely to continue for a specified time, and the decision about the matter is being made within the specified time.
-- an attorney must not act in respect of any other matter relating to the donor's personal care and welfare unless the attorney believes on reasonable grounds that the donor is mentally incapable.
+###### Implications of your EPA
 
-A **significant matter relating to the donor's personal care and welfare** is defined in [section 98(6)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127561) of the Act to mean a matter that has, or is likely to have, a significant effect on the health, wellbeing, or enjoyment of life of the donor (for example, a permanent change in the donor's residence, entering residential care, or undergoing a major medical procedure).
+Your EPA gives your attorney complete control over the property matters stated in it, subject only to conditions and restrictions you have set, the requirements to consult, and the powers of the court to review your attorney’s actions. If you are unsatisfied with the actions of your attorney acting under an EPA, and you are mentally capable, you may revoke the attorney’s appointment. However, you will be unable to do so if you become mentally incapable. That is why you need to trust the person (or people) you choose as your attorney to act in your best interests.
 
-A **relevant health practitioner** is a person—
+###### Instructions for authorised witness
 
-- (•) who is, or is deemed to be, registered with a registration authority appointed by or under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of a particular health profession; and
-- (•) whose scope of practice enables him or her to assess a person's mental capacity; and
-- (•) who is competent to undertake an assessment of that kind.
+This form will help you explain the effects and implications of an EPA in relation to property to a donor before witnessing the donor’s signature. You may give the explanation required by [section 94A(6)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of the Act by giving this form to the donor and following the instructions below. This explanation should be read in conjunction with the glossary of terms.
 
-In the case of a certificate of mental incapacity issued outside New Zealand, a relevant health practitioner is a person registered as a medical practitioner by the competent authority of the country concerned and whose scope of practice includes the assessment of a person's mental capacity.
+You must be one of the persons mentioned below to be authorised to witness an EPA. You may also need to be independent of the attorney and each successor attorney appointed by the EPA (*see* the definition of **authorised witness** in the glossary of terms). The persons who may witness an EPA are—
 
-A donor may specify in an enduring power of attorney that an assessment of his or her mental capacity be undertaken by a health practitioner with a specified scope of practice (for example, a medical practitioner registered with a general scope of practice, or a nurse whose registered scope of practice is nurse practitioner). Provided that health practitioners who have that scope of practice are able to assess a person's mental capacity, then only a health practitioner with the scope of practice specified by the donor and who is competent to do so may assess the donor's mental capacity and complete the certificate.
+- a lawyer:
+- an officer or employee of a trustee corporation authorised by the corporation for the purpose:
+- a legal executive who is a member of and holds a current registration certificate issued by The New Zealand Institute of Legal Executives Incorporated, has at least 12 months’ experience as a legal executive, and is employed by and under the direct supervision of a lawyer.
 
-The following notes refer to the numbered paragraphs in the form.
+Take the donor through these notes and tailor your explanation to their individual needs and circumstances. You will also need to explain the effect of any aspect of the EPA that is not covered in the standard explanation.
 
-###### 1 Appointment of attorney
+Ask the donor whether they already have an EPA (a **previous EPA**). If they do, ask them if they want to cancel it under section B of the form. If they do, ensure that the attorney (and any successor attorney) named in the previous EPA is notified that it is revoked. Until they receive a notice of revocation, an attorney under a previous EPA may continue to act (*see* [section 103C](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634907) of the Act). However, even after the donor is mentally incapable, notice of revocation can be given by providing the attorney under the previous EPA with a copy of the new EPA in which section B specifies the previous EPA is revoked (*see* [section 95A(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM7188714) of the Act).
 
-- You can appoint only one attorney to act in relation to your personal care and welfare if you become mentally incapable.
-- You must appoint an individual as your attorney who is at least 20 years of age, not bankrupt, and not subject to a personal order or a property order under the Act.
-- You may not appoint a trustee corporation to be your attorney. A trustee corporation is the Maori Trustee, Public Trust, and any trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179).
+You must certify that, before the donor signed the EPA, you—
 
-###### 2 Personal care and welfare matters subject to enduring power of attorney
+- explained the effects of the EPA using these notes; and
+- advised the donor of the matters referred to in the notes to the EPA form; and
+- advised the donor of the donor’s right to suspend or revoke the EPA; and
+- have no reason to suspect the donor may be mentally incapable.
 
-- You can authorise your attorney to act on your behalf in relation to all of your personal care and welfare matters, or only some of your personal care and welfare matters. If you want your attorney to act only in relation to some of your personal care and welfare matters, you must specify what those matters are.
-- Your attorney will not, under [section 98(4)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127561) of the Act, be able to act on certain matters. These are—
-  - (•) to make any decision relating to the entering into marriage or civil union by you, or to the dissolution of your marriage or civil union; or
-  - (•) to make any decision relating to the adoption of any child of yours; or
-  - (•) to refuse consent to the administering to you of any standard medical treatment or procedure intended to save your life or to prevent serious damage to your health; or
-  - (•) to consent to the administering to you of electro-convulsive treatment; or
-  - (•) to consent to the performance on you of any surgery or other treatment designed to destroy any part of the brain or any brain function for the purpose of changing your behaviour; or
-  - (•) to consent to you taking part in any medical experiment other than one to be conducted for the purpose of saving your life or of preventing serious damage to your health.
+You must also certify that you believe on reasonable grounds that the donor understands the nature of the instrument, understands the potential risks and consequences of the instrument, and is not acting under undue pressure or duress.
 
-  Under [section 98A](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127561) of the Act, your attorney’s paramount consideration is the promotion and protection of your welfare and best interests, while seeking at all times to encourage you to exercise your own capacity and act on your own behalf to the greatest extent possible.
+A copy of this standard explanation should be given to the donor along with a copy of the signed EPA.
 
-###### Optional provisions
+**Note**: If you have any reason to suspect that the donor may be mentally incapable, you should not witness the donor’s EPA. You should refer the donor to a relevant health practitioner for an assessment of whether he or she is mentally capable of setting up an EPA.
 
-###### 3 Conditions and restrictions on attorney's power
+###### Glossary of terms
 
-- If you want to place conditions or restrictions on your attorney's authority, you must specify what those conditions or restrictions are.
+**Act**: the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527). [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Act sets out the law on EPAs
 
-###### 4 Appointment of successor attorney
+**attorney**: a person or persons appointed by you to act on your behalf on some or all of your property affairs. This includes a successor attorney whose appointment has taken effect (unless the context makes it clear that this is not intended)
 
-- You can appoint another individual to be your successor attorney in the event that your original attorney’s appointment ceases. [Section 106(1)(c)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127569) to (f) of the Act sets out the circumstances when an attorney's appointment ceases, as follows:
-  - (•) the attorney gives notice of disclaimer in accordance with [section 104](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127567) of the Act. Disclaimer means that the attorney refuses to accept or continue the responsibility of being your attorney; or
-  - (•) the attorney dies, or is adjudged bankrupt, or becomes a patient within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) detained in a hospital under that Act, or becomes subject to a personal order or a property order under the Act, or otherwise becomes incapable of acting; or
-  - (•) a Family Court revokes the appointment of the attorney pursuant to [section 105](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127568) of the Act.
+**authorised witness**: a person who witnesses your signature to an EPA. The witness must be one of the following:
 
-###### 5 Attorney to consult with others
+- a lawyer:
+- a legal executive who is a member of, and holds a current annual registration certificate issued by, The New Zealand Institute of Legal Executives Incorporated, has 12 or more months’ experience as a legal executive, and is employed by and supervised by a lawyer:
+- an authorised officer or employee of a trustee corporation.
 
-- When acting on your behalf under the enduring power of attorney, your attorney must, as far as is practicable, consult with you.
-- You may specify one or more persons with whom your attorney must, as far as is practicable, also consult when making decisions under the enduring power of attorney.
-- In respect of each of these persons, you must state the personal care and welfare matters on which your attorney is required to consult with them.
-- You may wish your attorney to consult with those persons on all matters, or only in respect of certain kinds of matters or particular matters.
-- If you appoint a separate attorney or separate attorneys in relation to your property affairs, your attorneys must consult each other regularly to ensure that your interests are not prejudiced through any breakdown in communication between them. An attorney's duty to consult is set out in [section 99A](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127562) of the Act.
+If the attorney is a lawyer appointed in his or her capacity as a lawyer, the witness may belong to the same firm as the attorney.
 
-###### 6 Attorney to provide information on exercise of powers
+If the attorney is a trustee corporation, the witness may be an officer or employee of that corporation.
 
-- You can specify one or more persons who are to be provided with information relating to the exercise of the attorney's powers under the enduring power of attorney on request. In respect of each person, you must specify the kind of information to be provided to that person.
-- Under [section 99B](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127562) of the Act, your attorney is required to promptly comply with a request made by any of those persons for information relating to the exercise of the attorney's powers if the information requested is of the kind that you have specified is to be provided to that person.
+In any other case, the witness must be independent of the attorney and any successor attorney named in the EPA.
 
-###### 7 Assessment of mental capacity
+The requirement that the witness must be independent of the attorney is modified where 2 people appoint each other as attorney in order to allow—
 
-- You can specify that any assessment of your mental capacity be undertaken by a health practitioner with a specified scope of practice. The scope of practice must include the assessment of mental capacity. Note that if you were to become mentally incapable while overseas, special provisions apply to assessment of capacity.
+- the witnesses to belong to the same legal firm or the same trustee corporation:
+- the same person to witness both donors’ signatures if the witness is satisfied and certifies that doing so does not constitute more than a negligible risk of conflict of interest
 
-###### Other matters
+**consult**: to ask for advice and give that advice proper consideration before making a decision. This includes making sure the person being asked for advice has all the information they need to base their advice on
 
-###### *Signing this document*
+**court**: the Family Court
 
-Before signing this document, you must receive an explanation of the effects and implications of it and other matters from the person who witnesses your signature, and that person must also give a certificate as to certain matters. The witness must be a lawyer, an authorised officer of a trustee corporation, or a qualified legal executive who is independent of the attorney. However, if the attorney is appointed in his or her capacity as a lawyer, another lawyer or qualified legal executive in the lawyer’s firm can witness your signature. Likewise, if the attorney is a trustee corporation, an authorised officer of the corporation can witness your signature.
+**directions**: instructions to your attorney
 
-A qualified legal executive must be a member of, and hold a current annual registration certificate issued by, the New Zealand Institute of Legal Executives Inc, have at least 12 months experience as a legal executive, and be employed by, and under the direct supervision of, a lawyer.
+**donor**: the person setting up the EPA giving the appointed attorney(s) authority to act for them
 
-Your attorney’s signature to this document must be witnessed by a person who is not the same person who witnessed your signature to the enduring power of attorney. You cannot act as witness to the attorney’s signature.
+**ends**: an attorney’s appointment under the EPA ends when any of the following events occurs:
 
-If you appoint a successor attorney, he or she must also sign the document, and the signature must also be witnessed by a person who is not the witness to your signature. You cannot act as witness to the successor attorney’s signature.
+- the donor (while mentally capable) revokes the attorney’s appointment by written notice to the attorney:
+- the attorney gives written notice to the donor (or to the Family Court if the donor is mentally incapable) that the attorney disclaims the right to act under the EPA:
+- the attorney dies or becomes bankrupt:
+- the attorney becomes subject to compulsory treatment or special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
+- the Family Court makes a personal or property order under the Act in respect of the attorney:
+- the attorney becomes unable to act (for example, because of serious illness):
+- the Family Court makes an order revoking the attorney’s appointment
 
-###### *Your right to revoke*
+**EPA**: an enduring power of attorney in relation to property made under Part 9 of the Act (unless the context makes it clear that another kind of enduring power of attorney is intended)
 
-Once this document is signed, you can revoke it at any time by giving notice in writing to the attorney and to any successor attorney.
+**medical certificate**: a certificate given by a relevant health practitioner on whether a donor is mentally incapable. The certificate must contain the information required by regulations under the Act
 
-###### *Your right to suspend*
+**mentally incapable**: under the Act, you are mentally incapable in relation to your property if you are not wholly competent to manage your own affairs in relation to your property. Everyone is presumed to be competent to manage their property affairs until the contrary is shown, and is not to be presumed to lack competence just because the person makes imprudent decisions or is subject to compulsory treatment or has special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
 
-If you become mentally incapable and subsequently recover capacity, you are entitled to suspend your attorney’s power to act under the enduring power of attorney by giving the attorney written notice. The suspension does not revoke the enduring power of attorney, and your attorney will be able to act under it again if you are again certified as (or the Family Court decides you are) mentally incapable.
+**out-of-pocket expenses**: things that your attorney needs to pay for from their own resources in order to carry out their role, such as postage and stationery costs, bank fees, travel costs, telephone bills, and legal fees. These expenses do not include lost wages or payment for your attorney’s time
 
-Forms that may be used to give notice of revocation or notice of suspension are set out in the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms) Regulations 2008.
+**personal care and welfare**: your health, well-being, and enjoyment of life, including matters such as where you live and medical treatment you receive
 
-###### *Telling people that you have appointed an attorney*
+**property**: anything you own, lease, hire, or hold on hire purchase. Property includes any land or buildings, money, investments, goods, shares, stock, machinery, businesses, household effects, or items such as vehicles, boats, aircraft, and caravans, and any interest in them or right in respect of them
 
-You should send a copy of this document to people or organisations that the attorney may have dealings with under the enduring power of attorney (for example, your doctor or any person providing care services to you).
+**relative**: A relative of yours includes your spouse, civil union partner, or de facto partner and your or their—
+
+- parent or grandparent:
+- child or grandchild:
+- brother or sister, whether of full-blood or half-blood:
+- aunt or uncle:
+- nephew or niece
+
+**relevant health practitioner**: a health practitioner in New Zealand who is authorised to make assessments of mental capacity (for example, a New Zealand general medical practitioner (GP)). In relation to a medical certificate given overseas, a registered medical practitioner in the country where the certificate is issued who is authorised to make assessments of mental capacity
+
+**revoke**: to cancel (end the validity of) an EPA or an attorney’s appointment—
+
+- by sending a written notice to the attorney stating that the EPA or the appointment is revoked:
+- by an order of the court
+
+**successor attorney**: a person appointed by the donor to be their attorney if a previous attorney’s appointment ends
+
+**suspend**: the donor of an EPA who was, but is no longer, mentally incapable may suspend the attorney’s authority to act by giving written notice to the attorney. The EPA is not revoked by the suspension but the attorney cannot act again unless and until a relevant health practitioner has certified, or the court has determined, that the donor is (again) mentally incapable
+
+**terminated**: an EPA is terminated by any of the following events:
+
+- the donor (while mentally capable) revokes the EPA by written notice to the attorney:
+- the donor dies:
+- if the EPA appoints 1 attorney, the attorney’s appointment ends, and there is no successor attorney who can act:
+- if the EPA appoints more than 1 attorney to act jointly, the appointment of any of the attorneys ends, and there is no successor attorney who can act:
+- if the EPA appoints more than 1 attorney with several authority or with joint and several authority, the last remaining attorney’s appointment ends, and there is no successor attorney who can act
+
+**trustee corporation**: the Māori Trustee, Public Trust, and every trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179)
+
+**undue influence**: when one person takes advantage of their power over another person to the disadvantage of the other person
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 2: replaced, on 16 March 2017, by [regulation 6](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144412) of the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017 (LI 2017/44).
+
+</details>
 
 <a id="DLM1597953"></a>
 
-### 3 Certificate of witness to donor's signature on enduring power of attorney
+### 3 Enduring power of attorney (EPA) in relation to personal care and welfare
 
-Section 94A(7), Protection of Personal and Property Rights Act 1988
+###### Notes to enduring power of attorney
 
-I, \[*full name, address, occupation of witness*\], certify that—
+Please read these notes **before** completing the form.
 
-- (1) *For this paragraph select the statement that applies.*
+In these notes, attorney includes a successor attorney whose appointment has come into effect. (*See* the glossary of terms at the end of these notes for the meaning of this term and other terms.)
 
-  *Statement A*
+###### Setting up your EPA
 
-  I witnessed the signature of the donor, \[*full name of donor*\], on the attached enduring power of attorney form.
+- (1) Your EPA in relation to personal care and welfare authorises the attorney that you (the **donor**) have appointed to make decisions on your behalf about your personal care and welfare if you become mentally incapable. You can appoint only 1 personal care and welfare attorney, but you can appoint a successor attorney to be your attorney if the previous attorney’s appointment ends. You can appoint more than 1 successor attorney.
+- (2) Your attorney can be anyone you trust to understand and respect your wishes and feelings and who is able to make decisions about your personal care and welfare, provided they are aged 20 or older, not bankrupt, and not mentally incapable themselves. Usually, this is a friend, family member, or work colleague. Preferably, your attorney should live in the same area as you so that they can attend personally to your care and welfare.
+- (3) Your EPA should be filled in, signed, and witnessed in the presence of your lawyer or another authorised witness who must explain the effects and implications of the EPA and answer any questions you may have. The signature of the attorney (and each successor attorney) you appoint needs to be witnessed by someone other than you or your witness. The witness must be an adult and should not be a relative of the attorney or the attorney’s spouse or partner or live at the same address as the attorney.
+- (4) Your EPA will not be valid until signed by all parties. This includes you and your attorney.
 
-  *Statement B*
+###### Options in your EPA
 
-  I witnessed the signature of \[*full name*\], who signed the attached enduring power of attorney form in the presence of the donor and by the direction of the donor.
+- (5) There are various options that you can have in your EPA. For example, you can appoint successor attorneys, cancel (revoke) previous EPAs, determine the extent of your attorney’s authority to act, and say who they must consult. *See* sections B to H of the EPA form for these options.
 
-- (2) *For this paragraph select the statement that applies.*
+###### You and your attorney need to understand what an attorney’s role is
 
-  *Statement A*
+- (6) An attorney’s authority under the EPA is governed by both the EPA and the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (the **Act**). These notes are a summary of the main requirements of the Act. Attorneys and successor attorneys should ask a lawyer for legal advice on their role if they are unclear about how to act.
 
-  I am a lawyer who holds a current practising certificate as a barrister/barrister and solicitor\* issued by the New Zealand Law Society.
+###### When an attorney can act
 
-  |  |
-  | --- |
-  | \*Select one. |
+- (7) Your attorney can act under the EPA only if you become mentally incapable.
+- (8) Your attorney can act or make a decision on any significant matter relating to your personal care and welfare only if a medical certificate states, or the Family Court decides, that you are mentally incapable in relation to that matter.
+- (9) Your attorney can act and make decisions without a medical certificate on any matter relating to your personal care and welfare that is not a significant matter if the attorney has reasonable grounds to believe you are mentally incapable.
+- (10) Your mental capacity must be assessed—
+  - at the time your attorney proposes to make or makes a decision on a matter; and
+  - in relation to the matter concerned.
+- (11) However, if a medical certificate states that you are mentally incapable because of a health condition that is likely to continue for a specified period or indefinitely, no further medical certificates are required for any matters that arise during the certified period.
+- (12) Your attorney cannot act after they receive notice that the EPA is terminated, their appointment is ended, or their authority to act is suspended (*see* note 20).
 
-  *Statement B*
+###### What an attorney must do
 
-  I am a legal executive and I—
+- (13) Your attorney’s overriding concern is the promotion and protection of your welfare and best interests. This includes—
+  - encouraging you to make and communicate your own decisions about your personal care and welfare and to understand and see how decisions about your personal care and welfare will affect you:
+  - encouraging you to act on your own behalf where possible and remain part of your community:
+  - seeking your advice when making decisions, and consulting anyone else named in your EPA for that purpose and any attorney acting under any other EPA you have given (other than a successor attorney whose appointment has not come into effect):
+  - taking into account the financial implications of any decision about your personal care and welfare.
+- (14) If you have appointed someone else to be your attorney for your property, your attorneys must regularly consult each other to ensure that your interests are not disadvantaged by any breakdown in communication between them. Your property attorney should provide your personal care and welfare attorney with any financial support (out of your property) needed for your personal care and welfare.
+- (15) Your attorney may follow any advice received through consultation or in an advance directive you have given if your attorney does so in good faith and with reasonable care, unless the attorney is asked to do something listed in note 17.
+- (16) If you have named someone in section G of your EPA to be given information, your attorney must promptly give them that information when asked for it.
 
-  - (•) am a member of the New Zealand Institute of Legal Executives Inc; and
-  - (•) hold a current annual registration certificate issued by the Institute; and
-  - (•) have at least 12 months' experience as a legal executive; and
-  - (•) am employed by, and under the direct supervision of, a lawyer who holds a current practising certificate as a barrister/barrister and solicitor\* issued by the New Zealand Law Society.
+###### What an attorney cannot do
 
-  |  |
-  | --- |
-  | \*Select one. |
+- (17) Your attorney cannot—
+  - make a decision about you marrying or entering into a civil union:
+  - make a decision about your marriage or civil union being dissolved:
+  - make a decision about any of your children being adopted:
+  - refuse consent to any standard medical treatment or procedure intended to save your life or prevent serious damage to your health:
+  - consent to you receiving electro-convulsive treatment (ECT):
+  - consent to any brain surgery or treatment designed to change your behaviour:
+  - consent to your taking part in any medical experiment except for the purpose of saving your life or preventing serious damage to your health.
 
-  *Statement C*
+###### Cancelling or suspending an EPA
 
-  I am an officer/employee\* of \[*name of trustee corporation*\], a trustee corporation, and I am authorised by \[*name of trustee corporation*\] to witness the signature of a donor of an enduring power of attorney.
+- (18) While you are mentally capable, you can cancel (revoke) your EPA or an attorney's appointment at any time by giving written notice to your attorney (you should also give notice to any successor attorneys).
+- (19) If you choose to revoke any previous EPA in relation to personal care and welfare, but do not give notice of revocation to the previous attorney, your attorney under this EPA or your lawyer can give your previous attorney that notice by providing them with a copy of this EPA before or after you become mentally incapable.
+- (20) If you become mentally incapable but recover your mental capacity, you can suspend your attorney’s authority to act by giving them written notice. The EPA is only put on hold by the suspension, which means your attorney cannot act under it again unless a medical certificate states, or the Family Court declares, that you are mentally incapable again.
+- (21) If you are mentally incapable and your attorney’s authority is questioned, the attorney can certify on a prescribed form (available on the Ministry of Justice website) that they have not received any notice that the EPA is terminated, their appointment is ended, or their authority to act is suspended. This means they can continue to act as your attorney.
 
-  |  |
-  | --- |
-  | \*Select one. |
+###### Involving the Family Court
 
-- (3) *For this paragraph, select one of the following statements in respect of each attorney (and in respect of each successor attorney) appointed by the enduring power of attorney.*
+- (22) The Family Court can be asked to review your attorney’s actions under the EPA if you or someone else has concerns about them. An application to the court is required for this purpose. The court must appoint a lawyer to represent your interests.
+- (23) Your attorney may apply to the Family Court for directions if they are not sure about the most suitable action to take in your best interests (for example, where consultation has resulted in conflicting advice or questions about whether to follow an advance directive).
+- (24) For matters involving the Family Court, an application to the Family Court is required. The application form can be found at the Ministry of Justice website.
 
-  *Statement A*
+###### Glossary of terms
 
-  I am a lawyer/legal executive\* in the same firm as \[*name of attorney*\], who, in his/her\* capacity as a lawyer, is appointed as attorney/successor attorney\* under the enduring power of attorney.
+**Act**: the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527). [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Act sets out the law on EPAs
 
-  |  |
-  | --- |
-  | \*Select one. |
+**advance directive**: a written or oral directive—
 
-  *Statement B*
+- by which a person makes a choice about a possible future health care procedure; and
+- that is intended to be effective only when the person is not competent.
 
-  I am an officer/employee\* of \[*name of trustee corporation*\], that is appointed as attorney/successor attorney\* under the enduring power of attorney, and I am authorised by \[*name of trustee corporation*\] to witness the donor's signature.
+*See* the Code of Health and Disability Consumers’ Rights set out in the [Health and Disability Commissioner (Code of Health and Disability Services Consumers’ Rights) Regulations 1996](../1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209079)
 
-  |  |
-  | --- |
-  | \*Select one. |
+**attorney**: a person appointed by the donor to act for the donor on some or all of the donor’s personal care and welfare matters if the donor becomes mentally incapable. This includes a successor attorney whose appointment has taken effect (unless the context makes it clear that this is not intended)
 
-  *Statement C*
+**authorised witness**: a person who witnesses the donor’s signature to an EPA. The signature must be witnessed by one of the following:
 
-  I am independent of \[*name of attorney*\], who is appointed as attorney/successor attorney\* under the enduring power of attorney.
+- a lawyer:
+- a legal executive who is a member of, and holds a current annual registration certificate issued by, The New Zealand Institute of Legal Executives Incorporated, has 12 or more months’ experience as a legal executive, and is employed by and supervised by a lawyer:
+- an authorised officer or employee of a trustee corporation.
 
-  |  |
-  | --- |
-  | \*Select one. |
+If the attorney is a lawyer appointed in his or her capacity as a lawyer, the witness may belong to the same firm as the attorney.
 
-- (4) Before the donor signed the enduring power of attorney form, I explained the effects and implications of the enduring power of attorney to the donor and advised the donor of—
-  - (a) the matters referred to in the notes to the prescribed form of power of attorney; and
-  - (b) the donor's right to suspend or revoke the power of attorney; and
-  - (\*(c) *Include this paragraph only if the enduring power of attorney is in relation to the donor's property.*
-  - the donor's right to—
-    - (•) appoint more than one attorney, or a trustee corporation as attorney; and
-    - (•) stipulate whether, and, if so, how, the attorney's dealings with the donor's property are to be monitored.
-- (5) I have no reason to suspect that the donor was or may have been mentally incapable at the time he/she\* signed the enduring power of attorney form.
+In any other case, the witness must be independent of the attorney and any successor attorney named in the EPA.
 
-  |  |
-  | --- |
-  | \*Select one. |
+The requirement that the witness must be independent of the attorney is modified where 2 people appoint each other as attorney in order to allow—
 
-Date:
+- the witnesses to belong to the same legal firm or the same trustee corporation:
+- the same person to witness both donors’ signatures if the witness is satisfied and certifies that doing so does not constitute more than a negligible risk of conflict of interest
 
-Signature of witness:
+**consult**: to ask for advice and give that advice proper consideration before making a decision in the donor’s best interests. This includes making sure the person being asked for advice has all the information they need to base their advice on
 
-###### Notes
+**donor**: the person setting up the EPA giving the appointed attorney(s) authority to act for them
 
-- (1) This certificate is required to be attached to the enduring power of attorney form.
-- (2) The term **trustee corporation** means the Maori Trustee, Public Trust, and every trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179).
+**ends**: an attorney’s appointment under the EPA ends when any of the following events occurs:
+
+- the donor (while mentally capable) revokes the attorney’s appointment by written notice to the attorney:
+- the attorney gives written notice to the donor (or to the Family Court if the donor is mentally incapable) that the attorney disclaims the right to act under the EPA:
+- the attorney dies or becomes bankrupt:
+- the attorney becomes subject to compulsory treatment or special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
+- the Family Court makes a personal or property order under the Act in respect of the attorney:
+- the attorney becomes unable to act (for example, because of serious illness):
+- the Family Court makes an order revoking the attorney’s appointment
+
+**EPA**: an enduring power of attorney in relation to personal care and welfare made under [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Act (unless the context makes it clear that another kind of enduring power of attorney is intended)
+
+**medical certificate**: a certificate given by a relevant health practitioner on whether the donor is mentally incapable. The certificate must contain the information required by regulations under the Act
+
+**mentally incapable**: under the Act, donors are mentally incapable if, in relation to their personal care and welfare, they lack the capacity to—
+
+- make a decision; or
+- understand the nature of decisions; or
+- see the likely result of decisions or of any failure to make decisions; or
+- communicate decisions.
+
+Everyone is presumed to have the capacity to do these things until the contrary is shown, and is not to be presumed to lack capacity just because the person makes imprudent decisions, is subject to compulsory treatment, or has special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
+
+**personal care and welfare**: the donor’s health, well-being, and enjoyment of life, including matters such as where the donor lives and medical treatment they may need
+
+**prescribed form**: a form set out in the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Regulations 2008
+
+**relevant health practitioner**: a health practitioner in New Zealand who is authorised to make assessments of mental capacity (for example, a New Zealand general medical practitioner (GP)). In relation to a medical certificate given overseas, a registered medical practitioner in the country where the certificate is issued who is authorised to make assessments of mental capacity
+
+**revoke**: to cancel (end the validity of) an EPA or an attorney’s appointment—
+
+- by sending a written notice to the attorney stating that the EPA or the appointment is revoked; or
+- by an order of the Family Court
+
+**significant matter**: a matter having a major effect on the donor’s health, well-being, or enjoyment of life (for example, a permanent change to where they live, entering residential care, or undergoing a major medical procedure such as an operation)
+
+**successor attorney**: a person appointed by the donor to be their attorney if a previous attorney’s appointment ends
+
+**suspend**: the donor of an EPA who was, but is no longer, mentally incapable may suspend the attorney’s authority to act by giving written notice to the attorney. The EPA is not revoked by the suspension but the attorney cannot act again unless and until a relevant health practitioner has certified, or the court has determined, that the donor is (again) mentally incapable
+
+**terminated**: an EPA is terminated by any of the following events:
+
+- the donor (while mentally capable) revokes the EPA by written notice to the attorney:
+- the donor dies:
+- the attorney’s appointment ends, and there is no successor attorney who can act
+
+**trustee corporation**: the Māori Trustee, Public Trust, and every trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179).
+
+###### **Enduring power of attorney (EPA) in relation to personal care and welfare under the Protection of Personal and Property Rights Act 1988**
+
+###### A My details (donor)
+
+- Title:
+
+  Full name:
+
+  Any other name(s) by which I am known:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+###### B Previous EPAs—revocation, continuance
+
+- *If you have 1 or more previous EPAs in relation to your personal care and welfare, you may choose to revoke them, or specify below that they will continue. If you specify that you want a previous EPA to continue, you need to make sure the authority to act under the previous EPA is not inconsistent with your attorney(s) authority to act under this EPA, otherwise it may not be clear what each attorney’s duties are. If the EPAs relate to different matters in relation to your personal care and welfare, this will not be a problem. If you have a previous EPA that is being revoked, you should send notice to the attorney(s) named in the EPA that you have done this. Until notice is received, the attorney(s) named in the EPA can continue to act.*
+
+  Do you want to continue any previous EPA(s)? (tick first box only, or both)
+
+  - (□) I revoke all previous EPAs in relation to my personal care and welfare that I may have given except those specified below (if any).
+  - (□) I want to continue only the previous EPA(s) in relation to my personal care and welfare that are specified below. \[*List details of any personal care and welfare EPA that is to continue. If none, you may leave the space blank or specify “None”*.\]
+
+###### C Attorney details
+
+- *In any EPA in relation to personal care and welfare, you can appoint only 1 person to be your attorney under that EPA. An attorney must be at least 20 years old and not bankrupt or mentally incapable themselves (see paragraph 2 of the notes to this form).*
+- I appoint the following person as my attorney.
+
+  Title:
+
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+###### D What your attorney can act on
+
+- *Your attorney can act for you on all matters relating to your personal care and welfare, or only some matters.*
+
+  *If you want your attorney to act on only some matters, you must list what those matters are. You can also state any conditions or restrictions you wish to place on your attorney’s authority to act.*
+
+  My attorney can act on my behalf on (tick one)—
+
+  - (□) all my personal care and welfare matters
+  - (□) only the matters relating to my personal care and welfare that I have listed: \[*list matters*\].
+
+  My attorney’s authority to act is subject to the following conditions or restrictions (optional): \[*list any conditions or restrictions. If none, you may leave the space blank or specify “None”*.\]
+
+###### E Successor attorney details (optional)
+
+- *You have the option to appoint 1 or more successor attorneys to act if your attorney’s appointment ends. This form allows for 2 successor attorneys, but you can name as many as you like.*
+
+  Do you want to appoint any successor attorneys? (tick one)
+
+  - (□) No—go to section F.
+  - (□) Yes—if the appointment of the attorney named in section C ends, I appoint as my first successor attorney the person named below.
+
+  *First successor attorney*
+
+  Title:
+
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+  Do you want to appoint a second successor attorney? (tick one)
+
+  - (□) No—go to section F.
+  - (□) Yes—if the appointments of the attorney named in section C and my first successor attorney end, I appoint as my second successor attorney the person named below.
+
+  *Second successor attorney*
+
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Phone:
+
+  \[*Provide similar details for any further successor attorney*.\]
+
+###### F Consultation (optional)
+
+- *You have the option to name 1 or more people who, as far as is practicable, your attorney must seek advice from (consult) about your personal care and welfare before making decisions.*
+
+  *Your attorney can consult only on the matters you specified in section D.*
+
+  *This form allows for 2 names, but you can name as many people as you like. You also have the option to limit the consultation requirement to your successor attorney(s).*
+
+  Do you want to name any person(s) that your attorney or successor attorney must consult about your personal care and welfare matters? (tick one)
+
+  - (□) No—go to section G.
+  - (□) Yes—the person(s) I have named below are to be consulted about the matters I have indicated.
+
+  The duty to consult applies to (tick one)—
+
+  - (□) both my attorney and my successor attorney
+  - (□) my successor attorney only.
+
+  *Person 1*
+
+  Title:
+
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+  Person 1 must be consulted about (tick one)—
+
+  - (□) all my personal care and welfare matters listed in section D
+  - (□) only the matters relating to my personal care and welfare listed here: \[*list matters*\].
+
+  *Person 2*
+
+  Title:
+
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+  Person 2 must be consulted about (tick one)—
+
+  - (□) all my personal care and welfare matters listed in section D
+  - (□) only the matters relating to my personal care and welfare listed here: \[*list matters*\].
+
+  \[*Provide similar details for any other person*.\]
+
+###### G Providing information (optional)
+
+- *You have an option to name 1 or more people to keep an eye on your attorney’s actions. This form allows for 2 names, but you can name as many people as you like.*
+
+  *Your attorney must provide them with the information (as listed) about how they are carrying out their EPA duties.*
+
+  *This information must be provided straight away when requested.*
+
+  Do you want to name a person or people your attorney needs to give information to about how they are carrying out their role as your attorney? (tick one)
+
+  - (□) No—go to section H.
+  - (□) Yes—my attorney must give to the person(s) I have named below the information I have indicated.
+
+  *Person 1*
+
+  Title:
+
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+  Information to be given to person 1: \[*list items*\]
+
+  *Person 2*
+
+  Title:
+
+  Full name:
+
+  Relationship to donor:
+
+  Address:
+
+  Email:
+
+  Telephone:
+
+  Information to be given to person 2: \[*list items*\]
+
+  \[*Provide similar details for any other person*.\]
+
+###### H Additional terms and conditions (optional)
+
+- *You have the option to specify additional terms and conditions of your EPA.*
+
+  My EPA is subject to the following additional terms and conditions: \[*list any additional terms and conditions*\]
+
+###### I Signatures
+
+- *The donor’s signature must be witnessed by an authorised witness (a lawyer, a legal executive who meets certain requirements, or an authorised officer or employee of a trustee corporation).*
+
+  *An attorney’s (or successor attorney’s) signature can be witnessed by any person who is not the donor or the person who witnessed the donor’s signature.*
+
+  **Donor**
+
+  I am the donor. I appoint the attorney and any successor attorney(s) described in this EPA as my attorney to act in relation to my personal care and welfare for the purposes of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988, the appointment of any successor attorney being conditional upon the ending of the appointment of my attorney and, if more than 1 successor attorney is described, any prior successor attorney.
+
+  Date: \[*insert date*\]
+
+  \[*Signature of donor*\]
+
+  **Witness for donor**
+
+  I confirm that I am an authorised witness, that the donor signed this EPA in my presence, and that I have completed the relevant certification (attached).
+
+  \[*Witness signature*\]
+
+  Full name:
+
+  Occupation:
+
+  Address:
+
+  **Attorney**
+
+  I am the attorney named in section C of this form. I accept the appointment as attorney in this EPA. I have read and understood the notes about what is expected of me in this role.
+
+  \[*Signature of attorney*\]
+
+  **Witness for attorney**
+
+  In the presence of: \[*witness signature*\]
+
+  Full name:
+
+  Occupation:
+
+  Address:
+
+  **First successor attorney (if applicable)**:
+
+  I am the first successor attorney named in section E of this form. I accept the appointment as successor attorney in this EPA. I acknowledge that my appointment does not come into effect unless the appointment of the attorney named above ends. I have read and understood the notes about what is expected of me in this role.
+
+  \[*Signature of first successor attorney*\]
+
+  **Witness for first successor attorney**
+
+  In the presence of: \[*witness signature*\]
+
+  Full name:
+
+  Occupation:
+
+  Address:
+
+  **Second successor attorney (if applicable)**:
+
+  I am the second successor attorney named in section E of this form. I accept the appointment as successor attorney in this EPA. I acknowledge that my appointment does not come into effect unless the appointments of the attorney and the first successor attorney named above end. I have read and understood the notes about what is expected of me in this role.
+
+  \[*Signature of second successor attorney*\]
+
+  **Witness for second successor attorney**
+
+  In the presence of: \[*witness signature*\]
+
+  Full name:
+
+  Occupation:
+
+  Address:
+
+  \[*Provide similar details for any further successor attorney appointed*.\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 3: replaced, on 16 March 2017, by [regulation 6](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144412) of the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017 (LI 2017/44).
+
+</details>
 
 <a id="DLM1597954"></a>
 
-### 4 Health practitioner's certificate of mental incapacity for enduring power of attorney in relation to property
+### 4 Standard explanation of effects and implications of enduring power of attorney in relation to personal care and welfare
 
-[Sections 97(5)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127559) and 99D, Protection of Personal and Property Rights Act 1988
+[Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527)
 
-I, \[*full name, address, registration number of health practitioner*\], a health practitioner, certify that—
+###### About this document
 
-- (1) I am a health practitioner registered, or deemed to be registered, with \[*specify responsible registration authority appointed by or under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)*\] as a practitioner of \[*state particular health profession*\].
-- (2) *For this paragraph—*
-  - (•) *select Statement A if the donor has not specified in the enduring power of attorney that his or her mental capacity be assessed by a health practitioner with a specified scope of practice; or*
-  - (•) *select Statement B if the donor has specified in the enduring power of attorney that his or her mental capacity be assessed by a health practitioner with a specified scope of practice.*
+This document is intended for a witness to an enduring power of attorney (**EPA**) in relation to personal care and welfare to use with a person who is considering creating such an EPA. It has 3 parts, entitled as follows:
 
-  *Statement A*
+- Standard explanation of effects and implications of EPA:
+- Instructions for authorised witness:
+- Glossary of terms.
 
-  My scope of practice includes the assessment of a person's mental capacity.
+The witness should refer first to the second part, entitled “**Instructions for authorised witness**”. *See* the third part, entitled “**Glossary of terms**”, for the meanings of words and expressions in this document.
 
-  *Statement B*
+###### Standard explanation of effects and implications of EPA
 
-  My scope of practice—
+###### What does it mean to have an EPA?
 
-  - (•) includes the assessment of a person's mental capacity; and
-  - (•) is the same as that specified in the enduring power of attorney.
-- (3) On \[*date*\] I examined/assessed\* \[*full name of donor*\], the donor of the enduring power of attorney in relation to property dated \[*date enduring power of attorney was signed*\], to ascertain his/her\* mental capacity.
+Your EPA authorises the person you name as your attorney to make decisions on your behalf about your personal care and welfare if you become mentally incapable.
 
-  |  |
-  | --- |
-  | \*Select one. |
+Your attorney can make decisions only on the personal care and welfare matters you specify in the EPA. In making decisions, your attorney has to follow any conditions and restrictions set out in your EPA and the Act.
 
-- (4) In my opinion, the donor is mentally incapable because he/she\* is not wholly competent to manage his/her\* own affairs in relation to his/her\* property.
+Unlike an ordinary power of attorney, an EPA comes into force only if you lose mental capacity. Your attorney’s decisions apply as if you had made them and had full capacity to make them.
 
-  |  |
-  | --- |
-  | \*Select one. |
+###### When does your EPA take effect?
 
-- (5) The reasons for my opinion are: \[*specify*\].
+Your EPA takes effect only if you become mentally incapable.
 
-Date:
+Your attorney can make decisions on a significant matter relating to your personal care and welfare only if a relevant health practitioner has issued a medical certificate stating that you are mentally incapable or if the court has decided that you are mentally incapable.
 
-Signature of health practitioner:
+If you are certified as mentally incapable because of a health condition that is likely to continue for some time (or indefinitely), additional decisions on significant matters can be made without getting another certificate during the certified time.
 
-###### Guidelines for health practitioners completing certificate of mental incapacity (enduring power of attorney in relation to property)
+Your attorney can make decisions about any matter related to your personal care and welfare that is not a significant matter (for example, common medical treatment) if they have reasonable grounds to believe that you are mentally incapable.
 
-Please note—
+Your mental capacity must be assessed—
 
-- this form must be used if the certificate of mental incapacity is issued in New Zealand:
-- if the certificate of mental incapacity is issued outside New Zealand, the certificate must be in a form acceptable to the competent authority of the country concerned:
-- these guidelines are intended to help health practitioners complete the certificate of mental incapacity for an enduring power of attorney in relation to property.
+- at the time your attorney proposes to make or makes a decision on a matter; and
+- in relation to the matter concerned.
 
-###### 1 Purpose of assessment and certificate
+Anyone can rely on decisions or actions made by your attorney if they are dealing with your attorney in good faith and do not know that the EPA has been terminated, the attorney’s appointment has ended, or the attorney’s authority to act has been suspended. Your attorney can give people who are dealing with them a certificate stating that they have not received any notice that the EPA is terminated, their appointment is ended, or their authority to act is suspended.
 
-- The purpose of the health practitioner certificate is to record the opinion of an appropriate health practitioner about the mental capacity of a person (a **donor**) who has set up an enduring power of attorney (**EPA**) under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (the **Act**).
+###### What are your attorney’s responsibilities?
 
-  An attorney appointed under an EPA in relation to property cannot act unless—
+When acting under the EPA, the overriding consideration of your attorney is to promote and protect your welfare and best interests.
 
-  - (•) a relevant health practitioner has certified that the donor is mentally incapable; or
-  - (•) a Family Court has determined that the donor is mentally incapable; or
-  - (•) the EPA was set up in a form that authorised the attorney to act immediately after it was signed.
+Your attorney must encourage you to develop your own competence to act on your own behalf as much as you possibly can, and to be part of the community. They must consider the financial effects of any decision about your personal care and welfare.
 
-###### 2 Who can complete the assessment and certificate?
+Your attorney must follow any court orders under the Act that relate to your EPA and any personal order or property order under the Act, even if there is a conflict between the order and your EPA.
 
-- The certificate of mental incapacity must be completed by a relevant health practitioner. A **relevant health practitioner** is a person—
-  - (•) who is, or is deemed to be, registered with a registration authority appointed by or under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of a particular health profession; and
-  - (•) whose scope of practice enables him or her to assess a person's mental capacity; and
-  - (•) who is competent to undertake an assessment of that kind.
+###### Is there anything your attorney cannot do?
 
-  In the case of a certificate of mental incapacity issued outside New Zealand, a relevant health practitioner is a person registered as a medical practitioner by the competent authority of the country concerned and whose scope of practice includes the assessment of a person's mental capacity.
+Yes. There are some things that the law says can only be done personally (for example, making an oath or a declaration). No one can do those things on your behalf. Your attorney is also restricted by any conditions and restrictions that you specify in your EPA. Even if there are no conditions or restrictions in your EPA, there are certain things that your attorney cannot do. Your attorney cannot—
 
-  A donor may specify in an enduring power of attorney that an assessment of his or her mental capacity be undertaken by a health practitioner with a specified scope of practice (for example, a medical practitioner registered with a general scope of practice, or a nurse whose registered scope of practice is nurse practitioner). Provided that health practitioners who have that scope of practice are able to assess a person's mental capacity, then only a health practitioner with the scope of practice specified by the donor and who is competent to do so may assess the donor's mental capacity and complete the certificate.
+- make a decision entering you into a marriage or civil union, or dissolving your marriage or civil union:
+- make a decision about the adoption of any of your children:
+- refuse consent to you having medical treatment that might save your life or prevent serious damage to your health:
+- consent to you having electro-convulsive treatment, or any surgery or treatment on your brain that’s meant to change your behavior:
+- consent to you being part of a medical experiment, unless it is to save your life or prevent serious damage to your health.
 
-###### 3 Definition of mentally incapable
+Your attorney also cannot act for their own benefit or for the benefit of anyone else other than you.
 
-- The donor of an enduring power of attorney is **mentally incapable** in relation to property if the donor is not wholly competent to manage his or her own affairs in relation to his or her property.
+###### Who does your attorney need to consult?
 
-  *Presumption of competence*
+When acting under the EPA your attorney must, as far as is practicable, seek advice from you and from anyone you have named in your EPA to be consulted (either on all matters, or on the specific matters you have stated in your EPA).
 
-  In assessing a donor's mental capacity, a health practitioner must have regard to the presumption of competence in [section 93B](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127553) of the Act. This states that, for the purposes of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Act, every person is presumed, until the contrary is shown, to be competent to manage his or her own affairs in relation to his or her property.
+If you have appointed someone else to be your property attorney, your attorneys must regularly consult each other to ensure that your interests are not disadvantaged by any breakdown in communication between them. Your property attorney should provide your personal care and welfare attorney with any financial support (out of your property) needed for your personal care and welfare.
 
-  *Imprudent behaviour*
+Your attorney must also consult any other attorney you have appointed under any other EPA that continues in effect, except a successor attorney whose appointment has not yet taken effect.
 
-  A person must not be presumed to lack competence just because the person manages or intends to manage his or her own affairs in relation to his or her property in a way that a person exercising ordinary prudence would not do in the same circumstances.
+Your attorney may follow any advice received in consultation, provided that they act in good faith and with reasonable care. Your attorney has the option to apply to the court for directions if the attorney receives conflicting advice from consultation.
 
-  *People subject to Mental Health (Compulsory Assessment and Treatment) Act 1992*
+###### What happens to any advance directives you have given?
 
-  A person must not be presumed to lack competence just because that person is subject to compulsory treatment or has special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
+Your attorney may follow any advance directive you have given. They must do so in good faith and with reasonable care. Before doing so, they must first consult you and anyone you have specified in your EPA that you want to be consulted.
 
-###### 4 Reasons for opinion
+Your attorney cannot follow an advance directive that asks them to do something that they are prohibited from doing (*see* “**Is there anything your attorney cannot do?**”). You may wish to seek further advice about the effect of an advance directive.
 
-- Although there is no prescribed method of assessing incapacity for the purpose of this certificate, it is important that the practitioner records the reasons for his or her opinion in case it is challenged.
+Your attorney has the option to apply to the court for directions about any advance directive.
 
-###### 5 Further certificates
+###### Your attorney’s actions can be supervised
 
-- Where a donor has given written notice to an attorney that the attorney's power is suspended, the attorney cannot act under the enduring power of attorney unless a further certificate is obtained from a relevant health practitioner, or the Court determines that the donor is mentally incapable.
+You can name a person or people in your EPA to oversee your attorney’s actions and state what information about the exercise of your attorney’s powers is to be given to them. Your attorney must promptly give this information to them when they ask for it.
 
-###### 6 Request for certificate, payment, etc
+###### Your attorney’s actions can be challenged
 
-- An assessment for the purpose of issuing a certificate can be requested—
-  - (•) by the attorney (or the successor attorney) for the donor's property; or
-  - (•) by any other person who is seeking the assessment and certificate for the purpose of authorising the attorney to act and who intends to pass the certificate on to the attorney.
+Some people have the automatic right to apply to the court to review any decision your attorney makes while acting under your EPA.
 
-  The health practitioner should provide the completed certificate to the person who requests the assessment and certificate.
+These people include—
 
-  It is the responsibility of the person who requests the assessment and certificate to arrange payment for the assessment and certificate. This payment is recoverable by the person who requests the assessment and certificate as a debt from the donor's property.
+- you:
+- any relative of yours:
+- medical practitioners:
+- the manager of any hospital, rest home, or residential care facility you are receiving care in:
+- a person from a government-funded abuse and neglect prevention service:
+- a social worker.
 
-###### 7 More information about enduring powers of attorney
+Any other person can apply to the court to review your attorney’s decisions, but they need the permission (leave) of the court to do so.
 
-- You can find more information about enduring powers of attorney on the New Zealand Law Society website (www.lawsociety.org.nz) and on the Ministry of Justice website (www.justice.govt.nz).
+An application for review of your attorney’s decisions can be made at any time, including after the EPA has ceased to have effect. If an application for review is made, you will need a lawyer to represent you. The court will appoint a lawyer to act for you if you do not already have one.
 
-  The law on enduring powers of attorney is set out in [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988. A copy of this Act can be found on the New Zealand legislation website at www.legislation.govt.nz.
+The court can make any order it thinks fit.
+
+###### What other powers does the court have in respect of the EPA?
+
+Your attorney has the option to apply to the court at any time for directions about how they should use their powers.
+
+The court can also decide whether your EPA is valid and whether you are mentally incapable.
+
+If you have become mentally incapable, the court can also—
+
+- decide the meaning or effect of your EPA, if it is unclear:
+- decide if your EPA has ceased to have effect:
+- give directions on any matter relating to your personal care and welfare:
+- alter the scope of the personal care and welfare matters or powers in your EPA:
+- order your attorney to provide any information they hold as your attorney:
+- give consent on your behalf (for example, to medical treatment, provided it is not treatment of the kind referred to in the section entitled “**Is there anything your attorney cannot do?**”):
+- decide if the EPA was obtained by fraud or undue influence:
+- decide if your attorney is suitable to be your attorney:
+- revoke your attorney’s appointment, especially if they are not complying with their obligations to act in your best interests, consult, or provide information. If the court decides that your EPA was obtained by fraud or undue influence or that your attorney is not suitable, it must revoke your attorney’s appointment.
+
+###### How can you suspend your attorney’s authority to act?
+
+If you were mentally incapable but recover your mental capacity, you can suspend your attorney’s authority to act by giving written notice to your attorney.
+
+Once your attorney’s appointment is suspended, the attorney may not act again until you are certified or declared mentally incapable again (*see* “**When does your EPA take effect?**”).
+
+Suspending your attorney’s authority to act does not revoke your EPA.
+
+###### How long may an attorney act under an EPA?
+
+Once your EPA has come into effect, your attorney may continue to act until your attorney receives notice that the EPA is terminated, their appointment is ended, or their authority to act is suspended.
+
+Anything your attorney does in accordance with the EPA and in good faith before receiving such a notice still has effect.
+
+If your EPA appoints a successor attorney, they will become your new attorney for all purposes if your attorney’s appointment ends, whether your EPA has already taken effect or not. The successor attorney has the same authority to act as your attorney had. If you have appointed a second successor attorney, they will become your attorney only after the appointments of 2 of your previous attorneys have ended.
+
+###### Validity of your EPA
+
+Even if your EPA is invalid because of a failure to meet any of the requirements of the Act relating to its creation, anything done by your attorney in good faith with no knowledge of the failure is valid.
+
+###### Implications of your EPA
+
+Your EPA gives your attorney control over your life and living circumstances if you become mentally incapable, subject only to conditions and restrictions you have set, the requirements to consult, and the powers of the court to review your attorney’s actions. That is why you need to trust the person you choose as your attorney to act in your best interests.
+
+###### Instructions for authorised witness
+
+This form will help you explain the effects and implications of an EPA in relation to personal care and welfare to a donor before witnessing the donor’s signature. You may give the explanation required by [section 94A(6)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of the Act by giving this form to the donor and following the instructions below. This explanation should be read in conjunction with the glossary below.
+
+You must be one of the persons mentioned below to be authorised to witness an EPA. You may also need to be independent of the attorney and each successor attorney appointed by the EPA (*see* the definition of **authorised witness** in the glossary of terms). The persons who may witness an EPA are—
+
+- a lawyer:
+- an officer or employee of a trustee corporation authorised by the corporation for the purpose:
+- a legal executive who is a member of and holds a current registration certificate issued by The New Zealand Institute of Legal Executives Incorporated, has at least 12 months’ experience as a legal executive, and who is employed by and under the direct supervision of a lawyer.
+
+Take the donor through these notes and tailor your explanation to their individual needs and circumstances. You will also need to explain the effect of any aspect of the EPA that is not covered by the standard explanation.
+
+Ask the donor whether they already have an EPA (a **previous EPA**). If they do, ask them if they want to cancel it under section B of the form. If they do, ensure that the attorney (and any successor attorney) named in the previous EPA is notified that it is revoked. Until they receive a notice of revocation, an attorney under a previous EPA may continue to act (*see* [section 103C](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634907) of the Act). However, even after the donor is mentally incapable, notice of revocation can be given by providing the attorney under the previous EPA with a copy of the new EPA in which section B specifies the previous EPA is revoked (*see* [section 95A(2)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM7188714) of the Act).
+
+You must certify that, before the donor signed the EPA, you—
+
+- explained the effects of the EPA using these notes; and
+- advised the donor of the matters referred to in the notes to the EPA form; and
+- advised the donor of their right to suspend or revoke the EPA; and
+- have no reason to suspect the donor may be mentally incapable.
+
+You must also certify that you believe on reasonable grounds that the donor understands the nature of the instrument, understands the potential risks and consequences of the instrument, and is not acting under undue pressure or duress.
+
+A copy of this standard explanation should be given to the donor along with a copy of the signed EPA.
+
+**Note**: If you have any reason to suspect that the donor may be mentally incapable, you should not witness the donor’s EPA. You should refer the donor to a relevant health practitioner for an assessment of whether he or she is mentally capable of setting up an EPA.
+
+###### Glossary of terms
+
+**Act**: the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527). [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Act sets out the law on EPAs
+
+**advance directive**: a written or oral directive—
+
+- by which a person makes a choice about a possible future health care procedure; and
+- that is intended to be effective only when he or she is not competent.
+
+*See* the Code of Health and Disability Services Consumers’ Rights set out in the [Health and Disability Commissioner (Code of Health and Disability Services Consumers’ Rights) Regulations 1996](../1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209079)
+
+**attorney**: a person appointed by the donor to act for the donor on some or all of the donor’s personal care and welfare matters if the donor becomes mentally incapable. This includes a successor attorney whose appointment has taken effect (unless the context makes it clear that this is not intended)
+
+**authorised witness**: a person who witnesses a donor’s signature to an EPA. The signature must be witnessed by one of the following:
+
+- a lawyer:
+- a legal executive who is a member of, and holds a current annual registration certificate issued by, The New Zealand Institute of Legal Executives Incorporated, has 12 or more months’ experience as a legal executive, and is employed by and supervised by a lawyer:
+- an authorised officer or employee of a trustee corporation.
+
+If the attorney is a lawyer appointed in his or her capacity as a lawyer, the witness may belong to the same firm as the attorney.
+
+In any other case, the witness must be independent of the attorney and any successor attorney named in the EPA.
+
+The requirement that the witness must be independent of the attorney is modified where 2 people appoint each other as attorney in order to allow—
+
+- the witnesses to belong to the same legal firm or the same trustee corporation:
+- the same person to witness both donors’ signatures if the witness is satisfied and certifies that doing so does not constitute more than a negligible risk of conflict of interest
+
+**consult**: to ask for advice and give that advice proper consideration before making a decision in the donor’s best interests. This includes making sure the person being asked for advice has all the information they need to base their advice on
+
+**court**: the Family Court
+
+**directions**: instructions to your attorney
+
+**donor**: the person setting up the EPA giving the appointed attorney(s) authority to act for them
+
+**ends**: an attorney’s appointment under the EPA ends when any of the following events occurs:
+
+- the donor (while mentally capable) revokes the attorney’s appointment by written notice to the attorney:
+- the attorney gives written notice to the donor (or to the Family Court if the donor is mentally incapable) that the attorney disclaims the right to act under the EPA:
+- the attorney dies or becomes bankrupt:
+- the attorney becomes subject to compulsory treatment or special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
+- the Family Court makes a personal or property order under the Act in respect of the attorney:
+- the attorney becomes unable to act (for example, because of serious illness):
+- the Family Court makes an order revoking the attorney’s appointment
+
+**EPA**: an enduring power of attorney in relation to personal care and welfare made under [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Act (unless the context makes it clear that another kind of enduring power of attorney is intended)
+
+**medical certificate**: a certificate given by a relevant health practitioner on whether the donor is mentally incapable. The certificate must contain the information required by regulations under the Act
+
+**mentally incapable**: under the Act, you are mentally incapable if, in relation to your personal care and welfare, you lack the capacity to—
+
+- make a decision; or
+- understand the nature of decisions; or
+- see the likely result of decisions or of any failure to make decisions; or
+- communicate decisions.
+
+Everyone is presumed to have the capacity to do these things until the contrary is shown, and is not to be presumed to lack capacity just because the person makes imprudent decisions or is subject to compulsory treatment or has special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
+
+**personal care and welfare**: your health, well-being, and enjoyment of life, including matters such as where you live and medical treatment you receive
+
+**relative**: a relative of yours includes your spouse, civil union partner, or de facto partner and your or their—
+
+- parent or grandparent:
+- child or grandchild:
+- brother or sister, whether of full-blood or half-blood:
+- aunt or uncle:
+- nephew or niece
+
+**relevant health practitioner**: a health practitioner in New Zealand who is authorised to make assessments of mental capacity (for example, a New Zealand general medical practitioner (GP)). In relation to a medical certificate given overseas, a registered medical practitioner in the country where the certificate is issued who is authorised to make assessments of mental capacity
+
+**revoke**: to cancel (end the validity of) an EPA or an attorney’s appointment—
+
+- by sending a written notice to the attorney stating that the EPA or the appointment is revoked:
+- by an order of the court
+
+**significant matter**: in relation to the donor’s personal care and welfare, a matter having a major effect on the donor’s health, well-being, or enjoyment of life (for example, a permanent change to where they live, entering residential care, or undergoing a major medical procedure such as an operation)
+
+**successor attorney**: a person appointed by the donor to be their attorney if a previous attorney’s appointment ends
+
+**suspend**: the donor of an EPA who was, but is no longer, mentally incapable may suspend the attorney’s authority to act by giving written notice to the attorney. The EPA is not revoked by the suspension but the attorney cannot act again unless and until a relevant health practitioner has certified, or the court has determined, that the donor is (again) mentally incapable
+
+**terminated**: an EPA is terminated by any of the following events:
+
+- the donor (while mentally capable) revokes the EPA by written notice to the attorney:
+- the donor dies:
+- the attorney’s appointment ends, and there is no successor attorney who can act
+
+**trustee corporation**: the Māori Trustee, Public Trust, and every trustee company within the meaning of the [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381179)
+
+**undue influence**: when one person takes advantage of their power over another person to the disadvantage of the other person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 4: replaced, on 16 March 2017, by [regulation 6](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144412) of the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017 (LI 2017/44).
+
+</details>
 
 <a id="DLM1597955"></a>
 
-### 5 Health practitioner's certificate of mental incapacity for enduring power of attorney in relation to personal care and welfare
+### 5 Certificate of witness to donor’s signature on enduring power of attorney (EPA)
 
-[Sections 98(3)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127561) and 99D, Protection of Personal and Property Rights Act 1988
+[Section 94A(7)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655), Protection of Personal and Property Rights Act 1988
 
-I, \[*full name, address, registration number of health practitioner*\], a health practitioner, certify that—
+###### A Authorised witness details
 
-- (1) I am a health practitioner registered, or deemed to be registered, with \[*specify responsible registration authority appointed by or under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)*\] as a practitioner of \[*state particular health profession*\].
-- (2) *For this paragraph—*
-  - (•) *select Statement A if the donor has not specified in the enduring power of attorney that his or her mental capacity be assessed by a health practitioner with a specified scope of practice; or*
-  - (•) *select Statement B if the donor has specified in the enduring power of attorney that his or her mental capacity be assessed by a health practitioner with a specified scope of practice.*
+- Full name:
+- Address:
+- Occupation:
 
-  *Statement A*
+###### B Qualification of witness
 
-  My scope of practice includes the assessment of a person's mental capacity.
+- I am (tick one)—
+  - (□) a lawyer holding a current practising certificate as a barrister or as a barrister and solicitor issued by the New Zealand Law Society
+  - (□) a legal executive—
+    - who is a member of, and who holds a current annual registration certificate issued by, The New Zealand Institute of Legal Executives Incorporated, with at least 12 months’ experience as a legal executive; and
+    - who is employed by and under the direct supervision of a lawyer holding a current practising certificate as a barrister or as a barrister and solicitor issued by the New Zealand Law Society
+  - (□) an officer or employee of the following trustee corporation and am authorised by the corporation to witness the signatures of donors of EPAs.
+- Name of trustee corporation:
 
-  *Statement B*
+###### C Name of donor in attached EPA
 
-  My scope of practice—
+- Donor’s full name:
 
-  - (•) includes the assessment of a person's mental capacity; and
-  - (•) is the same as that specified in the enduring power of attorney.
-- (3) On \[*date*\] I examined/assessed\* \[*full name of donor*\], the donor of the enduring power of attorney in relation to personal care and welfare dated \[*date enduring power of attorney was signed*\], to ascertain his/her\* mental capacity.
+###### D Mutual appointment
 
-  |  |
-  | --- |
-  | \*Select one. |
+- Is the attached EPA 1 of 2 EPAs where 2 people appoint each other as attorney? (tick one)
+  - (□) No—go to section E.
+  - (□) Yes—the name of the other donor is set out below.
+- Full name of other donor:
 
-- (4) *For this paragraph select the statement(s) that apply.*
+###### E How the donor signed EPA
 
-  *Statement A*
+- The attached EPA was (tick one)—
+  - (□) signed personally by the donor described in section C of this certificate—go to section F
+  - (□) signed by the person named below in the presence of and under the direction of the donor described in section C of this certificate.
 
-  In my opinion, the donor is mentally incapable as he/she\* lacks the capacity to make a decision about \[*specify matter relating to donor's personal care and welfare in respect of which a decision is being made, or is proposed to be made*\].
+    Full name of signatory:
 
-  |  |
-  | --- |
-  | \*Select one. |
+###### F Certification
 
-  *Statement B*
+- I certify the matters set out in paragraphs 1 to 7 below.
 
-  In my opinion, the donor is mentally incapable as he/she\* lacks the capacity to understand the nature of decisions about \[*specify matter relating to donor's personal care and welfare in respect of which a decision is being made, or is proposed to be made*\].
+  *Identity*
 
-  |  |
-  | --- |
-  | \*Select one. |
+  - (1) I am the person described in sections A and B of this certificate.
 
-  *Statement C*
+  *How EPA was signed*
 
-  In my opinion, the donor is mentally incapable as he/she\* lacks the capacity to foresee the consequences of decisions about \[*specify matter relating to donor's personal care and welfare in respect of which a decision is being made, or is proposed to be made*\], or to foresee the consequences of any failure to make such decisions.
+  - (2) I witnessed (tick one)—
+    - (□) the signature of the donor described in section C of this certificate
+    - (□) the signature of the person described in section E of this certificate in the presence of and at the direction of the donor described in section C of this certificate.
 
-  |  |
-  | --- |
-  | \*Select one. |
+  *Independence or exceptions*
 
-  *Statement D*
+  - (3) Tick all of the following that apply.
 
-  In my opinion, the donor is mentally incapable as he/she\* lacks the capacity to communicate decisions about \[*specify matter relating to donor's personal care and welfare in respect of which a decision is being made, or is proposed to be made*\].
+    **Exception—[section 94A(8)(b)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of the Protection of Personal and Property Rights Act 1988**
 
-  |  |
-  | --- |
-  | \*Select one. |
+    - (□) I am a lawyer in the same firm as the person named below (the **appointed lawyer**), who is appointed in his or her capacity as a lawyer as an attorney or successor attorney in the attached EPA.
 
-- (5) *For this paragraph select the statement that applies.*
+      Name of appointed lawyer:
 
-  *Statement A*
+    - (□) I am a legal executive who meets the requirements of [section 94A(9)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of the Protection of Personal and Property Rights Act 1988 and is in the same firm as the person named below (the **appointed lawyer**), who is appointed, in his or her capacity as a lawyer, as an attorney or a successor attorney in the attached EPA (*see* [section 94A(8)(b)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of the Protection of Personal and Property Rights Act 1988).
 
-  The donor's mental incapacity is due to a health condition that is likely to continue for a period of \[*number*\] of months/years\*.
+      Name of appointed lawyer:
 
-  |  |
-  | --- |
-  | \*Select one. |
+    **Exception—[section 94A(8)(a)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of the Protection of Personal and Property Rights Act 1988**
 
-  *Statement B*
+    - (□) I am an officer or employee of the trustee corporation described in section B of this certificate that is appointed as attorney or successor attorney in the EPA and am authorised by the corporation to witness the donor’s signature.
 
-  The donor's mental incapacity is due to a health condition that is likely to continue indefinitely.
+    **Independence (without needing to rely on any special rule)**
 
-  *Statement C*
+    - (□) I am independent of each of the attorneys, including successor attorneys, named in the attached EPA, without any need to depend on the special rules in [section 94A(4A)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of the Protection of Personal and Property Rights Act 1988 (concerning independence in certain situations where 2 people appoint each other as attorney).
 
-  The donor's mental incapacity is due to a health condition the duration of which I am unable to determine.
+    **Independence (relying on special rules)**
 
-- (6) The reasons for my opinion are: \[*specify*\].
+    - (□) I am a witness in a context where 2 people have appointed each other as attorney and rely on one of the special rules in [section 94A(4A)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of the Protection of Personal and Property Rights Act 1988 to be considered independent. I am independent (tick one)—
 
-Date:
+      **[Section 94A(4A)(a)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of Protection of Personal and Property Rights Act 1988**
 
-Signature of health practitioner:
+      - □ even though I am a lawyer in the same firm as the witness to the signature of the other donor described in section D of this certificate
+      - □ even though I am a legal executive in the same firm as the witness to the signature of the other donor described in section D of this certificate
+      - □ even though I am an officer or employee of the same trustee corporation as the witness to the signature of the other donor described in section D of this certificate
 
-###### Guidelines for health practitioners completing certificate of mental incapacity (enduring power of attorney in relation to personal care and welfare)
+      **[Section 94A(4A)(b)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of Protection of Personal and Property Rights Act 1988**
 
-Please note—
+      - □ even though I have also witnessed the signature of the other donor described in section D of this certificate, because I am satisfied, having regard to the matters in [section 94A(7)(a) to (c)](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634655) of the Protection of Personal and Property Rights Act 1988, that no more than a negligible risk of conflict of interest arises.
 
-- this form must be used if the certificate of mental incapacity is issued in New Zealand:
-- if the certificate of mental incapacity is issued outside New Zealand, the certificate must be in a form acceptable to the competent authority of the country concerned:
-- these guidelines are intended to help health practitioners complete the certificate of mental incapacity for an enduring power of attorney in relation to personal care and welfare.
+    **Independence from other attorneys and successor attorneys**
 
-###### 1 Purpose of assessment and certificate
+    - (□) Even though I have relied on an exception or special rule in relation to 1 attorney or successor attorney named in the attached EPA, I am independent of every other attorney or successor attorney named in the attached EPA.
 
-- The purpose of the health practitioner certificate is to record the opinion of an appropriate health practitioner about the mental capacity of a person (a **donor**) who has set up an enduring power of attorney (**EPA**) under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (the **Act**).
+  *Explanation of effects and implications*
 
-  An attorney appointed under an EPA in relation to personal care and welfare cannot act on a significant matter relating to the donor's personal care and welfare (*see* paragraph 4 below) unless a relevant health practitioner has certified that the donor is mentally incapable, or a Family Court determines that the donor is mentally incapable.
+  - (4) Before the donor signed the attached EPA, I (tick one)—
+    - (□) explained the effects and implications of the EPA to the donor
+    - (□) gave the donor a copy of the prescribed form of standard explanation of the effects and implications of an enduring power of attorney, followed the instructions in the form for giving an oral explanation to the donor, and explained to the donor any effects and implications not covered by the standard explanation and instructions.
 
-###### 2 Who can complete the assessment and certificate?
+  *Advice*
 
-- The certificate of mental incapacity must be completed by a relevant health practitioner. A **relevant health practitioner** is a person—
-  - (•) who is, or is deemed to be, registered with a registration authority appointed by or under the [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of a particular health profession; and
-  - (•) whose scope of practice enables him or her to assess a person's mental capacity; and
-  - (•) who is competent to undertake an assessment of that kind.
+  - (5) Before the donor signed the EPA, I advised the donor of—
+    - the matters referred to in the notes to the prescribed form of EPA; and
+    - the donor’s right to revoke the entire EPA, to revoke the appointment of any attorney or successor attorney, or to suspend the attorney’s authority to act under the EPA.
+  - Tick the following statement if the EPA is in relation to property.
+    - (□) I also advised the donor of—
+      - the donor’s right to appoint more than 1 attorney, or a trustee corporation, as attorney; and
+      - the donor’s right to stipulate whether and, if so, how the attorney’s dealings with the donor’s property are to be monitored.
 
-  In the case of a certificate of mental incapacity issued outside New Zealand, a relevant health practitioner is a person registered as a medical practitioner by the competent authority of the country concerned and whose scope of practice includes the assessment of a person's mental capacity.
+  *Donor’s understanding*
 
-  A donor may specify in an enduring power of attorney that an assessment of his or her mental capacity be undertaken by a health practitioner with a specified scope of practice (for example, a medical practitioner registered with a general scope of practice, or a nurse whose registered scope of practice is nurse practitioner). Provided that health practitioners who have that scope of practice are able to assess a person's mental capacity, then only a health practitioner with the scope of practice specified by the donor and who is competent to do so may assess the donor's mental capacity and complete the certificate.
+  - (6) I believe on reasonable grounds that the donor—
+    - understands the nature of the instrument creating the enduring power of attorney; and
+    - understands the potential risks and consequences of the instrument; and
+    - is not acting under undue pressure or duress.
+  - (7) I have no reason to suspect that the donor was or may have been mentally incapable at the time the donor signed the instrument.
 
-###### 3 Definition of mentally incapable
+###### G Signature
 
-- The donor of an enduring power of attorney is **mentally incapable** in relation to personal care and welfare if the donor—
-  - (a) lacks the capacity—
-    - (i) to make a decision about a matter relating to his or her personal care and welfare; or
-    - (ii) to understand the nature of decisions about matters relating to his or her personal care and welfare; or
-    - (iii) to foresee the consequences of decisions about matters relating to his or her personal care and welfare or of any failure to make such decisions; or
-  - (b) lacks the capacity to communicate decisions about matters relating to his or her personal care and welfare.
+- Date:
 
-  A donor's mental capacity is determined at the time a decision about a significant personal care and welfare matter is being, or is proposed to be, made, and is determined in relation to that matter.
+  Signature:
 
-  *Presumption of competence*
+<details><summary>Amendment history</summary>
 
-  In assessing a donor's mental capacity, a health practitioner must have regard to the presumption of competence in [section 93B](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127553) of the Act. This states that, for the purposes of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Act, every person is presumed, until the contrary, is shown to have the capacity—
+- Schedule form 5: replaced, on 16 March 2017, by [regulation 6](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144412) of the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017 (LI 2017/44).
 
-  - (a) to understand the nature of decisions about matters relating to his or her personal care and welfare; and
-  - (b) to foresee the consequences of decisions about matters relating to his or her personal care and welfare or of any failure to make such decisions; and
-  - (c) to communicate decisions about such matters.
-
-  *Imprudent behaviour*
-
-  A person must not be presumed to lack mental capacity just because that person makes or intends to make a decision about his or her personal care and welfare that a person exercising ordinary prudence would not make in the same circumstances.
-
-  *People subject to Mental Health (Compulsory Assessment and Treatment) Act 1992*
-
-  A person must not be presumed to lack mental capacity just because that person is subject to compulsory treatment or has special patient status under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
-
-###### 4 Definition of significant matter
-
-- The term **a significant matter related to the donor's personal care and welfare** means a matter that has, or is likely to have, a significant effect on the health, well-being, or enjoyment of life of the donor (for example, a permanent change in the donor's residence, entering residential care, or undergoing a major medical procedure). Note that the health practitioner completing the certificate is not certifying that the matter is a significant matter. The attorney is able to act in relation to personal care and welfare matters that are not significant ones if the attorney believes on reasonable grounds that the donor is mentally incapable. The attorney requires the certificate in order to act in relation to a significant matter. The health practitioner can therefore rely on the attorney's judgement that the matter is a significant one.
-
-  The assessment and certificate relates to a particular significant matter. If and when another significant matter arises, a further assessment and certificate may be required (*see* paragraph 6 below).
-
-###### 5 Reasons for opinion
-
-- Although there is no prescribed method of assessing incapacity for the purpose of this certificate, it is important that the practitioner records the reasons for his or her opinion in case it is challenged.
-
-###### 6 Further certificates
-
-- Further certificates will be required whenever a decision needs to be made about a significant matter relating to the donor's personal care and welfare.
-
-  However, if the health practitioner certifies that the donor is mentally incapable because of a health condition that is likely to continue for a period stated in the certificate, no further certificates will be required during the stated period unless the donor suspends the attorney's power to act.
-
-  If the health practitioner certifies that the donor is mentally incapable because of a health condition that is likely to continue indefinitely, no further certificates as to the donor's incapacity are required unless the donor suspends the attorney's power to act.
-
-  Where a donor has given written notice to an attorney that the attorney's power is suspended, the attorney cannot act under the enduring power of attorney unless a further certificate is obtained from a relevant health practitioner, or the Court determines that the donor is mentally incapable.
-
-###### 7 Request for certificate, payment, etc
-
-- An assessment for the purpose of issuing a certificate can be requested by—
-  - (•) the attorney (or the successor attorney) for the donor's personal care and welfare; or
-  - (•) by any other person who is seeking the assessment and certificate for the purpose of authorising the attorney to act and who intends to pass the certificate on to the attorney.
-
-  The health practitioner should provide the completed certificate to the person who requests the assessment and certificate.
-
-  It is the responsibility of the person who requests the assessment and certificate to arrange payment for the assessment and certificate. This payment is recoverable by the person who requests the assessment and certificate as a debt from the donor's property.
-
-###### 8 More information about enduring powers of attorney
-
-- You can find more information about enduring powers of attorney on the New Zealand Law Society website (www.lawsociety.org.nz) and on the Ministry of Justice website (www.justice.govt.nz).
-
-  The law on enduring powers of attorney is set out in [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988. A copy of this Act can be found on the New Zealand legislation website at www.legislation.govt.nz.
+</details>
 
 <a id="DLM1597956"></a>
 
@@ -1140,16 +1965,24 @@ Signature of donor:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1597960"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 26 September 2008, prescribe forms to be used for the purposes of [Part 9](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988 in relation to the creation, suspension, and revocation of enduring powers of attorney.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 September 2008.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144400) (LI 2017/44)
