@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2016-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2017-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2016
+**Version as at:** 17 March 2017
 
 Jerry Mateparae, Governor-General
 
@@ -137,6 +137,8 @@ The following are declared to be agencies for the purposes of [Schedule 1](../..
 
 </details>
 
+Aspire2 Group Limited
+
 Auckland District Law Society Incorporated
 
 Catalex Limited
@@ -149,9 +151,15 @@ CV Check (NZ) Limited
 
 Cybertalk Limited
 
+Cypha Limited
+
 Datacom Payment Manager Limited
 
+Emma Stanley Law Limited
+
 Employrite Co Limited
+
+Enigma Solutions Limited
 
 European Financial Services Limited
 
@@ -163,6 +171,8 @@ Hospitality New Zealand Incorporated
 
 Insurance Quotes Limited
 
+Kiwi-Coin Limited
+
 KlickEx Corporation Limited
 
 Laidlaw College Incorporated
@@ -172,6 +182,8 @@ Medi-map Limited
 Nest Kids and Co Limited
 
 New Zealand Racing Board
+
+Ngāti Whātua Ōrākei Whai Maia Limited
 
 NZ Tax Refunds Limited
 
@@ -188,6 +200,8 @@ Personal Information Management Limited
 Plej Limited
 
 Private Box Limited
+
+Progressive Enterprises Limited
 
 Prometheus Finance Limited
 
@@ -211,12 +225,15 @@ Staffchecks Limited
 
 Talentwire Limited
 
+The Tenancy Practice Service Limited
+
 Trustworks New Zealand Limited
 
 Youchooze IT Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 17 March 2017, by [regulation 4](../2017/45-electronic-identity-verification-amendment-regulations-2017.md#DLM7128808) of the Electronic Identity Verification Amendment Regulations 2017 (LI 2017/45).
 - Schedule 1: amended, on 30 September 2016, by [regulation 6](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962805) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
 - Schedule 1: amended, on 28 August 2015, by [regulation 4](../2015/203-electronic-identity-verification-amendment-regulations-no-2-2015.md#DLM6557308) of the Electronic Identity Verification Amendment Regulations (No 2) 2015 (LI 2015/203).
 - Schedule 1: amended, on 2 April 2015, by [regulation 4](../2015/44-electronic-identity-verification-amendment-regulations-2015.md#DLM6387908) of the Electronic Identity Verification Amendment Regulations 2015 (LI 2015/44).
@@ -265,6 +282,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electronic Identity Verification Amendment Regulations 2017](../2017/45-electronic-identity-verification-amendment-regulations-2017.md#DLM7128800) (LI 2017/45)
 
 [Electronic Identity Verification Amendment Regulations 2016](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962810) (LI 2016/221)
 
