@@ -10,7 +10,9 @@ gazetted: "2016-03-24"
 
 # Parental Leave and Employment Protection Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/2016-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/2017-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 March 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 21st day of March 2016
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 73](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121784) of the Parental Leave and Employment Protection Act 1987 and [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the Employment Relations Act 2000—
 
@@ -58,13 +66,13 @@ These regulations apply to a person who applies for parental leave or for a pare
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**6-month employment test** has the meaning given to it in section 2BA(1)(a) of the Act
+**6-month employment test** has the meaning given to it in [section 2BA(1)(a)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6810651) of the Act
 
-**12-month employment test** has the meaning given to it in section 2BA(1)(b) of the Act
+**12-month employment test** has the meaning given to it in [section 2BA(1)(b)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6810651) of the Act
 
 **Act** means the [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103)
 
-**parental leave payment threshold test** has the meaning given to it in section 2BA(4) of the Act
+**parental leave payment threshold test** has the meaning given to it in [section 2BA(4)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6810651) of the Act
 
 **tax advisor** has the meaning given to it in [section 20B(4)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM350419) of the Tax Administration Act 1994.
 
@@ -80,15 +88,25 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM67
 
 <a id="DLM6781020"></a>
 
-#### 6 Evidence to be provided by primary carer other than biological mother or her spouse or partner
+#### 6 Evidence to be provided where primary carer is not biological mother or her spouse or partner
 
-(1) This regulation applies to an employee who applies for primary carer leave in respect of a child to whom the employee, or the employee’s spouse or partner, did not give birth.
+(1) This regulation applies to an employee who applies for parental leave in respect of a child to whom the employee, or the employee’s spouse or partner, did not give birth.
 
-(2) The employee must provide, with his or her notice under [section 33](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120684) of the Act, the following evidence that the employee is or will be the primary carer in respect of the child:
+(2) The employee must provide, with his or her notice under [section 33](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120684) of the Act, the following evidence that the employee, or his or her spouse or partner, is or will be the primary carer in respect of the child:
 
-- (a) if a court order has the effect of placing the child in the day-to-day care or custody of the employee, a certified copy of that order; or
-- (b) if a court order places the child in the custody of the chief executive of the Ministry of Social Development, or an organisation or body approved under [section 396](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of the Children, Young Persons, and Their Families Act 1989, a copy of a letter from the chief executive of that Ministry or that organisation or body confirming the date that the applicant became or will become the primary carer in respect of the child; or
+- (a) if a court order has the effect of placing the child in the day-to-day care or custody of the employee, or his or her spouse or partner, a certified copy of that order; or
+- (b) if a court order places the child in the custody of the chief executive of the Ministry of Social Development, or an organisation or body approved under [section 396](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154552) of the Children, Young Persons, and Their Families Act 1989, a copy of a letter from the chief executive of that Ministry or that organisation or body confirming the date that the employee, or his or her spouse or partner, became or will become the primary carer in respect of the child; or
 - (c) if neither paragraph (a) nor (b) applies, a statutory declaration in [form 1](#DLM6781045) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6 heading: replaced, on 17 March 2017, by [regulation 4(1)](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099316) of the Parental Leave and Employment Protection Amendment Regulations 2017 (LI 2017/13).
+- Regulation 6(1): amended, on 17 March 2017, by [regulation 4(2)](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099316) of the Parental Leave and Employment Protection Amendment Regulations 2017 (LI 2017/13).
+- Regulation 6(2): amended, on 17 March 2017, by [regulation 4(3)](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099316) of the Parental Leave and Employment Protection Amendment Regulations 2017 (LI 2017/13).
+- Regulation 6(2)(a): amended, on 17 March 2017, by [regulation 4(4)](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099316) of the Parental Leave and Employment Protection Amendment Regulations 2017 (LI 2017/13).
+- Regulation 6(2)(b): amended, on 17 March 2017, by [regulation 4(5)](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099316) of the Parental Leave and Employment Protection Amendment Regulations 2017 (LI 2017/13).
+
+</details>
 
 <a id="DLM6781021"></a>
 
@@ -203,7 +221,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 - (b) a spouse or partner who applies under [section 71E](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121559) of the Act to receive a transfer of all or part of a person’s entitlement to a parental leave payment, if that spouse or partner qualifies for a parental leave payment based on work as an employee:
 - (c) a spouse or partner who applies to succeed to a person’s entitlement to a parental leave payment under [section 72B](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121778) of the Act, if that spouse or partner qualifies for a parental leave payment based on work as an employee.
 
-(2) The employee must provide a statement that he or she will notify the Commissioner of Inland Revenue if he or she works for more than the number of keeping-in-touch hours permitted under section 71CE of the Act during the period for which the employee receives a parental leave payment.
+(2) The employee must provide a statement that he or she will notify the Commissioner of Inland Revenue if he or she works for more than the number of keeping-in-touch hours permitted under [section 71CE](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6809288) of the Act during the period for which the employee receives a parental leave payment.
 
 (3) The employee must also provide the following, which must be verified in accordance with subclause (4):
 
@@ -232,7 +250,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 - (a) a statement that he or she—
   - (i) meets the parental leave payment threshold test; and
   - (ii) will notify the Commissioner of Inland Revenue if he or she returns to work (otherwise than as permitted under [section 71CD](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121547) of the Act); and
-- (b) details of the self-employed person’s average weekly income from work over a 6-month or 12-month period (calculated in accordance with section 71CBA of the Act); and
+- (b) details of the self-employed person’s average weekly income from work over a 6-month or 12-month period (calculated in accordance with [section 71CBA](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6810672) of the Act); and
 - (c) either—
   - (i) a statement and declaration by a chartered accountant or a tax advisor in respect of the self-employed person in [form 4](#DLM6781048) of Schedule 2; or
   - (ii) if the self-employed person does not have a chartered accountant or a tax advisor, a declaration made by the self-employed person in accordance with the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), in [form 3](#DLM6781047) of Schedule 2.
@@ -353,7 +371,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 - (b) provide—
   - (i) a copy of the baby’s birth certificate, or a medical certificate confirming the date of birth of the baby; and
   - (ii) a medical certificate from the lead maternity carer confirming the baby’s original expected due date; and
-- (c) if the applicant is an employee, provide a statement that the applicant will notify the Commissioner of Inland Revenue if he or she works more than the number of keeping-in-touch hours permitted under section 71DB(1) of the Act during the period in relation to which a preterm baby payment is made.
+- (c) if the applicant is an employee, provide a statement that the applicant will notify the Commissioner of Inland Revenue if he or she works more than the number of keeping-in-touch hours permitted under [section 71DB(1)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6810663) of the Act during the period in relation to which a preterm baby payment is made.
 
 ### Miscellaneous provisions
 
@@ -748,35 +766,24 @@ This demand notice is made by \[*full name*\], Labour Inspector, whose address f
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6781051"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are made under the [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) (the **Act**). They come into force on 1 April 2016, but can be used earlier than that date in certain situations (eg, in respect of parental leave starting before that date in respect of a baby who is expected after that date).
-
-The regulations replace the [Parental Leave and Employment Protection Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md). The regulations prescribe information relating to applications for parental leave and for parental leave payments, such as the manner in which applications must be made and the information that must be provided.
-
-The regulations prescribe forms for the following purposes:
-
-- a primary carer’s declaration that they have assumed responsibility for the care of a child:
-- an employer’s notice about entitlement to parental leave under [section 36](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120688) of the Act:
-- an applicant’s declaration that they meet the parental leave payment threshold test:
-- a statement and declaration by a chartered accountant or tax advisor in respect of a self-employed person:
-- a form of demand notice to be used by Labour Inspectors under [section 70B](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121083) of the Act.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 2 March 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/info-services/employment-skills/legislation-reviews/employment-standards-legislation-bill/document-image-library/ris-2015-modernising-parental-leave.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 March 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Parental Leave and Employment Protection Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Parental Leave and Employment Protection Amendment Regulations 2017](../2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md#DLM7099308) (LI 2017/13)
