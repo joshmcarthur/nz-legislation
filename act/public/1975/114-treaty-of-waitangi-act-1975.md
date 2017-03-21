@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2016-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2016
+**Version as at:** 21 March 2017
 
 **Assent:** 10 October 1975
 
@@ -431,7 +431,7 @@ arises in proceedings before the Tribunal, the Tribunal may refer that question 
 - (a) any land or interest in land transferred to a State enterprise under [section 23](../1986/124-state-owned-enterprises-act-1986.md#DLM98067) of the State-Owned Enterprises Act 1986 or vested in a State enterprise by a notice in the *Gazette* under [section 24](../1986/124-state-owned-enterprises-act-1986.md#DLM98075) of that Act or by an Order in Council made under [section 28](../1986/124-state-owned-enterprises-act-1986.md#DLM98409) of that Act, whether or not the land or interest in land is still vested in a State enterprise:
 - (b) any land or interest in land transferred to an institution within the meaning of [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 under [section 207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act or vested in such an institution by an Order in Council made under [section 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act, whether or not the land or interest in land is still vested in that institution.
 
-(2) Subject to [section 8B](#DLM435560), where a claim submitted to the Tribunal under [section 6](#DLM435515) relates in whole or in part to land or an interest in land to which this section applies, the Tribunal may—
+(2) Subject to [section 8B](#DLM435560), where a claim submitted to the Tribunal under [section 6](#DLM435515) relates in whole or in part to land or an interest in land to which this section applies, the Tribunal may,—
 
 - (a) if it finds—
   - (i) that the claim is well-founded; and
@@ -586,7 +586,7 @@ issue a certificate to the effect that the land or interest in land is no longer
 (4) Where—
 
 - (a) the land or the land in which the interest in land exists is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
-- (b) instruments relating to the land or the interest in land are not registerable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134),—
+- (b) instruments relating to the land or the interest in land are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134),—
 
 the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 shall cause a copy of the certificate to be lodged in the office of the Surveyor-General, and the Surveyor-General shall note the certificate upon the proper plans and records of the district affected.
 
@@ -652,7 +652,7 @@ giving the reasons for the directions considered appropriate.
   - (i) the land or interest in land has been or was transferred to a State enterprise under [section 23](../1986/124-state-owned-enterprises-act-1986.md#DLM98067) of the State-Owned Enterprises Act 1986 or vested in a State enterprise by a notice in the *Gazette* under [section 24](../1986/124-state-owned-enterprises-act-1986.md#DLM98075) of that Act or by an Order in Council made under [section 28](../1986/124-state-owned-enterprises-act-1986.md#DLM98409) of that Act; or
   - (ii) the land or interest in land has been or was transferred to an institution within the meaning of [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 under [section 207](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act or vested in such an institution by an Order in Council made under [section 215](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act—
 
-  as the case may be.
+  as the case may be; and
 
 - (d) invite any Maori who considers that he or she, or any group of Maori of which he or she is a member, has grounds for a claim under [section 6](#DLM435515) in relation to the land or interest in land, to submit that claim to the Tribunal before a date specified in the notice (which date shall be not less than 90 days after the first or only publication of the notice in the *Gazette* ); and
 - (e) describe briefly any claims already submitted under [section 6](#DLM435515) in respect of the land or interest in land; and
@@ -1539,6 +1539,8 @@ Te Atiawa Claims Settlement Act 2016, [section 15(4) and (5)](../2016/94-te-atia
 
 Te Aupouri Claims Settlement Act 2015, [section 15(4) and (5)](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576449)
 
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017, [section 87(4) and (5)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831661)
+
 Te Kawerau ā Maki Claims Settlement Act 2015 [section 14(4) and (5)](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055330)
 
 Te Rarawa Claims Settlement Act 2015, [section 15(4) and (5)](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577551)
@@ -1557,6 +1559,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 21 March 2017, by [section 88(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831663) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Schedule 3: amended, on 13 December 2016, by [section 16(2)](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6680031) of the Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100).
 - Schedule 3: amended, on 6 December 2016, by [section 16(2)](../2016/95-taranaki-iwi-claims-settlement-act-2016.md#DLM6684950) of the Taranaki Iwi Claims Settlement Act 2016 (2016 No 95).
 - Schedule 3: amended, on 6 December 2016, by [section 16(2)](../2016/94-te-atiawa-claims-settlement-act-2016.md#DLM6460127) of the Te Atiawa Claims Settlement Act 2016 (2016 No 94).
@@ -1614,6 +1617,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 88](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831663)
 
 Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100): [section 16](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6680031)
 
