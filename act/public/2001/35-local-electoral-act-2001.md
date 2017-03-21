@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 21 March 2017
 
 **Assent:** 29 May 2001
 
@@ -201,8 +201,6 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 **regional council** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-**Registrar of Electors** means a person who is a Registrar as defined in [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
-
 **roll** or **roll of electors**, in relation to any local authority, means any list or roll made in a manner provided by law that contains the names of the persons entitled to vote at an election or poll
 
 **Single Transferable Voting** means the electoral system described generally in [section 5B](#DLM93435)
@@ -272,6 +270,7 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 - Section 5(1) **nomination day**: amended, on 29 June 2013, by [section 4(3)](../2013/40-local-electoral-amendment-act-2013.md#DLM4803514) of the Local Electoral Amendment Act 2013 (2013 No 40).
 - Section 5(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) **regional council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(1) **Registrar of Electors**: repealed, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 5(1) **Single Transferable Voting**: inserted, on 7 July 2004, by [section 3(3)](../2004/62-local-electoral-amendment-act-2004.md#DLM303160) of the Local Electoral Amendment Act 2004 (2004 No 62).
 - Section 5(1) **subdivision**: amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -1535,7 +1534,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
   - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Electoral Commission under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
   - (ii) the address for which the elector is registered as a parliamentary elector is within the local government area of the territorial authority or regional council; or
 - (d) the address given by the elector who signed the demand—
-  - (i) is confirmed by a Registrar of Electors as the address at which the elector is registered as a parliamentary elector; and
+  - (i) is confirmed by the Electoral Commission as the address at which the elector is registered as a parliamentary elector; and
   - (ii) is, if the demand was given to a territorial authority, within the district of the territorial authority; or
   - (iii) is, if the demand was delivered to a regional council, within the region of the regional council; or
 - (e) the elector has enrolled, or has been nominated, as a ratepayer elector and is qualified to vote as a ratepayer elector in elections of the territorial authority or, as the case may require, the regional council.
@@ -1558,6 +1557,7 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 
 - Section 19ZC: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 19ZC(2)(c)(i): amended, on 1 July 2012, by [section 58(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 19ZC(2)(d)(i): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 19ZC(4): amended, on 26 March 2015, by [section 4](../2015/19-local-electoral-amendment-act-2015.md#DLM6403308) of the Local Electoral Amendment Act 2015 (2015 No 19).
 
 </details>
@@ -2095,7 +2095,7 @@ Two or more electors of a local government area or, in the case of an election i
   - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Electoral Commission under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
   - (ii) the address for which the elector is registered as a parliamentary elector is within the local government area of the local authority; or
 - (c) the address given by the elector who signed the demand is—
-  - (i) confirmed by a Registrar of Electors as the address at which the elector is registered as a parliamentary elector; and
+  - (i) confirmed by the Electoral Commission as the address at which the elector is registered as a parliamentary elector; and
   - (ii) within the district of the local authority; or
 - (d) the elector has enrolled, or has been nominated, as a ratepayer elector and is qualified to vote as a ratepayer elector in elections of the local authority.
 
@@ -2117,6 +2117,7 @@ Two or more electors of a local government area or, in the case of an election i
 
 - Section 30(1)(b): substituted, on 25 December 2002, by [section 12(1)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 30(2)(b)(i): amended, on 1 July 2012, by [section 58(5)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 30(2)(c)(i): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 30(3A): inserted, on 25 December 2002, by [section 12(2)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
 - Section 30(3A): amended, on 26 March 2015, by [section 6](../2015/19-local-electoral-amendment-act-2015.md#DLM6403310) of the Local Electoral Amendment Act 2015 (2015 No 19).
 - Section 30(4): amended, on 25 December 2002, by [section 12(3)](../2002/85-local-electoral-amendment-act-2002.md#DLM181477) of the Local Electoral Amendment Act 2002 (2002 No 85).
@@ -5165,7 +5166,7 @@ Regulations made under [section 139(1)(f)](#DLM95311) may include (without limit
 
 - (a) provision for different forms of electoral rolls for different classes of local government areas, including (without limitation) divided local government areas, and local government areas containing 1 or more local board areas or communities:
 - (b) requirements for residential electors or ratepayer electors, or any class of residential elector or ratepayer elector, to complete and deliver specified information (whether as a condition of enrolment or otherwise):
-- (c) requirements for the Electoral Commission or a Registrar of Electors to supply specified information in the prescribed manner to an electoral officer, or other electoral official, or any other class of person (with or without fee or on payment of a reasonable charge):
+- (c) requirements for the Electoral Commission to supply specified information in the prescribed manner to an electoral officer, or other electoral official, or any other class of person (with or without fee or on payment of a reasonable charge):
 - (d) requirements concerning the procedures for enrolment of ratepayer electors:
 - (e) provisions regulating the method and form of nomination of ratepayer electors for enrolment by organisations, bodies, societies or associations, or other persons (whether corporate or unincorporate):
 - (f) provisions regulating the inspection, copying by and use of electoral rolls by local authorities, electoral officials, members of the public or any class of persons, either generally or for any specified purposes.
@@ -5173,6 +5174,7 @@ Regulations made under [section 139(1)(f)](#DLM95311) may include (without limit
 <details><summary>Amendment history</summary>
 
 - Section 142(a): amended, on 8 August 2014, by [section 76](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707313) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 142(c): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 142(c): amended, on 1 July 2012, by [section 58(12)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
@@ -5436,7 +5438,7 @@ For the purposes of the triennial general election and any poll to be held on 13
 
 (1) The number of members to be elected by the electors of 1 or more Māori wards of the district of a territorial authority (**Māori ward members**) is to be determined in accordance with the following formula:
 
-![formula](35-local-electoral-act-2001/act_nzl_pub.2002_085_bdy_s.55_gph.9_v1.jpg)
+nmm = mepd ÷ (mepd + gepd) × nm
 
 where—
 
@@ -5487,7 +5489,7 @@ where—
 
 (1) The number of members to be elected by the electors of 1 or more Māori constituencies of a regional council (**Māori constituency members**) is to be determined in accordance with the following formula:
 
-![formula](35-local-electoral-act-2001/act_nzl_pub.2002_085_bdy_s.55_gph.10_v1.jpg)
+nmm = mepr ÷ (mepr + gepr) × nm
 
 where—
 
@@ -5898,6 +5900,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electoral Amendment Act 2017 (2017 No 9): [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
