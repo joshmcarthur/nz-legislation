@@ -9,9 +9,9 @@ assent: "2000-11-14"
 
 # Referenda (Postal Voting) Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/48-referenda-postal-voting-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/48-referenda-postal-voting-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/48/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 21 March 2017
 
 **Assent:** 14 November 2000
 
@@ -66,7 +66,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **electoral roll**, in relation to any district, and subject to [sections 101](../1993/87-electoral-act-1993.md#DLM309133) and [103](../1993/87-electoral-act-1993.md#DLM309138) of the Electoral Act 1993,—
 
-- (a) means the forms that the Registrar keeps of applications for registration of persons registered under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as electors of that district; and
+- (a) means the forms that the Electoral Commission keeps of applications for registration of persons registered under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as electors of that district; and
 - (b) includes the forms deemed by sections 89C and 89F of the Electoral Act 1993 to be applications for registration as an elector
 
 **electorate code** means a number indicating the district for which any elector is qualified to be enrolled
@@ -111,11 +111,6 @@ This Act comes into force on the day after the date on which it receives the Roy
 **referendum material** means material that is prepared by the panel and presented to electors for the purpose of informing them about each proposal that is the subject of the referendum
 
 **referendum roll** means the list of electors described in [section 21(1)](#DLM74591)
-
-**Registrar**, in relation to any district,—
-
-- (a) means the Registrar of Electors appointed for that district under [section 22](../1993/87-electoral-act-1993.md#DLM308175) of the Electoral Act 1993; and
-- (b) includes the Registrar of Elector's deputy
 
 **Registrar of Births and Deaths** means a registrar within the meaning of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
@@ -163,7 +158,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 - Section 3(1) **Chief Registrar**: repealed, on 1 July 2012, by [section 60(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **Electoral Commission**: inserted, on 1 July 2012, by [section 60(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 3(1) **electoral roll** paragraph (a): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 3(1) **electoral roll** paragraph (b): amended, on 25 March 2014, by [section 49](../2014/8-electoral-amendment-act-2014.md#DLM5559861) of the Electoral Amendment Act 2014 (2014 No 8).
+- Section 3(1) **Registrar**: repealed, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 3(1) **Registrar of Births and Deaths**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 3(1) **roll identifier number**: amended, on 1 July 2012, by [section 60(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 3(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -357,15 +354,16 @@ This Act applies if the Governor-General makes an Order in Council—
 
 (2) The Electoral Commission must appoint the date for the closing of the preliminary referendum rolls and give notice of it in the *Gazette*.
 
-(3) The Registrar of each district must print the preliminary referendum roll for the district as soon as practicable after that date.
+(3) The Electoral Commission must print the preliminary referendum roll for each district as soon as practicable after the appointed date.
 
-(4) No printed preliminary referendum roll is to list any person whose details are not published or available under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as a result of a direction by theElectoral Commission under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act.
+(4) No printed preliminary referendum roll is to list any person whose details are not published or available under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) as a result of a direction by the Electoral Commission under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act.
 
 1997 No 13 [s 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 14(2): amended, on 1 July 2012, by [section 60(8)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 14(3): replaced, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 14(4): amended, on 1 July 2012, by [section 60(8)(a)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
 </details>
@@ -400,11 +398,11 @@ Although every printed preliminary referendum roll is the main roll for the dist
 
 #### 17 Public inspection of printed preliminary referendum rolls
 
-(1) Copies of the printed preliminary referendum roll must be kept at the office of the Registrar for the district.
+(1) Copies of the printed preliminary referendum roll must be kept at the office of the Electoral Commission for the district.
 
 (2) Any person may inspect the printed preliminary referendum roll—
 
-- (a) at the Registrar's office; and
+- (a) at the office of the Electoral Commission for the district; and
 - (b) without payment; and
 - (c) at any time between 9 am and 4 pm on any day on which the office is open for the transaction of business, until 4 pm on the day before the first day of the voting period.
 
@@ -412,7 +410,7 @@ Although every printed preliminary referendum roll is the main roll for the dist
 
 (4) Any person may inspect the printed preliminary referendum roll, without payment, at a place at which it is kept as a result of a direction under subsection (3).
 
-(5) Every person holding a copy of a printed preliminary referendum roll as a result of a direction under subsection (3) must return it to the office of the Registrar for the district before 4 pm on the day before the first day of the voting period.
+(5) Every person holding a copy of a printed preliminary referendum roll as a result of a direction under subsection (3) must return it to the office of the Electoral Commission for the district before 4 pm on the day before the first day of the voting period.
 
 (6) The right of inspection conferred by subsections (2) and (4) does not include the rights to copy or purchase the whole or any part of the printed preliminary referendum roll.
 
@@ -420,7 +418,10 @@ Although every printed preliminary referendum roll is the main roll for the dist
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 17(2)(a): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 17(3): amended, on 1 July 2012, by [section 60(8)(b)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 17(5): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -592,10 +593,10 @@ At the request of the Returning Officer, the Electoral Commission must supply th
 (2) The first category is every elector—
 
 - (a) who is dead; and
-- (b) whose death has been notified to a Registrar—
+- (b) whose death has been notified to the Electoral Commission—
   - (i) by any Registrar of Births and Deaths; or
   - (ii) by the father, mother, spouse, civil union partner, or de facto partner of the elector or by a sister or brother of the elector; and
-- (c) of whose identity the Registrar is satisfied.
+- (c) of whose identity the Electoral Commission is satisfied.
 
 (3) The second category is every elector who is disqualified from registration as an elector under [section 80](../1993/87-electoral-act-1993.md#DLM308839) of the Electoral Act 1993.
 
@@ -616,7 +617,9 @@ At the request of the Returning Officer, the Electoral Commission must supply th
 <details><summary>Amendment history</summary>
 
 - Section 26(1): amended, on 1 July 2012, by [section 60(9)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 26(2)(b): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 26(2)(b)(ii): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 26(2)(c): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 26(5): amended, on 1 July 2012, by [section 60(9)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 26(5)(b): amended, on 1 July 2012, by [section 60(9)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367699) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 
@@ -1299,7 +1302,7 @@ At the end of a hearing, the court must do one of the following:
 
 (1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000—
 
-- (a) who removes a copy of a printed preliminary referendum roll from any place where it is kept under [section 17(1) or (3)](#DLM74585), except for the purpose of returning it to the Registrar for the district; or
+- (a) who removes a copy of a printed preliminary referendum roll from any place where it is kept under [section 17(1) or (3)](#DLM74585), except for the purpose of returning it to the Electoral Commission; or
 - (b) who fails, without reasonable excuse, to comply with [section 17(5)](#DLM74585); or
 - (c) who fails, without reasonable excuse, to comply with [section 18(4)](#DLM74586).
 
@@ -1323,6 +1326,7 @@ At the end of a hearing, the court must do one of the following:
 <details><summary>Amendment history</summary>
 
 - Section 64(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 64(1)(a): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 64(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 64(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -2017,6 +2021,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electoral Amendment Act 2017 (2017 No 9): [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
