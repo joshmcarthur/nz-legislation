@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 21 March 2017
 
 **Assent:** 17 December 1980
 
@@ -787,7 +787,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 (2) The Board having jurisdiction in respect of the Whanganui National Park shall, in carrying out its functions,—
 
 - (a) have regard to the spiritual, historical, and cultural significance of the Wanganui River to the Whanganui iwi; and
-- (b) seek and have regard to the advice of the Whanganui River Maori Trust Board on any matter that involves the spiritual, historical, and cultural significance of the park to the Whanganui iwi.
+- (b) seek and have regard to the advice of the trustees of Ngā Tāngata Tiaki o Whanganui (as defined by [section 7](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830862) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017) on any matter that involves the spiritual, historical, and cultural significance of the park to the Whanganui iwi.
 
 1952 No 54 s 26; 1974 No 69 s 8
 
@@ -798,6 +798,7 @@ The Minister shall consult the Authority in respect of any notice requesting an 
 - Section 30(1)(e): repealed, on 10 April 1990, by [section 113(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209400) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 30(1)(f): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 30(2): inserted, on 10 April 1990, by [section 113(3)](../1990/31-conservation-law-reform-act-1990.md#DLM209400) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(2)(b): amended, on 21 March 2017, by [section 123(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831742) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 
 </details>
 
@@ -2464,6 +2465,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 123](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831742)
 
 [National Parks Amendment Act 2015](../2015/27-national-parks-amendment-act-2015.md#DLM6403845) (2015 No 27)
 
