@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2017-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 March 2017
+**Version as at:** 21 March 2017
 
 **Assent:** 31 March 1987
 
@@ -856,7 +856,7 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 (7) The Board whose area of jurisdiction includes the Whanganui National Park shall consist of—
 
 - (a) not more than 11 persons appointed under subsection (2); and
-- (b) 1 person appointed by the Minister on the recommendation of the Whanganui River Maori Trust Board.
+- (b) 1 person appointed by the Minister on the recommendation of the trustees of Ngā Tāngata Tiaki o Whanganui (as defined by [section 7](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830862) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017).
 
 (7A) The Board whose area of jurisdiction includes most of the Waikato claim area within the meaning of [section 7](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370508) of the Waikato Raupatu Claims Settlement Act 1995 shall consist of not more than 12 persons, being—
 
@@ -889,6 +889,7 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 - Section 6P(4)(d): substituted, on 7 May 1999, by [section 4](../1999/30-conservation-amendment-act-1999.md#DLM23942) of the Conservation Amendment Act 1999 (1999 No 30).
 - Section 6P(4A): inserted, on 1 August 2014, by [section 163(3)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322752) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
 - Section 6P(4B): inserted, on 1 August 2014, by [section 163(3)](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322752) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52).
+- Section 6P(7)(b): amended, on 21 March 2017, by [section 122(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831741) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Section 6P(7A): inserted, on 1 September 1996, by [section 25(2)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370581) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 6P(7B): inserted, on 22 October 1998, by [section 273(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430143) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 6P(7C): inserted, on 22 October 1998, by [section 273(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430143) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
@@ -7160,6 +7161,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 122](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831741)
 
 Wildlife (Powers) Amendment Act 2017 (2017 No 2): [section 12(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6972514)
 
