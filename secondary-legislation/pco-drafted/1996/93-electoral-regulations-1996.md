@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2014-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2014
+**Version as at:** 21 March 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -93,11 +93,12 @@ Pursuant to the [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1
 
 #### 3 Application for registration
 
-Every application for registration as an elector made under [section 83(1)(a)](../../../act/public/1993/87-electoral-act-1993.md#DLM308855) of the Act must be in [form 1](#DLM210587).
+Every application for registration as an elector made under [section 83(1)(a)](../../../act/public/1993/87-electoral-act-1993.md#DLM308855) of the Act must be in a form that the Electoral Commission has approved.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 25 March 2014, by [section 52](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559867) of the Electoral Amendment Act 2014 (2014 No 8).
+- Regulation 3: amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -105,17 +106,24 @@ Every application for registration as an elector made under [section 83(1)(a)](.
 
 #### 4 Exercise of Maori option
 
-Every notice under [section 78(2)](../../../act/public/1993/87-electoral-act-1993.md#DLM308834) of the Act shall be in [form 4](#DLM210598).
+Every notice under [section 78(2)](../../../act/public/1993/87-electoral-act-1993.md#DLM308834) of the Act must be in a form that the Electoral Commission has approved.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+
+</details>
 
 <a id="DLM210010"></a>
 
 #### 4A Updating of electoral rolls
 
-Every inquiry under section 89D(1) of the Act must be in [form 6](#DLM211004).
+Every inquiry under [section 89D(1)](../../../act/public/1993/87-electoral-act-1993.md#DLM6011672) of the Act must be in a form that the Electoral Commission has approved.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 18 March 2002, by [regulation 4](../2002/56-electoral-amendment-regulations-2002.md#DLM114783) of the Electoral Amendment Regulations 2002 (SR 2002/56).
+- Regulation 4A: amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 4A: amended, on 25 March 2014, by [section 53](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559869) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
@@ -124,11 +132,12 @@ Every inquiry under section 89D(1) of the Act must be in [form 6](#DLM211004).
 
 #### 4B Transfer of electors between electorates
 
-Every request, made pursuant to section 89C(10)(a) of the Act, for confimation of an elector's new place of residence must be in [form 7](#DLM211008).
+Every request, made pursuant to [section 89C(10)(a)](../../../act/public/1993/87-electoral-act-1993.md#DLM6011662) of the Act, for confimation of an elector's new place of residence must be in a form that the Electoral Commission has approved.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4B: inserted, on 18 March 2002, by [regulation 4](../2002/56-electoral-amendment-regulations-2002.md#DLM114783) of the Electoral Amendment Regulations 2002 (SR 2002/56).
+- Regulation 4B: amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 4B: amended, on 25 March 2014, by [section 54](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559870) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
@@ -221,9 +230,16 @@ Every request, made pursuant to section 89C(10)(a) of the Act, for confimation o
 
 #### 12 List of late enrolments
 
-(1) The Registrar of Electors shall, as soon as practicable after the close of business on the day before polling day, send to the Returning Officer a list of those persons whose names have, under [section 88(3)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act, been entered, after writ day and before the close of business on the day before polling day, on the electoral roll for the district.
+(1) The Electoral Commission must, as soon as practicable after the close of business on the day before polling day, send to the Returning Officer a list of those persons whose names have, under [section 88(3)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act, been entered, after writ day and before the close of business on the day before polling day, on the electoral roll for the district.
 
-(2) Nothing in this regulation requires the Registrar of Electors to complete processing all applications for registration received by the Registrar under [section 88(3)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act before forwarding the list referred to in subclause (1) to the Returning Officer.
+(2) Nothing in this regulation requires the Electoral Commission to complete processing all applications for registration received by the Electoral Commission under [section 88(3)](../../../act/public/1993/87-electoral-act-1993.md#DLM308878) of the Act before forwarding the list referred to in subclause (1) to the Returning Officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 12(2): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+
+</details>
 
 <a id="DLM210029"></a>
 
@@ -232,7 +248,7 @@ Every request, made pursuant to section 89C(10)(a) of the Act, for confimation o
 (1) Every person is entitled to a copy of a printed main roll with its supplements, as one roll, on payment of a fee of—
 
 - (a) $30.20; or
-- (b) in any case where the Registrar of Electors is satisfied that the copy is required for a purpose that relates to an election or to the conduct of a poll that is required by or under an Act, $10.90.
+- (b) in any case where the Electoral Commission is satisfied that the copy is required for a purpose that relates to an election or to the conduct of a poll that is required by or under an Act, $10.90.
 
 (2) The fee payable on each request for information, under [section 112](../../../act/public/1993/87-electoral-act-1993.md#DLM309170) or [section 114](../../../act/public/1993/87-electoral-act-1993.md#DLM309195) of the Act, to be supplied on a computer-compiled list is $455.50 plus $2.40 for every 1 000 lines on the list.
 
@@ -244,6 +260,7 @@ Every request, made pursuant to section 89C(10)(a) of the Act, for confimation o
 
 - Regulation 13: substituted, on 18 March 2002, by [regulation 6](../2002/56-electoral-amendment-regulations-2002.md#DLM114787) of the Electoral Amendment Regulations 2002 (SR 2002/56).
 - Regulation 13(1)(a): amended, on 1 July 2011, by [regulation 4(1)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739650) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
+- Regulation 13(1)(b): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 13(1)(b): amended, on 1 July 2011, by [regulation 4(2)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739650) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
 - Regulation 13(2): amended, on 1 July 2011, by [regulation 4(3)(a)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739650) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
 - Regulation 13(2): amended, on 1 July 2011, by [regulation 4(3)(b)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739650) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
@@ -274,11 +291,12 @@ Every request, made pursuant to section 89C(10)(a) of the Act, for confimation o
 
 The fee payable for a copy of a habitation index compiled under [section 108](../../../act/public/1993/87-electoral-act-1993.md#DLM309144) of the Act shall be $120.80:
 
-provided that the fee shall be reduced to $36.30 if the Registrar of Electors is satisfied that the copy is required for any purpose relating to an election or poll that is required by or under any Act.
+provided that the fee shall be reduced to $36.30 if the Electoral Commission is satisfied that the copy is required for any purpose relating to an election or poll that is required by or under any Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15: amended, on 1 July 2011, by [regulation 6(a)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739652) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
+- Regulation 15 proviso: amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 15 proviso: amended, on 1 July 2011, by [regulation 6(b)](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739652) of the Electoral (Fees) Amendment Regulations 2011 (SR 2011/161).
 
 </details>
@@ -428,8 +446,10 @@ An application for a special vote may be made—
 (5) Every person issuing a ballot paper in accordance with subclause (1)—
 
 - (a) shall issue together with the ballot paper—
-  - (i) a declaration in [form 17](#DLM211031) or [form 18](#DLM211033) or [form 19](#DLM211035), as the case may require; and
-  - (ii) where the declaration issued is in [form 17](#DLM211031) or [form 18](#DLM211033) or [form 19](#DLM211035), an envelope which contains 2 self-contained compartments and which is addressed by the Issuing Officer to the Returning Officer for the district for which the vote is issued; and
+  - (i) a declaration in a form that the Electoral Commission has approved; and
+  - (ii) if a declaration is issued, an envelope that—
+    - (A) contains 2 self-contained compartments; and
+    - (B) is addressed by the Issuing Officer to the Returning Officer for the district for which the vote is issued; and
   - (iii) any voting paper required to be issued under any enactment; and
   - (iv) unless the ballot paper is being issued to the voter in person, an instruction sheet on special voting; and
 - (b) *\[Revoked\]*
@@ -450,7 +470,8 @@ An application for a special vote may be made—
 
 - Regulation 21 heading: replaced, on 1 June 2014, by [regulation 5](../2014/122-electoral-amendment-regulations-2014.md#DLM6042556) of the Electoral Amendment Regulations 2014 (LI 2014/122).
 - Regulation 21(2)(b): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Regulation 21(5)(a)(i): amended, on 1 January 2011, by [section 42(2)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Regulation 21(5)(a)(i): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 21(5)(a)(ii): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 21(5)(b): revoked, on 16 May 2002, by [regulation 7](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120222) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 21(7): revoked, on 16 May 2002, by [regulation 7](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120222) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -460,52 +481,13 @@ An application for a special vote may be made—
 
 #### 22 Tangata whenua votes
 
-(1) In these regulations, the term **tangata whenua vote** means a special vote exercised both in accordance with this regulation and in accordance with [regulations 27](#DLM210074) and [28](#DLM210081).
-
-(2) Where, under [regulation 20(a)](#DLM210047), an application for a special vote is made in person by an elector of a Maori electoral district at a polling place appointed for a General electoral district, the elector may exercise a special vote under this regulation if—
-
-- (a) the elector's name appears on the main roll or any supplementary roll for a Maori electoral district; and
-- (b) the polling place for the General electoral district is situated in that Maori electoral district; and
-- (c) the polling place for the General electoral district has not been appointed a polling place for that Maori electoral district.
-
-(3) If an elector applies for a special vote under this regulation, only Part 2 of [form 17](#DLM211031) must be completed.
-
-(3A) When Part 2 of [form 17](#DLM211031) is completed, the Issuing Officer must place the Issuing Officer's official mark in the space provided.
-
-(4) When the Issuing Officer has complied with subclause (3A), the Issuing Officer shall—
-
-- (a) place the [form 18](#DLM211033) in the compartment of the envelope marked “Declaration”; and
-- (b) after sealing the compartment of the envelope marked “Declaration”, hand to the elector—
-  - (i) that envelope (being an envelope addressed by the Issuing Officer to the Returning Officer for the Maori electoral district for which the vote is issued); and
-  - (ii) a special ballot paper; and
-  - (iii) any voting papers issued under any enactment.
-
-(5) The following provisions shall not apply in respect of a special vote under this regulation:
-
-- (a) [regulations 25](#DLM210066) and [26](#DLM210073):
-- (b) [regulation 37(4)](#DLM210099).
-
-(6) Subclause (7) applies if the Electoral Commission intends to appoint, or has appointed, every polling place in a General electoral district that is situated in a Māori electoral district as a polling place for that Māori electoral district.
-
-(7) If this subclause applies,—
-
-- (a) Part 2 of [form 17](#DLM211031) is not required to be printed; and
-- (b) [form 17](#DLM211031) must be printed—
-  - (i) with the heading “Declaration by special voter where the voter is present at an issuing office or polling place”; and
-  - (ii) without the instructions to voters and the heading to Part 1 of that form.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 22(3): substituted, on 16 May 2002, by [regulation 8(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 22(3A): inserted, on 16 May 2002, by [regulation 8(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 22(4): amended, on 16 May 2002, by [regulation 8(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 22(4): amended, on 16 May 2002, by [regulation 8(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 22(4)(b)(i): amended, on 16 May 2002, by [regulation 8(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 22(6): added, on 16 May 2002, by [regulation 8(4)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 22(6): amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Regulation 22(7): added, on 16 May 2002, by [regulation 8(4)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120223) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 22: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM210057"></a>
 
@@ -625,11 +607,18 @@ An application for a special vote may be made—
 - (a) issuing special votes to every person whose request under [regulation 23A(2)](#DLM6141803) to vote by dictation has been granted by the Electoral Commission under regulation 23A(4); and
 - (b) receiving special votes by dictation.
 
-(2) An Issuing Officer appointed under subclause (1) must, before acting in that capacity, make a declaration in [form 1](../../../act/public/1993/87-electoral-act-1993.md#DLM310870) of Schedule 2 of the Act.
+(2) Every Issuing Officer must, before entering into the duties of office, declare that he or she will comply with [section 203](../../../act/public/1993/87-electoral-act-1993.md#DLM310085).
+
+(3) The declaration must—
+
+- (a) be in a form that the Electoral Commission has approved; and
+- (b) be witnessed as specified in the form.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 23B: inserted, on 1 June 2014, by [regulation 6](../2014/122-electoral-amendment-regulations-2014.md#DLM6042557) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 23B(2): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 23B(3): inserted, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -721,7 +710,12 @@ An application for a special vote may be made—
 
 (6) The number of scrutineers for a constituency candidate or for a political party that may be present in an advance polling place may not exceed the number of Issuing Officers designated for that advance polling place.
 
-(7) Every scrutineer must, before acting in that capacity, make a declaration in [form 1](../../../act/public/1993/87-electoral-act-1993.md#DLM310870) of Schedule 2 of the Act.
+(7) Every scrutineer must, before being allowed to act, declare that he or she will comply with [section 203](../../../act/public/1993/87-electoral-act-1993.md#DLM310085).
+
+(7A) The declaration must—
+
+- (a) be in a form that the Electoral Commission has approved; and
+- (b) be witnessed as specified in the form.
 
 (8) A scrutineer appointed for an advance polling place may leave and re-enter the place at any time it is open.
 
@@ -739,6 +733,8 @@ An application for a special vote may be made—
 <details><summary>Amendment history</summary>
 
 - Regulation 24A: inserted, on 1 June 2014, by [regulation 8](../2014/122-electoral-amendment-regulations-2014.md#DLM6042561) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 24A(7): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 24A(7A): inserted, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -746,53 +742,16 @@ An application for a special vote may be made—
 
 #### 25 Declaration by special voter
 
-(1) Every person who makes a declaration under this Part or [Part 3](#DLM210510) shall indicate on the declaration the ground or grounds on which that person is claiming a special vote.
+(1) Every person who makes a declaration under this Part or [Part 3](#DLM210510) must indicate on the declaration the ground or grounds on which that person is claiming a special vote.
 
-(1A) Every declaration in [form 17](#DLM211031) must be signed by the person making it and must be witnessed by the Issuing Officer.
+(2) The declaration must—
 
-(2) Every declaration in [form 18](#DLM211033) or [form 19](#DLM211035) shall be signed by the person making it and shall be witnessed by—
-
-- (a) *\[Revoked\]*
-- (b) a person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552); or
-- (c) a person approved under [regulation 26](#DLM210073) and authorised by a candidate to witness, for the purposes of the election, declarations by special voters; or
-- (d) a relative of the special voter; or
-- (e) a member of the household of the special voter; or
-- (f) an elector registered in any electoral district.
-
-(3) Every declaration in [form 20](#DLM211037) or [form 21](#DLM211039) shall be signed by the person making it and shall be witnessed by—
-
-- (a) the Issuing Officer; or
-- (b) a Commonwealth Representative; or
-- (c) a person authorised to take a statutory declaration in New Zealand under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552); or
-- (ca) a person approved under [regulation 26](#DLM210073) and authorised by a candidate to witness, for the purposes of the election, declarations by special voters; or
-- (d) a person authorised to administer an oath for the purpose of a judicial proceeding in the country in which the declaration is made; or
-- (e) a Commissioner of Oaths; or
-- (ea) a notary public; or
-- (f) a relative of the special voter; or
-- (g) a member of the household of the special voter; or
-- (ga) an elector registered in any electoral district; or
-- (h) a business associate or business colleague of the special voter.
-
-(4) *\[Revoked\]*
-
-(5) Every witness to a declaration shall—
-
-- (a) insert his or her full name and address in the declaration; and
-- (b) sign the declaration; and
-- (c) indicate his or her qualification:
-
-provided that if the witness is an Issuing Officer he or she shall, instead of inserting his or her full name and address, place his or her official mark in the space provided on the declaration.
+- (a) be in a form that the Electoral Commission has approved; and
+- (b) be witnessed as specified in the form.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 25(1A): inserted, on 16 May 2002, by [regulation 11(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 25(1A): amended, on 1 January 2011, by [section 42(7)](../../../act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926461) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Regulation 25(2): amended, on 16 May 2002, by [regulation 11(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 25(2)(a): revoked, on 16 May 2002, by [regulation 11(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 25(3)(ca): inserted, on 16 May 2002, by [regulation 11(4)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 25(3)(ea): inserted, on 27 September 2007, by [regulation 4](../2007/260-electoral-amendment-regulations-2007.md#DLM972347) of the Electoral Amendment Regulations 2007 (SR 2007/260).
-- Regulation 25(3)(ga): inserted, on 16 May 2002, by [regulation 11(5)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 25(4): revoked, on 16 May 2002, by [regulation 11(6)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120226) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 25: replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1017,59 +976,44 @@ he or she may vote in accordance with subclause (9) or subclause (10).
 
 <a id="DLM210092"></a>
 
-#### 35 Returning Officer to check rolls
+#### 35 Electoral Commission to determine whether person casting special vote is qualified to vote
 
-(1) The Returning Officer shall examine each declaration form in respect of a special vote (not being a special vote disallowed as having been received late) for the purpose of ascertaining whether the name stated in the declaration appears on the main roll or any supplementary roll for the district or the list of late enrolments supplied to the Returning Officer under [regulation 12](#DLM210028).
+The Electoral Commission must—
 
-(2) If—
+- (a) examine each declaration for a special vote (not being a special vote that is disallowed because it has been received late) for the purpose of determining whether the person is qualified to vote; and
+- (b) ensure that the following words, as the case requires, are shown on the declaration:
+  - (i) “Qualified”:
+  - (ii) “Not Qualified”:
+  - (iii) “Party Vote Qualified”.
 
-- (a) the name stated in the declaration appears on—
-  - (i) the main roll or any supplementary roll for the district; or
-  - (ii) the list of late enrolments supplied to the Returning Officer under [regulation 12](#DLM210028); or
-- (b) the declaration is in [form 19](#DLM211035),—
+<details><summary>Amendment history</summary>
 
-the Returning Officer shall endorse the word “Qualified” on the declaration form.
+- Regulation 35: replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
-(3) If the name stated in a declaration in [form 17](#DLM211031) or [form 18](#DLM211033) or [form 21](#DLM211039) does not appear on—
-
-- (a) the main roll or any supplementary roll for the district; or
-- (b) the list of late enrolments supplied to the Returning Officer under [regulation 12](#DLM210028),—
-
-the Returning Officer shall, subject to subclause (4), forward the declaration form, at the first opportunity, to the Registrar of Electors.
-
-(4) Nothing in subclause (3) requires a Returning Officer to forward a declaration form in accordance with that subclause if the Returning Officer believes that, even if the person named in the declaration were qualified to vote, the vote would be disallowed on grounds other than the person's qualification to vote.
+</details>
 
 <a id="DLM210093"></a>
 
-#### 36 Duties of Registrar of Electors
+#### 36 Duties of Electoral Commission
 
-(1) If a declaration form is forwarded to the Registrar of Electors under [regulation 35(3)](#DLM210092), the Registrar of Electors must ascertain whether, in accordance with the information available to the Registrar of Electors, the name stated in the declaration is that of a person—
+(1) When examining a declaration, the Electoral Commission must determine whether the name stated in the declaration is that of a person—
 
 - (a) who is qualified to vote under [section 60](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act; or
 - (b) whose party vote may not be disallowed under [section 178(5A)](../../../act/public/1993/87-electoral-act-1993.md#DLM309885) of the Act.
 
-(2) For the purpose of carrying out the duty imposed on the Registrar of Electors by subclause (1) (but without limiting the nature of any other steps that the Registrar of Electors may take, or the information available to the Registrar of Electors that the Registrar of Electors may use, to carry out that duty), the Registrar of Electors—
+(2) Without limiting any other steps that the Electoral Commission may take or the information it may use when making its determination, the Electoral Commission—
 
-- (a) shall ascertain whether the name stated in the declaration appears on the roll for the district:
-- (b) shall take into account, and may accept as sufficient evidence that the name stated in the declaration is that of a person qualified to vote, any endorsement made, pursuant to [regulation 21(6)](#DLM210048), on the declaration:
-- (c) shall, where [section 60(b)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, check the applications for registration received by the Registrar of Electors after writ day and before polling day:
-- (d) shall, where [section 60(c)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether the name stated in the declaration is that of a person who, at the time of the last preceding election, was duly registered as an elector of the district, or, where a change of boundaries has intervened, of some other district in which the person's then place of residence within the first-mentioned district was then situated:
-- (e) must, where [section 60(d)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether the name stated in the declaration appears on a dormant roll for the district as it exists on the day before polling day:
-- (f) must, where [section 178(5A)](../../../act/public/1993/87-electoral-act-1993.md#DLM309885) of the Act may be applicable, ascertain whether the name stated in the declaration appears on the roll for any district.
-
-(3) If the Registrar of Electors is satisfied that the name stated in the declaration is that of a person qualified to vote under [section 60](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act, the Registrar of Electors shall endorse the word “Qualified” on the declaration, and shall then return it to the Returning Officer.
-
-(3A) If the Registrar of Electors is satisfied that the name stated in the declaration is that of a person whose party vote may not be disallowed under [section 178(5A)](../../../act/public/1993/87-electoral-act-1993.md#DLM309885) of the Act, the Registrar of Electors must endorse the words “Party vote qualified” on the declaration, and must then return the declaration to the Returning Officer.
-
-(4) If the Registrar of Electors is not satisfied that the name stated in the declaration is that of a person who is qualified to vote or whose party vote may not be disallowed, the Registrar of Electors shall endorse the words “Not qualified” on the declaration, and shall then return it to the Returning Officer.
+- (a) must ascertain whether the name stated in the declaration appears on the roll for the district:
+- (b) must take into account, and may accept as sufficient evidence that the name stated in the declaration is that of a person qualified to vote, any endorsement made, under [regulation 21(6)](#DLM210048), on the declaration:
+- (c) must, where [section 60(b)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, check the applications for registration received by the Electoral Commission after writ day and before polling day:
+- (d) must, where [section 60(c)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether the name stated in the declaration is that of a person who, at the time of the last election, was registered as an elector of the district, or, where a change of boundaries has intervened, of some other district in which the person's place of residence was then situated:
+- (e) must, where [section 60(d)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether the name stated in the declaration appears on a dormant roll for the district as it existed on the day before polling day:
+- (f) must, where [section 60(e)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act may be applicable, ascertain whether a resident or former resident of Campbell Island or Raoul Island has made the declaration:
+- (g) must, where [section 178(5A)](../../../act/public/1993/87-electoral-act-1993.md#DLM309885) of the Act may be applicable, ascertain whether the name stated in the declaration appears on the roll for any district.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 36(1): substituted, on 16 May 2002, by [regulation 16(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120231) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 36(2)(e): substituted, on 16 May 2002, by [regulation 16(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120231) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 36(2)(f): added, on 16 May 2002, by [regulation 16(2)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120231) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 36(3A): inserted, on 16 May 2002, by [regulation 16(3)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120231) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 36(4): amended, on 16 May 2002, by [regulation 16(4)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120231) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 36: replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1077,11 +1021,11 @@ the Returning Officer shall, subject to subclause (4), forward the declaration f
 
 #### 37 Allowance or disallowance of votes by Returning Officer
 
-(1) Where the words “Not qualified” have been endorsed, pursuant to [regulation 36(4)](#DLM210093), on a declaration, the Returning Officer shall disallow the vote of the elector stated in the declaration form.
+(1) Where the words “Not qualified” have been endorsed on a declaration, the Returning Officer shall disallow the vote of the elector stated in the declaration form.
 
-(1A) If the words “Party vote qualified” have been endorsed, under [regulation 36(3A)](#DLM210093), on a declaration, the Returning Officer must allow the party vote, but disallow the electorate vote, of the elector stated in the declaration form unless the Returning Officer is required to disallow the party vote in accordance with subclause (3) or subclause (4).
+(1A) If the words “Party vote qualified” have been endorsed on a declaration, the Returning Officer must allow the party vote, but disallow the electorate vote, of the elector stated in the declaration form unless the Returning Officer is required to disallow the party vote in accordance with subclause (3) or subclause (4).
 
-(2) Where a declaration has, pursuant to [regulation 35(2)](#DLM210092) or [regulation 36(3)](#DLM210093), been endorsed with the word “Qualified”, the Returning Officer shall allow the vote of the elector named in the declaration unless the Returning Officer is required to disallow the vote in accordance with subclause (3) or subclause (4).
+(2) Where a declaration has been endorsed with the word “Qualified”, the Returning Officer shall allow the vote of the elector named in the declaration unless the Returning Officer is required to disallow the vote in accordance with subclause (3) or subclause (4).
 
 (3) If a declaration of the kind mentioned in subclause (1A) or subclause (2) does not indicate the ground or grounds on which a special vote is claimed, the Returning Officer shall disallow the vote of the elector stated in the declaration except in any case where—
 
@@ -1105,7 +1049,10 @@ the Returning Officer shall not disallow the vote if the Returning Officer is sa
 
 <details><summary>Amendment history</summary>
 
+- Regulation 37(1): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 37(1A): inserted, on 16 May 2002, by [regulation 17(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120232) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 37(1A): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 37(2): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Regulation 37(3): amended, on 16 May 2002, by [regulation 17(2)(a)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120232) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 37(4): amended, on 16 May 2002, by [regulation 17(2)(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120232) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 
@@ -1174,13 +1121,17 @@ After the votes have been recorded at the official count and after any recount h
 
 - (a) special ballot papers in [form 14](#DLM211024); and
 - (b) party lists in accordance with [regulation 18](#DLM210039); and
-- (c) declarations in [form 20](#DLM211037) or [21](#DLM211039); and
+- (c) declarations in a form that the Electoral Commission has approved for use by—
+  - (i) a member of the New Zealand Defence Force applying to vote as a special voter:
+  - (ii) a special voter who is overseas or on a fishing vessel; and
 - (d) any voting paper required to be issued under any enactment.
 
 (3) In the case of a by-election, the Electoral Commission, or an electoral official on behalf of the Electoral Commission, must forward to every Overseas Returning Officer the required number of copies of the following:
 
 - (a) special ballot papers in [form 15](#DLM211026); and
-- (b) declarations in [form 20](#DLM211037) or [21](#DLM211039); and
+- (b) declarations in a form that the Electoral Commission has approved for use by—
+  - (i) a member of the New Zealand Defence Force applying to vote as a special voter:
+  - (ii) a special voter who is overseas or on a fishing vessel; and
 - (c) any voting paper required to be issued under any enactment.
 
 (4) Any Overseas Returning Officer must—
@@ -1193,6 +1144,8 @@ After the votes have been recorded at the official count and after any recount h
 <details><summary>Amendment history</summary>
 
 - Regulation 43: replaced, on 1 June 2014, by [regulation 12](../2014/122-electoral-amendment-regulations-2014.md#DLM6042569) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 43(2)(c): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 43(3)(b): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1200,15 +1153,16 @@ After the votes have been recorded at the official count and after any recount h
 
 #### 44 Declarations by Overseas Returning Officers and Overseas Issuing Officers
 
-Every Overseas Returning Officer and Overseas Issuing Officer shall, before entering on the duties of his or her office, make and subscribe before a Commonwealth representative, a permanent officer in the service of the Government of New Zealand, an Overseas Returning Officer (or in the case of an Overseas Issuing Officer, another Overseas Issuing Officer), a medical practitioner, a minister of religion, a solicitor or attorney, a notary public, a Justice of the Peace, or an officer of the naval, military, or air forces of New Zealand or before such other person as is approved for the purpose by the Electoral Commission, a declaration in [form 1](../../../act/public/1993/87-electoral-act-1993.md#DLM310870) of Schedule 2 of the Act.
+(1) Every Overseas Returning Officer and Overseas Issuing Officer must, before entering into the duties of office, declare that he or she will comply with [section 203](../../../act/public/1993/87-electoral-act-1993.md#DLM310085).
+
+(2) The declaration must—
+
+- (a) be in a form that the Electoral Commission has approved; and
+- (b) be witnessed as specified in the form.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 44 heading: amended, on 16 May 2002, by [regulation 21(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120238) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 44: amended, on 1 October 2010, by [section 32(1)(c)](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Regulation 44: amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Regulation 44: amended, on 16 May 2002, by [regulation 21(2)(a)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120238) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Regulation 44: amended, on 16 May 2002, by [regulation 21(2)(b)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120238) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
+- Regulation 44: replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1227,8 +1181,8 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 
 (2) Notwithstanding subclause (1)—
 
-- (a) the declaration form issued to a member of the Defence Force relying upon [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act shall be in [form 20](#DLM211037); and
-- (b) the declaration issued to other electors who are outside New Zealand (including members of the Defence Force not relying upon [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act although entitled to do so) shall be in [form 21](#DLM211039).
+- (a) the declaration form issued to a member of the Defence Force relying upon [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act must be in a form that the Electoral Commission has approved; and
+- (b) the declaration issued to other electors who are outside New Zealand (including members of the Defence Force not relying upon [section 60(f)](../../../act/public/1993/87-electoral-act-1993.md#DLM308564) of the Act although entitled to do so) must be in a form that the Electoral Commission has approved.
 
 <details><summary>Amendment history</summary>
 
@@ -1238,6 +1192,8 @@ the Overseas Returning Officer or Overseas Issuing Officer may, subject to [regu
 - Regulation 45(1)(b): amended, on 16 May 2002, by[regulation 22](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120239) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
 - Regulation 45(1)(b)(i): amended, on 1 June 2014, by [regulation 13(2)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042571) of the Electoral Amendment Regulations 2014 (LI 2014/122).
 - Regulation 45(1)(b)(ii): amended, on 1 June 2014, by [regulation 13(2)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042571) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 45(2)(a): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 45(2)(b): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1519,11 +1475,12 @@ and shall mark each parcel to show the nature of its contents.
 
 (2) The Returning Officer for the district in respect of which the vote was issued shall open the declaration compartment of the envelope and extract the declaration form and thereafter the provisions of [regulations 32 to 42](#DLM210087) shall apply:
 
-provided that where the declaration is in [form 20](#DLM211037) the Returning Officer shall not forward the declaration to the Registrar of Electors but shall, forthwith after extracting the declaration form pursuant to this regulation, securely attach the envelope to the declaration form and take the action prescribed in [regulation 52](#DLM210539).
+provided that where the declaration is made by a member of the New Zealand Defence Force applying to vote as a special voter the Returning Officer must, after extracting the declaration form pursuant to this regulation, securely attach the envelope to the declaration form and take the action prescribed in [regulation 52](#DLM210539).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 50(1): replaced, on 1 June 2014, by [regulation 20](../2014/122-electoral-amendment-regulations-2014.md#DLM6042583) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 50(2) proviso: amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1577,20 +1534,18 @@ This Part applies to—
 
 (1) The Electoral Commission may appoint 1 or more Issuing Officers to issue ballot papers to special voters to whom this Part applies.
 
-(2) Every Issuing Officer must, before acting in that capacity, make a declaration in [form 1](../../../act/public/1993/87-electoral-act-1993.md#DLM310870) of Schedule 2 of the Act before any of the following persons:
+(2) Every Issuing Officer must, before entering into the duties of office, declare that he or she will comply with [section 203](../../../act/public/1993/87-electoral-act-1993.md#DLM310085).
 
-- (a) a permanent officer in the Government of New Zealand; or
-- (b) another Issuing Officer; or
-- (c) a medical practitioner; or
-- (d) a minister of religion; or
-- (e) a lawyer or an attorney; or
-- (f) a notary public; or
-- (g) a Justice of the Peace; or
-- (h) any other person approved for the purpose by the Electoral Commission.
+(3) The declaration must—
+
+- (a) be in a form that the Electoral Commission has approved; and
+- (b) be witnessed as specified in the form.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 54: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 54(2): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 54(3): inserted, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1602,13 +1557,19 @@ This Part applies to—
 
 - (a) special ballot papers in [form 14](#DLM211024); and
 - (b) party lists in accordance with [regulation 18](#DLM210039); and
-- (c) declarations in [form 19](#DLM211035), [20](#DLM211037), or [21](#DLM211039); and
+- (c) declarations in a form that the Electoral Commission has approved for use by—
+  - (i) a member of the New Zealand Defence Force applying to vote as a special voter:
+  - (ii) a special voter who is overseas or on a fishing vessel:
+  - (iii) a resident or former resident of Campbell Island or Raoul Island; and
 - (d) any voting papers required to be issued under any enactment.
 
 (2) In the case of a by-election, the Electoral Commission, or a person authorised by the Electoral Commission to do so, must forward to every Issuing Officer the required number of copies of the following:
 
 - (a) special ballot papers in [form 15](#DLM211026); and
-- (b) declarations in [form 19](#DLM211035), [20](#DLM211037), or [21](#DLM211039); and
+- (b) declarations in a form that the Electoral Commission has approved for use by—
+  - (i) a member of the New Zealand Defence Force applying to vote as a special voter:
+  - (ii) a special voter who is overseas or on a fishing vessel:
+  - (iii) a resident or former resident of Campbell Island or Raoul Island; and
 - (c) any voting papers required to be issued under any enactment.
 
 (3) If it appears to the Electoral Commission that the copies of the documents referred to in subclause (1) or (2) may not reach an Issuing Officer within the time allowed for the issue of special votes, the Electoral Commission may send those documents to the Issuing Officer by facsimile or electronically.
@@ -1616,6 +1577,8 @@ This Part applies to—
 <details><summary>Amendment history</summary>
 
 - Regulation 55: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 55(1)(c): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 55(2)(b): replaced, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1631,11 +1594,12 @@ This Part applies to—
 - (b) after the close of nominations; and
 - (c) completed before 4 pm New Zealand time on the Thursday before polling day.
 
-(3) If the Issuing Officer will be forwarding the vote of a special voter by facsimile or electronically to the Electoral Commission under [regulation 61](#DLM210558), the Issuing Officer must issue to the special voter together with the documents referred to in subclause (1) a consent form in [form 22](#DLM211041).
+(3) If the Issuing Officer will be forwarding the vote of a special voter by facsimile or electronically to the Electoral Commission under [regulation 61](#DLM210558), the Issuing Officer must issue to the special voter together with the documents referred to in subclause (1) a consent form in a form that the Electoral Commission has approved.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 56: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 56(3): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1713,7 +1677,7 @@ This Part applies to—
 - (c) by facsimile to the Electoral Commission; or
 - (d) by electronic transmission to the Electoral Commission, if for the particular election a system allowing secure electronic transmission is made available by the Electoral Commission.
 
-(2) A special voter may complete and attach to an envelope delivered under subclause (1)(a) a consent form in [form 22](#DLM211041).
+(2) A special voter may complete and attach to an envelope delivered under subclause (1)(a) a consent form in a form that the Electoral Commission has approved.
 
 (3) An envelope delivered by hand under subclause (1)(a) must be received by the Issuing Officer by 4 pm local time on the day before polling day.
 
@@ -1727,6 +1691,7 @@ This Part applies to—
 <details><summary>Amendment history</summary>
 
 - Regulation 59: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 59(2): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1780,12 +1745,12 @@ This Part applies to—
 
 #### 61 Issuing Officer may forward special votes by facsimile or electronically
 
-(1) If an Issuing Officer considers that it is doubtful whether forwarding an envelope containing a special vote under [regulation 60(3)(a)](#DLM210556) will reach the Returning Officer by 7 pm on the tenth day following polling day, the Issuing Officer must, if a completed consent form in [form 22](#DLM211041) is attached to that envelope, deal with that envelope in accordance with this regulation.
+(1) If an Issuing Officer considers that it is doubtful whether forwarding an envelope containing a special vote under [regulation 60(3)(a)](#DLM210556) will reach the Returning Officer by 7 pm on the tenth day following polling day, the Issuing Officer must, if a completed consent form in a form that the Electoral Commission has approved is attached to that envelope, deal with that envelope in accordance with this regulation.
 
 (2) If the Issuing Officer is satisfied that no other person is present, the Issuing Officer must, before the close of the poll, take each envelope required to be dealt with under this regulation and do the following:
 
 - (a) extract the declaration form from the declaration compartment of each envelope, write the consecutive number from the declaration form on the outside of that envelope, and forward the declarations by facsimile or electronic transmission to the Electoral Commission; and
-- (b) replace each declaration in the declaration compartment of the corresponding envelope, together with the consent form in [form 22](#DLM211041); and
+- (b) replace each declaration in the declaration compartment of the corresponding envelope, together with the consent form in a form that the Electoral Commission has approved; and
 - (c) extract the ballot paper and any voting papers from the compartments of each of the envelopes marked “BALLOT AND/OR VOTING PAPERS”, remove any gummed paper covering the consecutive number on the ballot paper and any voting papers, and forward the ballot paper and any voting papers to the Electoral Commission electronically or by facsimile; and
 - (d) replace the ballot paper and any voting papers in the compartment of the corresponding envelope marked “BALLOT AND/OR VOTING PAPERS”; and
 - (e) reseal both compartments of the envelope; and
@@ -1794,6 +1759,8 @@ This Part applies to—
 <details><summary>Amendment history</summary>
 
 - Regulation 61: replaced, on 1 June 2014, by [regulation 21](../2014/122-electoral-amendment-regulations-2014.md#DLM6042584) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Regulation 61(1): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Regulation 61(2)(b): amended, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2058,18 +2025,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [r 3](#DLM210006)
 
-![Image](93-electoral-regulations-1996/electoralschform1g1v2.jpg)
-
-![Image](93-electoral-regulations-1996/electoralschform1g2v3.jpg)
-
-![Image](93-electoral-regulations-1996/electoralschform1g3v2.jpg)
-
-![Image](93-electoral-regulations-1996/electoralschform1g4v2.jpg)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 1: substituted, on 17 August 2011, by [section 37(2)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367655) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Schedule 1 form 1 heading: amended, on 25 March 2014, by [section 55(1)](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559871) of the Electoral Amendment Act 2014 (2014 No 8).
+- Schedule 1 form 1: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2103,13 +2061,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [r 4](#DLM210009)
 
-![Form 4 Maori Electoral Option \[insert year\] - p 1](93-electoral-regulations-1996/electoralsch1form4g1.jpg) Official use only<br>SN FN EC MB FI<br>He Kōwhiringi Māori \[insert year\]<br>Maori Electoral Option \[insert year\]<br>\[Insert name and postal address of elector\]<br>Mēnā he Māori koe nō Aotearoa, he uri rānei nō tētahi Māori nō Aotearoa, e āhei ana koe, i mua atu i te mutunga o te \[insert date\], ki te tohu mēnā kia uru koe ki runga i te rārangi Māori, i te rārangi Whānui rānei.<br>If you are a New Zealand Maori or a descendant of a New Zealand Maori, you may, before the close of \[insert date\], choose whether you want to be on a Maori roll or on a General roll.<br>I tēnei wā kei runga koe i te rārangi<br>At the moment you are on a roll<br>Mēnā e hiahia ana koe ki te huri i te āhua o te rārangi kei runga nei koe, āta tuhia mai mā roto i te wāhanga o raro ake nei mā te kupu Māori, mā te kupu Whānui rānei.<br>If you wish to change the type of roll you are on, PRINT, in the box below, either the word Maori or the word General.<br>He Māori nō Aotearoa ahau, he uri rānei ahua nō tētahi Māori nō Aotearoa, ā, e hiahia ana ahau ki te uru ki tētahi rārangi<br>I am a New Zealand Maori or a descendant of a New Zealand Maori and I want to be on a roll<br>Me āta tirotiro ake mēnā e tōtika ana ōu kōrero pā e rārangi ake nei.<br>Please now check that your details shown below are correct.<br>Ko tō ingoa tūturu kua tāhia ko: Your full name is recorded as:<br>Ko tō kāinga noho kua tāhia ko: Your residential address is recorded as:<br>Ko tō wāhi karere kua tāhia ko: Your postal address is recorded as:<br>Ko tō mahi kua tāhia ko: Your occupation is recorded as:<br>(Tērā pea kua whakarāpopotohia.) (This may be printed in shortened form)<br>Ko tō rā whānau kua tāhia ko: Your date of birth is recorded as:<br>Tēnā tirohia mai mēnā kua rerekē ō kōrero pā o runga ake nei. Have any of your details above changed?<br>Ae Yes<br>Me huri atu ki te wāhanga o muri o tēnei puka ka whakaatu ai i ō kōrero pā hōu, kā tohu mai ai i tō tā me te rā i tāhia ka tono mai ai, i te rā tonu nei, ki roto i te kōpaki kua whakaritea atu. Please go to the back of this form and give your new details then sign and date this form yourself and post it today in the envelope provided.<br>Kao No<br>Mēnā e whakarerekē ana koe i te āhua o tō rārangi pōti, tohua mai tō tā me te rā i tāhia ai ka tono mai ai, i te rā tonu nei, ki roto i te kōpaki kua whakaritea atu. Mēnā kāhore koe e hiahia ana ki te whakarerekē i te āhua o tō rārangi pōti, ā, e tōtika ana te katoa o ō kōrero pā, me waiho noa ake. If you are changing your type of roll, please sign and date this form and post it today in the envelope provided. If you do not wish to change your type of roll and your details are correct, do nothing.<br>Māu anō e tohu mai tō tā me te tohu o te wā ka whakahoki mai ai i mua atu i te rā tuatahi o Here-turi-kōkā \[insert date\]. You must sign and date this form yourself and return it by \[insert date\].<br>Hainatanga o te kaipōti Signature of Elector rā/marama/tau Date<br>He aha tō nama waea hei whakapā atu ki a koe? What is your contact telephone number?<br>I te rā Day time<br>I te ahiahi Evening
-
-![Form 4 Maori Electoral Option \[insert year\] - p 2](93-electoral-regulations-1996/electoralsch1form4g2.jpg) Ko ngā wāhanga e hē ana kei mua o tēnei puka me āta tuhi ki raro iho nei mā ngā tuhi PŪMATUA ngā kōrero tōtika Where your details are wrong on the front of the form, print below, in BLOCK letters, your correct details<br>Ko ōku ingoa tōtika ko: My correct name details are:<br>Karangatanga (hei tauira Mr/Mrs/Miss/Ms): Title (eg Mr/Mrs/Miss/Ms):<br>Ingoa whānau: Surname or Family name:<br>Ingoa/ngā ingoa tuatahi: Full given or first names:<br>Ko taku mahi tōtika he: My correct occupation is:<br>Ko taku rā whānau tōtika ko: My correct date of birth is:<br>rā Day marama Month tau Year<br>Ko taku wāhi karere tōtika ko: My correct postal address is:<br>Ko taku kāingā noho tōtika ko: My correct residential address is:<br>Nama kāinga: Flat/House number:<br>Te ara/huarahi: Street/Road:<br>Tāone/Rohe: Town, City or Locality:<br>Mēnā kei Aotearoa nei tō kāinga noho, whakaritea mai tēnei wāhanga If your address is a New Zealand address, please complete this panel<br>He whakarerekētanga o te kāinga noho mō ngā tāngata kei roto o Aotearoa e noho ana People living in New Zealand - change of address<br>Mēnā kua tohua mai e koe tō kāinga noho hōu, kua pahure atu i te kotahi marama te wā i noho ai koe ki reira? If you have shown a new residential address, have you resided at that address for at least the last month?<br>Ae Yes<br>Hore kau atu he pātai. No more questions.<br>Kao No<br>Whakautua mai koa ngā pātai e whai ake nei. Please answer the questions below.<br>I neke mai ahau ki te kāinga e noho nei au i te: I moved to where I reside now on:<br>rā Day marama Month tau Year<br>Ko te kāinga noho mutunga i nohongia ai e au mō te marama kotahi ko: The last address in New Zealand where I resided for at least 1 month was:<br>Nama kāinga: Flat/House number:<br>Te ara/huarahi: Street/Road:<br>Tāone/Rohe: Town, City or Locality:<br>I noho au ki reira mai: I resided there from:<br>rā Day marama Month tau Year<br>atu ki te: to:<br>rā Day marama Month tau Year<br>Mēnā kei tāwāhi tō kāinga noho, whakaritea mai tēnei wāhanga If your address is an overseas address, please complete this panel<br>Ngā kōrero e hiahiatia ana mō ngā tāngata kei tāwāhi e noho ana People living in overseas - details needed<br>Mēnā kei tāwāhi koe e noho ana, whakautua mai ngā pātai o raro iho nei kia uru ai koe ki te rohe pōti tika If you live overseas, please give the following details so that you can be registered for the correct electorate<br>Ko te wā mutunga i wehe mai ai au Aotearoa ko: I was last in New Zealand on:<br>rā Day marama Month tau Year<br>I nuku ake au ki tāwāhi i: I moved overseas on:<br>rā Day marama Month tau Year<br>Ko te kāinga noho mutunga i nohongia ai e au mō te marama kotahi, i mua i taku nekenga ki tāwāhi ko: The last address in New Zealand where I resided for at least 1 month before moving overseas was:<br>Nama kāinga: Flat/House number:<br>Te ara/huarahi: Street/Road:<br>Tāone/Rohe: Town, City or Locality:<br>I noho au ki reira mai: I resided there from:<br>rā Day marama Month tau Year<br>atu ki te: to:<br>rā Day marama Month tau Year<br>for NZ Post Limited use<br>DATE STAMP<br>Kai maumahara: Me haina tō ingoa, ā, ka tuhi te rā i te taha mua o tēnei puka. Please remember to sign and date the front of this form
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 4: substituted, on 8 March 2001, by regulation 3 of the Electoral Amendment Regulations 2001 (SR 2001/7).
+- Schedule 1 form 4: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2131,13 +2085,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [r 4A](#DLM210010)
 
-![Form 6 Enrolment inquiry - p 1](93-electoral-regulations-1996/electoralsch1form6g1.jpg) Elections<br>Official use only<br>SN FN EC MB RI EO<br>DATE STAMP for NZ Post Limited use<br>Please check your enrolment details<br>Enrolment Inquiry<br>Your full name is recorded as:<br>Your residential address is recorded as:<br>Your postal address is recorded as:<br>Your date of birth is recorded as:<br>Your occupation is recorded as: (This may be printed in shortened form)<br>You \[are or are not\] recorded as a New Zealand Maori or a descendant of a New Zealand Maori.<br>Have any of your details changed or are any of your details incorrect?<br>No<br>As your details have not changed and are correct, you do not need to send this form back<br>Yes<br>You must go to the back of this form and give your new details. Then sign and date the declaration on the back of this form and post it today in the envelope provided.
-
-![Form 6 Enrolment inquiry - p 2](93-electoral-regulations-1996/electoralsch1form6g2.jpg) Where any of your details are wrong on the front of this form, print below, in BLOCK letters, only your details that need correcting. Make the Declaration below by signing and dating it yourself. Then post it in the envelope provided.<br>Changed Name Details<br>My correct name details are:<br>Title (eg Mr/Mrs/Miss/Ms):<br>Surname or Family name:<br>Full given or first names:<br>Changed Residential Address Details<br>My correct residential address is:<br>Flat/House number:<br>Street/Road:<br>Town, City or Locality:<br>If your new address is a New Zealand address, please complete this panel<br>People living in New Zealand - change of address<br>If you have shown a new residential address, have you resided at that address for at least the last month?<br>Yes<br>No<br>If the answer is NO, please give the following details<br>I moved to where I reside now on:<br>Day Month Year<br>The last address in New Zealand where I resided for at least one month was:<br>Flat/House number:<br>Street/Road:<br>Town, City or Locality:<br>I resided there from:<br>Day Month Year<br>to:<br>Day Month Year<br>If your new address is an overseas address, please complete this panel<br>People living outside New Zealand<br>I was last in New Zealand on:<br>Day Month Year<br>I moved overseas on:<br>Day Month Year<br>The last address in New Zealand where I resided for at least one month before moving overseas was:<br>Flat/House number:<br>Street/Road:<br>Town, City or Locality:<br>I resided there from:<br>Day Month Year<br>to:<br>Day Month Year<br>Changed Postal Address Details<br>My correct postal address is:<br>Changed Other Details<br>My correct date of birth is:<br>Day Month Year<br>My correct occupation is:<br>My New Zealand Maori descent record should read: (Tick one)<br>Yes - I am a New Zealand Maori or a descendant of a New Zealand Maori<br>No - I am not a New Zealand Maori or a descendant of a New Zealand Maori<br>DECLARATION: My details as altered, are now correct.<br>Signature of Elector<br>Date<br>If your are unable to sign the form yourself, call 0800 ENROL NOW (0800 36 76 56) or visit www.elections.org.nz for further information<br>What is your contact telephone number?<br>Day time<br>Evening
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 6: substituted, on 18 March 2002, by [regulation 7(4)](../2002/56-electoral-amendment-regulations-2002.md#DLM114790) of the Electoral Amendment Regulations 2002 (SR 2002/56).
+- Schedule 1 form 6: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2147,13 +2097,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [r 4B](#DLM210012)
 
-![Form 7 Request by Registrar of Electors for confirmation of elector's new place of residence - p 1](93-electoral-regulations-1996/electoralsch1form7g1.jpg) Elections<br>SN FN Official use only EC MB RI EO<br>DATE STAMP for NZ Post Limited use<br>\[Date\] \[Phone No.\]<br>Dear Elector<br>I believe that it is at least 1 month since you changed your place of residence and that you now reside in a different electorate. Please use this form to confirm your new place of residence. Would you please check your details on the form.<br>If your details are CORRECT, sign and date the form and then post it back in the envelope provided.<br>If any of your details are WRONG, print the correct information on the back of the form, sign and date the form and then post it back in the envelope provided.<br>You must return the form to me within \[Insert number\] days after the date of this letter. You will then be registered as an elector for the electorate in which you now reside.<br>Thank you.<br>\[signature\]<br>\[Registrar Name\] Registrar of Electors<br>Please check your enrolment and new address details. You must sign, date and return this form<br>Request for Confirmation of New Place of Residence<br>Enrolment details<br>Your full name is recorded as:<br>Your date of birth is recorded as:<br>Your occupation is recorded as: (This may be printed in shortened form)<br>You \[are or are not\] recorded as a New Zealand Maori or a descendant of a New Zealand Maori.<br>Address details<br>Your residential address that you have now resided at for at least the last month is:<br>Your postal address is:<br>Are your details above correct?<br>No<br>Please go to the back of this form and give your new details. Then sign and date this form yourself and post it in the envelope provided.<br>Yes<br>Please sign and date this form yourself and post it in the envelope provided.<br>DECLARATION: I have checked the details on this form and they are correct or, if altered, are now correct.<br>Signature of Elector<br>Date<br>If your are unable to sign the form yourself, call 0800 ENROL NOW (0800 36 76 56) or visit www.elections.org.nz for further information<br>What is your contact telephone number?<br>Day time<br>Evening
-
-![Form 7 Request by Registrar of Electors for confirmation of elector's new place of residence - p 2](93-electoral-regulations-1996/electoralsch1form7g2.jpg) Where any of your details are wrong on the front of this form, print below, in BLOCK letters, only your details that need correcting. Sign and date the Declaration on the front of this form yourself. Then post it in the envelope provided.<br>Changed Name Details<br>My correct name details are:<br>Title (eg Mr/Mrs/Miss/Ms):<br>Surname or Family name:<br>Full given or first names:<br>Changed Residential Address Details<br>My new residential address is:<br>Flat/House number:<br>Street/Road:<br>Town, City or Locality:<br>This is the address where you choose to make your home<br>Please complete this panel for your new residential address<br>Have you resided at this address for at least the last month?<br>Yes<br>No<br>If the answer is NO, please give the following details<br>I moved to where I reside now on:<br>Day Month Year<br>The last address in New Zealand where I resided for at least one month was:<br>Flat/House number:<br>Street/Road:<br>Town, City or Locality:<br>I resided there from:<br>Day Month Year<br>to:<br>Day Month Year<br>Changed Postal Address Details<br>My correct postal address is:<br>Changed Other Details<br>My correct date of birth is:<br>Day Month Year<br>My correct occupation is:<br>My New Zealand Maori descent record should read: (Tick one)<br>Yes - I am a New Zealand Maori or a descendant of a New Zealand Maori<br>No - I am not a New Zealand Maori or a descendant of a New Zealand Maori<br>NOW please sign and date the Declaration on the front of this form yourself. Then post it in the envelope provided.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 7: substituted, on 18 March 2002, by [regulation 7(4)](../2002/56-electoral-amendment-regulations-2002.md#DLM114790) of the Electoral Amendment Regulations 2002 (SR 2002/56).
+- Schedule 1 form 7: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2291,13 +2237,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [rr 21(5)(a)(i)](#DLM210048), [22(3)](#DLM210050), [25(1A)](#DLM210066)
 
-![Form 17 Declaration by special voter where voter is present at issuing office or polling place or by tangata whenua voter - p 1](93-electoral-regulations-1996/electoralsch1form17g1.jpg) Instructions to voters:<br>• for a special vote, other than as a tangata whenua vote, complete Part 1 of this form only<br>• for a tangata whenua vote, complete Part 2 of this form only<br>Declaration by special voter where the voter is present at an issuing office or polling place or by a tangata whenua voter<br>\[Consecutive Number\] PAGE LINE NO. OFFICIAL MARK<br>Part 1<br>Declaration by special voter where the voter is present at an issuing office or polling place<br>Special voter’s electorate<br>This must be the electorate in which you last resided continuously for at least one month<br>I believe I am qualified to vote in the electorate of:<br>OFFICIAL USE ONLY Index Reference<br>Grounds for special vote<br>Tick circle(s) where applicable<br>Show the ground or grounds that apply to you:<br>My name is not on the printed roll for this electorate or has been wrongly deleted.<br>I am, or will be, outside my electorate on polling day.<br>I intend to be outside New Zealand on polling day.<br>I am, or will be, unable to attend a polling place in my electorate on polling day because of illness, infirmity, pregnancy, or recent childbirth.<br>I have a religious objection to attending a polling place on polling day.<br>I have satisfied the Issuing Officer that I cannot attend a polling place in the electorate without suffering hardship or serious inconvenience for the following reason: (Give reason below)<br>Special voter’s details<br>Please PRINT clearly<br>My surname or family name is:<br>My full given or first names are:<br>My occupation is:<br>Contact telephone number is:<br>You do not have to show your date of birth but it will help with the checking of your enrolment if you do<br>My date of birth is:<br>You do not have to show your former name but it will help with the checking of your enrolment if you do<br>Has your name changed since you enrolled?<br>Yes My former name was:<br>No<br>My present residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>I have resided at the above address for: Tick one<br>Less than one month<br>One month or more<br>Show the last address where you lived continuously for at least on month:<br>Flat/House number Street/Road:<br>Town/City or Locality:
-
-![Form 17 Declaration by special voter where voter is present at issuing office or polling place or by tangata whenua voter - p 2](93-electoral-regulations-1996/electoralsch1form17g2.jpg) Declaration by special voter<br>I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of special voter Date<br>Official use only<br>I certify that the special voter signed the declaration in my presence.<br>Signature of Issuing Officer Date<br>OFFICIAL MARK ISSUING OFFICER<br>Part 2<br>Tangata whenua vote<br>\[Consecutive Number\] PAGE LINE NO. OFFICIAL MARK<br>Grounds for a tangata whenua vote<br>All grounds must apply<br>I am attending a general polling place on polling day that does not provide ordinary Maori voting facilities.<br>My name appears on an electoral roll for a Maori electorate.<br>This general polling place is situated in that Maori electorate.<br>Voter’s details<br>Please PRINT clearly<br>My surname or family name is:<br>My full given or first names are:<br>My occupation is:<br>My contact telephone number is:<br>You do not have to show your date of birth but it will help with the checking of your enrolment if you do<br>My date of birth is:<br>Has your name changed since you enrolled?<br>You do not have to show your former name but it will help with the checking of your enrolment if you do<br>Yes My former name was:<br>No<br>My present residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>I have resided at the above address for: Tick one<br>Less than one month<br>One month or more<br>Show the last address where you lived continuously for at least one month:<br>Flat/House number Street/Road:<br>Town/City or Locality:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 17: substituted, on 27 September 2007, by [regulation 6](../2007/260-electoral-amendment-regulations-2007.md#DLM972349) of the Electoral Amendment Regulations 2007 (SR 2007/260).
+- Schedule 1 form 17: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2307,11 +2249,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [rr 21(5)(a)(i)](#DLM210048), [25(2)](#DLM210066)
 
-![Form 18 Declaration by special voter where voter is not present at issuing office or polling place](93-electoral-regulations-1996/electoralsch1form18.jpg) Declaration by special voter where the voter is NOT present at an issuing office or polling place<br>\[Consecutive Number\] PAGE LINE NO. OFFICIAL MARK<br>OFFICIAL USE ONLY Index Reference<br>Special voter’s electorate<br>This must be the electorate in which you last resided continuously for at least one month<br>I believe I am qualified to vote in the electorate of:<br>Grounds for special vote<br>Tick circle(s) where applicable<br>Show the ground or grounds that apply to you:<br>I am, or will be outside my electorate on polling day.<br>I intend to be outside New Zealand on polling day.<br>I am, or will be, unable to attend a polling place in my electorate on polling day because of illness, infirmity, pregnancy, or recent childbirth.<br>I have a religious objection to attending a pollling place on polling day.<br>I have satisfied the Issuing Officer that I cannot attend a polling place in the electorate without suffering hardship or serious inconvenience for the following reason (Give reason below)<br>Special voter’s details<br>Please PRINT clearly<br>OFFICIAL USE ONLY<br>My surname or family name is:<br>My full given or first names are:<br>My occupation is:<br>My contact telephone number is:<br>My date of birth is:<br>You do not have to show your date of birth but it will help with the checking of your enrolment if you do<br>Has your name changed since you enrolled?<br>You do not have to show your former name but it will help with the checking of your enrolment if you do<br>Yes My former name was:<br>No<br>My present residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>I have resided at the above address for: Tick one<br>Less than one month<br>One month or more<br>Show the last address where you lived continuously for at least on month:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Declaration by special voter<br>I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of special voter Date<br>Witness<br>I certify that the special voter signed the declaration in my presence.<br>Signature of witness<br>Witness details<br>My surname or family name is:<br>My full given or first names are:<br>My residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Show how you qualify as a witness: Tick one<br>Person authorised to take a statutory declaration<br>Person approved by the Returning Officer<br>Relative, or member of the household, of the special voter<br>Registered New Zealand elector
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 18: substituted, on 27 September 2007, by [regulation 6](../2007/260-electoral-amendment-regulations-2007.md#DLM972349) of the Electoral Amendment Regulations 2007 (SR 2007/260).
+- Schedule 1 form 18: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2321,12 +2261,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [rr 21(5)(a)(i)](#DLM210048), [25(2)](#DLM210066), [35(2)(b)](#DLM210092), [55(1)(c)](#DLM210546), 55(2)(b)
 
-![Form 19 Declaration by resident or former resident of Campbell Island or Raoul Island](93-electoral-regulations-1996/electoralsch1form19.jpg) PAGE LINE NO. OFFICIAL MARK<br>Declaration by resident or former resident of Campbell Island or Raoul Island<br>Special voter’s electorate<br>This must be the electorate in which you last resided continuously in New Zealand for at least one month<br>OFFICIAL USE ONLY Index Reference Initials<br>I believe I am qualified to vote in the electorate of:<br>Special voter’s details Please PRINT clearly<br>My full given or first names are:<br>My occupation is:<br>My date of birth is: You do not have to show your date of birth but it will help with the checking of your enrolment if you do<br>My usual residential address before I began to reside on Campbell Island or Raoul Island was:<br>Show the last address in New Zealand at which you have resided continuously for at least one month. Your period of residence on Campbell Island or Raul Island counts as residence in that New Zealand electorate.<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Declaration by special voter<br>I am a New Zealand citizen or a permanent resident of New Zealand.<br>I have at some time resided continuously in New Zealand for a period of not less than one year.<br>I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of special voter Date<br>Witness<br>I certify that the special voter signed the declaration in my presence.<br>Signature of witness Date<br>Is the witness the Issuing Officer?<br>Yes OFFICIAL MARK IF WITNESS IS ISSUING OFFICER<br>No Give your details below Details are only needed if witness is NOT the Issuing Officer<br>My surname or family name is:<br>My full given or first names are:<br>My residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Country:<br>Show how you qualify as a witness: Tick one<br>Person authorised to take a statutory declaration in New Zealand<br>Person approved by the Returning Officer<br>Relative, or member of the household, of special voter<br>Registered New Zealand elector
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 19: substituted, on 16 May 2002, by [regulation 33(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120270) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Schedule 1 form 19 heading: amended, on 1 June 2014, by [regulation 23(3)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042599) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Schedule 1 form 19: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2336,12 +2273,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [rr 25(3)](#DLM210066), [43(2)(c)](#DLM210511), 43(3)(b), [45(2)(a)](#DLM210519), [55(1)(c)](#DLM210546), 55(2)(b)
 
-![Form 20 Declaration by member of Defence Force applying to vote as a special voter](93-electoral-regulations-1996/electoralsch1form20.jpg) \[Consecutive Number\] PAGE LINE NO. OFFICIAL MARK<br>Declaration by member of Defence Force applying to vote as a special voter<br>Special voter’s electorate<br>This must be the electorate in New Zealand which you last resided continuously for at least one month.<br>OFFICIAL USE ONLY Index Reference Initials<br>I believe I am qualified to vote in the electorate of:<br>Special voter’s details Please PRINT clearly<br>My surname or family name is:<br>My full given or first names are:<br>Show the last address in New Zealand at which you resided continuously for at least one month:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Declaration<br>I am a member of the Defence Force for the time being outside New Zealand.<br>I am 18 years old or older or will be that age on the date of the election or poll in New Zealand.<br>I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of special voter Date<br>Witness<br>I certify that the special voter signed the declaration in my presence.<br>Signature of witness<br>Is the witness the Issuing Officer?<br>Yes OFFICIAL MARK IF WITNESS IS ISSUING OFFICER<br>No Give your details below Details are only needed if witness is NOT the Issuing Officer<br>My surname or family name is:<br>My full given or first names are:<br>My residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Country:<br>Show how you qualify as a witness: Tick one<br>Commonwealth Representative<br>Person authorised to take a statutory declaration in New Zealand<br>Commissioner of Oaths<br>Notary Public<br>Person approved by the Returning Officer<br>Person authorised to administer an oath for the purpose of a judicial proceeding in the country in which the declaration is made<br>Relative, or member of the household, or business colleague or associate, of the special voter<br>Registered New Zealand elector
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 20: substituted, on 16 May 2002, by [regulation 33(1)](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120270) of the Electoral Amendment Regulations (No 2) 2002 (SR 2002/96).
-- Schedule 1 form 20 heading: amended, on 1 June 2014, by [regulation 23(4)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042599) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Schedule 1 form 20: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2351,12 +2285,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [rr 25(3)](#DLM210066), [43(2)(c)](#DLM210511), 43(3)(b), [45(2)(b)](#DLM210519), [55(1)(c)](#DLM210546), 55(2)(b)
 
-![Form 21 Declaration by special voter who is overseas or on fishing vessel](93-electoral-regulations-1996/electoralsch1form21.jpg) \[Consecutive Number\] PAGE LINE NO. OFFICIAL MARK<br>Declaration by special voter who is overseas or on a fishing vessel<br>Special voter’s electorate<br>This must be the electorate in which you last resided continuously in New Zealand for at least one month<br>I believe I am qualified to vote in the electorate of:<br>OFFICIAL USE ONLY Index Reference<br>Show the ground or grounds that apply to you:<br>Tick circle(s) where applicable<br>(A) I am outside New Zealand, and (show the additional grounds that apply to you)<br>1\. I am a New Zealand citizen and have been in New Zealand within the past 3 years; or<br>2\. I am a permanent resident of New Zealand and have been in New Zealand within the last 12 months; or<br>3\. I am carrying out my duties as: (a) public servant, or (b) a member of the Defence Force, or (c) a head of mission or head of post within the meaning of the Foreign Affairs Act 1988, or (d) an officer or employee of Trade New Zealand; or<br>4\. I am accompanying a person described in category 3 above, and (a) I am the spouse, civil union partner, or de facto partner of that person, or (b) I am the child of that person, or (c) I am the child of the spouse, civil union partner or de facto partner of that person;<br>OR (B) I am on a fishing vessel that is not scheduled to return to port in the period between the close of nominations and the close of the poll;<br>OR (C) I am in the Ross Dependency.<br>Special voter’s details<br>Please PRINT clearly<br>My surname or family name is:<br>My full given or first names are:<br>My occupation is:<br>My contact telephone number is:<br>My date of birth is:<br>You do not have to show your date of birth but it will help with the checking of your enrolment if you do<br>Has your name changed since you enrolled?<br>No<br>Yes My former name was:<br>You do not have to show your former name but it will help with the checking of your enrolment if you do<br>My present residential address is: Not required for Ground B<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Country:<br>Show the last address in New Zealand at which you have resided continuously for at least on month:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Declaration by special voter<br>For the grounds that I have indicated above, I am unable to attend a polling place in New Zealand on polling day.<br>I declare that to the best of my knowledge and belief the details given in this declaration are true.<br>Signature of special voter Date<br>OFFICIAL USE ONLY<br>Witness<br>I certify that the special voter signed the declaration in my presence.<br>Signature of witness<br>Is the witness the Issuing Officer?<br>Yes<br>OFFICIAL MARK IF WITNESS IS ISSUING OFFICER<br>No<br>Give your details below<br>Details are only needed if witness is NOT the Issuing Officer<br>My surname or family name is:<br>My full given or first names are:<br>My residential address is:<br>Flat/House number Street/Road:<br>Town/City or Locality:<br>Country:<br>Show how you qualify as a witness: Tick one<br>Commonwealth Representative<br>Person authorised to take a statutory declaration in New Zealand<br>Commissioner of Oaths<br>Notary Public<br>Person approved by Returning Officer<br>Person authorised to administer an oath for the purpose of a judicial proceeding in the country in which the declaration is made<br>Relative, or member of the household, or business colleague or associate, of the special voter<br>Registered New Zealand elector
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 21: substituted, on 27 September 2007, by [regulation 6](../2007/260-electoral-amendment-regulations-2007.md#DLM972349) of the Electoral Amendment Regulations 2007 (SR 2007/260).
-- Schedule 1 form 21 heading: amended, on 1 June 2014, by [regulation 23(5)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042599) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Schedule 1 form 21: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2366,22 +2297,9 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 [rr 56(3)](#DLM210548), [59(2)](#DLM210554), [61](#DLM210558)
 
-My surname is:
-
-My full given or first names are:
-
-The envelope to which this form is attached contains my declaration and ballot and voting papers.
-
-I hereby give my consent to the Issuing Officer to whom this envelope is delivered inspecting my declaration and my ballot and voting papers and forwarding electronically or by facsimile the contents of the declaration and ballot and voting papers to the Electoral Commission or to a person authorised by the Electoral Commission.
-
-Signature of elector
-
-Date:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 22: replaced, on 1 February 2014, by [regulation 17](../2013/41-electoral-amendment-regulations-2013.md#DLM5093223) of the Electoral Amendment Regulations 2013 (SR 2013/41).
-- Schedule 1 form 22 heading: replaced, on 1 June 2014, by [regulation 23(6)](../2014/122-electoral-amendment-regulations-2014.md#DLM6042599) of the Electoral Amendment Regulations 2014 (LI 2014/122).
+- Schedule 1 form 22: revoked, on 21 March 2017, by [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -2445,15 +2363,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Electoral Amendment Act 2017 (2017 No 9): [section 114](../../../act/public/2017/9-electoral-amendment-act-2017.md#DLM6963887)
+
 [Electoral Amendment Regulations 2014](../2014/122-electoral-amendment-regulations-2014.md#DLM6042548) (LI 2014/122)
 
-Electoral Amendment Act 2014 (2014 No 8): [sections 51–55](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559866)
+Electoral Amendment Act 2014 (2014 No 8): [sections 52–55](../../../act/public/2014/8-electoral-amendment-act-2014.md#DLM5559866)
 
 [Electoral Amendment Regulations 2013](../2013/41-electoral-amendment-regulations-2013.md#DLM5093228) (SR 2013/41)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 37(2)](../../../act/public/2011/57-electoral-administration-amendment-act-2011.md#DLM3367655)
 
 [Electoral (Fees) Amendment Regulations 2011](../2011/161-electoral-fees-amendment-regulations-2011.md#DLM3739643) (SR 2011/161)
 
@@ -2465,10 +2383,6 @@ Court Martial Act 2007 (2007 No 101): [section 87](../../../act/public/2007/101-
 
 [Electoral Amendment Regulations 2007](../2007/260-electoral-amendment-regulations-2007.md#DLM972338) (SR 2007/260)
 
-Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
-
 [Electoral Amendment Regulations (No 2) 2002](../2002/96-electoral-amendment-regulations-no-2-2002.md#DLM120205) (SR 2002/96)
 
 [Electoral Amendment Regulations 2002](../2002/56-electoral-amendment-regulations-2002.md#DLM114775) (SR 2002/56)
-
-Electoral Amendment Regulations 2001 (SR 2001/7)
