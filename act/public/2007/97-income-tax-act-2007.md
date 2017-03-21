@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2017
+**Version as at:** 21 March 2017
 
 **Assent:** 1 November 2007
 
@@ -6161,6 +6161,32 @@ amount, income, income year, interest, measurement period, reporting bank
 
 2004 No 35 s [FG 8B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+### Expenditure other than for entities’ purposes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 March 2017, by [section 26(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831481) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
+
+</details>
+
+<a id="DLM7194502"></a>
+
+#### CH 11 Te Awa Tupua and Te Pou Tupua
+
+**When this section applies**
+
+(1) This section applies when Te Pou Tupua, as defined in the [Te Awa Tupua (Whanganui River Claims Settlement) Act 2017](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830821), incurs an amount of expenditure in an income year for a purpose outside the scope and effect of [Part 2](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831452) of that Act.
+
+**Income: amount of expenditure**
+
+(2) Te Pou Tupua derives income in the income year equal to the amount of the expenditure.
+
+<details><summary>Amendment history</summary>
+
+- Section CH 11: inserted, on 21 March 2017, by [section 26(2)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831481) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
+
+</details>
+
 <a id="DLM2545400"></a>
 
 ### Subpart CO Income from voluntary activities
@@ -9777,6 +9803,20 @@ amount, charitable purpose, council-controlled organisation, exempt income, inco
 <details><summary>Amendment history</summary>
 
 - Section CW 40B: inserted, on 28 July 2014, by [section 40(6)](../2014/51-te-urewera-act-2014.md#DLM6183763) of the Te Urewera Act 2014 (2014 No 51).
+
+</details>
+
+<a id="DLM7194506"></a>
+
+#### CW 40C Te Pou Tupua
+
+(1) An amount of income derived by Te Pou Tupua (as defined in the [Te Awa Tupua (Whanganui River Claims Settlement) Act 2017](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830821)) is exempt income.
+
+(2) However, subsection (1) does not apply for an amount of income under [section CH 11](#DLM7194502) (Te Awa Tupua and Te Pou Tupua).
+
+<details><summary>Amendment history</summary>
+
+- Section CW 40C: inserted, on 21 March 2017, by [section 26(3)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830821) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 
 </details>
 
@@ -58475,7 +58515,7 @@ A trust is a **foreign trust** at a moment in time if no settlor is resident in 
 - (a) starts on the later of 17 December 1987 and the date on which a settlement was first made on the trust; and
 - (b) ends with the moment in time.
 
-distribution, foreign trust, resident in New Zealand, settlement, settlor
+foreign trust, resident in New Zealand, settlement, settlor
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “foreign trust”
 
@@ -58971,7 +59011,7 @@ amount, assessable income, complying trust, foreign-sourced amount, income, inco
 
 (4) *\[Repealed\]*
 
-Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, qualifying resident foreign trustee, resident foreign trustee, settlor, superannuation fund, transitional resident, trustee
+Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, settlor, superannuation fund, transitional resident, trustee
 
 2004 No 35 s [HH 4(3B), (3BB), (3BC)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -122764,6 +122804,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 26](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831481)
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912421) of Part 1, [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912487) of Part 2, [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912550) of Part 3
 
