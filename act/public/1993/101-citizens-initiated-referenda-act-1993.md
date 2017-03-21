@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Citizens Initiated Referenda Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/101-citizens-initiated-referenda-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/101/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 21 March 2017
 
 **Assent:** 28 September 1993
 
@@ -691,20 +691,23 @@ The Speaker, on receiving from the Clerk of the House of Representatives an indi
 
 (2) For the purposes of the indicative referendum,—
 
-- (a) a person shall, subject to subsection (3), be deemed not to be registered as an elector if that person became registered by reason of an application for registration as an elector under the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) received by the Registrar of the electoral district in respect of which the person became registered on or after the day appointed for the taking of the indicative referendum or on or after the day on which the voting period for the indicative referendum period ends; and
+- (a) a person shall, subject to subsection (3), be deemed not to be registered as an elector if that person became registered by reason of an application for registration as an elector under the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518) received by the Electoral Commission on or after the day appointed for the taking of the indicative referendum or on or after the day on which the voting period for the indicative referendum period ends; and
 - (b) [section 88(2)](87-electoral-act-1993.md#DLM308878) of the Electoral Act 1993 shall, with such modifications as may be necessary, apply for the purposes of determining whether an application for registration was received on or after the day appointed for the taking of the indicative referendum or on or after the day on which the voting period for the indicative referendum period ends.
 
 (3) Where any person applies for registration as an elector of a district after a writ has been issued for the holding of the indicative referendum and before the day appointed for the taking of the indicative referendum,—
 
-- (a) the Registrar shall, if the registrar is satisfied that that person is qualified to be registered, forthwith enter the name of that person on the electoral roll; and
-- (b) the Registrar shall not be required to enter the name of that person on the main roll or any supplementary roll or composite roll used at the indicative referendum; and
+- (a) the Electoral Commission must, if the Electoral Commission is satisfied that that person is qualified to be registered, forthwith enter the name of that person on the electoral roll; and
+- (b) the Electoral Commission is not required to enter the name of that person on the main roll or any supplementary roll or composite roll used at the indicative referendum; and
 - (c) that person may, at the indicative referendum, vote only by way of a special vote.
 
 <details><summary>Amendment history</summary>
 
 - Section 27: substituted, on 6 December 1995, by section 10(1) of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
+- Section 27(2)(a): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 27(2)(a): amended, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 27(2)(b): amended, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 27(3)(a): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 27(3)(b): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -804,11 +807,11 @@ The appointment shall in each case be signed by the persons selected, and shall 
 
 #### 36 Powers and rights of scrutineers
 
-(1) Every scrutineer so appointed shall, for the purposes of the indicative referendum, have all the powers and rights of a scrutineer under the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518), and shall make a declaration in [form 1](87-electoral-act-1993.md#DLM310870) of Schedule 2 of the Electoral Act 1993 (which form shall be used with all necessary modifications).
+(1) Every scrutineer so appointed shall, for the purposes of the indicative referendum, have all the powers and rights of a scrutineer under the [Electoral Act 1993](87-electoral-act-1993.md#DLM307518), and shall make a declaration in a form that the Electoral Commission has approved.
 
 (2) Without limiting subsection (1), a scrutineer so appointed—
 
-- (a) may be present at the office of the Registrar of Electors when the Registrar of Electors is performing his or her duties under [section 172](87-electoral-act-1993.md#DLM309843) of the Electoral Act 1993 (as applied by this Act) in relation to declarations in respect of special votes, but not more than 1 such scrutineer per answer shall be present at the office of the Registrar of Electors at any time; and
+- (a) may be present at the office of the Electoral Commission for the district when the Electoral Commission is performing its duties under [section 172](87-electoral-act-1993.md#DLM309843) of the Electoral Act 1993 (as applied by this Act) in relation to declarations in respect of special votes for the district, but not more than 1 such scrutineer per answer may be present at any time; and
 - (b) may be present at the scrutiny of the rolls conducted by the Returning Officer under [section 175](87-electoral-act-1993.md#DLM309874) of the Electoral Act 1993 (as applied by this Act) but only 1 such scrutineer per answer, or such greater number as is permitted by the Returning Officer, shall be present at the scrutiny of the rolls at any time.
 
 (3) The number of scrutineers for each answer who may be present in a polling place may not exceed the number of issuing officers designated for the polling place.
@@ -817,9 +820,10 @@ The appointment shall in each case be signed by the persons selected, and shall 
 
 <details><summary>Amendment history</summary>
 
+- Section 36(1): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 36(1): amended, on 1 July 1995, by section 9(1)(a) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
 - Section 36(1): amended, on 1 July 1995, by section 9(1)(b) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
-- Section 36(2)(a): amended, on 1 July 1995, by section 9(2)(a) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
+- Section 36(2)(a): replaced, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 36(2)(b): amended, on 1 July 1995, by section 9(2)(b) of the Citizens Initiated Referenda Amendment Act 1994 (1994 No 146).
 - Section 36(3): added, on 28 February 2002, by [section 101(2)](../2002/1-electoral-amendment-act-2002.md#DLM131138) of the Electoral Amendment Act 2002 (2002 No 1).
 
@@ -1201,13 +1205,14 @@ If a group of at least 50 electors in an electoral district is dissatisfied with
 The person complained of is a respondent to the application if the person is—
 
 - (a) the Returning Officer; or
-- (b) the Registrar of Electors.
+- (b) the Electoral Commission.
 
 1993 No 101 [s 48(2)](#DLM318813)
 
 <details><summary>Amendment history</summary>
 
 - Section 50: substituted, on 15 November 2000, by [section 97](../2000/48-referenda-postal-voting-act-2000.md#DLM75043) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 50(b): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
 
 </details>
 
@@ -1847,6 +1852,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Electoral Amendment Act 2017 (2017 No 9): [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
