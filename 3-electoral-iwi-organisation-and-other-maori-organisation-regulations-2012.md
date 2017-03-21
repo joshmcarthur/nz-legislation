@@ -10,9 +10,9 @@ gazetted: "2012-02-09"
 
 # Electoral (Iwi Organisation and Other Māori Organisation) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/3-electoral-iwi-organisation-and-other-maori-organisation-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/3-electoral-iwi-organisation-and-other-maori-organisation-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/3-electoral-iwi-organisation-and-other-maori-organisation-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/3/en/2016-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/3-electoral-iwi-organisation-and-other-maori-organisation-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/3-electoral-iwi-organisation-and-other-maori-organisation-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/3-electoral-iwi-organisation-and-other-maori-organisation-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/3/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 December 2016
+**Version as at:** 21 March 2017
 
 Jerry Mateparae, Governor-General
 
@@ -85,6 +85,8 @@ Muaūpoko Tribal Authority Incorporated
 National Urban Māori Authority
 
 Ngā Maunga Whakahii o Kaipara Development Trust
+
+Ngā Tāngata Tiaki o Whanganui
 
 Ngā Taonga o Ngāitakoto Trust
 
@@ -284,8 +286,6 @@ Te Tira Whakaemi o Te Wairoa
 
 Te Uri o Hau Settlement Trust
 
-Te Whiringa Muka Trust
-
 Tūhoe Fisheries Charitable Trust
 
 Tūhoe Te Uru Taumatua
@@ -304,10 +304,11 @@ Waitaha Raupatu Trust
 
 Whakatōhea Māori Trust Board
 
-Whanganui River Māori Trust Board
-
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 21 March 2017, by [section 125(2)(a)](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831744) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
+- Schedule: amended, on 21 March 2017, by [section 125(2)(b)](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831744) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
+- Schedule: amended, on 21 March 2017, by [section 125(3)](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831744) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Schedule: amended, on 6 December 2016, by [section 152(2)](../../../act/public/2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6788870) of the Ngāruahine Claims Settlement Act 2016 (2016 No 93).
 - Schedule: amended, on 6 December 2016, by [section 152(3)](../../../act/public/2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6788870) of the Ngāruahine Claims Settlement Act 2016 (2016 No 93).
 - Schedule: amended, on 6 April 2012, by [section 157](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM4334706) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
@@ -335,6 +336,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 125](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831744)
 
 Ngāruahine Claims Settlement Act 2016 (2016 No 93): [section 152](../../../act/public/2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6788870)
 
