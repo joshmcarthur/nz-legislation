@@ -10,9 +10,9 @@ gazetted: "1985-10-03"
 
 # Maori Trust Boards Regulations 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2015-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2015
+**Version as at:** 21 March 2017
 
 David Beattie, Governor-General
 
@@ -495,12 +495,10 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 |  | 2 | Ngati Ngahere sub-tribe |
 |  | 2 | Ngatiira sub-tribe |
 |  | 2 | Te Upokorehe sub-tribe |
-| Whanganui River Maori Trust Board | 3 | The Tamaupoko division comprising beneficiaries who reside anywhere and whakapapa to Tamaupoko |
-|  | 3 | The Hinengakau division comprising beneficiaries who reside anywhere and whakapapa to Hinengakau |
-|  | 3 | The Tupoho division comprising beneficiaries who reside anywhere and whakapapa to Tupoho |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 21 March 2017, by [section 126(2)](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831745) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Schedule 2: amended, on 23 September 2015, by [regulation 207(4)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
 - Schedule 2: amended, on 28 July 2014, by [section 108(3)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 - Schedule 2: amended, on 6 April 2012, by [section 156(3)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
@@ -865,6 +863,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 126](../../../act/public/2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831745)
 
 Te Aupouri Claims Settlement Act 2015 (2015 No 77): [section 207](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991)
 
