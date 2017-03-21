@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2016
+**Version as at:** 21 March 2017
 
 **Assent:** 27 May 1989
 
@@ -1782,11 +1782,11 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 <a id="DLM158148"></a>
 
-## Part 6 Parliamentary election programmes
+## Part 6 Electoral broadcasting
 
 <details><summary>Amendment history</summary>
 
-- Part 6: substituted, on 28 August 1990, by [section 8](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222625) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+- Part 6: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -1796,54 +1796,68 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 (1) In this Part, unless the context otherwise requires,—
 
-**by-election** means a by-election within the meaning of [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
+**broadcaster** means—
 
-**candidate** has the meaning given to that term by [section 3](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
+- (a) a television broadcaster:
+- (b) a radio broadcaster
 
-**constituency candidate** has the meaning given to that term by [section 3](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993
+**broadcasting costs**, in relation to an election programme,—
 
-**election**—
+- (a) means the costs incurred in broadcasting the election programme; but
+- (b) does not include any production costs incurred in respect of that programme
 
-- (a) means a general election; and
-- (b) includes, in [sections 70](#DLM158186), [79](#DLM158492), [79A](#DLM158495), [79C](#DLM158902), and [80](#DLM158909), a by-election
+**candidate election programme** means an election programme referred to in [section 70(3)](#DLM158186)
+
+**constituency candidate** has the meaning given to it by [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993, and includes a person who has declared his or her intention of becoming a constituency candidate
+
+**election** means—
+
+- (a) a general election:
+- (b) a by-election
 
 **election period**, in relation to an election, means the period—
 
 - (a) beginning with writ day; and
 - (b) ending with the close of the day preceding polling day
 
-**election programme** means, subject to subsection (2), a programme that—
+**election programme** means a programme that—
 
-- (a) encourages or persuades or appears to encourage or persuade voters to vote for a political party or the election of any person at an election; or
-- (b) encourages or persuades or appears to encourage or persuade voters not to vote for a political party or the election of any person at an election; or
-- (c) advocates support for a candidate or for a political party; or
-- (d) opposes a candidate or a political party; or
+- (a) encourages or persuades, or appears to encourage or persuade, voters to vote for a party or the election of a constituency candidate; or
+- (b) encourages or persuades, or appears to encourage or persuade, voters not to vote for a party or the election of a constituency candidate; or
+- (c) advocates support for a constituency candidate or for a party; or
+- (d) opposes a constituency candidate or a political party; or
 - (e) notifies meetings held or to be held in connection with an election
 
-**Electoral Commission** means the Electoral Commission established by [section 4B](../1993/87-electoral-act-1993.md#DLM2997501) of the Electoral Act 1993
+**party** means a political party
 
-**free-to-air television broadcasting** means broadcasting of television programmes by means of radio waves propagated in space without artificial guide, where persons wishing to view programmes are not required to pay to do so
+**party election programme** means an election programme that is not a candidate election programme
 
-**general election** means a general election within the meaning of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518)
+**production costs**, in relation to an election programme or election advertisement, means the costs incurred in the preparation, design, composition, and creation of the programme or advertisement (as the case may be)
 
-**production costs**, in relation to an opening address or a closing address, includes the costs of linking between venues and broadcasting studios
+**programme** includes visual images, whether or not combined with sounds, that consist predominantly of alphanumeric text
 
-**Register** and **Register of Political Parties** means the Register of Political Parties established under [section 62(2)](../1993/87-electoral-act-1993.md#DLM6011512) of the Electoral Act 1993
+**publishing costs**, in relation to an election advertisement,—
 
-**RNZ** means Radio New Zealand Limited
+- (a) means the costs incurred in publishing an election advertisement; but
+- (b) does not include any production costs incurred in respect of that advertisement
 
-**TVNZ** means Television New Zealand Limited.
+**Register of Political Parties** means the Register of Political Parties established under [section 62(2)](../1993/87-electoral-act-1993.md#DLM6011512) of the Electoral Act 1993.
 
-(2) Notwithstanding [section 2](#DLM155371), for the purposes of the definition of the term election programme, the term **programme** includes visual images, whether or not combined with sounds, that consist predominantly of alphanumeric text.
+(2) In this Part, the following terms have the meanings given to them by [section 3(1)](../1993/87-electoral-act-1993.md#DLM307525) of the Electoral Act 1993:
+
+- (a) **by-election**:
+- (b) **candidate advertisement**:
+- (c) **election advertisement**:
+- (d) **Electoral Commission**:
+- (e) **general election**:
+- (f) **polling day**:
+- (g) **writ day**.
+
+1989 No 25 [s 69](#DLM158150)
 
 <details><summary>Amendment history</summary>
 
-- Section 69: substituted, on 1 July 1996, by [section 17](../1996/53-broadcasting-amendment-act-1996.md#DLM392924) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 69(1) **by-election**: inserted, on 7 December 2004, by [section 4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 69(1) **election**: substituted, on 7 December 2004, by [section 4(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 69(1) **Electoral Commission**: amended, on 1 July 2012, by [section 53(2)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367684) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 69(1) **RNZ**: added, on 7 December 2004, by [section 4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 69(1) **TVNZ**: added, on 7 December 2004, by [section 4(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322688) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -1851,57 +1865,54 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 #### 69A Limited application of this Part to by-elections
 
-(1) [Sections 70A to 77A](#DLM158196) do not apply in respect of by-elections.
+<details><summary>Amendment history</summary>
 
-(2) If there is any inconsistency between subsection (1) and any other provision in this Part, subsection (1) prevails.
+- Section 69A: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+*\[Repealed\]*
+
+### Provisions applying to broadcasters
 
 <details><summary>Amendment history</summary>
 
-- Section 69A: inserted, on 7 December 2004, by [section 5](../2004/100-broadcasting-amendment-act-2004.md#DLM322697) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Heading: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
 <a id="DLM158186"></a>
 
-#### 70 Prohibition on paid election programmes
+#### 70 Broadcasting election programmes
 
-(1) Except as provided in subsections (2) and (2A), no broadcaster shall permit the broadcasting, within or outside an election period, of an election programme.
+(1) Except as provided in subsections (2) and (3), a broadcaster may not, at any time, broadcast an election programme.
 
-(2) Nothing in subsection (1) applies in respect of—
+(2) A broadcaster may, for the purpose of a general election, broadcast an election programme if—
 
-- (a) an opening address or closing address that is broadcast—
-  - (i) for a political party or group of related political parties; and
-  - (ii) by TVNZ or RNZ during time allocated to that political party or group of related political parties under [section 73(1)](#DLM158428); or
-- (b) an election programme broadcast for a political party or group of related political parties and paid for with money allocated to that political party or group of related political parties under [section 74A](#DLM158437); or
-- (c) an election programme—
-  - (i) broadcast for a fee or other consideration; and
-  - (ii) relating solely to 1 named constituency candidate at an election; and
-  - (iii) used or appearing to be used to promote or procure the election of the candidate; and
-  - (iv) broadcast by the candidate or with the candidate's authority within the election period; or
-- (d) any advertisement placed by the Electoral Commission, a Registrar of Electors, a Returning Officer, or other official for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518); or
-- (e) any non-partisan advertisement broadcast, as a community service, by the broadcaster.
+- (a) the programme is promoted by a party or group of related parties; and
+- (b) the programme is broadcast during the election period; and
+- (c) the broadcasting costs are paid from money allocated to the party or group of related parties under [section 79](#DLM158492).
 
-(2A) Nothing in subsection (1) restricts the amount of money that a political party or group of related political parties may spend on the production costs of an election programme.
+(3) A broadcaster may, for the purposes of a general election or by-election, broadcast an election programme if that programme—
 
-(2B) Nothing in this Act derogates from [section 206C](../1993/87-electoral-act-1993.md#DLM1867468) of the Electoral Act 1993.
+- (a) is promoted by—
+  - (i) a constituency candidate; or
+  - (ii) a party with the authority of a constituency candidate; and
+- (b) relates solely to the constituency candidate at the election; and
+- (c) encourages or persuades, or appears to encourage or persuade, voters to vote for that candidate; and
+- (d) is broadcast during the election period for the election; and
+- (e) is broadcast for a fee that may, but need not, be paid from money allocated to a party or group of related parties under [section 79](#DLM158492).
 
-(3) Nothing in subsection (1) restricts the broadcasting, in relation to an election, of news or of comments or of current affairs programmes.
+(4) Nothing in this section restricts—
 
-(4) For the purposes of subsection (2)(c)(ii), the term **constituency candidate** includes a person who has declared his or her intention of becoming a constituency candidate.
+- (a) the broadcasting, in relation to an election, of news or comments or current affairs programmes; or
+- (b) the broadcasting of any non-partisan advertisement, as a community service, by a broadcaster.
+
+1989 No 25 [s 70](#DLM158186)
 
 <details><summary>Amendment history</summary>
 
-- Section 70: substituted, on 8 July 1993, by [section 9](../1993/69-broadcasting-amendment-act-1993.md#DLM303784) of the Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 70(1): amended, on 1 July 1996, by [section 18(1)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 70(2)(a): substituted, on 7 December 2004, by [section 6(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 70(2)(c)(ii): substituted, on 7 December 2004, by [section 6(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 70(2)(c)(iv): amended, on 20 December 2007, by [section 8](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093335) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Section 70(2)(d): substituted, on 1 July 1996, by [section 18(2)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 70(2)(d): amended, on 1 July 2012, by [section 53(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367684) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 70(2)(d): amended, on 1 October 2010, by [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
-- Section 70(2A): inserted, on 1 July 1996, by [section 18(3)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 70(2B): inserted, on 1 July 1996, by [section 18(3)](../1996/53-broadcasting-amendment-act-1996.md#DLM392925) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 70(4): added, on 7 December 2004, by [section 6(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322699) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -1909,56 +1920,37 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 #### 70A Obligation of political parties to give notice to Electoral Commission
 
-(1) In every year in which a Parliament is due to expire, the Electoral Commission shall specify, by notice in the *Gazette*, a date by which any political party that considers that it will qualify for an allocation of time under [section 73](#DLM158428) or of money under [section 74A](#DLM158437), in respect of the election period that will apply in relation to the general election to be held in that year, must notify the Electoral Commission in writing that it considers itself to be so qualified.
-
-(2) The date specified under subsection (1) may be a date before the beginning of the election period.
-
-(3) Each political party that considers that it will qualify for an allocation of time under [section 73](#DLM158428) or of money under [section 74A](#DLM158437) in respect of an election period shall notify the Electoral Commission in writing that it considers itself to be so qualified.
-
 <details><summary>Amendment history</summary>
 
-- Section 70A: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 70A: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158199"></a>
 
 #### 70B Time by which notice must be given
 
-Every notice given under [section 70A(3)](#DLM158196) must be given not later than the date specified under [section 70A(1)](#DLM158196).
-
 <details><summary>Amendment history</summary>
 
-- Section 70B: substituted, on 7 December 2004, by [section 7](../2004/100-broadcasting-amendment-act-2004.md#DLM322901) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70B: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158403"></a>
 
 #### 70C Particulars of notice
 
-Every notice given under [section 70A(3)](#DLM158196) shall state, among other things,—
-
-- (a) the full name of the political party; and
-- (b) the name and address of the person providing the notice and the capacity in which he or she provides the notice; and
-- (c) where the person providing the notice is not the Secretary of the political party, the name and address of the Secretary of the political party; and
-- (d) *\[Repealed\]*
-- (e) details of any relationships that may exist between that political party and any other political parties in New Zealand that the Electoral Commission may need to take into account in allocating time or money to political parties; and
-- (f) either—
-  - (i) that the party is registered on the Register of Political Parties; or
-  - (ii) that the party is intending to apply for registration on the Register of Political Parties in order to be registered at the date of dissolution or expiry of Parliament; and
-- (g) whether or not the political party intends to submit a list under [section 127](../1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993 for the general election to be held in that year.
-
 <details><summary>Amendment history</summary>
 
-- Section 70C: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 70C heading: amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 70C(d): repealed, on 7 December 2004, by [section 8(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322903) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 70C(e): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
-- Section 70C(f)(ii): substituted, on 7 December 2004, by [section 8(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322903) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 70C(g): substituted, on 7 December 2004, by [section 8(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322903) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 70C: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158410"></a>
 
@@ -1974,20 +1966,29 @@ Every notice given under [section 70A(3)](#DLM158196) shall state, among other t
 
 <a id="DLM158414"></a>
 
-#### 71 Opening addresses and closing addresses to be broadcast free
+#### 71 Hours during which broadcast of election programmes prohibited
 
-(1) TVNZ and RNZ must each provide time, free of charge, for the broadcasting, in an election period, of the opening addresses and closing addresses of political parties.
+(1) A television broadcaster may not broadcast election programmes—
 
-(2) TVNZ must broadcast opening addresses and closing addresses on 1 free-to-air channel with national coverage.
+- (a) during the hours between 6 am and noon on—
+  - (i) Sunday; or
+  - (ii) Anzac Day; or
+- (b) on—
+  - (i) Christmas Day; or
+  - (ii) Good Friday; or
+  - (iii) Easter Sunday.
 
-(3) RNZ must broadcast opening addresses and closing addresses on the service known as National Radio.
+(2) A radio broadcaster may not broadcast election programmes on—
 
-(4) Opening addresses and closing addresses must be broadcast in accordance with [section 77A](#DLM158485) (which sets out when, and at what time, opening addresses and closing addresses are to be broadcast, and certain other provisions relating to the broadcasting of opening addresses and closing addresses).
+- (a) Christmas Day; or
+- (b) Good Friday; or
+- (c) Easter Sunday.
+
+1989 No 25 [s 79A](#DLM158495)
 
 <details><summary>Amendment history</summary>
 
-- Section 71: substituted, on 7 December 2004, by [section 10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 71(4): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 71: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -1995,37 +1996,27 @@ Every notice given under [section 70A(3)](#DLM158196) shall state, among other t
 
 #### 71A Electoral Commission to ascertain time available for opening addresses and closing addresses
 
-(1) During the term of each Parliament, or as soon as practicable after a Parliament is dissolved or expires, the Electoral Commission must require TVNZ and RNZ to supply a statement of the amount of time that each of them will provide, free of charge, for the broadcasting of the opening addresses and closing addresses of political parties at the next election.
-
-(2) The statement must be supplied to the Electoral Commission within such reasonable time as the Electoral Commission specifies. The Electoral Commission may at any time shorten or extend that deadline, whether before or after it has expired.
-
-(3) A statement provided in accordance with this section—
-
-- (a) may include proposals for the allocation, to political parties, of the time that will be provided for the broadcasting of opening addresses and closing addresses; and
-- (b) must state any conditions proposed in relation to the scheduling and duration of opening addresses and closing addresses within the time that the broadcaster will provide.
-
-(4) In making proposals under subsection (3)(a), TVNZ or RNZ, as the case requires, must have regard to the provisions of [section 75](#DLM158447).
-
 <details><summary>Amendment history</summary>
 
-- Section 71A: substituted, on 7 December 2004, by [section 10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 71A: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM158424"></a>
 
-#### 72 Electoral Commission to refer statements to political parties
+#### 72 Obligation to give identical terms to each party or constituency candidate
 
-(1) As soon as practicable after receiving statements from TVNZ and RNZ in accordance with [section 71A](#DLM158419), the Electoral Commission must give a copy of those statements to—
+(1) A broadcaster may not offer or give to any party terms for broadcasting time that are more favourable than those offered or given to any other party that buys, or expresses an interest in buying, comparable time from that broadcaster.
 
-- (a) each political party that has given a notice to the Electoral Commission under [section 70A(3)](#DLM158196); and
-- (b) the Minister of Justice.
+(2) A broadcaster may not offer or give to any constituency candidate terms for broadcasting time that are more favourable than those offered or given to any other constituency candidate who buys, or expresses an interest in buying, comparable time from that broadcaster.
 
-(2) The Electoral Commission must ensure, as far as practicable, that each of the intended recipients receives copies of the statements on the same day.
+1989 No 25 [s 79B](#DLM158498)
 
 <details><summary>Amendment history</summary>
 
-- Section 72: substituted, on 7 December 2004, by [section 10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 72: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -2055,22 +2046,15 @@ Every notice given under [section 70A(3)](#DLM158196) shall state, among other t
 
 <a id="DLM158428"></a>
 
-#### 73 Allocation of time to political parties
+#### 73 Programme standards in relation to election programmes
 
-(1) In respect of each election period, the Electoral Commission must allocate to political parties, in such proportions as the Electoral Commission considers appropriate, the time that TVNZ and RNZ have made available for opening addresses and closing addresses in accordance with [section 71A](#DLM158419).
+[Section 4(1)(d)](#DLM157413) does not apply in relation to an election programme broadcast under this Part.
 
-(2) In allocating time to political parties under subsection (1), the Electoral Commission—
-
-- (a) must consider whether any proposals made under [section 71A(3)(a)](#DLM158419) for the allocation of broadcasting time can be adopted either in full or with modifications specified by the Electoral Commission; and
-- (b) must modify proposals made under [section 71A(3)(a)](#DLM158419) if, in the opinion of the Electoral Commission, the proposals are not consistent with the provisions of [section 75](#DLM158447).
-
-(3) The Electoral Commission must not allocate any time to an individual political party under this section if that political party has received an allocation of time under this section as part of a group of related political parties.
-
-(4) This section is subject to [sections 75](#DLM158447), [75A](#DLM158456), and [76](#DLM158460).
+1989 No 25 [s 79](#DLM158492)
 
 <details><summary>Amendment history</summary>
 
-- Section 73: substituted, on 7 December 2004, by [section 10](../2004/100-broadcasting-amendment-act-2004.md#DLM322905) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 73: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -2086,19 +2070,41 @@ Every notice given under [section 70A(3)](#DLM158196) shall state, among other t
 
 *\[Repealed\]*
 
-<a id="DLM158433"></a>
-
-#### 74 Amount of public money to be allocated to political parties
-
-(1) The Minister of Justice shall notify the Electoral Commission, in respect of each election period, of the amount of money appropriated by Parliament for the purpose of enabling political parties to meet all or part of the costs of broadcasting election programmes.
-
-(2) Where a general election takes place after the year 1990, an amount of money equal to the amount of public money allocated under [section 74A](#DLM158437) or [section 77A](#DLM158485) in respect of the broadcasting of election programmes at the immediately preceding general election shall, unless an Act of Parliament expressly provides otherwise, be deemed to have been appropriated by Parliament for the purpose of enabling political parties to meet all or part of the costs of broadcasting election programmes at the first-mentioned general election.
-
-(3) Where an amount of money is deemed by subsection (2) to have been appropriated by Parliament for the purpose specified in that subsection, that amount shall be payable out of public money for that purpose without further appropriation than this subsection.
+### Funding for election programmes and election advertisements in relation to general election
 
 <details><summary>Amendment history</summary>
 
-- Section 74: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Heading: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+<a id="DLM158433"></a>
+
+#### 74 Public money to be appropriated for funding election programmes and election advertising in relation to general election
+
+(1) In relation to each general election, the Minister of Justice must give notice to the Electoral Commission of the amount of money appropriated by Parliament for the purpose of enabling parties to fund—
+
+- (a) all of the broadcasting costs incurred in relation to the broadcast of party election programmes; and
+- (b) all or part of the broadcasting costs incurred in relation to the broadcast of candidate election programmes; and
+- (c) all or part of the production costs, whenever incurred, in relation to—
+  - (i) party election programmes; and
+  - (ii) candidate election programmes; and
+- (d) all or part of the publishing costs incurred in relation to the publication of election advertisements on the Internet during the election period; and
+- (e) all or part of production costs, whenever incurred, in relation to election advertisements published on the Internet—
+  - (i) during the election period; or
+  - (ii) before and during the election period.
+
+(2) The Electoral Commission must decide, under [section 79](#DLM158492), how the amount in subsection (1) is to be allocated to parties.
+
+(3) For a general election that takes place after 2017 (a **subsequent general election**), an amount of money equal to the amount of public money allocated under [section 79](#DLM158492) at the immediately preceding general election must, unless an Act of Parliament expressly provides otherwise, be deemed to have been appropriated by Parliament for the purposes of enabling parties to fund the costs specified in subsection (1) incurred in relation to the subsequent general election.
+
+(4) An amount of money deemed by subsection (3) to have been appropriated by Parliament for the purposes specified in that subsection is payable out of public money for those purposes without further appropriation than this section.
+
+1989 No 25 [ss 74](#DLM158433), [74A(1)](#DLM158437)
+
+<details><summary>Amendment history</summary>
+
+- Section 74: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -2106,92 +2112,39 @@ Every notice given under [section 70A(3)](#DLM158196) shall state, among other t
 
 #### 74A Allocation of money to political parties
 
-(1) The Electoral Commission shall, in respect of each election period, decide the allocation to political parties of the amount of any money appropriated by Parliament, or deemed to have been appropriated by Parliament, for the purpose of enabling political parties to meet all or part of the costs of broadcasting election programmes during that election period.
-
-(2) The decision made under subsection (1)—
-
-- (a) shall set out the allocations (which shall be in such proportions as the Electoral Commission thinks fit); and
-- (b) may include conditions concerning the manner in which any political party is to expend its allocation.
-
-(3) Conditions included in a decision pursuant to subsection (2)(b) may include conditions requiring the political party or group of related political parties to advise the Electoral Commission of the value of election programme bookings made by the political party or group of related political parties.
-
-(4) Where the Electoral Commission decides under subsection (1) to allocate a sum of money to a political party, the Electoral Commission shall supply a copy of its decision to—
-
-- (a) that political party; and
-- (b) the Secretary for Justice.
-
-(5) The Electoral Commission shall not under this section allocate any money to an individual political party if that political party has received an allocation of money under this section as part of a group of related political parties.
-
 <details><summary>Amendment history</summary>
 
-- Section 74A: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 74A: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158441"></a>
 
 #### 74B Application and payment of allocation
 
-(1) Every political party to which an amount of money is allocated under [section 74A](#DLM158437)—
-
-- (a) shall expend that money only for the purpose of meeting—
-  - (i) the production costs of any election programme broadcast by the political party during the election period; or
-  - (ii) the cost of the broadcasting time of any election programme broadcast by the political party during the election period; and
-- (b) shall, in expending that money for the purpose specified in paragraph (a), observe any conditions imposed by the Electoral Commission under [section 74A](#DLM158437).
-
-(2) Every political party to which an amount of money is allocated under [section 74A](#DLM158437) must ensure that the Electoral Commission receives, no later than 50 working days after the end of the month in which the election was held,—
-
-- (a) all accounts issued to the political party in respect of the expenditure by that political party of its allocation; and
-- (b) any information in relation to those accounts that the Electoral Commission requires.
-
-(2A) No account that is received by the Electoral Commission from a political party after the end of the period specified in subsection (2) may be paid by the Electoral Commission, either in part or in full, from the amount of money allocated to that party under [section 74A](#DLM158437).
-
-(3) Any account submitted to the Electoral Commission under subsection (2) may be in respect of—
-
-- (a) the production costs of any election programme broadcast by the political party during the election period; or
-- (b) the cost of the broadcasting time of any election programme broadcast by the political party during the election period; or
-- (c) both.
-
-(4) When the Electoral Commission is satisfied in relation to any account that the account or any part of the account should be paid, the Electoral Commission shall, out of money appropriated by Parliament, or deemed to have been appropriated by Parliament, for the purpose of enabling political parties to meet all or part of the costs of broadcasting election programmes during the election period, pay to the person who issued the account the amount approved by the Electoral Commission for payment.
-
-(5) An amount of money that has been allocated to a political party under [section 74A](#DLM158437) on or after the commencement of the [Broadcasting Amendment Act 2004](../2004/100-broadcasting-amendment-act-2004.md#DLM322681) and that is not paid out under subsection (4) must be repaid by the Electoral Commission to the Crown.
-
 <details><summary>Amendment history</summary>
 
-- Section 74B: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 74B(2): substituted, on 7 December 2004, by [section 11(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322910) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 74B(2A): inserted, on 7 December 2004, by [section 11(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322910) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 74B(5): added, on 7 December 2004, by [section 11(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322910) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 74B: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM158447"></a>
 
-#### 75 Criteria in relation to allocation of time and money to political parties
+#### 75 Electoral Commission to set date for parties to notify qualification for allocation
 
-(1) The Electoral Commission must not allocate any time to a political party under [section 73](#DLM158428), or make an allocation of money to a political party under [section 74A](#DLM158437), in respect of an election unless—
+(1) In every year in which Parliament is due to expire, the Electoral Commission must specify, by notice in the *Gazette*, a date by which a party must notify the Electoral Commission that it considers itself qualified to receive an allocation of the money referred to in [section 74](#DLM158433).
 
-- (a) that party was registered on the Register of Political Parties at the time of the dissolution of Parliament for the election or, as the case requires, at the time that Parliament expired; and
-- (b) that party has given to the Electoral Commission, in relation to that election, a notice that complies with the requirements of [sections 70A(3)](#DLM158196), [70B](#DLM158199), and [70C](#DLM158403).
+(2) The date specified under subsection (1) may be a date before the beginning of the election period that will apply in relation to the general election to be held in that year.
 
-(2) The Electoral Commission shall, in allocating time to a political party under [section 73](#DLM158428) or in making under [section 74A](#DLM158437) an allocation of money to a political party, have regard to—
-
-- (a) the number of persons who voted at the immediately preceding general election for that party and for candidates belonging to that political party; and
-- (b) the number of persons who voted at any by-election held since the immediately preceding general election for any candidate belonging to that political party; and
-- (c) the number of members of Parliament who were members of that political party immediately before the dissolution or expiration of Parliament; and
-- (d) any relationships that exist between a political party and any other political party; and
-- (e) any other indications of public support for that political party such as the results of public opinion polls and the number of persons who are members of that political party; and
-- (f) the need to provide a fair opportunity for each political party to which subsection (1) applies to convey its policies to the public by the broadcasting of election programmes on television.
-
-(3) Despite anything in subsection (1) or subsection (2), an allocation of time to a political party made under [section 73](#DLM158428) in respect of an election period, or a decision made under [section 74A](#DLM158437) in respect of an election period, may be made before the beginning of the election period.
+1989 No 25 [s 70A(1), (2)](#DLM158196)
 
 <details><summary>Amendment history</summary>
 
-- Section 75: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 75(1): substituted, on 7 December 2004, by [section 12(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 75(2)(c): substituted, on 7 December 2004, by [section 12(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 75(2)(f): amended, on 7 December 2004, by [section 12(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 75(3): substituted, on 7 December 2004, by [section 12(4)](../2004/100-broadcasting-amendment-act-2004.md#DLM322911) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 75: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -2199,56 +2152,42 @@ Every notice given under [section 70A(3)](#DLM158196) shall state, among other t
 
 #### 75A Consultation with broadcasters
 
-(1) The Electoral Commission must not allocate time under [section 73](#DLM158428) or make an allocation of money under [section 74A](#DLM158437), or make a determination under [section 77A(5)(a)](#DLM158485), unless—
-
-- (a) the Electoral Commission has—
-  - (i) consulted with those broadcasters that are likely to be affected by the allocation or determination; and
-  - (ii) provided those broadcasters with the opportunity to give the Electoral Commission their comments on the proposed allocation or determination; and
-- (b) the Electoral Commission has considered those comments (if any).
-
-(2) If the Electoral Commission adopts in full, under [section 73](#DLM158428), a proposal made by TVNZ or RNZ under [section 71A(3)(a)](#DLM158419), the Electoral Commission is not required by subsection (1) to consult with that broadcaster.
-
-(3) If, after complying with subsection (1), the Electoral Commission later modifies an allocation or a determination, the Electoral Commission does not have to provide any broadcaster with a further opportunity to comment on the modified allocation or determination.
-
-(4) The failure of any broadcaster to make use of the opportunity to consult with, or to give comments to, the Electoral Commission under subsection (1), or to comply with any other request of the Electoral Commission,—
-
-- (a) does not prevent the Commission making—
-  - (i) an allocation of time under [section 73](#DLM158428); or
-  - (ii) an allocation of money under [section 74A](#DLM158437); or
-  - (iii) a determination under [section 77A(5)(a)](#DLM158485); and
-- (b) does not affect the validity of any allocation or determination made under any of those sections.
-
 <details><summary>Amendment history</summary>
 
-- Section 75A: substituted, on 7 December 2004, by [section 13](../2004/100-broadcasting-amendment-act-2004.md#DLM322912) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 75A: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM158460"></a>
 
-#### 76 Consultation with political parties
+#### 76 Parties to give notice of qualification
 
-(1) The Electoral Commission must comply with subsection (2)—
+(1) A party that considers it will be qualified under [section 78(1)(b)](#DLM158490) to receive an allocation of the money referred to in [section 74](#DLM158433) must provide to the Electoral Commission a notice of qualification.
 
-- (a) before allocating time to a political party under [section 73](#DLM158428); and
-- (b) before allocating any money under [section 74A](#DLM158437); and
-- (c) before making any determination under [section 77A(5)(a)](#DLM158485).
+(2) A notice must—
 
-(2) Before doing any of the things referred to in subsection (1), the Electoral Commission must grant to every political party that has given a notice to the Electoral Commission under [section 70A(3)](#DLM158196) the opportunity to meet with and be heard by the Electoral Commission.
+- (a) be in writing; and
+- (b) be provided to the Electoral Commission no later than the date specified under [section 75(1)](#DLM158447).
 
-(3) If, after complying with subsection (2), the Electoral Commission later modifies an allocation or a determination, the Electoral Commission does not have to provide any political party with any further opportunity to meet with and be heard by the Electoral Commission.
+(3) A notice must include—
 
-(4) The failure of any political party to make use of the opportunity to meet with and be heard by the Electoral Commission under subsection (2), or to comply with any other request of the Electoral Commission,—
+- (a) the full name of the party; and
+- (b) the contact details of the person providing the notice and the capacity in which he or she provides the notice; and
+- (c) the contact details of the secretary of the party, if the secretary is not providing the notice; and
+- (d) a statement that—
+  - (i) the party is registered on the Register of Political Parties; or
+  - (ii) the party has applied for registration on the Register of Political Parties; or
+  - (iii) the party intends to apply for registration on the Register of Political Parties so as to be registered on that register at the date of dissolution or expiry of Parliament; and
+- (e) details of any relationships that may exist between the party and any other party in New Zealand that the Electoral Commission may need to take into account in allocating money to political parties; and
+- (f) whether the party intends to submit a list under [section 127](../1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993 for the general election to be held in that year.
 
-- (a) does not prevent the Commission making—
-  - (i) an allocation of time under [section 73](#DLM158428); or
-  - (ii) an allocation of money under [section 74A](#DLM158437); or
-  - (iii) a determination under [section 77A(5)(a)](#DLM158485); and
-- (b) does not affect the validity of any allocation or determination made under any of those sections.
+1989 No 25 [ss 70A(3)](#DLM158196), [70B](#DLM158199), [70C](#DLM158403)
 
 <details><summary>Amendment history</summary>
 
-- Section 76: substituted, on 7 December 2004, by [section 13](../2004/100-broadcasting-amendment-act-2004.md#DLM322912) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -2256,127 +2195,69 @@ Every notice given under [section 70A(3)](#DLM158196) shall state, among other t
 
 #### 76A Power of Electoral Commission to vary allocations
 
-(1) If, after any allocation is made under [section 73](#DLM158428) or [section 74A](#DLM158437),—
-
-- (a) a broadcaster in respect of which an allocation of time has been made ceases to be a broadcaster; or
-- (b) a political party does not accept any allocation of time under [section 73](#DLM158428) or any allocation of money under [section 74A](#DLM158437); or
-- (c) the party ceases to be registered; or
-- (d) the party fails to submit a list of candidates for election to the seats reserved for those members of Parliament elected from lists pursuant to [section 127](../1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993; or
-- (da) the party fails to comply with any conditions imposed by the Electoral Commission under [section 74A(2)(b)](#DLM158437) requiring the political party or group of related political parties to advise the Electoral Commission of the value of election programme bookings made by the political party or group of related parties; or
-- (e) the relationship of the party with any other political party has changed to a significant extent; or
-- (f) *\[Repealed\]*
-
-the Electoral Commission may, subject to subsection (4), vary the allocation under [section 73](#DLM158428) or [section 74A](#DLM158437), as the case may require.
-
-(2) The varying of any allocation pursuant to this section shall not require the Electoral Commission to grant to any political party the opportunity to meet with and be heard by the Electoral Commission.
-
-(3) The Electoral Commission shall, in varying any allocation pursuant to this section, have regard to—
-
-- (a) the views of political parties received by the Electoral Commission in the course of consultations undertaken in accordance with [section 76](#DLM158460); and
-- (b) such of the matters referred to in [sections 73](#DLM158428), [74A](#DLM158437), and [75](#DLM158447), as the case may require.
-
-(4) Where effect has been given in whole or in part to an allocation made under [section 73](#DLM158428) or [section 74A](#DLM158437) to a political party, the Electoral Commission shall not vary the allocation pursuant to this section unless—
-
-- (a) the registration of that political party is cancelled under [section 70](../1993/87-electoral-act-1993.md#DLM6011557) of the Electoral Act 1993; or
-- (b) the secretary of a political party has failed to submit a list of candidates for election under [section 127](../1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993.
-- (c) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 76A: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 76A(1)(da): inserted, on 7 December 2004, by [section 14(1)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 76A(1)(f): repealed, on 7 December 2004, by [section 14(2)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 76A(4)(b): substituted, on 7 December 2004, by [section 14(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 76A(4)(c): repealed, on 7 December 2004, by [section 14(3)](../2004/100-broadcasting-amendment-act-2004.md#DLM322915) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76A: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158473"></a>
 
 #### 76B Recovery of money from political party
 
-(1) Where effect has been given in whole or in part to an allocation made under [section 74A](#DLM158437) and the Electoral Commission, acting under [section 76A](#DLM158464), varies that allocation, the Electoral Commission may determine that the whole or part of the money paid by or on behalf of the political party or to the political party as a result of that allocation be repaid to the Crown by the political party.
-
-(2) Where the Electoral Commission makes a determination under subsection (1),—
-
-- (a) the Electoral Commission shall give a copy of that determination to both the political party and the Secretary for Justice; and
-- (b) the Secretary for Justice may recover from the political party as a debt due to the Crown the amount specified in the determination as being repayable to the Crown by the political party.
-
 <details><summary>Amendment history</summary>
 
-- Section 76B: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 76B(1): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 76B: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158476"></a>
 
 #### 76C Procedure in relation to early elections
 
-(1) This section applies if, at the time Parliament is dissolved or expires, either—
-
-- (a) the Electoral Commission has not specified a date under [section 70A(1)](#DLM158196) in respect of the election period that will apply in relation to the next general election; or
-- (b) the Electoral Commission has specified such a date, but that date has not yet passed.
-
-(2) If this section applies,—
-
-- (a) this Part applies subject to the modifications specified in [section 76D](#DLM158479); and
-- (b) any notice given by the Electoral Commission under [section 70A(1)](#DLM158196) must be disregarded.
-
 <details><summary>Amendment history</summary>
 
-- Section 76C: substituted, on 7 December 2004, by [section 15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76C: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158479"></a>
 
 #### 76D Modifications to application of this Part if section 76C applies
 
-(1) At the earliest available opportunity, the Electoral Commission must specify, by notice in the *Gazette*, a date by which any political party that considers it will qualify for an allocation of time under [section 73](#DLM158428) or of money under [section 74A](#DLM158437), in respect of the election period that will apply in relation to the general election, must notify the Electoral Commission that it considers itself to be so qualified.
-
-(2) Each political party that considers it will qualify for an allocation of time under [section 73](#DLM158428) or of money under [section 74A](#DLM158437) must notify the Electoral Commission, by any means that the party considers appropriate, that it considers itself to be so qualified.
-
-(3) For the purposes of subsection (2) and despite [section 75(1)](#DLM158447), a party is eligible for an allocation of time under [section 73](#DLM158428) or of money under [section 74A](#DLM158437) if—
-
-- (a) that party was registered on the Register of Political Parties at the time of the dissolution of Parliament for the election or, as the case requires, at the time that Parliament expired; and
-- (b) no later than the date specified under subsection (1), that party gives to the Electoral Commission, in relation to the election, a notice that complies with the requirements of subsection (4).
-
-(4) The requirements referred to in subsection (3)(b) are—
-
-- (a) the notice must comply with the requirements of subsection (2):
-- (b) the notice must comply with the requirements of paragraphs (a), (b), (c), (e), and (g) of [section 70C](#DLM158403).
-
-(5) The Electoral Commission may set, for the consultation required under [section 75A(1)(a)](#DLM158456), any time period that is reasonable in the circumstances.
-
-(6) The Electoral Commission may require any political party that wishes to make use of the opportunity to meet with and be heard by the Electoral Commission under [section 76(2)](#DLM158460) to make use of that opportunity within any reasonable period of time that the Electoral Commission specifies.
-
 <details><summary>Amendment history</summary>
 
-- Section 76D: inserted, on 7 December 2004, by [section 15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 76D: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM158481"></a>
 
-#### 77 Broadcasting of opening addresses and closing addresses
+#### 77 Consultation with parties
 
-(1) TVNZ and RNZ must act in accordance with the allocations of time under [section 73](#DLM158428) applying to them.
+(1) Before making any allocation of the money referred to in [section 74](#DLM158433), the Electoral Commission must give to every party that has provided a notice under [section 76](#DLM158460) the opportunity to—
 
-(2) Subsection (3) applies if there is a dispute between any of the following concerning the time at which any election programme is to be broadcast free of charge:
+- (a) meet with the Electoral Commission; and
+- (b) be heard by the Electoral Commission.
 
-- (a) any broadcaster and any political party; or
-- (b) any broadcaster and any other broadcaster; or
-- (c) any political party and any other political party.
+(2) The failure of a party to make use of an opportunity afforded under subsection (1), or to comply with any request of the Electoral Commission, does not—
 
-(3) If there is a dispute,—
+- (a) prevent the Electoral Commission from making an allocation of money; or
+- (b) affect the validity of any allocation of money made, or not made, to a party.
 
-- (a) the Electoral Commission is to decide the matter in dispute; and
-- (b) the Electoral Commission's decision is final.
+1989 No 25 [s 76](#DLM158460)
 
 <details><summary>Amendment history</summary>
 
-- Section 77: substituted, on 7 December 2004, by [section 15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 77: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -2384,35 +2265,13 @@ the Electoral Commission may, subject to subsection (4), vary the allocation und
 
 #### 77A Opening addresses and closing addresses
 
-(1) Opening addresses and closing addresses for which time has been allocated to political parties under [section 73](#DLM158428) must be broadcast between 7 pm and 9 pm.
-
-(2) All closing addresses must be broadcast on the same night in the last week of the election period.
-
-(3) An advertising programme must not be broadcast—
-
-- (a) during an opening address:
-- (b) during a closing address:
-- (c) between different closing addresses.
-
-(4) An election programme that is not an opening address or a closing address must not be broadcast—
-
-- (a) during an opening address:
-- (b) between different opening addresses that are broadcast on the same night:
-- (c) during a closing address:
-- (d) between different closing addresses.
-
-(5) The Electoral Commission must—
-
-- (a) determine each amount to be paid to TVNZ or RNZ on account of the production costs of every opening address and every closing address broadcast under [section 71](#DLM158414); and
-- (b) pay that amount to the person who issued the account for the production costs of the opening address or closing address.
-
-(6) Each amount paid under subsection (5)(b) must be paid out of public money appropriated by Parliament (or deemed by [section 74(2)](#DLM158433) to have been appropriated by Parliament) for the purpose specified in section 74(1).
-
 <details><summary>Amendment history</summary>
 
-- Section 77A: substituted, on 7 December 2004, by [section 15](../2004/100-broadcasting-amendment-act-2004.md#DLM322916) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 77A: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1861913"></a>
 
@@ -2428,25 +2287,60 @@ the Electoral Commission may, subject to subsection (4), vary the allocation und
 
 <a id="DLM158490"></a>
 
-#### 78 Simulcasting of free-to-air television programmes
+#### 78 Criteria for allocating money to party
+
+(1) A party may only receive an allocation of the money referred to in [section 74](#DLM158433) if the party—
+
+- (a) has provided to the Electoral Commission a notice in accordance with [section 76](#DLM158460); and
+- (b) was registered on the Register of Political Parties at the time of the dissolution or expiry of Parliament.
+
+(2) In allocating money to a party, the Electoral Commission must have regard to—
+
+- (a) the number of persons who voted at the immediately preceding general election for that party and for candidates belonging to that party; and
+- (b) the number of persons who voted at any by-election held since the immediately preceding general election for any candidate belonging to that party; and
+- (c) the number of members of Parliament who were members of that party immediately before the dissolution or expiration of Parliament; and
+- (d) any relationships that exist between a party and any other party; and
+- (e) any other indications of public support for that party, such as the results of public opinion polls and the number of persons who are members of that party; and
+- (f) the need to provide a fair opportunity for each party to which subsection (1) applies to convey its policies to the public by the broadcasting of election programmes on television.
+
+1989 No 25 [s 75(1), (2)](#DLM158447)
 
 <details><summary>Amendment history</summary>
 
-- Section 78: repealed, on 10 March 1990, by section 13 of the Broadcasting Amendment Act 1990 (1990 No 2).
+- Section 78: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
-*\[Repealed\]*
-
 <a id="DLM158492"></a>
 
-#### 79 Programme standards in relation to election programmes
+#### 79 Allocation decision
 
-Nothing in [section 4(1)(d)](#DLM157413) applies in relation to an election programme broadcast pursuant to this Part.
+(1) The Electoral Commission’s decision on how the money referred to in [section 74](#DLM158433) is to be allocated to parties—
+
+- (a) must set out the allocations (which must be in any proportions that the Electoral Commission thinks fit); and
+- (b) may include conditions as to the manner in which a party is to spend its allocation.
+
+(2) An allocation may be made to a group of related parties.
+
+(3) An allocation may not be made to an individual party if that party is to receive an allocation as part of a group of related parties.
+
+(4) A condition included in a decision under subsection (1)(b) may require a party to advise the Electoral Commission of the value of election programme bookings made by the party.
+
+(5) If the Electoral Commission decides to allocate money to a party, the Electoral Commission must give a copy of its decision to—
+
+- (a) the party secretary; and
+- (b) the Secretary for Justice.
+
+(6) A decision under this section may be made—
+
+- (a) before the beginning of the relevant election period; or
+- (b) during the relevant election period.
+
+1989 No 25 [ss 74A(2)–(5)](#DLM158437), [75(3)](#DLM158447)
 
 <details><summary>Amendment history</summary>
 
-- Section 79: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 79: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -2454,109 +2348,273 @@ Nothing in [section 4(1)(d)](#DLM157413) applies in relation to an election prog
 
 #### 79A Hours during which election programmes prohibited
 
-(1) No broadcaster shall broadcast election programmes on television—
-
-- (a) during the hours between 6 am and noon on—
-  - (i) Sunday; or
-  - (ii) Anzac Day; or
-- (b) on—
-  - (i) Christmas Day; or
-  - (ii) Good Friday; or
-  - (iii) Easter Sunday.
-
-(2) No broadcaster shall broadcast election programmes on sound radio on—
-
-- (a) Christmas Day; or
-- (b) Good Friday; or
-- (c) Easter Sunday.
-
 <details><summary>Amendment history</summary>
 
-- Section 79A: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 79A: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158498"></a>
 
 #### 79B Obligation to give identical terms to each political party or candidate
 
-(1) No broadcaster shall offer or give to any political party terms for broadcasting time that are more favourable than those offered or given to any other political party that buys or expresses an interest in buying comparable time from that broadcaster.
-
-(2) No broadcaster shall offer or give to any candidate terms for broadcasting time that are more favourable than those offered or given to any other candidate who buys or expresses an interest in buying comparable time from that broadcaster.
-
 <details><summary>Amendment history</summary>
 
-- Section 79B: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 79B(1): amended, on 7 December 2004, by [section 16](../2004/100-broadcasting-amendment-act-2004.md#DLM322921) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 79B: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158902"></a>
 
 #### 79C Returns in relation to broadcasting time
 
-(1) After each election, every broadcaster must give the Electoral Commission a complete and accurate written statement of the election programmes broadcast by that broadcaster during the 3-month period immediately preceding polling day for the election.
-
-(2) The statement must be given to the Electoral Commission no later than 10 working days after the end of the month in which the election was held.
-
-(3) The statement must set out the following information in relation to each election programme:
-
-- (a) the candidate or political party for whom the election programme was broadcast:
-- (b) the length of the election programme and the time at which it was broadcast:
-- (c) the date on which the election programme was broadcast:
-- (d) the amount paid for the broadcasting of the election programme, and the rate or rates by which that amount was fixed.
-
-(4) The statement must be signed by or on behalf of the broadcaster.
-
 <details><summary>Amendment history</summary>
 
-- Section 79C: substituted, on 7 December 2004, by [section 17](../2004/100-broadcasting-amendment-act-2004.md#DLM322922) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 79C: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM158907"></a>
 
 #### 79D Returns to be available for public inspection
 
-The Electoral Commission must, not later than 3 working days after it receives a statement under [section 79C](#DLM158902), make the statement available for public inspection, without payment, at any time between 9 am and 5 pm, on any day on which the office of the Electoral Commission is open.
-
 <details><summary>Amendment history</summary>
 
-- Section 79D: inserted, on 7 December 2004, by [section 17](../2004/100-broadcasting-amendment-act-2004.md#DLM322922) of the Broadcasting Amendment Act 2004 (2004 No 100).
-- Section 79D: amended, on 1 October 2010, by [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 79D: repealed, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM158909"></a>
 
-#### 80 Offences
+#### 80 Electoral Commission may vary allocation
 
-Every person commits an offence and is liable on conviction to a fine not exceeding $100,000 who—
+(1) The Electoral Commission may vary a decision made under [section 79](#DLM158492) if a party to which an amount of money is allocated—
 
-- (a) fails to comply with [section 70](#DLM158186) or [section 77(1)](#DLM158481) or [section 79A](#DLM158495) or [section 79B](#DLM158498) or [section 79C](#DLM158902); or
-- (b) in an election period,—
-  - (i) broadcasts an election programme for or on behalf of a political party; or
-  - (ii) arranges for the broadcasting of an election programme for or on behalf of a political party—
+- (a) does not accept that allocation; or
+- (b) ceases to be registered; or
+- (c) fails to submit a list of candidates for election under [section 127](../1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993; or
+- (d) fails to comply with any conditions imposed by the Electoral Commission under [section 79(1)(b)](#DLM158492).
 
-other than pursuant to, and in conformity with, this Part.
+(2) The Electoral Commission may also vary a decision made under [section 79](#DLM158492) if there has been a significant change in the relationship between a party that has received an allocation of money and any other party.
+
+(3) The Electoral Commission may vary a decision made under [section 79](#DLM158492) without affording to any party the opportunity to—
+
+- (a) meet with the Electoral Commission; or
+- (b) comment on the proposed variation.
+
+(4) In varying a decision made under [section 79](#DLM158492), the Electoral Commission must have regard to—
+
+- (a) the views of parties received in the course of consultations undertaken in accordance with [section 77](#DLM158481); and
+- (b) the matters specified in [sections 78](#DLM158490) and [79(3)](#DLM158492).
+
+(5) If an allocation of money made to a party has been spent (in whole or in part), the Electoral Commission must not vary that allocation unless—
+
+- (a) the registration of the party is cancelled under [section 70](../1993/87-electoral-act-1993.md#DLM6011557) of the Electoral Act 1993; or
+- (b) the party secretary has failed to submit a list of candidates for election under [section 127](../1993/87-electoral-act-1993.md#DLM309429) of the Electoral Act 1993.
+
+1989 No 25 [s 76A](#DLM158464)
 
 <details><summary>Amendment history</summary>
 
-- Section 80: substituted, on 1 July 1996, by [section 19](../1996/53-broadcasting-amendment-act-1996.md#DLM392926) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 80: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 80(a): amended, on 7 December 2004, by [section 18](../2004/100-broadcasting-amendment-act-2004.md#DLM322925) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 80: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
 <a id="DLM158913"></a>
 
-#### 80A Duty to report suspected offences
+#### 80A How allocation may be used
 
-Where the Electoral Commission believes that any person has committed an offence against [section 80](#DLM158909), the Electoral Commission must report to the Police the facts upon which that belief is based.
+(1) A party or group of related parties that receives an allocation under [section 79(1)(a)](#DLM158492)—
+
+- (a) may only use that money for the purposes specified in [section 74(1)](#DLM158433); and
+- (b) must comply with any conditions imposed under [section 79(1)(b)](#DLM158492).
+
+(2) Nothing in this Part restricts the amount of money that a party or group of related parties may spend, subject to the expenditure limitations prescribed by or under the Electoral Act 1993, on—
+
+- (a) broadcasting costs in relation to candidate election programmes; or
+- (b) publication costs in relation to election advertisements; or
+- (c) production costs in relation to—
+  - (i) party election programmes; or
+  - (ii) candidate election programmes; or
+  - (iii) election advertisements.
+
+1989 No 25 [ss 70(2A)](#DLM158186), [74B(1)](#DLM158441)
 
 <details><summary>Amendment history</summary>
 
-- Section 80A: inserted, on 7 December 2004, by [section 19](../2004/100-broadcasting-amendment-act-2004.md#DLM322926) of the Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 80A: replaced, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+<a id="DLM7196721"></a>
+
+#### 80B Payment of allocation
+
+(1) A party to which an amount of money is allocated under [section 79](#DLM158492) must ensure that the Electoral Commission receives, no later than 50 working days after the end of the month in which the election was held,—
+
+- (a) all accounts issued to the party in respect of the expenditure by that party of its allocation; and
+- (b) any information in relation to those accounts that the Electoral Commission requires.
+
+(2) No account that the Electoral Commission receives from a party after the end of the period specified in subsection (1) may be paid by the Electoral Commission, either in part or in full, from the amount of money allocated to that party under [section 79](#DLM158492).
+
+(3) When the Electoral Commission is satisfied that any account or a part of any account should be paid, the Electoral Commission must, from the money it received under [section 74(1)](#DLM158433), pay to the person who issued the account the amount approved by the Electoral Commission for payment.
+
+(4) An amount of money that has been allocated to a party under [section 79](#DLM158492) and that is not paid out under subsection (3) must be repaid by the Electoral Commission to the Crown.
+
+1989 No 25 [s 74B(2)–(5)](#DLM158441)
+
+<details><summary>Amendment history</summary>
+
+- Section 80B: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+<a id="DLM7196723"></a>
+
+#### 80C Apportionment of publishing costs incurred in relation to election advertisements published both before and during election period
+
+(1) This section applies if an election advertisement is published for a party or a candidate on the Internet both before the commencement of the election period and during the election period.
+
+(2) If this section applies, only the publishing costs attributable to the publication of the election advertisement during the election period are payable from money allocated under [section 79](#DLM158492).
+
+<details><summary>Amendment history</summary>
+
+- Section 80C: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+<a id="DLM7196725"></a>
+
+#### 80D Cost funded from party allocation not party election expense
+
+(1) Any cost specified in [section 74(1)](#DLM158433) that is paid by the Electoral Commission from the amount of money allocated to a party under [section 79](#DLM158492) is not an election expense of the party that must be included by the party in its return of election expenses under [section 206I](../1993/87-electoral-act-1993.md#DLM1867474) of the Electoral Act 1993.
+
+(2) However, any cost specified in [section 74(1)](#DLM158433) incurred in relation to an election programme or election advertisement that is paid by the Electoral Commission from the amount of money allocated to a party under [section 79](#DLM158492) is,—
+
+- (a) to the extent that programme or advertisement is a candidate election programme or candidate advertisement, a candidate donation that must be included by the candidate in his or her return of donations under [section 209](../1993/87-electoral-act-1993.md#DLM310302) of the Electoral Act 1993; and
+- (b) to the extent that programme or advertisement is a candidate advertisement, an election expense of a candidate that must be included by the candidate in his or her return of election expenses under [section 205K](../1993/87-electoral-act-1993.md#DLM1867453) of the Electoral Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 80D: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+<a id="DLM7196727"></a>
+
+#### 80E Return of party’s allocation expenses
+
+A party secretary must file with the Electoral Commission under section 206IA of the Electoral Act 1993 a return of expenses incurred by the party that have been funded from the party’s allocation.
+
+<details><summary>Amendment history</summary>
+
+- Section 80E: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+<a id="DLM7196729"></a>
+
+#### 80F Recovery of money from party
+
+(1) Where effect has been given in whole or in part to an allocation made under [section 79](#DLM158492) and the Electoral Commission, acting under [section 80](#DLM158909), varies that allocation, the Electoral Commission may determine that all or part of the money paid on behalf of a party as a result of that allocation be repaid to the Crown by the party.
+
+(2) Where the Electoral Commission makes a determination under subsection (1),—
+
+- (a) the Electoral Commission must give a copy of that determination to both the party secretary and the Secretary for Justice; and
+- (b) the Secretary for Justice may recover from the party as a debt due to the Crown the amount specified in the determination as being repayable to the Crown by the party.
+
+1989 No 25 [s 76B](#DLM158473)
+
+<details><summary>Amendment history</summary>
+
+- Section 80F: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+<a id="DLM7194868"></a>
+
+#### 80G Procedure in relation to early elections
+
+(1) This section applies if, at the time Parliament is dissolved or expires,—
+
+- (a) the Electoral Commission has not specified a date under [section 75](#DLM158447) in respect of the election period that will apply in relation to the next general election; or
+- (b) the Electoral Commission has specified such a date, but that date has not yet passed.
+
+(2) If this section applies, this Part applies subject to the modifications specified in [section 80H](#DLM7194866).
+
+1989 No 25 [s 76C](#DLM158476)
+
+<details><summary>Amendment history</summary>
+
+- Section 80G: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+<a id="DLM7194866"></a>
+
+#### 80H Modification to application of this Part if section 80G applies
+
+If [section 80G](#DLM7194868) applies,—
+
+- (a) [section 75(1)](#DLM158447) applies as if the words “In every year in which Parliament is due to expire” were replaced with “At the earliest available opportunity”; and
+- (b) [section 76(3)](#DLM158460) applies as if paragraph (d) were replaced with the words “a statement that the party was registered on the Register of Political Parties at the time of the dissolution or expiry of Parliament (as the case may be); and”; and
+- (c) the Electoral Commission may set, for the consultation required under [section 77](#DLM158481), any time that is reasonable in the circumstances.
+
+1989 No 25 [s 76D](#DLM158479)
+
+<details><summary>Amendment history</summary>
+
+- Section 80H: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+<a id="DLM7194881"></a>
+
+#### 80I Offences relating to broadcasting
+
+A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person—
+
+- (a) fails to comply with—
+  - (i) [section 70](#DLM158186); or
+  - (ii) [section 71](#DLM158414); or
+  - (iii) [section 72](#DLM158424); or
+- (b) in an election period, arranges for the broadcasting of an election programme for or on behalf of a political party that is contrary to [section 70](#DLM158186).
+
+1989 No 25 [s 80](#DLM158909)
+
+<details><summary>Amendment history</summary>
+
+- Section 80I: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
+
+</details>
+
+<a id="DLM7196736"></a>
+
+#### 80J Duty to report suspected offences
+
+If the Electoral Commission believes that any person has committed an offence against [section 80I](#DLM7194881), the Electoral Commission must report to the New Zealand Police the facts upon which that belief is based.
+
+1989 No 25 [s 80A](#DLM158913)
+
+<details><summary>Amendment history</summary>
+
+- Section 80J: inserted, on 21 March 2017, by [section 4](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009415) of the Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017 (2017 No 8).
 
 </details>
 
@@ -3133,6 +3191,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009401) (2017 No 8)
+
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
@@ -3145,11 +3205,7 @@ Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcart
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Electoral (Administration) Amendment Act 2011 (2011 No 57): [section 53](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367684)
-
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
-
-Electoral (Administration) Amendment Act 2010 (2010 No 26): [section 32(2)(b)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790)
 
 [Broadcasting Amendment Act 2008](../2008/3-broadcasting-amendment-act-2008.md#DLM1123200) (2008 No 3)
 
@@ -3200,5 +3256,3 @@ Broadcasting Amendment Act 1991 (1991 No 21)
 [Broadcasting Amendment Act (No 2) 1990](../1990/103-broadcasting-amendment-act-no-2-1990.md#DLM222611) (1990 No 103)
 
 Commerce Amendment Act 1990 (1990 No 41): [section 46](../1990/41-commerce-amendment-act-1990.md#DLM210900)
-
-Broadcasting Amendment Act 1990 (1990 No 2)
