@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2016
+**Version as at:** 30 March 2017
 
 **Assent:** 7 May 2004
 
@@ -46,7 +46,7 @@ This Act is the Income Tax Act 2004.
 - (a) with respect to the tax on income derived in the 2005-06 tax year and later tax years, in the case of a person whose income year is the same as the tax year; and
 - (b) with respect to the tax on income derived in the corresponding income years, in the case of a person whose income year is not the same as the tax year.
 
-corresponding income year , income , income year , tax , tax year
+corresponding income year, income, income year, tax, tax year
 
 1994 No 164 s AA 1(2), (3)
 
@@ -64,13 +64,13 @@ The main purposes of this Act are—
 - (b) to impose obligations concerning tax:
 - (c) to set out rules for calculating tax and for satisfying the obligations imposed.
 
-net income , tax
+net income, tax
 
 1994 No 164 s AA 1
 
 <details><summary>Amendment history</summary>
 
-- Paragraphs (a) and (b) were amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “:” for the expression “; and”.
+- Paragraphs (a) and (b) were amended, as from 21 December 2004, by [section 270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “:” for the expression “; and”.
 
 </details>
 
@@ -123,13 +123,13 @@ The purposes of this Part are—
 - (c) to provide a basis for applying the other Parts:
 - (d) generally to set up the scheme of the Act and the main links between its Parts.
 
-income tax , provisional tax , tax
+income tax, provisional tax, tax
 
 1994 No 164 s BA 1
 
 <details><summary>Amendment history</summary>
 
-- Paragraphs (a) to (c) were amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “:” for the expression “; and”.
+- Paragraphs (a) to (c) were amended, as from 21 December 2004, by [section 270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “:” for the expression “; and”.
 
 </details>
 
@@ -143,7 +143,7 @@ income tax , provisional tax , tax
 
 Income tax is imposed on taxable income, at the rate or rates of tax fixed by an annual taxing Act, and is payable to the Crown under this Act and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-annual taxing Act , income tax , tax , taxable income
+annual taxing Act, income tax, tax, taxable income
 
 1994 No 164 s BB 1
 
@@ -171,7 +171,7 @@ annual taxing Act , income tax , tax , taxable income
 
 (5) A person who has an obligation under subpart [BF](#DLM245905) (Other obligations) must satisfy it under that subpart.
 
-income tax liability , non-filing taxpayer , provisional tax rules , provisional tax , provisional taxpayer , return of income , tax year
+income tax liability, non-filing taxpayer, provisional tax rules, provisional tax, provisional taxpayer, return of income, tax year
 
 1994 No 164 s BB 2
 
@@ -191,7 +191,7 @@ income tax liability , non-filing taxpayer , provisional tax rules , provisional
 - (b) any other tax imposed by this Act; or
 - (c) the exchange of information that relates to a tax, as defined in paragraphs (a)(i) to (v) of the definition of **tax** in section [3](../1994/166-tax-administration-act-1994.md#DLM348353) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-Commissioner , double tax agreement , income tax , tax , tax avoidance arrangement
+Commissioner, double tax agreement, income tax, tax, tax avoidance arrangement
 
 1994 No 164 s BB 3
 
@@ -219,7 +219,7 @@ Commissioner , double tax agreement , income tax , tax , tax avoidance arrangeme
 
 (3) If a filing taxpayer has schedular income, their income tax liability calculation is modified by section [BC 7](#DLM245383).
 
-amount , annual gross income , filing taxpayer , income , income tax liability , non-filing taxpayer , schedular income , tax , tax year
+amount, annual gross income, filing taxpayer, income, income tax liability, non-filing taxpayer, schedular income, tax, tax year
 
 1994 No 164 ss BC 1(1), BC 2
 
@@ -229,7 +229,7 @@ amount , annual gross income , filing taxpayer , income , income tax liability ,
 
 A person's annual gross income for a tax year is the total of their assessable income that is allocated to the corresponding income year.
 
-annual gross income , assessable income , corresponding income year , tax year
+annual gross income, assessable income, corresponding income year, tax year
 
 1994 No 164 s BC 4
 
@@ -239,7 +239,7 @@ annual gross income , assessable income , corresponding income year , tax year
 
 A person's annual total deduction for a tax year is the total of their deductions that are allocated to the corresponding income year.
 
-annual total deduction , corresponding income year , deduction , tax year
+annual total deduction, corresponding income year, deduction, tax year
 
 1994 No 164 s BC 5
 
@@ -266,7 +266,7 @@ annual total deduction , corresponding income year , deduction , tax year
 - (a) subtract the net loss from their net income for a future tax year; or
 - (b) make the net loss available to another person to subtract from that other person's net income for that or a future tax year.
 
-annual gross income , annual total deduction , net income , net loss , tax year
+annual gross income, annual total deduction, net income, net loss, tax year
 
 1994 No 164 s BC 6
 
@@ -276,7 +276,7 @@ annual gross income , annual total deduction , net income , net loss , tax year
 
 A person's taxable income for a tax year is determined by subtracting any available net losses that the person has from their net income under Part [I](#DLM264640) (Treatment of net losses).
 
-available net loss , net income , taxable income , tax year
+available net loss, net income, taxable income, tax year
 
 1994 No 164 s BC 7
 
@@ -306,7 +306,7 @@ available net loss , net income , taxable income , tax year
 
 (5) If the adjusted income tax liability is zero or negative, the filing taxpayer's income tax liability for the tax year is zero.
 
-adjusted income tax liability , allowable rebates , amount , applicable basic tax rate , filing taxpayer , income tax liability , tax year , taxable income , unadjusted income tax liability
+adjusted income tax liability, allowable rebates, amount, applicable basic tax rate, filing taxpayer, income tax liability, tax year, taxable income, unadjusted income tax liability
 
 1994 No 164 s BC 8(1)-(5)
 
@@ -329,7 +329,7 @@ adjusted income tax liability , allowable rebates , amount , applicable basic ta
 
 (3) If a person has more than 1 kind of schedular income for a tax year, their schedular income tax liability for the year is the total of the amounts calculated for each kind of schedular income.
 
-amount , income , income tax liability , schedular income , schedular income tax liability , tax year
+amount, income, income tax liability, schedular income, schedular income tax liability, tax year
 
 1994 No 164 s BC 3
 
@@ -348,7 +348,7 @@ amount , income , income tax liability , schedular income , schedular income tax
 
 (2) The Commissioner must refund the amount of surplus rebates under section [KD 4](#DLM265792) (Allowance of credit of tax in end of year assessment).
 
-adjusted income tax liability , amount , Commissioner , refundable rebate , tax year
+adjusted income tax liability, amount, Commissioner, refundable rebate, tax year
 
 1994 No 164 ss BC 8(6), BC 10(1)
 
@@ -366,7 +366,7 @@ adjusted income tax liability , amount , Commissioner , refundable rebate , tax 
 
 (2) If the person's income tax liability is more than the total of their credits, the difference is the person's terminal tax. The person must pay the terminal tax to complete the satisfaction of their income tax liability.
 
-income tax liability , tax , tax year , terminal tax
+income tax liability, tax, tax year, terminal tax
 
 1994 No 164 ss BC 1(2), BC 9(1)
 
@@ -391,7 +391,7 @@ income tax liability , tax , tax year , terminal tax
 - (b) second, any remaining surplus credits they have are dealt with under Parts [L](#DLM266087) (Credits) and [M](#DLM266829) (Tax payments); and
 - (c) third, any surplus refundable credits they have are refunded by the Commissioner under Parts [M](#DLM266829) (Tax payments) and [N](#DLM269732) (Withholding taxes and taxes on income of others).
 
-Commissioner , convertible credit , income tax , income tax liability , non-refundable credit , refundable credit , supplementary dividend , surplus refundable credits , tax , tax year
+Commissioner, convertible credit, income tax, income tax liability, non-refundable credit, refundable credit, supplementary dividend, surplus refundable credits, tax, tax year
 
 1994 No 164 ss BC 9(2), (3), BC 10(2)
 
@@ -434,13 +434,13 @@ Commissioner , convertible credit , income tax , income tax liability , non-refu
 - (b) their excluded income:
 - (c) their non-residents' foreign-sourced income.
 
-amount , annual gross income , assessable income , excluded income , exempt income , foreign-sourced amount , income , non-resident , non-residents' foreign-sourced income
+amount, annual gross income, assessable income, excluded income, exempt income, foreign-sourced amount, income, non-resident, non-residents' foreign-sourced income
 
 1994 No 164 s BD 1
 
 <details><summary>Amendment history</summary>
 
-- Subsection (5)(a) and (b) were amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) bysubstituting the expression “:” for the expression “; or”.
+- Subsection (5)(a) and (b) were amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “:” for the expression “; or”.
 
 </details>
 
@@ -450,7 +450,7 @@ amount , annual gross income , assessable income , excluded income , exempt inco
 
 An amount is a deduction of a person if they are allowed a deduction for the amount under Part [D](#DLM250401) (Deductions).
 
-amount , deduction
+amount, deduction
 
 1994 No 164 s BD 2
 
@@ -489,7 +489,7 @@ amount , deduction
 
 (6) An amount of income may be allocated only once.
 
-amount , income , income year
+amount, income, income year
 
 1994 No 164 ss BD 3(1)-(4), EB 1(1)
 
@@ -524,7 +524,7 @@ amount , income , income year
 
 (5) If an expenditure or loss gives rise to more than 1 deduction, the deductions are allocated to income years to the extent that their total is no more than the amount of the expenditure or loss.
 
-amount , deduction , income year , loss
+amount, deduction, income year, loss
 
 1994 No 164 ss BD 4, EF 1(1)(a)
 
@@ -564,7 +564,7 @@ amount , deduction , income year , loss
 
 (6) A person who receives dividends must make dividend withholding payments under the dividend withholding payment rules.
 
-amount , dividend , dividend withholding payment , dividend withholding payment rules , FBT rules , fringe benefit , fringe benefit tax , non-resident withholding income , NRWT rules , PAYE rules , payment , resident withholding income , retirement savings scheme , retirement scheme contribution , retirement scheme contribution withholding tax , RSCWT rules , RWT rules , source deduction payment , specified superannuation contribution , specified superannuation contribution withholding tax , SSCWT rules , superannuation fund
+amount, dividend, dividend withholding payment, dividend withholding payment rules, FBT rules, fringe benefit, fringe benefit tax, non-resident withholding income, NRWT rules, PAYE rules, payment, resident withholding income, retirement savings scheme, retirement scheme contribution, retirement scheme contribution withholding tax, RSCWT rules, RWT rules, source deduction payment, specified superannuation contribution, specified superannuation contribution withholding tax, SSCWT rules, superannuation fund
 
 1994 No 164 s BE 1
 
@@ -595,7 +595,7 @@ A person must pay the following under the relevant Part:
 - (d) further income tax under Part [M](#DLM266829) (Tax payments):
 - (e) further dividend withholding payments under Part [M](#DLM266829) (Tax payments).
 
-further dividend withholding payment , further income tax , income tax , non-qualifying trust , qualifying company election tax , taxable distribution , withdrawal tax
+further dividend withholding payment, further income tax, income tax, non-qualifying trust, qualifying company election tax, taxable distribution, withdrawal tax
 
 1994 No 164 s BF 1
 
@@ -621,7 +621,7 @@ further dividend withholding payment , further income tax , income tax , non-qua
 
 (2) Under Part [G](#DLM263124) (Avoidance and non-market transactions), the Commissioner may counteract a tax advantage that a person has obtained from or under a tax avoidance arrangement.
 
-Commissioner , income tax , tax avoidance arrangement
+Commissioner, income tax, tax avoidance arrangement
 
 1994 No 164 s BG 1
 
@@ -676,7 +676,7 @@ Commissioner , income tax , tax avoidance arrangement
 
 (6) A reference in a double tax agreement to the profits of an activity or business is to be read, if possible, as a reference to the amount that would be a person's net income if that activity or business were their only activity or business.
 
-business , double tax agreement , income , income tax , net income , New Zealand , New Zealand resident , non-resident , source in New Zealand , tax
+business, double tax agreement, income, income tax, net income, New Zealand, New Zealand resident, non-resident, source in New Zealand, tax
 
 1994 No 164 s BH 1
 
@@ -730,7 +730,7 @@ amount, income
 - (a) it is their excluded income under a provision in subpart [CX](#DLM249442) (Excluded income) or [CZ](#DLM250039) (Terminating provisions); and
 - (b) it is not their non-residents' foreign-sourced income.
 
-amount , excluded income , exempt income , non-residents' foreign-sourced income
+amount, excluded income, exempt income, non-residents' foreign-sourced income
 
 <a id="DLM245925"></a>
 
@@ -750,7 +750,7 @@ amount , excluded income , exempt income , non-residents' foreign-sourced income
 
 (2) Subsection [(1)](#DLM245927) does not apply to an amount that is of a capital nature.
 
-amount , business , income
+amount, business, income
 
 1994 No 164 s CD 3
 
@@ -762,7 +762,7 @@ amount , business , income
 
 An amount that a person derives from carrying on or carrying out an undertaking or scheme entered into or devised for the purpose of making a profit is income of the person.
 
-amount , income
+amount, income
 
 1994 No 164 s CD 4
 
@@ -774,7 +774,7 @@ amount , income
 
 An amount that a person derives from disposing of personal property is income of the person if they acquired the property for the purpose of disposing of it.
 
-amount , income , personal property
+amount, income, personal property
 
 1994 No 164 s CD 4
 
@@ -784,7 +784,7 @@ amount , income , personal property
 
 An amount that a person derives from disposing of personal property is income of the person if their business is to deal in property of that kind.
 
-amount , business , income , personal property
+amount, business, income, personal property
 
 1994 No 164 s CD 4
 
@@ -825,7 +825,7 @@ amount , business , income , personal property
 - (a) the dividend that is not fully imputed as that term is defined in [section NG 2(3)](#DLM271317) (Application of NRWT rules), if the share is issued by a company that has an imputation credit account; or
 - (b) the dividend, if paragraph (a) does not apply.
 
-amount , company , dividend , imputation credit account , income , portfolio investment entity , share
+amount, company, dividend, imputation credit account, income, portfolio investment entity, share
 
 <details><summary>Amendment history</summary>
 
@@ -847,7 +847,7 @@ amount , company , dividend , imputation credit account , income , portfolio inv
 - (b) is the whole of the land to which the relevant section applies:
 - (c) is disposed of together with other land.
 
-amount , dispose , land
+amount, dispose, land
 
 <details><summary>Amendment history</summary>
 
@@ -870,7 +870,7 @@ amount , dispose , land
 
 (2) Subsection [(1)](#DLM245939) is overridden by the exclusions for residential land in section [CB 14](#DLM245973) and for business premises in section [CB 17](#DLM245981).
 
-amount , business , dispose , income , land
+amount, business, dispose, income, land
 
 1994 No 164 s CD 1(2)(a)
 
@@ -903,7 +903,7 @@ amount , business , dispose , income , land
 
 (2) Subsection [(1)](#DLM245942) is overridden by the exclusions for residential land in section [CB 14](#DLM245973) and for business premises in section [CB 17](#DLM245981).
 
-amount , associated person , business , dispose , improvements , income , land
+amount, associated person, business, dispose, improvements, income, land
 
 1994 No 164 s CD 1(2)(b)(i), (c)(i), (d)(i)
 
@@ -922,7 +922,7 @@ An amount that a person derives from disposing of land is income of the person i
 - (e) the person makes an election under paragraph [(d)](#DLM245945) for all land that the person acquires and uses as a landfill; and
 - (f) any person associated with the person makes an election under paragraph [(d)](#DLM245945) for all land that the associated person acquires and uses as a landfill.
 
-associated person , Commissioner , dispose
+associated person, Commissioner, dispose
 
 <details><summary>Amendment history</summary>
 
@@ -952,7 +952,7 @@ associated person , Commissioner , dispose
 
 (3) Subsections [(1)](#DLM245948) and [(2)](#DLM245948) are overridden by the exclusions for residential land in section [CB 14](#DLM245973) and for business premises in section [CB 17](#DLM245981).
 
-amount , associated person , business , dispose , income , land , year
+amount, associated person, business, dispose, income, land, year
 
 1994 No 164 s CD 1(2)(b)(ii)
 
@@ -978,7 +978,7 @@ amount , associated person , business , dispose , income , land , year
 
 (3) Subsections [(1)](#DLM245952) and [(2)](#DLM245952) are overridden by the exclusions for residential land in section [CB 14](#DLM245973) and for business premises in section [CB 17](#DLM245981).
 
-amount , associated person , business , dispose , income , land , year
+amount, associated person, business, dispose, income, land, year
 
 1994 No 164 s CD 1(2)(c)(ii)
 
@@ -1010,7 +1010,7 @@ amount , associated person , business , dispose , income , land , year
 
 (3) Subsections [(1)](#DLM245957) and [(2)](#DLM245957) are overridden by the exclusions for residential land in section [CB 14](#DLM245973) and for business premises in section [CB 17](#DLM245981).
 
-amount , associated person , business , dispose , improvements , income , land , year
+amount, associated person, business, dispose, improvements, income, land, year
 
 1994 No 164 s CD 1(2)(d)(ii)
 
@@ -1032,7 +1032,7 @@ amount , associated person , business , dispose , improvements , income , land ,
 
 (2) Subsection [(1)](#DLM245961) is overridden by the exclusions for residential land in section [CB 15](#DLM245975), for business premises in section [CB 18](#DLM245984), for farm land in section [CB 19](#DLM245987), and for investment land in section [CB 21](#DLM245999).
 
-amount , business , dispose , income , land , year
+amount, business, dispose, income, land, year
 
 1994 No 164 s CD 1(2)(f)
 
@@ -1059,7 +1059,7 @@ amount , business , dispose , income , land , year
 
 (3) Section [DB 20](#DLM250487) (Amount from major development or division and not already in income) deals with a deduction for the value of the land.
 
-amount , business , deduction , dispose , income , land
+amount, business, deduction, dispose, income, land
 
 1994 No 164 s CD 1(2)(g)
 
@@ -1107,7 +1107,7 @@ amount , business , deduction , dispose , income , land
 
 (3) Subsection [(1)](#DLM245965) is overridden by the exclusions for residential property in section [CB 16](#DLM245977) and for farm land in section [CB 20](#DLM245992).
 
-amount , dispose , income , land , year
+amount, dispose, income, land, year
 
 1994 No 164 s CD 1(2)(e)
 
@@ -1134,7 +1134,7 @@ amount , dispose , income , land , year
 
 (2) For the purposes of sections [CB 6 to CB 10](#DLM245942) and [CB 12](#DLM245965), if the transferor and transferee are associated persons at the time of the transfer, the transferee is treated as having acquired the land on the date on which the transferor acquired it.
 
-amount , associated person , dispose , income , land
+amount, associated person, dispose, income, land
 
 1994 No 164 ss CD 1(11), GD 9(1)
 
@@ -1142,7 +1142,7 @@ amount , associated person , dispose , income , land
 
 <a id="DLM245973"></a>
 
-#### CB 14 Residential exclusion from sections [CB 5 to CB 9](#DLM245939)
+#### CB 14 Residential exclusion from sections CB 5 to CB 9
 
 **Exclusion**
 
@@ -1166,13 +1166,13 @@ amount , associated person , dispose , income , land
 
 (3) The exclusion does not apply to a person who has engaged in a regular pattern of acquiring and disposing, or erecting and disposing, of dwellinghouses.
 
-dispose , land , trustee
+dispose, land, trustee
 
 1994 No 164 s CD 1(3)(b)
 
 <a id="DLM245975"></a>
 
-#### CB 15 Residential exclusion from sections [CB 10](#DLM245961) and [CB 11](#DLM245963)
+#### CB 15 Residential exclusion from sections CB 10 and CB 11
 
 **Exclusion: developing or dividing land for residential use**
 
@@ -1202,7 +1202,7 @@ land
 
 <a id="DLM245977"></a>
 
-#### CB 16 Residential exclusion from section [CB 12](#DLM245965)
+#### CB 16 Residential exclusion from section CB 12
 
 **Exclusion**
 
@@ -1222,7 +1222,7 @@ land
 - (a) means a purpose that the person has of using the land or intending to use the land mainly as a residence for themselves and members of their family living with them; and
 - (b) includes the purpose of erecting a dwellinghouse on the land to be occupied as such a residence.
 
-dispose , land , residential purposes
+dispose, land, residential purposes
 
 1994 No 164 s CD 1(4)(a)(ii), (b)(ii)
 
@@ -1230,7 +1230,7 @@ dispose , land , residential purposes
 
 <a id="DLM245981"></a>
 
-#### CB 17 Business exclusion from sections [CB 5 to CB 9](#DLM245939)
+#### CB 17 Business exclusion from sections CB 5 to CB 9
 
 **Exclusion**
 
@@ -1250,7 +1250,7 @@ dispose , land , residential purposes
 - (a) is reserved, with the premises, for the use of the business; and
 - (b) is of an area no greater than that required for the reasonable occupation of the premises and the carrying on of the business.
 
-business , dispose , land
+business, dispose, land
 
 1994 No 164 s CD 1(3)(a)
 
@@ -1264,7 +1264,7 @@ business , dispose , land
 - (b) the development, division, or improvement is for use in, and for the purposes of, the carrying on of a business by the person on the land; and
 - (c) the business does not consist of the undertaking or scheme.
 
-business , land
+business, land
 
 1994 No 164 s CD 1(2)(f)(iii)
 
@@ -1279,7 +1279,7 @@ business , land
 
 <a id="DLM245987"></a>
 
-#### CB 19 Farm land exclusion from sections [CB 10](#DLM245961) and [CB 11](#DLM245963)
+#### CB 19 Farm land exclusion from sections CB 10 and CB 11
 
 **Exclusion**
 
@@ -1300,7 +1300,7 @@ business , land
 - (d) a zoning or other classification relating to the land:
 - (e) the proximity of the land to any other land being used or developed for uses other than farming or agricultural uses.
 
-business , dispose , land
+business, dispose, land
 
 1994 No 164 s CD 1(7)
 
@@ -1314,7 +1314,7 @@ business , dispose , land
 
 <a id="DLM245992"></a>
 
-#### CB 20 Farm land exclusion from section [CB 12](#DLM245965)
+#### CB 20 Farm land exclusion from section CB 12
 
 **Exclusion**
 
@@ -1327,7 +1327,7 @@ business , dispose , land
 
 (2) For the purposes of subsection [(1)(b)](#DLM245992), person B's purposes in acquiring the land are ascertained from circumstances of the disposal arising after person A acquired the land and other relevant matters, not including the factors described in section [CB 12(1)](#DLM245965).
 
-business , dispose , land
+business, dispose, land
 
 1994 No 164 s CD 1(4)(a)(i), (b)(i), (c)
 
@@ -1349,7 +1349,7 @@ business , dispose , land
 - (a) the work involved in the undertaking or scheme is to create or effect a development, division, or improvement; and
 - (b) the development, division, or improvement is for use in, and for the purposes of, the person's deriving from the land income of the kind described in section [CC 1](#DLM246135) (Land).
 
-income , land
+income, land
 
 1994 No 164 s CD 1(2)(f)(v)
 
@@ -1377,7 +1377,7 @@ income , land
 
 (2) Subsection [(1)](#DLM246102) applies whether or not the person owns the land on which the timber is situated.
 
-amount , dispose , income , own , right to take timber
+amount, dispose, income, own, right to take timber
 
 1994 No 164 s CJ 1(1)
 
@@ -1401,7 +1401,7 @@ amount , dispose , income , own , right to take timber
 
 (3) The amount that the person derives from disposing of the standing timber is income of the person.
 
-amount , dispose , income , standing timber
+amount, dispose, income, standing timber
 
 1994 No 164 s CJ 1(2)(a)-(d), (e)(i)
 
@@ -1417,7 +1417,7 @@ Income derived by a person, as timed and quantified under any of the following p
 - (b) sections [EH 47](#DLM256900), [EH 49](#DLM256904), [EH 51 to EH 53](#DLM256910), [EH 55](#DLM256920), and [EH 57](#DLM256924) (which relate to the adverse event income equalisation scheme):
 - (c) sections [EH 74](#DLM256989), [EH 76](#DLM256994), and [EH 78](#DLM256998) (which relate to the thinning operations income equalisation scheme).
 
-adverse event income equalisation scheme , income , main income equalisation scheme , person , thinning operations income equalisation scheme
+adverse event income equalisation scheme, income, main income equalisation scheme, person, thinning operations income equalisation scheme
 
 <details><summary>Amendment history</summary>
 
@@ -1482,7 +1482,7 @@ adverse event income equalisation scheme , income , main income equalisation sch
 - (a) the total deduction under section [DB 37](#DLM250872) (Avoiding, remedying, or mitigating effects of discharge of contaminant) for the person for the period from the grant of the resource consent to the beginning of the income year:
 - (b) the total deduction for the expenditure that the person would have had under section [DB 37](#DLM250872) for the period referred to in paragraph [(a)](#DLM246112), if the period of the resource consent at the time of the grant had been 35 years.
 
-corresponding income year , environmental restoration account , income , income tax , taxable income , tax year.
+corresponding income year, environmental restoration account, income, income tax, taxable income, tax year.
 
 <details><summary>Amendment history</summary>
 
@@ -1504,7 +1504,7 @@ corresponding income year , environmental restoration account , income , income 
 
 (2) Subsection [(1)](#DLM246121) applies whether or not the person owns the land from which the minerals are taken.
 
-amount , dispose , income , mineral , own
+amount, dispose, income, mineral, own
 
 1994 No 164 s CJ 1(1)
 
@@ -1516,7 +1516,7 @@ amount , dispose , income , mineral , own
 
 If a person derives an amount from the sale of a patent application with a complete specification or from the sale of patent rights, the amount is income of the person.
 
-amount , income , patent rights.
+amount, income, patent rights.
 
 <details><summary>Amendment history</summary>
 
@@ -1542,7 +1542,7 @@ amount , income , patent rights.
 
 (3) The income is allocated to the income year in which the reduction of the transferred provision is required to be recognised by the buyer under generally accepted accounting practice.
 
-amount , generally accepted accounting practice , income , income year
+amount, generally accepted accounting practice, income, income year
 
 1994 No 164 s CD 3A
 
@@ -1564,7 +1564,7 @@ amount , generally accepted accounting practice , income , income year
 
 (3) Subsection [(1)](#DLM246131) applies whether or not the person holds the property as a trustee under a constructive trust.
 
-amount , claim of right , income , income year , possession , property , trustee
+amount, claim of right, income, income year, possession, property, trustee
 
 1994 No 164 ss CD 6(1), (2), EN 5(1), (2)
 
@@ -1616,7 +1616,7 @@ amount , claim of right , income , income year , possession , property , trustee
 
 (8) Section GD 16 (Disposals of ETS units at below market value) may apply to treat a disposal (other than a surrender) as being for market value.
 
-amount , convert , ETS unit , excluded income , exempt income , forest land unit , income , Kyoto unit , New Zealand unit , pre-1990 forest land unit , post-1989 forest land unit , pre-1990 forest land , surrender
+amount, convert, ETS unit, excluded income, exempt income, forest land unit, income, Kyoto unit, New Zealand unit, pre-1990 forest land unit, post-1989 forest land unit, pre-1990 forest land, surrender
 
 <details><summary>Amendment history</summary>
 
@@ -1657,7 +1657,7 @@ amount , convert , ETS unit , excluded income , exempt income , forest land unit
 
 (3) The treatment of leases of property to related parties for less than an adequate rent is dealt with in section [GD 10](#DLM263570) (Leases for inadequate rent).
 
-amount , business , income , lease , own
+amount, business, income, lease, own
 
 1994 No 164 s CE 1(1)(e)
 
@@ -1690,7 +1690,7 @@ amount , business , income , lease , own
 
 (4) Subsection [(3)](#DLM246138) is overridden by sections [EI 4](#DLM257242) (Amount paid to lessor for non-compliance with covenant for repair) and [EI 5](#DLM257244) (Amount paid for non-compliance: when lessor ceases to own land).
 
-amount , income , income year , lease , repairs
+amount, income, income year, lease, repairs
 
 1994 No 164 s EN 1(1), (2)
 
@@ -1708,7 +1708,7 @@ amount , income , income year , lease , repairs
 
 (2) Income derived by a trustee in the circumstances described in section [EW 51](#DLM258183) (Income when debt forgiven to trustee) is income of the trustee.
 
-amount , financial arrangement , income , trustee
+amount, financial arrangement, income, trustee
 
 1994 No 164 s CE 1(1)(c)
 
@@ -1724,7 +1724,7 @@ amount , financial arrangement , income , trustee
 
 (2) Interest due but unpaid on the date on which a person disposes of a security is apportioned between the person disposing of the security and the person acquiring it.
 
-income , interest , pay
+income, interest, pay
 
 1994 No 164 s CE 1(1)(a)
 
@@ -1750,7 +1750,7 @@ income
 
 <a id="DLM246147"></a>
 
-#### CC 6 Prizes received under [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767)
+#### CC 6 Prizes received under Building Societies Act 1965
 
 **Income**
 
@@ -1790,7 +1790,7 @@ income
 
 (3) The amount is the interest that the borrower would have been liable to pay if the lender had lent the money to the borrower in consideration of the payment of interest at the current commercial rate, given the nature and term of the loan, reduced by the amount of any interest that the borrower pays.
 
-amount , business , income , interest , New Zealand , pay , payment
+amount, business, income, interest, New Zealand, pay, payment
 
 1994 No 164 s CE 1(1)(b), (2)(a)-(c)
 
@@ -1810,7 +1810,7 @@ amount , business , income , interest , New Zealand , pay , payment
 
 (3) Interest to which this section applies is disregarded for the purposes of the financial arrangements rules.
 
-Commissioner , financial arrangements rules , income , interest , pay
+Commissioner, financial arrangements rules, income, interest, pay
 
 1994 No 164 s ED 5
 
@@ -1876,9 +1876,9 @@ amount , associated person , commercial bill, financial arrangements rules , inc
 - (c) whether the payment is an instalment of the purchase price of real property:
 - (d) whether the payment is an instalment of the purchase price of personal property.
 
-income , royalty , standing timber
+income, royalty, standing timber
 
-1994 No 164 ss CD 2, OB 1 **royalty**
+1994 No 164 ss CD 2, OB 1**royalty**
 
 <details><summary>Amendment history</summary>
 
@@ -1927,7 +1927,7 @@ income , royalty , standing timber
 
 (4) This section is overridden by section [FC 21](#DLM261761) (Amounts derived by non-residents from renting films).
 
-amount , film , income
+amount, film, income
 
 1994 No 164 s CJ 2
 
@@ -1950,7 +1950,7 @@ amount , film , income
 
 A dividend derived by a person is income of the person.
 
-dividend , income
+dividend, income
 
 1994 No 164 ss CE 1(1)(a), CF 1
 
@@ -1966,7 +1966,7 @@ dividend , income
 
 A distribution, derived by a member of a co-operative company, that is excluded by section [CD 24B](#DLM246590) from being a dividend is income of the member.
 
-co-operative company , dividend , income
+co-operative company, dividend, income
 
 <details><summary>Amendment history</summary>
 
@@ -1999,7 +1999,7 @@ dividend
 
 (2) Sections [CD 27 to CD 31](#DLM246802) apply for the purposes of calculating the amount of the dividend.
 
-company , dividend , transfer of value
+company, dividend, transfer of value
 
 1994 No 164 s CF 2(1)(a)-(e), (g)-(l), (1A), (3), (7), (10)
 
@@ -2016,7 +2016,10 @@ company , dividend , transfer of value
 
 **Release of debt**
 
-(2) A company provides money's worth to a person if the person is released from an obligation to pay money to the company, either by agreement or by operation of law.
+(2) A company (the **creditor**) provides money’s worth to a person (the **debtor**) if the debtor is released from an obligation to pay money to the creditor, either by agreement or by operation of law, except to the extent to which—
+
+- (a) the obligation the debtor is released from is an amount of debt to which [section EW 46B(3)](#DLM7216309) (Consideration when debt forgiven within economic group) applies; and
+- (b) at the time the debtor is released, the debtor is a company that is a member of the same wholly-owned group as the creditor, and the debtor is described in [section EW 46B(1)(a) or (b)](#DLM7216309).
 
 **When shares are cancelled**
 
@@ -2030,17 +2033,19 @@ company , dividend , transfer of value
 
 (4) Subsection [(3)](#DLM246176) does not apply to the provision of services by a company that is a close company, if the provision is the benefit of expenditure of the company.
 
-arrangement , close company , company , market value , pay , services , share , shareholder , transfer of value
+arrangement, close company, company, market value, pay, services, share, shareholder, transfer of value, wholly-owned group of companies
 
 1994 No 164 s CF 2(1)(a)-(e), (g)-(l), (1A), (3), (10)
 
 <details><summary>Amendment history</summary>
 
+- Section CD 4(2): replaced (with effect on 1 April 2006), on 30 March 2017, by [section 385(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832950) (and see [section 385(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832950)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 4(2B) heading: inserted (with effect on 1 April 2005), on 6 October 2009, by [section 736(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 4(2B): inserted (with effect on 1 April 2005), on 6 October 2009, by [section 736(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 4 list of defined terms **market value**: inserted (with effect on 1 April 2005), on 6 October 2009, by [section 736(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 4 list of defined terms **share**: inserted (with effect on 1 April 2005), on 6 October 2009, by [section 736(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 4 list of defined terms **shareholder**: inserted (with effect on 1 April 2005), on 6 October 2009, by [section 736(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178985) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 4 list of defined terms **wholly-owned group of companies**: inserted (with effect on 1 April 2006), on 30 March 2017, by [section 385(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832950) (and see [section 385(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832950)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -2078,7 +2083,7 @@ arrangement , close company , company , market value , pay , services , share , 
 - (b) the distribution is a deduction under section [HF 1](#DLM263935) (Profits of mutual associations in respect of transactions with members) or any other provision of this Act; and
 - (c) the company does not choose to treat the distribution as a dividend under section [ME 35](#DLM268192) (Co-operative company may make annual determination to attach imputation credit to certain distributions).
 
-arrangement , associated person , company , co-operative company deduction, share , shareholder , statutory producer board , transfer of value , trustee
+arrangement, associated person, company, co-operative company deduction, share, shareholder, statutory producer board, transfer of value, trustee
 
 1994 No 164 s CF 2(1)(g), (k), (l), (2), (7)
 
@@ -2101,7 +2106,7 @@ arrangement , associated person , company , co-operative company deduction, shar
 
 (2) The amount of the dividend is the money or money's worth offered as an alternative, minus any resident withholding tax payable in relation to the dividend.
 
-amount , bonus issue in lieu , dividend , pay , resident withholding tax
+amount, bonus issue in lieu, dividend, pay, resident withholding tax
 
 1994 No 164 s CF 2(1)(f), (6)(a)
 
@@ -2130,7 +2135,7 @@ amount , bonus issue in lieu , dividend , pay , resident withholding tax
 
 (3) The amount of the dividend is the amount chosen by the company.
 
-amount , bonus issue , bonus issue in lieu , Commissioner , company , dividend , notice
+amount, bonus issue, bonus issue in lieu, Commissioner, company, dividend, notice
 
 1994 No 164 ss CF 2(1)(f), (6)(b), CF 8
 
@@ -2152,7 +2157,7 @@ amount , bonus issue , bonus issue in lieu , Commissioner , company , dividend ,
 
 (2) The amount of the dividend is the value of the money or property.
 
-dividend , foreign company , unit holder , unit trust
+dividend, foreign company, unit holder, unit trust
 
 <details><summary>Amendment history</summary>
 
@@ -2172,7 +2177,7 @@ dividend , foreign company , unit holder , unit trust
 
 (2) The amount of the dividend is the value of the money or property in which a beneficial interest would have vested in the unit holder if the bonus issue had not been made.
 
-bonus issue , dividend , foreign company , unit holder , unit trust
+bonus issue, dividend, foreign company, unit holder, unit trust
 
 <details><summary>Amendment history</summary>
 
@@ -2204,7 +2209,7 @@ bonus issue , dividend , foreign company , unit holder , unit trust
 
 (5) Section [CD 24](#DLM246588) means that a payment that corresponds to a notional distribution may not be a dividend.
 
-amount , co-operative company , dividend , imputation credit , statutory producer board
+amount, co-operative company, dividend, imputation credit, statutory producer board
 
 1994 No 164 s CF 2(1)(l)
 
@@ -2231,7 +2236,7 @@ amount , co-operative company , dividend , imputation credit , statutory produce
 - (b) Part [M](#DLM266829) (Tax payments); or
 - (c) Part [N](#DLM269732) (Withholding taxes and taxes on income of others).
 
-amount , dividend , dividend withholding payment credit , imputation credit , tax
+amount, dividend, dividend withholding payment credit, imputation credit, tax
 
 1994 No 164 s CF 6(1)
 
@@ -2273,7 +2278,7 @@ amount , dividend , dividend withholding payment credit , imputation credit , ta
 - (b) a trustee or a manager of a group investment fund that derives category A income; or
 - (c) a person nominated by the trustee or the manager of the group investment fund.
 
-amount , cancellation , dividend , dividend withholding payment credit , imputation credit , pay , tax , unit trust , unit trust manager
+amount, cancellation, dividend, dividend withholding payment credit, imputation credit, pay, tax, unit trust, unit trust manager
 
 1994 No 164 s CF 7A
 
@@ -2300,7 +2305,7 @@ amount , cancellation , dividend , dividend withholding payment credit , imputat
 
 (4) In this section, **imputation credit** includes a dividend with-holding payment credit.
 
-amount , credit transfer notice , dividend , dividend withholding payment credit , imputation credit , original share , share-lending arrangement , share supplier , share user
+amount, credit transfer notice, dividend, dividend withholding payment credit, imputation credit, original share, share-lending arrangement, share supplier, share user
 
 <details><summary>Amendment history</summary>
 
@@ -2334,7 +2339,7 @@ total tax paid – earlier reductions.
 - (a) **total tax paid** is the total amount of income tax on income of the company that the person has paid in the country by the time that the person derives the dividend:
 - (b) **earlier reductions** is the total amount of reductions under this section that, by the time that the person derives the dividend, have affected other dividends derived by the person from the company.
 
-branch equivalent method , Commissioner , company , controlled foreign company , dividend , FIF income or loss , foreign company , foreign investment fund , income , income tax
+branch equivalent method, Commissioner, company, controlled foreign company, dividend, FIF income or loss, foreign company, foreign investment fund, income, income tax
 
 <details><summary>Amendment history</summary>
 
@@ -2357,7 +2362,7 @@ branch equivalent method , Commissioner , company , controlled foreign company ,
 - (a) the company paying the dividend was entitled to deduct the tax from the dividend; and
 - (b) the person was not personally liable to pay the tax.
 
-amount , company , dividend , double tax agreement , income tax , New Zealand , pay , tax
+amount, company, dividend, double tax agreement, income tax, New Zealand, pay, tax
 
 1994 No 164 ss CF 6(2), CF 7
 
@@ -2388,9 +2393,9 @@ amount , company , dividend , double tax agreement , income tax , New Zealand , 
 
 (4) In this section, **non-executive director** means a person whose only services to the company as an employee are the formal statutory obligations.
 
-company , director , dividend , employee , fringe benefit , non-executive director , shareholder , unclassified benefit
+company, director, dividend, employee, fringe benefit, non-executive director, shareholder, unclassified benefit
 
-1994 No 164 ss CF 2(1A), CI 2A(1), (2), OB 1 **non-executive director shareholder**
+1994 No 164 ss CF 2(1A), CI 2A(1), (2), OB 1**non-executive director shareholder**
 
 <a id="DLM246522"></a>
 
@@ -2415,7 +2420,7 @@ company , director , dividend , employee , fringe benefit , non-executive direct
 
 (4) The dividend of a person who has ceased to be a New Zealand resident is treated as being derived while the person is a New Zealand resident.
 
-accounting period , amount , attributed repatriation , CFC , company , dividend , exempt income , income , interest , New Zealand resident , pay
+accounting period, amount, attributed repatriation, CFC, company, dividend, exempt income, income, interest, New Zealand resident, pay
 
 1994 No 164 ss CF 2(16), CG 8(13)
 
@@ -2574,7 +2579,7 @@ amount , associated person , available subscribed capital , cancellation , Commi
 - (a) the company is not resident in New Zealand; and
 - (b) the relevant shareholder cannot obtain sufficient information to calculate the actual available subscribed capital per share using the relevant rule.
 
-available subscribed capital , cancellation , foreign company , ordering rule , resident in New Zealand , share , shareholder , shares of the same class , slice rule
+available subscribed capital, cancellation, foreign company, ordering rule, resident in New Zealand, share, shareholder, shares of the same class, slice rule
 
 1994 No 164 ss CF 3(2)(b), OB 1 **available subscribed capital per share**, **available subscribed capital per share cancelled**
 
@@ -2596,9 +2601,9 @@ available subscribed capital , cancellation , foreign company , ordering rule , 
   - (iii) section [GB 1(3)](#DLM263126) (Agreements purporting to alter incidence of tax to be void); and
 - (b) gives rise to an imputation credit account debit under section [ME 5(1)(c)](#DLM267574) and [(2)(c)](#DLM267574) (Debits arising to imputation credit account).
 
-amount , available subscribed capital , company , dividend , imputation credit account , on-market cancellation , ordering rule , pay , share
+amount, available subscribed capital, company, dividend, imputation credit account, on-market cancellation, ordering rule, pay, share
 
-1994 No 164 ss CF 3(1)(e), (f), OB 1 **available subscribed capital**
+1994 No 164 ss CF 3(1)(e), (f), OB 1**available subscribed capital**
 
 <details><summary>Amendment history</summary>
 
@@ -2649,7 +2654,7 @@ amount , available subscribed capital , company , dividend , imputation credit a
 
 (6) No imputation penalty tax is imposed under section [140B](../1994/166-tax-administration-act-1994.md#DLM356183) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (nor any late payment penalty imposed under that Act in relation to the imputation penalty tax) if it would not have arisen had subsection [(5)](#DLM246562) applied only with effect from the date of cancellation or first anniversary (depending on which first causes subsection [(2)](#DLM246562) to apply).
 
-agent , amount , arrangement , associated person , available subscribed capital , cancellation , company , co-operative company , dividend , imputation credit account , imputation penalty tax , New Zealand , on-market cancellation , ordering rule , pay , pro rata cancellation , recognised exchange , share , shareholder
+agent, amount, arrangement, associated person, available subscribed capital, cancellation, company, co-operative company, dividend, imputation credit account, imputation penalty tax, New Zealand, on-market cancellation, ordering rule, pay, pro rata cancellation, recognised exchange, share, shareholder
 
 1994 No 164 s CF 3(1)(d), (da), (3), (3A)
 
@@ -2685,7 +2690,7 @@ agent , amount , arrangement , associated person , available subscribed capital 
 
 (4) An amount that is not a dividend as a result of subsection [(3)](#DLM246564) is nevertheless treated as a return of capital for the purposes of the capital limitation.
 
-amount , available capital distribution amount , available subscribed capital , capital limitation , company , dividend , emigrating company , levy , liquidation , ordering rule , pay , share , shareholder , statutory producer board
+amount, available capital distribution amount, available subscribed capital, capital limitation, company, dividend, emigrating company, levy, liquidation, ordering rule, pay, share, shareholder, statutory producer board
 
 1994 No 164 s CF 3(1)(c), (i), (4)
 
@@ -2747,7 +2752,7 @@ amount , available capital distribution amount , available subscribed capital , 
 - (b) for the purposes of determining the extent to which a person, other than the parent company, has a voting interest or market value interest of more than 10% in the associated company, the look-through rules in sections [OD 3(3)(d)](#DLM276588) (Voting interests) and [OD 4(3)(d)](#DLM276589) (Market value interests) do not apply to treat a voting interest or market value interest of the first company or the parent company in the associated company as held by their respective shareholders or anyone else; and
 - (c) a zero voting interest is not a voting interest and a zero market value interest is not a market value interest.
 
-amount , assessable income , associated person , company , dividend , dividend withholding payment , loan , market value circumstance , market value interest , non-resident withholding income , shareholder , tax year , transfer of value , trustee , voting interest
+amount, assessable income, associated person, company, dividend, dividend withholding payment, loan, market value circumstance, market value interest, non-resident withholding income, shareholder, tax year, transfer of value, trustee, voting interest
 
 1994 No 164 s CF 2(13)-(14)
 
@@ -2764,7 +2769,7 @@ amount , assessable income , associated person , company , dividend , dividend w
 
 When section [ED 2](#DLM254647) (Transfers of certain excepted financial arrangements within wholly-owned groups) applies to a transfer of an excepted financial arrangement within a whollyowned group of companies, the transfer does not give rise to a dividend.
 
-dividend , excepted financial arrangement , wholly-owned group of companies
+dividend, excepted financial arrangement, wholly-owned group of companies
 
 1994 No 164 s EE 14(4)
 
@@ -2774,7 +2779,7 @@ dividend , excepted financial arrangement , wholly-owned group of companies
 
 A non-taxable bonus issue is not a dividend.
 
-dividend , non-taxable bonus issue
+dividend, non-taxable bonus issue
 
 1994 No 164 s CF 3(1)(a)
 
@@ -2804,7 +2809,7 @@ dividend , non-taxable bonus issue
   - (ii) greater than the shareholder price, for the issue of a share under the shareholder right; and
 - (d) the distribution is from the amount of the payment that does not increase the company's available subscribed capital.
 
-available subscribed capital , bonus issue in lieu , company , consideration , dividend , share , shareholder
+available subscribed capital, bonus issue in lieu, company, consideration, dividend, share, shareholder
 
 <details><summary>Amendment history</summary>
 
@@ -2820,7 +2825,7 @@ available subscribed capital , bonus issue in lieu , company , consideration , d
 
 If money or property of a unit trust is a dividend under section [CD 7B](#DLM246189) for a unit holder, a transfer to the unit holder of the legal interest in the money or property is not a dividend.
 
-dividend , unit holder , unit trust
+dividend, unit holder, unit trust
 
 <details><summary>Amendment history</summary>
 
@@ -2843,7 +2848,7 @@ dividend , unit holder , unit trust
 - (a) whose constitution provides that every registered shareholder is entitled to the use of a specific residential property in New Zealand owned by the company; and
 - (b) whose only significant assets are residential properties available for use by specific shareholders and funds reserved for meeting the company's costs.
 
-company , dividend , flat-owning company , New Zealand , shareholder
+company, dividend, flat-owning company, New Zealand, shareholder
 
 1994 No 164 s CF 2(1)(e), (21)
 
@@ -2859,7 +2864,7 @@ company , dividend , flat-owning company , New Zealand , shareholder
 
 (2) An amount that is employment income under section [CE 1(c)](#DLM247440) (Amounts derived in connection with employment) is not a dividend.
 
-amount , dividend , employment income , FBT rules , fringe benefit , fringe benefit tax
+amount, dividend, employment income, FBT rules, fringe benefit, fringe benefit tax
 
 1994 No 164 s CF 3(1)(g), (h)
 
@@ -2889,7 +2894,7 @@ amount , dividend , employment income , FBT rules , fringe benefit , fringe bene
 
 (3) An amount that is not a dividend as a result of this section is nevertheless treated as a return of capital for the purposes of the capital limitation.
 
-amount , capital limitation , Commissioner , co-operative company , dividend , levy , member , pay , produce transactions , producer board , shareholder , statutory producer board , tax year
+amount, capital limitation, Commissioner, co-operative company, dividend, levy, member, pay, produce transactions, producer board, shareholder, statutory producer board, tax year
 
 1994 No 164 s CF 3(1)(ia), (j), (4)
 
@@ -2938,7 +2943,7 @@ amount , capital limitation , Commissioner , co-operative company , dividend , l
 
 (6) The election applies for distributions in the income year referred to in subsection [(5)](#DLM246590) and for distributions in later income years.
 
-company , co-operative company , resident in New Zealand , shareholder
+company, co-operative company, resident in New Zealand, shareholder
 
 <details><summary>Amendment history</summary>
 
@@ -2956,7 +2961,7 @@ An amount derived by an amalgamated company on a qualifying amalgamation from an
 - (a) the amalgamated company acquiring property of the amalgamating company; or
 - (b) the amalgamated company being relieved of an obligation owed to the amalgamating company.
 
-amalgamated company , amalgamating company , amalgamation , amount , dividend , qualifying amalgamation
+amalgamated company, amalgamating company, amalgamation, amount, dividend, qualifying amalgamation
 
 1994 No 164 s CF 5(a)
 
@@ -2989,7 +2994,7 @@ amalgamated company , amalgamating company , amalgamation , amount , dividend , 
 - (a) the person is a portfolio investment entity, an entity eligible to be a portfolio investment entity, or a life insurance company; and
 - (b) the FIF is a foreign investment vehicle.
 
-amount , attributing interest , company , comparative value method , cost method , deemed rate of return method , direct income interest , dividend , fair dividend rate method , FIF income, foreign investment fund foreign investment vehicle , life insurance , liquidation , loss , pay , portfolio investment entity
+amount , attributing interest , company , comparative value method , cost method , deemed rate of return method, direct income interest , dividend , fair dividend rate method, FIF income, foreign investment fund foreign investment vehicle , life insurance , liquidation , loss , pay , portfolio investment entity
 
 1994 No 164 s CF 3(1)(k)
 
@@ -3041,7 +3046,7 @@ value from company – value from person.
 
 (3) This section is overridden by sections [CD 28 to CD 31](#DLM246809).
 
-amount , company , dividend , shareholder , transfer of value
+amount, company, dividend, shareholder, transfer of value
 
 1994 No 164 s CF 2(1)(c)-(e)
 
@@ -3138,7 +3143,7 @@ amount , company , dividend , shareholder , transfer of value
 - (a) section [CD 39(11)](#DLM247411) applies, meaning that the loan is disregarded for the accounting period; or
 - (b) section [CZ 10(4)](#DLM250074) (Transitional relief for calculation of attributed repatriation dividends: 2 July 1992) applies, meaning that the loan is effectively disregarded for the accounting period.
 
-accounting period , amount , attributed repatriation , CFC , Commissioner , company , dividend , employee , extra pay , FBT rules , fringe benefit , fringe benefit tax , income , income year , interest , loan , New Zealand , New Zealand repatriation amount , notice , notify , NRWT rules , pay , PAYE rules , prescribed rate of interest , quarter , return of income , RWT rules , shareholder , tax deduction , tax year , variable principal debt instrument
+accounting period, amount, attributed repatriation, CFC, Commissioner, company, dividend, employee, extra pay, FBT rules, fringe benefit, fringe benefit tax, income, income year, interest, loan, New Zealand, New Zealand repatriation amount, notice, notify, NRWT rules, pay, PAYE rules, prescribed rate of interest, quarter, return of income, RWT rules, shareholder, tax deduction, tax year, variable principal debt instrument
 
 1994 No 164 s CF 2(11), (12), (19)
 
@@ -3181,7 +3186,7 @@ accounting period , amount , attributed repatriation , CFC , Commissioner , comp
 - (a) the imputation credit account of the company; or
 - (b) if the shareholder is an imputation credit account company or dividend withholding payment account company, the imputation credit account or dividend withholding payment account of the shareholder.
 
-assessment , Commissioner , company , dividend , dividend withholding payment , dividend withholding payment account , dividend withholding payment account company , dividend withholding payment rules , dividend withholding payment credit , dividend withholding payment penalty tax , imputation credit , imputation credit account , imputation credit account company , imputation rules , income tax , non-resident withholding tax , notice , NRWT rules , resident withholding tax , RWT rules , shareholder
+assessment, Commissioner, company, dividend, dividend withholding payment, dividend withholding payment account, dividend withholding payment account company, dividend withholding payment rules, dividend withholding payment credit, dividend withholding payment penalty tax, imputation credit, imputation credit account, imputation credit account company, imputation rules, income tax, non-resident withholding tax, notice, NRWT rules, resident withholding tax, RWT rules, shareholder
 
 1994 No 164 s CF 2(8)
 
@@ -3231,7 +3236,7 @@ assessment , Commissioner , company , dividend , dividend withholding payment , 
 
 (6) Subsection [(1)](#DLM246815) also applies to the repayment of an amount treated as a dividend under section 4(1)(b) of the Income Tax Act 1976 (as it applied before 1 April 1992 to give the Commissioner a discretion to treat loans as dividends), as if the amount repaid were a released amount that is repaid.
 
-amount , assessment , close company , Commissioner , company , dividend , notice , pay , shareholder , tax
+amount, assessment, close company, Commissioner, company, dividend, notice, pay, shareholder, tax
 
 1994 No 164 s CF 2(9), (10)
 
@@ -3264,7 +3269,7 @@ amount , assessment , close company , Commissioner , company , dividend , notice
 
 (4) Any necessary adjustments must have been made to the accounts of the company and the recipient for the additional consideration or refund.
 
-amount , company , dividend , pay
+amount, company, dividend, pay
 
 1994 No 164 s CF 2(9A)
 
@@ -3348,6 +3353,31 @@ amount , company , dividend , pay
 (10) If subsection [(9)](#DLM246820) applies, the subscriptions amount does not include the amount received to the extent to which it is more than the total available subscribed capital per share, calculated under the slice rule and calculated after deducting any ineligible capital amount described in subsections [(13)](#DLM246820) and [(14)](#DLM246820) of the shares in the other company at the date on which the amount is received.
 
 **Subscriptions amount: company share capital reorganisation**
+
+**When subsection (10D) applies**
+
+(10B) Subsection (10D) applies for a company (the **calculation company**) for which the calculation in subsection (1) is being performed if—
+
+- (a) [section EW 46B(1)(a) or (b)](#DLM7216309) (Consideration when debt forgiven within economic group) applies to a creditor and debtor that are in the same wholly-owned group of companies as the calculation company; and
+- (b) the creditor is a non-resident company; and
+- (c) [section EW 46B(3)](#DLM7216309) does not apply; and
+- (d) the calculation company is the debtor, or the calculation company holds, before [section OD 3](#DLM276588) or [OD 4](#DLM276589) (which relate to voting interests and market value interests) is applied to the calculation company, voting interests or, if a market value exists for a company that is part of the wholly-owned group of companies, market value interests, in the debtor.
+
+**When subsection (10D) applies**
+
+(10C) Subsection (10D) also applies if [section EW 46B(1)(c)](#DLM7216309) applies to a creditor or single creditor group under that section, and the company for which the calculation in subsection (1) is being performed (the **calculation company**)—
+
+- (a) is the creditor’s debtor, to whom [section EW 46B(1)(c)](#DLM7216309) applies:
+- (b) has, before the application of [section OD 3](#DLM276588) or [OD 4](#DLM276589), either voting interests in the creditor’s debtor, to whom section EW 46B(1)(c) applies or market value interests in the creditor’s debtor, to whom [section EW 46B(1)(c)](#DLM7216309) applies, if a market value circumstance exists for the debtor.
+
+**Subscriptions amount: debt forgiven within economic group**
+
+(10D) For the calculation company, the subscriptions amount is treated as including the amount of debt to which [section EW 46B(5)](#DLM7216309) applies for the creditor, for the class of shares that the creditor has the most voting interests for, or, if the creditor is the single creditor group under section EW 46B(1)(c), for the class of shares that a member of the group has the most voting interests for. The maximum subscriptions amount included for an amount of debt for a calculation company is,—
+
+- (a) if the calculation company is the debtor, the amount of debt:
+- (b) if the calculation company is not the debtor, the amount of debt multiplied by 1 of the following interests, determined before the application of [section OD 3](#DLM276588) or [OD 4](#DLM276589):
+  - (i) the calculation company’s voting interests in the creditor’s debtor; or
+  - (ii) the calculation company’s market value interest in the creditor’s debtor, if there is a market value circumstance.
 
 (11) Subsection [(12)](#DLM246820) applies if a company receives an amount for the issue of shares in the class in the form of—
 
@@ -3457,16 +3487,23 @@ cancelled shares x asc per share.
 - (a) the amount was credited to a share premium account in the company's books; and
 - (b) the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-amalgamated company , amalgamating company , amalgamation , amount , associated person , available subscribed capital , bonus issue , bonus issue in lieu , cancellation , common market value interest , common voting interest , company , consideration , controlled foreign company , dividend , dividend withholding payment , dividend withholding payment credit , dividend withholding payment ratio , exempt income , fully credited , grey list , group investment fund , imputation credit , imputation ratio , Maori authority , New Zealand , on-market cancellation , pay , qualifying share premium , share , shareholder , shares of the same class , slice rule , superannuation fund , tax year , taxable bonus issue , taxable income
+amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, dividend withholding payment, dividend withholding payment credit, dividend withholding payment ratio, exempt income, fully credited, grey list, group investment fund, imputation credit, imputation ratio, Maori authority, market value circumstance, market value interest, New Zealand, non-resident company, on-market cancellation, pay, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest
 
 1994 No 164 ss CF 3(2)(a), (14), CF 4, OB 1 **available subscribed capital**, **fully credited**, **ineligible capital amount**, **qualifying share premium**, **transitional capital amount**
 
 <details><summary>Amendment history</summary>
 
+- Section CD 32(10B): inserted (with effect on 1 April 2005), on 30 March 2017, by [section 386(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832951) (and see [section 386(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832951)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32(10C): inserted (with effect on 1 April 2005), on 30 March 2017, by [section 386(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832951) (and see [section 386(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832951)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32(10D): inserted (with effect on 1 April 2005), on 30 March 2017, by [section 386(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832951) (and see [section 386(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832951)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Subsection (15) (excluding the heading) was substituted, as from 1 April 2005, by section [11(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368832) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
-- Subsection (15B) was inserted, as from 3 April 2006, by section [11(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368832) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+- Subsection (15B) was inserted, as from 3 April 2006, by section [11(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368832)Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Section CD 32(26)(b): amended (with effect from 1 October 2007), on 19 December 2007, by [section 12](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171724) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 32 list of defined terms **consideration**: inserted (with effect on 25 February 2008), on 6 October 2009, by [section 740](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178987) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 32 list of defined terms **market value circumstance**: inserted (with effect on 1 April 2005), on 30 March 2017, by [section 386(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832951) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32 list of defined terms **market value interest**: inserted (with effect on 1 April 2005), on 30 March 2017, by [section 386(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832951) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32 list of defined terms **non-resident company**: inserted (with effect on 1 April 2005), on 30 March 2017, by [section 386(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832951) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 32 list of defined terms **voting interest**: inserted (with effect on 1 April 2005), on 30 March 2017, by [section 386(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832951) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -3535,9 +3572,20 @@ This subsection is overridden by subsection [(6)](#DLM246850).
 - (a) the amalgamating company ceases to exist on the amalgamation; and
 - (b) the amalgamating company's capital gain amount was available for distribution at the time and was not distributed to anyone other than the amalgamated company.
 
+**Capital gain amount: consideration when debt forgiven within economic group**
+
+(8B) The amount of a debt that [section EW 46B](#DLM7216309) (Consideration when debt forgiven within economic group) applies to does not give rise to a capital gain amount if [section CD 32(10D)](#DLM246820) does not apply to it.
+
 **Capital losses amount: when capital losses arise**
 
-(9) For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration less than the cost of the property to the company. The capital loss amount is the deficit.
+(9) For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration that is less than—
+
+- (a) the adjusted tax value of the property at the date of disposal, if the property is an item of depreciable property; or
+- (b) the cost of the property to the company at the date of disposal, if the property is not an item of depreciable property.
+
+**Capital loss amount**
+
+(9B) The capital loss amount for a disposal referred to in subsection (9) is equal to the deficit referred to in that subsection for the disposal.
 
 **Capital losses amount: company existing before 1 April 1988**
 
@@ -3605,7 +3653,7 @@ This subsection is overridden by subsection [(6)](#DLM246850).
 
 (18) In this section, **capital property** means property of the company that is not revenue account property.
 
-amalgamated company , amalgamating company , amalgamation , amount , available capital distribution amount , available subscribed capital , bonus issue , capital property , close company , company , dividend , income , liquidation , nominee , non-taxable bonus issue , ordering rule , pay , related person , relative , resident in New Zealand , revenue account property , share , shareholder , tax year , trustee
+amalgamated company, amalgamating company, amalgamation, amount, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, deduction, depreciation loss, dividend, income, liquidation, nominee, non-taxable bonus issue, ordering rule, pay, related person, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee
 
 1994 No 164 ss CF 3(2)(b), (6)-(12), (14) **excess return amount**, CF 5(b), OB 1 **capital gain amount**
 
@@ -3613,6 +3661,9 @@ amalgamated company , amalgamating company , amalgamation , amount , available c
 
 - Subsection (2)(c) was amended, as from 1 April 2005, by section [12(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368833) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting “capital gain amounts available” for “capital gain available” with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (7)(b) was substituted, as from 1 April 2005, by section [12(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368833) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+- Section CD 33(8B): inserted (with effect on 1 April 2005), on 30 March 2017, by [section 387(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832952) (and see [section 387(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832952)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 33(9): replaced (with effect on 1 April 2005), on 30 March 2017 (applying for the 2005–06 and later income years), by [section 387(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832952) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 33(9B): inserted (with effect on 1 April 2005), on 30 March 2017 (applying for the 2005–06 and later income years), by [section 387(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832952) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 33(11): amended (with effect on 1 April 2005), on 7 December 2009, by [section 149](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226674) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Subsection (16)(a) was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “spouse or civil union partner” for “spouse”.
 - Subsection (16)(a) was amended, as from 1 April 2007, by section [3(2)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “spouse, civil union partner or de facto partner” for “spouse or civil union partner”.
@@ -3622,6 +3673,8 @@ amalgamated company , amalgamating company , amalgamation , amount , available c
 - Subsection (16)(d) was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “a child of their spouse or civil union partner” for “their spouse's child”.
 - Subsection (16)(d) was amended, as from 1 April 2007, by section [3(2)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “spouse, civil union partner or de facto partner” for “spouse or civil union partner”.
 - Subsection (16)(d) was amended, as from 1 April 2007, by section [3(2)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “a child of their spouse, civil union partner or de facto partner” for “a child of their spouse or civil union partner”.
+- Section CD 33 list of defined terms **deduction**: inserted (with effect on 1 April 2005), on 30 March 2017, by [section 387(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832952) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 33 list of defined terms **depreciation loss**: inserted (with effect on 1 April 2005), on 30 March 2017, by [section 387(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832952) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -3655,7 +3708,7 @@ amalgamated company , amalgamating company , amalgamation , amount , available c
 - (c) **days** is the number of days in the accounting period during which the person is a New Zealand resident who is not a transitional resident:
 - (d) **days in accounting period** is the number of days in the accounting period.
 
-accounting period , amount , attributed repatriation , CFC , income , interest , New Zealand repatriation amount , New Zealand resident , transitional resident
+accounting period, amount, attributed repatriation, CFC, income, interest, New Zealand repatriation amount, New Zealand resident, transitional resident
 
 1994 No 164 s CG 8(1)
 
@@ -3666,7 +3719,7 @@ accounting period , amount , attributed repatriation , CFC , income , interest ,
 - Subsection (2) formula was substituted, as from 1 October 2005, by section [13(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section [13(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) and [(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) of that Act as to the application of this amendment.
 - Subsection (3) was inserted, as from 1 October 2005, by section [13(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section [13(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) and [(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) of that Act as to the application of this amendment.
 - The list of defined terms was amended, as from 1 October 2005, by section [13(4)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “New Zealand resident” with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section [13(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) and [(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) of that Act as to the application of this amendment.
-- The list of defined terms was amended, as from 1 October 2005, by section [13(4)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “transitional resident” with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section [13(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) and [(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) of that Act as to the application of this amendment.
+- The list of defined terms was amended, as from 1 October 2005, by section [13(4)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834)Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “transitional resident” with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section [13(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) and [(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368834) of that Act as to the application of this amendment.
 
 </details>
 
@@ -3695,7 +3748,7 @@ closing New Zealand property – opening New Zealand property.
 
 (4) The New Zealand repatriation amount can never be more than the unrepatriated income balance of the CFC for the accounting period, calculated under section [CD 41](#DLM247419).
 
-accounting period , amount , CFC , New Zealand , New Zealand repatriation amount
+accounting period, amount, CFC, New Zealand, New Zealand repatriation amount
 
 1994 No 164 s CG 8(2)
 
@@ -3729,9 +3782,9 @@ tangible property + associated party equity + associated party debt.
 
 (4) There are specific calculation rules in sections [CD 37 to CD 40](#DLM247404), which apply, despite anything in this section, when the amount of New Zealand property is being calculated.
 
-amount , associated person , CFC , company , financial arrangement , New Zealand , New Zealand resident , resident in New Zealand , share
+amount, associated person, CFC, company, financial arrangement, New Zealand, New Zealand resident, resident in New Zealand, share
 
-1994 No 164 s CG 8(3), (5), (14) **tangible property**
+1994 No 164 s CG 8(3), (5), (14)**tangible property**
 
 <a id="DLM247404"></a>
 
@@ -3777,9 +3830,9 @@ amount , associated person , CFC , company , financial arrangement , New Zealand
   - (ii) associated at the time with the CFC; and
   - (iii) not a company in which the CFC holds at the time shares that are excluded from the New Zealand repatriation amount measurement by section [CD 38(1)](#DLM247409).
 
-accounting period , associated person , business , CFC , company , deduction , depreciation loss , New Zealand , New Zealand repatriation amount , New Zealand resident , share , trading stock
+accounting period, associated person, business, CFC, company, deduction, depreciation loss, New Zealand, New Zealand repatriation amount, New Zealand resident, share, trading stock
 
-1994 No 164 s CG 8(6), (14) **qualified transitory property**
+1994 No 164 s CG 8(6), (14)**qualified transitory property**
 
 <details><summary>Amendment history</summary>
 
@@ -3808,7 +3861,7 @@ accounting period , associated person , business , CFC , company , deduction , d
 
 (2) If any shares or options are not denominated in New Zealand dollars, the cost is calculated by converting the amount in the relevant foreign currency at the rate of exchange applying on the date the shares or options were acquired.
 
-associated person , business , CFC , company , New Zealand , New Zealand resident , New Zealand repatriation amount , share , wholly-owned group of companies
+associated person, business, CFC, company, New Zealand, New Zealand resident, New Zealand repatriation amount, share, wholly-owned group of companies
 
 1994 No 164 s CG 8(7)
 
@@ -3888,7 +3941,7 @@ associated person , business , CFC , company , New Zealand , New Zealand residen
 - (b) the second financial arrangement is a substitute, in whole or part, for the first financial arrangement; and
 - (c) the second financial arrangement was entered into with a purpose of ensuring that subsections [(11)](#DLM247411) and [(12)](#DLM247411) apply.
 
-accounting period , amount , associated person , attributed repatriation , branch equivalent income , CFC , Commissioner , dividend , dividend withholding payment , dividend withholding payment penalty tax , financial arrangement , financial arrangements rules , income interest , income tax , interest , loss , maturity , New Zealand , New Zealand repatriation amount , pay , year
+accounting period, amount, associated person, attributed repatriation, branch equivalent income, CFC, Commissioner, dividend, dividend withholding payment, dividend withholding payment penalty tax, financial arrangement, financial arrangements rules, income interest, income tax, interest, loss, maturity, New Zealand, New Zealand repatriation amount, pay, year
 
 1994 No 164 ss CF 2(17), (18), CG 8(8)
 
@@ -3928,7 +3981,7 @@ accounting period , amount , associated person , attributed repatriation , branc
 
 (4) For the purposes of calculating the CFC's New Zealand repatriation amount, it is treated as if it still held the property at the end of the transfer period.
 
-accounting period , associated person , attributed repatriation , CFC , New Zealand repatriation amount , New Zealand resident , return of income
+accounting period, associated person, attributed repatriation, CFC, New Zealand repatriation amount, New Zealand resident, return of income
 
 1994 No 164 s CG 8(4), (10)
 
@@ -3958,7 +4011,7 @@ shareholders' funds – available subscribed capital – previous New Zealand re
 
 (3) The unrepatriated income balance can never be negative.
 
-accounting period , assessment , available subscribed capital , bonus issue , CFC , generally accepted accounting practice , New Zealand repatriation amount , resident in New Zealand , resident of New Zealand , tax year
+accounting period, assessment, available subscribed capital, bonus issue, CFC, generally accepted accounting practice, New Zealand repatriation amount, resident in New Zealand, resident of New Zealand, tax year
 
 1994 No 164 s CG 8(11)
 
@@ -4012,7 +4065,7 @@ accounting period , assessment , available subscribed capital , bonus issue , CF
 
 (7) This section is overridden by section [FC 3](#DLM261399) (Share dealing).
 
-amount , cancellation , company dividend , dividend withholding payment, dividend withholding payment credit , exempt income , imputation credit , income , income tax , share , tax year
+amount, cancellation, company dividend, dividend withholding payment, dividend withholding payment credit, exempt income, imputation credit, income, income tax, share, tax year
 
 1994 No 164 s CF 2(15)
 
@@ -4030,7 +4083,7 @@ amount , cancellation , company dividend , dividend withholding payment, dividen
 
 The amount of a replacement payment derived by a person under a returning share transfer is income of the person when it is paid to the person.
 
-income , pay , replacement payment , returning share transfer
+income, pay, replacement payment, returning share transfer
 
 <details><summary>Amendment history</summary>
 
@@ -4071,9 +4124,9 @@ income , pay , replacement payment , returning share transfer
 
 (2) For the purposes of this section and [section CX 24](#DLM249841) (Accommodation), **accommodation** means board or lodging, or the use of a house or living premises, or the use of part of a house or living premises.
 
-accommodation , amount , expenditure on account of an employee , extra pay , income , salary or wages , share purchase agreement
+accommodation, amount, expenditure on account of an employee, extra pay, income, salary or wages, share purchase agreement
 
-1994 No 164 ss CH 3, OB 1 **monetary remuneration**
+1994 No 164 ss CH 3, OB 1**monetary remuneration**
 
 <details><summary>Amendment history</summary>
 
@@ -4133,7 +4186,7 @@ accommodation , amount , expenditure on account of an employee , extra pay , inc
 
   ![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.15_ss.2_gph.20_v2.jpg)
 
-amount , associated person , employee , employer , non-resident , share , share purchase agreement , share purchase scheme , tax year , transitional resident
+amount, associated person, employee, employer, non-resident, share, share purchase agreement, share purchase scheme, tax year, transitional resident
 
 1994 No 164 s CH 2(2), (3) first proviso, second proviso
 
@@ -4174,7 +4227,7 @@ amount , associated person , employee , employer , non-resident , share , share 
 
 (4) If a share purchase agreement does not restrict an employee from transferring the shares under a relationship agreement, but the disposal of the shares by the person to whom the shares are transferred is restricted for a period that ends at least 8 years after the end of the tax year in which the employee would otherwise have received the benefit or after the death of the employee, then the restriction is treated as applying to the employee.
 
-employee , employer , matrimonial agreement , share , share purchase agreement , tax year , year
+employee, employer, matrimonial agreement, share, share purchase agreement, tax year, year
 
 1994 No 164 s CH 2(3)(a), (b), third proviso
 
@@ -4195,7 +4248,7 @@ The Commissioner may at any time adjust the previously determined value of a ben
 - (b) further consideration is required for the shares; or
 - (c) the shares are reacquired either without consideration or for a consideration no more than that paid by the employee.
 
-Commissioner , employee , share , share purchase agreement
+Commissioner, employee, share, share purchase agreement
 
 1994 No 164 s CH 2(4)
 
@@ -4274,7 +4327,7 @@ additional transport costs , associated person , close company contribution divi
 - (a) shares are treated as having been acquired on the date on which the right or option to buy them is exercised; and
 - (b) if shares or rights are acquired or transferred under an agreement by a trustee for the benefit of an employee to whom section [CE 2](#DLM247443) applies, the employee is treated as having acquired or transferred the shares or rights.
 
-convertible note , employee , share , trustee
+convertible note, employee, share, trustee
 
 1994 No 164 s CH 2(5), (6), (8)
 
@@ -4290,7 +4343,7 @@ convertible note , employee , share , trustee
 
 In sections [CE 1 to CE 4](#DLM247440), **share purchase agreement** means an agreement to sell or issue shares in a company to an employee that is entered into in connection with the employee's employment or service, whether or not an employment relationship exists when the employee receives a benefit under the agreement.
 
-company , employee , share , share purchase agreement
+company, employee, share, share purchase agreement
 
 1994 No 164 s CH 2(1), (7)
 
@@ -4312,7 +4365,7 @@ company , employee , share , share purchase agreement
 
 (3) The amount is allocated to the income year in which it is attributed.
 
-amount , income , income year
+amount, income, income year
 
 1994 No 164 ss CD 7, EN 8
 
@@ -4355,7 +4408,7 @@ amount , income , income year
 
 (5) For the purposes of subsection [(3)](#DLM247490), the sale of a business includes the sale of part of a business, if the part can be operated separately.
 
-amount , associated person , business , company , employee , income , share
+amount, associated person, business, company, employee, income, share
 
 1994 No 164 s CHA 1
 
@@ -4370,7 +4423,7 @@ An amount is income of a person if they derive it for—
 - (c) leaving a position; or
 - (d) loss of status.
 
-amount , income
+amount, income
 
 1994 No 164 s CHA 2
 
@@ -4394,7 +4447,7 @@ amount , income
 
 (2) An amount that is or would be derived under the policy is income of the person.
 
-amount , employee , employer , income , pay
+amount, employee, employer, income, pay
 
 <details><summary>Amendment history</summary>
 
@@ -4422,7 +4475,7 @@ amount , employee , employer , income , pay
 
 (2) An amount equal to the credit is income of the person in the income year, if the amount is not income under any other provision.
 
-income , income year , payment
+income, income year, payment
 
 <details><summary>Amendment history</summary>
 
@@ -4484,7 +4537,7 @@ income , income year , payment
 
 </details>
 
-accident compensation payment , amount , chief executive of the department currently responsible for administering the Social Security Act 1964 , education grant , income , income-tested benefit , living alone payment , New Zealand superannuation , pension , personal service rehabilitation payment , veteran's pension , year
+accident compensation payment, amount, chief executive of the department currently responsible for administering the Social Security Act 1964, education grant, income, income-tested benefit, living alone payment, New Zealand superannuation, pension, personal service rehabilitation payment, veteran's pension, year
 
 1994 No 164 s CC 1
 
@@ -4521,7 +4574,7 @@ accident compensation payment , amount , chief executive of the department curre
 
 (4) If the person ceases to carry on the business for which the specified suspensory loan was granted, an amount remitted that is allocated to a later income year is allocated to the income year in which the person ceases business.
 
-amount , business , income , income year , public authority
+amount, business, income, income year, public authority
 
 1994 No 164 s DC 2
 
@@ -4542,7 +4595,7 @@ amount , business , income , income year , public authority
 
 (2) In the circumstances described in subsection (1), the provisions of this Act applying to the taxation of the omitted withdrawal when the person derived the omitted withdrawal, and of the person’s interest in the foreign superannuation scheme for the period ending by 31 March 2014 in which the person had the interest, are overridden by section CZ 21B (Optional treatment of withdrawals from foreign superannuation schemes not included in return or assessed before 1 April 2014) of the Income Tax Act 2007.
 
-amount , assessable income , income , income year , return of income , superannuation fund
+amount, assessable income, income, income year, return of income, superannuation fund
 
 <details><summary>Amendment history</summary>
 
@@ -4568,7 +4621,7 @@ amount , assessable income , income , income year , return of income , superannu
 
 (2) The person is treated as having no FIF income or FIF loss from the interest for the period beginning with the start of the 2005–06 income year and ending with the finish of the 2007–08 income year.
 
-attributing interest , Commissioner , FIF income , FIF loss , foreign superannuation scheme , income year , pension , return of income
+attributing interest, Commissioner, FIF income, FIF loss, foreign superannuation scheme, income year, pension, return of income
 
 <details><summary>Amendment history</summary>
 
@@ -4586,7 +4639,7 @@ attributing interest , Commissioner , FIF income , FIF loss , foreign superannua
 
 An amount of depreciation recovery income that a person has is income of the person.
 
-amount , depreciation recovery income , income
+amount, depreciation recovery income, income
 
 <a id="DLM247621"></a>
 
@@ -4618,7 +4671,7 @@ amount , depreciation recovery income , income
 - (c) a liability is cancelled to the extent to which the person is released from it by a deed or agreement of composition with the person's creditors:
 - (d) a liability is cancelled to the extent to which it is irrecoverable or unenforceable through lapse of time.
 
-amount , deduction , dividend , income , income year , New Zealand
+amount, deduction, dividend, income, income year, New Zealand
 
 1994 No 164 ss CE 4(1), (2), IE 1(4)(d)
 
@@ -4635,7 +4688,7 @@ amount , deduction , dividend , income , income year , New Zealand
 
 An amount received by a person for a bad debt for which the person has been allowed a deduction is income of the person.
 
-amount , deduction , income
+amount, deduction, income
 
 1994 No 164 s CE 1(1)(d)
 
@@ -4659,7 +4712,7 @@ amount , deduction , income
 
 (3) The income is allocated to the income year in which the amount is recovered.
 
-amount , deduction , income year , loss
+amount, deduction, income year, loss
 
 1994 No 164 ss DJ 1(c), DJ 5(2), DJ 7, DJ 8(1), DL 1(6), (12), DL 4
 
@@ -4691,7 +4744,7 @@ amount , deduction , income year , loss
 
 (3) The income is allocated to the income year in which the amount is recovered or received.
 
-amount , deduction , employee , employer , employer's superannuation contribution , income , income year , superannuation scheme
+amount, deduction, employee, employer, employer's superannuation contribution, income, income year, superannuation scheme
 
 1994 No 164 s DF 3(3), (4)
 
@@ -4717,7 +4770,7 @@ amount , deduction , employee , employer , employer's superannuation contributio
 
 (3) The income is allocated to the income year in which the amount is received.
 
-amount , business , deduction , depreciation loss , income , income year , tax year , trading stock
+amount, business, deduction, depreciation loss, income, income year, tax year, trading stock
 
 1994 No 164 s EE 19
 
@@ -4758,14 +4811,14 @@ amount , business , deduction , depreciation loss , income , income year , tax y
 
 (4) The value of the excepted financial arrangements or share-lending right, calculated under section [ED 1](#DLM254637) (Valuation of excepted financial arrangements), is income of the person in the income year.
 
-excepted financial arrangement , income , income year , original share , revenue account property , share-lending right , share supplier , trading stock
+excepted financial arrangement, income, income year, original share, revenue account property, share-lending right, share supplier, trading stock
 
 1994 No 164 s EE 2(4)
 
 <details><summary>Amendment history</summary>
 
 - Subsection (1)(a) and (b) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
-- Subsection (1)(c) was amended, as from 1 July 2006, by section [20(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368858) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting “arrangements):” for “arrangements).”.
+- Subsection (1)(c) was  amended, as from 1 July 2006, by section [20(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368858)Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting “arrangements):” for “arrangements).”.
 - Subsection (1)(d) was inserted, as from 1 July 2006, by section [20(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368858) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4) was amended, as from 1 July 2006, by section [20(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368858) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting “arrangements or share-lending right,” for “arrangements,”.
 - The list of defined terms was amended, as from 1 July 2006, by section [20(3)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM368858) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting “original share”..
@@ -4786,7 +4839,7 @@ excepted financial arrangement , income , income year , original share , revenue
 
 (2) The unexpired amount is income of the person in the income year.
 
-amount , income , income year
+amount, income, income year
 
 1994 No 164 s EF 1(1)(b)
 
@@ -4802,7 +4855,7 @@ amount , income , income year
 
 (2) The unpaid amount is income of the person in the income year.
 
-amount , employment income , income , income year
+amount, employment income, income, income year
 
 1994 No 164 s EF 1(1)(b)
 
@@ -4820,7 +4873,7 @@ amount , employment income , income , income year
 
 (2) An amount quantified and allocated under section [EG 2(2)(a)](#DLM255944) or [(3)(a)](#DLM255944) (Adjustment for changes to accounting practice) is income of the person.
 
-amount , income
+amount, income
 
 1994 No 164 s EC 1
 
@@ -4846,7 +4899,7 @@ amount , income
 
 (3) The income is allocated to the income year in which the amount is calculated.
 
-amount , income , income year , taxable supply
+amount, income, income year, taxable supply
 
 1994 No 164 s ED 4(3)
 
@@ -4872,7 +4925,7 @@ amount , income , income year , taxable supply
 
 The amount of portfolio investor allocated income of a person who is an investor in a portfolio tax rate entity is income of the person in the income year that includes the end of the entity's income year for which the person is allocated the amount.
 
-income , income year , investor , portfolio investor allocated income , portfolio tax rate entity
+income, income year, investor, portfolio investor allocated income, portfolio tax rate entity
 
 <details><summary>Amendment history</summary>
 
@@ -4893,7 +4946,7 @@ income , income year , investor , portfolio investor allocated income , portfoli
 
 Attributed CFC income of a person is income.
 
-attributed CFC income , income
+attributed CFC income, income
 
 1994 No 164 s CG 1(a)
 
@@ -4931,7 +4984,7 @@ attributed CFC income , income
 
 (4) A person with an income interest of 10% or more in a CFC can also have dividend income under section [CD 13](#DLM246522) (Attributed repatriations from controlled foreign companies) to the extent to which any attributed repatriation is calculated for the person and the CFC under sections [CD 34 to CD 41](#DLM246878) (which relate to CFC attributed repatriation calculation rules).
 
-accounting period , attributed CFC income , attributed repatriation , attributing interest , branch equivalent income , branch equivalent method , CFC , distribution , dividend , FIF , FIF income , foreign company , grey list , income , income interest , income year , New Zealand resident , non-qualifying trust , taxable distribution , transitional resident
+accounting period, attributed CFC income, attributed repatriation, attributing interest, branch equivalent income, branch equivalent method, CFC, distribution, dividend, FIF, FIF income, foreign company, grey list, income, income interest, income year, New Zealand resident, non-qualifying trust, taxable distribution, transitional resident
 
 1994 No 164 ss CG 6(1)(a), CG 7(1), (6), CG 13(1), CG 21(2)(a)
 
@@ -4950,7 +5003,7 @@ accounting period , attributed CFC income , attributed repatriation , attributin
 
 The amount of attributed CFC income is calculated under the rules in sections [EX 18 to EX 20](#DLM258586) (which relate to the calculation of attributed CFC income or loss).
 
-amount , attributed CFC income
+amount, attributed CFC income
 
 ### Foreign investment fund income
 
@@ -4960,7 +5013,7 @@ amount , attributed CFC income
 
 FIF income of a person is income.
 
-FIF income , income
+FIF income, income
 
 1994 No 164 s CG 1(b)
 
@@ -4978,7 +5031,7 @@ FIF income , income
 - (b) at that time, the rights are an attributing interest in a FIF under sections [EX 30](#DLM258834) (Attributing interests in FIFs) and [EX 31](#DLM258836) (Direct income interests in FIFs); and
 - (c) at that time, the rights are not exempt from being an attributing interest in a FIF under any of—
   - (i) the CFC rules exemption in section [EX 32](#DLM258839) (CFC rules exemption):
-  - (ii) the grey list exemption in section [EX 33](#DLM258841) (Exemptions: direct income interests in FIF in grey list country):
+  - (ii) the grey list exemption in section [EX 33](#DLM258841)(Exemptions: direct income interests in FIF in grey list country):
   - (iib) the exemptions limited by income years in section [EX 33B](#DLM258847) (Exemptions limited by income years: shares in certain grey list companies):
   - (iic) the exemption for shares in a listed Australian company in section [EX 33C](#DLM258851) (Exemption: shares in listed Australian company):
   - (iid) the exemption for units in certain Australian unit trusts in section [EX 33D](#DLM258854) (Exemption: units in certain Australian unit trusts):
@@ -5028,7 +5081,7 @@ FIF income , income
 - (c) the settlor of the trust is the Accident Compensation Corporation:
 - (d) the trust is of the estate of a deceased person and the income year begins on or before the day that is 5 years after the person's death.
 
-accounting period , accounting profits method , amount , associated person , attributing interest , branch equivalent method , calculation method , CFC , FIF , FIF income , foreign company , foreign superannuation scheme , grey list , income , income interest , income year , life insurance policy , New Zealand resident , non-resident , relative , transitional resident , trustee
+accounting period, accounting profits method, amount, associated person, attributing interest, branch equivalent method, calculation method, CFC, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, income, income interest, income year, life insurance policy, New Zealand resident, non-resident, relative, transitional resident, trustee
 
 1994 No 164 ss CG 7(5), CG 15(1), (2), CG 16(2), (5)
 
@@ -5059,7 +5112,7 @@ accounting period , accounting profits method , amount , associated person , att
 
 The amount of any FIF income is calculated, using the relevant calculation method, under sections [EX 38 to EX 49](#DLM258887) (which relate to the calculation of FIF income or loss).
 
-amount , calculation method , FIF income
+amount, calculation method, FIF income
 
 <details><summary>Amendment history</summary>
 
@@ -5095,7 +5148,7 @@ amount , calculation method , FIF income
 
 (5) An amount that a life insurer derives from disposing of any property of their life insurance business is income of the life insurer.
 
-amount , business , discontinuance profit , income , income year , life insurance , life insurer , mortality profit , policyholder income , premium loading , property
+amount, business, discontinuance profit, income, income year, life insurance, life insurer, mortality profit, policyholder income, premium loading, property
 
 1994 No 164 ss CM 5(1), CM 6(1), CM 7(1), CM 10, CM 15(3)
 
@@ -5123,7 +5176,7 @@ amount , business , discontinuance profit , income , income year , life insuranc
 
 (5) The amount of income that a life insurer derives from disposing of any property of their life insurance business is quantified under section [EY 45](#DLM260433) (Income from disposal of property).
 
-amount , business , discontinuance profit , income , income year , life insurance , life insurer , mortality profit , policyholder income , premium loading , property
+amount, business, discontinuance profit, income, income year, life insurance, life insurer, mortality profit, policyholder income, premium loading, property
 
 <a id="DLM2471877"></a>
 
@@ -5158,7 +5211,7 @@ amount , business , discontinuance profit , income , income year , life insuranc
   - (ii) the amount of the insurer's reserve for outstanding claims liability, calculated at the end of the prior year, using the basis the insurer used for tax purposes in that prior year, if the current year is the first year that this section applies to the insurer:
 - (b) **closing outstanding claims reserve** is the amount of the insurer’s outstanding claims reserve, calculated at the end of the current year.
 
-amount , general insurance contract , IFRS 4 , income , income year , insurer , life insurer , outstanding claims reserve
+amount, general insurance contract, IFRS 4, income, income year, insurer, life insurer, outstanding claims reserve
 
 <details><summary>Amendment history</summary>
 
@@ -5231,7 +5284,7 @@ amount , general insurance contract , IFRS 4 , income , income year , insurer , 
 
 (8) Sections [32A to 32C](../1994/166-tax-administration-act-1994.md#DLM350798) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) apply when this section applies.
 
-amount , employer , employer's contributions to superannuation savings , foreign superannuation scheme , income , income tax , member , specified superannuation contribution , superannuation fund , tax year , taxable income , trustee , withdrawal
+amount, employer, employer's contributions to superannuation savings, foreign superannuation scheme, income, income tax, member, specified superannuation contribution, superannuation fund, tax year, taxable income, trustee, withdrawal
 
 1994 No 164 ss CL 4, EN 6
 
@@ -5345,7 +5398,7 @@ amount , employer , employer's contributions to superannuation savings life insu
 - (f) the cost of palliative care for a member or a member's dependant; or
 - (g) the cost of a funeral for a deceased member or a member's deceased dependant.
 
-member , mortgage , significant financial hardship , withdrawal
+member, mortgage, significant financial hardship, withdrawal
 
 1994 No 164 s CL 5
 
@@ -5371,7 +5424,7 @@ Section [CS 1](#DLM247800) does not apply to a withdrawal if the amount withdraw
 - (b) payable as an annuity for life or over 10 or more years; or
 - (c) payable as a pension for life or over 10 or more years.
 
-amount , withdrawal , year
+amount, withdrawal, year
 
 1994 No 164 s CL 7
 
@@ -5401,7 +5454,7 @@ amount , withdrawal , year
 
 (3) A member who makes a withdrawal after giving notice as required by subsection [(2)](#DLM247824) is not required to give notice for each later withdrawal if their intention has not changed.
 
-employer , member , notice , specified superannuation contribution , superannuation fund , trustee , withdrawal
+employer, member, notice, specified superannuation contribution, superannuation fund, trustee, withdrawal
 
 1994 No 164 s CL 12
 
@@ -5477,7 +5530,7 @@ employer , member , notice , specified superannuation contribution , superannuat
 
 (7) Section [CS 10](#DLM247836) describes a case in which a member is treated as not ending their employment for the purposes of this section.
 
-amount , employer , employer's contributions to superannuation savings , member , pay period , specified superannuation contribution , superannuation fund , tax year , withdrawal
+amount, employer, employer's contributions to superannuation savings, member, pay period, specified superannuation contribution, superannuation fund, tax year, withdrawal
 
 1994 No 164 s CL 8(1)-(6)
 
@@ -5502,7 +5555,7 @@ amount , employer , employer's contributions to superannuation savings , member 
 
 (2) Section [CS 10](#DLM247836) describes a case in which a member is treated as not ending their employment for the purposes of this section.
 
-amount , employer , member , withdrawal , year
+amount, employer, member, withdrawal, year
 
 1994 No 164 s CL 9
 
@@ -5521,7 +5574,7 @@ amount , employer , member , withdrawal , year
 
 (2) Section [CS 10](#DLM247836) describes a case in which a member is treated as not ending their employment for the purposes of this section.
 
-defined benefit fund , employer , member , withdrawal
+defined benefit fund, employer, member, withdrawal
 
 1994 No 164 s CL 10(1)
 
@@ -5546,7 +5599,7 @@ defined benefit fund , employer , member , withdrawal
   - (i) a branch or division of employer A; or
   - (ii) associated with employer A.
 
-associated person , employer , member
+associated person, employer, member
 
 1994 No 164 s CL 11
 
@@ -5556,7 +5609,7 @@ associated person , employer , member
 
 [Section CS 1](#DLM247800) does not apply to a permitted withdrawal from a KiwiSaver scheme or a complying superannuation fund.
 
-complying superannuation fund , KiwiSaver scheme , permitted withdrawal
+complying superannuation fund, KiwiSaver scheme, permitted withdrawal
 
 <details><summary>Amendment history</summary>
 
@@ -5589,7 +5642,7 @@ complying superannuation fund , KiwiSaver scheme , permitted withdrawal
 
 (4) If the trustees of the superannuation fund do not give notice to the defined benefit fund of the nature of the amounts to which section [CS 2(1)](#DLM247813) or [(8)](#DLM247813) apply, section [CS 1](#DLM247800) applies to the amount transferred when it is withdrawn from the defined benefit fund unless the application of section [CS 1](#DLM247800) is excluded by any of sections [CS 2 to CS 9](#DLM247813).
 
-amount , defined benefit fund , employer , employer's contributions to superannuation savings , member , notice , notify , superannuation fund , trustee
+amount, defined benefit fund, employer, employer's contributions to superannuation savings, member, notice, notify, superannuation fund, trustee
 
 1994 No 164 s CL 14
 
@@ -5599,7 +5652,7 @@ amount , defined benefit fund , employer , employer's contributions to superannu
 
 An amount transferred directly from a superannuation scheme to a superannuation fund is treated as being, in the superannuation fund, the member's contribution.
 
-amount , member's contribution , superannuation fund , superannuation scheme
+amount, member's contribution, superannuation fund, superannuation scheme
 
 1994 No 164 s CL 15
 
@@ -5622,7 +5675,7 @@ amount , member's contribution , superannuation fund , superannuation scheme
 - (a) the fund's investment in the scheme is not a transfer; and
 - (b) a withdrawal by the fund related to the investment is not a transfer.
 
-amount , member , superannuation fund , superannuation scheme , withdrawal
+amount, member, superannuation fund, superannuation scheme, withdrawal
 
 1994 No 164 s CL 16
 
@@ -5645,7 +5698,7 @@ amount , member , superannuation fund , superannuation scheme , withdrawal
 
 (2) The amount in the superannuation fund at the time it becomes a superannuation scheme is calculated according to market value.
 
-amount , foreign superannuation scheme , superannuation fund , superannuation scheme , withdrawal
+amount, foreign superannuation scheme, superannuation fund, superannuation scheme, withdrawal
 
 1994 No 164 s CL 17
 
@@ -5655,7 +5708,7 @@ amount , foreign superannuation scheme , superannuation fund , superannuation sc
 
 If a superannuation fund becomes a foreign superannuation scheme, every amount in the superannuation fund is treated as if it had been withdrawn immediately before the fund became a foreign superannuation scheme.
 
-amount , foreign superannuation scheme , superannuation fund
+amount, foreign superannuation scheme, superannuation fund
 
 1994 No 164 s CL 18
 
@@ -5665,7 +5718,7 @@ amount , foreign superannuation scheme , superannuation fund
 
 If a superannuation scheme becomes a superannuation fund, every amount in the superannuation scheme at the time it becomes a superannuation fund is treated as being a member's contribution to the superannuation fund.
 
-amount , member's contribution , superannuation fund , superannuation scheme
+amount, member's contribution, superannuation fund, superannuation scheme
 
 1994 No 164 s CL 19
 
@@ -5677,7 +5730,7 @@ amount , member's contribution , superannuation fund , superannuation scheme
 
 When a superannuation fund is wound up, a distribution related to a member's membership is treated as being a withdrawal.
 
-member , superannuation fund , withdrawal
+member, superannuation fund, withdrawal
 
 1994 No 164 s CL 20
 
@@ -5701,7 +5754,7 @@ member , superannuation fund , withdrawal
 
 (3) This section is overridden by section [CX 37](#DLM249884) (Farm-out arrangements for petroleum mining).
 
-consideration , dispose , exploratory material , income , petroleum miner , petroleum mining asset
+consideration, dispose, exploratory material, income, petroleum miner, petroleum mining asset
 
 1994 No 164 s CJ 3
 
@@ -5711,7 +5764,7 @@ consideration , dispose , exploratory material , income , petroleum miner , petr
 
 The consideration that a petroleum miner derives for damage to an asset of the kind described in section [CT 7(1)(b)](#DLM247879) or [(c)](#DLM247879) is income of the petroleum miner.
 
-consideration , income , petroleum miner
+consideration, income, petroleum miner
 
 1994 No 164 s CJ 5
 
@@ -5743,7 +5796,7 @@ consideration , income , petroleum miner
 
 (5) If the petroleum miner has a part interest in the exploratory well when that well is first used for commercial production, the amount of expenditure treated as income under this section must bear the same proportion to the exploratory well expenditure specified in subsection [(3)](#DLM247866) as that part interest bears to all interests in the well.
 
-amount , commercial production , deduction , exploratory well , exploratory well expenditure , income , income year , permit , petroleum , petroleum exploration expenditure , petroleum miner , seal and abandonment
+amount, commercial production, deduction, exploratory well, exploratory well expenditure, income, income year, permit, petroleum, petroleum exploration expenditure, petroleum miner, seal and abandonment
 
 1994 No 164 s DM 1(9)(a)
 
@@ -5756,7 +5809,7 @@ In this subpart, and in sections [CX 36](#DLM249882) (Disposal of ownership inte
 - (a) a partner is treated as having a share or interest in a petroleum permit or other property of a partnership to the extent of their interest in the income of the partnership:
 - (b) references to the disposal of an asset apply equally to the disposal of part of an asset.
 
-income , petroleum permit
+income, petroleum permit
 
 1994 No 164 ss DM 9, DM 10
 
@@ -5775,7 +5828,7 @@ This subpart, and sections [CX 36](#DLM249882) (Disposal of ownership interests 
 - (a) outside New Zealand and undertaken through a branch or a controlled foreign company; and
 - (b) substantially the same as the petroleum mining activities governed by this subpart and sections [CX 36](#DLM249882) and [CX 37](#DLM249884).
 
-controlled foreign company , New Zealand , petroleum miner , petroleum mining operations
+controlled foreign company, New Zealand, petroleum miner, petroleum mining operations
 
 1994 No 164 s DM 7(1)
 
@@ -5805,7 +5858,7 @@ controlled foreign company , New Zealand , petroleum miner , petroleum mining op
 
 (4) *\[Repealed\]*
 
-consideration , permit area , petroleum , petroleum miner , petroleum mining operations , petroleum permit
+consideration, permit area, petroleum, petroleum miner, petroleum mining operations, petroleum permit
 
 1994 No 164 s OB 1 **development operations**, **further processing**, **petroleum miner**
 
@@ -5852,7 +5905,7 @@ consideration , permit area , petroleum , petroleum miner , petroleum mining ope
   - (iii) for the production of derivative products; and
 - (c) it is not treatment at the production facilities.
 
-permit area , petroleum , petroleum mining operations , removal or restoration operations
+permit area, petroleum, petroleum mining operations, removal or restoration operations
 
 <details><summary>Amendment history</summary>
 
@@ -5898,7 +5951,7 @@ permit area , petroleum , petroleum mining operations , removal or restoration o
   - (iii) for the production of derivative products; and
 - (c) it is not treatment at the production facilities.
 
-land , permit area , petroleum , petroleum miner , petroleum mining asset , petroleum permit , removal or restoration operations
+land, permit area, petroleum, petroleum miner, petroleum mining asset, petroleum permit, removal or restoration operations
 
 1994 No 164 s OB 1 **development operations**, **further processing**, **permit specific asset**, **petroleum mining asset**
 
@@ -5921,7 +5974,7 @@ land , permit area , petroleum , petroleum miner , petroleum mining asset , petr
 
 Income derived by a mining company is either income from mining or income other than income from mining.
 
-income , income from mining , mining company
+income, income from mining, mining company
 
 1994 No 164 s DN 1(2)
 
@@ -5959,7 +6012,7 @@ income , income from mining , mining company
 - (a) the value received or receivable for the specified minerals if they had been disposed of in the income year to a wholly independent person in the state in which they resulted from the mining operations or the combination of mining operations and associated mining operations; and
 - (b) the value of the products on hand at the end of the income year if the specified minerals from which they came had been valued for the purposes of subpart [EB](#DLM253816) (Valuation of trading stock (including dealer's livestock)) in the state in which they resulted from the mining operations or the combination of mining operations and associated mining operations.
 
-amount , associated mining operations , Commissioner , income , income from mining , income year , mining company , mining operations , specified mineral
+amount, associated mining operations, Commissioner, income, income from mining, income year, mining company, mining operations, specified mineral
 
 1994 No 164 s DN 1(4)
 
@@ -6022,7 +6075,7 @@ amount , associated mining operations , Commissioner , income , income from mini
 
 (7) The consideration for the disposal is the amount that the company and the person specify in the notice.
 
-amount , asset , associated mining operations , associated person , Commissioner , company , income year , mining company , mining development expenditure , mining exploration expenditure , mining operations , mining or prospecting right , mining prospecting information , mining venture , notice , return of income
+amount, asset, associated mining operations, associated person, Commissioner, company, income year, mining company, mining development expenditure, mining exploration expenditure, mining operations, mining or prospecting right, mining prospecting information, mining venture, notice, return of income
 
 1994 No 164 s DN 1(9)-(12)(b)
 
@@ -6054,7 +6107,7 @@ amount , asset , associated mining operations , associated person , Commissioner
 
 (2) Sections [CU 5 to CU 8](#DLM248301) apply to any asset (**asset A**) that a mining company acquires by incurring mining exploration expenditure or mining development expenditure, except for an asset (**asset B**) used to derive income other than income from mining to which section [CU 10](#DLM248311) is applied. Sections [CU 5 to CU 8](#DLM248301) apply to asset B only if it is later used to derive income from mining and section [DU 5](#DLM253040) (Non-mining asset used to derive income from mining) is applied to it.
 
-asset , company , deduction , income , income from mining , mining company , mining development expenditure , mining exploration expenditure
+asset, company, deduction, income, income from mining, mining company, mining development expenditure, mining exploration expenditure
 
 1994 No 164 s DN 1(13)
 
@@ -6077,7 +6130,7 @@ asset , company , deduction , income , income from mining , mining company , min
 
 (3) This section is overridden by sections [CU 6 to CU 8](#DLM248303).
 
-amount , asset , income from mining , income year , mining company
+amount, asset, income from mining, income year, mining company
 
 1994 No 164 s DN 1(13), (14)
 
@@ -6097,7 +6150,7 @@ amount , asset , income from mining , income year , mining company
 - (b) give the notice within the time within which the company must file a return of income for the income year in which the loss, destruction, or damage occurred; and
 - (c) start the replacement or repair by the end of the second income year after the income year in which the loss, destruction, or damage occurred.
 
-asset , Commissioner , income year , mining company , notice , return of income
+asset, Commissioner, income year, mining company, notice, return of income
 
 1994 No 164 s DN 1(14)
 
@@ -6110,7 +6163,7 @@ When, under sections [CU 4](#DLM247897) and [CU 6](#DLM248303), this section app
 - (a) the amount of insurance, indemnity, or compensation paid; or
 - (b) the amount (if any) payable to the company for the disposal of any scrap of the asset.
 
-amount , asset , income from mining , mining company
+amount, asset, income from mining, mining company
 
 1994 No 164 s DN 1(14)(a), (b)
 
@@ -6150,7 +6203,7 @@ amount , asset , income from mining , mining company
 
 (5) Expenditure incurred after the day on which the work is treated as completed is not taken into account to determine the existence or amount of an excess amount for the purposes of subsection [(1)(c)](#DLM248307).
 
-amount , asset , Commissioner , company , income , income from mining , income year , mining company , mining operations
+amount, asset, Commissioner, company, income, income from mining, income year, mining company, mining operations
 
 1994 No 164 s DN 1(14)(e), (g), (i)
 
@@ -6170,7 +6223,7 @@ amount , asset , Commissioner , company , income , income from mining , income y
 
 (3) A mining company that stops being a mining company before the end of the income year to which the income is allocated is treated as if it were still a mining company in the income year.
 
-amount , deduction , income from mining , income year , mining company
+amount, deduction, income from mining, income year, mining company
 
 1994 No 164 s DN 1(6)
 
@@ -6197,13 +6250,13 @@ amount , deduction , income from mining , income year , mining company
 
 (4) A mining company that stops being a mining company before the end of the income year to which the income is allocated is treated as if it were still a mining company in the income year.
 
-asset , income , income from mining , income year , mining company , mining development expenditure , mining exploration expenditure
+asset, income, income from mining, income year, mining company, mining development expenditure, mining exploration expenditure
 
 1994 No 164 s DN 1(8)
 
 <a id="DLM248313"></a>
 
-#### CU 11 Meaning of asset for sections [CU 3 to CU 10](#DLM247893)
+#### CU 11 Meaning of asset for sections CU 3 to CU 10
 
 **Mining company's share or interest in asset**
 
@@ -6225,7 +6278,7 @@ asset , income , income from mining , income year , mining company , mining deve
 - (a) an asset that a mining company acquires by incurring expenditure in replacing or repairing the asset is the same asset as the one that was lost, destroyed, or damaged:
 - (b) part of an asset that a mining company acquires by incurring expenditure in repairing the asset is part of the asset that was damaged.
 
-asset , income from mining , mining company , mining development expenditure , mining exploration expenditure
+asset, income from mining, mining company, mining development expenditure, mining exploration expenditure
 
 1994 No 164 s DN 1(14)(f), (16), (17)
 
@@ -6250,7 +6303,7 @@ asset , income from mining , mining company , mining development expenditure , m
 - (a) section [CU 4(1)(b)(ii)](#DLM247897) applies as described in section [DZ 12(1)(b)](#DLM253363) (Mineral mining: 1954 to 2005); and
 - (b) section [CU 11(1)(a)(ii)](#DLM248313) applies as described in section [DZ 12(2)(b)](#DLM253363) (Mineral mining: 1954 to 2005).
 
-mining company , resident mining operator
+mining company, resident mining operator
 
 1994 No 164 s DN 4(1), (5), (7)
 
@@ -6269,7 +6322,7 @@ mining company , resident mining operator
 - (a) section [CU 4(1)(b)(ii)](#DLM247897) applies as described in section [DZ 12(1)(b)](#DLM253363) (Mineral mining: 1954 to 2005); and
 - (b) section [CU 11(1)(a)(ii)](#DLM248313) applies as described in section [DZ 12(2)(b)](#DLM253363) (Mineral mining: 1954 to 2005).
 
-associated mining operations , income from mining , mining company , mining operations , mining venture , non-resident mining operator
+associated mining operations, income from mining, mining company, mining operations, mining venture, non-resident mining operator
 
 1994 No 164 s DN 5(2)(a), (c)
 
@@ -6299,7 +6352,7 @@ associated mining operations , income from mining , mining company , mining oper
 
 (4) This section is overridden by sections [CX 38](#DLM249887) (Disposal of mining shares) and [CX 39](#DLM249891) (Disposal of mining shares acquired with reinvestment profit).
 
-amount , company , deduction , income , income year , mining share , reinvestment profit
+amount, company, deduction, income, income year, mining share, reinvestment profit
 
 1994 No 164 s DN 2(7), (8)(c)
 
@@ -6338,7 +6391,7 @@ amount , company , deduction , income , income year , mining share , reinvestmen
 
 (7) The amount referred to in subsection [(2)](#DLM248322) and the reinvestment profit referred to in subsection [(5)](#DLM248322) cease to be reinvestment profit.
 
-amount , company , income , income year , mining purposes , prescribed period , reinvestment profit
+amount, company, income, income year, mining purposes, prescribed period, reinvestment profit
 
 1994 No 164 s DN 2(3), (4)
 
@@ -6380,7 +6433,7 @@ amount , company , income , income year , mining purposes , prescribed period , 
 
 (6) This section is overridden by section [CX 40](#DLM249895) (Repayment of loans made from reinvestment profit).
 
-amount , company , income , income year , mining company , mining holding company , reinvestment profit
+amount, company, income, income year, mining company, mining holding company, reinvestment profit
 
 1994 No 164 s DN 2(5)
 
@@ -6405,13 +6458,13 @@ amount , company , income , income year , mining company , mining holding compan
 
 (3) The income is allocated to the income year in which the mining company repays the amount or is treated as repaying the amount.
 
-amount , deduction , holding company , income , income year , loan , mining company
+amount, deduction, holding company, income, income year, loan, mining company
 
 1994 No 164 s DN 3(7), (8)
 
 <a id="DLM248334"></a>
 
-#### CU 18 Amount treated as repayment for purposes of section [CU 17](#DLM248332): excess
+#### CU 18 Amount treated as repayment for purposes of section CU 17: excess
 
 **When this section applies**
 
@@ -6425,13 +6478,13 @@ amount , deduction , holding company , income , income year , loan , mining comp
 
 (2) For the purposes of section [CU 17](#DLM248332), the excess amount is treated as repayment by the mining company of the amount written off.
 
-amount , deduction , holding company , loan , mining company , share , tax year
+amount, deduction, holding company, loan, mining company, share, tax year
 
 1994 No 164 s DN 3(6), (8)
 
 <a id="DLM248336"></a>
 
-#### CU 19 Amount treated as repayment for purposes of section [CU 17](#DLM248332): net income
+#### CU 19 Amount treated as repayment for purposes of section CU 17: net income
 
 **When this section applies**
 
@@ -6478,7 +6531,7 @@ amount , deduction , holding company , loan , mining company , share , tax year
 
 (7) For the purposes of section [CU 17](#DLM248332), the prescribed proportion of the amount that would have been the net income of the mining company is treated as repayment by the mining company of the amount written off. The repayment is treated as having been made on the day following the end of the tax year in which the mining company would have had net income.
 
-amount , deduction , holding company , income , income year , loan , mining company , mining development expenditure , mining exploration expenditure , net income , notice , prescribed proportion , tax year
+amount, deduction, holding company, income, income year, loan, mining company, mining development expenditure, mining exploration expenditure, net income, notice, prescribed proportion, tax year
 
 1994 No 164 s DN 3(4), (5), (8), (9)
 
@@ -6503,7 +6556,7 @@ amount , deduction , holding company , income , income year , loan , mining comp
 
 (2) Section [CU 14](#DLM248320) deals with the recovery of reinvestment profit on the disposal of mining shares.
 
-amount , liquidation , mining company , mining holding company , mining share , reinvestment profit
+amount, liquidation, mining company, mining holding company, mining share, reinvestment profit
 
 1994 No 164 s DN 2(8)
 
@@ -6521,9 +6574,9 @@ amount , liquidation , mining company , mining holding company , mining share , 
 
 (2) This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
 
-associated mining operations , income , income from mining , mining company , mining operations , mining venture , resident mining operator , non-resident mining operator , tax year
+associated mining operations, income, income from mining, mining company, mining operations, mining venture, resident mining operator, non-resident mining operator, tax year
 
-1994 No 164 ss DN 4(4), DN 5(1), OB 1 **gross income from mining**
+1994 No 164 ss DN 4(4), DN 5(1), OB 1**gross income from mining**
 
 <a id="DLM248345"></a>
 
@@ -6557,7 +6610,7 @@ associated mining operations , income , income from mining , mining company , mi
 - (a) is wholly or mainly related to and dependent on the production of the specified mineral; or
 - (b) arises wholly or mainly through participation in profits from the production of the specified mineral.
 
-business , income , mining company , New Zealand , New Zealand company , specified mineral
+business, income, mining company, New Zealand, New Zealand company, specified mineral
 
 1994 No 164 s DN 1(1)
 
@@ -6599,7 +6652,7 @@ business , income , mining company , New Zealand , New Zealand company , specifi
 
 (4) This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
 
-associated mining operations , employee , income , mining company , mining development expenditure , mining operations , mining venture , non-resident mining operator , resident mining operator
+associated mining operations, employee, income, mining company, mining development expenditure, mining operations, mining venture, non-resident mining operator, resident mining operator
 
 1994 No 164 ss DN 4(4), DN 5(1), OB 1 **development expenditure** (d)
 
@@ -6639,7 +6692,7 @@ associated mining operations , employee , income , mining company , mining devel
 
 (4) This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
 
-associated mining operations , mining company , mining development expenditure , mining exploration expenditure , mining operations , mining or prospecting right , mining prospecting information , mining venture , New Zealand , non-resident mining operator , resident mining operator , specified mineral
+associated mining operations, mining company, mining development expenditure, mining exploration expenditure, mining operations, mining or prospecting right, mining prospecting information, mining venture, New Zealand, non-resident mining operator, resident mining operator, specified mineral
 
 1994 No 164 ss DN 4(4), DN 5(1), OB 1 **exploration expenditure** (c)
 
@@ -6667,9 +6720,9 @@ associated mining operations , mining company , mining development expenditure ,
 
 (2) This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
 
-associated mining operations , income , mining company , mining operations , mining venture , New Zealand , non-resident mining operator , resident mining operator
+associated mining operations, income, mining company, mining operations, mining venture, New Zealand, non-resident mining operator, resident mining operator
 
-1994 No 164 ss DN 4(4), DN 5(1), OB 1 **mining operations**
+1994 No 164 ss DN 4(4), DN 5(1), OB 1**mining operations**
 
 <a id="DLM248364"></a>
 
@@ -6698,9 +6751,9 @@ associated mining operations , income , mining company , mining operations , min
 
 (3) If 2 or more persons carry on, or propose to carry on, a joint mining venture, but 1 or more of them carries on an activity of the kind described in subsection [(1)(b)](#DLM248364) outside the joint mining venture, the carrying on of the activity is not part of the joint mining venture.
 
-business , mining venture , New Zealand , specified mineral
+business, mining venture, New Zealand, specified mineral
 
-1994 No 164 s OB 1 **mining venture**
+1994 No 164 s OB 1**mining venture**
 
 <a id="DLM248367"></a>
 
@@ -6731,7 +6784,7 @@ business , mining venture , New Zealand , specified mineral
 - (a) is wholly or mainly related to and dependent on the production of the specified mineral; or
 - (b) arises wholly or mainly through participation in profits from the production of the specified mineral.
 
-business , mining company , New Zealand , petroleum mining company , resident in New Zealand , specified mineral
+business, mining company, New Zealand, petroleum mining company, resident in New Zealand, specified mineral
 
 1994 No 164 s OB 1 **active miner**, **resident mining operator**
 
@@ -6754,9 +6807,9 @@ business , mining company , New Zealand , petroleum mining company , resident in
 - (b) as a means of reducing the quantity of industrial minerals or industrial rock required to be imported into New Zealand:
 - (c) as an item of export from New Zealand.
 
-mineral , Minister , New Zealand
+mineral, Minister, New Zealand
 
-1994 No 164 s OB 1 **specified mineral**
+1994 No 164 s OB 1**specified mineral**
 
 <details><summary>Amendment history</summary>
 
@@ -6841,7 +6894,7 @@ In this Act,—
 - (a) is excluded income of a company under any of sections [CX 38 to CX 40](#DLM249887) (which relate to mineral mining) or under a corresponding provision of an earlier Act; and
 - (b) has not ceased to be reinvestment profit under section [CU 15(7)](#DLM248322).
 
-amount , associated mining operations , company , excluded income , holding company , initial treatment , lease , loan , mining company , mining development expenditure , mining exploration expenditure , mining holding company , mining operations , mining share , mining venture , New Zealand , New Zealand company , petroleum mining company resident in New Zealand , share , specified mineral , tax year
+amount, associated mining operations, company, excluded income, holding company, initial treatment, lease, loan, mining company, mining development expenditure, mining exploration expenditure, mining holding company, mining operations, mining share, mining venture, New Zealand, New Zealand company, petroleum mining company, resident in New Zealand, share, specified mineral, tax year
 
 1994 No 164 ss DN 2(10), DN 3(12), OB 1
 
@@ -6858,7 +6911,7 @@ An amount that a company derives in an income year and that would not otherwise 
 - (a) the company is for that income year a member of a wholly-owned group of companies; and
 - (b) had the group of companies been a single company, the amount would have been income of that single company.
 
-amount , company , income , income year , wholly-owned group of companies
+amount, company, income, income year, wholly-owned group of companies
 
 1994 No 164 s CK 1
 
@@ -6868,7 +6921,7 @@ amount , company , income , income year , wholly-owned group of companies
 
 An amount that a Crown Research Institute derives is income of the institute if the amount is for the purpose of producing outputs relating to public good science and technology, as defined in section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the [Foundation for Research, Science, and Technology Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md).
 
-amount , Crown Research Institute , income
+amount, Crown Research Institute, income
 
 1994 No 164 s CK 4(1)
 
@@ -6878,7 +6931,7 @@ amount , Crown Research Institute , income
 
 An amount of Australian wine producer rebate derived by a New Zealand resident wine producer is income of the wine producer.
 
-amount , Australian wine producer rebate , income , New Zealand resident
+amount, Australian wine producer rebate, income, New Zealand resident
 
 <details><summary>Amendment history</summary>
 
@@ -6914,7 +6967,7 @@ amount , Australian wine producer rebate , income , New Zealand resident
 
 **wine** has the meaning given in section 31-1 of A New Tax System (Wine Equalisation Tax) Act 1999 (Aust), as amended from time to time, and regulations made under that Act.
 
-amount , Australian financial year , Australian wine producer rebate , Inland Revenue Acts , New Zealand resident , wine
+amount, Australian financial year, Australian wine producer rebate, Inland Revenue Acts, New Zealand resident, wine
 
 <details><summary>Amendment history</summary>
 
@@ -6951,7 +7004,7 @@ amount , Australian financial year , Australian wine producer rebate , Inland Re
 
 (4) Section [DP 8](#DLM252538) (Cost of acquiring timber: forestry business on land bought from Crown, Maori owners, or holding company) deals with the cost to the forestry company of acquiring the timber.
 
-amount , exempt income , forestry company , holding company , Maori incorporation , Maori owners , standing timber , trustee
+amount, exempt income, forestry company, holding company, Maori incorporation, Maori owners, standing timber, trustee
 
 1994 No 164 s DL 5(1)(d)(i)-(iii)
 
@@ -6984,7 +7037,7 @@ amount , exempt income , forestry company , holding company , Maori incorporatio
 
 (4) [Section DP 8B](#DLM4012100) (Treaty of Waitangi claim settlements: rights to take timber) deals with the cost of the new rights for the person who is granted them.
 
-amount , exempt income , income , pay , person , right to take timber
+amount, exempt income, income, pay, person, right to take timber
 
 <details><summary>Amendment history</summary>
 
@@ -7017,7 +7070,7 @@ amount , exempt income , income , pay , person , right to take timber
 - (c) the person has been denied a deduction for the interest; and
 - (d) the person is relieved from some or all of their liability to pay the interest.
 
-amount , deduction , exempt income , income , interest
+amount, deduction, exempt income, income, interest
 
 1994 No 164 s DL 6(2)(a), (3)
 
@@ -7033,7 +7086,7 @@ amount , deduction , exempt income , income , interest
 
 (2) Interest derived from the qualifying debenture is exempt income to the extent to which it is paid by the issue of a further qualifying debenture.
 
-exempt income , forestry company , interest , Maori investment company , pay , qualifying debenture
+exempt income, forestry company, interest, Maori investment company, pay, qualifying debenture
 
 1994 No 164 s DL 5(1)(a)
 
@@ -7070,7 +7123,7 @@ exempt income , forestry company , interest , Maori investment company , pay , q
 
 (3) An annuity that is excluded income of a superannuation fund under section [CX 34](#DLM249877) (Superannuation fund deriving amount from life insurance policy) is not also exempt income of the fund under this section.
 
-excluded income , exempt income , life insurance policy , life insurer , New Zealand , offered or entered into in New Zealand , resident in New Zealand , superannuation fund
+excluded income, exempt income, life insurance policy, life insurer, New Zealand, offered or entered into in New Zealand, resident in New Zealand, superannuation fund
 
 1994 No 164 s CB 9(f)
 
@@ -7080,7 +7133,7 @@ excluded income , exempt income , life insurance policy , life insurer , New Zea
 
 Interest derived by a person under section 2 of the Income Tax (Repayment of Post-War Credits) Act 1959 of the United Kingdom Parliament is exempt income.
 
-exempt income , interest
+exempt income, interest
 
 1994 No 164 s CB 1(1)(b)
 
@@ -7110,7 +7163,7 @@ exempt income , interest
 
 (3) A person who derives interest that is exempt income under this section is not entitled to a rebate for the interest under section [KE 1](#DLM266042) (Rebate for interest on home vendor mortgages).
 
-absentee , Commissioner , company , exempt income , income tax , interest , Maori authority , mortgage , notice , public authority , trustee
+absentee, Commissioner, company, exempt income, income tax, interest, Maori authority, mortgage, notice, public authority, trustee
 
 1994 No 164 s CB 1(1)(c), (2)
 
@@ -7123,7 +7176,7 @@ Interest that a person derives from a country or territory outside New Zealand i
 - (a) the person was not resident in New Zealand during the period for which the interest was payable; and
 - (b) the interest was exempt under the laws of the overseas country or territory from a tax that is substantially the same as income tax imposed under this Act.
 
-exempt income , income tax , interest , New Zealand , pay , resident in New Zealand
+exempt income, income tax, interest, New Zealand, pay, resident in New Zealand
 
 1994 No 164 s CB 2(1)(e)
 
@@ -7152,7 +7205,7 @@ exempt income , income tax , interest , New Zealand , pay , resident in New Zeal
   - (i) it is lent for the purposes of a non-commercial activity carried on in New Zealand by the local or public authority; and
   - (ii) the government of New Zealand has approved the exempt status of the interest or redemption payment.
 
-commercial bill , exempt income , interest , local authority , money lent , New Zealand , non-resident , pay , public authority , redemption payment
+commercial bill, exempt income, interest, local authority, money lent, New Zealand, non-resident, pay, public authority, redemption payment
 
 1994 No 164 ss CB 2(1)(b), CZ 2
 
@@ -7173,7 +7226,7 @@ commercial bill , exempt income , interest , local authority , money lent , New 
 
 (2) The dividend withholding payment rules apply to the dividend.
 
-company , dividend , dividend withholding payment rules , exempt income , foreign company , portfolio tax rate entity , resident in New Zealand
+company, dividend, dividend withholding payment rules, exempt income, foreign company, portfolio tax rate entity, resident in New Zealand
 
 1994 No 164 s CB 10(1)
 
@@ -7230,7 +7283,7 @@ company , dividend , dividend withholding payment rules , exempt income , foreig
 
 (7) This dividend must not be a dividend for which a deduction arises under section [FZ 1](#DLM263121) (Deduction for dividends paid on certain preference shares).
 
-amount , company , council-controlled organisation , deduction , dividend , exempt income , foreign company , friendly society , income year , local authority , net income , New Zealand , resident in New Zealand , sickness accident or death benefit fund , tax avoidance arrangement , trustee , wholly-owned group of companies
+amount, company, council-controlled organisation, deduction, dividend, exempt income, foreign company, friendly society, income year, local authority, net income, New Zealand, resident in New Zealand, sickness accident or death benefit fund, tax avoidance arrangement, trustee, wholly-owned group of companies
 
 1994 No 164 s CB 10(2), (3)
 
@@ -7246,7 +7299,7 @@ amount , company , council-controlled organisation , deduction , dividend , exem
 
 (2) If a conduit tax relief holding company derives a conduit tax relief additional dividend, the conduit tax relief additional dividend is exempt income.
 
-conduit tax relief additional dividend , conduit tax relief credit , conduit tax relief holding company , dividend , exempt income , fully conduit tax relief credited
+conduit tax relief additional dividend, conduit tax relief credit, conduit tax relief holding company, dividend, exempt income, fully conduit tax relief credited
 
 1994 No 164 s CB 10(4), (5)
 
@@ -7363,7 +7416,7 @@ conduit tax relief additional dividend , conduit tax relief credit , conduit tax
 - (a) approve a territory for the purpose of this section:
 - (b) withdraw the approval of a territory for the purpose of this section.
 
-amount , business , company , dividend , double tax agreement , exempt income , foreign exempt entity , foreign exempt partnership , foreign exempt person , income , insurance , interest , land , payment , personal property lease payment , qualifying foreign equity investor , recognised exchange , resident in New Zealand , royalty , share , tax
+amount, business, company, dividend, double tax agreement, exempt income, foreign exempt entity, foreign exempt partnership, foreign exempt person, income, insurance, interest, land, payment, personal property lease payment, qualifying foreign equity investor, recognised exchange, resident in New Zealand, royalty, share, tax
 
 <details><summary>Amendment history</summary>
 
@@ -7442,7 +7495,7 @@ amount , business , company , dividend , double tax agreement , exempt income , 
   - (i) more than 50% in value of the company's assets; and
   - (ii) more than 50% in number of the company's employees.
 
-employee , income , interest , non-resident , resident in New Zealand , share , venture investment agreement , Venture Investment Fund
+employee, income, interest, non-resident, resident in New Zealand, share, venture investment agreement, Venture Investment Fund
 
 <details><summary>Amendment history</summary>
 
@@ -7498,7 +7551,7 @@ exempt income
 
 (5) In this section, expenditure includes an amount of depreciation loss.
 
-amount , deduction , depreciation loss , employee , employer , employment limitation , exempt income , expenditure on account of an employee
+amount, deduction, depreciation loss, employee, employer, employment limitation, exempt income, expenditure on account of an employee
 
 1994 No 164 s CB 12(1), (3), (3B), (3C)
 
@@ -7548,7 +7601,7 @@ amount , deduction , depreciation loss , employee , employer , employment limita
 
 (6) The Commissioner may issue a determination for the purposes of this section under [section 91AAR](../1994/166-tax-administration-act-1994.md#DLM2468365) of the Tax Administration Act 1994 to provide a list of eligible relocation expenses, and may extend or modify the list from time to time as required. The Commissioner must give at least 30 days notice of the implementation date of any alteration.
 
-amount , Commissioner , employee , employer , exempt income , tax year , work-related relocation
+amount, Commissioner, employee, employer, exempt income, tax year, work-related relocation
 
 <details><summary>Amendment history</summary>
 
@@ -7601,7 +7654,7 @@ amount , Commissioner , employee , employer , exempt income , tax year , work-re
 
 (6) For the purposes of this section, **overtime**, for a person and a day, means time worked for an employer on the day beyond the person's ordinary hours of work as set out in their employment agreement.
 
-amount , employee , employer , exempt income , overtime , pay
+amount, employee, employer, exempt income, overtime, pay
 
 <details><summary>Amendment history</summary>
 
@@ -7643,7 +7696,7 @@ amount , employee , employer , exempt income , overtime , pay
 - (b) when the additional transport costs are attributed to the factor described in subsection [(3)(f)](#DLM248577), the amount by which the costs are more than $5 for each day on which the employee attends work:
 - (c) except in special circumstances, the costs of travelling any distance over 70 kilometres in 1 day are not taken into account in calculating additional transport costs.
 
-additional transport costs , amount , employee , employer , exempt income
+additional transport costs, amount, employee, employer, exempt income
 
 1994 No 164 s CB 12(2)-(4)
 
@@ -7678,7 +7731,7 @@ additional transport costs , amount , employee , employer , exempt income
 - (a) circus performers, dancers, lecturers, motion picture artists, musicians, radio artists, singers, television artists, and theatre artists; and
 - (b) athletes, boxers, wrestlers, and other professional sportspersons.
 
-amount , exempt income , income , income tax , New Zealand , non-resident , public entertainer , resident in New Zealand , tax year
+amount, exempt income, income, income tax, New Zealand, non-resident, public entertainer, resident in New Zealand, tax year
 
 1994 No 164 s CB 2(1)(c)
 
@@ -7718,7 +7771,7 @@ amount , exempt income , income , income tax , New Zealand , non-resident , publ
 - (b) lectures, speeches, or talks for any purpose; or
 - (c) a sporting event or sporting competition of any nature.
 
-amount , company , employer , exempt income , income , New Zealand , non-resident , non-resident entertainer
+amount, company, employer, exempt income, income, New Zealand, non-resident, non-resident entertainer
 
 1994 No 164 s CB 2(1)(a)
 
@@ -7749,7 +7802,7 @@ amount , company , employer , exempt income , income , New Zealand , non-residen
 
 **pleasure craft** is defined in section [2](../1994/104-maritime-transport-act-1994.md#DLM334667) of the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659).
 
-amount , controlled foreign company , exempt income , income , New Zealand , non-resident , non-resident crew member , pleasure craft , resident in New Zealand , year
+amount, controlled foreign company, exempt income, income, New Zealand, non-resident, non-resident crew member, pleasure craft, resident in New Zealand, year
 
 1994 No 164 s CB 2(1)(f), (3B), (4)
 
@@ -7798,7 +7851,7 @@ amount , controlled foreign company , exempt income , income , New Zealand , non
 
 **non-resident person** means a person who would not be resident in New Zealand if they were not present in New Zealand under an arrangement for assistance entered into by the government of New Zealand. The residence of the person is determined without applying section [OE 1(2)](#DLM277127) (Determination of residence of person other than company).
 
-amount , arrangement , arrangement for assistance entered into by the government of New Zealand , Commonwealth , employer , exempt income , income , international organisation , New Zealand , non-resident person , resident in New Zealand
+amount, arrangement, arrangement for assistance entered into by the government of New Zealand, Commonwealth, employer, exempt income, income, international organisation, New Zealand, non-resident person, resident in New Zealand
 
 1994 No 164 s CB 2(1)(d), (3), (4)
 
@@ -7844,7 +7897,7 @@ amount , arrangement , arrangement for assistance entered into by the government
 - (a) to which the Minister of Defence has ordered the deployment of New Zealand Defence Force members for a specific mission authorised by the Government; and
 - (b) that the Chief of Defence Force delineates for that mission.
 
-amount , exempt income , income , New Zealand , operational allowance , operational area
+amount, exempt income, income, New Zealand, operational allowance, operational area
 
 <details><summary>Amendment history</summary>
 
@@ -7868,7 +7921,7 @@ amount , exempt income , income , New Zealand , operational allowance , operatio
 
 **deferred military pay** means pay declared to be deferred by the Minister of Defence, with the agreement of the Minister of Finance.
 
-active service area , deferred military pay , exempt income , New Zealand
+active service area, deferred military pay, exempt income, New Zealand
 
 1994 No 164 s CB 9(b)
 
@@ -7912,7 +7965,7 @@ Income derived by a person who is a transitional resident is exempt income if th
 - (a) employment income of a type described in section [CE 1](#DLM247440) (Amounts derived in connection with employment) in connection with employment or service performed while the person is a transitional resident:
 - (b) income from a supply of services.
 
-employment income , exempt income , foreign-sourced amount , income , transitional resident
+employment income, exempt income, foreign-sourced amount, income, transitional resident
 
 <details><summary>Amendment history</summary>
 
@@ -7945,7 +7998,7 @@ employment income , exempt income , foreign-sourced amount , income , transition
   - (ii) a monetary benefit, other than New Zealand superannuation or a veteran's pension, paid under the [Social Welfare (Transitional Provisions) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md):
 - (b) an overseas pension to the extent to which it is subject to an arrangement under section [70(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) but not to the extent of the equivalent amount of New Zealand superannuation, veteran's pension, or income-tested benefit paid under section [70(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
 
-amount , exempt income , income-tested benefit , New Zealand superannuation , overseas pension , portable New Zealand superannuation , portable veteran's pension , veteran's pension
+amount, exempt income, income-tested benefit, New Zealand superannuation, overseas pension, portable New Zealand superannuation, portable veteran's pension, veteran's pension
 
 1994 No 164 s CB 5(1)(a), (f), (fa), (o)
 
@@ -7969,7 +8022,7 @@ An amount of income derived in an income year by a natural person as a withdrawa
   - (iii) an Australian regulated superannuation fund:
   - (iv) an Australian retirement savings account.
 
-Australian approved deposit fund , Australian exempt public sector superannuation scheme , Australian regulated superannuation fund , Australian retirement savings account , exempt income , foreign superannuation scheme , income , income year
+Australian approved deposit fund, Australian exempt public sector superannuation scheme, Australian regulated superannuation fund, Australian retirement savings account, exempt income, foreign superannuation scheme, income, income year
 
 <details><summary>Amendment history</summary>
 
@@ -7987,7 +8040,7 @@ An annuity is exempt income if—
 - (b) it is paid from the Crown Bank Account; and
 - (c) it is not designated as being subject to tax.
 
-exempt income , New Zealand tax
+exempt income, New Zealand tax
 
 1994 No 164 s CB 7(c)
 
@@ -8004,7 +8057,7 @@ An amount is exempt income of a person to the extent to which it is income of th
   - (i) provided to a person to whom any of [section 25(1)(b) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act applies:
   - (ii) provided to a member of the family of a person described in subparagraph (i).
 
-amount , exempt income , income
+amount, exempt income, income
 
 <details><summary>Amendment history</summary>
 
@@ -8057,7 +8110,7 @@ exempt income
 
 (2) In this section, **disabled workshop payment** means a payment to a disabled person for undertaking therapeutic activities in a sheltered workshop, as defined in the Disabled Persons Employment Promotion Act 1960, or in a similar workshop, if the average amount paid in a tax year is $50 or less per week.
 
-amount , disabled workshop payment , exempt income , income , income-tested benefit , tax year , trustee
+amount, disabled workshop payment, exempt income, income, income-tested benefit, tax year, trustee
 
 1994 No 164 ss CB 5(1)(e), (l), (m), (q), CB 6(a), (e)
 
@@ -8104,7 +8157,7 @@ amount , disabled workshop payment , exempt income , income , income-tested bene
 
 </details>
 
-accident insurance contract , exempt income , friendly society , interest , lease , payment relating to incapacity for work , sickness accident or death benefit fund
+accident insurance contract, exempt income, friendly society, interest, lease, payment relating to incapacity for work, sickness accident or death benefit fund
 
 1994 No 164 s CB 5(1)(b), (c), (g), (h), (j), (k), (n), (p)
 
@@ -8123,7 +8176,7 @@ The amount paid to a person (the **claimant**) for an income year as a personal 
 - (a) the claimant pays an amount to another person for providing a key aspect of social rehabilitation referred to in the definition of personal service rehabilitation payment in [section OB 1](#DLM1278801); and
 - (b) the amount paid by the claimant for a key aspect of social rehabilitation for the income year is equal to or more than the amount of personal service rehabilitation payments, after any deduction of tax under this Act, paid to the claimant for the year.
 
-exempt income , income year , payment , personal service rehabilitation payment
+exempt income, income year, payment, personal service rehabilitation payment
 
 <details><summary>Amendment history</summary>
 
@@ -8147,7 +8200,7 @@ exempt income
 
 An amount derived by a company as a large budget screen production grant is exempt income.
 
-company , exempt income , large budget screen production grant
+company, exempt income, large budget screen production grant
 
 1994 No 164 s CB 9(i)
 
@@ -8186,7 +8239,7 @@ company , exempt income , large budget screen production grant
 
 (6) In this section, **public authority** includes the Reserve Bank of New Zealand.
 
-amount , Crown Research Institute , exempt income , income , public authority , State enterprise , superannuation scheme , trustee
+amount, Crown Research Institute, exempt income, income, public authority, State enterprise, superannuation scheme, trustee
 
 1994 No 164 s CB 3(a), (c), (e)
 
@@ -8226,7 +8279,7 @@ amount , Crown Research Institute , exempt income , income , public authority , 
 
 (5) Subsection [(2)](#DLM248969) does not apply to an amount of income derived by a local authority in its capacity as a port operator from a port-related commercial undertaking. **Port operator** and **port-related commercial undertaking** are defined in section [38(4)](../1988/91-port-companies-act-1988.md#DLM132194) of the [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682).
 
-amount , council-controlled organisation , exempt income , income , local authority , trustee
+amount, council-controlled organisation, exempt income, income, local authority, trustee
 
 1994 No 164 s CB 3(b), (c)
 
@@ -8260,7 +8313,7 @@ amount , council-controlled organisation , exempt income , income , local author
 
 (3) An amount of income that the trustees of Cornwall Park, Auckland, derive from the property of the trust is exempt income.
 
-amount , charitable purpose , council-controlled organisation , exempt income , income , local authority , trustee
+amount, charitable purpose, council-controlled organisation, exempt income, income, local authority, trustee
 
 1994 No 164 s CB 4(1)(j), (l), (3)
 
@@ -8297,7 +8350,7 @@ amount , charitable purpose , council-controlled organisation , exempt income , 
 - (a) a council-controlled organisation, other than a council-controlled organisation operating a hospital as a charitable activity:
 - (b) a local authority from a council-controlled organisation, other than from a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority.
 
-amount , business , charitable purpose , council-controlled organisation , exempt income , income , local authority , trustee
+amount, business, charitable purpose, council-controlled organisation, exempt income, income, local authority, trustee
 
 1994 No 164 s CB 4(1)(c), (e), (3)
 
@@ -8398,7 +8451,7 @@ Subsections [(3) to (8)](#DLM248979) expand on this subsection.
 
 (9) If an amount derived from the carrying on of a business by or for a trust is not exempt income because of a failure to comply with subsection [(1)(b)](#DLM248979), the amount is trustee income.
 
-amount , associated person , business , charitable purpose , company , council-controlled organisation , director , exempt income , income , interest , local authority , money lent , New Zealand , shareholder , tax year , trustee , trustee company , trustee income
+amount, associated person, business, charitable purpose, company, council-controlled organisation, director, exempt income, income, interest, local authority, money lent, New Zealand, shareholder, tax year, trustee, trustee company, trustee income
 
 1994 No 164 s CB 4(1)(e), (3)
 
@@ -8440,7 +8493,7 @@ amount , associated person , business , charitable purpose , company , council-c
 
 (6) This section does not apply to an amount of income derived after the end of the income year that follows the income year in which the deceased died if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
 
-amount , business , distribution , exempt income , income , New Zealand
+amount, business, distribution, exempt income, income, New Zealand
 
 1994 No 164 s CB 4(1)(d)
 
@@ -8462,7 +8515,7 @@ An amount of income derived by a friendly society is exempt income, except to th
 - (a) a business carried on beyond the membership of the friendly society; or
 - (b) a company registered as an insurer under the Accident Insurance Act 1998.
 
-amount , business , company , exempt income , friendly society , income
+amount, business, company, exempt income, friendly society, income
 
 1994 No 164 s CB 4(1)(a)
 
@@ -8481,7 +8534,7 @@ Interest or a dividend derived by a trustee in trust for a fund is exempt income
 - (d) no contributions to the fund are made by a person who is not the employer or an employee of the employer; and
 - (e) the fund is approved by the Commissioner.
 
-Commissioner , dividend , employee , employer , exempt income , interest , trustee
+Commissioner, dividend, employee, employer, exempt income, interest, trustee
 
 1994 No 164 s CB 5(1)(ib)
 
@@ -8505,7 +8558,7 @@ An amount of income derived by a club, society, or association is exempt income 
 - (b) the game or sport is conducted for the recreation or entertainment of the general public; and
 - (c) no part of the funds of the club, society, or association is used or is available to be used for the private pecuniary profit of a member, proprietor, shareholder, or associate of any of them.
 
-amount , associated person , exempt income , income
+amount, associated person, exempt income, income
 
 1994 No 164 s CB 4(1)(h), (2)
 
@@ -8526,7 +8579,7 @@ amount , associated person , exempt income , income
 
 (2) An amount of income derived by a racing club, as defined in section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), is exempt income, if none of the club's funds is used or is available to be used for the private pecuniary profit of a member of the club or an associate of a member.
 
-amount , associated person , exempt income , income
+amount, associated person, exempt income, income
 
 1994 No 164 s CB 4(1)(i), (2)
 
@@ -8545,7 +8598,7 @@ An amount of income derived by a person that is gross gambling proceeds from gam
 - (a) the person is authorised to conduct the gaming-machine gambling under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) by a gaming-machine operator's licence and a gaming-machine venue licence; and
 - (b) the person complies with the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) in applying and distributing the net gambling proceeds from the gaming-machine gambling.
 
-exempt income , gaming-machine gambling , gaming-machine operator's licence , gaming-machine venue licence , gross gambling proceeds , net gambling proceeds
+exempt income, gaming-machine gambling, gaming-machine operator's licence, gaming-machine venue licence, gross gambling proceeds, net gambling proceeds
 
 <details><summary>Amendment history</summary>
 
@@ -8568,7 +8621,7 @@ exempt income , gaming-machine gambling , gaming-machine operator's licence , ga
 
 (2) This section does not apply to a Crown Research Institute.
 
-amount , associated person , Crown Research Institute , exempt income , income
+amount, associated person, Crown Research Institute, exempt income, income
 
 1994 No 164 ss CB 4(1)(b), (2), CK 4(2)
 
@@ -8587,7 +8640,7 @@ amount , associated person , Crown Research Institute , exempt income , income
 
 (2) An amount of income derived by the Veterinary Council of New Zealand is exempt income.
 
-amount , associated person , exempt income , income , New Zealand
+amount, associated person, exempt income, income, New Zealand
 
 1994 No 164 s CB 4(1)(f), (2)
 
@@ -8600,7 +8653,7 @@ An amount of income derived by a herd improvement association or society is exem
 - (a) the association or society was established mainly to promote the improvement of the standard of dairy cattle in New Zealand; and
 - (b) none of its funds is used or available to be used for the private pecuniary profit of a member, proprietor, shareholder, or associate of any of them.
 
-amount , associated person , exempt income , income , New Zealand
+amount, associated person, exempt income, income, New Zealand
 
 1994 No 164 s CB 4(1)(g), (2)
 
@@ -8610,7 +8663,7 @@ amount , associated person , exempt income , income , New Zealand
 
 An amount of income derived by the trustee of a community trust is exempt income.
 
-amount , community trust , exempt income , income , trustee
+amount, community trust, exempt income, income, trustee
 
 1994 No 164 s CB 4(1)(m)
 
@@ -8642,7 +8695,7 @@ amount , community trust , exempt income , income , trustee
 - (a) is engaged in the business of operating an aircraft for air transport from an airport; and
 - (b) is resident in a country or territory outside New Zealand and is not resident in New Zealand.
 
-air transport from New Zealand , amount , business , Commissioner , exempt income , income , income tax , New Zealand , non-resident aircraft operator , resident in New Zealand
+air transport from New Zealand, amount, business, Commissioner, exempt income, income, income tax, New Zealand, non-resident aircraft operator, resident in New Zealand
 
 1994 No 164 s CB 14
 
@@ -8672,7 +8725,7 @@ air transport from New Zealand , amount , business , Commissioner , exempt incom
 - (b) on the seaward side of the mean high-water mark; and
 - (c) a permit area or part of a permit area.
 
-amount , exempt income , exploration and development activities , exploratory well , New Zealand, non-resident company , offshore permit area , permit area
+amount, exempt income, exploration and development activities, exploratory well, New Zealand, non-resident company, offshore permit area, permit area
 
 <details><summary>Amendment history</summary>
 
@@ -8689,7 +8742,7 @@ An amount of income derived by a company from disposing of shares in the company
 - (a) the company acquired the shares; and
 - (b) the acquisition was treated under section [67A(1)](../1993/105-companies-act-1993.md#DLM320401) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) as not resulting in the cancellation of the shares.
 
-amount , cancellation , company , exempt income , income , share
+amount, cancellation, company, exempt income, income, share
 
 1994 No 164 s CB 15
 
@@ -8740,7 +8793,7 @@ amount , cancellation , company , exempt income , income , share
 - (a) has been or will be entered upon wholly or mainly for the purpose of developing Niue; or
 - (b) is or will be important in the development of Niue.
 
-amount , attributed CFC income , business , company , controlled foreign company , dividend , exempt income , FIF , FIF rules , foreign company , income , New Zealand company , resident in New Zealand , settlor , source in New Zealand , tax year , trustee
+amount, attributed CFC income, business, company, controlled foreign company, dividend, exempt income, FIF, FIF rules, foreign company, income, New Zealand company, resident in New Zealand, settlor, source in New Zealand, tax year, trustee
 
 1994 No 164 s CB 8
 
@@ -8753,7 +8806,7 @@ Stake or prize money for a dog race, horse race, or trotting race is exempt inco
 - (a) it is paid by a club that is licensed to use the totalisator under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md); or
 - (b) the race is held outside New Zealand.
 
-exempt income , New Zealand
+exempt income, New Zealand
 
 1994 No 164 s CB 9(c), (ca)
 
@@ -8768,7 +8821,7 @@ An amount of income derived in an income year by a natural person from providing
   - (i) may be treated, under a determination made under section [91AA](../1994/166-tax-administration-act-1994.md#DLM353614) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), as incurring an amount of costs that is greater than or equal to the amount of income; and
   - (ii) in calculating the person's income tax liability for the income year, elects to include in the taxpayer's annual total deduction no amount that, in the absence of this paragraph, would be a deduction incurred by the taxpayer in providing the standard-cost household service.
 
-amount , annual total deduction , exempt income , income , income tax liability , income year , standard-cost household service
+amount, annual total deduction, exempt income, income, income tax liability, income year, standard-cost household service
 
 <details><summary>Amendment history</summary>
 
@@ -8778,7 +8831,7 @@ amount , annual total deduction , exempt income , income , income tax liability 
 
 <a id="DLM249434"></a>
 
-#### CW 49B Interest paid under [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)
+#### CW 49B Interest paid under KiwiSaver Act 2006
 
 Interest paid by the Commissioner under section [84](../2006/40-kiwisaver-act-2006.md#DLM379063) of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) is exempt income.
 
@@ -8805,7 +8858,7 @@ An amount of income derived by a person is exempt income if the person is—
 - (a) the trustee of the Niue International Trust Fund:
 - (b) the trustee of the Tokelau International Trust Fund.
 
-amount , exempt income , income , Niue International Trust Fund , Tokelau International Trust Fund , trustee
+amount, exempt income, income, Niue International Trust Fund, Tokelau International Trust Fund, trustee
 
 <details><summary>Amendment history</summary>
 
@@ -8822,7 +8875,7 @@ An amount of income derived by a person is exempt income if the income is a dist
 - (a) the trustee of the Niue International Trust Fund:
 - (b) the trustee of the Tokelau International Trust Fund.
 
-amount , distribution , exempt income , income , Niue International Trust Fund , Tokelau International Trust Fund , trustee
+amount, distribution, exempt income, income, Niue International Trust Fund, Tokelau International Trust Fund, trustee
 
 <details><summary>Amendment history</summary>
 
@@ -8838,7 +8891,7 @@ amount , distribution , exempt income , income , Niue International Trust Fund ,
 
 An amount of income expressly exempted from income tax by any other Act is exempt income.
 
-amount , exempt income , income , income tax
+amount, exempt income, income, income tax
 
 1994 No 164 s CB 9(e)
 
@@ -8850,7 +8903,7 @@ amount , exempt income , income , income tax
 
 An amount of income is exempt income if it is exempt under a provision in any of Parts [F to I](#DLM261362).
 
-amount , exempt income , income
+amount, exempt income, income
 
 1994 No 164 s BD 1(2)(a)
 
@@ -8869,7 +8922,7 @@ The following are excluded income of a registered person:
 - (a) output tax on goods and services they supply:
 - (b) GST payable to them by the Commissioner.
 
-Commissioner , excluded income , goods , GST payable , output tax , registered person , services
+Commissioner, excluded income, goods, GST payable, output tax, registered person, services
 
 1994 No 164 s ED 4(1), (3)(b), (g), (7)
 
@@ -8893,7 +8946,7 @@ Commissioner , excluded income , goods , GST payable , output tax , registered p
 
 A payment by the Commissioner of an amount of a tax credit under subpart [KJ](#DLM266062) (KiwiSaver scheme and complying superannuation fund tax credits) is excluded income of the person deriving the payment.
 
-amount , Commissioner , excluded income
+amount, Commissioner, excluded income
 
 <details><summary>Amendment history</summary>
 
@@ -8931,7 +8984,7 @@ amount , Commissioner , excluded income
 
 (4) Subpart [ND](#DLM270120) (Fringe benefit tax) deals with the calculation of the taxable value of fringe benefits.
 
-arrangement , employee , employer , employment , fringe benefit , unclassified benefit
+arrangement, employee, employer, employment, fringe benefit, unclassified benefit
 
 1994 No 164 ss CI 1, CI 2(1)
 
@@ -8941,7 +8994,7 @@ arrangement , employee , employer , employment , fringe benefit , unclassified b
 
 A fringe benefit is excluded income of the employee.
 
-employee , excluded income , fringe benefit
+employee, excluded income, fringe benefit
 
 <a id="DLM249459"></a>
 
@@ -8949,7 +9002,7 @@ employee , excluded income , fringe benefit
 
 To the extent to which a benefit that an employer provides to an employee in connection with their employment is assessable income, the benefit is not a fringe benefit.
 
-assessable income , employee , employer , employment , fringe benefit
+assessable income, employee, employer, employment, fringe benefit
 
 1994 No 164 s CI 1(o)(i)
 
@@ -8976,7 +9029,7 @@ assessable income , employee , employer , employment , fringe benefit
 
 (4) Subsection [(3)](#DLM249461) does not apply to interest, dividends, or an allowance under subsection [(2)(b)](#DLM249461).
 
-dividend , employee , employer , employment , exempt income , expenditure on account of an employee , fringe benefit , interest , life insurance policy , premium
+dividend, employee, employer, employment, exempt income, expenditure on account of an employee, fringe benefit, interest, life insurance policy, premium
 
 1994 No 164 s CI 1(o)(ii), (iii)
 
@@ -9018,9 +9071,9 @@ dividend , employee , employer , employment , exempt income , expenditure on acc
 
 (5) For the purposes of subsections [(3)](#DLM249465) and [(4)](#DLM249465), the whole of the day on which a motor vehicle is used as described in the applicable subsection is treated as a day on which the vehicle is not available for private use.
 
-emergency call , employee , fringe benefit , lease , motor vehicle , private use , work-related vehicle
+emergency call, employee, fringe benefit, lease, motor vehicle, private use, work-related vehicle
 
-1994 No 164 ss CI 1(a), (b), CI 11(16), OB 1 **private use or enjoyment**
+1994 No 164 ss CI 1(a), (b), CI 11(16), OB 1**private use or enjoyment**
 
 <details><summary>Amendment history</summary>
 
@@ -9046,7 +9099,7 @@ emergency call , employee , fringe benefit , lease , motor vehicle , private use
 - (a) uses the vehicle privately:
 - (b) has a right to use the vehicle privately.
 
-employee , employer , FBT rules , lease , motor vehicle
+employee, employer, FBT rules, lease, motor vehicle
 
 <details><summary>Amendment history</summary>
 
@@ -9070,7 +9123,7 @@ amount contribution employee , employer , fringe benefit , motor vehicle , priva
 
 A fringe benefit arises when an employer provides subsidised transport to an employee.
 
-employee , employer , fringe benefit , subsidised transport
+employee, employer, fringe benefit, subsidised transport
 
 1994 No 164 s CI 1(d)
 
@@ -9097,9 +9150,9 @@ employee , employer , fringe benefit , subsidised transport
 
 (3) The employer provides a fringe benefit in a tax year in which the loan is owing. The circumstances in which a loan is owing include a case in which, under the arrangement for the loan, an amount is payable in the future, or would be payable in the future if a particular event happened, and the employee or an associated person is or would be liable to pay the amount.
 
-amount , arrangement , associated person , employee , employee share loan , employer , employment-related loan , fringe benefit , income , share purchase scheme , superannuation fund , tax year
+amount, arrangement, associated person, employee, employee share loan, employer, employment-related loan, fringe benefit, income, share purchase scheme, superannuation fund, tax year
 
-1994 No 164 ss CI 1(c), (i), (ia), (j), OB 1 **owing**
+1994 No 164 ss CI 1(c), (i), (ia), (j), OB 1**owing**
 
 <details><summary>Amendment history</summary>
 
@@ -9136,7 +9189,7 @@ amount , arrangement , associated person , employee , employee share loan , empl
   - (i) a person associated with the life insurer:
   - (ii) a person with whom the life insurer has entered into an arrangement relating to the making of the loan.
 
-arrangement , associated person , employee , employer , employment-related loan , FBT rules , fringe benefit , interest , life insurance policy , life insurer , offered or entered into in New Zealand
+arrangement, associated person, employee, employer, employment-related loan, FBT rules, fringe benefit, interest, life insurance policy, life insurer, offered or entered into in New Zealand
 
 1994 No 164 s CI 2(8), (9)
 
@@ -9158,7 +9211,7 @@ arrangement , associated person , employee , employer , employment-related loan 
 
 (2) This section overrides [sections CX 5](#DLM249461) and [CX 24](#DLM249841).
 
-exempt income , fringe benefit
+exempt income, fringe benefit
 
 <details><summary>Amendment history</summary>
 
@@ -9178,7 +9231,7 @@ exempt income , fringe benefit
 
 (2) This section does not apply if the contribution is a specified superannuation contribution.
 
-contribution employee , employer , fringe benefit , specified superannuation contribution , superannuation scheme
+contribution employee , employer , fringe benefit, specified superannuation contribution , superannuation scheme
 
 1994 No 164 s CI 1(g), (k)
 
@@ -9188,7 +9241,7 @@ contribution employee , employer , fringe benefit , specified superannuation con
 
 A fringe benefit arises when an employer makes a contribution for the benefit of an employee to a sickness, accident, or death benefit fund.
 
-contribution employee , employer , fringe benefit , sickness, accident, or death benefit fund
+contribution employee , employer , fringe benefit, sickness, accident, or death benefit fund
 
 1994 No 164 s CI 1(e)
 
@@ -9249,7 +9302,7 @@ contribution employer , fringe benefit
 - (a) an accident, whether fatal or not, to the employee, their spouse, civil union partner or de facto partner, or their child; or
 - (b) disease or sickness of the employee, their spouse, civil union partner or de facto partner, or their child.
 
-contribution employee , employer , friendly society , fringe benefit , life insurance , specified insurance premium , year
+contribution employee , employer , friendly society, fringe benefit , life insurance , specified insurance premium, year
 
 1994 No 164 ss CI 1(f), (ja), CI 3(8A), OB 1 **policy of life insurance**, **policy of pension insurance**, **policy of personal accident or sickness insurance**
 
@@ -9335,7 +9388,7 @@ Commissioner , company , dividend , employee , employment , FBT rules , fringe b
 - (c) reimburses the employee for transport costs that would have been incurred relating to travel by one or more of the employee's spouse, civil union partner, or de facto partner, and relatives for the purpose of visiting the employee in the temporary place of work; and
 - (d) has a value that is no more than the amount that would be provided under the allowance described in subsection [(1)(b)](#DLM249812).
 
-employee , employer , employment , exempt income , fringe benefit , relative
+employee, employer, employment, exempt income, fringe benefit, relative
 
 1994 No 164 s CI 1(o)(iv), (v)
 
@@ -9349,6 +9402,23 @@ employee , employer , employment , exempt income , fringe benefit , relative
 
 </details>
 
+<a id="DLM7216392"></a>
+
+#### CX 17B Transport in vehicle other than motor vehicle
+
+A benefit that an employer provides to an employee in the form of transport of the employee in a vehicle is not a fringe benefit if the vehicle—
+
+- (a) is not a motor vehicle; and
+- (b) is not designed principally for the carriage of passengers.
+
+employer, employee, fringe benefit, motor vehicle
+
+<details><summary>Amendment history</summary>
+
+- Section CX 17B: inserted (with effect on 1 April 2005), on 30 March 2017 (applying for the 2005–06 and later income years), by [section 388(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832953) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM249817"></a>
 
 #### CX 18 Benefits to enable performance of duties
@@ -9359,7 +9429,7 @@ The taxable value of a benefit that an employer provides to an employee by way o
 - (b) does not relate to the providing or taking of leave or a vacation; and
 - (c) is not increased as a result of the benefit.
 
-employee , employer , subsidised transport
+employee, employer, subsidised transport
 
 1994 No 164 s CI 4(4)
 
@@ -9378,7 +9448,7 @@ employee , employer , subsidised transport
 
 (2) For the purposes of subsection [(1)](#DLM249819), a business tool that is not taken to and used on the employer's premises may nevertheless be provided mainly for business use if the employee performs a significant part of the employee's employment duties away from the premises.
 
-business tool , business use , employee , employer , fringe benefit
+business tool, business use, employee, employer, fringe benefit
 
 <details><summary>Amendment history</summary>
 
@@ -9392,7 +9462,7 @@ business tool , business use , employee , employer , fringe benefit
 
 A transfer of value to a non-executive director that is a dividend under section [CD 12(2)](#DLM246519) (Benefits of shareholderemployees or directors) is not a fringe benefit if it is made solely because of their capacity as a non-executive director.
 
-dividend , fringe benefit , non-executive director , transfer of value
+dividend, fringe benefit, non-executive director, transfer of value
 
 1994 No 164 s CI 1(na)
 
@@ -9419,7 +9489,7 @@ dividend , fringe benefit , non-executive director , transfer of value
 - (b) include premises, other than those referred to in paragraph [(a)](#DLM249824), on which an employee of the person is required to perform duties for the person:
 - (c) do not include premises occupied by an employee of the person for residential purposes.
 
-company , employee , employer , employer's premises , fringe benefit , group of companies , lease
+company, employee, employer, employer's premises, fringe benefit, group of companies, lease
 
 1994 No 164 s CI 1(q)
 
@@ -9441,7 +9511,7 @@ A benefit that an employer provides to an employee is not a fringe benefit to th
 - (b) is aimed at hazard management in the workplace as contemplated in the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md); and
 - (c) would be excluded by section [CX 20](#DLM249824) from being a fringe benefit if provided on the employer's premises.
 
-employee , employer , employment , fringe benefit
+employee, employer, employment, fringe benefit
 
 <details><summary>Amendment history</summary>
 
@@ -9472,7 +9542,7 @@ employee , employer , employment , fringe benefit
 - (b) places the liability for some or all of the payment for the goods or services on the organisation; and
 - (c) is not a fringe benefit under section [CX 9](#DLM249475).
 
-business , charitable organisation , employee , employment , fringe benefit
+business, charitable organisation, employee, employment, fringe benefit
 
 1994 No 164 s CI 1(m)
 
@@ -9489,7 +9559,7 @@ business , charitable organisation , employee , employment , fringe benefit
 
 A benefit received by an employee is not a fringe benefit to the extent to which it is received in a quarter or in an income year in which they derive 1 or more source deduction payments, all of which are not liable for income tax.
 
-employee , fringe benefit , income tax , income year , quarter , source deduction payment
+employee, fringe benefit, income tax, income year, quarter, source deduction payment
 
 1994 No 164 s CI 1(n)
 
@@ -9509,7 +9579,7 @@ deduction employee , employer , fringe benefit , income statement , return of in
 
 The value of accommodation that an employer provides to an employee in connection with the employment or services is not a fringe benefit.
 
-accommodation , employee , employer , employment , fringe benefit
+accommodation, employee, employer, employment, fringe benefit
 
 1994 No 164 s CI 1(p)
 
@@ -9537,7 +9607,7 @@ accommodation , employee , employer , employment , fringe benefit
   - (i) the employee may choose when to receive or use the benefit; or
   - (ii) the entertainment is of a kind described in section [DD 7](#DLM251801) (Entertainment outside New Zealand).
 
-employee , employer , employment , fringe benefit
+employee, employer, employment, fringe benefit
 
 1994 No 164 s CI 1(r)
 
@@ -9559,9 +9629,9 @@ employee , employer , employment , fringe benefit
 - (b) is worn in the course, or as an incident, of employment; and
 - (c) is not clothing that employees would normally wear for private purposes.
 
-distinctive work clothing , employee , employer , employment , fringe benefit
+distinctive work clothing, employee, employer, employment, fringe benefit
 
-1994 No 164 ss CI 1(s), OB 1 **distinctive work clothing**
+1994 No 164 ss CI 1(s), OB 1**distinctive work clothing**
 
 <a id="DLM249848"></a>
 
@@ -9583,7 +9653,7 @@ contribution employee , employer , fringe benefit
 
 A fringe benefit does not arise if services are provided to a superannuation fund to the extent to which the superannuation fund would have been allowed a deduction for the expenditure incurred in providing the services if the expenditure had been incurred by the superannuation fund.
 
-deduction , fringe benefit , superannuation fund
+deduction, fringe benefit, superannuation fund
 
 1994 No 164 s CI 1(l)
 
@@ -9605,7 +9675,7 @@ deduction , fringe benefit , superannuation fund
   - (iii) is comparable in number to the group of employees; and
 - (b) the discount offered to the group of employees is the same or less than the discount offered to the group described in paragraph [(a)](#DLM249853).
 
-arrangement , associated person , employee , employer , fringe benefit
+arrangement, associated person, employee, employer, fringe benefit
 
 <details><summary>Amendment history</summary>
 
@@ -9630,9 +9700,9 @@ arrangement , associated person , employee , employer , fringe benefit
 - (c) the employer, their client or customer, or a member of the public requests the services; and
 - (d) except when paragraph [(b)(iv)](#DLM249857) applies, the services are required to be performed between the hours of 6.00 pm and 6.00 am on days other than a Saturday, Sunday, or statutory public holiday, and at any time on other days.
 
-business , emergency call , employee , employer , employment , local authority , public authority
+business, emergency call, employee, employer, employment, local authority, public authority
 
-1994 No 164 s OB 1 **emergency call**
+1994 No 164 s OB 1**emergency call**
 
 <a id="DLM249860"></a>
 
@@ -9658,9 +9728,9 @@ business , emergency call , employee , employer , employment , local authority ,
 - (b) to a loan made under a share purchase scheme:
 - (c) to an employer and an employee who are associated persons.
 
-associated person , company , dividend , employee , employee share loan , employer , qualifying company , share
+associated person, company, dividend, employee, employee share loan, employer, qualifying company, share
 
-1994 No 164 s OB 1 **employee share loan benefit**
+1994 No 164 s OB 1**employee share loan benefit**
 
 <details><summary>Amendment history</summary>
 
@@ -9677,9 +9747,9 @@ associated person , company , dividend , employee , employee share loan , employ
 - (a) the employee's use of the vehicle for travel between home and work; and
 - (b) any other travel that confers a private benefit on the employee.
 
-employee , motor vehicle , private use
+employee, motor vehicle, private use
 
-1994 No 164 s OB 1 **private use or enjoyment**
+1994 No 164 s OB 1**private use or enjoyment**
 
 <a id="DLM249867"></a>
 
@@ -9690,7 +9760,7 @@ employee , motor vehicle , private use
 - (a) not a benefit referred to in any of sections [CX 6 to CX 15](#DLM249465); and
 - (b) not a benefit excluded under this subpart.
 
-employee , employer , employment , fringe benefit , unclassified benefit
+employee, employer, employment, fringe benefit, unclassified benefit
 
 1994 No 164 s CI 1(h)
 
@@ -9718,9 +9788,9 @@ employee , employer , employment , fringe benefit , unclassified benefit
 - (a) travel to and from their home that is necessary in, and a condition of, their employment; or
 - (b) other travel in the course of their employment during which the travel arises incidentally to the business use.
 
-business use , employee , employer , employment , motor vehicle , motorcar , work-related vehicle
+business use, employee, employer, employment, motor vehicle, motorcar, work-related vehicle
 
-1994 No 164 s OB 1 **work related vehicle**
+1994 No 164 s OB 1**work related vehicle**
 
 ### Insurance
 
@@ -9742,7 +9812,7 @@ business use , employee , employer , employment , motor vehicle , motorcar , wor
 - (a) a premium derived by the life insurer or the person under a life insurance policy; or
 - (b) a claim receivable by the life insurer or the person under a life reinsurance policy.
 
-amount , business , claim , excluded income , full reinsurance , life insurance , life insurance policy , life insurer , life reinsurance policy , premium
+amount, business, claim, excluded income, full reinsurance, life insurance, life insurance policy, life insurer, life reinsurance policy, premium
 
 1994 No 164 ss CM 3, CM 12(c), (d)
 
@@ -9764,7 +9834,7 @@ amount , business , claim , excluded income , full reinsurance , life insurance 
 
 (2) An amount that the superannuation fund derives from the policy is excluded income.
 
-amount , excluded income , life insurance policy , offered or entered into in New Zealand , superannuation fund
+amount, excluded income, life insurance policy, offered or entered into in New Zealand, superannuation fund
 
 1994 No 164 s CL 2
 
@@ -9784,7 +9854,7 @@ amount , excluded income , life insurance policy , offered or entered into in Ne
 
 (2) Income that the natural person or persons derive from carrying on the business outside New Zealand is excluded income to the extent to which it is income not referred to in section [OE 4(1)(e)](#DLM277133) or [(f)](#DLM277133) or [(g)](#DLM277133) or [(h)](#DLM277133) or [(l)](#DLM277133) or [(m)](#DLM277133) or [(n)](#DLM277133) (Classes of income treated as having source in New Zealand).
 
-amount , business , excluded income , general insurance , income , insurance contract , New Zealand , payment , resident in New Zealand
+amount, business, excluded income, general insurance, income, insurance contract, New Zealand, payment, resident in New Zealand
 
 1994 No 164 s CN 5
 
@@ -9802,7 +9872,7 @@ amount , business , excluded income , general insurance , income , insurance con
 
 (2) Section [65](../1994/166-tax-administration-act-1994.md#DLM351823) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) applies when this section applies.
 
-consideration , controlled petroleum mining entity , dispose , exempt income , share
+consideration, controlled petroleum mining entity, dispose, exempt income, share
 
 1994 No 164 s CJ 6
 
@@ -9848,7 +9918,7 @@ excluded income , farm-in expenditure , farm-out arrangement farm-out party petr
 
 (4) The excess amount is excluded income of the seller to the extent to which it consists of mining shares issued to it in the buyer.
 
-amount , excluded income , income , mining company , mining holding company , mining purposes , mining share , prescribed period
+amount, excluded income, income, mining company, mining holding company, mining purposes, mining share, prescribed period
 
 1994 No 164 s DN 2(2)
 
@@ -9894,7 +9964,7 @@ amount , excluded income , income , mining company , mining holding company , mi
 
 (6) The amount that would be income is excluded income of the company to the extent to which it consists of mining shares.
 
-amount , company , deduction , excluded income , income , mining company , mining holding company , mining purposes , mining share , prescribed period , reinvestment profit
+amount, company, deduction, excluded income, income, mining company, mining holding company, mining purposes, mining share, prescribed period, reinvestment profit
 
 1994 No 164 s DN 2(9)
 
@@ -9910,7 +9980,7 @@ amount , company , deduction , excluded income , income , mining company , minin
 
 (2) The amount is excluded income of the company to the extent to which it is, or is to be, used for mining purposes within the prescribed period.
 
-amount , company , excluded income , income , mining purposes , prescribed period
+amount, company, excluded income, income, mining purposes, prescribed period
 
 1994 No 164 s DN 2(6)
 
@@ -9946,7 +10016,7 @@ amount , company , excluded income , income , mining purposes , prescribed perio
   - (i) incurred by the recipient before the grant; and
   - (ii) for which the recipient would be allowed a deduction in the absence of section [DF 1](#DLM251875).
 
-amount , business , deduction , depreciation loss , excluded income , grant-related suspensory loan , large budget screen production grant , local authority , public authority
+amount, business, deduction, depreciation loss, excluded income, grant-related suspensory loan, large budget screen production grant, local authority, public authority
 
 1994 No 164 ss DC 1, DC 3(1)
 
@@ -10019,7 +10089,7 @@ remitted amount -- current loss -- available loss -- other loss
 
 (5) The Commissioner must give to the associated person written notice of a determination under subsection [(4)(d)](#DLM250001).
 
-business , capital limitation , deduction , diminished value , general limitation , general permission , income , income year , qualifying event
+business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, qualifying event
 
 <details><summary>Amendment history</summary>
 
@@ -10044,9 +10114,9 @@ An employer's superannuation contribution is excluded income of—
 - (a) the employee for whose benefit the contribution is provided; and
 - (b) the trustees of the superannuation scheme to whom the contribution is made.
 
-employee , employer's superannuation contribution , excluded income , superannuation scheme , trustee
+employee, employer's superannuation contribution, excluded income, superannuation scheme, trustee
 
-1994 No 164 ss CL 1, OB 1 **monetary remuneration**
+1994 No 164 ss CL 1, OB 1**monetary remuneration**
 
 <a id="DLM1277482"></a>
 
@@ -10069,7 +10139,7 @@ employee , employer's superannuation contribution , excluded income , superannua
 - (b) includes the retirement scheme contribution in a return of income for the income year in which the retirement scheme contribution is provided:
 - (c) is a non-resident and the retirement scheme contribution is non-resident withholding income.
 
-excluded income , income year , non-resident , non-resident withholding income , retirement savings scheme , retirement scheme contribution , retirement scheme contributor , retirement scheme prescribed rate , retirement scheme withholding rate , return of income
+excluded income, income year, non-resident, non-resident withholding income, retirement savings scheme, retirement scheme contribution, retirement scheme contributor, retirement scheme prescribed rate, retirement scheme withholding rate, return of income
 
 <details><summary>Amendment history</summary>
 
@@ -10130,7 +10200,7 @@ excluded income
 
 (2) The credit is excluded income of the lender.
 
-amount , excluded income , money lent , New Zealand , pay
+amount, excluded income, money lent, New Zealand, pay
 
 1994 No 164 s EB 5(1)
 
@@ -10148,7 +10218,7 @@ amount , excluded income , money lent , New Zealand , pay
 
 An amount of share-lending collateral derived by a person under a share-lending arrangement is excluded income of the person.
 
-amount , excluded income , share-lending arrangement , share-lending collateral
+amount, excluded income, share-lending arrangement, share-lending collateral
 
 <details><summary>Amendment history</summary>
 
@@ -10170,7 +10240,7 @@ amount , excluded income , share-lending arrangement , share-lending collateral
 
 **When this section applies**
 
-(1) This section applies to income derived by a portfolio investment entity or by a life insurer, in relation to that part of the life insurer that is a portfolio investment-linked life fund, or the New Zealand Superannuation Fund from the disposal of a share if—
+(1) This section applies to income derived by a portfolio investment entity or by a life insurer, in relation to that part of the life insurer that is a portfolio investment-linked life fund,or the New Zealand Superannuation Fund from the disposal of a share if—
 
 - (a) the share is issued by a company resident in New Zealand and not treated under a double tax agreement as not being resident in New Zealand or by a company—
   - (i) resident in Australia and not treated as being resident in a country other than Australia in an agreement between Australia and another country that would be a double tax agreement if the agreement were negotiated between New Zealand and the other country; and
@@ -10183,7 +10253,7 @@ amount , excluded income , share-lending arrangement , share-lending collateral
 
 (2) The income is excluded income of the portfolio investment entity or the New Zealand Superannuation Fund.
 
-amount , arrangement , company , dividend , double tax agreement , excluded income , income , non-participating redeemable share , portfolio investment entity , portfolio investment-linked life fund , resident , resident in Australia , resident in New Zealand , share
+amount, arrangement, company, dividend, double tax agreement, excluded income, income, non-participating redeemable share, portfolio investment entity, portfolio investment-linked life fund, resident, resident in Australia, resident in New Zealand, share
 
 <details><summary>Amendment history</summary>
 
@@ -10228,7 +10298,7 @@ amount , arrangement , company , dividend , double tax agreement , excluded inco
   - (i) the amount of the distribution that is fully imputed, as that term is defined in [section NG 2(3)](#DLM271317) (Non-resident withholding tax imposed):
   - (ii) the amount of the distribution that is fully dividend withholding payment credited, as that term is defined in [section NG 2(4)](#DLM271317).
 
-amount , distribution , excluded income , income , income year , investor , New Zealand resident , portfolio investment entity , portfolio investor allocated income , portfolio investor exit period , portfolio investor rate , portfolio listed company , portfolio tax rate entity , prescribed investor rate , return of income , zero-rated portfolio investor
+amount, distribution, excluded income, income, income year, investor, New Zealand resident, portfolio investment entity, portfolio investor allocated income, portfolio investor exit period, portfolio investor rate, portfolio listed company, portfolio tax rate entity, prescribed investor rate, return of income, zero-rated portfolio investor
 
 <details><summary>Amendment history</summary>
 
@@ -10250,7 +10320,7 @@ amount , distribution , excluded income , income , income year , investor , New 
 
 A rebate of fees allocated to an investor as a member of a portfolio investor class by a portfolio tax rate entity is excluded income of the investor if the rebate is included in the calculation of the entity's portfolio entity tax liability under [section HL 20](#DLM264618) (Portfolio entity tax liability and rebates of portfolio tax rate entity for period) for the investor, the portfolio investor class, and a portfolio calculation period.
 
-excluded income , investor , portfolio calculation period , portfolio entity tax liability , portfolio investor class , portfolio tax rate entity
+excluded income, investor, portfolio calculation period, portfolio entity tax liability, portfolio investor class, portfolio tax rate entity
 
 <details><summary>Amendment history</summary>
 
@@ -10278,7 +10348,7 @@ excluded income , investor , portfolio calculation period , portfolio entity tax
 
 (2) An amount of income derived by the person from the issue is excluded income, if the person is treated as deriving an amount of income from the issue.
 
-amount , excluded income , income , post-1989 forest land unit
+amount, excluded income, income, post-1989 forest land unit
 
 <details><summary>Amendment history</summary>
 
@@ -10298,7 +10368,7 @@ amount , excluded income , income , post-1989 forest land unit
 
 (2) An amount of income that the person derives from the disposal is excluded income if, at the time of the disposal, the person would not derive income, other than exempt income or excluded income, from a disposal without timber of the pre-1990 forest land to which the unit relates.
 
-amount , excluded income , income , pre-1990 forest land , pre-1990 forest land unit , surrender
+amount, excluded income, income, pre-1990 forest land, pre-1990 forest land unit, surrender
 
 <details><summary>Amendment history</summary>
 
@@ -10314,7 +10384,7 @@ amount , excluded income , income , pre-1990 forest land , pre-1990 forest land 
 
 An amount of income is excluded income if it is excluded under a provision in any of Parts [F to I](#DLM261362).
 
-amount , excluded income , income
+amount, excluded income, income
 
 1994 No 164 s BD 1(2)(b)
 
@@ -10328,7 +10398,7 @@ amount , excluded income , income
 
 Start here An amount is income of a person if it is their income under a provision in any of Parts F to I.
 
-amount , income
+amount, income
 
 1994 No 164 s BD 1(1)
 
@@ -10369,7 +10439,7 @@ share purchase agreement
 
 (3) This section applies, with any necessary modifications, to an asset of the kind referred to in paragraph (i) of item “a” of the formula in section 31(3) of the Land and Income Tax Amendment Act (No 2) 1972 that a resident mining operator acquires or that a non-resident mining operator acquires.
 
-income , income from mining , mining company , non-resident mining operator , resident mining operator , tax year
+income, income from mining, mining company, non-resident mining operator, resident mining operator, tax year
 
 1994 No 164 ss DN 1(15)(b), DN 4(6), DN 5(2)(b)
 
@@ -10431,7 +10501,7 @@ income , income from mining , mining company , non-resident mining operator , re
   - (ii) is expressed to be repayable in a currency other than New Zealand currency:
 - (d) in relation to money lent, by a person, on or after 23 January 1985, money that is expressed to be repayable in a currency other than New Zealand currency.
 
-amount , business , deduction , exchange variation , financial arrangement , financial arrangements rules , loan , income , money lent , New Zealand
+amount, business, deduction, exchange variation, financial arrangement, financial arrangements rules, loan, income, money lent, New Zealand
 
 1994 No 164 s CZ 1(1), (2), (4), (5)
 
@@ -10453,7 +10523,7 @@ amount , business , deduction , exchange variation , financial arrangement , fin
 
 (2) The sections apply, as far as applicable, to such a loan as if section 45 of the Income Tax Amendment Act 1979 were the only provision of it that had been enacted.
 
-company , mineral
+company, mineral
 
 1994 No 164 s DN 3(11)
 
@@ -10472,7 +10542,7 @@ company , mineral
 
 (2) For the purposes of subsection [(1)(b)](#DLM250055), a loan entered into on or after 29 July 1983 is treated as having been entered into before that date if an exemption of a kind referred to in that provision was authorised as a result of an application received by or posted to the government of New Zealand before 29 July 1983.
 
-amount , arrangement , debentures , exempt income , income tax , interest , local authority , money lent , New Zealand , non-resident , pay , public authority
+amount, arrangement, debentures, exempt income, income tax, interest, local authority, money lent, New Zealand, non-resident, pay, public authority
 
 1994 No 164 ss CB 2(5), CZ 2
 
@@ -10490,7 +10560,7 @@ amount , arrangement , debentures , exempt income , income tax , interest , loca
 
 (3) *\[Repealed\]*
 
-amount , commercial bill , income , matrimonial agreement
+amount, commercial bill , income, matrimonial agreement
 
 1994 No 164 s CE 3
 
@@ -10534,7 +10604,7 @@ amount , commercial bill , income , matrimonial agreement
 
 **section 200** means section 200 of the Income Tax Act 1976 as it was in force before it was repealed by section 41(1) of the Income Tax Amendment Act (No 5) 1988 (which, in general, allowed primary producer co-operative companies to claim a deduction for profits that were reinvested in certain defined primary produce activities and assets).
 
-amount , available subscribed capital , income , income year , liquidation , primary producer co-operative company , section 200 , share , shareholder , slice rule
+amount, available subscribed capital, income, income year, liquidation, primary producer co-operative company, section 200, share, shareholder, slice rule
 
 1994 No 164 s CK 3
 
@@ -10550,7 +10620,7 @@ amount , available subscribed capital , income , income year , liquidation , pri
 
 (2) In subsection [(1)](#DLM250067), **excess expenditure**, **farm-out arrangement**, and **transferor** have the same meanings as in section 214D of the Income Tax Act 1976 immediately before its repeal by section 15 of the Income Tax Amendment Act (No 5) 1992.
 
-excess expenditure , excluded income , transferor
+excess expenditure, excluded income, transferor
 
 1994 No 164 s CJ 4(2)
 
@@ -10575,9 +10645,9 @@ excess expenditure , excluded income , transferor
 - (a) the amount has been excluded by section 4(3) of the Land and Income Tax Act 1954 from treatment as a dividend; or
 - (b) the issue has been excluded by section 3(3) of the Income Tax Act 1976 from treatment as a bonus issue.
 
-amount , bonus issue , company , dividend , trading stock
+amount, bonus issue, company, dividend, trading stock
 
-1994 No 164 ss CF 3(6), OB 1 **capital gain amount**
+1994 No 164 ss CF 3(6), OB 1**capital gain amount**
 
 <a id="DLM250074"></a>
 
@@ -10608,7 +10678,7 @@ amount , bonus issue , company , dividend , trading stock
 
 (4) The property is treated as if it were held by the CFC at the start of the accounting period of the CFC in which it is in fact acquired.
 
-accounting period , arrangement , associated person , attributed repatriation , CFC , financial arrangement , New Zealand , New Zealand resident
+accounting period, arrangement, associated person, attributed repatriation, CFC, financial arrangement, New Zealand, New Zealand resident
 
 1994 No 164 s CG 8(9), (12)
 
@@ -10632,7 +10702,7 @@ accounting period , arrangement , associated person , attributed repatriation , 
 
 (3) Sections [EE 37 to EE 44](#DLM255263) (which relate to disposals and similar events) apply to the item. Section [EZ 19](#DLM260731) (Adjusted tax value for software acquired before 1 April 1993) deals with the adjusted tax value of the item.
 
-adjusted tax value , amount , income
+adjusted tax value, amount, income
 
 1994 No 164 s EG 19(1)(a)(ii)
 
@@ -10662,7 +10732,7 @@ adjusted tax value , amount , income
 
 (3) The income is allocated to the income year in which the event giving rise to the claim occurs.
 
-amount , business , company , general insurance , income , income year , New Zealand , pay , reinsurance contract
+amount, business, company, general insurance, income, income year, New Zealand, pay, reinsurance contract
 
 1994 No 164 s CZ 6(d)(i)-(iii), (vi), (vii)
 
@@ -10682,7 +10752,7 @@ amount , business , company , general insurance , income , income year , New Zea
 
 (3) This section does not apply to a unit or interest if the manager or trustee of the unit trust or group investment fund so chooses, by giving notice to the Commissioner before 1 April 1996, in which case the relevant unit or interest is treated, on and from 1 April 1996, as having been issued on terms that its redemption would be subject to the slice rule.
 
-Commissioner , group investment fund , notice , shares of the same class , slice rule , trustee , unit trust
+Commissioner, group investment fund, notice, shares of the same class, slice rule, trustee, unit trust
 
 1994 No 164 s CZ 4(3)-(5)
 
@@ -10705,7 +10775,7 @@ Commissioner , group investment fund , notice , shares of the same class , slice
 - (a) subsection [(2)](#DLM250083) does not apply to the interest; and
 - (b) section [CD 14(2)](#DLM246525) applies to the interest on and after 1 April 1999.
 
-dividend , group investment fund , interest , superannuation fund , trustee
+dividend, group investment fund, interest, superannuation fund, trustee
 
 1994 No 164 ss CZ 4A(1), (2), CZ 4B(1), (2)
 
@@ -10734,7 +10804,7 @@ contribution
 
 Interest payable under schedule 4, clause [12](../2001/51-dairy-industry-restructuring-act-2001.md#DLM110567) of the [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) to an exiting company (as defined in section [5](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the Act) as a result of a buy-out of the company's interests in the New Zealand Dairy Board is exempt income.
 
-exempt income , interest , pay
+exempt income, interest, pay
 
 1994 No 164 s CB 1(1)(d)
 
@@ -10744,7 +10814,7 @@ exempt income , interest , pay
 
 If an exiting company (as defined in section [5](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106759) of the [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750)) derives a dividend as a result of a buy-out of the company's interests in the New Zealand Dairy Board under schedule [4](../2001/51-dairy-industry-restructuring-act-2001.md#DLM110547) of the Act, the dividend is exempt income.
 
-dividend , exempt income
+dividend, exempt income
 
 1994 No 164 s CB 10(6)
 
@@ -10778,7 +10848,7 @@ dividend , exempt income
   - (iii) a member of an organisation that directly or indirectly controls the provider; or
   - (iv) a relative of a person described in any of subparagraphs [(i) to (iii)](#DLM250092).
 
-amount , business , Commissioner , exempt income , life insurance , relative , sickness, accident, or death benefit fund , trustee
+amount, business, Commissioner, exempt income, life insurance, relative, sickness, accident, or death benefit fund, trustee
 
 1994 No 164 s CB 4(1)(ab)
 
@@ -10793,7 +10863,7 @@ An amount of income derived by a trustee or company is exempt income if—
   - (i) the corpus of the trust was provided by the community trust; or
   - (ii) the company is wholly owned by the community trust.
 
-amount , community trust , company , corpus , dividend , exempt income , income , tax year , trustee
+amount, community trust, company, corpus, dividend, exempt income, income, tax year, trustee
 
 1994 No 164 s CB 4(1)(n)
 
@@ -10821,7 +10891,7 @@ amount , community trust , company , corpus , dividend , exempt income , income 
   - (i) the amount derived from disposing of the well; and
   - (ii) the total amount of deductions that the person is allowed for the well under section [DZ 7](#DLM253348) of the Income Tax Act 1994 and section [DZ 15](#DLM253377) for all income years.
 
-amount , business , deduction , dispose , geothermal energy proving period , geothermal well , income , income year
+amount, business, deduction, dispose, geothermal energy proving period, geothermal well, income, income year
 
 <details><summary>Amendment history</summary>
 
@@ -10858,7 +10928,7 @@ amount , business , deduction , dispose , geothermal energy proving period , geo
 
 (2) Subsection [(1)](#DLM250403) is called the general permission.
 
-amount , assessable income , business , deduction , depreciation loss , excluded income , general permission , loss
+amount, assessable income, business, deduction, depreciation loss, excluded income, general permission, loss
 
 1994 No 164 s BD 2(1)(b)(i), (ii)
 
@@ -10894,7 +10964,7 @@ amount , assessable income , business , deduction , depreciation loss , excluded
 
 (7) Each of the general limitations in this section overrides the general permission.
 
-amount , capital limitation , deduction , employment limitation , exempt income , exempt income limitation , general limitation , general permission , income from employment , loss , non-residents' foreign-sourced income , non-residents' foreign-sourced income limitation , private limitation , schedular income subject to final withholding , withholding tax limitation
+amount, capital limitation, deduction, employment limitation, exempt income, exempt income limitation, general limitation, general permission, income from employment, loss, non-residents' foreign-sourced income, non-residents' foreign-sourced income limitation, private limitation, schedular income subject to final withholding, withholding tax limitation
 
 1994 No 164 s BD 2(2)
 
@@ -10929,7 +10999,7 @@ amount , capital limitation , deduction , employment limitation , exempt income 
 
 (6) No provision in Part [E](#DLM253392) (Timing and quantifying rules) supplements the general permission or overrides the general permission or a general limitation.
 
-deduction , general limitation , general permission , supplement
+deduction, general limitation, general permission, supplement
 
 1994 No 164 s BD 2(1)(b)(iii), (2)(e)
 
@@ -10939,7 +11009,7 @@ deduction , general limitation , general permission , supplement
 
 The capital limitation does not apply to an amount of depreciation loss merely because the item of property is itself of a capital nature.
 
-amount , capital limitation , depreciation loss
+amount, capital limitation, depreciation loss
 
 1994 No 164 s BD 2(1)(a)
 
@@ -10987,7 +11057,7 @@ amount , capital limitation , depreciation loss
 
 (3) This section overrides the general permission.
 
-deduction , dividend withholding payment , dividend withholding payment penalty tax , fringe benefit tax , further dividend withholding payment , further income tax , general permission , GST , imputation penalty tax , income tax , New Zealand , qualifying company election tax , specified superannuation contribution , withholding tax , tax
+deduction, dividend withholding payment, dividend withholding payment penalty tax, fringe benefit tax, further dividend withholding payment, further income tax, general permission, GST, imputation penalty tax, income tax, New Zealand, qualifying company election tax, specified superannuation contribution, withholding tax, tax
 
 1994 No 164 s DB 1
 
@@ -11035,7 +11105,7 @@ deduction , dividend withholding payment , dividend withholding payment penalty 
 - (a) subsection [(1)](#DLM250418) overrides the general permission:
 - (b) subsection [(2)](#DLM250418) supplements the general permission. The general limitations still apply.
 
-amount , Commissioner , deduction , depreciable property , depreciation loss , general limitation , general permission , goods , GST , GST payable , income , input tax , output tax , registered person , services , supplement , taxable supply
+amount, Commissioner, deduction, depreciable property, depreciation loss, general limitation, general permission, goods, GST, GST payable, income, input tax, output tax, registered person, services, supplement, taxable supply
 
 1994 No 164 s ED 4(2), (3), (7)
 
@@ -11097,7 +11167,7 @@ amount , Commissioner , deduction , depreciable property , depreciation loss , g
 
 (4) This section supplements the general permission and overrides the capital limitation, the private limitation, and the employment limitation. The other general limitations still apply.
 
-amount , assessment , business , capital limitation , deduction , employment limitation , general limitation,  general permission , GST , GST payable , income tax liability , Inland Revenue Acts , private limitation , return of income , supplement , tax year , taxable activity , taxable period
+amount, assessment, business, capital limitation, deduction, employment limitation, general limitation,  general permission, GST, GST payable, income tax liability, Inland Revenue Acts, private limitation, return of income, supplement, tax year, taxable activity, taxable period
 
 1994 No 164 s DJ 5(1), (3), (4)
 
@@ -11126,7 +11196,7 @@ amount , assessment , business , capital limitation , deduction , employment lim
 
 (3) This section supplements the general permission and overrides the capital limitation, the private limitation, and the employment limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , employment limitation , general limitation , general permission , private limitation
+amount, capital limitation, deduction, employment limitation, general limitation, general permission, private limitation
 
 <details><summary>Amendment history</summary>
 
@@ -11157,7 +11227,7 @@ amount , capital limitation , deduction , employment limitation , general limita
 - (a) subsection [(1)](#DLM250432) supplements the general permission and overrides the capital limitation. The other general limitations still apply:
 - (b) subsection [(3)](#DLM250432) overrides the general permission.
 
-business , capital limitation , deduction , general limitation , general permission , income year , supplement
+business, capital limitation, deduction, general limitation, general permission, income year, supplement
 
 1994 No 164 s DJ 3
 
@@ -11181,7 +11251,7 @@ business , capital limitation , deduction , general limitation , general permiss
 
 (2) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , income
+capital limitation, deduction, general limitation, general permission, income
 
 1994 No 164 s DJ 11
 
@@ -11201,7 +11271,7 @@ capital limitation , deduction , general limitation , general permission , incom
 
 (3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , interest
+capital limitation, deduction, general limitation, general permission, interest
 
 1994 No 164 s DD 1(1)(b)(i), (ii)
 
@@ -11237,7 +11307,7 @@ capital limitation , deduction , general limitation , general permission , inter
 
 (6) This section supplements the general permission and overrides the capital limitation, the exempt income limitation, and the withholding tax limitation. The other general limitations still apply.
 
-business , capital limitation , company , deduction , dividend , exempt income , exempt income limitation , fixed establishment , general limitation , general permission , income , interest , New Zealand , non-resident company , qualifying company , supplement , wholly-owned group of companies , withholding tax limitation
+business, capital limitation, company, deduction, dividend, exempt income, exempt income limitation, fixed establishment, general limitation, general permission, income, interest, New Zealand, non-resident company, qualifying company, supplement, wholly-owned group of companies, withholding tax limitation
 
 1994 No 164 ss BD 2A, DD 1(3), (4)
 
@@ -11269,7 +11339,7 @@ business , capital limitation , company , deduction , dividend , exempt income ,
 
 (6) This section supplements the general permission and overrides the capital limitation, the exempt income limitation, and the withholding tax limitation. The other general limitations still apply.
 
-company , deduction , exempt income limitation , general limitation , general permission , group of companies , interest , qualifying amalgamation , share , supplement , tax year , withholding tax limitation
+company, deduction, exempt income limitation, general limitation, general permission, group of companies, interest, qualifying amalgamation, share, supplement, tax year, withholding tax limitation
 
 1994 No 164 ss DD 1(1)(b)(iii), (2), DD 3
 
@@ -11293,7 +11363,7 @@ company , deduction , exempt income limitation , general limitation , general pe
 
 (3) This section overrides the general permission.
 
-deduction , general permission , interest , pay , stapled debt security
+deduction, general permission, interest, pay, stapled debt security
 
 <details><summary>Amendment history</summary>
 
@@ -11315,7 +11385,7 @@ deduction , general permission , interest , pay , stapled debt security
 
 (2) This section supplements the general permission and overrides all the general limitations.
 
-assessable income , deduction , financial arrangement , general limitation , general permission , income year , supplement
+assessable income, deduction, financial arrangement, general limitation, general permission, income year, supplement
 
 1994 No 164 s EH 47(4)
 
@@ -11329,7 +11399,7 @@ assessable income , deduction , financial arrangement , general limitation , gen
 
 (2) This section supplements the general permission and overrides all the general limitations.
 
-amount , deduction , general limitation , general permission , supplement
+amount, deduction, general limitation, general permission, supplement
 
 <details><summary>Amendment history</summary>
 
@@ -11351,7 +11421,7 @@ amount , deduction , general limitation , general permission , supplement
 
 (2) This section supplements the general permission and overrides all the general limitations.
 
-amount , associated person , deduction , general limitation , general permission , supplement
+amount, associated person, deduction, general limitation, general permission, supplement
 
 1994 No 164 s EH 53(1), (7)
 
@@ -11386,7 +11456,7 @@ amount , associated person , deduction , general limitation , general permission
 
 (5) This section supplements the general permission and overrides all the general limitations.
 
-deduction , general limitation , general permission , loss , security payment , supplement
+deduction, general limitation, general permission, loss, security payment, supplement
 
 1994 No 164 s EH 55
 
@@ -11410,7 +11480,7 @@ deduction , general limitation , general permission , loss , security payment , 
 
 (3) This section overrides the general permission.
 
-associated person , deduction , general permission , loss , security arrangement
+associated person, deduction, general permission, loss, security arrangement
 
 1994 No 164 s EH 56
 
@@ -11437,7 +11507,7 @@ associated person , deduction , general permission , loss , security arrangement
 - (a) the general permission:
 - (b) sections [DB 17 to DB 19](#DLM250481).
 
-amount , deduction , general permission , share-lending arrangement , share-lending collateral
+amount, deduction, general permission, share-lending arrangement, share-lending collateral
 
 <details><summary>Amendment history</summary>
 
@@ -11454,7 +11524,7 @@ A person is allowed a deduction for—
 - (a) the amount of expenditure incurred as a replacement payment under a share-lending arrangement:
 - (b) the amount of imputation credit attached under sections [ME 6B](#DLM267595) and [NF 8B](#DLM270992) (which relate to imputation credits) to the replacement payment.
 
-amount , deduction , imputation credit , replacement payment , share-lending arrangement
+amount, deduction, imputation credit, replacement payment, share-lending arrangement
 
 <details><summary>Amendment history</summary>
 
@@ -11476,7 +11546,7 @@ amount , deduction , imputation credit , replacement payment , share-lending arr
 
 (2) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , lease
+capital limitation, deduction, general limitation, general permission, lease
 
 1994 No 164 s DJ 11
 
@@ -11500,7 +11570,7 @@ capital limitation , deduction , general limitation , general permission , lease
 
 (3) This section overrides the capital limitation. The general permission and other general limitations still apply.
 
-accounting year , capital limitation , deduction , general limitation , general permission , income year
+accounting year, capital limitation, deduction, general limitation, general permission, income year
 
 <details><summary>Amendment history</summary>
 
@@ -11521,7 +11591,7 @@ accounting year , capital limitation , deduction , general limitation , general 
 
 (2) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , loss , supplement , temporary building
+capital limitation, deduction, general limitation, general permission, loss, supplement, temporary building
 
 1994 No 164 s DD 1(c)
 
@@ -11557,7 +11627,7 @@ capital limitation , deduction , general limitation , general permission , loss 
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , income , income year , lease , repairs , supplement , term of the lease
+capital limitation, deduction, general limitation, general permission, income, income year, lease, repairs, supplement, term of the lease
 
 1994 No 164 s EO 5
 
@@ -11594,7 +11664,7 @@ capital limitation , deduction , general limitation , general permission , incom
 
 (4) This section supplements the general permission. The general limitations still apply.
 
-amount , assessable income , deduction , general limitation , general permission , own , supplement , tax year
+amount, assessable income, deduction, general limitation, general permission, own, supplement, tax year
 
 1994 No 164 s EN 1(6), (8)
 
@@ -11633,7 +11703,7 @@ amount , assessable income , deduction , general limitation , general permission
 - (b) subsection (3) overrides the general permission; and
 - (c) the other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , portfolio investment entity , revenue account property
+capital limitation, deduction, general limitation, general permission, portfolio investment entity, revenue account property
 
 1994 No 164 s DJ 13
 
@@ -11691,7 +11761,7 @@ capital limitation , deduction , general limitation , general permission , portf
 
 (5) This section overrides the general permission.
 
-amount , company , deduction , general permission , group of companies , loss , net loss , share , tax year
+amount, company, deduction, general permission, group of companies, loss, net loss, share, tax year
 
 1994 No 164 s DJ 1(b)
 
@@ -11718,7 +11788,7 @@ amount , company , deduction , general permission , group of companies , loss , 
 
 (4) This section supplements the general permission. The general limitations still apply.
 
-amount , deduction , general limitation , general permission , income , supplement
+amount, deduction, general limitation, general permission, income, supplement
 
 1994 No 164 s DJ 15
 
@@ -11745,7 +11815,7 @@ amount , deduction , general limitation , general permission , income , suppleme
 
 (4) This section supplements the general permission. The general limitations still apply.
 
-amount , deduction , general limitation , general permission , income , land , supplement
+amount, deduction, general limitation, general permission, income, land, supplement
 
 1994 No 164 s DJ 14(3)
 
@@ -11789,7 +11859,7 @@ percentage of profit x years
 
 (7) This section supplements the general permission. The general limitations still apply.
 
-amount , deduction , general limitation , general permission , income , land , profit , supplement , year
+amount, deduction, general limitation, general permission, income, land, profit, supplement, year
 
 1994 No 164 s DJ 14(1), (2)
 
@@ -11822,7 +11892,7 @@ amount , deduction , general limitation , general permission , income , land , p
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , dispose , general limitation , general permission , generally accepted accounting practice , income , income year , mineral , specified mineral , trading stock
+amount, capital limitation, deduction, dispose, general limitation, general permission, generally accepted accounting practice, income, income year, mineral, specified mineral, trading stock
 
 1994 No 164 s DJ 13A
 
@@ -11889,7 +11959,7 @@ amount , capital limitation , deduction , dispose , general limitation , general
   - (ii) they override the general permission, to the extent to which they deny a deduction that is allowed under the general permission; and
   - (iii) the general limitations still apply, except that subsection (3) overrides the capital limitation for a financial arrangement held as part of a business that includes dealing in or holding financial arrangements.
 
-agreement for the sale and purchase of property or services , amount , assessable income , associated person , business , company , deduction , financial arrangement , financial arrangements rules , general limitation , general permission , group of companies , income year , net loss , supplement , tax year
+agreement for the sale and purchase of property or services, amount, assessable income, associated person, business, company, deduction, financial arrangement, financial arrangements rules, general limitation, general permission, group of companies, income year, net loss, supplement, tax year
 
 1994 No 164 ss DJ 1(a)(i), (iii), (iv), EH 54
 
@@ -11924,7 +11994,7 @@ agreement for the sale and purchase of property or services , amount , assessabl
 
 (3) This section supplements the general permission. The general limitations still apply.
 
-amount , assessable income , deduction , general limitation , general permission , supplement , tax year , trustee , trustee income
+amount, assessable income, deduction, general limitation, general permission, supplement, tax year, trustee, trustee income
 
 1994 No 164 s DJ 2
 
@@ -11951,7 +12021,7 @@ amount , assessable income , deduction , general limitation , general permission
 
 (3) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , assessable income , capital limitation , Commissioner , deduction , depreciation loss , general limitation , general permission , supplement
+amount, assessable income, capital limitation, Commissioner, deduction, depreciation loss, general limitation, general permission, supplement
 
 1994 No 164 s DJ 9
 
@@ -12040,7 +12110,7 @@ amount , capital limitation , deduction , depreciable intangible property , depr
 - Section DB 26(5)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by [section 31(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171760) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6B) was inserted, as from 1 October 2006, by section [42(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369112) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (7) was amended, as from 1 April 2005, by section [16(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM353795) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting “income year” for “tax year” with application as from the 2005–06 income year.
-- The defined terms were amended, as from 1 April 2005, by section [16(3)(a)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM353795)Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by inserting the words “income year,” with application as from the 2005–06 income year.
+- The defined terms were amended, as from 1 April 2005, by section [16(3)(a)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM353795) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by inserting the words “income year,” with application as from the 2005–06 income year.
 - Section DB 26 list of defined terms **new reporting standard**: inserted (with effect on 1 April 2005), on 7 December 2009, by [section 163](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226711) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 26 list of defined terms **old reporting standard**: inserted (with effect on 1 April 2005), on 7 December 2009, by [section 163](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226711) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 26 list of defined terms **reporting standard**: repealed (with effect on 1 April 2005), on 7 December 2009, by [section 163](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226711) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -12106,7 +12176,7 @@ development new reporting standard , old reporting standard , research , tax yea
 
 (2) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , income , tax year
+capital limitation, deduction, general limitation, general permission, income, tax year
 
 1994 No 164 s DJ 6(1)
 
@@ -12130,7 +12200,7 @@ capital limitation , deduction , general limitation , general permission , incom
 
 (3) This section overrides the capital limitation. The general permission and other general limitations still apply.
 
-capital limitation , deduction , fixed life intangible property , general limitation , general permission , income year
+capital limitation, deduction, fixed life intangible property, general limitation, general permission, income year
 
 <details><summary>Amendment history</summary>
 
@@ -12162,7 +12232,7 @@ capital limitation , deduction , fixed life intangible property , general limita
 
 (5) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , capital limitation , deduction , general limitation , general permission , income , patent rights , tax year
+amount, capital limitation, deduction, general limitation, general permission, income, patent rights, tax year
 
 1994 No 164 ss DJ 6(2), EN 2(3)(a)
 
@@ -12188,7 +12258,7 @@ amount , capital limitation , deduction , general limitation , general permissio
 
 (4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , capital limitation , general limitation , general permission , patent rights
+amount, capital limitation, general limitation, general permission, patent rights
 
 1994 No 164 s EN 2(3)(b)
 
@@ -12221,7 +12291,7 @@ total cost – total amounts of depreciation loss
 
 (5) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , capital limitation , deduction , depreciation loss , general limitation , general permission , patent rights
+amount, capital limitation, deduction, depreciation loss, general limitation, general permission, patent rights
 
 1994 No 164 s EN 2(3)(c)
 
@@ -12266,7 +12336,7 @@ amount , capital limitation , deduction , depreciation loss , general limitation
 
 (4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , income year
+capital limitation, deduction, general limitation, general permission, income year
 
 <details><summary>Amendment history</summary>
 
@@ -12299,7 +12369,7 @@ capital limitation , deduction , general limitation , general permission , incom
 
 (4) This section supplements the general permission. The general limitations still apply.
 
-amount , close company , company , deduction , general limitation , general permission , net income , recognised exchange , share , supplement , tax year
+amount, close company, company, deduction, general limitation, general permission, net income, recognised exchange, share, supplement, tax year
 
 1994 No 164 s DJ 4
 
@@ -12349,7 +12419,7 @@ amount , close company , company , deduction , general limitation , general perm
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-associated person , business , capital limitation , Commissioner , company , deduction , employee , general limitation , general permission , income year , relative , supplement , trustee
+associated person, business, capital limitation, Commissioner, company, deduction, employee, general limitation, general permission, income year, relative, supplement, trustee
 
 1994 No 164 s DJ 8
 
@@ -12376,7 +12446,7 @@ associated person , business , capital limitation , Commissioner , company , ded
 
 (4) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , business , capital limitation , deduction , general limitation , general permission , income year , supplement
+amount, business, capital limitation, deduction, general limitation, general permission, income year, supplement
 
 1994 No 164 s DJ 7
 
@@ -12409,7 +12479,7 @@ amount , business , capital limitation , deduction , general limitation , genera
 
 (4) This section supplements the general permission and overrides the capital limitation and the private limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , general limitation , general permission , income , income year , private limitation , property , restitution , supplement
+amount, capital limitation, deduction, general limitation, general permission, income, income year, private limitation, property, restitution, supplement
 
 1994 No 164 s DJ 18
 
@@ -12460,7 +12530,7 @@ amount , capital limitation , deduction , general limitation , general permissio
 
 (6) This section overrides the general permission.
 
-amount , benefit , bribe , business , deduction , foreign country , foreign public official , general permission , New Zealand , public official , routine government action
+amount, benefit, bribe, business, deduction, foreign country, foreign public official, general permission, New Zealand, public official, routine government action
 
 1994 No 164 s DJ 22
 
@@ -12579,7 +12649,7 @@ amount , business , capital limitation , deduction , diminished value , general 
 
 (3) This section supplements the general permission. The general limitations still apply.
 
-amount , assessable income , deduction , dividend , general limitation , general permission , income year , supplement
+amount, assessable income, deduction, dividend, general limitation, general permission, income year, supplement
 
 1994 No 164 s IE 1(4)(g)
 
@@ -12614,7 +12684,7 @@ amount , assessable income , deduction , dividend , general limitation , general
 
 (5) This section supplements the general permission and overrides the employment limitation. The other general limitations still apply.
 
-amount , assessable income , deduction , employee , employment limitation , general limitation , general permission , income year , interest , supplement
+amount, assessable income, deduction, employee, employment limitation, general limitation, general permission, income year, interest, supplement
 
 1994 No 164 ss DJ 21, EO 7
 
@@ -12649,7 +12719,7 @@ amount , assessable income , deduction , employee , employment limitation , gene
 
 (5) This section supplements the general permission. The general limitations still apply.
 
-deduction , excepted financial arrangement , general limitation , general permission , income year , original share , revenue account property , share-lending right , share supplier , supplement , trading stock
+deduction, excepted financial arrangement, general limitation, general permission, income year, original share, revenue account property, share-lending right, share supplier, supplement, trading stock
 
 1994 No 164 s EE 2(4)
 
@@ -12681,7 +12751,7 @@ deduction , excepted financial arrangement , general limitation , general permis
 
 (3) This section supplements the general permission. The general limitations still apply, but not to the extent to which any relevant general limitation was overridden by a provision that initially allowed a deduction for the expenditure, whether in this Act or an earlier Act.
 
-amount , deduction , general limitation , general permission , income year , supplement
+amount, deduction, general limitation, general permission, income year, supplement
 
 1994 No 164 s EF 1(1)(b)
 
@@ -12701,7 +12771,7 @@ amount , deduction , general limitation , general permission , income year , sup
 
 (3) This section supplements the general permission. The general limitations still apply, but not to the extent to which any relevant general limitation was overridden by a provision that initially allowed a deduction for the expenditure, whether in this Act or an earlier Act.
 
-amount , deduction , employment income , general limitation , general permission , income year , supplement
+amount, deduction, employment income, general limitation, general permission, income year, supplement
 
 1994 No 164 s EF 1(1)(b)
 
@@ -12723,7 +12793,7 @@ amount , deduction , employment income , general limitation , general permission
 
 (3) This section supplements the general permission. The general limitations still apply.
 
-amount , deduction , general limitation , general permission , supplement
+amount, deduction, general limitation, general permission, supplement
 
 1994 No 164 s EC 1
 
@@ -12755,7 +12825,7 @@ amount , deduction , general limitation , general permission , supplement
 - (a) the portfolio tax rate entity makes payments of tax under [section HL 21](#DLM264620) (Payments of tax by portfolio tax rate entity making no election) and the investor's income year includes the end of the portfolio tax rate entity's income year:
 - (b) the portfolio tax rate entity makes payments of tax under [section HL 23](#DLM264622) (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves) and the investor's income year includes the end of the tax year in which the portfolio calculation period occurs.
 
-deduction , income year , investor , portfolio allocation period , portfolio calculation period , portfolio investor allocated loss , portfolio investor class , portfolio tax rate entity , tax , tax year , zero-rated portfolio entity
+deduction, income year, investor, portfolio allocation period, portfolio calculation period, portfolio investor allocated loss, portfolio investor class, portfolio tax rate entity, tax, tax year, zero-rated portfolio entity
 
 <details><summary>Amendment history</summary>
 
@@ -12784,7 +12854,7 @@ deduction , income year , investor , portfolio allocation period , portfolio cal
 
 (3) This section overrides the general permission.
 
-deduction , general permission , investor , portfolio calculation period , portfolio entity tax liability , portfolio investment entity , portfolio investor class
+deduction, general permission, investor, portfolio calculation period, portfolio entity tax liability, portfolio investment entity, portfolio investor class
 
 <details><summary>Amendment history</summary>
 
@@ -12824,7 +12894,7 @@ deduction , general permission , investor , portfolio calculation period , portf
 
 (3) This section supplements the general permission and overrides the exempt income limitation. The other general limitations still apply.
 
-company , conduit tax relief company , deduction , dividend , exempt income , exempt income limitation , general limitation , general permission , non-resident , shareholder
+company, conduit tax relief company, deduction, dividend, exempt income, exempt income limitation, general limitation, general permission, non-resident, shareholder
 
 <details><summary>Amendment history</summary>
 
@@ -12843,7 +12913,7 @@ company , conduit tax relief company , deduction , dividend , exempt income , ex
 
 <a id="DLM251216"></a>
 
-#### DB 45 Expenditure incurred in operating motor vehicle under agreement or arrangement affected by section [CX 6B](#DLM249468)
+#### DB 45 Expenditure incurred in operating motor vehicle under agreement or arrangement affected by section CX 6B
 
 **Deduction**
 
@@ -12853,7 +12923,7 @@ company , conduit tax relief company , deduction , dividend , exempt income , ex
 
 (2) This section overrides the private limitation and exempt income limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-arrangement , deduction , depreciation loss , exempt income limitation , FBT rules , general limitation , general permission , lease , loss , motor vehicle
+arrangement, deduction, depreciation loss, exempt income limitation, FBT rules, general limitation, general permission, lease, loss, motor vehicle
 
 <details><summary>Amendment history</summary>
 
@@ -12901,7 +12971,7 @@ arrangement , deduction , depreciation loss , exempt income limitation , FBT rul
 - (b) subsection (3) overrides the capital limitation. The other general limitations still apply:
 - (c) subsection (4)(b) supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , convert , ETS unit , forest land unit , general limitation , general permission , Kyoto unit , loss , New Zealand unit
+capital limitation, convert, ETS unit, forest land unit, general limitation, general permission, Kyoto unit, loss, New Zealand unit
 
 <details><summary>Amendment history</summary>
 
@@ -12925,7 +12995,7 @@ capital limitation , convert , ETS unit , forest land unit , general limitation 
 
 (3) Subsection (2) overrides the general permission.
 
-amount , deduction , general permission , post-1989 forest land , pre-1990 forest land
+amount, deduction, general permission, post-1989 forest land, pre-1990 forest land
 
 <details><summary>Amendment history</summary>
 
@@ -12945,7 +13015,7 @@ amount , deduction , general permission , post-1989 forest land , pre-1990 fores
 
 (2) The person is treated as having disposed of the pre-1990 forest land unit to an unrelated person and as having then reacquired it, in each case, immediately before the surrender and for an amount equal to the unit’s market value at the time.
 
-amount , post-1989 forest land , pre-1990 forest land unit , surrender
+amount, post-1989 forest land, pre-1990 forest land unit, surrender
 
 <details><summary>Amendment history</summary>
 
@@ -12984,7 +13054,7 @@ amount , post-1989 forest land , pre-1990 forest land unit , surrender
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , business , capital limitation , deduction , employee , employment income , general limitation , general permission , income year , supplement
+amount, business, capital limitation, deduction, employee, employment income, general limitation, general permission, income year, supplement
 
 1994 No 164 s DF 5
 
@@ -13005,7 +13075,7 @@ amount , business , capital limitation , deduction , employee , employment incom
 - (a) a person, other than a close company, carries on a business; and
 - (b) a former employee has retired from their employment in the business or their employment has ended through redundancy or similar circumstances; and
 - (c) they are paid a pension in consideration of their past services in the business; and
-- (d) they or their spouse, civil union partner or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner or de facto partner, until the spouse, civil union partner or de facto partner enters a new marriage, civil union partner or de facto relationship.
+- (d) they or their spouse, civil union partner or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner or de facto partner, until the spouse, civil union partner or de facto partnerenters a new marriage, civil union partner or de facto relationship.
 
 **Deduction: not close company**
 
@@ -13020,7 +13090,7 @@ amount , business , capital limitation , deduction , employee , employment incom
 - (c) the former employee's employment in the company was genuine; and
 - (d) they have retired from the employment or their employment has ended through redundancy or similar circumstances; and
 - (e) they are paid a pension in consideration of their past services in the business; and
-- (f) they or their spouse, civil union partner or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner or de facto partner, until the spouse, civil union partner or de facto partner enters a new marriage, civil union or de facto relationship.
+- (f) they or their spouse, civil union partner or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner or de facto partner, until the spouse, civil union partner or de facto partnerenters a new marriage, civil union or de facto relationship.
 
 **Deduction: close company**
 
@@ -13042,7 +13112,7 @@ amount , business , capital limitation , deduction , employee , employment incom
 
 (8) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , business , capital limitation , close company , deduction , employee , general limitation , general permission , income year , relative , shareholder , supplement
+amount, business, capital limitation, close company, deduction, employee, general limitation, general permission, income year, relative, shareholder, supplement
 
 1994 No 164 s DF 4
 
@@ -13084,14 +13154,14 @@ amount , business , capital limitation , close company , deduction , employee , 
 
 - (a) the partnership in which the former partner was a partner (**old partnership**) carried on the same business as that now carried on either by the partnership that is paying the pension or by the person in business who is paying the pension; and
 - (b) the former partner retired from the old partnership or their employment ended through retirement; and
-- (c) the former partner or their spouse, civil union partner or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner or de facto partner, until the spouse, civil union partner or de facto partner enters a new marriage, civil union or de facto relationship; and
+- (c) the former partner or their spouse, civil union partner or de facto partner has a right to receive the pension under a deed for a fixed period or for life or, in the case of the spouse, civil union partner or de facto partner, until the spouse, civil union partner or de facto partnerenters a new marriage, civil union or de facto relationship; and
 - (d) the pension is paid for the former partner's services in the old partnership.
 
 **Link with subpart DA**
 
 (4) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , business , capital limitation , deduction , estate , general limitation , general permission , interest , land , share , supplement
+amount, business, capital limitation, deduction, estate, general limitation, general permission, interest, land, share, supplement
 
 1994 No 164 ss DF 8A, DF 8B
 
@@ -13142,7 +13212,7 @@ amount , business , capital limitation , deduction , estate , general limitation
 
 (6) This section supplements the general permission. The general limitations still apply.
 
-amount , business , contract of service , deduction , estate , general limitation , general permission , interest , land , share , supplement
+amount, business, contract of service, deduction, estate, general limitation, general permission, interest, land, share, supplement
 
 1994 No 164 s DF 8
 
@@ -13161,7 +13231,7 @@ amount , business , contract of service , deduction , estate , general limitatio
 
 (2) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , employee , employer , general limitation , general permission , superannuation scheme , supplement
+amount, capital limitation, deduction, employee, employer, general limitation, general permission, superannuation scheme, supplement
 
 1994 No 164 s DF 2
 
@@ -13189,7 +13259,7 @@ amount , capital limitation , deduction , employee , employer , general limitati
 
 (4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , deduction , employee , employer , general limitation , general permission , income year , superannuation scheme
+capital limitation, deduction, employee, employer, general limitation, general permission, income year, superannuation scheme
 
 1994 No 164 s DF 3(1)
 
@@ -13220,7 +13290,7 @@ capital limitation , deduction , employee , employer , general limitation , gene
 
 (4) This section supplements the general permission and overrides all the general limitations.
 
-amount , deduction , general limitation , general permission , income year , supplement
+amount, deduction, general limitation, general permission, income year, supplement
 
 1994 No 164 ss DJ 19, EO 6
 
@@ -13243,7 +13313,7 @@ amount , deduction , general limitation , general permission , income year , sup
 
 (3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , capital limitation , general limitation , general permission , income
+amount, capital limitation, general limitation, general permission, income
 
 1994 No 164 s DJ 20
 
@@ -13284,7 +13354,7 @@ amount , capital limitation , general limitation , general permission , income
 - (a) subsection [(2)(a)](#DLM251257) supplements the general permission. The general limitations still apply:
 - (b) subsections (3) and (3B) override the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , arrangement , associated person , business , capital limitation , deduction , employee , employment income , general limitation , general permission , income year , supplement , time of the sale
+amount, arrangement, associated person, business, capital limitation, deduction, employee, employment income, general limitation, general permission, income year, supplement, time of the sale
 
 1994 No 164 s DF 10
 
@@ -13321,7 +13391,7 @@ amount , arrangement , associated person , business , capital limitation , deduc
 
 (3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , associated person , business , capital limitation , deduction , employee , employment income , general limitation , general permission
+amount, associated person, business, capital limitation, deduction, employee, employment income, general limitation, general permission
 
 1994 No 164 s DF 11
 
@@ -13348,7 +13418,7 @@ amount , associated person , business , capital limitation , deduction , employe
 
 (4) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , Commissioner , company , deduction , employee , employing company , general limitation , general permission , group of companies , income year , interest , share , share purchase scheme , supplement , year
+amount, capital limitation, Commissioner, company, deduction, employee, employing company, general limitation, general permission, group of companies, income year, interest, share, share purchase scheme, supplement, year
 
 1994 No 164 s DF 7(1)
 
@@ -13411,7 +13481,7 @@ amount , capital limitation , Commissioner , company , deduction , employee , em
 - (a) an employee to be able to withdraw from the scheme on giving 3 months' notice to the trustee; and
 - (b) the employee to be treated for the purposes of the scheme as if they ended their employment with the company on the date the notice takes effect, with the effect that section [DC 13(4)](#DLM251266) and [(5)](#DLM251266) then apply.
 
-amount , Commissioner , company , dividend , employee , interest , notice , period of restriction , share , share purchase scheme , trustee , year
+amount, Commissioner, company, dividend, employee, interest, notice, period of restriction, share, share purchase scheme, trustee, year
 
 1994 No 164 s DF 7(2)(a)-(h), (j), (k)
 
@@ -13453,7 +13523,7 @@ amount , Commissioner , company , dividend , employee , interest , notice , peri
 
 (5) If the trustee buys the shares when the period of restriction ends, the scheme must provide for the purchase price to be no more than the price paid for the shares by the employee.
 
-Commissioner , company , employee , normal retiring age , period of restriction , share , share purchase scheme , trustee
+Commissioner, company, employee, normal retiring age, period of restriction, share, share purchase scheme, trustee
 
 1994 No 164 s DF 7(2)(i)
 
@@ -13513,7 +13583,7 @@ This subsection is overridden by subsection [(4)](#DLM251268).
 
 (4) If the employee buys or subscribes for the shares at market value, and the rules of the scheme provide a period of restriction, that period applies, but it must be no shorter than the period of repayment of a loan made under the scheme for the purpose, and must be no longer than the period described in subsection [(3)](#DLM251268) that would apply if this subsection did not exist.
 
-associated person , company , director , employee , employing company , group of companies , group of persons , local authority , normal retiring age , period of restriction , public authority , share , share purchase scheme , trustee , year
+associated person, company, director, employee, employing company, group of companies, group of persons, local authority, normal retiring age, period of restriction, public authority, share, share purchase scheme, trustee, year
 
 1994 No 164 s DF 7(3)
 
@@ -13549,7 +13619,7 @@ associated person , company , director , employee , employing company , group of
 
 (4) This section overrides the general permission.
 
-amount , business , deduction , general permission , income , limitation rule
+amount, business, deduction, general permission, income, limitation rule
 
 1994 No 164 s DG 1
 
@@ -13607,7 +13677,7 @@ amount , business , deduction , general permission , income , limitation rule
   - (iii) a deduction for a lease premium under section [DZ 9](#DLM253353) (Premium paid on land leased before 1 April 1993); and
 - (b) in subsections [(2) to (6)](#DLM251286), any incidental expenditure on matters such as hireage of crockery, glassware, or utensils, waiting staff, and music or other entertainment provided in association with the specified kind of entertainment.
 
-amount , business , business premises , deduction , depreciation loss , expenditure , limitation rule
+amount, business, business premises, deduction, depreciation loss, expenditure, limitation rule
 
 1994 No 164 s DG 1(1), (3), schedule 6A, part A, cls 1-4, part B, cl 4(a)
 
@@ -13624,7 +13694,7 @@ amount , business , business premises , deduction , depreciation loss , expendit
 
 The limitation rule is either restricted in its application or does not apply to deductions for the expenditure described in sections [DD 4 to DD 8](#DLM251293).
 
-deduction , limitation rule
+deduction, limitation rule
 
 1994 No 164 s DG 1(2)
 
@@ -13651,7 +13721,7 @@ deduction , limitation rule
 - (a) an amount that is exempt income of an employee under sections [CW 13B](#DLM2471894) and [CW 13C](#DLM2471896) (which relate to relocation expenses, expenditure on overtime meals, and sustenance allowances):
 - (b) a light meal consumed as part of the employee's employment duties in an area of the person's business premises that at the time is reserved for senior employees and their guests to use and is not open to all the person's employees working in the premises.
 
-amount , business , business contacts , business premises , deduction , employee , exempt income , limitation rule
+amount, business, business contacts, business premises, deduction, employee, exempt income, limitation rule
 
 1994 No 164 schedule 6A, part B, cls 1-5
 
@@ -13693,7 +13763,7 @@ amount , business , business contacts , business premises , deduction , employee
 
 (4) The limitation rule does not apply to a deduction for expenditure on entertainment that a person provides to a person who is reviewing the entertainment for a book, magazine, paper, or other medium of communication.
 
-associated person , business , business contacts , deduction , employee , limitation rule
+associated person, business, business contacts, deduction, employee, limitation rule
 
 1994 No 164 schedule 6A, part B, cls 6, 8, 10, 12
 
@@ -13715,7 +13785,7 @@ associated person , business , business contacts , deduction , employee , limita
 
 (2) The limitation rule does not apply to a deduction for expenditure on entertainment that a person provides to members of the public for charitable purposes.
 
-business , charitable purpose , deduction , limitation rule
+business, charitable purpose, deduction, limitation rule
 
 1994 No 164 schedule 6A, part B, cls 9, 11
 
@@ -13725,7 +13795,7 @@ business , charitable purpose , deduction , limitation rule
 
 The limitation rule does not apply to a deduction for expenditure on entertainment that is enjoyed or consumed outside New Zealand.
 
-deduction , limitation rule , New Zealand
+deduction, limitation rule, New Zealand
 
 1994 No 164 schedule 6A, part B, cl 7
 
@@ -13738,7 +13808,7 @@ The limitation rule does not apply to a deduction for expenditure on entertainme
 - (a) income of the person who consumes it; or
 - (b) a fringe benefit to which fringe benefit tax applies.
 
-deduction , fringe benefit , fringe benefit tax , income , limitation rule
+deduction, fringe benefit, fringe benefit tax, income, limitation rule
 
 1994 No 164 schedule 6A, part B, cls 13, 14
 
@@ -13751,7 +13821,7 @@ Sections [DD 2 to DD 8](#DLM251286) override the FBT rules. However, the FBT rul
 - (a) may choose when to receive or use the benefit:
 - (b) does not receive or use the benefit in the course of their employment duties.
 
-employee , FBT rules
+employee, FBT rules
 
 1994 No 164 s CI 1(r)
 
@@ -13770,7 +13840,7 @@ In sections [DD 2 to DD 8](#DLM251286),—
 - (a) a person is treated as having incurred expenditure on entertainment described in section [DD 2](#DLM251286) if they pay an allowance for, or reimburse an employee's expenditure on, the entertainment, and the allowance or reimbursement is exempt income under [sections CW 13](#DLM248575), [CW 13B](#DLM2471894), and [CW 13C](#DLM2471896) (which relate to expenditure and reimbursement of employees):
 - (b) if a person incurs expenditure that relates only partly to the entertainment, the expenditure must be apportioned appropriately.
 
-employee , exempt income
+employee, exempt income
 
 1994 No 164 s DG 1(3), (4)
 
@@ -13813,7 +13883,7 @@ In this subpart,—
 
 </details>
 
-associated person , business , business contacts , business premises , shareholder
+associated person, business, business contacts, business premises, shareholder
 
 1994 No 164 schedule 6A **business**, **business contacts**, **business premises**
 
@@ -13841,7 +13911,7 @@ associated person , business , business contacts , business premises , sharehold
   - (i) for the purpose of deriving income; or
   - (ii) for a purpose that constitutes a fringe benefit.
 
-business purposes , business use , company , fringe benefit , income , income from employment , motor vehicle
+business purposes, business use, company, fringe benefit, income, income from employment, motor vehicle
 
 1994 No 164 s DH 1
 
@@ -13939,7 +14009,7 @@ disposal depreciation loss × business proportion.
 
 (9) This section supplements the general permission and overrides the private limitation. The other general limitations still apply.
 
-adjusted tax value , amount , business use , deduction , depreciation loss , general limitation , general permission , income year , motor vehicle , own , private limitation , supplement
+adjusted tax value, amount, business use, deduction, depreciation loss, general limitation, general permission, income year, motor vehicle, own, private limitation, supplement
 
 1994 No 164 ss DH 1(3), EG 2(1)(d), EG 19(4)
 
@@ -13964,7 +14034,7 @@ The 3 methods that may be used to calculate the proportion of business use of a 
 - (b) a logbook (sections [DE 6 to DE 11](#DLM251857)):
 - (c) mileage rates (section [DE 12](#DLM251872)).
 
-business use , motor vehicle
+business use, motor vehicle
 
 1994 No 164 s DH 2
 
@@ -13993,7 +14063,7 @@ business use , motor vehicle
 - (a) the proportion of actual business use of the vehicle; and
 - (b) 25% of the total use of the vehicle.
 
-amount , business use , deduction , motor vehicle
+amount, business use, deduction, motor vehicle
 
 1994 No 164 s DH 4
 
@@ -14005,7 +14075,7 @@ amount , business use , deduction , motor vehicle
 
 To determine the proportion of business use of a motor vehicle, a person may use actual records showing the reasons for and the distance of journeys by a motor vehicle for business purposes. However, when the period covered falls within a logbook term, actual records may be used only if the person and the Commissioner agree.
 
-business purposes , business use , Commissioner , logbook term , motor vehicle
+business purposes, business use, Commissioner, logbook term, motor vehicle
 
 1994 No 164 s DH 2
 
@@ -14017,7 +14087,7 @@ business purposes , business use , Commissioner , logbook term , motor vehicle
 
 A person may keep a logbook for a test period for the purpose of establishing the proportion of the business use of a motor vehicle for an income year (or part of an income year) that falls within a logbook term. If a person uses a logbook as a method of establishing the proportion of business use, they must also record the total distance travelled in each income year (or part of an income year) that falls within a logbook term.
 
-business use , income year , logbook term , motor vehicle
+business use, income year, logbook term, motor vehicle
 
 1994 No 164 s DH 3(1)
 
@@ -14040,7 +14110,7 @@ business use , income year , logbook term , motor vehicle
 - (e) the reason for each business journey; and
 - (f) any other detail that the Commissioner may require.
 
-business , business purposes , business use , Commissioner , logbook term , motor vehicle
+business, business purposes, business use, Commissioner, logbook term, motor vehicle
 
 1994 No 164 s DH 3(2)
 
@@ -14070,7 +14140,7 @@ business , business purposes , business use , Commissioner , logbook term , moto
 - (c) a day that the Commissioner specifies under section [DE 9](#DLM251865):
 - (d) a day that a person specifies.
 
-business use , Commissioner , income year , logbook term , motor vehicle , year
+business use, Commissioner, income year, logbook term, motor vehicle, year
 
 1994 No 164 s DH 3(3)
 
@@ -14106,7 +14176,7 @@ business use , Commissioner , income year , logbook term , motor vehicle , year
 
 (4) If subsection [(2)(b)](#DLM251865) applies, the Commissioner may direct that the further logbook applies for the logbook term to which the first logbook applied.
 
-business purposes , business use , Commissioner , income year , logbook term , motor vehicle
+business purposes, business use, Commissioner, income year, logbook term, motor vehicle
 
 1994 No 164 s DH 3(6), (7)
 
@@ -14116,7 +14186,7 @@ business purposes , business use , Commissioner , income year , logbook term , m
 
 If, in any month during a logbook term, the proportion of business use in that month is less by at least 20% than the proportion established by the logbook, and the proportion of business use recorded in the logbook no longer represents the average use of the motor vehicle for business purposes, the logbook term must end on the last day of that month.
 
-business purposes , business use , logbook term , motor vehicle
+business purposes, business use, logbook term, motor vehicle
 
 1994 No 164 s DH 3(4)
 
@@ -14129,7 +14199,7 @@ For the purpose of establishing the proportion of business use of a motor vehicl
 - (a) the logbook is likely to be representative of the average travel for business purposes for the remainder of the logbook term; and
 - (b) from the date of replacement, a person keeps a record of the total distance travelled by the replacement vehicle for each income year (or part of an income year) of the remaining logbook term.
 
-business purposes , business use , income year , logbook term , motor vehicle
+business purposes, business use, income year, logbook term, motor vehicle
 
 1994 No 164 s DH 3(5)
 
@@ -14151,7 +14221,7 @@ business purposes , business use , income year , logbook term , motor vehicle
 
 (3) For the purposes of this section, the Commissioner must from time to time set and publish a mileage rate.
 
-amount , business , business purposes , business use , Commissioner , deduction , income year , motor vehicle
+amount, business, business purposes, business use, Commissioner, deduction, income year, motor vehicle
 
 <a id="DLM251874"></a>
 
@@ -14207,7 +14277,7 @@ amount , business , business purposes , business use , Commissioner , deduction 
 
 (7) This section overrides the general permission.
 
-amount , assessment , business , Commissioner , deduction , depreciable property , depreciation loss , general permission , grant-related suspensory loan , large budget screen production grant , local authority , public authority , time bar
+amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, large budget screen production grant, local authority, public authority, time bar
 
 1994 No 164 s DC 1
 
@@ -14249,13 +14319,13 @@ amount , assessment , business , Commissioner , deduction , depreciable property
 
 (5) This section supplements the general permission and overrides the capital limitation for the amount described in subsection [(1)](#DLM251879). The other general limitations still apply.
 
-amount , capital limitation , deduction , depreciation loss , general limitation , general permission , grant-related suspensory loan , income year , supplement
+amount, capital limitation, deduction, depreciation loss, general limitation, general permission, grant-related suspensory loan, income year, supplement
 
 1994 No 164 s DC 3(1)-(3)
 
 <a id="DLM251881"></a>
 
-#### DF 3 Identifying expenditure for purposes of sections [DF 1](#DLM251875) and [DF 2](#DLM251879)
+#### DF 3 Identifying expenditure for purposes of sections DF 1 and DF 2
 
 For the purposes of sections [DF 1](#DLM251875) and [DF 2](#DLM251879), a statement by a person making a grant-related suspensory loan as to the expenditure that relates to the loan or to the repayment of the loan provides conclusive evidence on the questions.
 
@@ -14295,7 +14365,7 @@ grant-related suspensory loan
 
 (5) This section supplements the general permission and overrides the capital limitation and private limitation for the amount described in subsection (2). The other general limitations still apply.
 
-assessable income , capital limitation , general limitation , general permission , income year , payment , personal service rehabilitation payment , private limitation
+assessable income, capital limitation, general limitation, general permission, income year, payment, personal service rehabilitation payment, private limitation
 
 <details><summary>Amendment history</summary>
 
@@ -14321,7 +14391,7 @@ assessable income , capital limitation , general limitation , general permission
 
 (2) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-attributed CFC loss , capital limitation , deduction , general limitation , general permission , supplement
+attributed CFC loss, capital limitation, deduction, general limitation, general permission, supplement
 
 1994 No 164 s CG 1(a)
 
@@ -14339,7 +14409,7 @@ A person has an **attributed CFC loss** from a foreign company in an income year
 - (f) the CFC has a branch equivalent loss for the accounting period, under section [EX 21](#DLM258596) (Branch equivalent income or loss: calculation rules); and
 - (g) the CFC is not an unqualified grey list CFC for the accounting period, under section [EX 22](#DLM258804) (Unqualified grey list CFCs).
 
-accounting period , attributed CFC loss , branch equivalent loss , CFC , foreign company , grey list , income interest , income year , New Zealand resident , transitional resident
+accounting period, attributed CFC loss, branch equivalent loss, CFC, foreign company, grey list, income interest, income year, New Zealand resident, transitional resident
 
 1994 No 164 ss CG 6(1), CG 7(1), CG 13(1)
 
@@ -14356,7 +14426,7 @@ accounting period , attributed CFC loss , branch equivalent loss , CFC , foreign
 
 The amount of an attributed CFC loss is calculated under sections [EX 18 to EX 20](#DLM258586) (which relate to the calculation of attributed CFC income or loss).
 
-amount , attributed CFC loss
+amount, attributed CFC loss
 
 <a id="DLM251894"></a>
 
@@ -14380,7 +14450,7 @@ amount , attributed CFC loss
 
 (3) Any excess not able to be deducted because of subsection [(1)](#DLM251894) is an attributed CFC net loss able to be used under section [IE 3](#DLM264658) (Attributed CFC net losses) or IG 4 (Group of companies attributed CFC net losses).
 
-accounting period , amount , attributed CFC income , attributed CFC loss , attributed CFC net loss , branch equivalent method , CFC , deduction , FIF , FIF income , FIF loss , income year
+accounting period, amount, attributed CFC income, attributed CFC loss, attributed CFC net loss, branch equivalent method, CFC, deduction, FIF, FIF income, FIF loss, income year
 
 1994 No 164 s DP 1
 
@@ -14404,7 +14474,7 @@ accounting period , amount , attributed CFC income , attributed CFC loss , attri
 
 (2) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-branch equivalent method , calculation method , capital limitation , deduction , FIF loss , general limitation , general permission , supplement
+branch equivalent method, calculation method, capital limitation, deduction, FIF loss, general limitation, general permission, supplement
 
 1994 No 164 ss DP 2(1), DP 3(1)
 
@@ -14429,7 +14499,7 @@ branch equivalent method , calculation method , capital limitation , deduction ,
 - (b) at that time, the rights are an attributing interest in a FIF under sections [EX 30](#DLM258834) (Attributing interests in FIFs) and EX 31 (Direct income interests in FIFs); and
 - (c) at that time, the rights are not exempt from being an attributing interest in a FIF under any of—
   - (i) the CFC regime exemption in section [EX 32](#DLM258839) (CFC rules exemption):
-  - (ii) the grey list exemption in section [EX 33](#DLM258841) (Exemptions: direct income interests in FIF in grey list country):
+  - (ii) the grey list exemption in section [EX 33](#DLM258841)(Exemptions: direct income interests in FIF in grey list country):
   - (iib) the exemptions limited by income years in section [EX 33B](#DLM258847) (Exemptions limited by income years: shares in certain grey list companies):
   - (iic) the exemption for shares in a listed Australian company in section [EX 33C](#DLM258851) (Exemption: shares in listed Australian company):
   - (iid) the exemption for units in certain Australian unit trusts in section [EX 33D](#DLM258854) (Exemption; units in certain Australian unit trusts):
@@ -14475,7 +14545,7 @@ branch equivalent method , calculation method , capital limitation , deduction ,
 - (c) the settlor of the trust is the Accident Compensation Corporation:
 - (d) the trust is of the estate of a deceased person and the income year begins on or before the day that is 5 years after the person's death.
 
-accounting period , accounting profits method , amount , attributing interest , branch equivalent method , calculation method , CFC , FIF , FIF loss , foreign company , foreign superannuation scheme , grey list , income interest , income year , life insurance policy , New Zealand resident , non-resident , transitional resident , trustee
+accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, CFC, FIF, FIF loss, foreign company, foreign superannuation scheme, grey list, income interest, income year, life insurance policy, New Zealand resident, non-resident, transitional resident, trustee
 
 1994 No 164 ss CG 7(5), CG 15(1), (2), CG 16(2)
 
@@ -14485,7 +14555,7 @@ accounting period , accounting profits method , amount , attributing interest , 
 - Subsection (1)(a)(ii) was amended, as from 1 February 2004, by section [25(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “non-resident; and” for “non-resident:”.
 - Subsection (1)(b) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; and”.
 - Subsection (1)(b) was amended, as from 1 February 2004, by section [25(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “FIFs); and” for “FIFs):”.
-- Subsection (1)(c)(i) to (v) were amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
+- Subsection (1)(c)(i) to (v) were amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
 - Subsection (1)(c)(ii) was amended, as from 1 April 2007, by section [25(3)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “(Exemptions: direct income interests in FIF in grey list country)” for “(Grey list exemption)”.
 - Subsection (1)(c)(iib) to (iie) was inserted, as from 1 April 2007, by section [25(3)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1)(c)(iv) was substituted, as from 1 October 2005, by section [51(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369126) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year.
@@ -14515,7 +14585,7 @@ accounting period , accounting profits method , amount , attributing interest , 
 
 The amount of a FIF loss is calculated, using the relevant calculation method, under sections [EX 38 to EX 49](#DLM258887) (which relate to the calculation of FIF income or loss).
 
-amount , calculation method , FIF loss
+amount, calculation method, FIF loss
 
 <details><summary>Amendment history</summary>
 
@@ -14557,7 +14627,7 @@ amount , calculation method , FIF loss
 
 (3) Any excess not able to be deducted because of subsection [(1)](#DLM252230) is a FIF net loss able to be used under section [IE 4](#DLM264659) (FIF net losses).
 
-accounting period , amount , attributed CFC income , attributed CFC loss , branch equivalent method , CFC , deduction , FIF , FIF loss , FIF net loss , income year
+accounting period, amount, attributed CFC income, attributed CFC loss, branch equivalent method, CFC, deduction, FIF, FIF loss, FIF net loss, income year
 
 1994 No 164 s DP 3
 
@@ -14587,7 +14657,7 @@ accounting period , amount , attributed CFC income , attributed CFC loss , branc
 
 (2) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-business , capital limitation , deduction , general limitation , general permission , New Zealand
+business, capital limitation, deduction, general limitation, general permission, New Zealand
 
 1994 No 164 s DO 3(a)-(d), (g)
 
@@ -14618,7 +14688,7 @@ business , capital limitation , deduction , general limitation , general permiss
 
 (3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-business , capital limitation , deduction , general limitation , general permission , New Zealand
+business, capital limitation, deduction, general limitation, general permission, New Zealand
 
 1994 No 164 s DO 3(e), (f)
 
@@ -14648,7 +14718,7 @@ business , capital limitation , deduction , general limitation , general permiss
 
 (3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-business , capital limitation , deduction , general limitation , general permission , income year , New Zealand
+business, capital limitation, deduction, general limitation, general permission, income year, New Zealand
 
 1994 No 164 s DO 7(1), (2)(e)
 
@@ -14715,7 +14785,7 @@ schedule 7 percentage x diminished value
 
 (8) The Governor-General may from time to time by Order in Council make regulations amending schedule [7](#DLM277642) to vary the categories of improvements and percentages of diminished value of those improvements allowed as a deduction.
 
-amount , business , capital limitation , deduction , diminished value , general limitation , general permission , income , income year , New Zealand , own
+amount, business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, New Zealand, own
 
 1994 No 164 s DO 4(1)-(3)(b), (4)
 
@@ -14783,7 +14853,7 @@ amount , business , capital limitation , deduction , diminished value , general 
 
 (8) This section overrides the general permission and the capital limitation. The other general limitations still apply.
 
-assessable income , business , capital limitation , deduction , diminished value , general limitation, general permission , income year , listed horticultural plant , planting , return of income
+assessable income, business, capital limitation, deduction, diminished value, general limitation, general permission, income year, listed horticultural plant, planting, return of income
 
 <details><summary>Amendment history</summary>
 
@@ -14867,7 +14937,7 @@ assessable income , business , capital limitation , deduction , diminished value
 
 (11) This section overrides the general permission and the capital limitation. The other general limitations still apply.
 
-assessable income , business , capital limitation , deduction , diminished value , general limitation , general permission , income year , listed horticultural plant , planting , replaced area fraction , replacement plant , return of income
+assessable income, business, capital limitation, deduction, diminished value, general limitation, general permission, income year, listed horticultural plant, planting, replaced area fraction, replacement plant, return of income
 
 <details><summary>Amendment history</summary>
 
@@ -14877,7 +14947,7 @@ assessable income , business , capital limitation , deduction , diminished value
 
 <a id="DLM252276"></a>
 
-#### DO 4D Accounting for expenditure on listed horticultural plants under sections [DO 4B](#DLM252252) and [DO 4C](#DLM252258)
+#### DO 4D Accounting for expenditure on listed horticultural plants under sections DO 4B and DO 4C
 
 **Separate accounting for additional listed horticultural plants if deduction under section [DO 4C](#DLM252258)**
 
@@ -14892,7 +14962,7 @@ assessable income , business , capital limitation , deduction , diminished value
 
 (2) A person may, despite subsection [(1)](#DLM252276), account under sections [DO 4B](#DLM252252) and [DO 4C](#DLM252258) for listed horticultural plants as 1 planting for an income year and later income years if the person has had no deduction under section [DO 4C](#DLM252258) for both of the 2 income years preceding the income year.
 
-deduction , income year , listed horticultural plant , planting , replacement plant
+deduction, income year, listed horticultural plant, planting, replacement plant
 
 <details><summary>Amendment history</summary>
 
@@ -14922,7 +14992,7 @@ where—
 - (replacement area) is the area, at the end of the income year, of the part of the plot on which listed horticultural plants in the planting are planted or regrafted during the income year as replacement plants
 - (plot area) is the total area, at the end of the income year, of the plot.
 
-business , deduction , income year , listed horticultural plant , planting , plot , replaced area fraction , replacement plant
+business, deduction, income year, listed horticultural plant, planting, plot, replaced area fraction, replacement plant
 
 <details><summary>Amendment history</summary>
 
@@ -14948,7 +15018,7 @@ business , deduction , income year , listed horticultural plant , planting , plo
 
 (2) Section [DO 1](#DLM252234) or [DO 2](#DLM252239) or [DO 4](#DLM252243) or [DO 4B](#DLM252252) or [DO 4C](#DLM252258), whichever is applicable to the person, applies as if the person were personally carrying on a farming or agricultural business on the land at the time they incur the expenditure or are allowed the deduction.
 
-business , deduction , estate , lease , leasehold estate , New Zealand , own , term of the lease
+business, deduction, estate, lease, leasehold estate, New Zealand, own, term of the lease
 
 1994 No 164 s DO 6
 
@@ -14984,7 +15054,7 @@ business , deduction , estate , lease , leasehold estate , New Zealand , own , t
 
 (3) This section overrides the general permission and the capital limitation. The other general limitations still apply.
 
-business , capital limitation , deduction , diminished value , general limitation , general permission , income , income year
+business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year
 
 <details><summary>Amendment history</summary>
 
@@ -15051,9 +15121,9 @@ schedule 7 percentage x diminished value
 
 (6) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , business , capital limitation , deduction , diminished value , general limitation , general permission , income year , New Zealand
+amount, business, capital limitation, deduction, diminished value, general limitation, general permission, income year, New Zealand
 
-1994 No 164 ss DO 5(1)-(3)(b), OB 1 **aquaculture**
+1994 No 164 ss DO 5(1)-(3)(b), OB 1**aquaculture**
 
 <a id="DLM252509"></a>
 
@@ -15079,7 +15149,7 @@ amount , business , capital limitation , deduction , diminished value , general 
 
 (3) This section overrides the general permission and the capital limitation. The other general limitations still apply.
 
-business , capital limitation , deduction , diminished value , general limitation , general permission , income , income year
+business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year
 
 <details><summary>Amendment history</summary>
 
@@ -15121,7 +15191,7 @@ business , capital limitation , deduction , diminished value , general limitatio
 
 (3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-business , capital limitation , deduction , forestry business , general limitation , general permission , interest , New Zealand , revenue account property , standing timber , timber
+business, capital limitation, deduction, forestry business, general limitation, general permission, interest, New Zealand, revenue account property, standing timber, timber
 
 1994 No 164 s DL 1(2)-(4), (7), (12), (13)(e)
 
@@ -15160,7 +15230,7 @@ business , capital limitation , deduction , forestry business , general limitati
 
 (4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-acquire , amount , business , capital limitation , deduction , depreciation loss , forestry business , general limitation , general permission , New Zealand
+acquire, amount, business, capital limitation, deduction, depreciation loss, forestry business, general limitation, general permission, New Zealand
 
 1994 No 164 s DL 1(5), (8)
 
@@ -15218,7 +15288,7 @@ schedule 7 percentage x diminished value
 
 (6) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , business , capital limitation , deduction , diminished value , forestry business , general limitation , general permission , income year , New Zealand , own
+amount, business, capital limitation, deduction, diminished value, forestry business, general limitation, general permission, income year, New Zealand, own
 
 1994 No 164 s DL 2(1)-(3)(b)
 
@@ -15250,7 +15320,7 @@ amount , business , capital limitation , deduction , diminished value , forestry
 
 (3) This section overrides the general permission and the capital limitation. The other general limitations still apply.
 
-business , capital limitation , deduction , diminished value , forestry business , general limitation , general permission , income , income year
+business, capital limitation, deduction, diminished value, forestry business, general limitation, general permission, income, income year
 
 <details><summary>Amendment history</summary>
 
@@ -15292,7 +15362,7 @@ business , capital limitation , deduction , diminished value , forestry business
 
 (4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , interest
+capital limitation, deduction, general limitation, general permission, interest
 
 1994 No 164 s DL 6(1)
 
@@ -15318,7 +15388,7 @@ capital limitation , deduction , general limitation , general permission , inter
 
 (2) This section overrides the general permission.
 
-amount , deduction , exempt income , general permission
+amount, deduction, exempt income, general permission
 
 1994 No 164 s DL 6(2)(b)
 
@@ -15334,7 +15404,7 @@ amount , deduction , exempt income , general permission
 
 (2) This section overrides the general permission.
 
-deduction , general permission , income
+deduction, general permission, income
 
 1994 No 164 s DL 1(9)
 
@@ -15364,7 +15434,7 @@ deduction , general permission , income
 
 (4) This section overrides the general permission.
 
-business , deduction , exempt income , forestry business , forestry company , general permission , holding company , interest , Maori investment company , Maori owners , qualifying debenture
+business, deduction, exempt income, forestry business, forestry company, general permission, holding company, interest, Maori investment company, Maori owners, qualifying debenture
 
 1994 No 164 s DL 5(1)(b), (c)
 
@@ -15398,7 +15468,7 @@ business , deduction , exempt income , forestry business , forestry company , ge
 - (a) the cost of the timber to the seller at the date of the sale; and
 - (b) the amount described in section [CB 23(3)](#DLM246104) (Disposal of land with standing timber).
 
-business , forestry business , forestry company , holding company , Maori incorporation , Maori owners , standing timber , trustee
+business, forestry business, forestry company, holding company, Maori incorporation, Maori owners, standing timber, trustee
 
 1994 No 164 s DL 5(1)(d)(ii), (iii)
 
@@ -15422,7 +15492,7 @@ business , forestry business , forestry company , holding company , Maori incorp
 
 (2) The person who is granted the new rights is treated, for each new right, as having acquired the new right for a cost equal to the expenditure they incurred in relation to the old right, but only to the extent that the expenditure relates to the land covered by the new right and has not been deducted previously.
 
-exempt income , land , person , right to take timber
+exempt income, land, person, right to take timber
 
 <details><summary>Amendment history</summary>
 
@@ -15447,9 +15517,9 @@ exempt income , land , person , right to take timber
 - (c) the price realised under section [GD 1](#DLM263546) (Sale of trading stock for inadequate consideration); or
 - (d) the price realised under section [GD 2](#DLM263553) (Distribution of trading stock to shareholders of company).
 
-amount , dispose , income , right to take timber , standing timber , timber
+amount, dispose, income, right to take timber, standing timber, timber
 
-1994 No 164 ss CJ 1(2)(e)(ii), OB 1 **cost**
+1994 No 164 ss CJ 1(2)(e)(ii), OB 1**cost**
 
 <a id="DLM252544"></a>
 
@@ -15487,7 +15557,7 @@ amount , dispose , income , right to take timber , standing timber , timber
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , business , capital limitation , cost of timber , deduction , dispose , exempt income , general permission , income year , timber , trading stock
+amount, business, capital limitation, cost of timber, deduction, dispose, exempt income, general permission, income year, timber, trading stock
 
 <details><summary>Amendment history</summary>
 
@@ -15524,7 +15594,7 @@ amount , business , capital limitation , cost of timber , deduction , dispose , 
 
 (3) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , deposit , general limitation , general permission , main income equalisation scheme , person , supplement , tax year
+amount, capital limitation, deduction, deposit, general limitation, general permission, main income equalisation scheme, person, supplement, tax year
 
 1994 No 164 s EI 3
 
@@ -15544,7 +15614,7 @@ amount , capital limitation , deduction , deposit , general limitation , general
 
 (3) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-adverse event income equalisation scheme , amount , capital limitation , deduction , deposit , general limitation , general permission , person , supplement , tax year
+adverse event income equalisation scheme, amount, capital limitation, deduction, deposit, general limitation, general permission, person, supplement, tax year
 
 1994 No 164 s EI 13
 
@@ -15564,7 +15634,7 @@ adverse event income equalisation scheme , amount , capital limitation , deducti
 
 (3) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , deposit , general limitation , general permission , person , supplement , tax year , thinning operations income equalisation scheme
+amount, capital limitation, deduction, deposit, general limitation, general permission, person, supplement, tax year, thinning operations income equalisation scheme
 
 1994 No 164 ss EI 3, EI 17(2)
 
@@ -15596,7 +15666,7 @@ amount , capital limitation , deduction , deposit , general limitation , general
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , income year , pay , supplement
+capital limitation, deduction, general limitation, general permission, income year, pay, supplement
 
 <details><summary>Amendment history</summary>
 
@@ -15631,7 +15701,7 @@ capital limitation , deduction , general limitation , general permission , incom
 
 (4) This section supplements the general permission. The general limitations still apply.
 
-amount , deduction , general limitation , general permission , income year , life insurer , mortality profit formula , supplement
+amount, deduction, general limitation, general permission, income year, life insurer, mortality profit formula, supplement
 
 1994 No 164 s DK 3A
 
@@ -15663,7 +15733,7 @@ amount , deduction , general limitation , general permission , income year , lif
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , business , capital limitation , deduction , depreciation loss , financial arrangement , general limitation , general permission , income year , life insurance , life insurer , property , share , supplement
+amount, business, capital limitation, deduction, depreciation loss, financial arrangement, general limitation, general permission, income year, life insurance, life insurer, property, share, supplement
 
 1994 No 164 s DK 3B(1), (2)
 
@@ -15694,7 +15764,7 @@ amount , business , capital limitation , deduction , depreciation loss , financi
 
 (3) This section overrides the general permission.
 
-actuarial reserves , amount , business , claim , deduction , full reinsurance , general permission,  life insurance , life insurance policy , life insurer , life reinsurance policy , loss , pay , policyholder income , premium
+actuarial reserves, amount, business, claim, deduction, full reinsurance, general permission,  life insurance, life insurance policy, life insurer, life reinsurance policy, loss, pay, policyholder income, premium
 
 1994 No 164 ss DK 3, DK 3D
 
@@ -15731,7 +15801,7 @@ actuarial reserves , amount , business , claim , deduction , full reinsurance , 
 
 (5) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , completed , deduction , film , film production expenditure , film right , general limitation , general permission , New Zealand
+capital limitation, completed, deduction, film, film production expenditure, film right, general limitation, general permission, New Zealand
 
 1994 No 164 s EO 3(1)-(5), (7), (9)
 
@@ -15793,7 +15863,7 @@ capital limitation , completed , deduction , film , film production expenditure 
   - (i) the general permission must be satisfied; or
   - (ii) a provision that supplements the general permission must be satisfied.
 
-capital limitation , completed , deduction , film , film production expenditure , film right , general limitation , general permission , large budget screen production grant , New Zealand , supplement
+capital limitation, completed, deduction, film, film production expenditure, film right, general limitation, general permission, large budget screen production grant, New Zealand, supplement
 
 1994 No 164 s EO 4(1)-(5)
 
@@ -15824,7 +15894,7 @@ capital limitation , completed , deduction , film , film production expenditure 
 
 (3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , deduction , film , film production expenditure , film right , general limitation , general permission
+capital limitation, deduction, film, film production expenditure, film right, general limitation, general permission
 
 <details><summary>Amendment history</summary>
 
@@ -15911,7 +15981,7 @@ amount , assessment , Commissioner , deduction film income film reimbursement sc
 
 (5) For the purposes of subsection [(3)](#DLM252575), a shareholder in a loss attributing qualifying company and the company are associated persons, in addition to the associated persons described in section [OD 7](#DLM277112) (Defining when 2 persons are associated persons) or OD 8(3) (Further definitions of associated persons).
 
-amount , arrangement , associated person , deduction film income film reimbursement scheme film right , income , loss attributing qualifying company , shareholder
+amount , arrangement , associated person , deduction film income film reimbursement scheme film right , income, loss attributing qualifying company , shareholder
 
 1994 No 164 s EO 4A(2), (6), (7)
 
@@ -15954,7 +16024,7 @@ amount , arrangement , associated person , deduction film income film reimbursem
 
 (4) Despite subsection (3), the excess is not allocated to the next income year, and no deduction is allowed or allocated to any income year for the excess, if [section IF 1](#DLM264664) (Net losses may be offset against future net income) would not have allowed the excess to be carried forward to that next income year, treating the excess as a net loss for the current year.
 
-deduction , income year , net loss , New Zealand , petroleum development expenditure , petroleum exploration expenditure , petroleum mining operation , residual expenditure
+deduction, income year, net loss, New Zealand, petroleum development expenditure, petroleum exploration expenditure, petroleum mining operation, residual expenditure
 
 <details><summary>Amendment history</summary>
 
@@ -15979,7 +16049,7 @@ deduction , income year , net loss , New Zealand , petroleum development expendi
 
 (3) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , petroleum exploration expenditure , supplement
+capital limitation, deduction, general limitation, general permission, petroleum exploration expenditure, supplement
 
 1994 No 164 ss DM 1(1), (2)(a), DM 1A(1)
 
@@ -16048,7 +16118,7 @@ previous expenditure – consideration.
 
 (9) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , arrangement , assessment , associated person , Commissioner , consideration , deduction , dispose , exploration permit , exploratory material , income year , petroleum , petroleum exploration expenditure , prospecting permit , supplement , time bar
+amount, arrangement, assessment, associated person, Commissioner, consideration, deduction, dispose, exploration permit, exploratory material, income year, petroleum, petroleum exploration expenditure, prospecting permit, supplement, time bar
 
 1994 No 164 ss DM 1A, DM 1B
 
@@ -16067,7 +16137,7 @@ amount , arrangement , assessment , associated person , Commissioner , considera
 
 The consideration that a person pays to acquire a prospecting licence, a prospecting permit for petroleum, or an exploration permit for petroleum from a petroleum miner is treated as petroleum exploration expenditure incurred in the income year in which the petroleum miner disposes of the licence or permit to the person.
 
-consideration , dispose , exploration permit , income year , petroleum exploration expenditure , petroleum miner , prospecting licence , prospecting permit
+consideration, dispose, exploration permit, income year, petroleum exploration expenditure, petroleum miner, prospecting licence, prospecting permit
 
 1994 No 164 s DM 3(1)
 
@@ -16077,7 +16147,7 @@ consideration , dispose , exploration permit , income year , petroleum explorati
 
 The consideration that a person pays to acquire exploratory material from a petroleum miner is treated as petroleum exploration expenditure incurred in the income year in which the petroleum miner disposes of the material to the person.
 
-consideration , dispose , exploratory material , income year , petroleum exploration expenditure , petroleum miner
+consideration, dispose, exploratory material, income year, petroleum exploration expenditure, petroleum miner
 
 1994 No 164 s DM 3(2)
 
@@ -16106,7 +16176,7 @@ consideration , dispose , exploratory material , income year , petroleum explora
 
 (4) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , petroleum development expenditure , petroleum miner , supplement
+capital limitation, deduction, general limitation, general permission, petroleum development expenditure, petroleum miner, supplement
 
 1994 No 164 s DM 1(1), (2)(b)
 
@@ -16129,7 +16199,7 @@ Expenditure that a person incurs in buying a petroleum mining asset is treated a
 - (b) petroleum is produced in commercial quantities on a continuing basis under a petroleum permit that applies to the permit area in which an asset of the kind described in section [CT 7(1)(b)](#DLM247879) or [(c)](#DLM247879) (Meaning of petroleum mining asset) is to be used; or
 - (c) an application for a mining permit for the permit area has been made by a person entitled to a mining permit under section [32(3)](../1991/70-crown-minerals-act-1991.md#DLM246341) of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
-permit area , petroleum , petroleum development expenditure , petroleum permit , petroleum mining asset
+permit area, petroleum, petroleum development expenditure, petroleum permit, petroleum mining asset
 
 1994 No 164 s DM 1(8)
 
@@ -16149,7 +16219,7 @@ permit area , petroleum , petroleum development expenditure , petroleum permit ,
 
 (2) An amount equal to the amount that is treated as income is treated as petroleum development expenditure incurred by the petroleum miner in the income year in which commercial production from the well starts.
 
-amount , commercial production , exploratory well , expenditure , income , income year , petroleum , petroleum development expenditure , petroleum miner
+amount, commercial production, exploratory well, expenditure, income, income year, petroleum, petroleum development expenditure, petroleum miner
 
 1994 No 164 s DM 1(9)(b)
 
@@ -16159,7 +16229,7 @@ amount , commercial production , exploratory well , expenditure , income , incom
 
 The consideration that a person pays to acquire a petroleum mining asset, other than a prospecting licence, a prospecting permit for petroleum, or an exploration permit for petroleum, from a petroleum miner is treated as petroleum development expenditure incurred in the income year in which the petroleum miner disposes of the petroleum mining asset to the person.
 
-consideration , dispose , exploration permit , income year , petroleum , petroleum development expenditure , petroleum miner , petroleum mining asset , prospecting licence , prospecting permit
+consideration, dispose, exploration permit, income year, petroleum, petroleum development expenditure, petroleum miner, petroleum mining asset, prospecting licence, prospecting permit
 
 1994 No 164 s DM 3(1)
 
@@ -16185,7 +16255,7 @@ consideration , dispose , exploration permit , income year , petroleum , petrole
 
 (3) This section overrides the general permission.
 
-amount , associated person , deduction , dispose , general permission , income year , petroleum miner , petroleum mining asset
+amount, associated person, deduction, dispose, general permission, income year, petroleum miner, petroleum mining asset
 
 1994 No 164 s DM 1(6)
 
@@ -16239,7 +16309,7 @@ amount , associated person , deduction , dispose , general permission , income y
 
 (7) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , associated person , capital limitation , deduction , dispose , general limitation , general permission , income year , petroleum miner , petroleum mining asset , supplement
+amount, associated person, capital limitation, deduction, dispose, general limitation, general permission, income year, petroleum miner, petroleum mining asset, supplement
 
 1994 No 164 s DM 1(7)(a)
 
@@ -16282,7 +16352,7 @@ amount , associated person , capital limitation , deduction , dispose , general 
 
 (6) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , associated person , capital limitation , deduction , dispose , general limitation , general permission , income year , petroleum miner , petroleum mining asset , supplement
+amount, associated person, capital limitation, deduction, dispose, general limitation, general permission, income year, petroleum miner, petroleum mining asset, supplement
 
 1994 No 164 s DM 1(7)(b)
 
@@ -16300,7 +16370,7 @@ amount , associated person , capital limitation , deduction , dispose , general 
 
 (2) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , deduction , general limitation, general permission , petroleum miner , supplement
+capital limitation, deduction, general limitation, general permission, petroleum miner, supplement
 
 1994 No 164 s DM 5
 
@@ -16320,7 +16390,7 @@ capital limitation , deduction , general limitation, general permission , petrol
 
 (3) This section overrides the general permission.
 
-controlled petroleum mining entity , deduction , dispose , share
+controlled petroleum mining entity, deduction, dispose, share
 
 1994 No 164 s DM 6
 
@@ -16348,7 +16418,7 @@ controlled petroleum mining entity , deduction , dispose , share
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , deduction , exploratory well , expenditure , farm-in expenditure farm-in party farm-out arrangement , general limitation , general permission , petroleum development expenditure , prospecting expenditure , supplement
+capital limitation , deduction , exploratory well, expenditure , farm-in expenditure farm-in party farm-out arrangement , general limitation , general permission , petroleum development expenditure , prospecting expenditure , supplement
 
 1994 No 164 s DM 4(1)
 
@@ -16378,7 +16448,7 @@ capital limitation , deduction , exploratory well , expenditure , farm-in expend
 
 (4) This section overrides the general permission.
 
-amount , arrangement , associated person , deduction , general permission , income , mining licence , petroleum miner , petroleum mining operations , prospecting licence
+amount, arrangement, associated person, deduction, general permission, income, mining licence, petroleum miner, petroleum mining operations, prospecting licence
 
 1994 No 164 s DK 2
 
@@ -16402,7 +16472,7 @@ amount , arrangement , associated person , deduction , general permission , inco
 
 (4) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , income year , petroleum miner , removal or restoration operations , supplement
+capital limitation, deduction, general limitation, general permission, income year, petroleum miner, removal or restoration operations, supplement
 
 1994 No 164 ss DM 1(1), DM 2
 
@@ -16427,7 +16497,7 @@ capital limitation , deduction , general limitation , general permission , incom
 
 (3) This section applies for the purposes of this subpart, sections [GC 12](#DLM263162) (Petroleum mining) and [IH 3](#DLM265057) (Loss carry back by petroleum miners), and section [91](../1994/166-tax-administration-act-1994.md#DLM353604) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-permit area , petroleum permit
+permit area, petroleum permit
 
 1994 No 164 s DM 1(4)
 
@@ -16437,9 +16507,9 @@ permit area , petroleum permit
 
 In this subpart, a reference to a petroleum permit includes a reference to a replacement permit. All expenditure incurred, deductions allowed, and petroleum mining assets that are attributable to the petroleum permit are attributable to the replacement permit.
 
-deduction , petroleum mining asset , petroleum permit , replacement permit
+deduction, petroleum mining asset, petroleum permit, replacement permit
 
-1994 No 164 s OB 1 **petroleum permit**
+1994 No 164 s OB 1**petroleum permit**
 
 <a id="DLM253025"></a>
 
@@ -16450,7 +16520,7 @@ In this subpart, unless the context requires otherwise,—
 - (a) a partner is treated as having a share or interest in a petroleum permit or other property of a partnership to the extent of their interest in the income of the partnership:
 - (b) references to the disposal of an asset apply equally to the disposal of part of an asset.
 
-dispose , income , petroleum permit
+dispose, income, petroleum permit
 
 1994 No 164 ss DM 9, DM 10
 
@@ -16469,7 +16539,7 @@ This subpart applies, with any necessary modifications, to a petroleum miner und
 - (a) outside New Zealand and undertaken through a branch or a controlled foreign company; and
 - (b) substantially the same as the petroleum mining activities governed by this subpart.
 
-controlled foreign company , New Zealand , petroleum miner , petroleum mining operations
+controlled foreign company, New Zealand, petroleum miner, petroleum mining operations
 
 1994 No 164 s DM 7(1)
 
@@ -16497,7 +16567,7 @@ controlled foreign company , New Zealand , petroleum miner , petroleum mining op
 
 (4) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , general limitation , general permission , mining company , mining development expenditure , mining exploration expenditure , supplement
+amount, capital limitation, deduction, general limitation, general permission, mining company, mining development expenditure, mining exploration expenditure, supplement
 
 1994 No 164 s DN 1(5)
 
@@ -16543,7 +16613,7 @@ amount , capital limitation , deduction , general limitation , general permissio
 
 (6) The consideration for the acquisition is the amount that the mining company and the person specify in the notice.
 
-amount , associated mining operations , associated person , Commissioner , income year , mining company , mining development expenditure , mining exploration expenditure , mining operations , notice , return of income
+amount, associated mining operations, associated person, Commissioner, income year, mining company, mining development expenditure, mining exploration expenditure, mining operations, notice, return of income
 
 1994 No 164 s DN 1(10)-(12)
 
@@ -16606,7 +16676,7 @@ amount , associated mining operations , associated person , Commissioner , incom
 
 (9) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , Commissioner , deduction , general limitation , general permission , mining company , supplement
+amount, capital limitation, Commissioner, deduction, general limitation, general permission, mining company, supplement
 
 1994 No 164 s DN 1(14)(c)(i), (d), (h)
 
@@ -16641,7 +16711,7 @@ amount , capital limitation , Commissioner , deduction , general limitation , ge
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , Commissioner , deduction, general limitation , general permission , income , income year , mining company , mining development expenditure , mining exploration expenditure , net income , supplement
+amount, capital limitation, Commissioner, deduction, general limitation, general permission, income, income year, mining company, mining development expenditure, mining exploration expenditure, net income, supplement
 
 1994 No 164 s DN 1(6)
 
@@ -16668,7 +16738,7 @@ amount , capital limitation , Commissioner , deduction, general limitation , gen
 - (b) any other deduction that the company has been allowed for the cost of the asset; and
 - (c) any other matters that the Commissioner considers relevant.
 
-amount , Commissioner , deduction , depreciation loss , income , income from mining , income year , mining company
+amount, Commissioner, deduction, depreciation loss, income, income from mining, income year, mining company
 
 1994 No 164 s DN 1(15)(a)
 
@@ -16707,7 +16777,7 @@ amount , Commissioner , deduction , depreciation loss , income , income from min
 
 (5) Subsections [(1) to (3)](#DLM253042) override the general permission.
 
-acquire , amount , deduction , depreciation loss , general permission , income , income from mining , mining company , mining development expenditure , mining exploration expenditure
+acquire, amount, deduction, depreciation loss, general permission, income, income from mining, mining company, mining development expenditure, mining exploration expenditure
 
 1994 No 164 s DN 1(7)(a)(ii), (c), (8)(c), (14)(c)(ii)
 
@@ -16750,13 +16820,13 @@ mining expenditure – income from mining.
   - (ii) any part of an amount described in section [DU 4(4)](#DLM253038):
 - (b) **income from mining** is the income from mining of the mining company allocated to the income year.
 
-amount , deduction , income , income from mining , income year , mining company , mining outgoing excess
+amount, deduction, income, income from mining, income year, mining company, mining outgoing excess
 
-1994 No 164 ss DN 1(3), OB 1 **mining outgoing excess**
+1994 No 164 ss DN 1(3), OB 1**mining outgoing excess**
 
 <a id="DLM253052"></a>
 
-#### DU 8 Meaning of asset for sections [DU 1 to DU 7](#DLM253031)
+#### DU 8 Meaning of asset for sections DU 1 to DU 7
 
 **Mining company's share or interest in asset**
 
@@ -16778,7 +16848,7 @@ amount , deduction , income , income from mining , income year , mining company 
 - (a) an asset that a mining company acquires by incurring expenditure in replacing or repairing the asset is the same asset as the one that was lost, destroyed, or damaged; and
 - (b) part of an asset that a mining company acquires by incurring expenditure in repairing the asset is part of the asset that was damaged.
 
-asset , income from mining , mining company , mining development expenditure , mining exploration expenditure
+asset, income from mining, mining company, mining development expenditure, mining exploration expenditure
 
 1994 No 164 s DN 1(14)(f), (16), (17)
 
@@ -16815,9 +16885,9 @@ asset , income from mining , mining company , mining development expenditure , m
 
 (5) Expenditure or loss of a resident mining operator for which it would be allowed a deduction in an income year if subsection [(3)](#DLM253055) did not exist is a net loss of the operator in the income year for the purposes of sections [IE 1](#DLM264645) (Net losses may be offset against future net income), IF 1 (Net losses may be offset against future net income), and [IH 1](#DLM265049) (Losses of mining companies and petroleum miners).
 
-amount , associated mining operations , deduction , income , income year , loss , mining company , mining operations , mining outgoing excess , net loss , prescribed amount , resident mining operator
+amount, associated mining operations, deduction, income, income year, loss, mining company, mining operations, mining outgoing excess, net loss, prescribed amount, resident mining operator
 
-1994 No 164 ss DN 4(2), (3), (5), (7), OB 1 **prescribed amount**
+1994 No 164 ss DN 4(2), (3), (5), (7), OB 1**prescribed amount**
 
 <a id="DLM253058"></a>
 
@@ -16843,7 +16913,7 @@ amount , associated mining operations , deduction , income , income year , loss 
 
 (5) For the purposes of subsection [(1)](#DLM253058), section [DU 6(1)(a)(ii)](#DLM253042) applies as described in section [DZ 12(2)(b)](#DLM253363) (Mineral mining: 1954 to 2005).
 
-associated mining operations , income , income from mining , mining company , mining operations , mining venture , non-resident mining operator
+associated mining operations, income, income from mining, mining company, mining operations, mining venture, non-resident mining operator
 
 1994 No 164 s DN 5(2)(a), (c)
 
@@ -16870,7 +16940,7 @@ associated mining operations , income , income from mining , mining company , mi
 
 (3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , company , deduction , general limitation , general permission , mining share , reinvestment profit
+capital limitation, company, deduction, general limitation, general permission, mining share, reinvestment profit
 
 1994 No 164 s DN 2(1)
 
@@ -16917,7 +16987,7 @@ capital limitation , company , deduction , general limitation , general permissi
 
 (6) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , general limitation , general permission , holding company , interest , loan , mining company , mining development expenditure , mining exploration expenditure , net income , prescribed proportion , reinvestment profit , supplement , tax , tax year
+amount, capital limitation, deduction, general limitation, general permission, holding company, interest, loan, mining company, mining development expenditure, mining exploration expenditure, net income, prescribed proportion, reinvestment profit, supplement, tax, tax year
 
 1994 No 164 s DN 3(1), (3), (10)
 
@@ -16954,7 +17024,7 @@ amount , capital limitation , deduction , general limitation , general permissio
 
 (3) This section supplements the general permission and overrides the capital limitation and the exempt income limitation. The other general limitations still apply.
 
-assessable income , capital limitation , deduction , exempt income limitation , general limitation , general permission , superannuation fund , supplement
+assessable income, capital limitation, deduction, exempt income limitation, general limitation, general permission, superannuation fund, supplement
 
 1994 No 164 s DI 3(1)
 
@@ -17020,13 +17090,13 @@ assessable income , capital limitation , deduction , exempt income limitation , 
   - (iii) the other general limitations still apply:
 - (b) subsection [(9)](#DLM253069) overrides the general permission.
 
-amount , assessable income , capital limitation , Commissioner , deduction , exempt income limitation , general limitation , general permission , income year , notice , return of income , superannuation fund , supplement
+amount, assessable income, capital limitation, Commissioner, deduction, exempt income limitation, general limitation, general permission, income year, notice, return of income, superannuation fund, supplement
 
 1994 No 164 s DI 3(2), (8), (9)(a)
 
 <details><summary>Amendment history</summary>
 
-- Subsection (10)(a)(i) to (iii) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “:” for the expression “; and”.
+- Subsection (10)(a)(i) to (iii) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “:” for the expression “; and”.
 
 </details>
 
@@ -17052,7 +17122,7 @@ taxable income – non-resident withholding income.
 
 (4) **Non-resident withholding income** is the total of any amounts of non-resident withholding income of any of the kinds to which section [NG 4](#DLM271324) (Non-resident withholding tax to be minimum tax in certain cases) applies derived by the master superannuation fund in the tax year in which the expenditure is incurred.
 
-amount , deduction , non-resident withholding income , superannuation fund , tax year , taxable income
+amount, deduction, non-resident withholding income, superannuation fund, tax year, taxable income
 
 1994 No 164 s DI 3(2)(d)
 
@@ -17110,7 +17180,7 @@ amount , deduction , non-resident withholding income , superannuation fund , tax
 - (a) subsection [(4)](#DLM253077) supplements the general permission and overrides the capital limitation. The other general limitations still apply:
 - (b) subsection [(6)](#DLM253077) overrides the general permission.
 
-amount , assessable income , capital limitation , deduction , general limitation , general permission , income , superannuation fund , supplement , tax year
+amount, assessable income, capital limitation, deduction, general limitation, general permission, income, superannuation fund, supplement, tax year
 
 1994 No 164 s DI 3(3)-(9)
 
@@ -17190,7 +17260,7 @@ amount , assessable income , capital limitation , deduction , general limitation
 - (a) subsection [(6)](#DLM253083) supplements the general permission and overrides the capital limitation. The other general limitations still apply:
 - (b) subsection [(9)](#DLM253083) overrides the general permission.
 
-amount , available net loss , capital limitation , category A income , Commissioner , deduction , financial arrangement , general limitation , general permission , group investment fund , master fund , net loss , qualifying unit trust , return of income , revenue account property , superannuation fund , supplement , tax year
+amount, available net loss, capital limitation, category A income, Commissioner, deduction, financial arrangement, general limitation, general permission, group investment fund, master fund, net loss, qualifying unit trust, return of income, revenue account property, superannuation fund, supplement, tax year
 
 1994 No 164 ss DI 3B(1)-(6), (9), DI 3C(2)-(4)
 
@@ -17222,7 +17292,7 @@ taxable income – non-resident withholding income.
 
 (4) **Non-resident withholding income** is the total of any amounts of non-resident withholding income of any of the kinds to which section [NG 4](#DLM271324) (Non-resident withholding tax to be minimum tax in certain cases) applies derived by the master fund in the tax year in which the expenditure is incurred.
 
-amount , deduction , master fund , non-resident withholding income , tax year , taxable income
+amount, deduction, master fund, non-resident withholding income, tax year, taxable income
 
 1994 No 164 s DI 3C(1)
 
@@ -17238,7 +17308,7 @@ amount , deduction , master fund , non-resident withholding income , tax year , 
 
 (2) If the member fund carries forward expenditure in a tax year, the member fund may treat some or all of the expenditure as an available net loss.
 
-available net loss , master fund , tax year
+available net loss, master fund, tax year
 
 1994 No 164 s DI 3B(7), (8)
 
@@ -17264,7 +17334,7 @@ available net loss , master fund , tax year
 
 (3) This section supplements the general permission. The general limitations still apply.
 
-amount , deduction , general limitation , general permission , net income , shareholder , supplement
+amount, deduction, general limitation, general permission, net income, shareholder, supplement
 
 1994 No 164 s DJ 17
 
@@ -17287,7 +17357,7 @@ amount , deduction , general limitation , general permission , net income , shar
 - (a) subsection [(1)](#DLM253095) overrides the general permission:
 - (b) subsection [(2)](#DLM253095) supplements the general permission. The general limitations still apply.
 
-beneficiary income , deduction , general limitation , general permission , supplement , tax year , trustee , trustee income
+beneficiary income, deduction, general limitation, general permission, supplement, tax year, trustee, trustee income
 
 1994 No 164 ss DI 5, DI 6
 
@@ -17325,7 +17395,7 @@ beneficiary income , deduction , general limitation , general permission , suppl
 
 (4) This section overrides the capital limitation. The general permission must still be satisfied and other general limitations still apply.
 
-amount , balloted loan right , building society , capital limitation , deduction , general limitation , general permission , income year , terminating share , withdrawable share
+amount, balloted loan right, building society, capital limitation, deduction, general limitation, general permission, income year, terminating share, withdrawable share
 
 1994 No 164 s DI 1(1)
 
@@ -17355,11 +17425,28 @@ amount , balloted loan right , building society , capital limitation , deduction
 
 (4) This section supplements the general permission. The general limitations still apply.
 
-company , co-operative company , deduction , general permission , general limitation , income year , shareholder
+company, co-operative company, deduction, general permission, general limitation, income year, shareholder
 
 <details><summary>Amendment history</summary>
 
 - Section DV 10B was inserted, as from 3 April 2006, by section [58(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369135) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+
+</details>
+
+<a id="DLM7216394"></a>
+
+#### DV 10C Cost base for shares when debt forgiven within economic group
+
+For a shareholder of a company that is a calculation company under [section CD 32(10B) or (10C)](#DLM246820) (Available subscribed capital amount), an amount of the subscriptions amount under section CD 32(10D) for the calculation company is treated as expenditure incurred for the purchase of the shareholder’s shares in the calculation company. The maximum expenditure for the shareholder’s shares is the subscriptions amount under section CD 32(10D) for the calculation company multiplied by 1 of the following interests, determined before the application of [section OD 3](#DLM276588) or [OD 4](#DLM276589) (which relate to voting interests and market value interests):
+
+- (a) the shareholder’s voting interests in the calculation company; or
+- (b) the shareholder’s market value interest in the calculation company, if there is a market value circumstance.
+
+amount, company, expenditure, market value circumstance, market value interest, share, voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section DV 10C: inserted (with effect on 1 April 2005), on 30 March 2017, by [section 389(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030646) (and see [section 389(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030646)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -17382,7 +17469,7 @@ company , co-operative company , deduction , general permission , general limita
 
 (3) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , general limitation , general permission , Maori authority , net income , supplement , tax year
+amount, capital limitation, deduction, general limitation, general permission, Maori authority, net income, supplement, tax year
 
 1994 No 164 s DI 2
 
@@ -17413,7 +17500,7 @@ amount , capital limitation , deduction , general limitation , general permissio
 
 (3) This section supplements the general permission and overrides the exempt income limitation. The other general limitations still apply.
 
-company , deduction , exempt income limitation , general limitation , general permission , income , supplement , tax year , wholly-owned group of companies
+company, deduction, exempt income limitation, general limitation, general permission, income, supplement, tax year, wholly-owned group of companies
 
 1994 No 164 s DI 4
 
@@ -17437,7 +17524,7 @@ company , deduction , exempt income limitation , general limitation , general pe
 
 (3) This section supplements the general permission. The general limitations still apply.
 
-amalgamated company , amalgamating company , business , deduction , general limitation , general permission , qualifying amalgamation , supplement
+amalgamated company, amalgamating company, business, deduction, general limitation, general permission, qualifying amalgamation, supplement
 
 1994 No 164 ss DL 7, DO 8
 
@@ -17469,7 +17556,7 @@ amalgamated company , amalgamating company , business , deduction , general limi
 
 (3) This section overrides the general permission.
 
-airport operator , deduction , expenditure , general permission , income , joint venture agreement
+airport operator, deduction, expenditure, general permission, income, joint venture agreement
 
 1994 No 164 s DK 4
 
@@ -17504,7 +17591,7 @@ airport operator , deduction , expenditure , general permission , income , joint
 
 (4) This section overrides the general permission.
 
-bloodstock , business , deduction , general permission , income , loss
+bloodstock, business, deduction, general permission, income, loss
 
 1994 No 164 s DO 1
 
@@ -17553,7 +17640,7 @@ bloodstock , business , deduction , general permission , income , loss
 
 (6) This section supplements the general permission. The general limitations still apply.
 
-amount , deduction , general insurance contract , general limitation , general permission , IFRS 4 , income year , insurer , life insurer , outstanding claims reserve
+amount, deduction, general insurance contract, general limitation, general permission, IFRS 4, income year, insurer, life insurer, outstanding claims reserve
 
 <details><summary>Amendment history</summary>
 
@@ -17612,7 +17699,7 @@ amount , deduction , general insurance contract , general limitation , general p
 
 (6) This section supplements the general permission and overrides the private limitation. The other general limitations still apply.
 
-amount , arrangement , beneficiary , deduction , general limitation , general permission , income , net income , private limitation , supplement , tax year
+amount, arrangement, beneficiary, deduction, general limitation, general permission, income, net income, private limitation, supplement, tax year
 
 1994 No 164 s DD 2
 
@@ -17646,7 +17733,7 @@ amount , arrangement , beneficiary , deduction , general limitation , general pe
 - (f) the withholding tax limitation; or
 - (g) the non-residents' foreign-sourced income limitation.
 
-amount , capital limitation , deduction , employment limitation , exempt income limitation , general limitation , general permission , loss , non-residents' foreign-sourced income , limitation , private limitation , supplement , withholding tax limitation
+amount, capital limitation, deduction, employment limitation, exempt income limitation, general limitation, general permission, loss, non-residents' foreign-sourced income, limitation, private limitation, supplement, withholding tax limitation
 
 <a id="DLM253328"></a>
 
@@ -17660,7 +17747,7 @@ amount , capital limitation , deduction , employment limitation , exempt income 
 
 (2) A provision in any of Parts F to I may, without expressly stating so, override the general permission or any provision that supplements the general permission.
 
-amount , deduction , general permission , loss , supplement
+amount, deduction, general permission, loss, supplement
 
 1994 No 164 s BD 2(2)(f)
 
@@ -17684,7 +17771,7 @@ amount , deduction , general permission , loss , supplement
 
 (3) This section supplements the general permission. The general limitations still apply.
 
-amount , commercial bill , deduction , general limitation , general permission , income , matrimonial agreement , supplement
+amount, commercial bill, deduction, general limitation, general permission, income, matrimonial agreement, supplement
 
 1994 No 164 s DJ 16
 
@@ -17732,9 +17819,9 @@ amount , commercial bill , deduction , general limitation , general permission ,
 
 (4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-amount , business , capital limitation , deduction , depreciation loss , financial arrangements rules , general limitation , general permission , income year , life insurance , Life Insurance Fund , life insurance policy , life insurer , old financial arrangements rules , property , superannuation category 1 scheme , superannuation fund , superannuation policy , superannuation scheme
+amount, business, capital limitation, deduction, depreciation loss, financial arrangements rules, general limitation, general permission, income year, life insurance, Life Insurance Fund, life insurance policy, life insurer, old financial arrangements rules, property, superannuation category 1 scheme, superannuation fund, superannuation policy, superannuation scheme
 
-1994 No 164 ss DK 3C, OB 1 **superannuation policy**
+1994 No 164 ss DK 3C, OB 1**superannuation policy**
 
 <a id="DLM253337"></a>
 
@@ -17763,7 +17850,7 @@ amount , business , capital limitation , deduction , depreciation loss , financi
 
 (5) This section supplements the general permission. The general limitations still apply.
 
-deduction , general limitation , general permission , petroleum miner , petroleum mining development expenditure , supplement
+deduction, general limitation, general permission, petroleum miner, petroleum mining development expenditure, supplement
 
 1994 No 164 s DM 1(3)
 
@@ -17793,9 +17880,9 @@ deduction , general limitation , general permission , petroleum miner , petroleu
 
 (4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , commercial production , deduction , exploratory well , general limitation , general permission , income year , mining licence , petroleum miner , petroleum mining operations , seal and abandonment
+capital limitation, commercial production, deduction, exploratory well, general limitation, general permission, income year, mining licence, petroleum miner, petroleum mining operations, seal and abandonment
 
-1994 No 164 ss DM 1(5)(c), OB 1 **seal and abandonment**
+1994 No 164 ss DM 1(5)(c), OB 1**seal and abandonment**
 
 <a id="DLM253342"></a>
 
@@ -17838,7 +17925,7 @@ capital limitation , commercial production , deduction , exploratory well , gene
 
 (7) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-amount , capital limitation , deduction , excess expenditure , exploratory well , expenditure , farm-out arrangement , general limitation , general permission , income year , licence-specific assets , permit-specific asset , petroleum , petroleum development expenditure , petroleum exploration expenditure , petroleum mining operations , petroleum permit , prospecting licence , prospecting permit , residual expenditure , supplement , transferee , transferor
+amount, capital limitation, deduction, excess expenditure, exploratory well, expenditure, farm-out arrangement, general limitation, general permission, income year, licence-specific assets, permit-specific asset, petroleum, petroleum development expenditure, petroleum exploration expenditure, petroleum mining operations, petroleum permit, prospecting licence, prospecting permit, residual expenditure, supplement, transferee, transferor
 
 1994 No 164 s DM 4(2), (3)
 
@@ -17851,7 +17938,7 @@ In sections [DZ 3 to DZ 5](#DLM253337), unless the context requires otherwise,�
 - (a) a partner is treated as having a share or interest in a petroleum permit or other property of a partnership to the extent of their income interest in the partnership:
 - (b) references to the disposal of an asset apply equally to the disposal of part of an asset.
 
-dispose , income , petroleum permit
+dispose, income, petroleum permit
 
 1994 No 164 ss DM 9, DM 10
 
@@ -17871,7 +17958,7 @@ Sections [DZ 3 to DZ 6](#DLM253337) apply, with any necessary modifications, to 
 - (a) outside New Zealand and undertaken through a branch or a controlled foreign company; and
 - (b) substantially the same as the petroleum mining activities governed by this Act.
 
-controlled foreign company , New Zealand , petroleum miner , petroleum mining operations
+controlled foreign company, New Zealand, petroleum miner, petroleum mining operations
 
 1994 No 164 s DM 7(1)
 
@@ -17897,7 +17984,7 @@ controlled foreign company , New Zealand , petroleum miner , petroleum mining op
 
 (3) This section supplements the general permission. The general limitations still apply.
 
-amount , deduction , general limitation , general permission , income , patent rights , supplement , trustee
+amount, deduction, general limitation, general permission, income, patent rights, supplement, trustee
 
 1994 No 164 s EZ 5(1), (3), (4)
 
@@ -17917,7 +18004,7 @@ amount , deduction , general limitation , general permission , income , patent r
 
 (3) This section supplements the general permission. The general limitations still apply.
 
-amount , deduction , general limitation , general permission , income , lease , premium , supplement
+amount, deduction, general limitation, general permission, income, lease, premium, supplement
 
 1994 No 164 s EZ 6
 
@@ -17941,7 +18028,7 @@ amount , deduction , general limitation , general permission , income , lease , 
 
 (3) This section overrides the general permission.
 
-amount , business , company , deduction , general insurance , general permission , insurance contract , New Zealand , pay , payment
+amount, business, company, deduction, general insurance, general permission, insurance contract, New Zealand, pay, payment
 
 1994 No 164 s CZ 6(c)(i), (ii), (vi)
 
@@ -17993,7 +18080,7 @@ amount , business , company , deduction , general insurance , general permission
 
 (4) This section overrides the general permission.
 
-amount , Commissioner , completed , deduction , depreciable intangible property , film film reimbursement scheme general permission , government stock , income , income tax , New Zealand , notice , physical cost of production , tax year , year
+amount , Commissioner , completed , deduction , depreciable intangible property , film film reimbursement scheme general permission , government stock , income , income tax , New Zealand , notice, physical cost of production , tax year , year
 
 1994 No 164 s EO 4A(2A), (2B), (8)
 
@@ -18033,7 +18120,7 @@ amount , Commissioner , completed , deduction , depreciable intangible property 
 
 (4) For the purposes of section [DU 12(5)](#DLM253063) (Amount written off by holding company), if the holding company that made the loan was a mining holding company and made the loan wholly or partly out of payments that it received and for which any person was allowed a deduction under section 159 of the Income Tax Act 1976, the part of the amount calculated under section [DU 12(3)](#DLM253063) that arises from those payments is reduced by one-third.
 
-company , deduction , holding company , mining company , mining holding company , non-resident mining operator , resident mining operator
+company, deduction, holding company, mining company, mining holding company, non-resident mining operator, resident mining operator
 
 1994 No 164 ss DN 1(13)(a), DN 3(3), (11), DN 4(5), (7)
 
@@ -18057,7 +18144,7 @@ company , deduction , holding company , mining company , mining holding company 
 
 (3) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , income year , supplement
+capital limitation, deduction, general limitation, general permission, income year, supplement
 
 <details><summary>Amendment history</summary>
 
@@ -18098,11 +18185,11 @@ capital limitation , deduction , general limitation , general permission , incom
 
 (4) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 
-capital limitation , deduction , general limitation , general permission , income year
+capital limitation, deduction, general limitation, general permission, income year
 
 <details><summary>Amendment history</summary>
 
-- Sections DZ 14 to DZ 17 were inserted, as from 1 April 2005, by section [27(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See* section [27(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) of that Act for the application.
+- Sections DZ 14 to DZ 17 were inserted, as from 1 April 2005, by section [27(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See*section [27(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) of that Act for the application.
 
 </details>
 
@@ -18128,11 +18215,11 @@ capital limitation , deduction , general limitation , general permission , incom
 
 (3) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation , deduction , general limitation, general limitation , general permission , geothermal energy proving period , geothermal well , income year , supplement
+capital limitation, deduction, general limitation, general limitation, general permission, geothermal energy proving period, geothermal well, income year, supplement
 
 <details><summary>Amendment history</summary>
 
-- Sections DZ 14 to DZ 17 were inserted, as from 1 April 2005, by section [27(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See* section [27(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) of that Act for the application.
+- Sections DZ 14 to DZ 17 were inserted, as from 1 April 2005, by section [27(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See*section [27(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) of that Act for the application.
 
 </details>
 
@@ -18170,7 +18257,7 @@ capital limitation , deduction , general limitation, general limitation , genera
 
 <details><summary>Amendment history</summary>
 
-- Sections DZ 14 to DZ 17 were inserted, as from 1 April 2005, by section [27(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See* section [27(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) of that Act for the application.
+- Sections DZ 14 to DZ 17 were inserted, as from 1 April 2005, by section [27(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See*section [27(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) of that Act for the application.
 
 </details>
 
@@ -18208,7 +18295,7 @@ capital limitation , deduction , general limitation, general limitation , genera
 
 <details><summary>Amendment history</summary>
 
-- Sections DZ 14 to DZ 17 were inserted, as from 1 April 2005, by section [27(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See* section [27(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) of that Act for the application.
+- Sections DZ 14 to DZ 17 were inserted, as from 1 April 2005, by section [27(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See*section [27(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431) of that Act for the application.
 
 </details>
 
@@ -18249,7 +18336,7 @@ capital limitation , deduction , general limitation, general limitation , genera
 - (b) section [EC 2](#DLM253878) (Valuation of livestock); and
 - (c) section [ED 1](#DLM254637) (Valuation of excepted financial arrangements).
 
-deduction , excepted financial arrangement , income , income year , original share , revenue account property , share-lending right , share supplier , trading stock
+deduction, excepted financial arrangement, income, income year, original share, revenue account property, share-lending right, share supplier, trading stock
 
 1994 No 164 s EE 2(2), (4)
 
@@ -18287,7 +18374,7 @@ deduction , excepted financial arrangement , income , income year , original sha
 - (a) the income year in which the person disposes of the property; and
 - (b) the income year in which the property ceases to exist.
 
-deduction , excepted financial arrangement , film , film right , financial arrangement , income year , lease , petroleum development expenditure , petroleum exploration expenditure , revenue account property , specified lease , trading stock
+deduction, excepted financial arrangement, film, film right, financial arrangement, income year, lease, petroleum development expenditure, petroleum exploration expenditure, revenue account property, specified lease, trading stock
 
 1994 No 164 s EF 2(1), (2)
 
@@ -18352,7 +18439,7 @@ deduction , excepted financial arrangement , film , film right , financial arran
 
 (8) The Commissioner may excuse a person from complying with this section under section [91AAC](../1994/166-tax-administration-act-1994.md#DLM353632) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-amount , Commissioner , deduction , employee , film , film right , goods , income , income year , revenue account property , services
+amount, Commissioner, deduction, employee, film, film right, goods, income, income year, revenue account property, services
 
 1994 No 164 s EF 1(1)-(4), (5)(a), (b), (d), (5A)
 
@@ -18423,7 +18510,7 @@ amount , Commissioner , deduction , employee , film , film right , goods , incom
 - (a) may account for the amount in a way that treats the relevant employee individually or treats the buyer's employees as a group; and
 - (b) must account for the amount in the same way in each relevant income year.
 
-amount , arrangement , associated person , business , deduction , employee , employment income , income , income year , return of income , shareholder-employee , time of the sale
+amount, arrangement, associated person, business, deduction, employee, employment income, income, income year, return of income, shareholder-employee, time of the sale
 
 1994 No 164 ss DF 11(3), EF 1(5)(c), (6), (6A), EF 1A
 
@@ -18439,7 +18526,7 @@ amount , arrangement , associated person , business , deduction , employee , emp
 
 This subpart applies when a person who owns or carries on a business has trading stock for the purpose of selling or exchanging it in the ordinary course of the business.
 
-business , trading stock
+business, trading stock
 
 1994 No 164 s EE 1
 
@@ -18478,9 +18565,9 @@ business , trading stock
 - (g) a spare part not held for sale or exchange:
 - (h) an ETS unit.
 
-business , depreciable property , excepted financial arrangement , financial arrangement , hire purchase agreement , land , lessor , life insurer , trading stock
+business, depreciable property, excepted financial arrangement, financial arrangement, hire purchase agreement, land, lessor, life insurer, trading stock
 
-1994 No 164 ss DK 3E, EE 4, OB 1 **trading stock**
+1994 No 164 ss DK 3E, EE 4, OB 1**trading stock**
 
 <details><summary>Amendment history</summary>
 
@@ -18513,7 +18600,7 @@ business , depreciable property , excepted financial arrangement , financial arr
 
 (3) Despite anything in this subpart, the value of any trading stock that is an excepted financial arrangement must be determined under subpart [ED](#DLM254636) (Valuation of excepted financial arrangements).
 
-business , excepted financial arrangement , income year , trading stock
+business, excepted financial arrangement, income year, trading stock
 
 1994 No 164 s EE 2(1), (3)
 
@@ -18538,7 +18625,7 @@ business , excepted financial arrangement , income year , trading stock
 
 (3) In certain circumstances, a person may value closing stock under section [EB 23](#DLM253871).
 
-closing stock , cost , low-turnover trader , trading stock
+closing stock, cost, low-turnover trader, trading stock
 
 1994 No 164 s EE 3(1)
 
@@ -18572,7 +18659,7 @@ closing stock , cost , low-turnover trader , trading stock
 
 (3) If the companies stop being members of the same wholly-owned group, company B is treated as disposing of and reacquiring the trading stock for its market value at the time. If the market value of the trading stock cannot be determined separately from other property, its market value at the time company B acquired it is treated as its value.
 
-business , closing stock , Commissioner , company , cost , income year , market value , net income , resident in New Zealand , trading stock , wholly-owned group of companies
+business, closing stock, Commissioner, company, cost, income year, market value, net income, resident in New Zealand, trading stock, wholly-owned group of companies
 
 1994 No 164 s EE 15
 
@@ -18601,7 +18688,7 @@ business , closing stock , Commissioner , company , cost , income year , market 
 
 (3) In this section, **NZIAS 41** means New Zealand Equivalent to International Accounting Standard 41, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place.
 
-closing stock , cost , generally accepted accounting practice , NZIAS 2 , NZIAS 41
+closing stock, cost, generally accepted accounting practice, NZIAS 2, NZIAS 41
 
 1994 No 164 s EE 5(1), (2)
 
@@ -18649,7 +18736,7 @@ closing stock , cost , generally accepted accounting practice , NZIAS 2 , NZIAS 
 
 (6) A person who determines the value of their closing stock at cost must use the same cost-flow method of allocating costs as they use in their financial statements for the income year.
 
-closing stock , cost , financial statements , income year , trading stock
+closing stock, cost, financial statements, income year, trading stock
 
 1994 No 164 ss EE 5(5), (6), EE 6(1), (2)
 
@@ -18672,7 +18759,7 @@ closing stock , cost , financial statements , income year , trading stock
 
 (2) If any difference arises between the estimated costs of production included in the financial statements of the business for the income year and the actual costs of production, the person must apportion the difference between the cost of trading stock sold during the income year and the closing stock.
 
-business , closing stock , cost , financial statements , income year , low-turnover trader , trading stock
+business, closing stock, cost, financial statements, income year, low-turnover trader, trading stock
 
 1994 No 164 s EE 5(3)
 
@@ -18715,7 +18802,7 @@ business , closing stock , cost , financial statements , income year , low-turno
 - (a) calculate the normal gross profit margin for each income year for each category of goods; and
 - (b) include all costs that sections [EB 6 to EB 8](#DLM253833) require to be included.
 
-closing stock , cost , financial statements , income year , NZIAS 2 , trading stock , turnover
+closing stock, cost, financial statements, income year, NZIAS 2, trading stock, turnover
 
 1994 No 164 ss EE 8, EE 10
 
@@ -18743,7 +18830,7 @@ closing stock , cost , financial statements , income year , NZIAS 2 , trading st
   - (ii) if there is no such market value, the last price that the person paid during the income year to acquire equivalent trading stock; and
 - (b) does not include an amount of input tax for the supply of the replacement trading stock to the person.
 
-closing stock , financial statements , income year , input tax , trading stock
+closing stock, financial statements, income year, input tax, trading stock
 
 1994 No 164 s EE 11(1)-(3)
 
@@ -18783,7 +18870,7 @@ closing stock , financial statements , income year , input tax , trading stock
 - (b) discounted selling price, as described in section [EB 9](#DLM253839) or [EB 19](#DLM253862); or
 - (c) replacement price, as described in section [EB 10](#DLM253841) or [EB 20](#DLM253864).
 
-amount , business , closing stock , cost , financial statements , trading stock
+amount, business, closing stock, cost, financial statements, trading stock
 
 1994 No 164 ss EE 3(1), EE 12
 
@@ -18799,7 +18886,7 @@ amount , business , closing stock , cost , financial statements , trading stock
 
 In determining the value of closing stock at cost, discounted selling price, or replacement price, a person must comply with the consistency and disclosure requirements of NZIAS 8 or an equivalent standard issued in its place.
 
-closing stock , cost , NZIAS 8
+closing stock, cost, NZIAS 8
 
 1994 No 164 s EE 16(1)
 
@@ -18835,7 +18922,7 @@ closing stock , cost , NZIAS 8
 
 (3) The Governor-General may make an Order in Council increasing the sum specified in subsection [(2)(a)](#DLM253849).
 
-associated person , business , closing stock , income year , low-turnover trader , turnover
+associated person, business, closing stock, income year, low-turnover trader, turnover
 
 1994 No 164 ss EE 20, OB 1 **small taxpayer**
 
@@ -18850,7 +18937,7 @@ associated person , business , closing stock , income year , low-turnover trader
 - (c) replacement price for low-turnover traders; and
 - (d) market selling value for low-turnover traders.
 
-cost , low-turnover trader
+cost, low-turnover trader
 
 <a id="DLM253853"></a>
 
@@ -18863,7 +18950,7 @@ A low-turnover trader may determine the value of their closing stock at cost. If
 - (c) section [EB 17](#DLM253857); or
 - (d) section [EB 18](#DLM253860).
 
-closing stock , cost , generally accepted accounting practice , low-turnover trader
+closing stock, cost, generally accepted accounting practice, low-turnover trader
 
 1994 No 164 s EE 5(7)
 
@@ -18873,7 +18960,7 @@ closing stock , cost , generally accepted accounting practice , low-turnover tra
 
 Section [EB 7(1) to (5)](#DLM253835) apply to a low-turnover trader.
 
-cost , low-turnover trader
+cost, low-turnover trader
 
 1994 No 164 s EE 5(5), (6)
 
@@ -18906,7 +18993,7 @@ cost , low-turnover trader
 
 (3) If the low-turnover trader allocates costs by a budgeted method or a standard cost method, and if any difference arises between the estimated costs of production included in the financial statements of the business for the income year and the actual costs of production, the low-turnover trader is not required to apportion the difference between the cost of trading stock sold during the income year and the closing stock.
 
-amount , business , closing stock , cost , depreciation loss , financial statements , income year , low-turnover trader , trading stock
+amount, business, closing stock, cost, depreciation loss, financial statements, income year, low-turnover trader, trading stock
 
 1994 No 164 ss EE 5(3), EE 7(1), (2)
 
@@ -18934,7 +19021,7 @@ amount , business , closing stock , cost , depreciation loss , financial stateme
 - (a) the purchase price; and
 - (b) any direct transport and insurance costs that they incur in bringing the stock to the place and condition in which they have it.
 
-closing stock , cost , low-turnover trader , trading stock
+closing stock, cost, low-turnover trader, trading stock
 
 1994 No 164 s EE 7(3)
 
@@ -18973,7 +19060,7 @@ closing stock , cost , low-turnover trader , trading stock
 - (a) calculate the normal gross profit margin for each income year for each category of goods; and
 - (b) include all costs that sections [EB 16 to EB 18](#DLM253855) require to be included.
 
-closing stock , cost , financial statements , income year , low-turnover trader , NZIAS 2 , trading stock , turnover
+closing stock, cost, financial statements, income year, low-turnover trader, NZIAS 2, trading stock, turnover
 
 1994 No 164 ss EE 8-EE 10, EE 21
 
@@ -19003,7 +19090,7 @@ closing stock , cost , financial statements , income year , low-turnover trader 
 - (a) the market value of the trading stock on the last day of the income year; or
 - (b) the last price that the low-turnover trader paid during the income year to acquire equivalent trading stock.
 
-financial statements , income year , low-turnover trader , trading stock
+financial statements, income year, low-turnover trader, trading stock
 
 1994 No 164 s EE 11
 
@@ -19019,7 +19106,7 @@ financial statements , income year , low-turnover trader , trading stock
 
 (2) Section [EB 11(2) to (4)](#DLM253843) apply to a low-turnover trader.
 
-closing stock , cost , income year , low-turnover trader
+closing stock, cost, income year, low-turnover trader
 
 1994 No 164 ss EE 3(2), EE 12, EE 16(3)
 
@@ -19052,7 +19139,7 @@ closing stock , cost , income year , low-turnover trader
 
 (4) A low-turnover trader who makes a change as described in subsection [(3)](#DLM253868) must keep sufficient details of the change, and the reasons for the change, under section [22](../1994/166-tax-administration-act-1994.md#DLM350462) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-closing stock , cost , generally accepted accounting practice , income tax liability , income year , low-turnover trader , NZIAS 8 , trading stock
+closing stock, cost, generally accepted accounting practice, income tax liability, income year, low-turnover trader, NZIAS 8, trading stock
 
 1994 No 164 ss EE 6(3), EE 16(2)-(5)
 
@@ -19080,7 +19167,7 @@ closing stock , cost , generally accepted accounting practice , income tax liabi
 
 (2) The person may use the opening value of their trading stock as the value of their closing stock for the income year.
 
-closing stock , income year , low-turnover trader , trading stock , turnover
+closing stock, income year, low-turnover trader, trading stock, turnover
 
 1994 No 164 s EE 2A
 
@@ -19107,7 +19194,7 @@ closing stock , income year , low-turnover trader , trading stock , turnover
 - (c) high-priced livestock:
 - (d) bloodstock.
 
-bloodstock , business , high-priced livestock , non-specified livestock , specified livestock
+bloodstock, business, high-priced livestock, non-specified livestock, specified livestock
 
 1994 No 164 s EE 2(1)
 
@@ -19158,7 +19245,7 @@ income year
 
 (4) The value of bloodstock is determined under sections [EC 38 to EC 48](#DLM254285).
 
-bloodstock , high-priced livestock , non-specified livestock , specified livestock
+bloodstock, high-priced livestock, non-specified livestock, specified livestock
 
 1994 No 164 s EL 1(1)
 
@@ -19198,7 +19285,7 @@ bloodstock , high-priced livestock , non-specified livestock , specified livesto
 
 (3) If the companies stop being members of the same whollyowned group, company B is treated as disposing of and reacquiring the livestock for its market value at the time. If the market value of the livestock cannot be determined separately from other property, its market value at the time company B acquired it is treated as its value.
 
-business , Commissioner , company , income year , net income , resident in New Zealand , wholly-owned group of companies
+business, Commissioner, company, income year, net income, resident in New Zealand, wholly-owned group of companies
 
 1994 No 164 s EE 15
 
@@ -19227,7 +19314,7 @@ business , Commissioner , company , income year , net income , resident in New Z
 - (a) no value, if the livestock is donated to the recipient:
 - (b) the value of the consideration provided by the recipient, otherwise.
 
-market value , self-assessed adverse event
+market value, self-assessed adverse event
 
 <details><summary>Amendment history</summary>
 
@@ -19239,7 +19326,7 @@ market value , self-assessed adverse event
 
 <a id="DLM253892"></a>
 
-#### EC 6 Application of sections [EC 7 to EC 27](#DLM253894)
+#### EC 6 Application of sections EC 7 to EC 27
 
 Sections [EC 7 to EC 27](#DLM253894) set out the rules for valuing specified livestock.
 
@@ -19280,7 +19367,7 @@ specified livestock
 
 (6) Subsection (2) does not apply to the extent to which an election requires a notice under [section EC 11](#DLM254203).
 
-Commissioner , cost price , herd scheme , income year , national standard cost scheme , notice , return of income , specified livestock
+Commissioner, cost price, herd scheme, income year, national standard cost scheme, notice, return of income, specified livestock
 
 1994 No 164 s EL 2(1), (8)
 
@@ -19307,7 +19394,7 @@ Commissioner , cost price , herd scheme , income year , national standard cost s
 
 (2) A person who values livestock of a particular type under the herd scheme must value all male breeding stock of that type under the herd scheme in an income year if, in the income year, they also value any livestock of that type under the national standard cost scheme or under the cost price method.
 
-class , cost price , herd scheme , income year , national standard cost scheme , type
+class, cost price, herd scheme, income year, national standard cost scheme, type
 
 1994 No 164 ss EL 2(2)(d), (e), EL 5(4), (5)
 
@@ -19338,7 +19425,7 @@ class , cost price , herd scheme , income year , national standard cost scheme ,
 
 (5) The national standard cost scheme is not available to a person to value specified livestock in an income year if a determination made under section [EC 24](#DLM254236) precludes the use of the national standard cost scheme for the livestock.
 
-Commissioner , cost price , income year , lease , long-term bailment , national standard cost scheme , profit-sharing arrangement , specified livestock , type
+Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, profit-sharing arrangement, specified livestock, type
 
 1994 No 164 ss EL 2(2)(a), (c), (f), (g), EL 4(2), (3), EL 7(2), (4)(a)
 
@@ -19369,7 +19456,7 @@ Commissioner , cost price , income year , lease , long-term bailment , national 
 
 (5) The cost price method is not available to a person to value a type of specified livestock in an income year if they have made specified livestock available to another person under a profit-sharing arrangement and, in the income year, the other person (or another person has also made livestock of the type available under the profit-sharing arrangement) values any livestock of the type under the national standard cost scheme.
 
-associated person , Commissioner , cost price , income year , lease , long-term bailment , national standard cost scheme , profit-sharing arrangement , short-term bailment , specified livestock , type
+associated person, Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, profit-sharing arrangement, short-term bailment, specified livestock, type
 
 1994 No 164 ss EL 2(2)(b), (f), (g), EL 3(2), (3), EL 7(3), (4)(a)
 
@@ -19409,7 +19496,7 @@ associated person , Commissioner , cost price , income year , lease , long-term 
   - (ii) the date on which the valuation of each animal was made; and
   - (iii) the name and address of the valuer.
 
-class , Commissioner , cost price , herd scheme , herd value ratio , income year , national standard cost scheme , notice , notify , return of income , specified livestock , type
+class, Commissioner, cost price, herd scheme, herd value ratio, income year, national standard cost scheme, notice, notify, return of income, specified livestock, type
 
 1994 No 164 s EL 2(3)-(5)
 
@@ -19441,7 +19528,7 @@ class , Commissioner , cost price , herd scheme , herd value ratio , income year
 
 (4) For the purpose of an election under this section, a person's interest in a partnership that owns livestock is treated separately from any other interest that the person has in livestock. Separate elections are required for the person's partnership interest and for their other livestock interests. The person is not required to choose the same valuation method in both cases.
 
-cost price , income year , lease , national standard cost scheme , profit-sharing arrangement , specified livestock , type
+cost price, income year, lease, national standard cost scheme, profit-sharing arrangement, specified livestock, type
 
 1994 No 164 ss EL 2(6), EL 7(4)(b)
 
@@ -19463,7 +19550,7 @@ cost price , income year , lease , national standard cost scheme , profit-sharin
 
 (2) The value of specified livestock owned by the new partnership must be taken into account in the way the old partnership determines the value of livestock of the particular type at the end of the income year in which the new partnership is formed. If the old partnership has no specified livestock of the type on hand at the end of the income year, the value is taken into account as the old partnership would have determined it, had it owned specified livestock of that type.
 
-income , income year , specified livestock , type
+income, income year, specified livestock, type
 
 1994 No 164 s EL 1(2)
 
@@ -19501,7 +19588,7 @@ class Commissioner , herd scheme , income year , notice , specified livestock , 
 
 (2) The value applies to the income year for which it is determined, whether the income year started before, on, or after the date on which the determination is made.
 
-class , Commissioner , income year , national average market value , specified livestock
+class, Commissioner, income year, national average market value, specified livestock
 
 1994 No 164 s EL 8
 
@@ -19525,7 +19612,7 @@ class , Commissioner , income year , national average market value , specified l
 
 (3) The opening value of herd livestock in an income year is either its herd value for the income year or, if the person has adopted a herd value ratio, its herd value for the income year multiplied by its herd value ratio for the previous income year. This subsection overrides [section DB 40(3)](#DLM250887) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
-herd livestock , herd scheme , herd value , herd value ratio , income year
+herd livestock, herd scheme, herd value, herd value ratio, income year
 
 1994 No 164 s EL 5(1), (2)
 
@@ -19578,7 +19665,7 @@ herd livestock , herd scheme , herd value , herd value ratio , income year
 - (c) **number** is the number of all livestock of that class on hand at the end of the income year (including livestock that are not in the herd scheme, but not including high-priced livestock):
 - (d) **herd value** is the herd value of livestock for a class.
 
-class , herd livestock , herd scheme , herd value , herd value ratio , high-priced livestock , income year , livestock on the Chatham Islands , national average market value , notice , specified livestock , type
+class, herd livestock, herd scheme, herd value, herd value ratio, high-priced livestock, income year, livestock on the Chatham Islands, national average market value, notice, specified livestock, type
 
 1994 No 164 s EL 6(1)-(3), (5)
 
@@ -19588,7 +19675,7 @@ class , herd livestock , herd scheme , herd value , herd value ratio , high-pric
 
 The Commissioner may require a person who is using an inaccurate herd value ratio for a type of livestock in an income year to recalculate the herd value ratio. If the recalculation differs from the existing ratio for the income year, the Commissioner may amend the assessment of income tax for the income year and any later income year and may substitute the recalculated herd value ratio for that previously applied by the person.
 
-assessment , Commissioner , herd value ratio , income tax , income year , type
+assessment, Commissioner, herd value ratio, income tax, income year, type
 
 1994 No 164 s EL 6(4)
 
@@ -19611,7 +19698,7 @@ assessment , Commissioner , herd value ratio , income tax , income year , type
 
 (3) The Commissioner must set and may vary from time to time the level of Chatham Islands adjustment to the herd value ratio that applies in an income year.
 
-Commissioner , herd livestock , herd scheme , herd value , herd value ratio , income year , livestock on the Chatham Islands , notice , type
+Commissioner, herd livestock, herd scheme, herd value, herd value ratio, income year, livestock on the Chatham Islands, notice, type
 
 1994 No 164 s EL 6(6), (7)
 
@@ -19631,7 +19718,7 @@ Commissioner , herd livestock , herd scheme , herd value , herd value ratio , in
 
 (2) The value of herd livestock that is disposed of is either the herd value of the livestock for the previous income year or, if the person has adopted a herd value ratio, the herd value multiplied by the herd value ratio applying in the previous income year.
 
-Commissioner , herd livestock , herd value , herd value ratio , income , income year , national average market value , notice , specified livestock
+Commissioner, herd livestock, herd value, herd value ratio, income, income year, national average market value, notice, specified livestock
 
 1994 No 164 s EL 5(6)
 
@@ -19651,7 +19738,7 @@ Commissioner , herd livestock , herd value , herd value ratio , income , income 
 
 (2) The value of herd livestock that is disposed of is either the herd value of the livestock for the previous income year or, if the person has adopted a herd value ratio, the herd value multiplied by the ratio applying in the previous income year.
 
-herd livestock , herd value , herd value ratio , income year , national average market value , return of income
+herd livestock, herd value, herd value ratio, income year, national average market value, return of income
 
 1994 No 164 s EL 5(6)
 
@@ -19669,7 +19756,7 @@ herd livestock , herd value , herd value ratio , income year , national average 
 
 (2) The closing value of the livestock is the cost of the livestock calculated under the determination made by the Commissioner under section [EC 24](#DLM254236).
 
-Commissioner , national standard cost scheme , specified livestock
+Commissioner, national standard cost scheme, specified livestock
 
 1994 No 164 s EL 4(1)
 
@@ -19688,7 +19775,7 @@ Commissioner , national standard cost scheme , specified livestock
 
 (2) The national standard costs apply to the income year for which they are determined, whether the income year started before, on, or after the date on which the determination is made.
 
-Commissioner , income year , specified livestock
+Commissioner, income year, specified livestock
 
 1994 No 164 s EL 3A(1)
 
@@ -19712,7 +19799,7 @@ Commissioner , income year , specified livestock
 
 (3) The matters that may be included in the determination are set out in section [91AAD](../1994/166-tax-administration-act-1994.md#DLM353636) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-Commissioner , income year , national standard cost scheme , specified livestock
+Commissioner, income year, national standard cost scheme, specified livestock
 
 1994 No 164 s EL 4(4), (5)
 
@@ -19737,7 +19824,7 @@ Commissioner , income year , national standard cost scheme , specified livestock
 
 (2) If a person chooses in an income year to change to the cost price method from another valuation method, the opening value of the affected livestock is the closing value of the livestock at the end of the previous income year determined under the method used in that previous income year.
 
-cost price , income year , specified livestock
+cost price, income year, specified livestock
 
 1994 No 164 ss EL 3(1), (4), EL 7(2)
 
@@ -19773,7 +19860,7 @@ total livestock – bailed livestock.
 
 (4) If the result of applying the formula in subsection [(2)](#DLM254243) is positive, person A is treated as the owner of any surplus livestock. If the result is negative, person A must adjust the total number described in subsection [(2)](#DLM254243) by treating it as a negative number.
 
-class , income year , lease , specified livestock
+class, income year, lease, specified livestock
 
 1994 No 164 s EL 7(1)
 
@@ -19793,7 +19880,7 @@ In this subpart,—
 - (b) the bailee or lessee did not provide consideration to the person for the delivery of the livestock; and
 - (c) the term of the bailment or lease ends on or before the end of the income year following the income year in which the arrangement is made.
 
-arrangement , income year , lease , long-term bailment , short-term bailment
+arrangement, income year, lease, long-term bailment, short-term bailment
 
 1994 No 164 s EL 7(2), (3)(b)
 
@@ -19801,7 +19888,7 @@ arrangement , income year , lease , long-term bailment , short-term bailment
 
 <a id="DLM254257"></a>
 
-#### EC 28 Application of sections [EC 29 to EC 31](#DLM254259)
+#### EC 28 Application of sections EC 29 to EC 31
 
 Sections [EC 29 to EC 31](#DLM254259) set out the rules for valuing non-specified livestock.
 
@@ -19819,7 +19906,7 @@ non-specified livestock
 
 (2) A standard value applies to the income year for which it is determined, whether the income year started before, on, or after the date on which the standard value is determined.
 
-Commissioner , income year , non-specified livestock , standard value , type
+Commissioner, income year, non-specified livestock, standard value, type
 
 1994 No 164 s EL 9(3)
 
@@ -19834,7 +19921,7 @@ A person may choose 1 of the following methods to value non-specified livestock 
 - (c) its market value:
 - (d) if the Commissioner agrees, its standard value.
 
-Commissioner , cost price , income year , non-specified livestock , standard value
+Commissioner, cost price, income year, non-specified livestock, standard value
 
 1994 No 164 ss EL 1(1)(c), EL 9(1)
 
@@ -19866,7 +19953,7 @@ Commissioner , cost price , income year , non-specified livestock , standard val
 - (b) for the following income year, its standard value plus one-third of the difference between the cost price of the livestock and the standard value:
 - (c) for other income years, its standard value.
 
-cost price , income , income year , non-specified livestock , standard value
+cost price, income, income year, non-specified livestock, standard value
 
 1994 No 164 s EL 9(2), (4)
 
@@ -19880,7 +19967,7 @@ cost price , income , income year , non-specified livestock , standard value
 
 <a id="DLM254268"></a>
 
-#### EC 32 Application of sections [EC 33 to EC 37](#DLM254270)
+#### EC 32 Application of sections EC 33 to EC 37
 
 **Sections [EC 33 to EC 37](#DLM254270)**
 
@@ -19894,7 +19981,7 @@ cost price , income , income year , non-specified livestock , standard value
 
 (3) If the person chooses to use the diminishing value method, they must give notice to the Commissioner that they are using the method at the time of filing their return of income for the first income year in which the value of the high-priced livestock is determined under section [EC 34](#DLM254272). The person cannot revoke their election to use the diminishing value method for the livestock.
 
-Commissioner , high-priced livestock , income year , notice , return of income
+Commissioner, high-priced livestock, income year, notice, return of income
 
 1994 No 164 s EL 10(6)
 
@@ -19918,9 +20005,9 @@ Commissioner , high-priced livestock , income year , notice , return of income
 - (b) the estimated useful life of the livestock; and
 - (c) the average estimated residual market value of the livestock.
 
-class , Commissioner , depreciation percentage , estimated residual market value , estimated useful life , high-priced livestock , income year , type
+class, Commissioner, depreciation percentage, estimated residual market value, estimated useful life, high-priced livestock, income year, type
 
-1994 No 164 ss EL 10(5), OB 1 **assigned percentage**
+1994 No 164 ss EL 10(5), OB 1**assigned percentage**
 
 <a id="DLM254272"></a>
 
@@ -19954,7 +20041,7 @@ cost price x depreciation percentage.
 
 (5) This section does not apply in the cases described in section [EC 35](#DLM254278) and [EC 36](#DLM254280).
 
-amount , class , cost price , depreciation percentage , diminishing value equivalent , high-priced livestock , income year , national average market value
+amount, class, cost price, depreciation percentage, diminishing value equivalent, high-priced livestock, income year, national average market value
 
 1994 No 164 ss EL 10(1), OB 1 **specified writedown**, **diminishing value equivalent**
 
@@ -19995,7 +20082,7 @@ amount , class , cost price , depreciation percentage , diminishing value equiva
 
 (5) This subsection applies if, in a later income year (year A), the person values any specified livestock of the same type as the animal under the herd scheme and, in the next year, values the animal under the herd scheme. The animal is treated as if it were valued under the herd scheme at the end of year A.
 
-class , cost price , herd scheme , high-priced livestock , income year , national average market value , national standard cost scheme , specified livestock , type , year
+class, cost price, herd scheme, high-priced livestock, income year, national average market value, national standard cost scheme, specified livestock, type, year
 
 1994 No 164 s EL 10(3), (4)
 
@@ -20020,7 +20107,7 @@ class , cost price , herd scheme , high-priced livestock , income year , nationa
 
 (3) The closing value of the high-priced livestock at the end of the income year is its cost price.
 
-cost price , high-priced livestock , income year , year
+cost price, high-priced livestock, income year, year
 
 1994 No 164 s EL 10(2)
 
@@ -20030,7 +20117,7 @@ cost price , high-priced livestock , income year , year
 
 In section [EC 26](#DLM254243), references to specified livestock include high-priced livestock.
 
-high-priced livestock , specified livestock
+high-priced livestock, specified livestock
 
 1994 No 164 s EL 7(1), (3)(b)
 
@@ -20038,7 +20125,7 @@ high-priced livestock , specified livestock
 
 <a id="DLM254285"></a>
 
-#### EC 38 Application of sections [EC 39 to EC 48](#DLM254287)
+#### EC 38 Application of sections EC 39 to EC 48
 
 Sections [EC 39 to EC 48](#DLM254287) set out the rules for valuing bloodstock.
 
@@ -20072,7 +20159,7 @@ bloodstock
 
 (4) The reduction that applies is determined under section [EC 41](#DLM254293), [EC 42](#DLM254605), [EZ 4B](#DLM260460), or [EZ 4C](#DLM260470).
 
-bloodstock , broodmare , business , cost price , income year , year
+bloodstock, broodmare, business, cost price, income year, year
 
 1994 No 164 s EM 1(1)(a), (ab)
 
@@ -20102,7 +20189,7 @@ bloodstock , broodmare , business , cost price , income year , year
 
 (4) The reduction that applies is determined under section [EC 41](#DLM254293), [EC 42](#DLM254605), [EZ 4B](#DLM260460), or [EZ 4C](#DLM260470).
 
-bloodstock , cost price , income year
+bloodstock, cost price, income year
 
 1994 No 164 s EM 1(1)(b), (ba)
 
@@ -20163,7 +20250,7 @@ bloodstock , cost price , income year
 
 (8) This section is overridden by section [EZ 4B](#DLM260460).
 
-bloodstock , broodmare , Commissioner , company , cost price , income year , matrimonial agreement , New Zealand , notice , return of income , stallion , wholly-owned group , year
+bloodstock, broodmare, Commissioner, company, cost price, income year, matrimonial agreement, New Zealand, notice, return of income, stallion, wholly-owned group, year
 
 1994 No 164 s EM 1(4), (5)
 
@@ -20210,7 +20297,7 @@ bloodstock , broodmare , Commissioner , company , cost price , income year , mat
 
 (6) This section is overridden by section [EZ 4C](#DLM260470).
 
-bloodstock , broodmare , cost price , income year , stallion , year
+bloodstock, broodmare, cost price, income year, stallion, year
 
 1994 No 164 s EM 1(4), (5)
 
@@ -20238,7 +20325,7 @@ bloodstock , broodmare , cost price , income year , stallion , year
 
 (3) If the person applies subsection [(2)](#DLM254614), the closing value of the bloodstock in later income years is its market value in the applicable income year.
 
-bloodstock , income year
+bloodstock, income year
 
 1994 No 164 s EM 1(2)
 
@@ -20248,7 +20335,7 @@ bloodstock , income year
 
 If sections [EC 39 to EC 43](#DLM254287) do not apply, the closing value of the bloodstock is its cost price.
 
-bloodstock , cost price
+bloodstock, cost price
 
 1994 No 164 s EM 1(1)(c)
 
@@ -20282,7 +20369,7 @@ bloodstock
 
 (4) The application must be made in writing with the supporting information that the Commissioner requires within 1 month after the day on which the bloodstock is first prepared for racing by the bloodstock owner or the day on which it is first raced by the bloodstock owner, whichever is earlier.
 
-bloodstock , business , Commissioner , income year
+bloodstock, business, Commissioner, income year
 
 1994 No 164 s EM 2(1)-(5)
 
@@ -20298,7 +20385,7 @@ bloodstock , business , Commissioner , income year
 
 (2) If a bloodstock owner who is in the business of breeding bloodstock for sale has been using bloodstock for other purposes, and they start to use the bloodstock in the course of the business, the bloodstock is treated as having been bought by the bloodstock owner. The purchase is treated as having occurred at market value on the day on which the bloodstock owner changed the use of the bloodstock.
 
-bloodstock , business
+bloodstock, business
 
 1994 No 164 s EM 2(6), (7)
 
@@ -20352,7 +20439,7 @@ gross proceeds – value of breeding stock.
 
 (8) An application under subsection [(2)](#DLM254624) must be made in writing within the relevant time limits described in subsections [(6)](#DLM254624) and [(7)](#DLM254624). The application must relate only to replacement breeding stock bought before the application is made.
 
-amount , bloodstock , business , Commissioner , income , income year
+amount, bloodstock, business, Commissioner, income, income year
 
 1994 No 164 s EM 3
 
@@ -20424,7 +20511,7 @@ amount , bloodstock , business , Commissioner , income , income year
 - (a) the closing value of the excepted financial arrangement for the purposes of section [CH 1](#DLM247636) (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements); and
 - (b) the opening value of the excepted financial arrangement for the next income year for the purposes of section [DB 40](#DLM250887) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
-excepted financial arrangement , generally accepted accounting practice , identical share , income tax liability , income year , NZIAS 8 , original share , replacement ETS unit , revenue account property , share-lending arrangement , share-lending right , share supplier , share user
+excepted financial arrangement, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, replacement ETS unit, revenue account property, share-lending arrangement, share-lending right, share supplier, share user
 
 1994 No 164 ss EE 3(3), EE 13, EE 16
 
@@ -20471,7 +20558,7 @@ excepted financial arrangement , generally accepted accounting practice , identi
 
 (4) A transfer of an excepted financial arrangement to which this section applies does not give rise to a dividend.
 
-company , dividend , excepted financial arrangement , resident in New Zealand , revenue account property , wholly-owned group of companies
+company, dividend, excepted financial arrangement, resident in New Zealand, revenue account property, wholly-owned group of companies
 
 1994 No 164 s EE 14
 
@@ -20563,7 +20650,7 @@ amount , deduction , depreciable property , depreciation loss , depreciation rec
 
 (2) When more than 1 person owns an item of depreciable property, **own** means the interest that the person has in the item.
 
-depreciable property , own
+depreciable property, own
 
 1994 No 164 s EG 19(8)
 
@@ -20595,7 +20682,7 @@ depreciable property , own
 - (a) title to the item passes to the buyer; or
 - (b) the seller repossesses the item.
 
-depreciable property , hire purchase agreement , hire purchase asset , own
+depreciable property, hire purchase agreement, hire purchase asset, own
 
 1994 No 164 s EG 1B
 
@@ -20620,7 +20707,7 @@ depreciable property , hire purchase agreement , hire purchase asset , own
   - (i) the lessor is treated as not owning the fixture or improvement, unless the lessor incurs a cost relating to it at the end of the period; and
   - (ii) a person to whom the lessor disposes of the land during the period is treated as not owning the fixture or improvement.
 
-improvement , lessee , lessor , own
+improvement, lessee, lessor, own
 
 1994 No 164 s EG 1A(1)-(3)
 
@@ -20649,7 +20736,7 @@ improvement , lessee , lessor , own
 
 (3) The other person is treated as owning the fixture or improvement from the time at which they pay the lessee for it.
 
-amount , deduction , depreciation loss , dispose , improvement , lease , lessee , own , term of the lease
+amount, deduction, depreciation loss, dispose, improvement, lease, lessee, own, term of the lease
 
 1994 No 164 s EG 1A(4)
 
@@ -20687,9 +20774,9 @@ Subsections [(2) to (4)](#DLM254674) expand on this subsection.
 
 (4) For the purposes of this subpart, a person who owns a geothermal well is, for the geothermal energy proving period, treated as acquiring the well as property that declines in value and is to be available for use in carrying on a business for the purpose of deriving assessable income.
 
-assessable income , business , depreciable intangible property , depreciable property , geothermal energy proving period , geothermal well
+assessable income, business, depreciable intangible property, depreciable property, geothermal energy proving period, geothermal well
 
-1994 No 164 s OB 1 **depreciable property**
+1994 No 164 s OB 1**depreciable property**
 
 <details><summary>Amendment history</summary>
 
@@ -20716,7 +20803,7 @@ The following property is not **depreciable property**:
 - (i) property for whose cost a person other than the property's owner is allowed a deduction:
 - (j) property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act, except for an asset to which section [DU 6(4)](#DLM253042) (Depreciation) applies.
 
-deduction , depreciable property , dispose , excepted financial arrangement , financial arrangement , own , property , trading stock
+deduction, depreciable property, dispose, excepted financial arrangement, financial arrangement, own, property, trading stock
 
 1994 No 164 s OB 1**depreciable property**
 
@@ -20772,7 +20859,7 @@ deduction , depreciable property , dispose , excepted financial arrangement , fi
 - (a) the income year in which they acquire the property; and
 - (b) all intervening income years until the year in which they make the election.
 
-acquire , amount , Commissioner , deduction , depreciable property , depreciation loss , dispose , income year , notice , property , return of income
+acquire, amount, Commissioner, deduction, depreciable property, depreciation loss, dispose, income year, notice, property, return of income
 
 1994 No 164 s EG 16A
 
@@ -20826,7 +20913,7 @@ acquire , amount , Commissioner , deduction , depreciable property , depreciatio
 
 (7) Sections [EZ 8 to EZ 26](#DLM260490) (which relate to depreciation) deal with items acquired in periods before 24 September 1997.
 
-adjusted tax value , amount , annual rate , associated person , depreciable property , depreciation loss depreciation method diminishing value method , dispose , economic rate , GST , improvement , pool method , property , provisional rate , special rate , straight-line method
+adjusted tax value , amount , annual rate , associated person , depreciable property , depreciation loss depreciation method diminishing value method , dispose , economic rate , GST , improvement , pool method , property , provisional rate , special rate, straight-line method
 
 1994 No 164 s EG 3
 
@@ -20871,7 +20958,7 @@ depreciable property
 
 (6) A person has the amount of depreciation loss calculated under section [FB 7(9)](#DLM261373) (Depreciation: partial income-producing use) for a disposal or event to which the subsection applies.
 
-adjusted tax value , amount , business , depreciable property , depreciation loss , dispose , income year , petroleum-related depreciable property
+adjusted tax value, amount, business, depreciable property, depreciation loss, dispose, income year, petroleum-related depreciable property
 
 1994 No 164 s EG 1(2)
 
@@ -20932,7 +21019,7 @@ adjusted tax value , amount , business , depreciable property , depreciation los
 - (a) the income year; or
 - (b) a later income year in which the item is still poolable property that they own.
 
-amount , depreciable property , depreciation loss depreciation method diminishing value method , fixed life intangible property , income year , own , pool method , poolable property , property , return of income , straight-line method
+amount , depreciable property , depreciation loss depreciation method diminishing value method , fixed life intangible property, income year , own , pool method , poolable property , property , return of income , straight-line method
 
 1994 No 164 s EG 3(1)-(4)
 
@@ -20948,11 +21035,11 @@ amount , depreciable property , depreciation loss depreciation method diminishin
 
 <a id="DLM254903"></a>
 
-#### EE 13 Application of sections [EE 14 to EE 19](#DLM254905)
+#### EE 13 Application of sections EE 14 to EE 19
 
 Sections [EE 14 to EE 19](#DLM254905) apply to the calculation of the amount of depreciation loss that a person using the diminishing value method or the straight-line method has.
 
-amount , depreciation loss , diminishing value method , straight-line method
+amount, depreciation loss, diminishing value method, straight-line method
 
 <a id="DLM254905"></a>
 
@@ -20966,7 +21053,7 @@ amount , depreciation loss , diminishing value method , straight-line method
 
 (2) The amount of depreciation loss that the person has for an income year for an item of petroleum-related depreciable property is the lesser of the amounts dealt with in sections [EE 15](#DLM254907) and [EE 17](#DLM254921).
 
-amount , depreciable property , depreciation loss , income year , petroleum-related depreciable property
+amount, depreciable property, depreciation loss, income year, petroleum-related depreciable property
 
 1994 No 164 s EG 2(1)
 
@@ -20976,7 +21063,7 @@ amount , depreciable property , depreciation loss , income year , petroleum-rela
 
 For the purposes of the comparison of amounts required by section [EE 14(1)](#DLM254905) and [(2)](#DLM254905), the amount dealt with in this section is the item's adjusted tax value at the end of the income year before the deduction of an amount of depreciation loss for the item for the income year.
 
-adjusted tax value , amount , deduction , depreciation loss , income year
+adjusted tax value, amount, deduction, depreciation loss, income year
 
 1994 No 164 s EG 2(1)(c)
 
@@ -21090,7 +21177,7 @@ adjusted tax value , amount , annual rate , deduction , depreciable property , d
 
 (2) For the purposes of the formulas in sections [EE 16](#DLM254909) and [EE 17](#DLM254921), the item's cost is treated as being the item's adjusted tax value at the end of the income year before the deduction of an amount of depreciation loss for the item for the income year.
 
-adjusted tax value , amount , deduction , depreciation loss , diminishing value method , income year , property , straight-line method
+adjusted tax value, amount, deduction, depreciation loss, diminishing value method, income year, property, straight-line method
 
 1994 No 164 s EG 3(6)
 
@@ -21113,7 +21200,7 @@ adjusted tax value , amount , deduction , depreciation loss , diminishing value 
 - (a) the item's adjusted tax value at the start of the income year; and
 - (b) the additional costs the person incurs.
 
-adjusted tax value , amount , deduction , depreciation loss , fixed life intangible property , income year , own
+adjusted tax value, amount, deduction, depreciation loss, fixed life intangible property, income year, own
 
 1994 No 164 s EG 2(3)
 
@@ -21121,11 +21208,11 @@ adjusted tax value , amount , deduction , depreciation loss , fixed life intangi
 
 <a id="DLM254934"></a>
 
-#### EE 20 Application of sections [EE 21 to EE 24](#DLM254936)
+#### EE 20 Application of sections EE 21 to EE 24
 
 Sections [EE 21 to EE 24](#DLM254936) apply to the calculation of the amount of depreciation loss that a person using the pool method has.
 
-amount , depreciation loss , pool method
+amount, depreciation loss, pool method
 
 <a id="DLM254936"></a>
 
@@ -21182,7 +21269,7 @@ amount , depreciation loss , pool method
 
 (8) *\[Repealed\]*
 
-adjusted tax value , amount , deduction , depreciable property , depreciation loss , diminishing value rate , income year , own , pool
+adjusted tax value, amount, deduction, depreciable property, depreciation loss, diminishing value rate, income year, own, pool
 
 1994 No 164 ss EG 2(2), EG 11(1), (2)
 
@@ -21236,7 +21323,7 @@ adjusted tax value , amount , deduction , depreciable property , depreciation lo
 
 (6) Section [EZ 9](#DLM260492) (Pool items accounted for by globo method for 1992-93 income year) limits the amount of income arising under subsection [(5)(a)](#DLM254945) in the circumstances described in the section.
 
-acquire , adjusted tax value , amount , depreciation loss , depreciation recovery income , dispose , income , income year , pool , poolable property
+acquire, adjusted tax value, amount, depreciation loss, depreciation recovery income, dispose, income, income year, pool, poolable property
 
 1994 No 164 s EG 11(3)-(4A)
 
@@ -21256,7 +21343,7 @@ acquire , adjusted tax value , amount , depreciation loss , depreciation recover
 - (b) the adjusted tax value of each of the constituent pools at the end of the income year in which the pools are combined is zero; and
 - (c) each of the constituent pools ceases to exist.
 
-adjusted tax value , income year , pool , pool method
+adjusted tax value, income year, pool, pool method
 
 1994 No 164 s EG 11(5)
 
@@ -21269,7 +21356,7 @@ If a person starts using an item of property included in a pool in such a way as
 - (a) they disposed of it for its market value; and
 - (b) they immediately reacquired it for its market value.
 
-acquire , dispose , pool property
+acquire, dispose, pool property
 
 1994 No 164 s EG 11(8)
 
@@ -21299,7 +21386,7 @@ acquire , dispose , pool property
 - (b) **months of ownership** means the number of whole calendar months for which the person owns the plant variety rights application:
 - (c) **depreciation months** means the total of the number of months of ownership under paragraph [(b)](#DLM254951) and the number of months in the term for which the plant variety rights are granted in relation to the plant variety rights application.
 
-amount , deduction , depreciation loss, income year , plant variety rights
+amount, deduction, depreciation loss, income year, plant variety rights
 
 <details><summary>Amendment history</summary>
 
@@ -21340,7 +21427,7 @@ amount , deduction , depreciation loss, income year , plant variety rights
 
 (3) Subsection [(1)(a)](#DLM254959), [(c)](#DLM254959), and [(d)](#DLM254959) are overridden by section [EE 26B](#DLM254994).
 
-depreciable property , economic rate , estimated residual market value , excluded depreciable property , fixed life intangible property
+depreciable property, economic rate, estimated residual market value, excluded depreciable property, fixed life intangible property
 
 <details><summary>Amendment history</summary>
 
@@ -21389,7 +21476,7 @@ depreciable property , economic rate , estimated residual market value , exclude
 
 (6) In the formula, **estimated useful life** is the estimated useful life of the item expressed in years.
 
-Commissioner , depreciable property , diminishing value rate , economic rate , estimated useful life , excluded depreciable property , fixed life intangible property
+Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property
 
 <details><summary>Amendment history</summary>
 
@@ -21436,7 +21523,7 @@ Commissioner , depreciable property , diminishing value rate , economic rate , e
 
 (6) Despite subsection [(1)](#DLM254970), a person who before 19 May 2005 enters into a binding contract for the purchase or construction of a building must apply to the building the economic rate for the type of the building determined under section [EZ 21B](#DLM260741) (Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005).
 
-Commissioner , depreciable property , diminishing value rate , economic rate , estimated useful life , excluded depreciable property , fixed life intangible property
+Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property
 
 <details><summary>Amendment history</summary>
 
@@ -21471,7 +21558,7 @@ Commissioner , depreciable property , diminishing value rate , economic rate , e
 - (c) is a taxi:
 - (d) is a minibus.
 
-diminishing value rate , economic rate , international aircraft , minibus , straight-line rate
+diminishing value rate, economic rate, international aircraft, minibus, straight-line rate
 
 <details><summary>Amendment history</summary>
 
@@ -21528,7 +21615,7 @@ diminishing value rate , economic rate , international aircraft , minibus , stra
 - (b) **cost** is the cost of items of the kind to which the formula is applied:
 - (c) **estimated useful life** is defined in section [EE 54](#DLM255567).
 
-Commissioner , depreciable property , diminishing value rate , economic rate , estimated residual market value , estimated useful life , excluded depreciable property , fixed life intangible property
+Commissioner, depreciable property, diminishing value rate, economic rate, estimated residual market value, estimated useful life, excluded depreciable property, fixed life intangible property
 
 <details><summary>Amendment history</summary>
 
@@ -21558,7 +21645,7 @@ Commissioner , depreciable property , diminishing value rate , economic rate , e
   - (iv) is not an international aircraft:
 - (c) a diminishing value rate of 15% or a straight-line rate of 10%, for an international aircraft.
 
-acquire , annual rate , depreciable property , diminishing value rate , economic rate , excluded depreciable property , fixed life intangible property , income year , international aircraft , New Zealand , straight-line rate
+acquire, annual rate, depreciable property, diminishing value rate, economic rate, excluded depreciable property, fixed life intangible property, income year, international aircraft, New Zealand, straight-line rate
 
 1994 No 164 ss EG 6, EG 7
 
@@ -21628,7 +21715,7 @@ depreciable property , depreciation loss economic depreciation rate income year 
 
 (4) The rate given by the formula is expressed as a decimal and rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
 
-acquire , annual rate , excluded depreciable property , fixed life intangible property , income year , legal life
+acquire, annual rate, excluded depreciable property, fixed life intangible property, income year, legal life
 
 1994 No 164 s EG 8
 
@@ -21676,7 +21763,7 @@ acquire , annual rate , excluded depreciable property , fixed life intangible pr
 
 (4) The rate calculated using the formula is expressed as a decimal and rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
 
-acquire , deduction , depreciation loss , income year , legal life
+acquire, deduction, depreciation loss, income year, legal life
 
 <details><summary>Amendment history</summary>
 
@@ -21744,7 +21831,7 @@ acquire , deduction , depreciation loss , income year , legal life
 
 (4) This section is subject to [section FC 8I(8)](#DLM261725) (Adjustment required for certain operating leases entered before 20 June 2007).
 
-depreciable property , excluded depreciable property , fixed life intangible property , provisional rate , special rate
+depreciable property, excluded depreciable property, fixed life intangible property, provisional rate, special rate
 
 <details><summary>Amendment history</summary>
 
@@ -21773,7 +21860,7 @@ depreciable property , excluded depreciable property , fixed life intangible pro
 - (d) in a later income year, the item's market value declines at a rate equal to or greater than the special rate; and
 - (e) it is a reasonable conclusion from all the circumstances of the case that the person's purpose, or 1 of the person's purposes, in wanting to change from the special rate to the economic rate or the provisional rate for the later income year is to enable the person to defer the deduction that the person is allowed for the amount of depreciation loss for the item's decline in value.
 
-amount , deduction , depreciation loss , economic rate , income year , provisional rate , special rate
+amount, deduction, depreciation loss, economic rate, income year, provisional rate, special rate
 
 1994 No 164 s EG 10(10), (11)
 
@@ -21825,7 +21912,7 @@ amount , deduction , depreciation loss , economic rate , income year , provision
 - (a) the pool's adjusted tax value is increased by the improvement's adjusted tax value on the date it is included in the pool; and
 - (b) the improvement's adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in section [EE 21(5)](#DLM254936).
 
-adjusted tax value , depreciable property , diminishing value method , improvement , income year , maximum pooling value , pool , pool method , straight-line method
+adjusted tax value, depreciable property, diminishing value method, improvement, income year, maximum pooling value, pool, pool method, straight-line method
 
 <details><summary>Amendment history</summary>
 
@@ -21886,9 +21973,9 @@ adjusted tax value , depreciable property , diminishing value method , improveme
 
 (7) The Governor-General may make an Order in Council increasing the sum specified in subsection [(1)(a)](#DLM255232) and [(f)](#DLM255232).
 
-acquire , amount , assessable income , business , deduction , depreciable property , depreciation loss , depreciation recovery income , dispose , fringe benefit tax , income year , property , return of income , trading stock
+acquire, amount, assessable income, business, deduction, depreciable property, depreciation loss, depreciation recovery income, dispose, fringe benefit tax, income year, property, return of income, trading stock
 
-1994 No 164 ss EG 16, OB 1 **low value property**
+1994 No 164 ss EG 16, OB 1**low value property**
 
 <details><summary>Amendment history</summary>
 
@@ -21940,7 +22027,7 @@ acquire , amount , assessable income , business , deduction , depreciable proper
 
 (5) The item's adjusted tax value at the end of the income year is zero.
 
-adjusted tax value , amount , assessable income , associated person , business , depreciable property , depreciation loss , dispose , income year , pool method
+adjusted tax value, amount, assessable income, associated person, business, depreciable property, depreciation loss, dispose, income year, pool method
 
 1994 No 164 s EG 12(1)-(3), (5), (6)
 
@@ -22018,7 +22105,7 @@ adjusted tax value , amount , assessable income , associated person , business ,
 - (a) is overridden by section [EE 34](#DLM255248):
 - (b) does not apply to a bequest of property, if it is property to which subpart [FI](#DLM262581) (Effect of certain disposals and resulting acquisitions) applies and the property is disposed of at market value.
 
-acquire , amount , annual rate , assessable income , associated person , business , Commissioner , deduction , depreciable intangible property , depreciation loss depreciation method fixed life intangible property , income , income year , matrimonial agreement , property , relationship agreement
+acquire , amount , annual rate , assessable income , associated person , business , Commissioner , deduction , depreciable intangible property , depreciation loss depreciation method fixed life intangible property , income , income year , matrimonial agreement , property, relationship agreement
 
 1994 No 164 s EG 17(1)–(5), (8)
 
@@ -22068,7 +22155,7 @@ acquire , amount , annual rate , assessable income , associated person , busines
 - (a) if the amalgamated company uses the same depreciation method for the item as that used by the amalgamating company for it, the annual rate that the amalgamated company applies to it must not be more than the annual rate that the amalgamating company applied to it; or
 - (b) if the amalgamated company uses a depreciation method for the item different from the method that the amalgamating company used for it, the annual rate that the amalgamated company applies to it must not be more than a rate equivalent to the rate that the amalgamating company applied to it, as determined by schedule [10](#DLM277653) (Straight-line equivalents of diminishing value rates of depreciation).
 
-acquire , amalgamated company , amalgamating company , amalgamation , amount , annual rate , assessable income , business , Commissioner , depreciable intangible property , depreciation loss depreciation method fixed life intangible property , income , matrimonial agreement , property , qualifying amalgamation , relationship agreement
+acquire , amalgamated company , amalgamating company, amalgamation , amount , annual rate , assessable income , business , Commissioner , depreciable intangible property , depreciation loss depreciation method fixed life intangible property , income , matrimonial agreement , property , qualifying amalgamation , relationship agreement
 
 1994 No 164 ss EG 17(3B), FE 5(2)
 
@@ -22100,7 +22187,7 @@ acquire , amalgamated company , amalgamating company , amalgamation , amount , a
 
 (3) For the purposes of determining the amount of depreciation loss that the associated person has, the cost of the licence right to the associated person is treated as zero.
 
-amount , associated person , depreciation loss
+amount, associated person, depreciation loss
 
 1994 No 164 s EG 17(6), (8)
 
@@ -22119,7 +22206,7 @@ amount , associated person , depreciation loss
 
 (2) Person A does not have an amount of depreciation loss for the item.
 
-acquire , amount , associated person , deduction , depreciable intangible property , depreciable property , depreciation loss
+acquire, amount, associated person, deduction, depreciable intangible property, depreciable property, depreciation loss
 
 1994 No 164 s EG 17(7)
 
@@ -22127,7 +22214,7 @@ acquire , amount , associated person , deduction , depreciable intangible proper
 
 <a id="DLM255263"></a>
 
-#### EE 37 Application of sections [EE 41 to EE 44](#DLM255500)
+#### EE 37 Application of sections EE 41 to EE 44
 
 **When sections apply**
 
@@ -22146,7 +22233,7 @@ acquire , amount , associated person , deduction , depreciable intangible proper
 - (b) when a person's patent application has concluded because a patent is granted to the person in relation to the patent application:
 - (c) when a person's geothermal well becomes unavailable for use under section [EE 6(4)](#DLM254674) because the geothermal energy proving period has ended.
 
-arrangement , consideration , dispose , geothermal energy proving period , geothermal well , property
+arrangement, consideration, dispose, geothermal energy proving period, geothermal well, property
 
 1994 No 164 s EG 19(9)(b)
 
@@ -22160,7 +22247,7 @@ arrangement , consideration , dispose , geothermal energy proving period , geoth
 
 <a id="DLM255268"></a>
 
-#### EE 38 Consideration for purposes of section [EE 37](#DLM255263)
+#### EE 38 Consideration for purposes of section EE 37
 
 **General rule: amount derived**
 
@@ -22224,7 +22311,7 @@ This subsection is overridden by subsections [(2) to (8)](#DLM255268).
 
 (8) The consideration that a person derives from the event referred to in section [EE 40(10)](#DLM255294) is described in section [EZ 20(1)](#DLM260735) (Sections [EE 38](#DLM255268) and [EE 40](#DLM255294): permanent removal: allowance before 1 April 1995).
 
-amount , consideration , deduction , depreciation loss , dispose , GST , GST charged , matrimonial agreement , New Zealand , registered person , services , taxable supply
+amount, consideration, deduction, depreciation loss, dispose, GST, GST charged, matrimonial agreement, New Zealand, registered person, services, taxable supply
 
 1994 No 164 ss ED 4(6)(a), (c), (d), EG 19(6A), (7), (10)(b)-(10B)
 
@@ -22247,7 +22334,7 @@ amount , consideration , deduction , depreciation loss , dispose , GST , GST cha
 
 <a id="DLM255292"></a>
 
-#### EE 39 Items for purposes of section [EE 37](#DLM255263)
+#### EE 39 Items for purposes of section EE 37
 
 **Items to which sections [EE 41 to EE 44](#DLM255500) apply**
 
@@ -22265,13 +22352,13 @@ amount , consideration , deduction , depreciation loss , dispose , GST , GST cha
 - (c) an item of intangible property that is excluded depreciable property, other than software; or
 - (d) a land improvement that is excluded depreciable property of a kind for which no deduction for depreciation was allowed under section 108 of the Income Tax Act 1976.
 
-amount , deduction , depreciable property , depreciation loss , excluded depreciable property , own , petroleum-related depreciable property , pool , property
+amount, deduction, depreciable property, depreciation loss, excluded depreciable property, own, petroleum-related depreciable property, pool, property
 
 1994 No 164 ss EG 12(4), EG 19(1)
 
 <a id="DLM255294"></a>
 
-#### EE 40 Events for purposes of section [EE 37](#DLM255263)
+#### EE 40 Events for purposes of section EE 37
 
 **Events to which sections [EE 41 to EE 44](#DLM255500) apply**
 
@@ -22321,7 +22408,7 @@ amount , deduction , depreciable property , depreciation loss , excluded depreci
 
 (10) The ninth event is described in section [EZ 20(2)](#DLM260735) (Sections [EE 38](#DLM255268) and [EE 40](#DLM255294): permanent removal: allowance before 1 April 1995).
 
-amount , assessable income , business , deduction , depreciation loss , geothermal energy proving period , geothermal well , improvement , income year , lessee , New Zealand , own , property
+amount, assessable income, business, deduction, depreciation loss, geothermal energy proving period, geothermal well, improvement, income year, lessee, New Zealand, own, property
 
 1994 No 164 s EG 19(9), (10A)
 
@@ -22360,7 +22447,7 @@ amount , assessable income , business , deduction , depreciation loss , geotherm
   - (iii) as a result of the storm event that occurred during the month of July 2004 in the Bay of Plenty area; and
 - (c) the damage is caused other than as a result of the action or failure to act of the person, an agent of the person, or an associated person.
 
-acquire , adjusted tax value , amount , consideration , deduction , depreciation loss , depreciation recovery income , dispose , income , income year
+acquire, adjusted tax value, amount, consideration, deduction, depreciation loss, depreciation recovery income, dispose, income, income year
 
 1994 No 164 s EG 19(2), (3)
 
@@ -22417,11 +22504,17 @@ acquire , adjusted tax value , amount , consideration , deduction , depreciation
 
 **Amount of depreciation recovery income**
 
-(8) **Amount of depreciation recovery income** is the amount described in section [EE 41(1)](#DLM255500).
+(8) **Amount of depreciation recovery income** is the amount described in [section EE 41(1)(a)](#DLM255500).
 
-adjusted tax value , amount , business , deduction , depreciation loss , depreciation recovery income , income year , own , property
+adjusted tax value, amount, business, deduction, depreciation loss, depreciation recovery income, income year, own, property
 
 1994 No 164 s EG 19(4)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 42(8): amended (with effect on 1 April 2005), on 30 March 2017, by [section 390(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030649) (and see [section 390(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832956)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM255516"></a>
 
@@ -22450,7 +22543,7 @@ adjusted tax value , amount , business , deduction , depreciation loss , depreci
 - (a) the income year in which the item is lost or stolen, if the person chooses that year; or
 - (b) the income year in which the item is recovered, in any other case.
 
-adjusted tax value , amount , deduction , depreciation loss , depreciation recovery income , income year , own , property
+adjusted tax value, amount, deduction, depreciation loss, depreciation recovery income, income year, own, property
 
 1994 No 164 s EG 19(6B)
 
@@ -22470,7 +22563,7 @@ adjusted tax value , amount , deduction , depreciation loss , depreciation recov
 
 (3) If the item's adjusted tax value becomes negative in an income year through the application of subsection [(2)](#DLM255518), the negative amount is an amount of depreciation recovery income derived by the person in the income year.
 
-adjusted tax value , amount , depreciation recovery income , income year , property
+adjusted tax value, amount, depreciation recovery income, income year, property
 
 1994 No 164 s EG 19(5), (6)
 
@@ -22516,7 +22609,7 @@ geothermal well
 
 (4) This subsection applies to an item that was acquired or produced for the principal purpose of making taxable supplies but is applied in an income year other than for that purpose. The item's cost is increased by adding the amount (if any) of output tax charged in the income year for the supply of the item because section [21](../1985/141-goods-and-services-tax-act-1985.md#DLM83898) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) applies to the supply.
 
-amount , depreciable property , depreciation loss , depreciation recovery income , GST , income year , input tax , output tax , taxable supply
+amount, depreciable property, depreciation loss, depreciation recovery income, GST, income year, input tax, output tax, taxable supply
 
 1994 No 164 s ED 4(4), (6)(b)
 
@@ -22535,9 +22628,9 @@ amount , depreciable property , depreciation loss , depreciation recovery income
 
 (2) This section is subject to [section FC 8I(7)](#DLM261725) (Adjustment required for certain operating leases entered before 20 June 2007).
 
-adjusted tax value , amount , depreciable property , pool
+adjusted tax value, amount, depreciable property, pool
 
-1994 No 164 s OB 1 **adjusted tax value**
+1994 No 164 s OB 1**adjusted tax value**
 
 <details><summary>Amendment history</summary>
 
@@ -22565,11 +22658,11 @@ base value – total deductions.
 - (a) **base** value has the applicable one of the meanings in sections [EE 48](#DLM255534), [EE 49](#DLM255540), [EE 50](#DLM255544), and [EZ 21(1)](#DLM260738) (Base value and total deductions in section [EE 47](#DLM255532): before 1 April 1995):
 - (b) **total** deductions is defined in section [EE 51](#DLM255550).
 
-1994 No 164 s OB 1 **adjusted tax value**
+1994 No 164 s OB 1**adjusted tax value**
 
 <a id="DLM255534"></a>
 
-#### EE 48 Base value in section [EE 47](#DLM255532) when none of sections [EE 49](#DLM255540), [EE 50](#DLM255544), and [EZ 21(1)](#DLM260738) applies
+#### EE 48 Base value in section EE 47 when none of sections EE 49, EE 50, and EZ 21(1) applies
 
 **When this section applies**
 
@@ -22590,7 +22683,7 @@ base value – total deductions.
   - (i) is not excluded from it if it is described in section [EZ 21(2)(a)](#DLM260738) (Base value and total deductions in section [EE 47](#DLM255532): before 1 April 1995):
   - (ii) is excluded from it if it is described in section [EZ 21(2)(b)](#DLM260738) (Base value and total deductions in section [EE 47](#DLM255532): before 1 April 1995).
 
-amount , deduction , depreciation loss
+amount, deduction, depreciation loss
 
 1994 No 164 s OB 1**adjusted tax value** (a)(i)
 
@@ -22603,7 +22696,7 @@ amount , deduction , depreciation loss
 
 <a id="DLM255540"></a>
 
-#### EE 49 Base value in section [EE 47](#DLM255532) when no previous deduction
+#### EE 49 Base value in section EE 47 when no previous deduction
 
 **When this section applies**
 
@@ -22623,7 +22716,7 @@ amount , deduction , depreciation loss
 
 (2) **Base value** is the item's market value at the time the person starts to use it, or to have it available for use, for the purpose of deriving assessable income or carrying on a business for the purpose of deriving assessable income.
 
-acquire , amount , assessable income , business , deduction , depreciation loss , income year , petroleum-related depreciable property
+acquire, amount, assessable income, business, deduction, depreciation loss, income year, petroleum-related depreciable property
 
 1994 No 164 s OB 1**adjusted tax value** (a)(iii)
 
@@ -22635,7 +22728,7 @@ acquire , amount , assessable income , business , deduction , depreciation loss 
 
 <a id="DLM255544"></a>
 
-#### EE 50 Base value in section [EE 47](#DLM255532) when property is petroleum-related depreciable property
+#### EE 50 Base value in section EE 47 when property is petroleum-related depreciable property
 
 **When this section applies**
 
@@ -22671,7 +22764,7 @@ acquire , amount , assessable income , business , deduction , depreciation loss 
 - (c) expenditure is excluded from them if it is expenditure for which a person is allowed a deduction under any other subpart or the corresponding provision of the Income Tax Act 1994:
 - (d) expenditure is excluded from them if it is expenditure for which a person would have been allowed a deduction under any other subpart if this Act had applied or the corresponding provision of the Income Tax Act 1994 if that Act had applied.
 
-acquire , amount , associated person , deduction , depreciation loss , own , petroleum-related depreciable property
+acquire, amount, associated person, deduction, depreciation loss, own, petroleum-related depreciable property
 
 1994 No 164 s OB 1**adjusted tax value** (a)(iv)
 
@@ -22814,7 +22907,7 @@ acquire , adjusted tax value , amount , assessable income , associated person , 
 
 (7) This section is subject to [section FC 8I(8)](#DLM261725) (Adjustment required for certain operating leases entered before 20 June 2007).
 
-acquire , annual rate , depreciable property , excluded depreciable property , fixed life intangible property , income year , international aircraft , own
+acquire, annual rate, depreciable property, excluded depreciable property, fixed life intangible property, income year, international aircraft, own
 
 1994 No 164 s OB 1**annual depreciation rate**
 
@@ -22846,7 +22939,7 @@ acquire , annual rate , depreciable property , excluded depreciable property , f
 
 (3) Property that is listed in schedule [17](#DLM277687) (Depreciable intangible property) is depreciable intangible property even if the criteria are not met.
 
-acquire , depreciable intangible property , property
+acquire, depreciable intangible property, property
 
 1994 No 164 s OB 1**depreciable intangible property**
 
@@ -22865,7 +22958,7 @@ acquire , depreciable intangible property , property
 
 (2) **Estimated useful life**, for a copyright in a sound recording, means the period from the time at which the copyright might reasonably be expected to be first useful in deriving assessable income until the end of the income year in which it might reasonably be expected that 90% of all the income that will be derived from it has been derived.
 
-assessable income , business , depreciable property , estimated useful life , income year , sound recording
+assessable income, business, depreciable property, estimated useful life, income year, sound recording
 
 1994 No 164 s OB 1**estimated useful life**
 
@@ -22890,7 +22983,7 @@ assessable income , business , depreciable property , estimated useful life , in
 - (a) it existed at the end of the 1992-93 income year; and
 - (b) the Commissioner allowed it to be accounted for in that income year using the standard value method, the replacement value method, or the annual revaluation method.
 
-Commissioner , depreciable property , excluded depreciable property , income year , New Zealand , property , qualifying improvement , qualifying asset , trading stock
+Commissioner, depreciable property, excluded depreciable property, income year, New Zealand, property, qualifying improvement, qualifying asset, trading stock
 
 1994 No 164 s OB 1**excluded depreciable property**
 
@@ -22909,7 +23002,7 @@ Commissioner , depreciable property , excluded depreciable property , income yea
 
 (2) The Governor-General may make an Order in Council increasing the sum specified in subsection [(1)(a)](#DLM255575).
 
-depreciable property , maximum pooling value
+depreciable property, maximum pooling value
 
 1994 No 164 s OB 1**maximum pooling value**
 
@@ -22946,7 +23039,7 @@ depreciable property , maximum pooling value
 - (a) is wholly used or available for use by the person in deriving assessable income or carrying on a business for the purpose of deriving assessable income; or
 - (b) to the extent to which it is not wholly used or available for use by the person in deriving assessable income or carrying on a business for the purpose of deriving assessable income, is used in a way that is subject to fringe benefit tax.
 
-acquire , adjusted tax value , assessable income , business , Commissioner , depreciable property , fringe benefit tax , income year , maximum pooling value , own , poolable property
+acquire, adjusted tax value, assessable income, business, Commissioner, depreciable property, fringe benefit tax, income year, maximum pooling value, own, poolable property
 
 1994 No 164 s OB 1**poolable property**
 
@@ -22991,7 +23084,7 @@ In this Act,—
 
 <details><summary>Amendment history</summary>
 
-- legal life: this definition was substituted, as from 1 October 2005, by section [50(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399491) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See* section [50(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399491) of that Act for the application of this amendment.
+- legal life: this definition was substituted, as from 1 October 2005, by section [50(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399491) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005-06 income year. *See*section [50(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399491) of that Act for the application of this amendment.
 
 </details>
 
@@ -23027,7 +23120,7 @@ acquire , adjusted tax value , amount , depreciable intangible property , deprec
 
 Fringe benefit tax for which a deduction is allowed may be deducted only in the income year in which the relevant fringe benefits are provided or granted, whether or not the tax actually becomes due and payable in the income year.
 
-deduction , fringe benefit tax , income year
+deduction, fringe benefit tax, income year
 
 1994 No 164 s ED 2
 
@@ -23037,7 +23130,7 @@ deduction , fringe benefit tax , income year
 
 Specified superannuation contribution withholding tax for which a deduction is allowed may be deducted only in the income year in which the specified superannuation contributions to which the tax relates are made, whether or not the tax actually becomes due and payable in the income year.
 
-deduction , income year , specified superannuation contribution , specified superannuation contribution withholding tax
+deduction, income year, specified superannuation contribution, specified superannuation contribution withholding tax
 
 1994 No 164 s ED 3
 
@@ -23088,7 +23181,7 @@ deduction , income year , specified superannuation contribution , specified supe
 - (h) a levy or penalty payable to the Non-Compliers Fund under section 263 of the Accident Insurance Act 1998:
 - (i) a base premium under sections 466 to 470 of the Accident Insurance Act 1998.
 
-ACC levy or premium , Commissioner , deduction , employer , income year , time bar
+ACC levy or premium, Commissioner, deduction, employer, income year, time bar
 
 1994 No 164 ss ED 1-ED 1B
 
@@ -23126,7 +23219,7 @@ ACC levy or premium , Commissioner , deduction , employer , income year , time b
 
 (4) For the purposes of subsection [(3)](#DLM255929), if the Commissioner amends the person's assessment more than once in a tax year, only the last amended assessment is taken into account.
 
-assessment , Commissioner , income , income year , interest , notice , pay , tax year
+assessment, Commissioner, income, income year, interest, notice, pay, tax year
 
 1994 No 164 ss ED 6(2), (3), ED 7(1)(b), (c), (2)
 
@@ -23158,7 +23251,7 @@ assessment , Commissioner , income , income year , interest , notice , pay , tax
 
 (5) For the purposes of subsection [(4)](#DLM255931), if the Commissioner amends the person's assessment more than once in a tax year, only the last amended assessment is taken into account.
 
-assessment , Commissioner , deduction , income tax liability , interest , income year , liquidation , notice , pay , tax year
+assessment, Commissioner, deduction, income tax liability, interest, income year, liquidation, notice, pay, tax year
 
 1994 No 164 ss ED 6(1), (3), ED 7(1)(a), (d), (2), (3)
 
@@ -23174,7 +23267,7 @@ assessment , Commissioner , deduction , income tax liability , interest , income
 
 Sections [EF 4](#DLM255929) and [EF 5](#DLM255931) apply even though the income tax liability giving rise to the obligation to pay interest, and the period for the interest payment, may fall wholly or partly in a different tax year from that in which the obligation to pay interest arises under those sections.
 
-income tax liability , interest , pay , payment , tax year
+income tax liability, interest, pay, payment, tax year
 
 1994 No 164 s ED 8
 
@@ -23261,7 +23354,7 @@ income tax liability , interest , pay , payment , tax year
 
 **foreign source income** means income that is not derived from New Zealand and that is not exempt income.
 
-annual income tax balance date , assessable income , attributed CFC income , attributing interest , Commissioner , company , deduction , derived from New Zealand , dividend , exempt income , FIF income , financial arrangements rules , foreign expenditure , foreign source income , income , income year , net income , resident in New Zealand , return of income , tax year
+annual income tax balance date, assessable income, attributed CFC income, attributing interest, Commissioner, company, deduction, derived from New Zealand, dividend, exempt income, FIF income, financial arrangements rules, foreign expenditure, foreign source income, income, income year, net income, resident in New Zealand, return of income, tax year
 
 1994 No 164 s EP 1
 
@@ -23304,7 +23397,7 @@ annual income tax balance date , assessable income , attributed CFC income , att
 
 **cash accounting method** means a method of accounting by which the income tax liability of a person is calculated by reference to cash receipts or outgoings.
 
-accrual accounting method , amount , cash accounting method , deduction , generally accepted accounting practice , income , income tax liability , income year
+accrual accounting method, amount, cash accounting method, deduction, generally accepted accounting practice, income, income tax liability, income year
 
 1994 No 164 s EC 1
 
@@ -23331,7 +23424,7 @@ accrual accounting method , amount , cash accounting method , deduction , genera
 
 (3) A credit received by a portfolio tax rate entity is allocated to the portfolio allocation period under subsection (2) of the income to which the credit relates.
 
-deduction , income , income tax , investor , portfolio allocation period , portfolio investor class , portfolio tax rate entity , tax year
+deduction, income, income tax, investor, portfolio allocation period, portfolio investor class, portfolio tax rate entity, tax year
 
 <details><summary>Amendment history</summary>
 
@@ -23372,7 +23465,7 @@ deduction , income , income tax , investor , portfolio allocation period , portf
 - (b) terms used specifically in the adverse event income equalisation scheme are defined in sections [EH 62 to EH 64](#DLM256938):
 - (c) terms used specifically in the thinning operations income equalisation scheme are defined in sections [EH 80](#DLM257204) and [EH 81](#DLM257209).
 
-adverse event income equalisation scheme , Commissioner , deposit , income , main income equalisation scheme , person , tax year , thinning operations income equalisation scheme
+adverse event income equalisation scheme, Commissioner, deposit, income, main income equalisation scheme, person, tax year, thinning operations income equalisation scheme
 
 <details><summary>Amendment history</summary>
 
@@ -23396,7 +23489,7 @@ adverse event income equalisation scheme , Commissioner , deposit , income , mai
 - (a) is public money; and
 - (b) must be paid into the Income Equalisation Reserve Account.
 
-Commissioner , deposit , person
+Commissioner, deposit, person
 
 1994 No 164 s EI 1(2)
 
@@ -23422,7 +23515,7 @@ Commissioner , deposit , person
 
 (2) In the main income equalisation scheme, person means a farmer, fisher, or forester.
 
-business , company , farmer , fisher , fishing business , forester , income from forestry , main income equalisation scheme , Maori authority , New Zealand , person , public authority
+business, company, farmer, fisher, fishing business, forester, income from forestry, main income equalisation scheme, Maori authority, New Zealand, person, public authority
 
 1994 No 164 s EI 1(1)
 
@@ -23469,7 +23562,7 @@ business , company , farmer , fisher , fishing business , forester , income from
 
 (5) If a refund has been made to a person for a tax year under section [EH 13](#DLM255989) or [EH 15](#DLM255993), the person may later make a deposit for that tax year only if the Commissioner is satisfied, before the deposit is made, that all the refund has been used to develop or expand a farmer's business (if the person is a farmer) or a fishing business (if the person is a fisher) or the means by which a forester derives income from forestry (if the person is a forester).
 
-business , Commissioner , deposit , farmer , fisher , fishing business , forester , income from forestry , main deposit , main income equalisation account , main maximum deposit , notice , person , specified period , tax year
+business, Commissioner, deposit, farmer, fisher, fishing business, forester, income from forestry, main deposit, main income equalisation account, main maximum deposit, notice, person, specified period, tax year
 
 1994 No 164 ss EI 1(3), EI 3
 
@@ -23511,7 +23604,7 @@ business , Commissioner , deposit , farmer , fisher , fishing business , foreste
 
 (5) The only payments that may be made from a person's main income equalisation account are refunds under any of sections [EH 8](#DLM255977), [EH 10](#DLM255981), [EH 13](#DLM255989), [EH 15](#DLM255993), [EH 17](#DLM255999), [EH 19](#DLM256304), [EH 23](#DLM256315), and [EH 25](#DLM256319).
 
-amount , Commissioner , deposit , interest , liquidation , main income equalisation account , pay , person
+amount, Commissioner, deposit, interest, liquidation, main income equalisation account, pay, person
 
 1994 No 164 s EI 1(2), (5)
 
@@ -23554,7 +23647,7 @@ amount , Commissioner , deposit , interest , liquidation , main income equalisat
 
 (6) The interest rate is 3% a year.
 
-deposit , interest , main income equalisation account , pay , year
+deposit, interest, main income equalisation account, pay, year
 
 1994 No 164 s EI 2
 
@@ -23579,7 +23672,7 @@ deposit , interest , main income equalisation account , pay , year
 
 (3) The person is allowed the deduction in the tax year.
 
-amount , deduction , deposit , main maximum deposit , person , tax year
+amount, deduction, deposit, main maximum deposit, person, tax year
 
 1994 No 164 s EI 3
 
@@ -23597,7 +23690,7 @@ amount , deduction , deposit , main maximum deposit , person , tax year
 
 (2) The Commissioner must refund the excess to the person as soon as practicable after the date the deposit ends.
 
-Commissioner , date the deposit ends , deposit , main maximum deposit , person , tax year
+Commissioner, date the deposit ends, deposit, main maximum deposit, person, tax year
 
 1994 No 164 s EI 1(4)
 
@@ -23623,7 +23716,7 @@ excluded income
 
 (2) The Commissioner must refund the deposit to the person. Section [EH 28](#DLM256326) overrides this subsection.
 
-Commissioner , deposit , main income equalisation account , person , tax year , year
+Commissioner, deposit, main income equalisation account, person, tax year, year
 
 1994 No 164 s EI 9
 
@@ -23633,7 +23726,7 @@ Commissioner , deposit , main income equalisation account , person , tax year , 
 
 A refund under section [EH 10](#DLM255981) is income, under section [CB 24](#DLM246107) (Income equalisation schemes), derived by the person in the tax year in which the refund is given.
 
-income , person , tax year
+income, person, tax year
 
 1994 No 164 s EI 9
 
@@ -23660,7 +23753,7 @@ income , person , tax year
 - (b) state the grounds on which it is made; and
 - (c) state the amount applied for.
 
-amount , Commissioner , liquidation , main income equalisation account , person , trustee
+amount, Commissioner, liquidation, main income equalisation account, person, trustee
 
 1994 No 164 ss EI 4(1), EI 5(1), EI 6(1), EI 7(1), EI 8(1), EI 9
 
@@ -23682,7 +23775,7 @@ amount , Commissioner , liquidation , main income equalisation account , person 
 
 (2) The Commissioner must refund to the person the amount applied for, to the extent to which it can be made up of 1 or more deposits that have been in the person's main income equalisation account for at least 1 year before the date the deposit ends. Section [EH 28](#DLM256326) overrides this subsection.
 
-amount , Commissioner , date the deposit ends , deposit , main income equalisation account , person , year
+amount, Commissioner, date the deposit ends, deposit, main income equalisation account, person, year
 
 1994 No 164 s EI 4(1), (2)
 
@@ -23705,7 +23798,7 @@ amount , Commissioner , date the deposit ends , deposit , main income equalisati
 
 (3) The refund is income, under section [CB 24](#DLM246107) (Income equalisation schemes), in the tax year to which the specified period or the longer period relates.
 
-Commissioner , income , person , specified period , tax year
+Commissioner, income, person, specified period, tax year
 
 1994 No 164 s EI 4(5)
 
@@ -23736,7 +23829,7 @@ Commissioner , income , person , specified period , tax year
 
 (4) If the Commissioner is satisfied that the person will use the refund for 1 or more of the purposes, the Commissioner must refund to them the amount applied for, regardless of the length of time it has been in the account. Section [EH 28](#DLM256326) overrides this subsection.
 
-amount , business , Commissioner , date the deposit ends , deposit , fishing business , main income equalisation account , person , self-assessed adverse event
+amount, business, Commissioner, date the deposit ends, deposit, fishing business, main income equalisation account, person, self-assessed adverse event
 
 1994 No 164 s EI 4(3), (4)
 
@@ -23766,7 +23859,7 @@ amount , business , Commissioner , date the deposit ends , deposit , fishing bus
 
 (3) The refund is income, under section [CB 24](#DLM246107) (Income equalisation schemes), in the tax year to which the specified period or the longer period relates.
 
-Commissioner , income , person , specified period , tax year
+Commissioner, income, person, specified period, tax year
 
 1994 No 164 s EI 4(5)
 
@@ -23786,7 +23879,7 @@ Commissioner , income , person , specified period , tax year
 
 (2) The Commissioner must refund to the person the amount that, on the date the deposit ends, is in their main income equalisation account, regardless of the length of time it has been in the account. Section [EH 28](#DLM256326) overrides this subsection.
 
-amount , business , Commissioner , company , date the deposit ends , farmer , fisher , fishing business , main income equalisation account , person , trustee
+amount, business, Commissioner, company, date the deposit ends, farmer, fisher, fishing business, main income equalisation account, person, trustee
 
 1994 No 164 s EI 5(1)
 
@@ -23816,7 +23909,7 @@ amount , business , Commissioner , company , date the deposit ends , farmer , fi
 - (a) the time within which the person is required to file a return of income for the tax year in which they retire:
 - (b) a further time allowed by the Commissioner in a case or class of cases.
 
-amount , Commissioner , deposit , income , notice , person , return of income , tax year
+amount, Commissioner, deposit, income, notice, person, return of income, tax year
 
 1994 No 164 s EI 5(1), (2)
 
@@ -23841,7 +23934,7 @@ amount , Commissioner , deposit , income , notice , person , return of income , 
 
 (2) Despite section [FI 3](#DLM262587) (Date on which disposal and resulting acquisition treated as occurring), the Commissioner must refund to the trustee of the person's estate the amount that, on the date the deposit ends, is in the person's main income equalisation account, regardless of the length of time it has been in the account. Section [EH 28](#DLM256326) overrides this subsection.
 
-amount , Commissioner , date the deposit ends , main income equalisation account , person , trustee
+amount, Commissioner, date the deposit ends, main income equalisation account, person, trustee
 
 1994 No 164 s EI 6(1)
 
@@ -23863,7 +23956,7 @@ amount , Commissioner , date the deposit ends , main income equalisation account
 
 (2) However, section [EH 21](#DLM256309) or [EH 22](#DLM256312) applies instead of subsection [(1)](#DLM256307) if the circumstances described in section [EH 21(1)](#DLM256309) or [EH 22(1)](#DLM256312) apply in the person's case.
 
-income , person
+income, person
 
 1994 No 164 s EI 6(1)
 
@@ -23889,7 +23982,7 @@ income , person
 - (a) the time within which the trustee is required to file a return of the person's income for the period to the date of the person's death:
 - (b) a further time allowed by the Commissioner in a case or class of cases.
 
-amount , Commissioner , deposit , income , notice , person , return of income , tax year , trustee
+amount, Commissioner, deposit, income, notice, person, return of income, tax year, trustee
 
 1994 No 164 s EI 6(1), (2)
 
@@ -23939,7 +24032,7 @@ amount , Commissioner , deposit , income , notice , person , return of income , 
   - (i) the time within which the trustee is required to file a return of the person's income for the period to the date of the person's death:
   - (ii) a further time allowed by the Commissioner in a case or class of cases.
 
-amount , Commissioner , deposit , income , main income equalisation account , notice , person , return of income , tax year , trustee , year
+amount, Commissioner, deposit, income, main income equalisation account, notice, person, return of income, tax year, trustee, year
 
 1994 No 164 s EI 6(1), (2)
 
@@ -23964,7 +24057,7 @@ amount , Commissioner , deposit , income , main income equalisation account , no
 
 (2) The Commissioner must refund to the Official Assignee having charge of the person's estate the amount that, on the date the deposit ends, is in the person's main income equalisation account, regardless of the length of time it has been in the account. Section [EH 28](#DLM256326) overrides this subsection.
 
-amount , Commissioner , date the deposit ends , main income equalisation account , person
+amount, Commissioner, date the deposit ends, main income equalisation account, person
 
 1994 No 164 s EI 7(1)
 
@@ -23974,7 +24067,7 @@ amount , Commissioner , date the deposit ends , main income equalisation account
 
 A refund under section [EH 23](#DLM256315) is income, under section [CB 24](#DLM246107) (Income equalisation schemes), derived by the person immediately before the bankruptcy starts.
 
-income , person
+income, person
 
 1994 No 164 s EI 7(2)
 
@@ -23993,7 +24086,7 @@ income , person
 
 (2) The Commissioner must refund to the liquidator appointed for the person the amount that, on the date the deposit ends, is in the person's main income equalisation account, regardless of the length of time it has been in the account. Section [EH 28](#DLM256326) overrides this subsection.
 
-amount , Commissioner , date the deposit ends , liquidation , main income equalisation account , person
+amount, Commissioner, date the deposit ends, liquidation, main income equalisation account, person
 
 1994 No 164 s EI 8(1)
 
@@ -24003,7 +24096,7 @@ amount , Commissioner , date the deposit ends , liquidation , main income equali
 
 A refund under section [EH 25](#DLM256319) is income, under section [CB 24](#DLM246107) (Income equalisation schemes), derived by the person immediately before the liquidation starts.
 
-income , liquidation , person
+income, liquidation, person
 
 1994 No 164 s EI 8(2)
 
@@ -24015,7 +24108,7 @@ income , liquidation , person
 
 Despite the time bar, the Commissioner may amend an assessment at any time in order to give effect to section [EH 18](#DLM256301) or [EH 21](#DLM256309) or [EH 22](#DLM256312).
 
-assessment , Commissioner , time bar
+assessment, Commissioner, time bar
 
 1994 No 164 ss EI 5(3), EI 6(3)
 
@@ -24028,7 +24121,7 @@ The Commissioner must not give a refund under any of sections [EH 10](#DLM255981
 - (a) $200; and
 - (b) the balance in the person's main income equalisation account on the date the deposit ends.
 
-Commissioner , date the deposit ends , main income equalisation account , person
+Commissioner, date the deposit ends, main income equalisation account, person
 
 1994 No 164 s EI 10(2)
 
@@ -24038,7 +24131,7 @@ Commissioner , date the deposit ends , main income equalisation account , person
 
 Each refund a person is given is treated as coming from the total amount of their deposits in the order in which the person made the deposits.
 
-amount , deposit , person
+amount, deposit, person
 
 1994 No 164 s EI 10(1)
 
@@ -24053,7 +24146,7 @@ A person who is given a refund is entitled to a rebate of income tax if—
 - (a) the refund is of the kind and amount described in section [EH 31](#DLM256333); and
 - (b) the person is of the kind described in section [EH 32](#DLM256335).
 
-amount , income tax , person
+amount, income tax, person
 
 1994 No 164 s EI 10(3)
 
@@ -24075,7 +24168,7 @@ amount , income tax , person
 - (a) the amount of the refund given to the person under any of sections [EH 10](#DLM255981), [EH 13](#DLM255989), [EH 15](#DLM255993), [EH 17](#DLM255999), [EH 19](#DLM256304), [EH 22(3)](#DLM256312), [EH 23](#DLM256315), and [EH 25](#DLM256319); and
 - (b) the total of the amounts by which the person's income was reduced in 1 or more previous tax years by subtracting the deposit or deposits or parts of deposits from which the refund comes.
 
-amount , deposit , income , income tax , person , tax year
+amount, deposit, income, income tax, person, tax year
 
 1994 No 164 s EI 10(3), (5)
 
@@ -24089,7 +24182,7 @@ A person in the following circumstances is entitled to a rebate of income tax:
 - (b) because of the refund, the person's income tax liability for the tax year is increased; and
 - (c) the amount by which the person's income tax liability for the tax year is increased because of the refund (**extra tax**) is more than the total of the amounts by which the person's income tax liability for a previous tax year or years was decreased because of the subtraction of the deposit or deposits or parts of deposits from which the refund comes (**tax saving**).
 
-amount , deposit , income , income tax , income tax liability , person , tax year
+amount, deposit, income, income tax, income tax liability, person, tax year
 
 1994 No 164 s EI 10(3), (4)
 
@@ -24099,7 +24192,7 @@ amount , deposit , income , income tax , income tax liability , person , tax yea
 
 The amount of a rebate of income tax to which a person is entitled under section [EH 30](#DLM256331) is the amount by which the extra tax, as described in section [EH 32(c)](#DLM256335), is more than the tax saving, as described in section [EH 32(c)](#DLM256335).
 
-amount , income tax
+amount, income tax
 
 1994 No 164 s EI 10(3)
 
@@ -24127,9 +24220,9 @@ amount , income tax
 - (a) the income is derived by a person who is the owner of land in New Zealand on which timber is grown, not including a person whose interest in the land is that of a licensee; and
 - (b) the timber the subject of the sale is standing or cut or fallen timber in its natural state grown on the land.
 
-income , income from forestry , New Zealand , own , person , timber
+income, income from forestry, New Zealand, own, person, timber
 
-1994 No 164 s OB 1 **gross income from forestry**
+1994 No 164 s OB 1**gross income from forestry**
 
 <details><summary>Amendment history</summary>
 
@@ -24176,7 +24269,7 @@ income , income from forestry , New Zealand , own , person , timber
 - (a) an amount calculated in the manner specified in the order; or
 - (b) an unlimited amount.
 
-amount , business , deposit , farmer , fisher , fishing business , forester , income , main income equalisation account , main maximum deposit , net income , person , tax year
+amount, business, deposit, farmer, fisher, fishing business, forester, income, main income equalisation account, main maximum deposit, net income, person, tax year
 
 1994 No 164 s OB 1 **maximum deposit**(a)
 
@@ -24247,7 +24340,7 @@ In the main income equalisation scheme,—
 
 </details>
 
-business , Commissioner , date the deposit ends , deposit , fishing business , interest , liquidation , main deposit , main income equalisation account , main income equalisation scheme , person , return of income , specified period , tax year , year
+business, Commissioner, date the deposit ends, deposit, fishing business, interest, liquidation, main deposit, main income equalisation account, main income equalisation scheme, person, return of income, specified period, tax year, year
 
 1994 No 164 s OB 1 **fishing**, **specified period**
 
@@ -24270,7 +24363,7 @@ business , Commissioner , date the deposit ends , deposit , fishing business , i
 
 (2) In the adverse event income equalisation scheme, **person** means a person described in subsection [(1)](#DLM256375).
 
-adverse event income equalisation scheme , business , New Zealand , person , self-assessed adverse event , tax year
+adverse event income equalisation scheme, business, New Zealand, person, self-assessed adverse event, tax year
 
 1994 No 164 s EI 11(1)
 
@@ -24302,7 +24395,7 @@ adverse event income equalisation scheme , business , New Zealand , person , sel
 - (a) making the deposit during the tax year; or
 - (b) making the deposit during the month after the end of the tax year.
 
-adverse event deposit , adverse event income equalisation account , adverse event maximum deposit , Commissioner , deposit , person , self-assessed adverse event , tax year
+adverse event deposit, adverse event income equalisation account, adverse event maximum deposit, Commissioner, deposit, person, self-assessed adverse event, tax year
 
 1994 No 164 s EI 11(1), (3)
 
@@ -24338,7 +24431,7 @@ adverse event deposit , adverse event income equalisation account , adverse even
 
 (5) The only payments that may be made from a person's adverse event income equalisation account are refunds under any of sections [EH 43](#DLM256390), [EH 46](#DLM256398), [EH 48](#DLM256902), [EH 50](#DLM256907), [EH 54](#DLM256918), and [EH 56](#DLM256922).
 
-adverse event income equalisation account , amount , Commissioner , deposit , interest , liquidation , pay , person
+adverse event income equalisation account, amount, Commissioner, deposit, interest, liquidation, pay, person
 
 1994 No 164 s EI 11(2), (5)
 
@@ -24371,7 +24464,7 @@ adverse event income equalisation account , amount , Commissioner , deposit , in
 
 (5) The interest rate is the rate set in regulations made by the Governor-General from time to time.
 
-adverse event income equalisation account , deposit , interest , pay , year
+adverse event income equalisation account, deposit, interest, pay, year
 
 1994 No 164 s EI 12
 
@@ -24396,7 +24489,7 @@ adverse event income equalisation account , deposit , interest , pay , year
 
 (3) The person is allowed the deduction in the tax year.
 
-adverse event maximum deposit , amount , deduction , deposit , person , tax year
+adverse event maximum deposit, amount, deduction, deposit, person, tax year
 
 1994 No 164 s EI 13
 
@@ -24414,7 +24507,7 @@ adverse event maximum deposit , amount , deduction , deposit , person , tax year
 
 (2) The Commissioner must refund the excess to the person as soon as practicable after the date the deposit ends.
 
-adverse event maximum deposit , Commissioner , date the deposit ends , deposit , person , tax year
+adverse event maximum deposit, Commissioner, date the deposit ends, deposit, person, tax year
 
 1994 No 164 s EI 11(4)
 
@@ -24449,7 +24542,7 @@ excluded income
 - (b) state the grounds on which it is made; and
 - (c) state the amount applied for.
 
-adverse event income equalisation account , amount , Commissioner , liquidation , person , trustee
+adverse event income equalisation account, amount, Commissioner, liquidation, person, trustee
 
 1994 No 164 s EI 14(1)
 
@@ -24471,7 +24564,7 @@ adverse event income equalisation account , amount , Commissioner , liquidation 
 
 (2) The Commissioner must refund to the person the amount applied for.
 
-adverse event income equalisation account , amount , Commissioner , person
+adverse event income equalisation account, amount, Commissioner, person
 
 1994 No 164 s EI 14(1)
 
@@ -24481,7 +24574,7 @@ adverse event income equalisation account , amount , Commissioner , person
 
 A refund under section [EH 46](#DLM256398) is income, under section [CB 24](#DLM246107) (Income equalisation schemes), derived by the person in the tax year in which the Commissioner receives the application for the refund.
 
-Commissioner , income , person , tax year
+Commissioner, income, person, tax year
 
 1994 No 164 s EI 14(2)
 
@@ -24501,7 +24594,7 @@ Commissioner , income , person , tax year
 
 (2) The Commissioner must refund to the person the amount that, on the date the deposit ends, is in their adverse event income equalisation account.
 
-adverse event income equalisation account , amount , business , Commissioner , company , date the deposit ends , person , trustee
+adverse event income equalisation account, amount, business, Commissioner, company, date the deposit ends, person, trustee
 
 1994 No 164 ss EI 5(1), EI 15
 
@@ -24531,7 +24624,7 @@ adverse event income equalisation account , amount , business , Commissioner , c
 - (a) the time within which the person is required to file a return of income for the tax year in which they retire:
 - (b) a further time allowed by the Commissioner in a case or class of cases.
 
-amount , Commissioner , deposit , income , notice , person , return of income , tax year
+amount, Commissioner, deposit, income, notice, person, return of income, tax year
 
 1994 No 164 ss EI 5(1), (2), EI 15
 
@@ -24556,7 +24649,7 @@ amount , Commissioner , deposit , income , notice , person , return of income , 
 
 (2) Despite section [FI 3](#DLM262587) (Date on which disposal and resulting acquisition treated as occurring), the Commissioner must refund to the trustee of the person's estate the amount that, on the date the deposit ends, is in the person's adverse event income equalisation account.
 
-adverse event income equalisation account , amount , Commissioner , date the deposit ends , person , trustee
+adverse event income equalisation account, amount, Commissioner, date the deposit ends, person, trustee
 
 1994 No 164 ss EI 6(1), EI 15
 
@@ -24578,7 +24671,7 @@ adverse event income equalisation account , amount , Commissioner , date the dep
 
 (2) However, section [EH 52](#DLM256912) or [EH 53](#DLM256915) applies instead of subsection [(1)](#DLM256910) if the circumstances described in section [EH 52(1)](#DLM256912) or [EH 53(1)](#DLM256915) apply in the person's case.
 
-income , person
+income, person
 
 1994 No 164 ss EI 6(1), EI 15
 
@@ -24604,7 +24697,7 @@ income , person
 - (a) the time within which the trustee is required to file a return of the person's income for the period to the date of the person's death:
 - (b) a further time allowed by the Commissioner in a case or class of cases.
 
-amount , Commissioner , deposit , income , notice , person , return , tax year , trustee
+amount, Commissioner, deposit, income, notice, person, return, tax year, trustee
 
 1994 No 164 ss EI 6, EI 15
 
@@ -24651,7 +24744,7 @@ amount , Commissioner , deposit , income , notice , person , return , tax year ,
   - (i) the time within which the trustee is required to file a return of the person's income for the period to the date of the person's death:
   - (ii) a further time allowed by the Commissioner in a case or class of cases.
 
-adverse event income equalisation account , amount , Commissioner , deposit , income , notice , person , return , tax year , trustee , year
+adverse event income equalisation account, amount, Commissioner, deposit, income, notice, person, return, tax year, trustee, year
 
 1994 No 164 ss EI 6, EI 15
 
@@ -24676,7 +24769,7 @@ adverse event income equalisation account , amount , Commissioner , deposit , in
 
 (2) The Commissioner must refund to the Official Assignee having charge of the person's estate the amount that, on the date the deposit ends, is in the person's adverse event income equalisation account.
 
-adverse event income equalisation account , amount , Commissioner , date the deposit ends , person
+adverse event income equalisation account, amount, Commissioner, date the deposit ends, person
 
 1994 No 164 ss EI 7, EI 15
 
@@ -24686,7 +24779,7 @@ adverse event income equalisation account , amount , Commissioner , date the dep
 
 A refund under section [EH 54](#DLM256918) is income, under section [CB 24](#DLM246107) (Income equalisation schemes), derived by the person immediately before the bankruptcy starts.
 
-income , person
+income, person
 
 1994 No 164 ss EI 7, EI 15
 
@@ -24705,7 +24798,7 @@ income , person
 
 (2) The Commissioner must refund to the liquidator appointed for the person the amount that, on the date the deposit ends, is in the person's adverse event income equalisation account.
 
-adverse event income equalisation account , amount , Commissioner , date the deposit ends , liquidation , person
+adverse event income equalisation account, amount, Commissioner, date the deposit ends, liquidation, person
 
 1994 No 164 ss EI 8, EI 15
 
@@ -24715,7 +24808,7 @@ adverse event income equalisation account , amount , Commissioner , date the dep
 
 A refund under section [EH 56](#DLM256922) is income, under section [CB 24](#DLM246107) (Income equalisation schemes), derived by the person immediately before the liquidation starts.
 
-income , liquidation , person
+income, liquidation, person
 
 1994 No 164 ss EI 8, EI 15
 
@@ -24727,7 +24820,7 @@ income , liquidation , person
 
 Despite the time bar, the Commissioner may amend an assessment at any time in order to give effect to any of sections [EH 49](#DLM256904), [EH 52](#DLM256912), and [EH 53](#DLM256915).
 
-assessment , Commissioner , time bar
+assessment, Commissioner, time bar
 
 1994 No 164 ss EI 5(3), EI 6(3), EI 15
 
@@ -24740,7 +24833,7 @@ The Commissioner must not give a refund under any of sections [EH 46](#DLM256398
 - (a) $200; and
 - (b) the balance in the person's adverse event income equalisation account on the date the deposit ends.
 
-adverse event income equalisation account , Commissioner , date the deposit ends , person
+adverse event income equalisation account, Commissioner, date the deposit ends, person
 
 1994 No 164 s EI 16(2)
 
@@ -24750,7 +24843,7 @@ adverse event income equalisation account , Commissioner , date the deposit ends
 
 Each refund a person is given is treated as coming from the total amount of their deposits in the order in which they made the deposits.
 
-amount , deposit , person
+amount, deposit, person
 
 1994 No 164 ss EI 10(1), EI 15, EI 16(1)
 
@@ -24779,7 +24872,7 @@ amount , deposit , person
 
 (4) A transferred deposit ceases to be a deposit in the person's adverse event income equalisation account.
 
-adverse event income equalisation account , amount , deduction , deposit , interest , main income equalisation account , pay , person , year
+adverse event income equalisation account, amount, deduction, deposit, interest, main income equalisation account, pay, person, year
 
 1994 No 164 s EI 14(3), (4)
 
@@ -24832,7 +24925,7 @@ adverse event income equalisation account , amount , deduction , deposit , inter
 - (c) **price** means the average purchase price of the number bought:
 - (d) **value** means the opening value of the number at the start, determined without applying section [EC 16(2)](#DLM254214) (Valuation under herd scheme).
 
-adverse event income equalisation account , adverse event maximum deposit , amount , deduction , deposit , income , net income , person , self-assessed adverse event , tax year
+adverse event income equalisation account, adverse event maximum deposit, amount, deduction, deposit, income, net income, person, self-assessed adverse event, tax year
 
 1994 No 164 s OB 1 **maximum deposit** (b)
 
@@ -24885,7 +24978,7 @@ In the adverse event income equalisation scheme,—
 - (a) the period of 6 months after the end of the tax year; and
 - (b) the period from the end of the tax year to the date 1 month after the date by which the person must, under section [37](../1994/166-tax-administration-act-1994.md#DLM351161) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), file their return of income for the tax year.
 
-adverse event deposit , adverse event income equalisation account , adverse event income equalisation scheme , Commissioner , date the deposit ends , deposit , interest , liquidation , person , return of income , specified period , tax year
+adverse event deposit, adverse event income equalisation account, adverse event income equalisation scheme, Commissioner, date the deposit ends, deposit, interest, liquidation, person, return of income, specified period, tax year
 
 1994 No 164 s OB 1**adverse event income equalisation account**
 
@@ -24908,7 +25001,7 @@ adverse event deposit , adverse event income equalisation account , adverse even
 
 (2) In the thinning operations income equalisation scheme, person means a person described in subsection [(1)](#DLM256964).
 
-business , company , forestry business , income , New Zealand , person , tax year , thinning operations , thinning operations income equalisation scheme
+business, company, forestry business, income, New Zealand, person, tax year, thinning operations, thinning operations income equalisation scheme
 
 1994 No 164 s EI 17(1)
 
@@ -24955,7 +25048,7 @@ business , company , forestry business , income , New Zealand , person , tax yea
 
 (5) If a refund has been made to a person for a tax year under section [EH 73](#DLM256987) or [EH 75](#DLM256991), the person may later make a deposit for the tax year only if the Commissioner is satisfied, before the deposit is made, that all the refund has been used to expand or develop the person's business.
 
-business , Commissioner , deposit , income , notice , person , specified period , tax year , thinning operations , thinning operations deposit , thinning operations income equalisation account , thinning operations maximum deposit
+business, Commissioner, deposit, income, notice, person, specified period, tax year, thinning operations, thinning operations deposit, thinning operations income equalisation account, thinning operations maximum deposit
 
 1994 No 164 ss EI 1(1), (3), EI 17(1), (2)
 
@@ -24990,7 +25083,7 @@ business , Commissioner , deposit , income , notice , person , specified period 
 
 (5) The only payments that may be made from a person's thinning operations income equalisation account are refunds under any of sections [EH 70](#DLM256979), [EH 73](#DLM256987), [EH 75](#DLM256991), and [EH 77](#DLM256996).
 
-amount , Commissioner , deposit , interest , liquidation , pay , person , thinning operations income equalisation account
+amount, Commissioner, deposit, interest, liquidation, pay, person, thinning operations income equalisation account
 
 1994 No 164 ss EI 1(2), (5), EI 17(2), (3)
 
@@ -25033,7 +25126,7 @@ amount , Commissioner , deposit , interest , liquidation , pay , person , thinni
 
 (6) The interest rate is 3% a year.
 
-deposit , interest , pay , thinning operations income equalisation account , year
+deposit, interest, pay, thinning operations income equalisation account, year
 
 1994 No 164 ss EI 2, EI 17(2)
 
@@ -25058,7 +25151,7 @@ deposit , interest , pay , thinning operations income equalisation account , yea
 
 (3) The person is allowed the deduction in the tax year.
 
-amount , deduction , deposit , person , tax year , thinning operations maximum deposit
+amount, deduction, deposit, person, tax year, thinning operations maximum deposit
 
 1994 No 164 ss EI 3, EI 17(2)
 
@@ -25076,7 +25169,7 @@ amount , deduction , deposit , person , tax year , thinning operations maximum d
 
 (2) The Commissioner must refund the excess to the person as soon as practicable after the date the deposit ends.
 
-Commissioner , date the deposit ends , deposit , person , tax year , thinning operations maximum deposit
+Commissioner, date the deposit ends, deposit, person, tax year, thinning operations maximum deposit
 
 1994 No 164 ss EI 1(4), EI 17(2)
 
@@ -25111,7 +25204,7 @@ excluded income
 - (b) state the grounds on which it is made; and
 - (c) state the amount applied for.
 
-amount , Commissioner , liquidation , person , thinning operations income equalisation account
+amount, Commissioner, liquidation, person, thinning operations income equalisation account
 
 1994 No 164 ss EI 4(1), (2), EI 17(2)
 
@@ -25133,7 +25226,7 @@ amount , Commissioner , liquidation , person , thinning operations income equali
 
 (2) The Commissioner must refund to the person the amount applied for, to the extent to which it can be made up of 1 or more deposits that have been in the person's thinning operations income equalisation account for at least 1 year before the date the deposit ends.
 
-amount , Commissioner , date the deposit ends , deposit , person , thinning operations income equalisation account , year
+amount, Commissioner, date the deposit ends, deposit, person, thinning operations income equalisation account, year
 
 1994 No 164 ss EI 4(1), (2), EI 17(2)
 
@@ -25156,7 +25249,7 @@ amount , Commissioner , date the deposit ends , deposit , person , thinning oper
 
 (3) The refund is income, under section [CB 24](#DLM246107) (Income equalisation schemes), in the tax year to which the specified period or the longer period relates.
 
-Commissioner , income , person , specified period , tax year
+Commissioner, income, person, specified period, tax year
 
 1994 No 164 ss EI 4(5), EI 17(2)
 
@@ -25183,7 +25276,7 @@ Commissioner , income , person , specified period , tax year
 
 (4) If the Commissioner is satisfied that the person will use the refund for either or both of the purposes, the Commissioner must refund to them the amount applied for, regardless of the length of time it has been in the account.
 
-amount , business , Commissioner , date the deposit ends , deposit , forestry business , person , thinning operations income equalisation account
+amount, business, Commissioner, date the deposit ends, deposit, forestry business, person, thinning operations income equalisation account
 
 1994 No 164 ss EI 4(3), (4), EI 17(2)
 
@@ -25213,7 +25306,7 @@ amount , business , Commissioner , date the deposit ends , deposit , forestry bu
 
 (3) The refund is income, under section [CB 24](#DLM246107) (Income equalisation schemes), derived in the tax year to which the specified period or the longer period relates.
 
-Commissioner , income , person , specified period , tax year
+Commissioner, income, person, specified period, tax year
 
 1994 No 164 ss EI 4(5), EI 17(2)
 
@@ -25232,7 +25325,7 @@ Commissioner , income , person , specified period , tax year
 
 (2) The Commissioner must refund to the liquidator appointed for the person the amount that, on the date the deposit ends, is in the person's thinning operations income equalisation account on the date, regardless of the length of time it has been in the account.
 
-amount , Commissioner , date the deposit ends , liquidation , person , thinning operations income equalisation account
+amount, Commissioner, date the deposit ends, liquidation, person, thinning operations income equalisation account
 
 1994 No 164 ss EI 8(1), EI 17(2)
 
@@ -25242,7 +25335,7 @@ amount , Commissioner , date the deposit ends , liquidation , person , thinning 
 
 A refund under section [EH 77](#DLM256996) is income, under section [CB 24](#DLM246107) (Income equalisation schemes), derived by the person immediately before the liquidation starts.
 
-income , liquidation , person
+income, liquidation, person
 
 1994 No 164 ss EI 8(2), EI 17(2)
 
@@ -25254,7 +25347,7 @@ income , liquidation , person
 
 Sections [EH 28 to EH 33](#DLM256326) apply, with the necessary amendments, to the thinning operations income equalisation scheme.
 
-main income equalisation scheme , thinning operations income equalisation scheme
+main income equalisation scheme, thinning operations income equalisation scheme
 
 1994 No 164 s EI 17(2)
 
@@ -25279,7 +25372,7 @@ main income equalisation scheme , thinning operations income equalisation scheme
 - (a) any provision allocating income derived or expenditure incurred to a tax year other than the tax year in which the income was in fact derived or the expenditure was in fact incurred:
 - (b) any provision of any of the income equalisation schemes referred to in section [EH 1(2)](#DLM255953).
 
-amount , business , deposit , forestry business , income , person , tax year , thinning operations , thinning operations income equalisation account , thinning operations maximum deposit
+amount, business, deposit, forestry business, income, person, tax year, thinning operations, thinning operations income equalisation account, thinning operations maximum deposit
 
 1994 No 164 s OB 1**maximum deposit** (a)
 
@@ -25330,7 +25423,7 @@ In the thinning operations income equalisation scheme,—
 
 **thinning operations income equalisation account**, for a person, means the account that the Commissioner keeps in the person's name under section [EH 67](#DLM256969).
 
-Commissioner , date the deposit ends , interest , liquidation , person , return of income , specified period , tax year , thinning operations , thinning operations deposit , thinning operations income equalisation account , thinning operations income equalisation scheme
+Commissioner, date the deposit ends, interest, liquidation, person, return of income, specified period, tax year, thinning operations, thinning operations deposit, thinning operations income equalisation account, thinning operations income equalisation scheme
 
 1994 No 164 ss EI 17(4), OB 1**specified period** (a)
 
@@ -25356,7 +25449,7 @@ Commissioner , date the deposit ends , interest , liquidation , person , return 
 
 (3) A person who wants to make an allocation under subsection [(2)](#DLM257227) must apply in writing to the Commissioner no later than 1 year after the end of the income year in which they derive the income.
 
-Commissioner , income , income year , timber , year
+Commissioner, income, income year, timber, year
 
 1994 No 164 s EJ 1(1)
 
@@ -25394,7 +25487,7 @@ This subsection is overridden by subsection [(3)](#DLM257230).
 - (b) an amount on account of the increase has already been paid to the lender:
 - (c) the increase represents a recovery of a decrease in the amount payable over a previous income year of the lender.
 
-amount , income year , interest , money lent , New Zealand , pay
+amount, income year, interest, money lent, New Zealand, pay
 
 1994 No 164 s EB 4
 
@@ -25448,7 +25541,7 @@ amount , income year , interest , money lent , New Zealand , pay
 
 **author** includes a joint author first publication means the first occasion on which the work or a reproduction of it is published, performed, or exhibited lump sum payment includes an advance on account of royalties.
 
-author , Commissioner , first publication , income , income year , lump sum payment , royalty , tax year , year
+author, Commissioner, first publication, income, income year, lump sum payment, royalty, tax year, year
 
 1994 No 164 s EN 3(1)-(3), (5), (6)
 
@@ -25464,7 +25557,7 @@ author , Commissioner , first publication , income , income year , lump sum paym
 
 (2) The person may allocate the income equally between the income year in which they derive it and the following 2 income years.
 
-Commissioner , income , income year , patent rights
+Commissioner, income, income year, patent rights
 
 <details><summary>Amendment history</summary>
 
@@ -25502,7 +25595,7 @@ Commissioner , income , income year , patent rights
 
 (6) This section overrides section [CC 2(2)](#DLM246138) (Non-compliance with covenant for repair) and is overridden by section [EI 5](#DLM257244).
 
-amount , Commissioner , income , income year , notice , return of income
+amount, Commissioner, income, income year, notice, return of income
 
 1994 No 164 s EN 1(2)-(4), (8)
 
@@ -25528,7 +25621,7 @@ amount , Commissioner , income , income year , notice , return of income
 - (a) this section applies to the part of the land that the lessor ceases to own; and
 - (b) section [EI 4](#DLM257242) applies to the part of the land that the lessor continues to own.
 
-amount , income , income year , own , tax year
+amount, income, income year, own, tax year
 
 1994 No 164 s EN 1(5), (7), (8)
 
@@ -25556,7 +25649,7 @@ When this section applies
 
 (4) If the Commissioner cancels the allocation, the income allocated to the income year in which the cancellation occurs and to future income years is allocated to the income year before the income year in which the cancellation occurs.
 
-Commissioner , income , income year , lease , notice , tax year
+Commissioner, income, income year, lease, notice, tax year
 
 1994 No 164 s EB 2
 
@@ -25599,7 +25692,7 @@ Commissioner , income , income year , lease , notice , tax year
 - (a) the whole of the income or deduction, as applicable, is allocated to the income year before the income year in which the cancellation occurs:
 - (b) the cancellation does not affect income or a deduction that has been allocated to a previous income year.
 
-amount , Commissioner , deduction , income , income tax liability , income year , tax year , year
+amount, Commissioner, deduction, income, income tax liability, income year, tax year, year
 
 1994 No 164 s EN 4
 
@@ -25628,7 +25721,7 @@ amount , Commissioner , deduction , income , income tax liability , income year 
 
 (3) The remaining income is allocated to the income year or years in which the corresponding amount of the company's expenditure on the income is no longer treated as an unexpired portion.
 
-amount , company , deduction , employment income , income year , pay , shareholder-employee
+amount, company, deduction, employment income, income year, pay, shareholder-employee
 
 1994 No 164 s EB 1(3), (4)
 
@@ -25650,7 +25743,7 @@ amount , company , deduction , employment income , income year , pay , sharehold
 
 (2) The person must allocate every amount allowed as a deduction for a cost of timber to the income years to which the income is allocated under section [EI 1](#DLM257227) (Spreading backward of income from timber), and in the same proportions as it is allocated.
 
-amount , deduction , income , income year
+amount, deduction, income, income year
 
 1994 No 164 s EJ 1(2)
 
@@ -25695,7 +25788,7 @@ amount , deduction , income , income year
 - (a) means a boat registered as a fishing vessel under [section 103](../1996/88-fisheries-act-1996.md#DLM396970) of the Fisheries Act 1996; and
 - (b) includes a small boat belonging to any boat that is so registered fishing business means a business of catching or taking fish, including crustaceans and shellfish, for the purposes of sale.
 
-amount , business , deduction , fishing boat , fishing business , income year , New Zealand , tax year
+amount, business, deduction, fishing boat, fishing business, income year, New Zealand, tax year
 
 1994 No 164 s DO 2
 
@@ -25749,7 +25842,7 @@ amount , business , deduction , fishing boat , fishing business , income year , 
 
 (6) An election under subsection [(4)](#DLM257265) may be made by a deceased's personal representative.
 
-business , Commissioner , deduction , income year , New Zealand , notice , return of income
+business, Commissioner, deduction, income year, New Zealand, notice, return of income
 
 1994 No 164 s EK 1
 
@@ -25807,7 +25900,7 @@ business , Commissioner , deduction , income year , New Zealand , notice , retur
 
 amount , completed , deduction , feature film , film film income film right , income year , remaining deduction
 
-1994 No 164 ss EO 3(4), (6), (9), OB 1 **residual value**
+1994 No 164 ss EO 3(4), (6), (9), OB 1**residual value**
 
 <details><summary>Amendment history</summary>
 
@@ -25890,7 +25983,7 @@ amount , completed , deduction , feature film , film film income film right , in
 
 (7) The New Zealand Film Commission must give notice to the Commissioner immediately after revoking a provisional certificate or a final certificate.
 
-Commissioner , completed , film , New Zealand , notice
+Commissioner, completed, film, New Zealand, notice
 
 1994 No 164 s EO 4(9)-(11), (13)
 
@@ -25919,7 +26012,7 @@ Commissioner , completed , film , New Zealand , notice
 
 (3) A deduction for film production expenditure incurred after the film is completed is allocated to the income year in which it is incurred.
 
-completed , deduction , film , film production expenditure , income year , New Zealand
+completed, deduction, film, film production expenditure, income year, New Zealand
 
 1994 No 164 s EO 4(4), (6)
 
@@ -26007,7 +26100,7 @@ amount , completed , deduction , film film income film production expenditure , 
 - (b) term of the lease is defined in section [OB 1](#DLM271382) (Definitions):
 - (c) total of payments means the total amount of the personal property lease payments.
 
-finance lease , income year , lease , lessee , personal property lease asset , personal property lease payment , specified lease , term of the lease
+finance lease, income year, lease, lessee, personal property lease asset, personal property lease payment, specified lease, term of the lease
 
 1994, No 164 ss EO 2, EO 2A
 
@@ -26038,7 +26131,7 @@ finance lease , income year , lease , lessee , personal property lease asset , p
 - (b) the lessee must give the notice within the time required to file a return of income for the tax year in which the amount was paid or recovered or within a longer time if the Commissioner agrees; and
 - (c) the lessee must not revoke the allocation.
 
-amount , Commissioner , deduction , income , income year , lessee , notice , return of income , tax year
+amount, Commissioner, deduction, income, income year, lessee, notice, return of income, tax year
 
 1994 No 164 s EO 5(2), (3)
 
@@ -26060,7 +26153,7 @@ amount , Commissioner , deduction , income , income year , lessee , notice , ret
 
 (3) [Sections EJ 12 to EJ 14](#DLM257292) override subsection (2). [Sections DT 7](#DLM252599), [DT 8](#DLM253001), [DT 10](#DLM253005), [DT 11](#DLM253007), [DT 16](#DLM253018), and [IH 3](#DLM265057) (which relate to petroleum miners) override this section.
 
-amount , deduction , income year , permit , petroleum development expenditure , petroleum miner , petroleum mining development
+amount, deduction, income year, permit, petroleum development expenditure, petroleum miner, petroleum mining development
 
 <details><summary>Amendment history</summary>
 
@@ -26116,7 +26209,7 @@ amount , deduction , income year , permit , petroleum development expenditure , 
 
 (9) [Sections EJ 12 to EJ 14](#DLM257292) override subsection (2). [Sections DT 7](#DLM252599), [DT 8](#DLM253001), [DT 10](#DLM253005), [DT 11](#DLM253007), [DT 16](#DLM253018), and [IH 3](#DLM265057) (which relate to petroleum miners) override this section.
 
-amount , deduction , income year , permit area , petroleum development expenditure , petroleum miner , petroleum mining development
+amount, deduction, income year, permit area, petroleum development expenditure, petroleum miner, petroleum mining development
 
 <details><summary>Amendment history</summary>
 
@@ -26145,7 +26238,7 @@ amount , deduction , income year , permit area , petroleum development expenditu
 
 (3) The deduction is allocated to the income year in which the miner relinquishes the permit.
 
-amount , deduction , income year , petroleum miner , petroleum permit
+amount, deduction, income year, petroleum miner, petroleum permit
 
 1994 No 164 s DM 1(5)(a)
 
@@ -26172,7 +26265,7 @@ amount , deduction , income year , petroleum miner , petroleum permit
 
 (2) The part of the deduction described in subsection (1) is allocated to the income year.
 
-amount , deduction , income year , petroleum development expenditure
+amount, deduction, income year, petroleum development expenditure
 
 <details><summary>Amendment history</summary>
 
@@ -26198,7 +26291,7 @@ amount , deduction , income year , petroleum development expenditure
 
 (2) The part of the deduction described in subsection (1) is allocated to the income year.
 
-amount , deduction , income year , petroleum development expenditure
+amount, deduction, income year, petroleum development expenditure
 
 <details><summary>Amendment history</summary>
 
@@ -26232,7 +26325,7 @@ amount , deduction , income year , petroleum development expenditure
 
 (4) This section is overridden by section [EJ 14](#DLM257296).
 
-amount , deduction , dispose , income , income year , petroleum miner , petroleum mining asset
+amount, deduction, dispose, income, income year, petroleum miner, petroleum mining asset
 
 1994 No 164 s DM 1(5)(b)
 
@@ -26258,7 +26351,7 @@ amount , deduction , dispose , income , income year , petroleum miner , petroleu
 
 (2) The maximum amount that may be allocated under section [EJ 13](#DLM257294) to the income year is the amount that would be the net income of the petroleum miner in the income year if their only income were from the disposal.
 
-amount , associated person , dispose , income , income year , net income , petroleum miner , petroleum mining asset
+amount, associated person, dispose, income, income year, net income, petroleum miner, petroleum mining asset
 
 1994 No 164 s DM 1(6)
 
@@ -26277,7 +26370,7 @@ In sections [EJ 11 to EJ 14](#DLM257290), unless the context requires otherwise,
 - (a) a partner is treated as having a share or interest in a petroleum permit or other property of a partnership to the extent of their interest in the income of the partnership:
 - (b) references to the disposal of an asset apply equally to the disposal of part of an asset.
 
-dispose , income , petroleum permit
+dispose, income, petroleum permit
 
 1994 No 164 ss DM 9, DM 10
 
@@ -26296,7 +26389,7 @@ Sections [EJ 11 to EJ 18](#DLM257290) apply with any necessary modifications to 
 - (a) outside New Zealand and undertaken through a branch or a controlled foreign company; and
 - (b) substantially the same as the petroleum mining activities governed by sections [EJ 11 to EJ 18](#DLM257290).
 
-controlled foreign company , New Zealand , petroleum miner , petroleum mining operations
+controlled foreign company, New Zealand, petroleum miner, petroleum mining operations
 
 1994 No 164 s DM 7(1)
 
@@ -26343,7 +26436,7 @@ controlled foreign company , New Zealand , petroleum miner , petroleum mining op
   - (iii) for the production of derivative products; and
 - (c) it is not treatment at the production facilities.
 
-permit area , petroleum , removal or restoration operations
+permit area, petroleum, removal or restoration operations
 
 <details><summary>Amendment history</summary>
 
@@ -26370,7 +26463,7 @@ permit area , petroleum , removal or restoration operations
 
 (3) The employer must make the election before filing a return of income for the income year or within a longer time if the Commissioner agrees.
 
-amount , Commissioner , deduction , employee , employer , income year , return of income , superannuation contribution , superannuation scheme
+amount, Commissioner, deduction, employee, employer, income year, return of income, superannuation contribution, superannuation scheme
 
 1994 No 164 ss DF 3(1), EO 1
 
@@ -26506,7 +26599,7 @@ A person may make a payment to the Commissioner for entry in the person's enviro
   - (ii) audited by an accountant who is a chartered accountant or has equivalent professional qualifications; and
   - (iii) given by the accountant a standard audit opinion, without qualifications on matters relating to the effect of this subpart.
 
-business , Commissioner , environmental restoration account , income year , revenue account property
+business, Commissioner, environmental restoration account, income year, revenue account property
 
 <details><summary>Amendment history</summary>
 
@@ -26533,7 +26626,7 @@ business , Commissioner , environmental restoration account , income year , reve
 - (a) the Commissioner has allowed a longer period for the payment; and
 - (b) the payment is made within the period allowed by the Commissioner.
 
-Commissioner , income year , maximum payment
+Commissioner, income year, maximum payment
 
 <details><summary>Amendment history</summary>
 
@@ -26586,7 +26679,7 @@ Commissioner , income year , maximum payment
 
 (7) The Commissioner may close an environmental restoration account of a person if the amount in the environmental restoration account is zero.
 
-amalgamating company , amount , Commissioner , environmental restoration account , interest , liquidation
+amalgamating company, amount, Commissioner, environmental restoration account, interest, liquidation
 
 <details><summary>Amendment history</summary>
 
@@ -26607,7 +26700,7 @@ amalgamating company , amount , Commissioner , environmental restoration account
 
 (2) The person must provide the information required by subsection [(1)](#DLM257640) within 2 working days from the day of the payment.
 
-Commissioner , environmental restoration account , income year , maximum payment
+Commissioner, environmental restoration account, income year, maximum payment
 
 <details><summary>Amendment history</summary>
 
@@ -26641,7 +26734,7 @@ Commissioner , environmental restoration account , income year , maximum payment
 
 (4) The interest rate is 3% per year.
 
-Commissioner , environmental restoration account , interest , year
+Commissioner, environmental restoration account, interest, year
 
 <details><summary>Amendment history</summary>
 
@@ -26686,7 +26779,7 @@ Commissioner , environmental restoration account , interest , year
 
 (6) The person is allowed the deduction for the income year for which the payment is made.
 
-Commissioner , deduction , environmental restoration account , income tax , income year , maximum payment , tax year , taxable income
+Commissioner, deduction, environmental restoration account, income tax, income year, maximum payment, tax year, taxable income
 
 <details><summary>Amendment history</summary>
 
@@ -26727,7 +26820,7 @@ Commissioner , deduction , environmental restoration account , income tax , inco
 
 (6) The person is allowed the deduction for the income year for which the transfer is made.
 
-deduction , environmental restoration account , income tax , income year , maximum payment , tax year , taxable income
+deduction, environmental restoration account, income tax, income year, maximum payment, tax year, taxable income
 
 <details><summary>Amendment history</summary>
 
@@ -26757,7 +26850,7 @@ deduction , environmental restoration account , income tax , income year , maxim
 
 (3) No interest is payable by the Commissioner under section [EK 6](#DLM257643) on the amount of the payment.
 
-Commissioner , income year , interest , maximum payment
+Commissioner, income year, interest, maximum payment
 
 <details><summary>Amendment history</summary>
 
@@ -26799,7 +26892,7 @@ excluded income
 - (c) provide evidence satisfactory to the Commissioner verifying the existence of the grounds; and
 - (d) state the amount of the refund that the applicant wants.
 
-Commissioner , environmental restoration account , income year
+Commissioner, environmental restoration account, income year
 
 <details><summary>Amendment history</summary>
 
@@ -26868,7 +26961,7 @@ Commissioner , environmental restoration account , income year
 
 (9) Section [EK 17](#DLM257690) overrides subsections [(7)](#DLM257668) and [(8)](#DLM257668).
 
-amount , Commissioner , environmental restoration account , income tax , income year , maximum account balance , tax year , taxable income
+amount, Commissioner, environmental restoration account, income tax, income year, maximum account balance, tax year, taxable income
 
 <details><summary>Amendment history</summary>
 
@@ -26884,7 +26977,7 @@ amount , Commissioner , environmental restoration account , income tax , income 
 
 A refund under section [EK 12](#DLM257668) is income, of the amount given by section [CB 24B](#DLM246112) (Environmental restoration accounts), derived by the person in the income year in which the person receives the refund.
 
-Commissioner , income , income year
+Commissioner, income, income year
 
 <details><summary>Amendment history</summary>
 
@@ -26908,7 +27001,7 @@ Commissioner , income , income year
 - (b) state the grounds on which the application is made; and
 - (c) state the amount of the transfer that the applicant wants.
 
-Commissioner , environmental restoration account
+Commissioner, environmental restoration account
 
 <details><summary>Amendment history</summary>
 
@@ -26947,7 +27040,7 @@ Commissioner , environmental restoration account
 
 (5) The transfer under subsection [(4)](#DLM257682) is treated as taking place at the time of the original transfer under subsection [(2)](#DLM257682).
 
-Commissioner , environmental restoration account
+Commissioner, environmental restoration account
 
 <details><summary>Amendment history</summary>
 
@@ -26997,7 +27090,7 @@ Commissioner , environmental restoration account
 
 (6) The amount of a transfer under this section is income, under section [CB 24B](#DLM246112) (Environmental restoration accounts), derived by the person on the day before the day on which the amount of the transfer is determined under subsection [(4)](#DLM257685).
 
-amount , Commissioner , environmental restoration account , income , liquidation
+amount, Commissioner, environmental restoration account, income, liquidation
 
 <details><summary>Amendment history</summary>
 
@@ -27016,7 +27109,7 @@ The Commissioner must not give a refund or make a transfer under any of sections
 - (a) $1,000; and
 - (b) the balance in the person's environmental restoration account on the date on which the refund or transfer is made.
 
-Commissioner , environmental restoration account
+Commissioner, environmental restoration account
 
 <details><summary>Amendment history</summary>
 
@@ -27030,7 +27123,7 @@ Commissioner , environmental restoration account
 
 Each refund to a person is treated as coming from the total amount in the person's environmental restoration account in the order in which the person made the payments into the account.
 
-amount , environmental restoration account
+amount, environmental restoration account
 
 <details><summary>Amendment history</summary>
 
@@ -27050,7 +27143,7 @@ If an amalgamating company with an environmental restoration account ceases to e
   - (ii) made from the amalgamated company's environmental restoration account the transfers that the amalgamating company made before the amalgamation from the amalgamating company's environmental restoration account; and
   - (iii) received from the amalgamated company's environmental restoration account the refunds that the amalgamating company received before the amalgamation from the amalgamating company's environmental restoration account.
 
-amalgamated company , amalgamating company , amalgamation , environmental restoration account , income year
+amalgamated company, amalgamating company, amalgamation, environmental restoration account, income year
 
 <details><summary>Amendment history</summary>
 
@@ -27081,7 +27174,7 @@ amalgamated company , amalgamating company , amalgamation , environmental restor
 
 (4) If the nominated company relies on the audited consolidated financial statements for the consolidated group, the consolidated figures for the anticipated liabilities and incurred expenditure of the consolidated group are attributed to the members on the basis of the individual obligations of the members to incur expenditure of a type listed in schedule 6B, part [B](#DLM277639) (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in schedule 6B, part [C](#DLM277641).
 
-consolidated group , environmental restoration account , nominated company
+consolidated group, environmental restoration account, nominated company
 
 <details><summary>Amendment history</summary>
 
@@ -27134,7 +27227,7 @@ level increase + (year x 0.2 x initial level) – contents.
 - (c) **initial level** is the maximum account balance for the 2005-06 income year:
 - (d) **contents** is the amount in the environmental restoration account at the end of the income year.
 
-amount , business , environmental restoration account , income year , maximum payment
+amount, business, environmental restoration account, income year, maximum payment
 
 <details><summary>Amendment history</summary>
 
@@ -27170,7 +27263,7 @@ amount , business , environmental restoration account , income year , maximum pa
 
 (3) In this subpart, **environmental restoration account**, for a person, means the account that the Commissioner keeps in the person's name under section [EK 4](#DLM257637).
 
-business , Commissioner , environmental restoration account , income tax , income year , taxable income
+business, Commissioner, environmental restoration account, income tax, income year, taxable income
 
 <details><summary>Amendment history</summary>
 
@@ -27208,9 +27301,9 @@ business , Commissioner , environmental restoration account , income tax , incom
 - (b) to require the parties to a financial arrangement to disregard any distinction between capital and revenue amounts; and
 - (c) to require a party to a financial arrangement to calculate a base price adjustment when the rights and obligations of the party under the arrangement cease.
 
-amount , financial arrangement , financial arrangements rules , income
+amount, financial arrangement, financial arrangements rules, income
 
-1994 No 164 ss EH 20, OB 1 **accrual rules**
+1994 No 164 ss EH 20, OB 1**accrual rules**
 
 <a id="DLM257927"></a>
 
@@ -27234,7 +27327,7 @@ amount , financial arrangement , financial arrangements rules , income
 - (h) petroleum development expenditure:
 - (i) petroleum exploration expenditure.
 
-bloodstock , film , film production expenditure , film right , financial arrangement , financial arrangements rules , income , low-turnover trader , petroleum development expenditure , petroleum exploration expenditure , revenue account property , trading stock
+bloodstock, film, film production expenditure, film right, financial arrangement, financial arrangements rules, income, low-turnover trader, petroleum development expenditure, petroleum exploration expenditure, revenue account property, trading stock
 
 1994 No 164 s EH 26
 
@@ -27277,7 +27370,7 @@ bloodstock , film , film production expenditure , film right , financial arrange
 - (a) an excepted financial arrangement that ceases to be an excepted financial arrangement through the operation of section [EW 7](#DLM257950) is a financial arrangement:
 - (b) an excepted financial arrangement that ceases to be an excepted financial arrangement for a party through the operation of section [EW 8](#DLM257952) is a financial arrangement for the party.
 
-consideration , excepted financial arrangement , financial arrangement , legal defeasance , money
+consideration, excepted financial arrangement, financial arrangement, legal defeasance, money
 
 1994 No 164 ss EH 22, EH 24(2)
 
@@ -27304,7 +27397,7 @@ consideration , excepted financial arrangement , financial arrangement , legal d
 
 (3) An excepted financial arrangement is not a financial arrangement. The relationship between financial arrangements and excepted financial arrangements is dealt with in section [EW 6](#DLM257948).
 
-excepted financial arrangement , financial arrangement , legal defeasance
+excepted financial arrangement, financial arrangement, legal defeasance
 
 1994 No 164 s [EH 22(2)-(4)](#DLM256312)
 
@@ -27451,7 +27544,7 @@ excepted financial arrangement , financial arrangement , legal defeasance
 
 (23) A variable principal debt instrument is an excepted financial arrangement, except for a party who makes an election under section [EW 8](#DLM257952), if the total value on every day in an income year of all variable principal debt instruments to which a person is a party is $50,000 or less.
 
-agreement for the sale and purchase of property or services , arrangement , bloodstock , cash basis person , ETS unit , excepted financial arrangement , farmout arrangement , finance lease , group investment fund , hire purchase agreement , income year , insurance contract , lease , New Zealand , New Zealand resident , non-resident , property , share , share-lending arrangement , short-term agreement for the sale and purchase of property or services , short-term option , specified preference shares , superannuation scheme , transitional resident , variable principal debt instrument , withdrawable share
+agreement for the sale and purchase of property or services, arrangement, bloodstock, cash basis person, ETS unit, excepted financial arrangement, farmout arrangement, finance lease, group investment fund, hire purchase agreement, income year, insurance contract, lease, New Zealand, New Zealand resident, non-resident, property, share, share-lending arrangement, short-term agreement for the sale and purchase of property or services, short-term option, specified preference shares, superannuation scheme, transitional resident, variable principal debt instrument, withdrawable share
 
 1994 No 164 s EH 24
 
@@ -27488,7 +27581,7 @@ agreement for the sale and purchase of property or services , arrangement , bloo
 
 (3) If an excepted financial arrangement described in any of section [EW 5(16) to (23)](#DLM257937) is part of a financial arrangement, an amount solely attributable to the excepted financial arrangement is an amount taken into account under the financial arrangements rules.
 
-amount , excepted financial arrangement , financial arrangement , financial arrangements rules , income
+amount, excepted financial arrangement, financial arrangement, financial arrangements rules, income
 
 1994 No 164 ss [EH 22(4)](#DLM256312), EH 23
 
@@ -27507,7 +27600,7 @@ amount , excepted financial arrangement , financial arrangement , financial arra
 - (a) it ceases to be an excepted financial arrangement for the person; and
 - (b) the person becomes a party to a financial arrangement.
 
-excepted financial arrangement , financial arrangement
+excepted financial arrangement, financial arrangement
 
 1994 No 164 s [EH 24(3)](#DLM256312)
 
@@ -27539,7 +27632,7 @@ excepted financial arrangement , financial arrangement
 
 (5) The revocation applies to financial arrangements the person enters into after the income year in which the notice is given.
 
-Commissioner , excepted financial arrangement , financial arrangement , financial arrangements rules , income , income year , notice , return of income , short-term agreement for the sale and purchase of property or services
+Commissioner, excepted financial arrangement, financial arrangement, financial arrangements rules, income, income year, notice, return of income, short-term agreement for the sale and purchase of property or services
 
 1994 No 164 s EH 25
 
@@ -27568,7 +27661,7 @@ Commissioner , excepted financial arrangement , financial arrangement , financia
 - (a) the person is a trustee for a settlor who is resident in New Zealand; and
 - (b) the trustee is not a person to whom section [HH 4(3)](#DLM264317) and [(6)](#DLM264317) (Trustee income) apply.
 
-financial arrangement , financial arrangements rules , fixed establishment , income , New Zealand , resident in New Zealand , trustee
+financial arrangement, financial arrangements rules, fixed establishment, income, New Zealand, resident in New Zealand, trustee
 
 1994 No 164 s EH 21(1), (3)-(5)
 
@@ -27611,7 +27704,7 @@ financial arrangement , financial arrangements rules , fixed establishment , inc
 - (b) they enter into it under a binding contract entered into before 20 May 1999; and
 - (c) it is transferred under a relationship agreement on or after 20 May 1999.
 
-financial arrangement , financial arrangements rules , matrimonial agreement
+financial arrangement, financial arrangements rules, matrimonial agreement
 
 1994 No 164 s EH 19
 
@@ -27635,7 +27728,7 @@ The financial arrangements rules do not apply to—
 - (c) interest paid by the Commissioner under Part [7](../1994/166-tax-administration-act-1994.md#DLM354985) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) for an overpayment of income tax:
 - (d) interest payable to the Commissioner under Part [7](../1994/166-tax-administration-act-1994.md#DLM354985) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) for an underpayment of income tax.
 
-Commissioner , financial arrangements rules , income tax , interest , non-resident withholding income , pay , resident withholding income
+Commissioner, financial arrangements rules, income tax, interest, non-resident withholding income, pay, resident withholding income
 
 1994 No 164 s [EH 21(2)](#DLM256309)
 
@@ -27653,7 +27746,7 @@ Commissioner , financial arrangements rules , income tax , interest , non-reside
 
 A party to a financial arrangement must use 1 of the spreading methods to calculate an amount of income or expenditure under the arrangement for each income year over the arrangement's term, and to allocate it to the income year, unless section [EW 13](#DLM257969) applies.
 
-amount , financial arrangement , income , income year , spreading method
+amount, financial arrangement, income, income year, spreading method
 
 1994 No 164 s [EH 33(1)](#DLM256339)
 
@@ -27676,7 +27769,7 @@ amount , financial arrangement , income , income year , spreading method
 
 (3) A cash basis person is not required to use any of the spreading methods, but may choose to do so under section [EW 61](#DLM258514).
 
-cash basis person , financial arrangement , income year , spreading method , trustee
+cash basis person, financial arrangement, income year, spreading method, trustee
 
 1994 No 164 s EH 33(1), (4)
 
@@ -27707,7 +27800,7 @@ cash basis person , financial arrangement , income year , spreading method , tru
 - (a) income, under section [CC 3](#DLM246141) (Financial arrangements), derived by the person in the income year; or
 - (b) expenditure incurred by the person in the income year.
 
-amount , financial arrangement , IFRS taxpayer method , income , income year , spreading method
+amount, financial arrangement, IFRS taxpayer method, income, income year, spreading method
 
 1994 No 164 s EH 33
 
@@ -27730,10 +27823,10 @@ amount , financial arrangement , IFRS taxpayer method , income , income year , s
 
 - (a) all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring—
   - (i) non-contingent fees, if the relevant method is not the IFRS method described in [section EW 15C](#DLM1278171):
-  - (ii) non-integral fees, if the relevant method is the IFRS method described in [section EW 15C](#DLM1278171) or the equity-free fair value method in [section EW 15E](#DLM1278177); and
+  - (ii) non-integral fees, if the relevant method is the IFRS method described in [section EW 15C](#DLM1278171)or the equity-free fair value method in [section EW 15E](#DLM1278177); and
 - (b) all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring—
   - (i) non-contingent fees, if the relevant method is not the IFRS method described in [section EW 15C](#DLM1278171):
-  - (ii) non-integral fees, if the relevant method is the IFRS method described in [section EW 15C](#DLM1278171) or the equity-free fair value method in [section EW 15E](#DLM1278177); and
+  - (ii) non-integral fees, if the relevant method is the IFRS method described in [section EW 15C](#DLM1278171)or the equity-free fair value method in [section EW 15E](#DLM1278177); and
 - (c) all amounts that have been remitted, and all amounts that are to be remitted, by the person under the financial arrangement; and
 - (d) all amounts that would have been payable to the person under the financial arrangement if the amounts had not been remitted by law.
 
@@ -27741,7 +27834,7 @@ amount , financial arrangement , IFRS taxpayer method , income , income year , s
 
 (2) If any of sections [EW 32 to EW 49](#DLM258116) applies, the consideration referred to in subsection [(1)(a)](#DLM257973) and [(b)](#DLM257973) is adjusted under the relevant section.
 
-amount , consideration , financial arrangement , income , non-contingent fee , non-integral fee , spreading method
+amount, consideration, financial arrangement, income, non-contingent fee, non-integral fee, spreading method
 
 1994 No 164 ss EH 33(2), [EH 48(1)](#DLM256902)
 
@@ -27829,7 +27922,7 @@ amount , consideration , financial arrangement , income , non-contingent fee , n
 
 (7) In this section, **equity instrument** has the same meaning as in NZIAS 32.
 
-equity instrument , financial arrangement , financial arrangements rules , financial statements , IFRS , IFRS taxpayer method , income year , NZIAS 17 , NZIAS 32
+equity instrument, financial arrangement, financial arrangements rules, financial statements, IFRS, IFRS taxpayer method, income year, NZIAS 17, NZIAS 32
 
 <details><summary>Amendment history</summary>
 
@@ -27882,7 +27975,7 @@ equity instrument , financial arrangement , financial arrangements rules , finan
 - (a) for a financial arrangement accounted for using the fair value method, the movement in fair value due to the decline in credit quality of the arrangement:
 - (b) for a financial arrangement not accounted for using the fair value method, credit impairment adjustments made under IFRSs.
 
-amount , Commissioner , derivative instrument , fair value method , financial arrangement , IFRS , impaired credit adjustment , income year , NZIAS 23
+amount, Commissioner, derivative instrument, fair value method, financial arrangement, IFRS, impaired credit adjustment, income year, NZIAS 23
 
 <details><summary>Amendment history</summary>
 
@@ -27937,7 +28030,7 @@ amount , Commissioner , derivative instrument , fair value method , financial ar
   - (iii) the election is in writing; and
   - (iv) the election is for *Determination G9C* or *Determination G14B*.
 
-amount , Commissioner , fair value method , financial arrangement , financial arrangements rules , forward contract , group of companies , IFRS
+amount, Commissioner, fair value method, financial arrangement, financial arrangements rules, forward contract, group of companies, IFRS
 
 <details><summary>Amendment history</summary>
 
@@ -27984,7 +28077,7 @@ amount , Commissioner , fair value method , financial arrangement , financial ar
 
 (4) *\[Repealed\]*
 
-amount , associated person , Commissioner , derivative instrument , fair value method , financial arrangement , financial arrangements rules , IFRS , IFRS taxpayer method , income year , NZIAS 39 , tax year
+amount, associated person, Commissioner, derivative instrument, fair value method, financial arrangement, financial arrangements rules, IFRS, IFRS taxpayer method, income year, NZIAS 39, tax year
 
 <details><summary>Amendment history</summary>
 
@@ -28017,7 +28110,7 @@ amount , associated person , Commissioner , derivative instrument , fair value m
 - (c) results in the allocation to each income year of amounts that are not materially different from those that would have been allocated using the yield to maturity method; and
 - (d) is also used by the person for financial reporting purposes for financial arrangements that are the same as, or similar to, the arrangements (although section [EW 23](#DLM257990) may apply if the alternative is not used in this way).
 
-amount , financial arrangement , IFRS taxpayer method , income year
+amount, financial arrangement, IFRS taxpayer method, income year
 
 1994 No 164 s EH 34
 
@@ -28058,7 +28151,7 @@ $1,500,000 or less on every day in the income year; and
 
 (3) The Governor-General may make an Order in Council increasing the sum specified in subsection [(1)](#DLM257977).
 
-amount , financial arrangement , financial arrangements rules , fixed principal financial arrangement , IFRS taxpayer method , income year , old financial arrangements rules , variable principal debt instrument
+amount, financial arrangement, financial arrangements rules, fixed principal financial arrangement, IFRS taxpayer method, income year, old financial arrangements rules, variable principal debt instrument
 
 1994 No 164 ss EH 35(1), (5), (6), EH 58
 
@@ -28095,7 +28188,7 @@ amount , financial arrangement , financial arrangements rules , fixed principal 
 
 (2) Section [22A(1)](../1994/166-tax-administration-act-1994.md#DLM350707) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) applies to a person to whom subsection [(1)(c)(ii)](#DLM257980) applies.
 
-associated person , business , Commissioner , financial arrangement , forward contract , futures contract , IFRS taxpayer method
+associated person, business, Commissioner, financial arrangement, forward contract, futures contract, IFRS taxpayer method
 
 1994 No 164 s EH 36(1)-(3)
 
@@ -28113,7 +28206,7 @@ associated person , business , Commissioner , financial arrangement , forward co
 
 A person who is not required to use the IFRS taxpayer method and who may use the yield to maturity method or an alternative, the straight-line method, or a market valuation method for a financial arrangement may choose to use whichever of those methods the person can use for the arrangement.
 
-financial arrangement , IFRS taxpayer method , spreading method
+financial arrangement, IFRS taxpayer method, spreading method
 
 1994 No 164 ss EH 34(1), EH 35(1), (2), EH 36(3)
 
@@ -28153,7 +28246,7 @@ financial arrangement , IFRS taxpayer method , spreading method
 - (e) the alternative results in the allocation to each income year of amounts that are not materially different from those that would have been allocated using the determination method; and
 - (f) the alternative is also used by the person for financial reporting purposes for financial arrangements that are the same as, or similar to, the arrangements (although section [EW 23](#DLM257990) may apply if the alternative is not used in this way).
 
-amount , Commissioner , financial arrangement , IFRS taxpayer method
+amount, Commissioner, financial arrangement, IFRS taxpayer method
 
 1994 No 164 ss EH 37, EH 38
 
@@ -28182,7 +28275,7 @@ A person who is a party to a financial arrangement may use a financial reporting
 - (f) the method is also used by the person for financial reporting purposes for financial arrangements that are the same as, or similar to, the arrangement (although [section EW 23](#DLM257990) may apply if the method is not used in this way); and
 - (g) the method allocates a reasonable amount to each income year over the financial arrangement's term.
 
-amount , Commissioner , financial arrangement , IFRS taxpayer method , income year
+amount, Commissioner, financial arrangement, IFRS taxpayer method, income year
 
 <details><summary>Amendment history</summary>
 
@@ -28206,7 +28299,7 @@ A person who is a party to a financial arrangement may use a default method if�
 - (e) the method conforms with commercially acceptable practice; and
 - (f) the method allocates a reasonable amount to each income year over the financial arrangement's term.
 
-amount , financial arrangement , income , income year
+amount, financial arrangement, income, income year
 
 1994 No 164 s EH 40
 
@@ -28243,7 +28336,7 @@ amount , financial arrangement , income , income year
 
 (4) This section is modified by [section EZ 50](#DLM1289419) (Transitional rule for IFRS financial reporting method).
 
-Commissioner , financial arrangement , financial arrangements rules , income year , notice , tax avoidance
+Commissioner, financial arrangement, financial arrangements rules, income year, notice, tax avoidance
 
 1994 No 164 s EH 42
 
@@ -28278,7 +28371,7 @@ Commissioner , financial arrangement , financial arrangements rules , income yea
 
 (3) Section [EW 26](#DLM257996) sets out the circumstances in which a person may change their spreading method.
 
-financial arrangement , IFRS taxpayer method , income year , spreading method
+financial arrangement, IFRS taxpayer method, income year, spreading method
 
 1994 No 164 s EH 41
 
@@ -28317,7 +28410,7 @@ financial arrangement , IFRS taxpayer method , income year , spreading method
 
 (5) The Governor-General may make an Order in Council under section [EW 17(3)](#DLM257977) increasing the sum specified in subsection [(3)](#DLM257994).
 
-financial arrangement , income year
+financial arrangement, income year
 
 1994 No 164 ss EH 35(3), (4), EH 36(4), EH 58
 
@@ -28347,7 +28440,7 @@ financial arrangement , income year
 
 (4) Despite subsection (3) of this section, [sections EW 26(3)](#DLM257996), (4), and [EW 27](#DLM257999) are not treated as applying as described, if the old specific individual method changed from is the fair value method under the IFRS method described in [section EW 15C](#DLM1278171). Instead, [section EW 29(13)](#DLM258105) applies.
 
-fair value method , financial arrangement , IFRS , IFRS taxpayer method , income year
+fair value method, financial arrangement, IFRS, IFRS taxpayer method, income year
 
 <details><summary>Amendment history</summary>
 
@@ -28396,7 +28489,7 @@ fair value method , financial arrangement , IFRS , IFRS taxpayer method , income
 - (a) starting to use or ceasing to use IFRSs to prepare financial statements at the same time as starting to use or ceasing to use the IFRS taxpayer method:
 - (b) starting to use, for the first time, the IFRS taxpayer method for a financial arrangement.
 
-Commissioner , fair value method , financial arrangement , financial statements , IFRS , income , income tax liability , income year , sound commercial reason , spreading method
+Commissioner, fair value method, financial arrangement, financial statements, IFRS, income, income tax liability, income year, sound commercial reason, spreading method
 
 1994 No 164 ss EH 35(3)(b), EH 36(4), EH 43(1), (2), EH 44(3), (4)
 
@@ -28460,7 +28553,7 @@ income (new method) – expenditure (new method) – income (old method) + expen
 
 (8) Expenditure (old method) is expenditure incurred by the person under the financial arrangement in previous income years.
 
-amount , financial arrangement , income , income year , spreading method
+amount, financial arrangement, income, income year, spreading method
 
 1994 No 164 s EH 44(1)-(3)
 
@@ -28535,7 +28628,7 @@ financial arrangement
 
 (13) *\[Repealed\]*
 
-amount , associated person , business , consideration , fair value method , financial arrangement , fixed establishment , legal defeasance , maturity , New Zealand , New Zealand resident
+amount, associated person, business, consideration, fair value method, financial arrangement, fixed establishment, legal defeasance, maturity, New Zealand, New Zealand resident
 
 1994 No 164 s EH 45
 
@@ -28584,7 +28677,7 @@ amount , associated person , business , consideration , fair value method , fina
 - (a) their rights under the arrangement are the subject of an absolute assignment; and
 - (b) some or all of the consideration for the assignment is deferred.
 
-business , cash basis person , consideration , financial arrangement , fixed establishment , income year , legal defeasance , money , New Zealand , New Zealand resident
+business, cash basis person, consideration, financial arrangement, fixed establishment, income year, legal defeasance, money, New Zealand, New Zealand resident
 
 1994 No 164 s EH 46
 
@@ -28648,7 +28741,7 @@ consideration – income + expenditure + amount remitted.
 - (a) by the person; or
 - (b) by law.
 
-amount , consideration , deduction , dividend , financial arrangement , income , income year , non-contingent fee , non-integral fee
+amount, consideration, deduction, dividend, financial arrangement, income, income year, non-contingent fee, non-integral fee
 
 1994 No 164 ss EH 47, EH 48(1)
 
@@ -28704,7 +28797,7 @@ amount , consideration , deduction , dividend , financial arrangement , income ,
 
 (7) This section does not apply if the agreement, option, or lease has lapsed or does not proceed.
 
-agreement for the sale and purchase of property or services , amount , Commissioner , consideration , finance lease , financial arrangement , hire purchase agreement , property , right , specified option
+agreement for the sale and purchase of property or services, amount, Commissioner, consideration, finance lease, financial arrangement, hire purchase agreement, property, right, specified option
 
 1994 No 164 s EH 48(2)-(4)
 
@@ -28727,7 +28820,7 @@ agreement for the sale and purchase of property or services , amount , Commissio
 
 (2) The consideration for a hire purchase agreement or a finance lease includes expenditure or loss incurred by the lessor in preparing and installing the hire purchase asset or personal property lease asset for use to the extent to which it is not taken into account under section [EW 32](#DLM258116).
 
-consideration , finance lease , hire purchase agreement , hire purchase asset , lessor , personal property lease asset
+consideration, finance lease, hire purchase agreement, hire purchase asset, lessor, personal property lease asset
 
 1994 No 164 s EH 48(5)
 
@@ -28759,7 +28852,7 @@ consideration , finance lease , hire purchase agreement , hire purchase asset , 
   - (ii) if that date is uncertain on the date on which the parties enter into the financial arrangement, the date on which the parties reasonably expect, when entering into the arrangement, that final payment will be made; or
 - (c) an exchange rate approved by the Commissioner for this subsection in the circumstances applicable to the party in a determination under section [90AC(1)(k)](../1994/166-tax-administration-act-1994.md#DLM353362) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-Commissioner , consideration , financial arrangement , income year , New Zealand , property , right , year
+Commissioner, consideration, financial arrangement, income year, New Zealand, property, right, year
 
 1994 No 164 s OB 7
 
@@ -28775,7 +28868,7 @@ Commissioner , consideration , financial arrangement , income year , New Zealand
 
 (2) The person is treated as having acquired or disposed of the property for a value determined by applying section [EW 32(2)](#DLM258116).
 
-consideration , deduction , financial arrangement , financial arrangements rules , income , property
+consideration, deduction, financial arrangement, financial arrangements rules, income, property
 
 1994 No 164 s EH 26(2), (3)
 
@@ -28801,7 +28894,7 @@ consideration , deduction , financial arrangement , financial arrangements rules
 
 (2) The person is treated as having disposed of their accrued entitlement immediately before the situation arose and as having been paid the market value that the accrued entitlement had at that time.
 
-accrued entitlement , business , consideration , excepted financial arrangement , financial arrangement , fixed establishment , New Zealand , resident in New Zealand
+accrued entitlement, business, consideration, excepted financial arrangement, financial arrangement, fixed establishment, New Zealand, resident in New Zealand
 
 1994 No 164 ss EH 45(5)(a), EH 50(1), (2)
 
@@ -28831,7 +28924,7 @@ accrued entitlement , business , consideration , excepted financial arrangement 
 
 (2) The person is treated as having assumed the accrued obligation immediately after the situation arose and as having been paid the market value that a contract to assume the obligation had at that time.
 
-accrued obligation , business , consideration , excepted financial arrangement , financial arrangement , fixed establishment , New Zealand , New Zealand resident , non-resident , transitional resident
+accrued obligation, business, consideration, excepted financial arrangement, financial arrangement, fixed establishment, New Zealand, New Zealand resident, non-resident, transitional resident
 
 1994 No 164 ss EH 24(3), EH 50(1A), (2)
 
@@ -28864,7 +28957,7 @@ accrued obligation , business , consideration , excepted financial arrangement ,
 
 (2) The person is treated as having been paid the market value that the accrued entitlement had on the date of the disposal.
 
-accrued entitlement , consideration , financial arrangement
+accrued entitlement, consideration, financial arrangement
 
 1994 No 164 s EH 49(1)
 
@@ -28907,7 +29000,7 @@ accrued entitlement , consideration , financial arrangement
 
 (3) The person is treated as having been paid the market value that the accrued entitlement had on the date of the disposal, as if the consideration had not been affected by a factor described in subsection [(1)(d)](#DLM258141).
 
-accrued entitlement , associated person , business , consideration , financial arrangement
+accrued entitlement, associated person, business, consideration, financial arrangement
 
 1994 No 164 s EH 49(3)-(5)
 
@@ -28933,7 +29026,7 @@ accrued entitlement , associated person , business , consideration , financial a
 
 (2) The person is treated as having been relieved of the accrued obligation immediately before the situation arose and as having paid the market value that a contract to assume the obligation had at that time.
 
-accrued obligation , business , consideration , excepted financial arrangement , financial arrangement , fixed establishment , New Zealand , resident in New Zealand
+accrued obligation, business, consideration, excepted financial arrangement, financial arrangement, fixed establishment, New Zealand, resident in New Zealand
 
 1994 No 164 ss EH 45(5)(a), EH 50(1), (2)
 
@@ -28963,7 +29056,7 @@ accrued obligation , business , consideration , excepted financial arrangement ,
 
 (2) The person is treated as having acquired the accrued entitlement immediately after the situation arose and as having paid the market value that the accrued entitlement had at that time.
 
-accrued entitlement , business , consideration , excepted financial arrangement , financial arrangement , fixed establishment , New Zealand , New Zealand resident , non-resident , transitional resident
+accrued entitlement, business, consideration, excepted financial arrangement, financial arrangement, fixed establishment, New Zealand, New Zealand resident, non-resident, transitional resident
 
 1994 No 164 ss EH 24(3)(c), EH 50(1A), (2)
 
@@ -28995,7 +29088,7 @@ accrued entitlement , business , consideration , excepted financial arrangement 
 
 (2) The person is treated as having paid the market value that the entitlement had on the date of the acquisition.
 
-consideration , financial arrangement
+consideration, financial arrangement
 
 1994 No 164 s EH 49(1)
 
@@ -29040,7 +29133,7 @@ consideration , financial arrangement
 
 (5) The debtor is treated as having paid the creditor the amount that the person associated with the debtor pays the creditor.
 
-amount , associated person , consideration
+amount, associated person, consideration
 
 1994 No 164 ss EH 48(6), EH 53
 
@@ -29078,13 +29171,81 @@ amount , associated person , consideration
 
 (4) The debtor is treated as having paid the debt on the date on which the creditor forgives it.
 
-amount , consideration , income
+amount, consideration, income
 
 1994 No 164 s EH 52(1)
 
 <details><summary>Amendment history</summary>
 
 - Subsection (2)(b)(i) was amended, as from 21 December 2004, by section [270](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327263) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “:” for “; or”.
+
+</details>
+
+<a id="DLM7216309"></a>
+
+#### EW 46B Consideration when debt forgiven within economic group
+
+**When this section applies**
+
+(1) This section applies to the extent to which an amount of debt is forgiven and—
+
+- (a) the creditor is a member of the same wholly-owned group of companies as the debtor and the debtor is a New Zealand resident company:
+- (b) the creditor is a member of the same wholly-owned group of companies as the debtor and, for the debtor, a group of persons who are New Zealand resident companies (the **NZ group**) hold, before [section OD 3](#DLM276588) or [OD 4](#DLM276589) (which relate to measurement of voting interests and market value interests) is applied to the NZ group in relation to their interests,—
+  - (i) common voting interests that add up to 100%; and
+  - (ii) if a market value circumstance exists for a company that is part of a group of companies to which the debtor belongs, common market value interests that add up to 100%:
+- (c) if the debtor is a company, the creditor is not a member of the same wholly-owned group of companies as the debtor and the creditor has ownership interests or, as applicable, market value interests in the debtor:
+- (d) if the debtor is a partnership, the creditor has a partner’s interest in the income of the debtor:
+- (e) if the debtor is a look-through company, the creditor has an effective look-through interest in the debtor.
+
+**Some points about this section**
+
+(2) For the purposes of this section,—
+
+- (a) the means by which an amount of debt is forgiven is immaterial:
+- (b) a group of natural persons (the **single creditor group**) who are creditors or who have interests in the debtor are treated as one creditor holding the total debts and interests of the single creditor group, if each person has natural love and affection for the others. However, a trust may join the single creditor group if—
+  - (i) the trust was established mainly to benefit a natural person for whom each person of the single creditor group has natural love and affection; and
+  - (ii) the amount given by dividing the amount that the trust forgives the debtor by the trust’s proportional ownership ratio is less than the amount given by dividing the amount that the single creditor group forgives the debtor by the group’s proportional ownership ratio (*for example*: $100 forgiven by the trust ÷ 40% ownership is greater than $100 forgiven by group ÷ 50% ownership, so the trust may not join the group, even if the required natural love and affection exists):
+- (c) a group of persons (the **single corporate creditor group**) that are creditors or that have interests in the debtor are treated as 1 creditor holding the total debts and interests of the single corporate creditor group, if—
+  - (i) each person is a member of the same wholly-owned group of companies; and
+  - (ii) the debtor is not a member of the wholly-owned group of companies.
+
+**When this section does not apply**
+
+(3) This section does not apply if—
+
+- (a) the creditor and debtor are members of the same wholly-owned group of companies; and
+- (b) the creditor is a non-resident; and
+- (c) the debt has been held by a person that is not a member of the wholly-owned group of companies.
+
+**Consideration: debtor**
+
+(4) The debtor is treated as having paid the amount of debt on the date on which the creditor forgives it, if—
+
+- (a) the relevant debt, creditor, and debtor are described in subsection (1)(a) or (b):
+- (b) the proportional debt ratio for the amount equals the proportional ownership ratio.
+
+**Consideration: creditor**
+
+(5) The creditor is treated as having been paid the amount of debt on the date on which the creditor forgives it, if—
+
+- (a) the relevant debt, creditor, and debtor are described in subsection (1)(a) or (b):
+- (b) the proportional debt ratio for the amount equals the proportional ownership ratio.
+
+**Some definitions**
+
+(6) For the purposes of this section,—
+
+**nominal shares** are shares held by the trustee of a share purchase scheme, or employees or former employees of the debtor, if the total of those shares represent voting interests in the debtor that add up to no more than 3%, or, as applicable, market value interests in the company that add up to no more than 3%
+
+**proportional debt ratio** means, for a creditor and an amount of debt, the percentage that the creditor’s amount bears to the total amounts of debt to which this section applies forgiven at the time the creditor’s debt is forgiven
+
+**proportional ownership ratio** means the creditor’s percentage of the ownership interests or, as applicable, market value interests, total partner’s interests, or total effective look-through interests for the debtor, ignoring nominal shares.
+
+amount, consideration, employee, group of persons, income, look-through company, look-through interestmarket value interest, New Zealand resident, nominal share, non-resident, partner’s interestspartnership, pay, proportional debt ratio, proportional ownership ratio, share, trustee, voting interest, wholly-owned group of companies
+
+<details><summary>Amendment history</summary>
+
+- Section EW 46B: inserted (with effect on 1 April 2006), on 30 March 2017, by [section 391(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030649) (and see [section 391(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030649)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -29118,7 +29279,7 @@ amount , consideration , income
 
 (4) The person is treated as having paid the amount owing on the date on which they are released from the obligation to pay it.
 
-amount , consideration , financial arrangement , Inland Revenue Acts , New Zealand
+amount, consideration, financial arrangement, Inland Revenue Acts, New Zealand
 
 1994 No 164 ss EH 51, EH 59
 
@@ -29189,7 +29350,7 @@ remitted amount - current loss - available loss - other loss.
 
 (5) The Commissioner must give to the associated person a written notice of a determination under subsection [(4)(d)](#DLM258166).
 
-business , deduction , diminished value , income , income year , qualifying event
+business, deduction, diminished value, income, income year, qualifying event
 
 <details><summary>Amendment history</summary>
 
@@ -29217,7 +29378,7 @@ business , deduction , diminished value , income , income year , qualifying even
 - (a) the amounts received from the original debtor; and
 - (b) the amounts received from the person required to meet the remaining obligations.
 
-amount , consideration , financial arrangement , legal defeasance , money
+amount, consideration, financial arrangement, legal defeasance, money
 
 1994 No 164 s EH 48(1), (7)
 
@@ -29242,7 +29403,7 @@ amount , consideration , financial arrangement , legal defeasance , money
 
 (2) A person is treated as having been paid, at the end of the first income year for which the replacement method is used for the financial arrangement, an amount of consideration equal to the financial arrangement's market value on that date.
 
-amount , consideration , fair value method , financial arrangement
+amount, consideration, fair value method, financial arrangement
 
 <details><summary>Amendment history</summary>
 
@@ -29270,7 +29431,7 @@ amount , consideration , fair value method , financial arrangement
 
 (2) The consideration is the amount determined under the relevant provision.
 
-amount , consideration
+amount, consideration
 
 1994 No 164 s EH 48(1)
 
@@ -29312,7 +29473,7 @@ amount , consideration
 - (a) income, under section [CC 3(1)](#DLM246141) (Financial arrangements), of the person associated with the debtor; and
 - (b) a deduction that the debtor is allowed under section [DB 10(1)](#DLM245903) (Repayment of debt sold at discount to associate of debtor).
 
-amount , associated person , deduction , income
+amount, associated person, deduction, income
 
 1994 No 164 s EH 53
 
@@ -29374,7 +29535,7 @@ amount , associated person , deduction , income
 
 (7) Section [22B](../1994/166-tax-administration-act-1994.md#DLM350712) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) applies to a trustee to whom this section applies.
 
-amount , beneficiary income , distribution , income , income year , trustee
+amount, beneficiary income, distribution, income, income year, trustee
 
 1994 No 164 s EH 52
 
@@ -29398,7 +29559,7 @@ amount , beneficiary income , distribution , income , income year , trustee
 
 (4) The person is allowed a deduction no greater than the amount of the security payment.
 
-amount , deduction , security payment
+amount, deduction, security payment
 
 1994 No 164 s EH 55
 
@@ -29436,7 +29597,7 @@ amount , deduction , security payment
 - (a) the identical share is the share that the person acquired under the original financial arrangement; and
 - (b) the person continued to own the identical share until the time that the person acquired the replacement share.
 
-financial arrangement , financial arrangements rules , identical share , original share , share , share-lending arrangement , share supplier , share user
+financial arrangement, financial arrangements rules, identical share, original share, share, share-lending arrangement, share supplier, share user
 
 <details><summary>Amendment history</summary>
 
@@ -29487,7 +29648,7 @@ financial arrangement , financial arrangements rules , identical share , origina
 
 (6) The second step the person takes is to calculate the income tax liability for each income year using the income or expenditure calculated under subsections [(4)](#DLM258194) and [(5)](#DLM258194) in substitution for the income or expenditure previously calculated for the financial arrangement for each income year.
 
-amount , associated person , Commissioner , consideration , financial arrangement , financial arrangements rules , income , income tax liability , income year , prescribed
+amount, associated person, Commissioner, consideration, financial arrangement, financial arrangements rules, income, income tax liability, income year, prescribed
 
 1994 No 164 s EH 57
 
@@ -29508,7 +29669,7 @@ amount , associated person , Commissioner , consideration , financial arrangemen
 
 (2) A natural person may be excluded under section [EW 59](#DLM258510) from being a cash basis person for a class of financial arrangements.
 
-cash basis person , Commissioner , financial arrangement , trustee
+cash basis person, Commissioner, financial arrangement, trustee
 
 1994 No 164 ss EH 27, EH 29
 
@@ -29530,7 +29691,7 @@ cash basis person , Commissioner , financial arrangement , trustee
 
 (2) The fact that a cash basis person does not use any of the spreading methods for the financial arrangement does not excuse them from the requirement to calculate a base price adjustment when any of section [EW 29(1) to (13)](#DLM258105) applies to them.
 
-cash basis person , financial arrangement , spreading method
+cash basis person, financial arrangement, spreading method
 
 1994 No 164 ss EH 33(4)(a), EH 45(1)
 
@@ -29556,7 +29717,7 @@ cash basis person , financial arrangement , spreading method
 
 (3) The Governor-General may make an Order in Council increasing a sum specified in any of section [EW 57(1) to (3)](#DLM258504).
 
-cash basis person , financial arrangement , income , income year , trustee
+cash basis person, financial arrangement, income, income year, trustee
 
 1994 No 164 ss EH 27, EH 58
 
@@ -29614,7 +29775,7 @@ cash basis person , financial arrangement , income , income year , trustee
 - (b) the straight-line method, whether or not the person may use it, or has chosen to use it, for their financial arrangement; or
 - (c) an alternative method approved by the Commissioner.
 
-absolute value , amount , cash basis person , Commissioner , financial arrangement , fixed principal financial arrangement , income , income year , old financial arrangements rules , spreading method , variable principal debt instrument
+absolute value, amount, cash basis person, Commissioner, financial arrangement, fixed principal financial arrangement, income, income year, old financial arrangements rules, spreading method, variable principal debt instrument
 
 1994 No 164 s EH 27(1)-(5), (7)
 
@@ -29665,7 +29826,7 @@ absolute value , amount , cash basis person , Commissioner , financial arrangeme
 - (c) the value of the arrangement, if expenditure is incurred under it; and
 - (d) expenditure incurred under the arrangement.
 
-beneficiary income , financial arrangement , financial arrangements rules , income , old financial arrangements rules , return of income , trust rules , trustee , trustee income
+beneficiary income, financial arrangement, financial arrangements rules, income, old financial arrangements rules, return of income, trust rules, trustee, trustee income
 
 1994 No 164 ss EH 27(6), EH 28, EH 30
 
@@ -29675,7 +29836,7 @@ beneficiary income , financial arrangement , financial arrangements rules , inco
 
 The Commissioner may treat a natural person who would otherwise be a cash basis person for a class of financial arrangements as not being a cash basis person for the class if that or any other person has structured and promoted the class to defer an income tax liability.
 
-cash basis person , Commissioner , financial arrangement , income tax liability
+cash basis person, Commissioner, financial arrangement, income tax liability
 
 1994 No 164 s EH 27(8)
 
@@ -29702,7 +29863,7 @@ cash basis person , Commissioner , financial arrangement , income tax liability
 
 (4) For the purposes of this section, sections [EW 54 to EW 56](#DLM258197) are read with the modifications necessary to make them refer to the case of a deceased estate.
 
-cash basis person , financial arrangement , income year , trustee
+cash basis person, financial arrangement, income year, trustee
 
 1994 No 164 s EH 29
 
@@ -29737,7 +29898,7 @@ cash basis person , financial arrangement , income year , trustee
 
 (6) The revocation applies to all financial arrangements the person enters into after the income year in which the notice is given.
 
-cash basis person , Commissioner , financial arrangement , income year , notice , return of income , spreading method
+cash basis person, Commissioner, financial arrangement, income year, notice, return of income, spreading method
 
 1994 No 164 s EH 31
 
@@ -29793,7 +29954,7 @@ cash basis person , Commissioner , financial arrangement , income year , notice 
 - (a) if positive, income, under section [CC 3(1)](#DLM246141) (Financial arrangements), derived by the person in the income year for which the calculation is made:
 - (b) if negative, expenditure incurred by the person in the income year for which the calculation is made.
 
-cash basis person , financial arrangement , income , income year , spreading method
+cash basis person, financial arrangement, income, income year, spreading method
 
 1994 No 164 ss EH 31(4), EH 32
 
@@ -29839,7 +30000,7 @@ adjusted income – adjusted expenditure – previous income + previous expendit
 
 (6) Previous expenditure is expenditure incurred by the person under the financial arrangement in previous income years.
 
-amount , cash basis person , financial arrangement , income , income year , spreading method
+amount, cash basis person, financial arrangement, income, income year, spreading method
 
 1994 No 164 s EH 32(4)
 
@@ -29880,7 +30041,7 @@ amount , cash basis person , financial arrangement , income , income year , spre
 
 (2) If any of the tests in subsection (1) is met at any time in a foreign company's accounting period and the exception in subsection (1B) does not apply at that time, the company is treated as a CFC for the whole of the accounting period.
 
-accounting period , associated person , CFC , company , control , control interest , control interest category , foreign company , New Zealand resident , shareholder decision-making rights
+accounting period, associated person, CFC, company, control, control interest, control interest category, foreign company, New Zealand resident, shareholder decision-making rights
 
 1994 No 164 s [CG 4(1)](#DLM247626)
 
@@ -29921,7 +30082,7 @@ accounting period , associated person , CFC , company , control , control intere
 
 (4) Accordingly, the rules in section [EX 3](#DLM258532) for calculating control interests by totalling various direct and indirect control interests and associated parties' interests are applied on a category by category basis, by reference to those categories of direct control interest.
 
-associated person , control interest , direct control interest , foreign company , income , shareholder decision-making rights
+associated person, control interest, direct control interest, foreign company, income, shareholder decision-making rights
 
 <details><summary>Amendment history</summary>
 
@@ -29940,7 +30101,7 @@ A New Zealand resident's control interest in a foreign company at any time is th
 - (c) any indirect control interests that the New Zealand resident holds in the company:
 - (d) any indirect control interests in the company held by persons associated with the New Zealand resident.
 
-associated person , control interest , control interest category , direct control interest , foreign company , New Zealand resident
+associated person, control interest, control interest category, direct control interest, foreign company, New Zealand resident
 
 1994 No 164 s [CG 4(2)](#DLM247626)
 
@@ -29962,7 +30123,7 @@ associated person , control interest , control interest category , direct contro
 
 (2) Despite section [EX 3(b)](#DLM258532) and [(d)](#DLM258532), for the purposes of determining whether a foreign company is a CFC, a direct control interest or indirect control interest may be counted only once.
 
-associated person , CFC , control interest , direct control interest , foreign company , New Zealand resident , non-resident , relative
+associated person, CFC, control interest, direct control interest, foreign company, New Zealand resident, non-resident, relative
 
 1994 No 164 s CG 4(3), (7)
 
@@ -30003,7 +30164,7 @@ associated person , CFC , control interest , direct control interest , foreign c
 - (b) the person's entitlement is unchanged during the period; and
 - (c) a payment of interest on a debenture subject to section [FC 1](#DLM261392) (Floating rate of interest on debentures) or [FC 2](#DLM261393) (Interest on debentures issued in substitution for shares) or [FC 2B](#DLM2494902) (Stapled debt securities) is a distribution of income.
 
-accounting period , available subscribed capital , control interest category , direct control interest , foreign company , income , interest , payment , share , shareholder decision-making rights , slice rule
+accounting period, available subscribed capital, control interest category, direct control interest, foreign company, income, interest, payment, share, shareholder decision-making rights, slice rule
 
 1994 No 164 ss CG 3(c), [CG 4(4)](#DLM247626), [CG 5(2)](#DLM247629)
 
@@ -30047,7 +30208,7 @@ accounting period , available subscribed capital , control interest category , d
 
 (4) Despite subsections [(1)](#DLM258541) and [(2)](#DLM258541), for the purpose of determining whether a foreign company is a CFC, each of the percentage holdings described in section [EX 5](#DLM258537) may be counted only once.
 
-arrangement , CFC , company , convertible note , direct control interest , foreign company , security arrangement
+arrangement, CFC, company, convertible note, direct control interest, foreign company, security arrangement
 
 1994 No 164 ss CG 3(b), CG 4(8)
 
@@ -30099,7 +30260,7 @@ arrangement , CFC , company , convertible note , direct control interest , forei
 
 (11) If a foreign company becomes a CFC under this section, this section is then applied to attribute its direct control interests.
 
-associated person , CFC , control , control interest , direct control interest , foreign company , income , interest , New Zealand resident
+associated person, CFC, control, control interest, direct control interest, foreign company, income, interest, New Zealand resident
 
 1994 No 164 s CG 4(5), (6)
 
@@ -30114,7 +30275,7 @@ A person's income interest in a CFC at any time is the total of the following:
 - (a) any direct income interest that the person holds in the CFC:
 - (b) any indirect income interest that the person holds in the CFC.
 
-CFC , direct income interest , income interest , indirect income interest
+CFC, direct income interest, income interest, indirect income interest
 
 1994 No 164 s CG 5(1)
 
@@ -30165,7 +30326,7 @@ CFC , direct income interest , income interest , indirect income interest
 - (b) the person's entitlement is unchanged during the period; and
 - (c) a payment of interest on a debenture subject to section [FC 1](#DLM261392) (Floating rate of interest on debentures) or [FC 2](#DLM261393) (Interest on debentures issued in substitution for shares) or [FC 2B](#DLM2494902) (Stapled debt securities) is a distribution of income.
 
-accounting period , available subscribed capital , CFC , debentures , direct income interest , foreign company , income interest , payment , share , shareholder decision-making rights , slice rule
+accounting period, available subscribed capital, CFC, debentures, direct income interest, foreign company, income interest, payment, share, shareholder decision-making rights, slice rule
 
 1994 No 164 ss CG 3(c), CG 5(2)
 
@@ -30194,7 +30355,7 @@ accounting period , available subscribed capital , CFC , debentures , direct inc
 
 (3) If there are 2 or more CFCs in a chain of direct income interests between the person and a CFC, the person has an indirect income interest in the CFC at the end of the chain that is calculated by multiplying all the direct income interests in the chain.
 
-CFC , direct income interest , indirect income interest
+CFC, direct income interest, indirect income interest
 
 1994 No 164 s CG 5(3)
 
@@ -30229,7 +30390,7 @@ CFC , direct income interest , indirect income interest
 
 (5) If each requirement for this section to apply is met, the person's income interest is calculated as if the option holder had exercised the option.
 
-accounting period , associated person , CFC , income , income interest , indirect income interest , New Zealand resident
+accounting period, associated person, CFC, income, income interest, indirect income interest, New Zealand resident
 
 1994 No 164 s CG 5(4)
 
@@ -30255,7 +30416,7 @@ accounting period , associated person , CFC , income , income interest , indirec
 
 ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3663_sg.3701_s.ex_12_ssg.3721_ss.2_eqn.3722_gph.4041_v2.jpg)
 
-accounting period , amount , CFC , income interest , shareholder
+accounting period, amount, CFC, income interest, shareholder
 
 1994 No 164 s CG 9
 
@@ -30271,7 +30432,7 @@ accounting period , amount , CFC , income interest , shareholder
 
 (2) When income interests in the CFC are calculated, each partner is treated as holding a share of anything held by the partnership, in proportion to the partner's interest in the partnership.
 
-CFC , income interest
+CFC, income interest
 
 1994 No 164 s CG 5(7)
 
@@ -30283,7 +30444,7 @@ CFC , income interest
 
 A person has attributed CFC income or attributed CFC loss from a CFC only if the person's income interest in the CFC is 10% or more for the relevant accounting period.
 
-accounting period , attributed CFC income , attributed CFC loss , CFC , income interest
+accounting period, attributed CFC income, attributed CFC loss, CFC, income interest
 
 1994 No 164 s CG 6(1)(b)
 
@@ -30299,7 +30460,7 @@ accounting period , attributed CFC income , attributed CFC loss , CFC , income i
 
 (2) Despite subsection [(1)](#DLM258567), the income interest of an associate is not counted if the associate is a CFC.
 
-accounting period , associated person , CFC , income interest
+accounting period, associated person, CFC, income interest
 
 1994 No 164 s CG 6(2)
 
@@ -30334,7 +30495,7 @@ accounting period , associated person , CFC , income interest
 - (b) section [CQ 2(3)](#DLM247662) (When attributed CFC income arises), which treats any attributed CFC income as being derived while the person deriving it is a New Zealand resident; or
 - (c) section [CQ 5(4)](#DLM247675) (When FIF income arises), which treats any FIF income as being derived while the person deriving it is a New Zealand resident.
 
-accounting period , attributed CFC income , attributed repatriation , CFC , dividend , FIF income , income interest , New Zealand resident , non-resident , transitional resident
+accounting period, attributed CFC income, attributed repatriation, CFC, dividend, FIF income, income interest, New Zealand resident, non-resident, transitional resident
 
 1994 No 164 ss CG 5(6), CG 7(6), CG 8(13), CG 16(5)
 
@@ -30374,7 +30535,7 @@ accounting period , attributed CFC income , attributed repatriation , CFC , divi
   - (ii) the income interest at the start of the day, if the income interest varies during the day:
 - (b) **days in period** is the number of days in the period.
 
-CFC , income interest
+CFC, income interest
 
 <details><summary>Amendment history</summary>
 
@@ -30393,7 +30554,7 @@ If a person has attributed CFC income under section [CQ 2](#DLM247662) (When att
 
 person's income interest for accounting period x branch equivalent income or loss of CFC for accounting period.
 
-accounting period , amount , attributed CFC income , attributed CFC loss , branch equivalent income , CFC , income interest , loss
+accounting period, amount, attributed CFC income, attributed CFC loss, branch equivalent income, CFC, income interest, loss
 
 1994 No 164 s CG 7(2)
 
@@ -30426,7 +30587,7 @@ person's income interest in CFC for accounting period x taxable distribution.
 
 (5) No additional attributed CFC income arises under this section to the extent to which section [EZ 29](#DLM260771) (Disclosure restrictions on grey list CFCs before 2011–12) applies.
 
-accounting period , amount , attributed CFC income , branch equivalent income , CFC , income interest , income tax , loss , non-qualifying trust , taxable distribution
+accounting period, amount, attributed CFC income, branch equivalent income, CFC, income interest, income tax, loss, non-qualifying trust, taxable distribution
 
 1994 No 164 ss CG 6(1)(c), CG 7(4)
 
@@ -30458,7 +30619,7 @@ accounting period , amount , attributed CFC income , branch equivalent income , 
 
 (3) The attributed CFC loss is reduced to be equal to the economic loss (if any).
 
-amount , attributed CFC loss , income interest
+amount, attributed CFC loss, income interest
 
 1994 No 164 s CG 7(3)
 
@@ -30675,7 +30836,7 @@ consideration paid to the CFC + expenditure – consideration paid by the CFC �
 
 (35) A CFC has no amount of branch equivalent income or loss under this section for an accounting period to the extent to which section [EZ 29](#DLM260771) (Disclosure restrictions on grey list CFCs before 2011–12) applies.
 
-absolute value , accounting period , adjusted tax value , amount , arrangement , associated person , attributed CFC income , attributed CFC loss , attributed repatriation , attributing interest , branch equivalent income , branch equivalent loss , business , CFC , close of trading spot exchange rate , Commissioner , consideration , consolidation rules , deduction , depreciation loss , dividend , exempt income , FIF , FIF income , finance lease , financial arrangement , financial arrangements rules , foreign company , GST , GST payable , income , income interest , income tax , income year , input tax , lease , life insurance , life insurance rules , loss , mineral , net income , net loss , New Zealand , New Zealand resident , non-qualifying trust , non-resident , output tax , petroleum , resident in New Zealand , share , shareholder , specified lease , tax , taxable distribution , trading stock , variable principal debt instrument
+absolute value, accounting period, adjusted tax value, amount, arrangement, associated person, attributed CFC income, attributed CFC loss, attributed repatriation, attributing interest, branch equivalent income, branch equivalent loss, business, CFC, close of trading spot exchange rate, Commissioner, consideration, consolidation rules, deduction, depreciation loss, dividend, exempt income, FIF, FIF income, finance lease, financial arrangement, financial arrangements rules, foreign company, GST, GST payable, income, income interest, income tax, income year, input tax, lease, life insurance, life insurance rules, loss, mineral, net income, net loss, New Zealand, New Zealand resident, non-qualifying trust, non-resident, output tax, petroleum, resident in New Zealand, share, shareholder, specified lease, tax, taxable distribution, trading stock, variable principal debt instrument
 
 1994 No 164 ss CG 6(1)(c), CG 11
 
@@ -30712,7 +30873,7 @@ absolute value , accounting period , adjusted tax value , amount , arrangement ,
 
 (3) This section does not prevent FIF income or loss arising under section [EX 46](#DLM259414), if an unqualified grey list CFC has an interest in a FIF.
 
-accounting period , attributed CFC income , attributed CFC loss , CFC , FIF , FIF income , grey list , income tax , loss
+accounting period, attributed CFC income, attributed CFC loss, CFC, FIF, FIF income, grey list, income tax, loss
 
 1994 No 164 s CG 13(1)
 
@@ -30743,7 +30904,7 @@ accounting period , attributed CFC income , attributed CFC loss , CFC , FIF , FI
   - (ii) adjusted to exclude the benefit of concessions listed in schedule 3, part [B](#DLM277621) (International tax rules: grey list countries); and
   - (iii) converted to New Zealand dollars under section [EX 21(4)(b)](#DLM258596).
 
-accounting period , amount , branch equivalent income , CFC , grey list , income tax , loss , net income , net loss , New Zealand
+accounting period, amount, branch equivalent income, CFC, grey list, income tax, loss, net income, net loss, New Zealand
 
 1994 No 164 s CG 13(2)
 
@@ -30770,7 +30931,7 @@ accounting period , amount , branch equivalent income , CFC , grey list , income
 
 (2) This section overrides section [OE 2](#DLM277130) (Determination of residence of company).
 
-CFC , grey list , income tax
+CFC, grey list, income tax
 
 1994 No 164 s CG 13(1)(a)
 
@@ -30806,7 +30967,7 @@ CFC , grey list , income tax
 
 ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3663_sg.3801_s.ex_25_ssg.3808_ss.4_eqn.3809_gph.4043_v2.jpg)
 
-accounting period , attributed CFC income , branch equivalent income , CFC , company , foreign company , loss , New Zealand
+accounting period, attributed CFC income, branch equivalent income, CFC, company, foreign company, loss, New Zealand
 
 1994 No 164 s CG 12
 
@@ -30841,7 +31002,7 @@ accounting period , attributed CFC income , branch equivalent income , CFC , com
 
 (4) If the new accounting year ends in a later income year than the year the old accounting year ends in, and that fact would result in an amount of attributed CFC income or attributed repatriation being derived in the later income year, the amount is not deferred to the later income year and instead is treated as derived in the previous income year. However, this subsection applies only once, in the year of the transition.
 
-accounting year , amount , attributed CFC income , attributed repatriation , business , CFC , Commissioner , dividend withholding payment , group of companies , income interest , income tax , income year , loss
+accounting year, amount, attributed CFC income, attributed repatriation, business, CFC, Commissioner, dividend withholding payment, group of companies, income interest, income tax, income year, loss
 
 1994 No 164 s CG 10
 
@@ -30877,7 +31038,7 @@ accounting year , amount , attributed CFC income , attributed repatriation , bus
 - (b) is irrevocable; and
 - (c) applies in the income year in which it is made and later.
 
-attributed CFC income , Commissioner , control interest , foreign company , income interest , income year , loss , quarter
+attributed CFC income, Commissioner, control interest, foreign company, income interest, income year, loss, quarter
 
 1994 No 164 s CG 3(e)
 
@@ -30899,7 +31060,7 @@ attributed CFC income , Commissioner , control interest , foreign company , inco
 
 (2) When each of subparts [CQ](#DLM247658) (Attributed income from foreign equity) and [DN](#DLM251884) (Attributed losses from foreign equity) and this subpart is applied, the stapled rights are held by the other company and not by the person.
 
-CFC , company , control interest , foreign company , income interest , New Zealand resident
+CFC, company, control interest, foreign company, income interest, New Zealand resident
 
 1994 No 164 s CG 3(d)
 
@@ -30918,7 +31079,7 @@ A foreign investment fund, or FIF, is any of the following:
 - (c) an insurer under a life insurance policy, but not if the policy is offered or entered into in New Zealand (in which case the insurer must comply with the life insurance rules in relation to the policy):
 - (d) an entity described in schedule 4, part [A](#DLM277626) (Foreign investment funds).
 
-FIF , foreign company , foreign investment fund , foreign superannuation scheme , life insurance policy , life insurance rules , offered or entered into in New Zealand
+FIF, foreign company, foreign investment fund, foreign superannuation scheme, life insurance policy, life insurance rules, offered or entered into in New Zealand
 
 <details><summary>Amendment history</summary>
 
@@ -30955,9 +31116,9 @@ FIF , foreign company , foreign investment fund , foreign superannuation scheme 
 
 (5) The second and third categories include rights that are contingent or discretionary.
 
-attributing interest , direct income interest , FIF , foreign company , foreign superannuation scheme , life insurance policy
+attributing interest, direct income interest, FIF, foreign company, foreign superannuation scheme, life insurance policy
 
-1994 No 164 ss CG 15(1), OB 1 **entitlement of the person to benefit**
+1994 No 164 ss CG 15(1), OB 1**entitlement of the person to benefit**
 
 <a id="DLM258836"></a>
 
@@ -31000,7 +31161,7 @@ attributing interest , direct income interest , FIF , foreign company , foreign 
 
 (7) In this section, and in defined terms referred to in this section, company includes an entity listed in schedule 4, part [A](#DLM277626) (Foreign investment funds).
 
-accounting period , available subscribed capital , company , debentures , direct income interest , FIF , foreign company , income interest , payment , share , shareholder decision-making rights , slice rule
+accounting period, available subscribed capital, company, debentures, direct income interest, FIF, foreign company, income interest, payment, share, shareholder decision-making rights, slice rule
 
 1994 No 164 ss CG 3(c), CG 5(2), CG 15(1)(a)
 
@@ -31020,7 +31181,7 @@ A person's rights in a FIF at any time are not an attributing interest if—
 - (a) the FIF is a CFC at the time; and
 - (b) the person has an income interest of 10% or more in the CFC for the accounting period during which the time falls, under [sections EX 14 to EX 17](#DLM258565).
 
-accounting period , attributing interest , CFC , FIF , income interest
+accounting period, attributing interest, CFC, FIF, income interest
 
 1994 No 164 s CG 15(2)(a)
 
@@ -31115,7 +31276,7 @@ accounting period , attributing interest , CFC , FIF , income interest
 
 (6) Subsections [(1) to (5)](#DLM258841) do not apply if the rights of the person are those described in section [EX 30(3)](#DLM258834) or [(4)](#DLM258834).
 
-attributing interest , company , direct income interest , employee , employer , FIF , fixed establishment , grey list company , group investment fund , income tax , income year , interest , life insurer , New Zealand resident , non-resident , portfolio investment entity , recognised exchange , resident , share , share purchase agreement , superannuation scheme , unit trust , voting interest , year
+attributing interest, company, direct income interest, employee, employer, FIF, fixed establishment, grey list company, group investment fund, income tax, income year, interest, life insurer, New Zealand resident, non-resident, portfolio investment entity, recognised exchange, resident, share, share purchase agreement, superannuation scheme, unit trust, voting interest, year
 
 <details><summary>Amendment history</summary>
 
@@ -31184,7 +31345,7 @@ attributing interest , company , direct income interest , employee , employer , 
 
 (3) An exemption under subsection [(1)](#DLM258847) or [(2)](#DLM258847) does not apply for a person for an income year (the **initial year**), and for income years after the initial year, if the person completes a return of income for the initial year on the basis that the exemption does not apply for the person and the initial year.
 
-attributing interest , company , FIF , grey list , grey list company , income , income tax , income year , New Zealand resident , recognised exchange , resident , resident in Australia , share , shareholder , voting interest , year
+attributing interest, company, FIF, grey list, grey list company, income, income tax, income year, New Zealand resident, recognised exchange, resident, resident in Australia, share, shareholder, voting interest, year
 
 <details><summary>Amendment history</summary>
 
@@ -31220,7 +31381,7 @@ attributing interest , company , FIF , grey list , grey list company , income , 
 - (d) at all times in the income year when the person holds a right in the company, not be an entity described in [schedule 4](#DLM277624), part B (Foreign investment funds); and
 - (e) at all times in the income year when the person holds a right in the company, be required under the Income Tax Assessment Act 1997 (Aust) and Income Tax Assessment Act 1936 (Aust) to maintain a franking account.
 
-attributing interest , company , double tax agreement , FIF , income year , resident in Australia , share , year
+attributing interest, company, double tax agreement, FIF, income year, resident in Australia, share, year
 
 <details><summary>Amendment history</summary>
 
@@ -31282,7 +31443,7 @@ disposal proceeds - share costs.
 
 (6) In subsections (2) to (5), all amounts are expressed in the currency used in the unit trust's financial accounts.
 
-accounting year , attributing interest , company , FIF income , income year , New Zealand resident , resident in Australia , RWT proxy , share , unit trust , year
+accounting year, attributing interest, company, FIF income, income year, New Zealand resident, resident in Australia, RWT proxy, share, unit trust, year
 
 <details><summary>Amendment history</summary>
 
@@ -31317,7 +31478,7 @@ A person's rights in a FIF are not an attributing interest if—
   - (iii) an Australian regulated superannuation fund:
   - (iv) an Australian retirement savings account.
 
-attributing interest , Australian approved deposit fund , Australian exempt public sector superannuation scheme , Australian regulated superannuation fund , Australian retirement savings account
+attributing interest, Australian approved deposit fund, Australian exempt public sector superannuation scheme, Australian regulated superannuation fund, Australian retirement savings account
 
 <details><summary>Amendment history</summary>
 
@@ -31338,7 +31499,7 @@ A person's rights in a FIF are not an attributing interest if and to the extent 
   - (iii) before 8.00 pm (New Zealand Standard Time) on 2 July 1992; and
 - (c) the exchange controls prevent the person from deriving amounts from the rights, or from disposing of the rights, in New Zealand dollars (or consideration that is readily convertible into New Zealand dollars).
 
-amount , attributing interest , FIF , New Zealand , New Zealand resident
+amount, attributing interest, FIF, New Zealand, New Zealand resident
 
 1994 No 164 s CG 15(2)(e)
 
@@ -31364,7 +31525,7 @@ amount , attributing interest , FIF , New Zealand , New Zealand resident
 - (b) the person acquires the rights when a non-resident or transitional resident; and
 - (c) at the time, the person is a non-resident or transitional resident.
 
-attributing interest , FIF , income year , New Zealand resident , non-resident , transitional resident
+attributing interest, FIF, income year, New Zealand resident, non-resident, transitional resident
 
 1994 No 164 s CG 15(2)(f)
 
@@ -31447,9 +31608,9 @@ closing value – opening value.
 
 (9) When the person has obtained the rights by their being assigned under a matrimonial agreement, the exemption in this section applies if the assignor spouse would have been entitled to it.
 
-amount , associated person , attributing interest , employer , FIF , foreign superannuation scheme , income , income from employment , market value , matrimonial agreement , New Zealand resident , superannuation scheme
+amount, associated person, attributing interest, employer, FIF, foreign superannuation scheme, income, income from employment, market value, matrimonial agreement, New Zealand resident, superannuation scheme
 
-1994 No 164 ss CG 14(3), CG 15(2)(c), OB 1 **interest in an employment- related foreign superannuation scheme**
+1994 No 164 ss CG 14(3), CG 15(2)(c), OB 1**interest in an employment- related foreign superannuation scheme**
 
 <details><summary>Amendment history</summary>
 
@@ -31492,9 +31653,9 @@ amount , associated person , attributing interest , employer , FIF , foreign sup
 - (a) the rights were acquired before the 1996-97 income year; and
 - (b) the person chose to treat the rights as an interest in a foreign investment fund for the 1996-97 and later income years by complying with the requirements in section CG 15(4) of the Income Tax Act 1994.
 
-attributing interest , FIF , foreign investment fund , income year , matrimonial agreement , New Zealand resident , non-resident , resident in New Zealand , superannuation fund , year
+attributing interest, FIF, foreign investment fund, income year, matrimonial agreement, New Zealand resident, non-resident, resident in New Zealand, superannuation fund, year
 
-1994 No 164 ss CG 15(2)(g), (4), OB 1 **qualifying private foreign annuity**
+1994 No 164 ss CG 15(2)(g), (4), OB 1**qualifying private foreign annuity**
 
 ### Calculation of FIF income or loss
 
@@ -31517,7 +31678,7 @@ attributing interest , FIF , foreign investment fund , income year , matrimonial
 
 (2) The person must choose which calculation method applies by completing their return of income accordingly, but the choice is limited by sections [EX 40](#DLM258896), [EX 40B](#DLM259103), [EX 41](#DLM259106), and [EX 50](#DLM259432).
 
-accounting profits method , amount , branch equivalent method , calculation method , comparative value method , cost method , deemed rate of return method , fair dividend rate method , FIF income , loss , return of income
+accounting profits method, amount, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF income, loss, return of income
 
 1994 No 164 ss CG 16(1), CG 17(1)
 
@@ -31554,7 +31715,7 @@ accounting profits method , amount , branch equivalent method , calculation meth
 - (a) before 2 July 1992 the person or the contracting party entered into a binding contract giving rise to the benefit; and
 - (b) the benefit was not increased by a voluntary action taken on or after 2 July 1992.
 
-amount , FIF income , life insurance policy , New Zealand resident , year
+amount, FIF income, life insurance policy, New Zealand resident, year
 
 1994 No 164 s CG 16(7)
 
@@ -31679,7 +31840,7 @@ amount , FIF income , life insurance policy , New Zealand resident , year
   - (ii) at all times in the income year, if the FIF is not a grey list company; and
 - (b) use of the fair dividend rate method is allowed but is not practical because the person cannot determine the market value of the attributing interest at the start of the income year except by an independent valuation.
 
-accounting period , accounting profits method , attributing interest , branch equivalent method , calculation method , Commissioner , company , comparative value method , cost method , deemed rate of return method , direct income interest , exempt income , fair dividend rate method , FIF , FIF income , generally accepted accounting practice , income , income year , loss , market value , qualifying trust , recognised exchange , superannuation scheme , shareholder , tax , trustee
+accounting period, accounting profits method, attributing interest, branch equivalent method, calculation method, Commissioner, company, comparative value method, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, generally accepted accounting practice, income, income year, loss, market value, qualifying trust, recognised exchange, superannuation scheme, shareholder, tax, trustee
 
 1994 No 164 s CG 17(2)-(6)
 
@@ -31708,7 +31869,7 @@ A person who is not allowed to use the fair dividend rate method to calculate FI
 - (a) the comparative value method; or
 - (b) the deemed rate of return method, if use of the comparative value method is not practical because the person cannot determine the market value of the attributing interest at the end of the income year.
 
-attributing interest , comparative value method , deemed rate of return method , fair dividend rate method , FIF , FIF income , income year
+attributing interest, comparative value method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income year
 
 <details><summary>Amendment history</summary>
 
@@ -31741,7 +31902,7 @@ attributing interest , comparative value method , deemed rate of return method ,
   - (ii) the comparative value method, if subparagraph (i) does not apply and it is practical to use the comparative value method; or
   - (iii) the deemed rate of return method, if subparagraph (i) does not apply and it is not practical to use the comparative value method.
 
-accounting profits method , attributing interest , calculation method , comparative value method , cost method , deemed rate of return method , fair dividend rate method , FIF income , loss
+accounting profits method, attributing interest, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF income, loss
 
 1994 No 164 s CG 17(7)
 
@@ -31816,7 +31977,7 @@ accounting profits method , attributing interest , calculation method , comparat
 
 (10) Subsection [(8)](#DLM259111) also applies if the amount of FIF loss is more than any corresponding economic loss suffered by the person, whether because of the application of the rules for calculating the person's income interest or any other reason.
 
-accounting period , accounting profits method , amount , attributing interest , CFC , close of trading spot exchange rate , FIF , FIF income , FIF loss , income interest , income year , loss , New Zealand , non-resident , quarter , return of income , tax , tax year
+accounting period, accounting profits method, amount, attributing interest, CFC, close of trading spot exchange rate, FIF, FIF income, FIF loss, income interest, income year, loss, New Zealand, non-resident, quarter, return of income, tax, tax year
 
 1994 No 164 ss CG 16(11)(a), (12), CG 20
 
@@ -31907,7 +32068,7 @@ interest x FIF's FIF income or loss.
 
 (12) Subsection [(10)](#DLM259119) also applies if the amount of FIF loss is more than any corresponding economic loss suffered by the person, whether because of the application of the rules for calculating the person's income interest or any other reason.
 
-accounting period , amount , attributed CFC income , attributing interest , branch equivalent income , branch equivalent method , CFC , FIF , FIF income , FIF loss , foreign company , income interest , income tax , loss , non-qualifying trust , non-resident , quarter , tax , taxable distribution
+accounting period, amount, attributed CFC income, attributing interest, branch equivalent income, branch equivalent method, CFC, FIF, FIF income, FIF loss, foreign company, income interest, income tax, loss, non-qualifying trust, non-resident, quarter, tax, taxable distribution
 
 1994 No 164 s CG 21
 
@@ -31972,7 +32133,7 @@ accounting period , amount , attributed CFC income , attributing interest , bran
 - (a) each foreign currency amount in the income year be converted into New Zealand dollars using the exchange rate on the day for which the market value is determined or on which the amount is derived or incurred; or
 - (b) all foreign currency amounts in the income year be converted into New Zealand dollars at the average of the close of trading spot exchange rates for the 15th day of each month that falls in the income year.
 
-amount , attributing interest , calculation method , close of trading spot exchange rate , comparative value method , direct income interest , FIF , FIF income , FIF loss , foreign withholding tax , income year , loss , market value , New Zealand tax
+amount, attributing interest, calculation method, close of trading spot exchange rate, comparative value method, direct income interest, FIF, FIF income, FIF loss, foreign withholding tax, income year, loss, market value, New Zealand tax
 
 1994 No 164 ss CG 16(11)(b), (12), CG 18
 
@@ -32022,7 +32183,7 @@ amount , attributing interest , calculation method , close of trading spot excha
 
 (5) If an attributing interest in a FIF is an original share subject to a returning share transfer, for the purposes of a person using the fair dividend rate method to calculate FIF income or loss, the attributing interest is treated as being held by the share supplier.
 
-amount , attributing interest , fair dividend rate method , FIF , FIF income , FIF loss , income year , investor , loss , unit trust
+amount, attributing interest, fair dividend rate method, FIF, FIF income, FIF loss, income year, investor, loss, unit trust
 
 <details><summary>Amendment history</summary>
 
@@ -32138,7 +32299,7 @@ return - (interest x average cost).
 
 (13) If a person is treated under [section EX 51(5)](#DLM259439) or [EX 54B](#DLM259484) as disposing of or acquiring a share in an income year, the disposal or acquisition is ignored for the purposes of subsection (5).
 
-amount , attributing interest , company , fair dividend rate method , FIF, FIF income , foreign investment vehicle , income year , investor , life insurance , market value , portfolio investment entity , share reorganisation
+amount, attributing interest, company, fair dividend rate method, FIF, FIF income, foreign investment vehicle, income year, investor, life insurance, market value, portfolio investment entity, share reorganisation
 
 <details><summary>Amendment history</summary>
 
@@ -32278,7 +32439,7 @@ return - (interest x average cost).
 
 (15) If a person is treated under [section EX 54B](#DLM259484) as disposing of or acquiring a share in an income year, the disposal or acquisition is ignored for the purposes of subsection (7).
 
-amount , attributing interest , close of trading spot exchange rate, company , fair dividend rate method , FIF , FIF income , foreign investment vehicle , income year , life insurance , market value , portfolio investment entity
+amount, attributing interest, close of trading spot exchange rate, company, fair dividend rate method, FIF, FIF income, foreign investment vehicle, income year, life insurance, market value, portfolio investment entity
 
 <details><summary>Amendment history</summary>
 
@@ -32351,7 +32512,7 @@ amount , attributing interest , close of trading spot exchange rate, company , f
 
 (6) If an amount in a foreign currency is incurred on an interest during an affected period, the person must use the method for converting the amount to New Zealand currency chosen under section [EX 44C](#DLM259139), [EX 44D](#DLM259150), or [EX 45B](#DLM259194) by the person for the income year of the affected period.
 
-amount , attributing interest , FIF , income year
+amount, attributing interest, FIF, income year
 
 <details><summary>Amendment history</summary>
 
@@ -32470,7 +32631,7 @@ opening book value x deemed rate.
 - (a) for each such foreign currency amount in the income year to be converted into New Zealand dollars using the exchange rate on the day the amount is derived or incurred; or
 - (b) for all such foreign currency amounts in the year to be converted into New Zealand dollars at the average of the close of trading spot exchange rates for the fifteenth day of each complete month that falls in the income year.
 
-amount , attributing interest , calculation method , close of trading spot exchange rate , deemed rate of return method , FIF , FIF income , foreign withholding tax , income , income year , loss , market value , New Zealand tax
+amount, attributing interest, calculation method, close of trading spot exchange rate, deemed rate of return method, FIF, FIF income, foreign withholding tax, income, income year, loss, market value, New Zealand tax
 
 1994 No 164 ss CG 16(11)(b), (12), CG 19(1)-(5)
 
@@ -32603,7 +32764,7 @@ amount , attributing interest , calculation method , close of trading spot excha
 - (a) each foreign currency amount in the income year be converted into New Zealand dollars using the exchange rate on the day for which the market value is determined or on which the amount is incurred; or
 - (b) all foreign currency amounts in the income year be converted into New Zealand dollars at the average of the close of trading spot exchange rates for the 15th day of each month that falls in the income year.
 
-amount , attributing interest , calculation method , close of trading spot exchange rate , dividend , FIF , FIF income , foreign withholding tax , income year , loss , New Zealand tax
+amount, attributing interest, calculation method, close of trading spot exchange rate, dividend, FIF, FIF income, foreign withholding tax, income year, loss, New Zealand tax
 
 <details><summary>Amendment history</summary>
 
@@ -32670,7 +32831,7 @@ income interest x CFC's FIF income or loss.
 
 (7) No FIF income or loss arises under this section to the extent to which section [EZ 29](#DLM260771) (Disclosure restrictions on grey list CFCs before 2011-12) applies.
 
-accounting period , amount , attributing interest , branch equivalent income , calculation method , CFC , company , FIF , FIF income , FIF loss , FIF rules , grey list , income interest , income year , loss
+accounting period, amount, attributing interest, branch equivalent income, calculation method, CFC, company, FIF, FIF income, FIF loss, FIF rules, grey list, income interest, income year, loss
 
 1994 No 164 ss CG 7(5), CG 11(25)(b), (c), CG 13(1)
 
@@ -32722,7 +32883,7 @@ accounting period , amount , attributing interest , branch equivalent income , c
 
 (4) The interest is not trading stock in the period and accordingly subpart [EB](#DLM253816) (Valuation of trading stock (including dealer's livestock)) does not apply.
 
-amount , attributing interest , calculation method , comparative value method , deduction , cost method , deemed rate of return method , direct income interest , dividend , fair dividend rate method , FIF , FIF income , FIF loss , foreign investment vehicle , income , life insurance , loss , portfolio investment entity , trading stock
+amount, attributing interest, calculation method, comparative value method, deduction, cost method, deemed rate of return method, direct income interest, dividend, fair dividend rate method, FIF, FIF income, FIF loss, foreign investment vehicle, income, life insurance, loss, portfolio investment entity, trading stock
 
 1994 No 164 s CG 16(6)
 
@@ -32774,7 +32935,7 @@ total income gains – total FIF income.
 
 (4) If the person disposes of part of the interest, this section applies to the part disposed of and the part retained as if they were separate interests. If this means that an apportionment is necessary, it must be done on the basis of the respective market values at the time the part interest is disposed of.
 
-amount , attributing interest , deemed rate of return method , FIF , FIF income , FIF loss , income , loss , market value
+amount, attributing interest, deemed rate of return method, FIF, FIF income, FIF loss, income, loss, market value
 
 1994 No 164 s CG 22
 
@@ -32809,7 +32970,7 @@ total income gains – total FIF income.
 
 (4) If the person disposes of part of the interest, this section applies to the part disposed of and the part retained as if they were separate interests. If this means that an apportionment is necessary, it must be done on the basis of the respective market values at the time the part interest is disposed of.
 
-amount , attributing interest , comparative value method , deemed rate of return method , FIF , FIF income , FIF loss , income , market value
+amount, attributing interest, comparative value method, deemed rate of return method, FIF, FIF income, FIF loss, income, market value
 
 1994 No 164 s CG 22
 
@@ -32886,7 +33047,7 @@ amount , attributing interest , comparative value method , deemed rate of return
   - (ii) at all times in the income year, a natural person for whom the gifting settlors of the trust have natural love and affection or had natural love and affection when alive; and
 - (d) is not a superannuation scheme.
 
-accounting period , accounting profits method , attributing interest , branch equivalent method , calculation method , Commissioner , comparative value method , cost method , deemed rate of return method , exempt income , fair dividend rate method , FIF , FIF income , income tax liability , income year , loss , market value , notice , qualifying trust , settlor , superannuation scheme , trustee
+accounting period, accounting profits method, attributing interest, branch equivalent method, calculation method, Commissioner, comparative value method, cost method, deemed rate of return method, exempt income, fair dividend rate method, FIF, FIF income, income tax liability, income year, loss, market value, notice, qualifying trust, settlor, superannuation scheme, trustee
 
 1994 No 164 s CG 17(8)-(10)
 
@@ -32950,7 +33111,7 @@ accounting period , accounting profits method , attributing interest , branch eq
 - (b) reacquired the interest at the start of the income year; and
 - (c) received for the disposal and paid for the reacquisition an amount equal to the market value of the interest at the time of the disposal.
 
-accounting period , accounting profits method , amount , attributing interest , branch equivalent method , calculation method , comparative value method , cost method , deemed rate of return method , fair dividend rate method , FIF , FIF income , income year , loss , market value
+accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income year, loss, market value
 
 1994 No 164 s CG 24
 
@@ -33025,7 +33186,7 @@ accounting period , accounting profits method , amount , attributing interest , 
 
 (6) The income interest rule in section [EX 16](#DLM258571) is relevant to the calculation of the amount of FIF income or loss for the period.
 
-accounting period , accounting profits method , amount , attributing interest , branch equivalent method , calculation method , comparative value method , cost method , deemed rate of return method , fair dividend rate method , FIF , FIF income , income interest , loss , market value , New Zealand , New Zealand resident , non-resident , resident in New Zealand , transitional resident
+accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income interest, loss, market value, New Zealand, New Zealand resident, non-resident, resident in New Zealand, transitional resident
 
 1994 No 164 ss CG 16(4), CG 23(2), (3)
 
@@ -33115,7 +33276,7 @@ accounting period , accounting profits method , amount , attributing interest , 
 - (b) days after change is the number of complete days in the period after the change occurs:
 - (c) days in period is the number of days in the period.
 
-accounting period , accounting profits method , amount , attributing interest , branch equivalent method , comparative value method , cost method , deemed rate of return method , fair dividend rate method , FIF , FIF income , loss , market value
+accounting period, accounting profits method, amount, attributing interest, branch equivalent method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, loss, market value
 
 1994 No 164 s CG 23(7), (8)
 
@@ -33166,7 +33327,7 @@ accounting period , accounting profits method , amount , attributing interest , 
 - (b) days before change is the number of complete days in the period before the change occurs:
 - (c) days in period is the number of days in the period.
 
-accounting period , accounting profits method , amount , attributing interest , branch equivalent method , business , FIF , FIF income , loss , market value , New Zealand
+accounting period, accounting profits method, amount, attributing interest, branch equivalent method, business, FIF, FIF income, loss, market value, New Zealand
 
 1994 No 164 ss CG 14(1)(ca), CG 23(7A)-(7D)
 
@@ -33202,7 +33363,7 @@ accounting period , accounting profits method , amount , attributing interest , 
   - (iii) the balance of the tax amount remaining owing after the payments made under subparagraphs [(i)](#DLM259484) and [(ii)](#DLM259484), in the third income year following the income year in which the disposals are treated as occurring:
 - (b) is not liable to pay any penalty or interest for which the entity would otherwise be liable for an inaccuracy in an estimate, or shortfall in the payment, of provisional tax to the extent that the inaccuracy or shortfall arises because of the disposals.
 
-attributing interest , FIF , FIF income , income year , loss , portfolio calculation period , revenue account property
+attributing interest, FIF, FIF income, income year, loss, portfolio calculation period, revenue account property
 
 <details><summary>Amendment history</summary>
 
@@ -33282,7 +33443,7 @@ When this section applies
 
 (8) The cost of the interest does not include any expenditure under the financial arrangements rules or interest on money borrowed to acquire it, or other holding costs, incurred after its acquisition.
 
-accounting period , attributing interest , amount , comparative value method , cost method , deemed rate of return method , fair dividend rate method , FIF , financial arrangements rules , income , income year , interest , life insurance , life insurance policy , market value , non-taxable bonus issue , premium , share
+accounting period, attributing interest, amount, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, financial arrangements rules, income, income year, interest, life insurance, life insurance policy, market value, non-taxable bonus issue, premium, share
 
 1994 No 164 s CG 14(1)
 
@@ -33342,7 +33503,7 @@ accounting period , attributing interest , amount , comparative value method , c
 
 (6) For the transitional accounting period, the FIF income is divided by the number of days in the period and the resulting amount is FIF income of the person derived on each day in the period.
 
-accounting period , accounting profits method , accounting year , amount , attributing interest , branch equivalent method , business , Commissioner , FIF , FIF income , income tax , income year , loss , year
+accounting period, accounting profits method, accounting year, amount, attributing interest, branch equivalent method, business, Commissioner, FIF, FIF income, income tax, income year, loss, year
 
 1994 No 164 s CG 16(8)-(10)
 
@@ -33375,7 +33536,7 @@ accounting period , accounting profits method , accounting year , amount , attri
 - (a) it is not reasonably practicable to calculate the actual market value; and
 - (b) they have not derived any material gain from the rights up to that time.
 
-FIF income , life insurance policy , loss , market value , superannuation scheme
+FIF income, life insurance policy, loss, market value, superannuation scheme
 
 1994 No 164 s CG 23(9)
 
@@ -33385,7 +33546,7 @@ FIF income , life insurance policy , loss , market value , superannuation scheme
 
 Section [GD 14](#DLM263596) (Attributing interests in FIFs) applies to acquisitions and dispositions of attributing interests in FIFs when the comparative value method, the deemed rate of return method, the fair dividend rate method, or the cost method is used.
 
-attributing interest , comparative value method , cost method , deemed rate of return method , fair dividend rate method , FIF
+attributing interest, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF
 
 1994 No 164 s CG 23(5), (6)
 
@@ -33425,7 +33586,7 @@ attributing interest , comparative value method , cost method , deemed rate of r
 - (e) the actual gains or losses of the person in the period from holding or disposing of the interest:
 - (f) the change in the market value of the interest over the period.
 
-amount , assessment , attributed CFC income , attributed repatriation , attributing interest , branch equivalent income , CFC , Commissioner , control interest , FIF , FIF income , income interest , loss , market value , shareholder
+amount, assessment, attributed CFC income, attributed repatriation, attributing interest, branch equivalent income, CFC, Commissioner, control interest, FIF, FIF income, income interest, loss, market value, shareholder
 
 1994 No 164 s CG 25
 
@@ -33480,7 +33641,7 @@ The matters to which this subpart relates are—
 - (f) life insurers' income and deductions when disposing of property (sections [EY 45](#DLM260433) and [EY 46](#DLM260435)):
 - (g) non-resident life insurers (sections [EY 47](#DLM260438) and [EY 48](#DLM260440)).
 
-actuarial reserves , claim , deduction , discontinuance profit , income , life insurance , life insurance policy , life insurer , life reinsurance , life reinsurance policy , life reinsurer , mortality profit , non-resident , premium loading , property
+actuarial reserves, claim, deduction, discontinuance profit, income, life insurance, life insurance policy, life insurer, life reinsurance, life reinsurance policy, life reinsurer, mortality profit, non-resident, premium loading, property
 
 <details><summary>Amendment history</summary>
 
@@ -33500,7 +33661,7 @@ actuarial reserves , claim , deduction , discontinuance profit , income , life i
 
 (2) Actuarial reserves, for a life insurer at any time, means the life insurer's actuarial reserves at that time.
 
-actuarial reserves , life insurer
+actuarial reserves, life insurer
 
 1994 No 164 s CM 8(1)
 
@@ -33545,7 +33706,7 @@ actuarial reserves , life insurer
 
 (7) The actuarial reserves of a life insurer who has partial reinsurance must be reduced by an amount that the actuary responsible for actuarial control of the life insurer considers appropriate having regard to the nature of the life reinsurance policies.
 
-actuarial reserves , actuary , amount , income year , life insurance policy , life insurer , life reinsurance policy , partial reinsurance , payment , shareholder , superannuation scheme
+actuarial reserves, actuary, amount, income year, life insurance policy, life insurer, life reinsurance policy, partial reinsurance, payment, shareholder, superannuation scheme
 
 1994 No 164 ss CM 8(1), (2)(a), (b), CM 13(1)(d)
 
@@ -33565,7 +33726,7 @@ actuarial reserves , actuary , amount , income year , life insurance policy , li
 
 (2) The declaration must be in the form (if any) required by the Commissioner.
 
-actuarial reserves , actuary , Commissioner , discontinuance profit , income year , life insurer , mortality profit , policyholder income , policyholder net loss , premium loading , return of income
+actuarial reserves, actuary, Commissioner, discontinuance profit, income year, life insurer, mortality profit, policyholder income, policyholder net loss, premium loading, return of income
 
 1994 No 164 s CM 8(2)(c)
 
@@ -33581,7 +33742,7 @@ actuarial reserves , actuary , Commissioner , discontinuance profit , income yea
 
 (2) Whether or not the Commissioner seeks or obtains any such advice, the Commissioner may make an assessment for a life insurer and an income year on the basis of interest, mortality, and other assumptions and bases of calculation different from those used by the actuary who did the calculation under section [EY 4(3)](#DLM259829).
 
-actuarial reserves , actuary , assessment , Commissioner , income year , life insurer
+actuarial reserves, actuary, assessment, Commissioner, income year, life insurer
 
 1994 No 164 s CM 8(3)
 
@@ -33627,9 +33788,9 @@ actuarial reserves , actuary , assessment , Commissioner , income year , life in
 
 (5) For the purposes of subsection [(1)(a)](#DLM259835), the amount that a life insurer is liable to pay may be zero.
 
-actuarial reserves , amount , business , claim , interest , life insurance , life insurance policy , life insurance rules , life insured , life insurer , pay , payment , premium
+actuarial reserves, amount, business, claim, interest, life insurance, life insurance policy, life insurance rules, life insured, life insurer, pay, payment, premium
 
-1994 No 164 s OB 1 **claim**
+1994 No 164 s OB 1**claim**
 
 <details><summary>Amendment history</summary>
 
@@ -33678,9 +33839,9 @@ actuarial reserves , amount , business , claim , interest , life insurance , lif
   - (ii) allocated investment earnings attributable to contributions made by or for the beneficiary; and
   - (iii) any other allocation from the profits of the superannuation fund attributable to contributions made by or for the beneficiary.
 
-arrangement , business , life insurance , life insurer , pay , payment , superannuation contribution , superannuation fund
+arrangement, business, life insurance, life insurer, pay, payment, superannuation contribution, superannuation fund
 
-1994 No 164 ss CM 2, OB 1 **life insurance**
+1994 No 164 ss CM 2, OB 1**life insurance**
 
 <details><summary>Amendment history</summary>
 
@@ -33694,7 +33855,7 @@ arrangement , business , life insurance , life insurer , pay , payment , superan
 
 Life insurance policy means a policy to the extent to which it states the terms under which life insurance is covered.
 
-life insurance , life insurance policy
+life insurance, life insurance policy
 
 <a id="DLM259845"></a>
 
@@ -33726,9 +33887,9 @@ life insurance , life insurance policy
 
 (5) Section [HF 1](#DLM263935) (Profits of mutual associations in respect of transactions with members) does not apply to the business of providing life insurance of the association, body, or trustee.
 
-business , full reinsurance , income year , life insurance , life insurance policy , life insurer , trustee
+business, full reinsurance, income year, life insurance, life insurance policy, life insurer, trustee
 
-1994 No 164 ss CM 12, CM 14, OB 1 **life insurer**
+1994 No 164 ss CM 12, CM 14, OB 1**life insurer**
 
 <a id="DLM259847"></a>
 
@@ -33766,7 +33927,7 @@ business , full reinsurance , income year , life insurance , life insurance poli
 
 (4) Life reinsurer means a person in the position of person C.
 
-business , full reinsurance , life insurance , life insurance policy , life insurer , life reinsurance , life reinsurance policy , life reinsurer , New Zealand business , offered or was offered or entered into , partial reinsurance , resident in New Zealand
+business, full reinsurance, life insurance, life insurance policy, life insurer, life reinsurance, life reinsurance policy, life reinsurer, New Zealand business, offered or was offered or entered into, partial reinsurance, resident in New Zealand
 
 1994 No 164 ss CM 12, CM 13(1)(a)
 
@@ -33776,7 +33937,7 @@ business , full reinsurance , life insurance , life insurance policy , life insu
 
 Life reinsurance policy means a policy to the extent to which it states the terms under which life reinsurance is covered.
 
-life reinsurance , life reinsurance policy
+life reinsurance, life reinsurance policy
 
 <a id="DLM259851"></a>
 
@@ -33794,7 +33955,7 @@ life reinsurance , life reinsurance policy
 
 (3) A reference in this Act to any of the terms defined in sections [EY 8 to EY 10](#DLM259840) includes the equivalent term in sections [EY 11](#DLM259847) and [EY 12](#DLM259849)—for example, life insurer includes life reinsurer — unless the context requires otherwise.
 
-life insurance , life insurer , life reinsurance , life reinsurer
+life insurance, life insurer, life reinsurance, life reinsurer
 
 ### Premium loading
 
@@ -33818,7 +33979,7 @@ life insurance , life insurer , life reinsurance , life reinsurer
 
 (4) Section [EY 17(2)](#DLM259862) sets out the premium loading formula (active annuities). This is the formula a life insurer uses, as the first step in calculating the life insurer's premium loading for an income year, to calculate an amount for a life insured under a life insurance policy, to the extent to which an annuity is being paid under the policy at some time in the income year.
 
-business , income year , life insurance , life insurance policy , life insured , life insurer , pay , premium loading , premium loading formula
+business, income year, life insurance, life insurance policy, life insured, life insurer, pay, premium loading, premium loading formula
 
 1994 No 164 s CM 6(1), (3)
 
@@ -33838,7 +33999,7 @@ business , income year , life insurance , life insurance policy , life insured ,
 - (b) second, for each such life insurance policy, add together the amounts for the lives insured under it:
 - (c) third, add together the totals reached under paragraph [(b)](#DLM259856).
 
-amount , business , income year , life insurance , life insurance policy , life insured , life insurer , premium loading , premium loading formula
+amount, business, income year, life insurance, life insurance policy, life insured, life insurer, premium loading, premium loading formula
 
 1994 No 164 s CM 6(1)
 
@@ -33864,7 +34025,7 @@ amount , business , income year , life insurance , life insurance policy , life 
 - (b) second, for each such life insurance policy, add together the amounts for the lives insured under it:
 - (c) third, add together the totals reached under paragraph [(b)](#DLM259859).
 
-amount , business , income year , life insurance , life insurance policy , life insured , life insurer , premium loading , premium loading formula
+amount, business, income year, life insurance, life insurance policy, life insured, life insurer, premium loading, premium loading formula
 
 1994 No 164 s CM 6(3)
 
@@ -33906,7 +34067,7 @@ amount , business , income year , life insurance , life insurance policy , life 
 
 (6) Opening actuarial reserves is the amount in the life insurer's actuarial reserves for the life insured under the policy. It is determined at the start of the income year. A variation to opening actuarial reserves is in section [EY 18(4)](#DLM259866).
 
-actuarial reserves , amount , claim , income year , life insured , life insurer , pay , premium loading formula
+actuarial reserves, amount, claim, income year, life insured, life insurer, pay, premium loading formula
 
 1994 No 164 s CM 6(1)
 
@@ -33930,7 +34091,7 @@ actuarial reserves , amount , claim , income year , life insured , life insurer 
 
 (4) In using the relevant premium loading formula, the life insurer treats the reference in opening actuarial reserves to the start of the income year as a reference to the end of the income year.
 
-business , income year , life insurance , life insurance policy , life insurer , premium loading formula
+business, income year, life insurance, life insurance policy, life insurer, premium loading formula
 
 1994 No 164 s CM 6(3)
 
@@ -33953,7 +34114,7 @@ business , income year , life insurance , life insurance policy , life insurer ,
 - (a) differing claims for individual lives insured under the policy; and
 - (b) differing amounts in the life insurer's actuarial reserves for individual lives insured under the policy.
 
-actuarial reserves , amount , claim , income year , life insurance policy , life insured , life insurer , premium loading formula
+actuarial reserves, amount, claim, income year, life insurance policy, life insured, life insurer, premium loading formula
 
 1994 No 164 s CM 6(2)
 
@@ -33973,7 +34134,7 @@ actuarial reserves , amount , claim , income year , life insurance policy , life
 - (b) on the assumption that the life insured died at the start of the income year; and
 - (c) using the same assumptions and bases of calculation as are used to calculate the life insurer's actuarial reserves for the income year.
 
-actuarial reserves , income year , life insurance policy , life insured , life insurer , payment , premium loading formula
+actuarial reserves, income year, life insurance policy, life insured, life insurer, payment, premium loading formula
 
 1994 No 164 s CM 6(4)
 
@@ -33997,7 +34158,7 @@ actuarial reserves , income year , life insurance policy , life insured , life i
 - (b) on the assumption that the life insured survived to the date or age; and
 - (c) using the same assumptions and bases of calculation as are used to calculate the life insurer's actuarial reserves for the income year.
 
-actuarial reserves , income year , life insurance policy , life insured , life insurer , pay , payment , premium loading formula
+actuarial reserves, income year, life insurance policy, life insured, life insurer, pay, payment, premium loading formula
 
 1994 No 164 s CM 6(5)
 
@@ -34013,7 +34174,7 @@ actuarial reserves , income year , life insurance policy , life insured , life i
 
 (2) In using the premium loading formula (life), the life insurer must reduce opening sum assured by the claim receivable by the life insurer under the life reinsurance policy for the contingency against which the life insured is covered under the life insurance policy.
 
-claim , life insurance policy , life insured , life insurer , life reinsurance policy , partial reinsurance , premium loading formula
+claim, life insurance policy, life insured, life insurer, life reinsurance policy, partial reinsurance, premium loading formula
 
 1994 No 164 s CM 13(1)(a), (b)
 
@@ -34023,7 +34184,7 @@ claim , life insurance policy , life insured , life insurer , life reinsurance p
 
 If a life insurer gets a negative result from using a premium loading formula to calculate an amount for a life insured under a life insurance policy for an income year, the result is treated as zero.
 
-income year , life insurance policy , life insured , life insurer , premium loading formula
+income year, life insurance policy, life insured, life insurer, premium loading formula
 
 1994 No 164 s CM 6(6)
 
@@ -34045,7 +34206,7 @@ income year , life insurance policy , life insured , life insurer , premium load
 
 (3) Section [EY 27](#DLM259887) sets out the mortality profit formula that a life insurer uses, as the first step in calculating the life insurer's mortality profit for an income year, to calculate an amount for a life insured under a life insurance policy.
 
-business , income year , life insurance , life insurance policy , life insured , life insurer , mortality profit , mortality profit formula
+business, income year, life insurance, life insurance policy, life insured, life insurer, mortality profit, mortality profit formula
 
 1994 No 164 s CM 5(1), (3)
 
@@ -34066,7 +34227,7 @@ business , income year , life insurance , life insurance policy , life insured ,
 - (c) third, add together the totals reached under paragraph [(b)](#DLM259881):
 - (d) fourth, if the result is positive, take it as the mortality profit. If the result is negative, sections [EY 32](#DLM259898) and [EY 33](#DLM260400) apply.
 
-amount , business , income year , life insurance , life insurance policy , life insured , life insurer , mortality profit , mortality profit formula
+amount, business, income year, life insurance, life insurance policy, life insured, life insurer, mortality profit, mortality profit formula
 
 1994 No 164 s CM 5(1)
 
@@ -34093,7 +34254,7 @@ amount , business , income year , life insurance , life insurance policy , life 
 - (c) third, add together the totals reached under paragraph [(b)](#DLM259884):
 - (d) fourth, if the result is positive, take it as the mortality profit. If the result is negative, sections [EY 32](#DLM259898) and [EY 33](#DLM260400) apply.
 
-amount , business , income year , life insurance , life insurance policy , life insured , life insurer , mortality profit , mortality profit formula
+amount, business, income year, life insurance, life insurance policy, life insured, life insurer, mortality profit, mortality profit formula
 
 1994 No 164 s CM 5(3)
 
@@ -34141,7 +34302,7 @@ claim probability x (opening sum assured – opening actuarial reserves) – (cl
 
 (8) If subsections [(6)](#DLM259887) and [(7)](#DLM259887) do not apply, closing sum assured is the same as opening actuarial reserves.
 
-actuarial reserves , amount , claim , income year , life insured , life insurer , mortality profit formula , pay
+actuarial reserves, amount, claim, income year, life insured, life insurer, mortality profit formula, pay
 
 1994 No 164 s CM 5(1)
 
@@ -34165,7 +34326,7 @@ actuarial reserves , amount , claim , income year , life insured , life insurer 
 
 (4) In using the mortality profit formula, the life insurer treats the reference in opening actuarial reserves to the start of the income year as a reference to the end of the income year.
 
-business , income year , life insurance , life insurance policy , life insurer , mortality profit formula
+business, income year, life insurance, life insurance policy, life insurer, mortality profit formula
 
 1994 No 164 s CM 5(3)
 
@@ -34188,7 +34349,7 @@ business , income year , life insurance , life insurance policy , life insurer ,
 - (a) differing claims for individual lives insured under the policy; and
 - (b) differing amounts in the life insurer's actuarial reserves for individual lives insured under the policy.
 
-actuarial reserves , amount , claim , income year , life insurance policy , life insured , life insurer , mortality profit formula
+actuarial reserves, amount, claim, income year, life insurance policy, life insured, life insurer, mortality profit formula
 
 1994 No 164 s CM 5(2)
 
@@ -34208,7 +34369,7 @@ actuarial reserves , amount , claim , income year , life insurance policy , life
 - (b) on the assumption that the life insured died at the start of the income year; and
 - (c) using the same assumptions and bases of calculation as are used to calculate the life insurer's actuarial reserves for the income year.
 
-actuarial reserves , income year , life insurance policy , life insured , life insurer , mortality profit formula , pay , payment
+actuarial reserves, income year, life insurance policy, life insured, life insurer, mortality profit formula, pay, payment
 
 1994 No 164 s CM 5(4)
 
@@ -34228,7 +34389,7 @@ actuarial reserves , income year , life insurance policy , life insured , life i
 
 (3) In using the mortality profit formula, the life insurer must reduce closing sum assured by the claim receivable by the life insurer under the life reinsurance policy for the contingency against which the life insured is covered under the life insurance policy.
 
-claim , life insurance policy , life insured , life insurer , life reinsurance policy , mortality profit formula , partial reinsurance
+claim, life insurance policy, life insured, life insurer, life reinsurance policy, mortality profit formula, partial reinsurance
 
 1994 No 164 s CM 13(1)(a)
 
@@ -34255,7 +34416,7 @@ claim , life insurance policy , life insured , life insurer , life reinsurance p
 
 (4) The third exception is when, and to the extent to which, the benefit under the policy is an annuity that is being paid at some time in the income year.
 
-claim , income year , life insurance policy , life insured , life insurer , mortality profit formula , pay
+claim, income year, life insurance policy, life insured, life insurer, mortality profit formula, pay
 
 1994 No 164 s CM 5(5)
 
@@ -34275,7 +34436,7 @@ claim , income year , life insurance policy , life insured , life insurer , mort
 
 (3) The life insurer is allowed the deduction in the income year.
 
-amount , deduction , income year , life insurer , mortality profit formula
+amount, deduction, income year, life insurer, mortality profit formula
 
 1994 No 164 s DK 3A
 
@@ -34303,7 +34464,7 @@ amount , deduction , income year , life insurer , mortality profit formula
 - (a) it does not exist at the start of the income year; and
 - (b) it terminates in the income year for a reason other than the life insured's death or the life insured's survival to the relevant date or age specified in the policy.
 
-claim , discontinuance profit , discontinuance profit formula , income year , life insurance , life insurance policy , life insured , life insurer , pay
+claim, discontinuance profit, discontinuance profit formula, income year, life insurance, life insurance policy, life insured, life insurer, pay
 
 1994 No 164 s CM 7(1)
 
@@ -34322,7 +34483,7 @@ claim , discontinuance profit , discontinuance profit formula , income year , li
 - (a) first, use the relevant discontinuance profit formula to calculate an amount for each life insurance policy existing at some time in the income year:
 - (b) second, add all the amounts together.
 
-amount , discontinuance profit , discontinuance profit formula , income year , life insurance policy , life insurer
+amount, discontinuance profit, discontinuance profit formula, income year, life insurance policy, life insurer
 
 1994 No 164 s CM 7(1)
 
@@ -34358,7 +34519,7 @@ pre-termination actuarial reserves – post-termination actuarial reserves – t
 
 (5) Termination payment is the claim payable by the life insurer on the occurrence of the event described in section [EY 34(2)(a)](#DLM260403) or [(b)](#DLM260403). It may be zero. A variation to termination payment is in section [EY 38(2)](#DLM260414).
 
-actuarial reserves , amount , claim , discontinuance profit formula , income year , life insurance policy , life insurer , pay
+actuarial reserves, amount, claim, discontinuance profit formula, income year, life insurance policy, life insurer, pay
 
 1994 No 164 s CM 7(1)(a)
 
@@ -34384,7 +34545,7 @@ premium – termination payment.
 
 (4) Termination payment is the claim payable by the life insurer when the life insurance policy terminates. It may be zero. A variation to termination payment is in section [EY 39(3)](#DLM260416).
 
-claim , discontinuance profit formula , life insurance policy , life insurer , pay , premium
+claim, discontinuance profit formula, life insurance policy, life insurer, pay, premium
 
 1994 No 164 s CM 7(1)(b)
 
@@ -34400,7 +34561,7 @@ claim , discontinuance profit formula , life insurance policy , life insurer , p
 
 (2) In using the discontinuance profit formula (existing policies), the life insurer must reduce termination payment by the claim receivable by the life insurer under the life reinsurance policy on the occurrence of the event described in section [EY 34(2)(a)](#DLM260403) or [(b)](#DLM260403).
 
-claim , discontinuance profit formula , life insurer , life reinsurance policy , partial reinsurance
+claim, discontinuance profit formula, life insurer, life reinsurance policy, partial reinsurance
 
 1994 No 164 s CM 13(1)(c)(ii)
 
@@ -34426,7 +34587,7 @@ claim , discontinuance profit formula , life insurer , life reinsurance policy ,
 
 (3) In using the discontinuance profit formula (new policies), the life insurer must reduce termination payment by the claim receivable by the life insurer under the life reinsurance policy for the termination of the life insurance policy.
 
-amount , claim , discontinuance profit formula , income year , life insurance policy , life insurer , life reinsurance policy , partial reinsurance , pay , payment , premium
+amount, claim, discontinuance profit formula, income year, life insurance policy, life insurer, life reinsurance policy, partial reinsurance, pay, payment, premium
 
 1994 No 164 ss CM 7(1), CM 13(1)(c)(i)
 
@@ -34436,7 +34597,7 @@ amount , claim , discontinuance profit formula , income year , life insurance po
 
 If a life insurer gets a negative result from using a discontinuance profit formula to calculate an amount for a life insurance policy for an income year, the result is treated as zero.
 
-discontinuance profit formula , income year , life insurance policy , life insurer
+discontinuance profit formula, income year, life insurance policy, life insurer
 
 1994 No 164 s CM 7(2)
 
@@ -34448,7 +34609,7 @@ discontinuance profit formula , income year , life insurance policy , life insur
 
 Section [EY 42](#DLM260423) sets out the policyholder income formula that a life insurer uses for each income year to calculate the life insurer's policyholder income for the income year.
 
-income year , life insurer , policyholder income , policyholder income formula
+income year, life insurer, policyholder income, policyholder income formula
 
 1994 No 164 s CM 15(1)
 
@@ -34520,9 +34681,9 @@ income year , life insurer , policyholder income , policyholder income formula
 
 (10) A negative result from using the policyholder income formula is policyholder net loss for the income year, and is dealt with under sections [II 1](#DLM265069) (Policyholder net losses) and II 2 (Policyholder net loss for tax year preceding 1990-91).
 
-actuarial reserves , claim , discontinuance profit , income year , life insurer , mortality profit , pay , policyholder income , policyholder income formula , policyholder net loss , premium , premium loading , tax
+actuarial reserves, claim, discontinuance profit, income year, life insurer, mortality profit, pay, policyholder income, policyholder income formula, policyholder net loss, premium, premium loading, tax
 
-1994 No 164 ss CM 15(1), (2), (4), OB 1 **underwriting result**
+1994 No 164 ss CM 15(1), (2), (4), OB 1**underwriting result**
 
 <details><summary>Amendment history</summary>
 
@@ -34580,7 +34741,7 @@ actuarial reserves , claim , discontinuance profit , income year , life insurer 
 
 (8) **FDR income** is the amount for the income year of the life insurer's income related to FIF income under the fair dividend rate method for the property, calculated using any reasonable method for the information available to the life insurer.
 
-amount , attributing interest , fair dividend rate method , FIF , FIF income , FIF loss , income , portfolio investment entity , portfolio investment-linked life fund
+amount, attributing interest, fair dividend rate method, FIF, FIF income, FIF loss, income, portfolio investment entity, portfolio investment-linked life fund
 
 <details><summary>Amendment history</summary>
 
@@ -34646,7 +34807,7 @@ amount , attributing interest , fair dividend rate method , FIF , FIF income , F
   - (i) amounts already accounted for under paragraph (a) or (b) of this subsection, or under subsection (7):
   - (ii) dividends and distributions for the shares, other than distributions from a portfolio tax rate entity to which [section CX 44D(2)](#DLM250031) applies.
 
-amount , attributing interest , deduction , dividend , excluded income , fair dividend rate method , FIF , FIF income , FIF loss , income , portfolio investment-linked life fund , portfolio tax rate entity , share
+amount, attributing interest, deduction, dividend, excluded income, fair dividend rate method, FIF, FIF income, FIF loss, income, portfolio investment-linked life fund, portfolio tax rate entity, share
 
 <details><summary>Amendment history</summary>
 
@@ -34680,7 +34841,7 @@ reinsurance premium – reinsurance claim.
 
 (5) Reinsurance claim is the total of the claims receivable by the life insurer in the income year under the life reinsurance policies under which the life insurer has partial reinsurance. Reinsurance claim does not include claims receivable by the life insurer in previous income years.
 
-amount , claim , income year , life insurer , life reinsurance policy , partial reinsurance , policyholder income formula , premium
+amount, claim, income year, life insurer, life reinsurance policy, partial reinsurance, policyholder income formula, premium
 
 1994 No 164 s CM 17(1)
 
@@ -34712,7 +34873,7 @@ amount , claim , income year , life insurer , life reinsurance policy , partial 
 - (a) the transferee's actuarial reserves, determined at the start of the income year; and
 - (b) the transferee's actuarial reserves for the business or policies transferred to the transferee, determined immediately after the transfer.
 
-actuarial reserves , business , Commissioner , income year , life insurance , life insurance policy , offered or entered into in New Zealand , policyholder income formula , resident in New Zealand , wholly-owned group of companies
+actuarial reserves, business, Commissioner, income year, life insurance, life insurance policy, offered or entered into in New Zealand, policyholder income formula, resident in New Zealand, wholly-owned group of companies
 
 1994 No 164 s CM 18
 
@@ -34742,7 +34903,7 @@ actuarial reserves , business , Commissioner , income year , life insurance , li
 
 (5) If the life insurer receives an amount on or after 1 April 1982 as repayment or partial repayment of a financial arrangement to which the old financial arrangements rules would have applied if section [EZ 42](#DLM260792) (Application of old financial arrangements rules) had not existed, the amount is income of the life insurer.
 
-amount , business , financial arrangement , financial arrangements rules , income , life insurance , life insurer , old financial arrangements rules , property
+amount, business, financial arrangement, financial arrangements rules, income, life insurance, life insurer, old financial arrangements rules, property
 
 1994 No 164 s CM 10
 
@@ -34766,7 +34927,7 @@ amount , business , financial arrangement , financial arrangements rules , incom
 
 (3) The life insurer is allowed the deduction in the income year in which they dispose of the property.
 
-amount , deduction , income year , life insurer , property
+amount, deduction, income year, life insurer, property
 
 1994 No 164 s DK 3B(1), (3)
 
@@ -34795,7 +34956,7 @@ amount , deduction , income year , life insurer , property
 
 (4) The life insurer's income from the business of providing life insurance, other than under a formula referred to in subsection [(3)](#DLM260438), is determined only in relation to the life insurer's New Zealand business.
 
-business , discontinuance profit formula , income , income derived from New Zealand , life insurance , life insurance policy , life insurer , life reinsurance policy , mortality profit formula , New Zealand , New Zealand business , non-resident , offered or was offered or entered into , policyholder income formula , premium loading formula , resident in New Zealand
+business, discontinuance profit formula, income, income derived from New Zealand, life insurance, life insurance policy, life insurer, life reinsurance policy, mortality profit formula, New Zealand, New Zealand business, non-resident, offered or was offered or entered into, policyholder income formula, premium loading formula, resident in New Zealand
 
 1994 No 164 ss CM 13(2), CM 16, CM 17(2), CN 3(1), (1A)
 
@@ -34830,7 +34991,7 @@ business , discontinuance profit formula , income , income derived from New Zeal
 
 (6) The life insurer and the company are treated as being separate persons in relation to the life insurer's New Zealand business.
 
-agent , amount , Commissioner , company , income year , life insurer , New Zealand business , non-resident , resident in New Zealand , return of income , share , working day
+agent, amount, Commissioner, company, income year, life insurer, New Zealand business, non-resident, resident in New Zealand, return of income, share, working day
 
 1994 No 164 s OE 3
 
@@ -34890,7 +35051,7 @@ agent , amount , Commissioner , company , income year , life insurer , New Zeala
 
 (10) The life insurer is allowed the deduction in the income year in which they dispose of the property.
 
-amount , deduction , financial arrangement , income year , Life Insurance Fund , life insurance policy , life insurer , property , specified base cost for 1983 income year property , superannuation policy
+amount, deduction, financial arrangement, income year, Life Insurance Fund, life insurance policy, life insurer, property, specified base cost for 1983 income year property, superannuation policy
 
 1994 No 164 s DK 3C
 
@@ -34912,7 +35073,7 @@ amount , deduction , financial arrangement , income year , Life Insurance Fund ,
 - (a) the property was acquired on or before the last day of the 1982-83 income year; and
 - (b) subsection [(1)](#DLM260451) does not apply to the property.
 
-amount , deduction , income year , property , specified base cost for 1983 income year property
+amount, deduction, income year, property, specified base cost for 1983 income year property
 
 1994 No 164 s DK 3B(1)
 
@@ -34944,7 +35105,7 @@ amount , deduction , income year , property , specified base cost for 1983 incom
 
 (4) For the purposes of this section, references to the disposal of an asset apply equally to the disposal of part of an asset.
 
-amount , commercial production , controlled foreign company, foreign company , deduction , dispose , income year , New Zealand , petroleum , petroleum miner , petroleum mining operations
+amount, commercial production, controlled foreign company, foreign company, deduction, dispose, income year, New Zealand, petroleum, petroleum miner, petroleum mining operations
 
 1994 No 164 ss DM 1(3), DM 7(1), DM 9, DM 10
 
@@ -34983,7 +35144,7 @@ amount , commercial production , controlled foreign company, foreign company , d
 
 (5) In this section, **rolling average value**, for an income year and a class of specified livestock, means one-third of the sum of the national average market values set for that income year and each of the 2 previous income years for livestock of that class.
 
-class , income year , lease , national average market value , rolling average value , specified livestock
+class, income year, lease, national average market value, rolling average value, specified livestock
 
 1994 No 164 s EZ 4(1), (2), (5)
 
@@ -35037,7 +35198,7 @@ class , income year , lease , national average market value , rolling average va
 - (a) 8 years of age; or
 - (b) the actual age in years, if the broodmare is 7 years of age or less at the end of the income year.
 
-bloodstock , broodmare , Commissioner , company , cost price , income year , matrimonial agreement , New Zealand , notice , return of income , stallion , wholly-owned group , year
+bloodstock, broodmare, Commissioner, company, cost price, income year, matrimonial agreement, New Zealand, notice, return of income, stallion, wholly-owned group, year
 
 <details><summary>Amendment history</summary>
 
@@ -35082,7 +35243,7 @@ bloodstock , broodmare , Commissioner , company , cost price , income year , mat
 - (a) 8 years of age; or
 - (b) the actual age in years, if the broodmare is 7 years of age or less at the end of the income year.
 
-broodmare , cost price , income year , year
+broodmare, cost price, income year, year
 
 <details><summary>Amendment history</summary>
 
@@ -35116,7 +35277,7 @@ broodmare , cost price , income year , year
 
 (5) The deduction referred to in subsection [(3)](#DLM260480) is allocated to the income year in which the rights have come to an end or been disposed of.
 
-amount , deduction , income year , patent rights
+amount, deduction, income year, patent rights
 
 1994 No 164 s EZ 5
 
@@ -35146,7 +35307,7 @@ amount , deduction , income year , patent rights
 
 (5) In this section, **term of the lease**, for a lease of indefinite duration, means the minimum period it has to run.
 
-amount , deduction , income year , lease , premium , tax year , term of the lease
+amount, deduction, income year, lease, premium, tax year, term of the lease
 
 1994 No 164 s EZ 6
 
@@ -35172,7 +35333,7 @@ amount , deduction , income year , lease , premium , tax year , term of the leas
 
 If a person chooses the pool method for an item of property of a kind described in section [EE 57(3)(c)](#DLM255579) (Meaning of poolable property), they must also choose to treat as a single pool all such items of property they still own that they accounted for at the end of their 1992-93 income year within the same globo account.
 
-income year , pool , pool method
+income year, pool, pool method
 
 1994 No 164 s EG 3(5)
 
@@ -35194,7 +35355,7 @@ depreciation allowed – income.
 
 (b) **income** is all amounts of income under section [EE 22(5)(a)](#DLM254945) (Cases affecting pool) in all previous income years.
 
-amount , Commissioner , depreciable property , depreciation loss , income year , pool
+amount, Commissioner, depreciable property, depreciation loss, income year, pool
 
 1994 No 164 s EG 11(4A)
 
@@ -35208,7 +35369,7 @@ For the purposes of sections [EE 42(1)(b)(ii)](#DLM255508) (Amount of depreciati
 - (b) the item is, at any time during the period the person owns it, subject to section 108A(1)(d) or (e) of the Income Tax Act 1976:
 - (c) the item was, in the 1992-93 income year or a previous income year, an item that the person did not use wholly in deriving assessable income or carrying on a business for the purpose of deriving assessable income and for which, consequently, the person was allowed a smaller deduction for depreciation under section 108 of the Income Tax Act 1976 than they would have been allowed if they had used the item wholly for 1 of those purposes.
 
-assessable income , business , income year
+assessable income, business, income year
 
 1994 No 164 s EG 19(4)
 
@@ -35253,7 +35414,7 @@ assessable income , business , income year
 
 (6) The price of the licence right is treated as being zero for the purposes of subpart [EE](#DLM254652) (Depreciation).
 
-amount , associated person , Commissioner , depreciation loss , matrimonial agreement
+amount, associated person, Commissioner, depreciation loss, matrimonial agreement
 
 1994 No 164 s EZ 11
 
@@ -35278,7 +35439,7 @@ amount , associated person , Commissioner , depreciation loss , matrimonial agre
 - (a) the item's economic rate; or
 - (b) the pre-1993 depreciation rate described in section [EZ 13](#DLM260708), if the person chooses it under that section.
 
-annual rate , depreciable property , economic rate , excluded depreciable property , fixed life intangible property , income year
+annual rate, depreciable property, economic rate, excluded depreciable property, fixed life intangible property, income year
 
 1994 No 164 s EG 5(1)
 
@@ -35333,7 +35494,7 @@ section 108 rate + section 108A rate + section 113A rate.
 
 **Section 113A rate**
 
-Commissioner , diminishing value rate , income year , return of income , standard balance date , straight-line rate , tax year
+Commissioner, diminishing value rate, income year, return of income, standard balance date, straight-line rate, tax year
 
 1994 No 164 s EG 5(2)-(4)
 
@@ -35379,13 +35540,13 @@ Commissioner , diminishing value rate , income year , return of income , standar
   - (i) rounding the straight-line rate to the nearest rate specified in schedule [10](#DLM277653), column 2 (Straight-line equivalents of diminishing value rates of depreciation); and
   - (ii) taking the equivalent diminishing value rate specified in column 1 of the schedule.
 
-annual rate , Commissioner , depreciation loss , diminishing value rate , excluded depreciable property , prescribed , standard balance date , straight-line rate , tax year
+annual rate, Commissioner, depreciation loss, diminishing value rate, excluded depreciable property, prescribed, standard balance date, straight-line rate, tax year
 
 1994 No 164 s EG 9
 
 <a id="DLM260720"></a>
 
-#### EZ 15 Amount of depreciation loss for plant or machinery additional to section [EZ 14](#DLM260715) amount
+#### EZ 15 Amount of depreciation loss for plant or machinery additional to section EZ 14 amount
 
 **When this section applies**
 
@@ -35425,7 +35586,7 @@ annual rate , Commissioner , depreciation loss , diminishing value rate , exclud
 
 - (b) for plant or machinery described in subsection [(1)(b)(ii)](#DLM260720), 6% of the diminishing value of the plant or machinery in each income year.
 
-amount , assessable income , business , Commissioner , depreciation loss , excluded depreciable property , income year , motorcar , New Zealand , petroleum , working day
+amount, assessable income, business, Commissioner, depreciation loss, excluded depreciable property, income year, motorcar, New Zealand, petroleum, working day
 
 1994 No 164 s EG 18
 
@@ -35463,13 +35624,13 @@ amount , assessable income , business , Commissioner , depreciation loss , exclu
 - (a) the amount of depreciation loss that the person has under subpart [EE](#DLM254652) (Depreciation) and section [EZ 15](#DLM260720) for the asset or item and for the income year; and
 - (b) the amount of depreciation loss that the person would have had under subpart [EE](#DLM254652) (Depreciation) and section [EZ 15](#DLM260720) for the asset or item and the income year had its value been equal to its qualifying capital value.
 
-acquire , amount , depreciation loss , income year , qualifying capital value , qualifying improvement , qualifying asset
+acquire, amount, depreciation loss, income year, qualifying capital value, qualifying improvement, qualifying asset
 
 1994 No 164 ss ED 4(5), EG 15(1), (2)
 
 <a id="DLM260727"></a>
 
-#### EZ 17 Section [EZ 16](#DLM260725) amount of depreciation loss when items transferred between companies in wholly-owned group before 1 April 1993
+#### EZ 17 Section EZ 16 amount of depreciation loss when items transferred between companies in wholly-owned group before 1 April 1993
 
 **When this section applies**
 
@@ -35487,13 +35648,13 @@ acquire , amount , depreciation loss , income year , qualifying capital value , 
 
 (4) This section applies despite any limitations in the definitions of **new asset**, **New Zealand-new asset**, **qualifying capital value**, **qualifying improvement**, and **qualifying asset** as to the identity of the person for whom an asset or item or improvement will be treated as a qualifying asset or qualifying improvement.
 
-amount , company , depreciation loss , dispose , income year , new asset , New Zealand-new asset , qualifying capital value , qualifying improvement , qualifying asset , wholly-owned group of companies
+amount, company, depreciation loss, dispose, income year, new asset, New Zealand-new asset, qualifying capital value, qualifying improvement, qualifying asset, wholly-owned group of companies
 
 1994 No 164 s EG 15(3)
 
 <a id="DLM260729"></a>
 
-#### EZ 18 Section [EZ 16](#DLM260725) amount of depreciation loss when person previously exempt from tax acquires item
+#### EZ 18 Section EZ 16 amount of depreciation loss when person previously exempt from tax acquires item
 
 **When this section applies**
 
@@ -35506,7 +35667,7 @@ amount , company , depreciation loss , dispose , income year , new asset , New Z
 
 (2) The item's qualifying capital value is determined as if the person had had an amount of depreciation loss for the period during which they derived nothing but exempt income.
 
-amount , depreciation loss , exempt income , income , income year , qualifying capital value , qualifying improvement
+amount, depreciation loss, exempt income, income, income year, qualifying capital value, qualifying improvement
 
 1994 No 164 s EG 15(4)
 
@@ -35526,7 +35687,7 @@ amount , depreciation loss , exempt income , income , income year , qualifying c
 
 (2) The **adjusted tax value** of the item is its cost to the person minus all deductions that the person was allowed for it.
 
-acquire , adjusted tax value
+acquire, adjusted tax value
 
 1994 No 164 s EG 19(9), (10)(a)
 
@@ -35538,7 +35699,7 @@ acquire , adjusted tax value
 
 <a id="DLM260735"></a>
 
-#### EZ 20 Sections [EE 38](#DLM255268) and [EE 40](#DLM255294): permanent removal: allowance before 1 April 1995
+#### EZ 20 Sections EE 38 and EE 40: permanent removal: allowance before 1 April 1995
 
 **Section [EE 38(8)](#DLM255268)**
 
@@ -35554,7 +35715,7 @@ acquire , adjusted tax value
 - (a) has been taken out of New Zealand temporarily; and
 - (b) will, after its return to New Zealand, be used in or for the purpose of a business in New Zealand.
 
-business , GST , matrimonial agreement , New Zealand , taxable supply
+business, GST, matrimonial agreement, New Zealand, taxable supply
 
 1994 No 164 s EG 19(7)(d), (9)
 
@@ -35566,7 +35727,7 @@ business , GST , matrimonial agreement , New Zealand , taxable supply
 
 <a id="DLM260738"></a>
 
-#### EZ 21 Base value and total deductions in section [EE 47](#DLM255532): before 1 April 1995
+#### EZ 21 Base value and total deductions in section EE 47: before 1 April 1995
 
 **Base value in section [EE 47](#DLM255532) when section 108 of the Income Tax Act 1976 applies**
 
@@ -35587,7 +35748,7 @@ business , GST , matrimonial agreement , New Zealand , taxable supply
 
 (4) For the purposes of section [EE 51(2)(c)](#DLM255550) (Total deductions in section [EE 47](#DLM255532)), the provision is section 117(5) of the Income Tax Act 1976.
 
-amount , income year
+amount, income year
 
 1994 No 164 s OB 1 **adjusted tax value** (a)(i)-(iii)
 
@@ -35638,7 +35799,7 @@ amount , income year
 - (b) **cost** is the cost of items of the kind to which the formula is applied:
 - (c) **estimated useful life** is defined in section [EE 54](#DLM255567) (Meaning of estimated useful life).
 
-Commissioner , depreciable property , diminishing value rate , economic rate , estimated residual market value , estimated useful life , excluded depreciable property , fixed life intangible property
+Commissioner, depreciable property, diminishing value rate, economic rate, estimated residual market value, estimated useful life, excluded depreciable property, fixed life intangible property
 
 <details><summary>Amendment history</summary>
 
@@ -35689,9 +35850,9 @@ Commissioner , depreciable property , diminishing value rate , economic rate , e
 - (c) its construction was not completed before 1 April 1994; or
 - (d) the item was not first used by the person before 1 April 1994.
 
-acquire , new asset , trading stock
+acquire, new asset, trading stock
 
-1994 No 164 s OB 1 **new asset**
+1994 No 164 s OB 1**new asset**
 
 <a id="DLM260753"></a>
 
@@ -35727,9 +35888,9 @@ acquire , new asset , trading stock
 - (a) not used in New Zealand before the date on which the person acquired it; and
 - (b) not an item or part of an item that qualified for a deduction for depreciation under the Income Tax Act 1976 for a period before the date on which the person acquired it.
 
-acquire , new asset , New Zealand , New Zealand-new asset , trading stock
+acquire, new asset, New Zealand, New Zealand-new asset, trading stock
 
-1994 No 164 s OB 1 **New Zealand-new asset**
+1994 No 164 s OB 1**New Zealand-new asset**
 
 <a id="DLM260756"></a>
 
@@ -35782,7 +35943,7 @@ capital expenditure – improvement's depreciation.
 
 (10) Improvement's depreciation is the amount of depreciation loss for which the person has been allowed a deduction for the qualifying capital value of the improvement in previous income years, not including an amount of depreciation loss calculated using the straight-line method.
 
-acquire , amount , depreciation loss , income year , qualifying capital value , qualifying improvement , qualifying asset , straight-line method
+acquire, amount, depreciation loss, income year, qualifying capital value, qualifying improvement, qualifying asset, straight-line method
 
 1994 No 164 s EG 15(5)
 
@@ -35811,9 +35972,9 @@ acquire , amount , depreciation loss , income year , qualifying capital value , 
   - (iii) the construction was not completed before 1 April 1994; or
   - (iv) the improvement was not first used by the person before 1 April 1994.
 
-income year , qualifying improvement
+income year, qualifying improvement
 
-1994 No 164 s OB 1 “qualifying improvement”
+1994 No 164 s OB 1“qualifying improvement”
 
 <a id="DLM260762"></a>
 
@@ -35829,7 +35990,7 @@ Qualifying asset means—
 
 income year , motorcar,new asset , New Zealand-new asset , qualifying asset
 
-1994 No 164 s OB 1 “qualifying asset”
+1994 No 164 s OB 1“qualifying asset”
 
 ### Accident insurance
 
@@ -35876,7 +36037,7 @@ opening value – closing value.
 
 (6) This section supplements the general permission. The general limitations still apply.
 
-actuary , amount , Commissioner , deduction , general limitation , general permission , generally accepted accounting practice , supplement , tax year
+actuary, amount, Commissioner, deduction, general limitation, general permission, generally accepted accounting practice, supplement, tax year
 
 1994 No 164 s DK 5
 
@@ -35896,7 +36057,7 @@ actuary , amount , Commissioner , deduction , general limitation , general permi
 
 (3) In this section, base premium for the 1998-99 premium year, discount payment date, and monthly instalment plan have the meanings given to them in the [Accident Insurance (Payment of Base Premiums) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/197-accident-insurance-payment-of-base-premiums-regulations-1999.md).
 
-amount , base premium for the 1998-99 premium year , discount payment date , interest , monthly instalment plan , tax year
+amount, base premium for the 1998-99 premium year, discount payment date, interest, monthly instalment plan, tax year
 
 1994 No 164 ss ED 1A(1A), (5), ED 6A
 
@@ -35950,7 +36111,7 @@ amount , base premium for the 1998-99 premium year , discount payment date , int
 
 (8) This section does not apply to the tax on income derived by a person in an income year after the income year that corresponds to the 2010–11 tax year.
 
-accounting period , attributed CFC income , attributed CFC income or loss , branch equivalent income or loss , Commissioner , CFC , FIF , FIF income or loss , grey list , income , income interest , income year , recognised exchange , tax , tax year
+accounting period, attributed CFC income, attributed CFC income or loss, branch equivalent income or loss, Commissioner, CFC, FIF, FIF income or loss, grey list, income, income interest, income year, recognised exchange, tax, tax year
 
 <details><summary>Amendment history</summary>
 
@@ -35970,7 +36131,7 @@ The old financial arrangements rules apply to financial arrangements entered int
 
 <a id="DLM260776"></a>
 
-#### EZ 31 Election to apply financial arrangements rules in subpart [EW](#DLM257923)
+#### EZ 31 Election to apply financial arrangements rules in subpart EW
 
 Despite section [EZ 30](#DLM260775), a person may elect to apply the financial arrangements rules by calculating a transitional adjustment under section [EZ 48](#DLM261359).
 
@@ -36861,7 +37022,7 @@ expenditure (old financial arrangements rules) is the total amount of expenditur
 
 (2) For the financial arrangement, the person is treated as complying with whichever is relevant of [sections EW 16(2)(d)](#DLM257975), [EW 18(1)(f)](#DLM257980), and [EW 20(2)(f)](#DLM257984).
 
-financial arrangement , IFRS , IFRS taxpayer method , income year
+financial arrangement, IFRS, IFRS taxpayer method, income year
 
 <details><summary>Amendment history</summary>
 
@@ -36882,7 +37043,7 @@ financial arrangement , IFRS , IFRS taxpayer method , income year
 
 (2) Despite [sections EW 21(e)](#DLM257986) and [EW 23](#DLM257990), for an income year described in subsection (1)(b), the person may apply a method that is not used by the person for financial reporting purposes if it is a method that they would be allowed to use if they had not adopted IFRSs. The requirements for using a financial reporting method, other than the requirement in section EW 21(e), must still be met by the person.
 
-financial arrangement , IFRS , IFRS taxpayer method , income year , return of income
+financial arrangement, IFRS, IFRS taxpayer method, income year, return of income
 
 <details><summary>Amendment history</summary>
 
@@ -36901,7 +37062,7 @@ financial arrangement , IFRS , IFRS taxpayer method , income year , return of in
 
 (2) Despite [section EW 26(2) and (7)](#DLM257996) (Change of spreading method), the person is treated as having a sound commercial reason for changing from the fair value method to another method under the IFRS taxpayer method in the 2006–07 or 2007–08 income year.
 
-financial arrangement , IFRS taxpayer method , income year , return of income , sound commercial reason
+financial arrangement, IFRS taxpayer method, income year, return of income, sound commercial reason
 
 <details><summary>Amendment history</summary>
 
@@ -37374,7 +37535,7 @@ No deduction is allowed for any expenditure incurred by the lessee under a speci
 - Subsection (2) was amended, as from 1 October 2005, by section [198(1)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326893) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “by the date on which the lease term ends” for “on the date that the term of the lease ends or terminates” with application as from the 2005–06 income year.
 - Subsection (2) was amended, as from 1 October 2005, by section [51(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM354732) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting “term of the lease” for “lease term” with application as from the 2005–06 income year.
 - Subsection (3) was amended, as from 1 October 2005, by section [198(2)(a)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326893) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “by the date on which the lease term ends” for “at the end of the term of the lease” with application as from the 2005–06 income year.
-- Subsection (3) was amended, as from 1 October 2005, by section [198(2)(b)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326893)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “on which” for “that” with application as from the 2005–06 income year.
+- Subsection (3) was amended, as from 1 October 2005, by section [198(2)(b)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326893) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “on which” for “that” with application as from the 2005–06 income year.
 - Subsection (3) was amended, as from 1 October 2005, by section [51(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM354732) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting “term of the lease” for “lease term” with application as from the 2005–06 income year.
 
 </details>
@@ -37910,7 +38071,7 @@ A person satisfies the general requirements for being a transitional resident if
 <details><summary>Amendment history</summary>
 
 - Sections FC 22 to FC 24 were inserted, as from 1 October 2005, by section [106(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369462) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person who becomes a transitional resident as from 1 April 2006. *See* section [106(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369462) and [(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369462) of that Act as to the application of this amendment.
-- Section FC 24 was substituted, as from 1 October 2005, by section [87(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400133) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year. *See* section [87(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400133) and [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400133) of that Act as to the application of this amendment as from the 2005–06 income year.
+- Section FC 24 was substituted, as from 1 October 2005, by section [87(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400133) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year. *See*section [87(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400133) and [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400133) of that Act as to the application of this amendment as from the 2005–06 income year.
 
 </details>
 
@@ -39270,7 +39431,7 @@ Subject always to the express provisions of this subpart, the purpose of this su
 
 <a id="DLM262097"></a>
 
-#### FG 3 When interest apportioned under section [FG 8](#DLM262516) or annual total deduction adjusted under section [FG 8B](#DLM262521)
+#### FG 3 When interest apportioned under section FG 8 or annual total deduction adjusted under section FG 8B
 
 (1) A taxpayer who is not excluded by section [FG 2](#DLM262091) from the application of section [FG 8](#DLM262516) for a tax year is required to make an apportionment under section [FG 8](#DLM262516) of interest expenditure incurred during the corresponding income year of the taxpayer if the taxpayer—
 
@@ -39780,7 +39941,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Sections FG 8B to FG 8J were inserted, as from 1 October 2005, by section [58](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM354740) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Sections FG 8B to FG 8J were inserted, as from 1 October 2005, by section [58](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM354740)Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 
 </details>
 
@@ -40331,7 +40492,7 @@ If a transaction to which section [FI 1(3)(d)](#DLM262583) or [(e)](#DLM262583) 
 
 <a id="DLM263101"></a>
 
-#### FI 7 Relationship of section [FI 2(2)](#DLM262585) to subpart CB
+#### FI 7 Relationship of section FI 2(2) to subpart CB
 
 (1) This section applies to a transaction to which section [FI 1(3)(d)](#DLM262583) or [(e)](#DLM262583) refer if—
 
@@ -40837,7 +40998,7 @@ has the effect or has been entered into for a purpose of tax avoidance, the Comm
 
 <a id="DLM263169"></a>
 
-#### GC 14C Definitions for use in section [GC 14B](#DLM263165)
+#### GC 14C Definitions for use in section GC 14B
 
 (1) This section applies for the purposes of section [GC 14B](#DLM263165).
 
@@ -41302,7 +41463,7 @@ If the Commissioner is satisfied that arrangements have been made between a pers
 
 <a id="DLM263511"></a>
 
-#### GC 29 Application of sections [GC 29 to GC 31](#DLM263511)
+#### GC 29 Application of sections GC 29 to GC 31
 
 (1) This section and sections [GC 30](#DLM263522) and [GC 31](#DLM263530) apply to an arrangement and a person (**participant**), who is a taxpayer and is a party to the arrangement or affected by the arrangement, if at any time after the arrangement commences—
 
@@ -41350,7 +41511,7 @@ If the Commissioner is satisfied that arrangements have been made between a pers
 
 <a id="DLM263522"></a>
 
-#### GC 30 Defined terms for sections [GC 29 to GC 31](#DLM263511)
+#### GC 30 Defined terms for sections GC 29 to GC 31
 
 (1) For the purposes of this section and sections [GC 29](#DLM263511) and [GC 31](#DLM263530), a person is an **affected associate**, for the arrangement, of another person if each person is a party to the arrangement or is affected by the arrangement and—
 
@@ -41482,7 +41643,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- The heading to section GD 1 was amended, as from 1 October 2005, by section [207(1)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327002) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “Sale or other disposal” for the word “Sale” with application as from the 2005–06 income year.
+- The heading to section GD 1 was amended, as from 1 October 2005, by section [207(1)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327002)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words “Sale or other disposal” for the word “Sale” with application as from the 2005–06 income year.
 - Subsection (1) was amended, as from 1 July 2006, by section [112(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369480) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words “subsections (1B) and (2)” for the expression “subsection (2)”.
 - Subsection (1B) was inserted, as from 1 July 2006, by section [112(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369480) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4) was substituted, as from 1 October 2005, by section [207(2)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327002) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
@@ -42453,12 +42614,42 @@ the Commissioner may, on the application of the company supported by such accoun
 
 Notwithstanding any other provision of this Act,—
 
-- (a) sections [CW 9 to CW 11](#DLM248541) do not apply to treat as exempt income any dividend derived by a company which has been at any time before the date of derivation a qualifying company, except to the extent that the dividend is a dividend to which section [CW 9](#DLM248541) applies; and
+- (a) sections [CW 9 to CW 11](#DLM248541) do not apply to treat as exempt income any dividend derived by a qualifying company, except to the extent that the dividend is a dividend to which section [CW 9](#DLM248541) applies; and
 - (b) section [IG 2(2)](#DLM264690) does not apply to permit any qualifying company to offset against its net income any amount on account of—
   - (i) the loss of any other company; or
   - (ii) a payment made to any other company,— unless the other company is also a qualifying company.
 
 1994 No 164 s HG 10
+
+<details><summary>Amendment history</summary>
+
+- Section HG 10(a): amended (with effect on 1 April 2005), on 30 March 2017 (applying for the 2005–06 and later income years), by [section 392(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030658) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="DLM7216340"></a>
+
+#### HG 10B Dividends derived by qualifying companies
+
+**When this section applies**
+
+(1) This section applies when a company derives a dividend (the **derived dividend**) after it becomes a qualifying company, if—
+
+- (a) the derived dividend is derived less than 7 years after the company ceases to be a qualifying company; and
+- (b) [section CW 10](#DLM248543) or [CW 11](#DLM248547) (which relate to exempt dividends) applies to the derived dividend; and
+- (c) the company paid a dividend that [section HG 13(1)(a) or (1A)](#DLM263964) applied to, when the company was a qualifying company.
+
+**Dividend not exempt income**
+
+(2) The derived dividend is not exempt income under [section CW 10](#DLM248543) or [CW 11](#DLM248547), except to the extent to which [section CW 9](#DLM248541) (Dividend derived by company from overseas) applies to it.
+
+company, dividend, exempt income, qualifying company
+
+<details><summary>Amendment history</summary>
+
+- Section HG 10B: inserted (with effect on 1 April 2005), on 30 March 2017 (applying for the 2005–06 and later income years), by [section 393(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030659) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM263957"></a>
 
@@ -44207,7 +44398,7 @@ associated person, company, foreign investment vehicle, group investment fund, i
 (2) The investor return adjustment requirement is that the entity must make an adjustment referred to in subsection (3) to reflect the effect of the portfolio investor rate of an investor, as a member of a portfolio investor class, on—
 
 - (a) the amount of the entity's portfolio entity tax liability for the portfolio investor class; and
-- (b) the amount of a rebate under [section HL 26](#DLM264628) or [HL 27](#DLM264630) allocated to the investor as a member of the portfolio investor class.
+- (b) the amount of a rebate under [section HL 26](#DLM264628) or [HL 27](#DLM264630)allocated to the investor as a member of the portfolio investor class.
 
 **Nature of adjustment**
 
@@ -44927,7 +45118,7 @@ amount, deduction, income, NZIAS 39, portfolio allocation period, portfolio inve
 
 (2) For the purposes of [section KI 1](#DLM266061) (Rebate for portfolio tax rate entity relating to certain investors), the amount of a rebate for a portfolio tax rate entity for a calculation period is—
 
-- (a) the amount by which zero exceeds the total of the amounts calculated under subsection (3) for the calculation period and each portfolio investor class and each investor in the portfolio investor class to which the rebate relates, if the total is less than zero; or
+- (a) the amount by which zero exceeds the total of the amounts calculated under subsection (3)for the calculation period and each portfolio investor class and each investor in the portfolio investor class to which the rebate relates, if the total is less than zero; or
 - (b) zero, if paragraph (a) does not apply.
 
 **Calculation of amount for calculation period**
@@ -44994,7 +45185,7 @@ amount, deduction, income, NZIAS 39, portfolio allocation period, portfolio inve
 
 (13) *\[Repealed\]*
 
-amount, investor, portfolio allocation period, portfolio class taxable income, portfolio investor class, portfolio investor interest fraction, portfolio investor rate, portfolio tax rate entity , prescribed investor rate , tax year , taxable income
+amount, investor, portfolio allocation period, portfolio class taxable income, portfolio investor class, portfolio investor interest fraction, portfolio investor rate, portfolio tax rate entity, prescribed investor rate, tax year, taxable income
 
 <details><summary>Amendment history</summary>
 
@@ -46350,7 +46541,7 @@ those 2 companies are treated, for the purposes of section 191(5) and (7) of the
 <details><summary>Amendment history</summary>
 
 - Subsection (2) was repealed, as from 1 April 2007, by section [101(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section [101(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
-- Subsection (4) was amended, as from 1 April 2007, by section [101(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “subsection (3)” for “subsection (2) or (3)”. *See* section [101(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Subsection (4) was amended, as from 1 April 2007, by section [101(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “subsection (3)” for “subsection (2) or (3)”. *See*section [101(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 
 </details>
 
@@ -47418,7 +47609,7 @@ where—
 - Subsection (3) was substituted, as from 4 June 2004, by section [4(1)](52-taxation-working-for-families-act-2004.md#DLM299527) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2005–06 income year.
 - Subsection (3) paragraphs (a)(i) and (ii) and (b)(i) to (iii) of the item amount were amended, as from 4 June 2004, by section [13(3)](52-taxation-working-for-families-act-2004.md#DLM299569) Taxation (Working for Families) Act 2004 (2004 No 52) by inserting the words “or such greater amount as may be prescribed by the Governor-General by Order in Council under section KD 5C” after the amount provided in each paragraph with application as from the 2006–07 income year.
 - Subsection (3) was substituted, as from 4 June 2004, by section [21(1)](52-taxation-working-for-families-act-2004.md#DLM299597) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2007–08 income year.
-- Subsection (4) the item eligible period was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “spouse, civil union partner, or de facto partner” for “spouse”.
+- Subsection (4) the item eligible period was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553)Income Tax Amendment Act 2005 (2005 No 11) by substituting “spouse, civil union partner, or de facto partner” for “spouse”.
 - Subsection (5) the item amount was amended, as from 4 June 2004, by section [13(4)](52-taxation-working-for-families-act-2004.md#DLM299569) Taxation (Working for Families) Act 2004 (2004 No 52) by inserting the words “or such greater amount as may be prescribed by the Governor-General by Order in Council under section KD 5C” after “$1,200” with application as from the 2006–07 income year.
 - Subsection (5) the item days was amended, as from 26 April 2005, by section [3(1)](../2005/11-income-tax-amendment-act-2005.md#DLM335553) Income Tax Amendment Act 2005 (2005 No 11) by substituting “spouse, civil union partner, or de facto partner” for “spouse”.
 - Subsection (6) was substituted by section [4(2)](52-taxation-working-for-families-act-2004.md#DLM299527) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2005–06 income year.
@@ -47547,7 +47738,7 @@ A person is entitled to continue to receive a child tax credit calculated under 
 
 <details><summary>Amendment history</summary>
 
-- Sections KD 2AAA and KD 2AAAB were inserted, as from 4 June 2004, by section [14(1)](52-taxation-working-for-families-act-2004.md#DLM299574) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
+- Sections KD 2AAA and KD 2AAAB were inserted, as from 4 June 2004, by section [14(1)](52-taxation-working-for-families-act-2004.md#DLM299574)Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
 - Section KD 2AAAB(b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 131(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171975) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -47607,7 +47798,7 @@ as if the person had not attained the age of 18 years.
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was substituted, as from 4 June 2004, by section [15(1)](52-taxation-working-for-families-act-2004.md#DLM299587) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
+- Subsection (1) was substituted, as from 4 June 2004, by section [15(1)](52-taxation-working-for-families-act-2004.md#DLM299587)Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
 - Subsection (2) was substituted, as from 18 December 2006, by section [106(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400977) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006–07 income year.
 - Subsection (2B) was inserted, as from 4 June 2004, by section [15(2)](52-taxation-working-for-families-act-2004.md#DLM299587) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
 - Subsection (2B) was substituted, as from 18 December 2006, by section [106(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400977) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006–07 income year.
@@ -47954,7 +48145,7 @@ and,—
 - (a) as if the calculation period were a specified period; and
 - (b) using—
   - (i) a value for specified income as directed by subsection [(6)(c)](#DLM265796); and
-  - (ii) the amounts of family tax credit, in-work tax credit, child tax credit, parental tax credit, family credit abatement, and minimum family tax credit given by sections [KD 2](#DLM265363), [KD 2AAA](#DLM265717), and [KD 3](#DLM265761).
+  - (ii) the amounts offamily tax credit, in-work tax credit, child tax credit, parental tax credit, family credit abatement, and minimum family tax credit given by sections [KD 2](#DLM265363), [KD 2AAA](#DLM265717), and [KD 3](#DLM265761).
 
 (7) The amount of any interim instalment by way of credit of tax under section [KD 2](#DLM265363) or, as the case may be, sections [KD 2](#DLM265363) and [KD 3](#DLM265761), in relation to any part of any elected period, that is shown in any certificate of entitlement issued to any person under subsection [(4)](#DLM265796) is the amount that, but for this subsection, would be shown in that certificate of entitlement as the whole dollars comprised in that last-mentioned amount.
 
@@ -50027,7 +50218,7 @@ and the imputation credit is deemed, for the purposes of section [LB 2](#DLM2660
 
 <a id="DLM266391"></a>
 
-#### LE 4 Allocation of deductions by section [LE 3](#DLM266384) holding company
+#### LE 4 Allocation of deductions by section LE 3 holding company
 
 (1) This section applies when a person is a section [LE 3](#DLM266384) holding company and derives a supplementary dividend in an income year.
 
@@ -53607,7 +53798,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section ME 11(1)(b): amended, on 1 October 2007, by [section 147(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1)(eb) to (ed) was inserted, as from 1 July 2006, by section [147(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (1)(eb) to (ed) was inserted, as from 1 July 2006, by section [147(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942)Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(fb) was inserted, as from 1 October 2005, by section [231(1)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327038) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (1)(jb) was inserted, as from 1 October 2005, by section [231(2)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327038) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section ME 11(2)(b): amended, on 1 October 2007, by [section 147(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369942) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -56767,7 +56958,7 @@ then that credit is not denied to the company or consolidated group by reason of
 
 <a id="DLM269711"></a>
 
-#### MZ 2 Ordering rule for purposes of section [MZ 1](#DLM269709)
+#### MZ 2 Ordering rule for purposes of section MZ 1
 
 For the purpose of determining under section [MZ 1](#DLM269709) whether, and if so to what extent, a credit has been offset by a debit,—
 
@@ -58276,7 +58467,7 @@ In the fringe benefit tax rules, identical goods, for any goods, means other goo
 
 <a id="DLM1306732"></a>
 
-#### ND 1P Definitions for sections [ND 1N](#DLM1306730) and [ND 1O](#DLM1306731)
+#### ND 1P Definitions for sections ND 1N and ND 1O
 
 (1) In sections [ND 1N](#DLM1306730) and [ND 1O](#DLM1306731),—
 
@@ -59067,11 +59258,11 @@ total KiwiSaver contributions − previous exempt KiwiSaver contributions.
 - Subsections (2) to (6) were inserted, as from 1 July 2007, by section [231](../2006/40-kiwisaver-act-2006.md#DLM379482) KiwiSaver Act 2006 (2006 No 40). *See* section [232](../2006/40-kiwisaver-act-2006.md#DLM379483) of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. See clause [2(1)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
 - Subsection (2) was substituted, as from 1 July 2007, by section [145(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (2B) was inserted, as from 1 July 2007, by section [145(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Subsection (3) was amended, as from 1 July 2007, by section [145(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “subsection (2)(a)” for “subsection (2)(b)(i)”.
+- Subsection (3) was amended, as from 1 July 2007, by section [145(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233)Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “subsection (2)(a)” for “subsection (2)(b)(i)”.
 - Subsection (4) was amended, as from 1 July 2007, by section [145(4)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “subsection (2)(b)” for “subsection (2)(b)(ii)”.
 - Subsection (4) was amended, as from 1 July 2007, by section [145(4)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “previous exempt KiwiSaver contributions” for “previous exempt contributions”.
 - Subsection (5)(b)(ii) was amended, as from 1 July 2007, by section [145(5)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “subsection (2) or (2B)” for “subsection (2)”.
-- Subsection (5)(c) was amended, as from 1 July 2007, by section [145(5)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “period:” for “period.”
+- Subsection (5)(c) was amended, as from 1 July 2007, by section [145(5)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233)Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “period:” for “period.”
 - Subsection (5)(d) was inserted, as from 1 July 2007, by section [145(5)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section NE 3(6) **salary or wages**: repealed, on 1 April 2008, by [section 11](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107162) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -59692,11 +59883,11 @@ for the purpose only of determining the first person's liability to make a deduc
 - Subsection (1)(d) item c was substituted, as from 1 April 2005, by section [180(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(f) was amended, as from 3 April 2006, by section [180(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words “zero; and” for the expression “zero.”.
 - Subsection (1)(g) was inserted, as from 3 April 2006, by section [180(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Subsection (1B) was inserted, as from 1 October 2005, by section [81(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM355220) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Subsection (1B) was inserted, as from 1 October 2005, by section [81(5)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM355220)Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (4)(a) proviso was repealed, as from 3 April 2006, by section [180(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4)(a)(ii) was substituted, as from 3 April 2006, by section [180(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4)(b)(iv) was amended, as from 1 July 2006, by section [180(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words “distribution; or” for the expression “distribution.”.
-- Subsection (4)(b)(v) was inserted, as from 1 July 2006, by section [180(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Subsection (4)(b)(v) was inserted, as from 1 July 2006, by section [180(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103)Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4B) was inserted, as from 1 April 2007, by section [180(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370103) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (7B) was inserted, as from 1 October 2005, by section [148(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401246) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
 
@@ -61322,7 +61513,7 @@ annual imputation return means the return to be filed with the Commissioner by a
 **applicable basic tax rate** means,—
 
 - (a) for a person other than a person to whom section [39](../1994/166-tax-administration-act-1994.md#DLM351177) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) applies and for a tax year, the basic rate of income tax under schedule [1](#DLM277158) (Basic rates of income tax and specified superannuation contribution withholding tax) that is applicable to the person's taxable income for the tax year; or
-- (b) for a person and for a tax year for which the person is filing a return under section [39](../1994/166-tax-administration-act-1994.md#DLM351177) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) for a period that is less than or greater than 12 months, the basic rate of income tax under schedule [1](#DLM277158) that would apply if the person's taxable income for the tax year were an amount calculated using the formula—
+- (b) for a person and for a tax year for which the person is filing a return under section [39](../1994/166-tax-administration-act-1994.md#DLM351177) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) for a period that is less than or greater than 12 months, the basic rate of income tax under schedule [1](#DLM277158)that would apply if the person's taxable income for the tax year were an amount calculated using the formula—
 
 ![Graphic](35-income-tax-act-2004/10549918.jpg)
 
@@ -61561,7 +61752,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- calculation method: this definition was substituted, as from 1 April 2007, by section [155(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section [155(49)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- calculation method: this definition was substituted, as from 1 April 2007, by section [155(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See*section [155(49)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 
 </details>
 
@@ -62023,7 +62214,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- cost method: this definition was inserted, as from 1 April 2007, by section [155(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section [155(49)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- cost method: this definition was inserted, as from 1 April 2007, by section [155(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* [section 155(49)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 
 </details>
 
@@ -63678,7 +63869,7 @@ where—
   - (iii) does not include a repayment of money lent:
 - (d) in sections [DB 6](#DLM250438) (Interest: not capital expenditure), DB 7 (Interest: most companies need no nexus with income), and DB 8 (Interest: money borrowed to acquire shares in group companies),—
   - (i) includes expenditure incurred under the financial arrangements rules or the old financial arrangements rules; and
-  - (ii) does not include interest to which section [DB 1(1)(c)](#DLM250413) (Taxes, other than GST, and penalties) applies:
+  - (ii) does not include interest to which section [DB 1(1)(c)](#DLM250413)(Taxes, other than GST, and penalties) applies:
 - (e) in the definition of exempt interest, includes a redemption payment:
 - (f) for land, has the same meaning as estate
 
@@ -64606,6 +64797,8 @@ where—
 
 **Niue International Trust Fund** means the trust governed by the Deed concerning the Niue International Trust Fund dated 25 October 2006 and signed by Her Majesty the Queen in right of New Zealand and the Governments of Niue and Australia
 
+**nominal share** is defined in [section EW 46B](#DLM7216309) (Consideration when debt forgiven within economic group) for the purposes of that section
+
 **nominated company**, for a consolidated group, means the company for the time being nominated as agent of the group under section [FD 4(2)](#DLM261792) (Formation of consolidated group) or [FD 6](#DLM261794) (Nominated companies)
 
 **nominee** is defined in section [OD 9(2)](#DLM277125) (Nominees are transparent)
@@ -65460,6 +65653,10 @@ where—
   - (i) means any property, whether real or personal, legal or equitable, or tangible or intangible; and
   - (ii) does not include a financial arrangement or foreign exchange:
 - (e) in the old financial arrangements rules, is defined in section [EZ 45](#DLM260796) (Definitions)
+
+**proportional debt ratio** is defined in [section EW 46B](#DLM7216309) (Consideration when debt forgiven within economic group) for the purposes of that section
+
+**proportional ownership ratio** is defined in [section EW 46B](#DLM7216309) (Consideration when debt forgiven within economic group)
 
 **proportional-stapling company** means a company if—
 
@@ -66915,7 +67112,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - (a) is defined in section [EB 2](#DLM253820) (Meaning of trading stock) for the purposes of—
   - (ia) section [CD 24B](#DLM246590) (Distribution to member of co-operative company based on member's transactions):
-  - (i) section [CD 37](#DLM247404) (Cost of tangible property):
+  - (i) *\[Repealed\]*
   - (ii) section [CH 1](#DLM247636) (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements):
   - (iii) section [CZ 9](#DLM250072) (Available capital distribution amount: 1965 and 1985 to 1992):
   - (iv) section [DB 22](#DLM250495) (Cost of non-specified mineral):
@@ -66933,17 +67130,20 @@ short-term agreement for the sale and purchase of property or services means an 
   - (xvi) section [EX 47](#DLM259420) (Codes: comparative value and deemed rate methods):
   - (xvii) section [EZ 22](#DLM260750) (Meaning of new asset):
   - (xviii) section [EZ 23](#DLM260753) (Meaning of New Zealand-new asset):
-  - (xix) section [FB 3](#DLM261367) (Disposal of trading stock):
+  - (xix) *\[Repealed\]*
   - (xx) section [FC 4](#DLM261700) (Valuation adjustments where company acquires its shares):
   - (xxi) section [FC 10](#DLM261730) (Taxation of hire purchase agreements):
   - (xxii) section [FD 10](#DLM261798) (Special provisions relating to dispositions of property):
-  - (xxiii) section [FE 6](#DLM262029) (Acquisition of property by amalgamated company on qualifying amalgamation):
-  - (xxiv) section [FG 4](#DLM262099) (Rules for calculating New Zealand group debt percentage):
+  - (xxiii) *\[Repealed\]*
+  - (xxiv) *\[Repealed\]*
   - (xxv) section [HB 2](#DLM263913) (Taxable income to be calculated generally as if group were single company):
   - (xxvi) section [HC 1](#DLM263920) (Special partnerships):
-  - (xxvii) section [HF 1](#DLM263935) (Profits of mutual associations in respect of transactions with members):
+  - (xxvii) *\[Repealed\]*
   - (xxviii) section [HH 5](#DLM264323) (Existing trusts becoming subject to tax):
   - (xxix) the definitions of **accrual expenditure**, **closing stock**, **cost**, **cost price**, **market value**, **produce transactions**, and **revenue account property**:
+- (ab) in [sections CD 37](#DLM247404), [FB 3](#DLM261367), [FE 6](#DLM262029), [FG 4](#DLM262099), and [HF 1](#DLM263935) (which apply to livestock) means property that is—
+  - (i) trading stock under [section EB 2](#DLM253820):
+  - (ii) livestock:
 - (b) in sections [CG 6](#DLM247631) (Receipts from insurance, indemnity, or compensation for trading stock), [FF 13](#DLM262074) (Trading stock), [GD 1](#DLM263546) (Sale of trading stock for inadequate consideration), [GD 2](#DLM263553) (Distribution of trading stock to shareholders of company), and [GD 7](#DLM263565) (Distribution of property to policyholders),—
   - (i) includes anything produced or manufactured:
   - (ii) includes anything acquired for the purposes of manufacture, sale, or exchange:
@@ -67306,7 +67506,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - eligible period: paragraph (e) of this definition was inserted, as from 1 April 2005, by section [11(4)](52-taxation-working-for-families-act-2004.md#DLM299552) Taxation (Working for Families) Act 2004 (2004 No 52).
 - eligible period: paragraph (e) of this definition was amended, as from 1 April 2005, by section [261(8)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327093) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting “does not change” for “changes”.
 - eligible period: paragraph (e) of this definition was amended, as from 1 April 2005, by section [155(11)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “last day; and” for “last day” with application as from the 2005–06 income year.
-- eligible period: paragraph (e) of this definition was substituted, as from 1 October 2005, by section [87(8)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM355232) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- eligible period: paragraph (e) of this definition was substituted, as from 1 October 2005, by section [87(8)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM355232)Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - eligible period: paragraph (f) of this definition was inserted, as from 1 April 2005, by section [155(11)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
 - Section OB 1 **eligible period** paragraph (f): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(9)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **employee** paragraph (ab): inserted, on 2 November 2012, by [section 249(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986058) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -67385,6 +67585,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **new tax rate person**: inserted, on 1 October 2007, by section 49(10) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 **New Zealand unit**: inserted, on 26 September 2008, by [section 66(6)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131322) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 **Niue International Trust Fund**: inserted (with effect from 1 April 2005), on 19 December 2007, by [section 182(28)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 **nominal share**: inserted (with effect on 1 April 2006), on 30 March 2017 (applying for the 2006–07 and later income years), by [section 394(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 1 **non-integral fee**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(29)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **non-refundable credit** paragraph (ab): inserted, on 1 October 2007, by [section 155(30)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 **NZIAS 2**: inserted (with effect from 1 April 2007), on 19 December 2007, by [section 182(30)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -67471,6 +67672,8 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **prescribed investor rate** paragraph (b)(ii): amended, on 1 October 2007, by section 49(17)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 **prescribed investor rate** paragraph (c)(ii): substituted, on 1 October 2007, by section 49(17)(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 **prescribed investor rate** paragraph (c)(iv): substituted, on 1 October 2007, by section 49(17)(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 **proportional debt ratio**: inserted (with effect on 1 April 2006), on 30 March 2017 (applying for the 2006–07 and later income years), by [section 394(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 **proportional ownership ratio**: inserted (with effect on 1 April 2006), on 30 March 2017 (applying for the 2006–07 and later income years), by [section 394(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 1 **proportional-stapling company**: inserted (with effect on 25 February 2008), on 6 October 2009, by [section 844(27)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **provisional tax rules** paragraph (a)(iii): amended, on 1 October 2007, by [section 191(44)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 **provisional tax rules** paragraph (a)(iv): amended, on 1 October 2007, by [section 191(44)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -67534,6 +67737,12 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **Tokelau International Trust Fund**: inserted (with effect from 1 April 2005), on 19 December 2007, by [section 182(55)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **total taxable supplies**: inserted, on 1 October 2007, by [section 191(67)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - venture investment agreement: this definition was inserted, as from 3 April 2006, by section [191(71)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 **trading stock** paragraph (a)(i): repealed (with effect on 1 April 2005), on 30 March 2017, by [section 394(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964) (and see [section 394(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 **trading stock** paragraph (a)(xix): repealed (with effect on 1 April 2005), on 30 March 2017, by [section 394(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964) (and see [section 394(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 **trading stock** paragraph (a)(xxiii): repealed (with effect on 1 April 2005), on 30 March 2017, by [section 394(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964) (and see [section 394(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 **trading stock** paragraph (a)(xxiv): repealed (with effect on 1 April 2005), on 30 March 2017, by [section 394(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964) (and see [section 394(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 **trading stock** paragraph (a)(xxvii): repealed (with effect on 1 April 2005), on 30 March 2017, by [section 394(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964) (and see [section 394(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 1 **trading stock** paragraph (ab): inserted (with effect on 1 April 2005), on 30 March 2017, by [section 394(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964) (and see [section 394(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832964)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 1 **venture investment agreement**: amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(56)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **work-related relocation**: inserted (with effect on 1 April 2005), on 6 October 2009, by [section 844(31)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401845) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 **zero-rated portfolio investor**: inserted, on 1 October 2007, by [section 155(47)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -68213,7 +68422,7 @@ the rights are deemed to be held at the time by the other person as well as by t
 
 #### OD 8 Further definitions of associated persons
 
-(1) For the purposes of sections [CW 11B](#DLM248549), [DT 9 to DT 11](#DLM253003), [DT 15](#DLM253016), [EJ 14](#DLM257296), [GC 12](#DLM263162), [GD 2](#DLM263553), and [GD 15](#DLM263900), **associated persons**, or persons associated with each other, are—
+(1) For the purposes of sections [CW 11B](#DLM248549),[DT 9 to DT 11](#DLM253003), [DT 15](#DLM253016), [EJ 14](#DLM257296), [GC 12](#DLM263162), [GD 2](#DLM263553), and [GD 15](#DLM263900), **associated persons**, or persons associated with each other, are—
 
 - (a) any 2 companies where there is a group of persons—
   - (i) the aggregate of whose voting interests in each company is equal to or exceeds 50%; or
@@ -68235,7 +68444,7 @@ the rights are deemed to be held at the time by the other person as well as by t
 - (b) a person who is an individual is deemed to hold the shares in a company or the interests in a partnership which are held, or deemed to be held, by or for the person's relatives; and
 - (c) shares in a company or interests in a partnership deemed to be held by a person by reason of the application of paragraph [(a)](#DLM277113) are, for the purposes of applying paragraph [(a)](#DLM277113) or [(b)](#DLM277113), treated as being held directly by that person, but shares or interests deemed to be held by a person by reason of the application of paragraph [(b)](#DLM277113) are not treated as being held by that person for the purpose of again applying paragraph [(b)](#DLM277113) in order to make another person the deemed holder of those shares or interests.
 
-(3) In sections [CX 6(1)(b)](#DLM249465), [CX 6B](#DLM249468), [DB 10](#DLM250452), [DS 4](#DLM252575), [DT 2](#DLM252582), [EC 10(4)(b)](#DLM254201), [EE 33 to EE 36](#DLM255243), [EE 50](#DLM255544), [EE 51](#DLM255550), [EW 45](#DLM258159), [EW 50](#DLM258181), [EZ 11](#DLM260702), [EZ 38](#DLM260788), and [FC 13](#DLM261738), subpart [FG](#DLM262089), sections [FH 1(2)](#DLM262560), [GC 14B](#DLM263165), [GD 13](#DLM263586), [HK 11](#DLM264366), [HL 6](#DLM264399), [HL 9](#DLM264602), KC 6, [KH 2](#DLM266059), and [LC 1](#DLM266306), subpart [LF](#DLM266394), and section [NH 7](#DLM271375), the definitions in section [OB 1](#DLM271382) of **returning share transfer** and **share-lending arrangement**, and sections [OE 7](#DLM277139), and [OE 8](#DLM277140), and in the international tax rules, associated persons or persons associated with each other are—
+(3) In sections [CX 6(1)(b)](#DLM249465), [CX 6B](#DLM249468), [DB 10](#DLM250452), [DS 4](#DLM252575), [DT 2](#DLM252582), [EC 10(4)(b)](#DLM254201), [EE 33 to EE 36](#DLM255243), [EE 50](#DLM255544), [EE 51](#DLM255550), [EW 45](#DLM258159), [EW 50](#DLM258181), [EZ 11](#DLM260702), [EZ 38](#DLM260788), and [FC 13](#DLM261738), subpart [FG](#DLM262089), sections [FH 1(2)](#DLM262560), [GC 14B](#DLM263165), [GD 13](#DLM263586), [HK 11](#DLM264366), [HL 6](#DLM264399), [HL 9](#DLM264602), KC 6, [KH 2](#DLM266059), and [LC 1](#DLM266306), subpart [LF](#DLM266394), and section [NH 7](#DLM271375), the definitions in section [OB 1](#DLM271382) of **returning share transfer** and **share-lending arrangement**, and sections[OE 7](#DLM277139), and [OE 8](#DLM277140), and in the international tax rules, associated persons or persons associated with each other are—
 
 - (a) any 2 companies where—
   - (i) any group of persons—
@@ -68294,7 +68503,7 @@ or any 2 or more of them have, when aggregated, a voting interest in the company
 <details><summary>Amendment history</summary>
 
 - Section OD 8(1): amended (with effect from 1 December 2006), on 19 December 2007, by [section 185(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172137) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (1) was amended, as from 1 October 2005, by section [263](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327239) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting “CW 11B,” after “sections” with application as from the 2005–06 income year.
+- Subsection (1) was amended, as from 1 October 2005, by section [263](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327239)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting “CW 11B,” after “sections” with application as from the 2005–06 income year.
 - Section OD 8(3): amended (with effect from 1 April 2005), on 19 December 2007, by [section 185(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172137) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OD 8(3): amended, on 1 October 2007, by [section 158(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (3) was amended, as from 1 April 2005, by section [158(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “EE 33” for “EE 34”.
@@ -68693,7 +68902,7 @@ Section 394L(4A) of the Income Tax Act 1976 (Further tax payable where end of ye
 
 (2) Despite the express wording used in [section DC 1](#DLM251221), section DF 5 continues to apply for the person in relation to the tax position in the same manner as it applied immediately before the repeal of the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) by the [Income Tax Act 2004](#DLM245341).
 
-deduction , income year , pay
+deduction, income year, pay
 
 <details><summary>Amendment history</summary>
 
@@ -68855,7 +69064,7 @@ On the amount of a specified superannuation contribution (being the gross amount
 
 <a id="DLM277178"></a>
 
-### B Rates referred to in part A, clause [9](#DLM277174)
+### B Rates referred to in part A, clause 9
 
 |  |  |  |
 | --- | --- | --- |
@@ -68867,7 +69076,7 @@ On the amount of a specified superannuation contribution (being the gross amount
 
 <a id="DLM277180"></a>
 
-### C Rates referred to in clause [10(a)](#DLM277175) of part A
+### C Rates referred to in clause 10(a) of part A
 
 |  |  |
 | --- | --- |
@@ -69705,7 +69914,7 @@ ss [EE 25B](#DLM254964), [EE 25C](#DLM254970)
 
 <a id="DLM277661"></a>
 
-## Schedule 12 Amount that, for purposes of section [KD 5(6)](#DLM265796), is deemed to be equivalent of an annual amount
+## Schedule 12 Amount that, for purposes of section KD 5(6), is deemed to be equivalent of an annual amount
 
 s [KD 5(6)](#DLM265796)
 
@@ -73119,7 +73328,7 @@ In regulation [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM280225"></a>
 
-## Schedule 22 Amendments to [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+## Schedule 22 Amendments to Tax Administration Act 1994
 
 s [YA 2](#DLM277147)
 
@@ -75089,7 +75298,7 @@ Notes
 
 <a id="DLM280821"></a>
 
-### A Income Tax Act 1994: corresponding provisions in Income Tax Act 2004 or [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+### A Income Tax Act 1994: corresponding provisions in Income Tax Act 2004 or Tax Administration Act 1994
 
 | **Provision in Income Tax Act 1994** |  | **Corresponding provision in Income Tax Act 2004 or [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)** |
 | --- | --- | --- |
@@ -77919,7 +78128,7 @@ Notes
 
 <details><summary>Amendment history</summary>
 
-- Schedule 23 Part A was variously amended, as from 1 April 2005, by section [269(1) and (3)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327245)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
+- Schedule 23 Part A was variously amended, as from 1 April 2005, by section [269(1) and (3)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327245) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
 - Schedule 23 Part A was variously amended, as from 1 April 2005, by section [93(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM355299) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Schedule 23 part A was amended, as from 1 April 2005, by section [208(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370257) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression “EX 36(1)” for the entry in column 3 corresponding to “section CG 15(2)(c)”.
 - Schedule 23 part A was variously amended, as from 1 April 2005, by section [167(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401580) and [(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401580) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -79713,7 +79922,7 @@ Notes
 
 <details><summary>Amendment history</summary>
 
-- Schedule 23 Part B was variously amended, as from 1 April 2005, by section [269(4)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327245)Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
+- Schedule 23 Part B was variously amended, as from 1 April 2005, by section [269(4)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327245) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
 - Schedule 23 Part B was variously amended, as from 1 April 2005, by section [93(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM355299) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Schedule 23 part B was amended, as from 1 April 2005, by section [208(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370257) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression “CG 15(2)(e)” for the entry in column 2 corresponding to “section EX 34”.
 - Schedule 23 part B was amended, as from 1 April 2005, by section [167(c)(i)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401580) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the expression “EG 17(1)-(5), (8)” for the entry in column 2 corresponding to “EE 33”.
@@ -79723,7 +79932,7 @@ Notes
 
 <a id="DLM280834"></a>
 
-### C New provisions in [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342): corresponding provisions in Income Tax Act 1994
+### C New provisions in Tax Administration Act 1994: corresponding provisions in Income Tax Act 1994
 
 |  |  |
 | --- | --- |
@@ -79811,7 +80020,11 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (20) Sections [61 to 64](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369142), [101](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369431), [301](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370750), and [302](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370753) come into force on 1 August 2006.
 
+<a id="LMS45125"></a>
+
 ## Part 1 Amendments to Income Tax Act 2004
+
+<a id="LMS45104"></a>
 
 #### 77 ACC levies and premiums
 
@@ -79823,11 +80036,15 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (4) Subsections (1) to (3) apply for income years corresponding to the 2008–09 and subsequent tax years.
 
+<a id="LMS45105"></a>
+
 #### 114 Returns, assessments, and liability of consolidated group
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+<a id="LMS45106"></a>
 
 #### 115 Payment of qualifying company election tax
 
@@ -79835,17 +80052,23 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
 
+<a id="LMS45107"></a>
+
 #### 118 Application of other provisions to withdrawal tax
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
 
+<a id="LMS45108"></a>
+
 #### 137 Subpart MB replaced
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for provisional tax payments for the income years corresponding to the 2008–09 and subsequent tax years.
+
+<a id="LMS45109"></a>
 
 #### 138 Payment of terminal tax
 
@@ -79854,6 +80077,8 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 (2) *Amendment incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for income years corresponding to the 2008–09 and subsequent tax years.
+
+<a id="LMS45110"></a>
 
 #### 139 Limit on refunds and allocations of tax
 
@@ -79864,11 +80089,15 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
 
+<a id="LMS45111"></a>
+
 #### 140 Limits on refunds of tax in relation to Maori authorities
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+<a id="LMS45112"></a>
 
 #### 143 Debits arising to imputation credit account
 
@@ -79886,6 +80115,8 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (7) Subsection (5) applies for income years corresponding to the 2005–06 and subsequent tax years.
 
+<a id="LMS45113"></a>
+
 #### 147 Credits arising to imputation credit account of group
 
 (1) *Amendment incorporated in the principal Act.*
@@ -79898,6 +80129,8 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (5) Subsections (1) and (3) apply for income years corresponding to the 2008–09 and subsequent tax years.
 
+<a id="LMS45114"></a>
+
 #### 148 Debits arising to imputation credit account of group
 
 (1) *Amendments incorporated in the principal Act.*
@@ -79908,11 +80141,15 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (4) Subsection (2) applies for income years corresponding to the 2008–09 and subsequent tax years.
 
+<a id="LMS45115"></a>
+
 #### 149 Debiting and crediting between consolidated imputation group and individual companies
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+<a id="LMS45116"></a>
 
 #### 160 Credits arising to Maori authority credit account
 
@@ -79920,11 +80157,15 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
 
+<a id="LMS45117"></a>
+
 #### 161 Debits arising to Maori authority credit account
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+<a id="LMS45118"></a>
 
 #### 162 New section MZ 8 added
 
@@ -79932,11 +80173,15 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
 
+<a id="LMS45119"></a>
+
 #### 163 New section MZ 9 added
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+<a id="LMS45120"></a>
 
 #### 165 Application of other provisions to amounts payable under PAYE rules
 
@@ -79944,11 +80189,15 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
 
+<a id="LMS45121"></a>
+
 #### 190 Application of other provisions to non-resident withholding tax
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+<a id="LMS45122"></a>
 
 #### 191 Definitions
 
@@ -80113,6 +80362,8 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 (79) Subsections (4), (7), (16), (26), (29), (30), (44), (45), (50), (56), (61), (65), (66) , and (67) apply for income years corresponding to the 2008–09 and subsequent tax years.
 
+<a id="LMS45123"></a>
+
 #### 194 Meaning of income tax
 
 (1) *Amendment incorporated in the principal Act.*
@@ -80124,6 +80375,8 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 (4) Subsection (2) applies for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
 
 (5) Subsection (3) applies for income years corresponding to the 2008–09 and subsequent tax years.
+
+<a id="LMS45124"></a>
 
 #### 204 Schedule 13–Months for payment of provisional tax and terminal tax
 
@@ -80139,9 +80392,13 @@ This Act is the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscel
 
 see section 2
 
+<a id="LMS45126"></a>
+
 #### 1 Title
 
 This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006.
+
+<a id="LMS45127"></a>
 
 #### 2 Commencement
 
@@ -80189,7 +80446,11 @@ This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2
 
 (22) Sections [4](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), [7](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [10](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398988), [15](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399402), [18](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399412), [21](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399417), [28](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399449), [51](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399494), [97](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400149), [98](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400967), [100](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400969), [103(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400972), [112](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400985), [113](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400989), [114](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400990), [115](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400991), [116](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400992), [118](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400994), [120](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400998), [121](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400999), [122](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401201), [123](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401203), [124](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401204), [125](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401205), [126](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401206), [127](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401208), [128](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401210), [131(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401218), [133](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401220), [134](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401221), [147(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401245), [150](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401252), [152(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401254), [154](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401256), [155(20)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(25)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(30)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399451), [(35)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399463), [(37)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399465), [(39)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399471), [(43)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399481), and [(47)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399487), [158(2)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565), [165](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401577), [176](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401593), [180](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401598), [182](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401601), [184](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401603), [185](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401605), [188](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401608), [196](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619), [197](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621), [198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623), [199](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624), [214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654), [219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660), [229](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401677), [230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680), [232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684), [233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689), [240](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911), [244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914), [246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918), and [247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921) come into force on 1 October 2007.
 
+<a id="LMS45143"></a>
+
 ## Part 1 Amendments to Income Tax Act 2004
+
+<a id="LMS45128"></a>
 
 #### 97B Application under section HL 11
 
@@ -80201,11 +80462,15 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 
 </details>
 
+<a id="LMS45129"></a>
+
 #### 120 Provisional tax payable in instalments
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
+
+<a id="LMS45130"></a>
 
 #### 121 Example: Section MB 13
 
@@ -80213,11 +80478,15 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
 
+<a id="LMS45131"></a>
+
 #### 122 Example: Section MB 14
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
+
+<a id="LMS45132"></a>
 
 #### 123 Choosing to use GST ratio
 
@@ -80225,11 +80494,15 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
 
+<a id="LMS45133"></a>
+
 #### 124 Changing determination method
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
+
+<a id="LMS45134"></a>
 
 #### 125 Calculating residual income tax in transitional years
 
@@ -80237,11 +80510,15 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
 
+<a id="LMS45135"></a>
+
 #### 126 Example: Sections MB 20 to MB 24
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
+
+<a id="LMS45136"></a>
 
 #### 127 Examples: Sections MB 26 and MB 27 (using March balance dates)
 
@@ -80249,11 +80526,15 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
 
+<a id="LMS45137"></a>
+
 #### 128 Application of provisions of Tax Administration Act 1994
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
+
+<a id="LMS45138"></a>
 
 #### 131 Companies required to maintain imputation credit account
 
@@ -80262,6 +80543,8 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for income years beginning on or after 1 October 2007.
+
+<a id="LMS45139"></a>
 
 #### 147 Application of RWT rules
 
@@ -80273,6 +80556,8 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 
 (4) Subsections (1) and (2) apply for the 2005–06 and later income years.
 
+<a id="LMS45140"></a>
+
 #### 152 Application of NRWT rules
 
 (1) *Amendment incorporated in the principal Act.*
@@ -80282,6 +80567,8 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 (3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (3) apply for the 2005–06 and later income years.
+
+<a id="LMS45141"></a>
 
 #### 155 Definitions
 
@@ -80390,6 +80677,8 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 
 (50) Subsections (18), (19)(b), (30), (42), and (46) apply for income years beginning on or after 1 October 2007.
 
+<a id="LMS45142"></a>
+
 #### 165 Schedule 13—Months for payment of provisional tax and terminal tax
 
 (1) *Amendments incorporated in the principal Act.*
@@ -80402,9 +80691,13 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 
 see section 2
 
+<a id="LMS45144"></a>
+
 #### 1 Title
 
 This Act is the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007.
+
+<a id="LMS45145"></a>
 
 #### 2 Commencement
 
@@ -80416,7 +80709,11 @@ This Act is the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007.
 
 (4) Sections [4](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407685), [5](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407686), [7 to 26](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407693), 27, [28 to 38](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408126), [40 to 48](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408169), [49(8), (10)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407698), [(12)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408102), [(13)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408105), [(14)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408106), [(15)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408107), [(16)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408108), and [(17)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408109), [50(1)(d)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408199), [52 to 55](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504), and [70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533) come into force on 1 October 2007.
 
+<a id="LMS45149"></a>
+
 ## Part 1 Amendments to Income Tax Act 2004
+
+<a id="LMS45146"></a>
 
 #### 27 Portfolio entity tax liability and rebates of portfolio tax rate entity for period
 
@@ -80436,11 +80733,15 @@ This Act is the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007.
 
 (8) Subsection (6) applies for the 2008–09 and later income years.
 
+<a id="LMS45147"></a>
+
 #### 47 New sections MZ 10 to MZ 12
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
+
+<a id="LMS45148"></a>
 
 #### 49 Definitions
 
@@ -80497,11 +80798,15 @@ This Act is the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007.
 
 see section 2
 
+<a id="LMS45150"></a>
+
 #### A 1 Title
 
 This Act is the Income Tax Act 2007.
 
 2004 No 35 [s A 1](#DLM245345)
+
+<a id="LMS45152"></a>
 
 #### A 2 Commencement
 
@@ -80527,7 +80832,11 @@ income year, tax
 
 </details>
 
+<a id="LMS45161"></a>
+
 ## Part Z Repeals, amendments, and savings
+
+<a id="LMS45154"></a>
 
 #### ZA 1 Repeals
 
@@ -80542,6 +80851,8 @@ income year, tax
 income, income year, tax
 
 2004 No 35 [s YA 1](#DLM277145)
+
+<a id="LMS45156"></a>
 
 #### ZA 3 Transitional provisions
 
@@ -80575,6 +80886,8 @@ taxation law
 
 2004 No 35[s YA 3](#DLM277148)
 
+<a id="LMS45158"></a>
+
 #### ZA 4 Saving of binding rulings
 
 **When, and extent to which, this section applies**
@@ -80604,6 +80917,8 @@ taxation law
 arrangement, binding ruling, commencement of this Act, Commissioner, taxation law
 
 2004 No 35 [s YA 4](#DLM277150)
+
+<a id="LMS45160"></a>
 
 #### ZA 5 Saving of accrual determinations
 
@@ -80643,13 +80958,19 @@ Pursuant to [section KD 5C](#DLM266020) of the Income Tax Act 2004, His Excellen
 
 ### **Order**
 
+<a id="LMS45163"></a>
+
 #### 1 Title
 
 This order is the Income Tax (Family Tax Credit) Order 2007.
 
+<a id="LMS45164"></a>
+
 #### 2 Commencement
 
 This order comes into force on 1 April 2008.
+
+<a id="LMS45165"></a>
 
 #### 3 Increase of amount of family tax credit
 
@@ -80675,9 +80996,13 @@ Date of notification in *Gazette*: 15 November 2007.
 
 see section 2
 
+<a id="LMS45166"></a>
+
 #### 1 Title
 
 This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
+
+<a id="LMS45167"></a>
 
 #### 2 Commencement
 
@@ -80733,17 +81058,25 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) a date to be fixed by the Governor-General by Order in Council:
 - (b) 1 April 2010.
 
+<a id="LMS45242"></a>
+
 ## Part 1 Amendments to Income Tax Act 2004
+
+<a id="LMS45168"></a>
 
 #### 3 Income Tax Act 2004
 
 [Sections 4 to 186](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1171708) amend the Income Tax Act 2004.
+
+<a id="LMS45169"></a>
 
 #### 6 New section CB 5A inserted
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="LMS45170"></a>
 
 #### 7 Disposal: amount from major development or division and not already in income
 
@@ -80757,6 +81090,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
   - (ii) takes a tax position relating to the disposal in a return for the income year of the disposal; and
   - (iii) in taking the tax position, relies on the law that would apply if subsection (1) applied for the disposal; and
   - (iv) provides the return to the Commissioner by the due date for the return.
+
+<a id="LMS45171"></a>
 
 #### 9 Business exclusion from section CB 10
 
@@ -80773,6 +81108,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
   - (iii) in taking the tax position, relies on the law that would apply if subsection (2) applied for the disposal; and
   - (iv) provides the return to the Commissioner by the due date for the return.
 
+<a id="LMS45172"></a>
+
 #### 10 Investment exclusion from section CB 10
 
 (1) *Amendment incorporated in the principal Act.*
@@ -80788,11 +81125,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
   - (iii) in taking the tax position, relies on the law that would apply if subsection (2) applied for the disposal; and
   - (iv) provides the return to the Commissioner by the due date for the return.
 
+<a id="LMS45173"></a>
+
 #### 13 When does a person have attributed repatriation from a CFC?
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="LMS45174"></a>
 
 #### 18 Meaning of petroleum miner
 
@@ -80806,17 +81147,23 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (5) Subsections (1) to (4) apply for the 2005–06 and later income years.
 
+<a id="LMS45175"></a>
+
 #### 19 New section CT 6B inserted
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
 
+<a id="LMS45176"></a>
+
 #### 25 New heading and sections CW 49C and CW 49D inserted
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="LMS45177"></a>
 
 #### 31 Research or development
 
@@ -80835,6 +81182,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year.
 
+<a id="LMS45178"></a>
+
 #### 32 Some definitions
 
 (1) *Amendment incorporated in the principal Act.*
@@ -80845,6 +81194,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 - (a) the 2007–08 and later income years, unless paragraph (b) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year.
+
+<a id="LMS45179"></a>
 
 #### 35 Sale of business: transferred employment income obligations
 
@@ -80858,6 +81209,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (5) Subsections (1) to (4) apply for the 2005–06 and later income years.
 
+<a id="LMS45180"></a>
+
 #### 40 Film production expenditure
 
 (1) *Amendments incorporated in the principal Act.*
@@ -80866,17 +81219,23 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (3) Subsection (1) applies for the 2005–06 and later income years.
 
+<a id="LMS45181"></a>
+
 #### 41 New section DS 2B inserted
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
 
+<a id="LMS45182"></a>
+
 #### 42 Maori authorities: donations
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
+
+<a id="LMS45183"></a>
 
 #### 43 Cost
 
@@ -80895,6 +81254,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year.
 
+<a id="LMS45184"></a>
+
 #### 44 Discounted selling price
 
 (1) *Amendment incorporated in the principal Act.*
@@ -80905,6 +81266,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 - (a) the 2007–08 and later income years, unless paragraph (b) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year.
+
+<a id="LMS45185"></a>
 
 #### 45 Valuing closing stock consistently
 
@@ -80917,6 +81280,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year.
 
+<a id="LMS45186"></a>
+
 #### 46 Discounted selling price for low-turnover traders
 
 (1) *Amendment incorporated in the principal Act.*
@@ -80927,6 +81292,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 - (a) the 2007–08 and later income years, unless paragraph (b) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year.
+
+<a id="LMS45187"></a>
 
 #### 47 Valuing closing stock consistently for low-turnover traders
 
@@ -80939,6 +81306,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year.
 
+<a id="LMS45188"></a>
+
 #### 48 Reduction: bloodstock not previously used for breeding in New Zealand
 
 (1) *Amendment incorporated in the principal Act.*
@@ -80948,6 +81317,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 (3) *Amendment incorporated in the principal Act.*
 
 (4) Subsections (2) and (3) apply to bloodstock acquired on or after 1 August 2007.
+
+<a id="LMS45189"></a>
 
 #### 49 Valuation of excepted financial arrangements
 
@@ -80960,17 +81331,23 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year.
 
+<a id="LMS45190"></a>
+
 #### 54 Expenditure incurred in acquiring film rights in feature films
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
 
+<a id="LMS45191"></a>
+
 #### 55 Expenditure incurred in acquiring film rights in films other than feature films
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="LMS45192"></a>
 
 #### 56 Film production expenditure for New Zealand films
 
@@ -80980,6 +81357,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (3) Subsections (1) and (2) apply for the 2005–06 and later income years.
 
+<a id="LMS45193"></a>
+
 #### 57 Film production expenditure for films other than New Zealand films
 
 (1) *Amendment incorporated in the principal Act.*
@@ -80987,6 +81366,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 (2) *Amendment incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2005–06 and later income years.
+
+<a id="LMS45194"></a>
 
 #### 58 What spreading methods do
 
@@ -81002,6 +81383,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45195"></a>
+
 #### 59 What is included when spreading methods used
 
 (1) *Amendment incorporated in the principal Act.*
@@ -81016,6 +81399,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45196"></a>
+
 #### 60 New sections EW 15B to EW 15E inserted
 
 (1) *Amendment incorporated in the principal Act.*
@@ -81025,6 +81410,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) or (c) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+<a id="LMS45197"></a>
 
 #### 61 Yield to maturity method or alternative
 
@@ -81040,6 +81427,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) the first income year for which a person adopts IFRS s for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45198"></a>
+
 #### 62 Straight-line method
 
 (1) *Amendments incorporated in the principal Act.*
@@ -81051,6 +81440,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) or (c)X applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+<a id="LMS45199"></a>
 
 #### 63 Market valuation method
 
@@ -81064,6 +81455,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45200"></a>
+
 #### 64 Choice among first 3 spreading methods
 
 (1) *Amendment incorporated in the principal Act.*
@@ -81075,6 +81468,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) or (c) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+<a id="LMS45201"></a>
 
 #### 65 Determination method or alternative
 
@@ -81090,6 +81485,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45202"></a>
+
 #### 66 Section EW 21 repealed
 
 (1) *Amendment incorporated in the principal Act.*
@@ -81099,6 +81496,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) or (c) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+<a id="LMS45203"></a>
 
 #### 67 Default method
 
@@ -81112,6 +81511,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45204"></a>
+
 #### 68 Failure to use method for financial reporting purposes
 
 (1) *Amendments incorporated in the principal Act.*
@@ -81123,6 +81524,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) or (c) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+<a id="LMS45205"></a>
 
 #### 69 Consistency of use of spreading method
 
@@ -81136,6 +81539,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45206"></a>
+
 #### 70 New section EW 25B inserted
 
 (1) *Amendment incorporated in the principal Act.*
@@ -81145,6 +81550,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) or (c) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+<a id="LMS45207"></a>
 
 #### 71 Change of spreading method
 
@@ -81158,6 +81565,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45208"></a>
+
 #### 72 When calculation of base price adjustment required
 
 (1) *Amendment incorporated in the principal Act.*
@@ -81169,6 +81578,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) the 2007–08 and later income years, unless paragraph (b) or (c) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+<a id="LMS45209"></a>
 
 #### 73 Base price adjustment formula
 
@@ -81182,6 +81593,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45210"></a>
+
 #### 74 New heading and new section EW 48B inserted
 
 (1) *Amendment incorporated in the principal Act.*
@@ -81192,11 +81605,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45211"></a>
+
 #### 76 Options and similar rights in certain cases
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="LMS45212"></a>
 
 #### 77 Associates and 10% threshold
 
@@ -81204,11 +81621,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
 
+<a id="LMS45213"></a>
+
 #### 79 CFC rules exemption
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="LMS45214"></a>
 
 #### 98 Policyholder income formula
 
@@ -81222,6 +81643,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (b) on and after 1 October 2007, if they make an election under this paragraph, stating the relevant date in a notice received by the Commissioner before 1 April 2008; or
 - (c) for an income year beginning on or after 1 April 2007, if they make an election under this paragraph, stating the relevant date in a notice received by the Commissioner before 1 April 2008.
 
+<a id="LMS45215"></a>
+
 #### 99 New sections EY 42B and EY 42C inserted
 
 (1) *Amendments incorporated in the principal Act.*
@@ -81233,11 +81656,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 - (a) on and after 1 October 2007, if the life insurer makes an election under this paragraph, stating the relevant date in a notice received by the Commissioner before 1 April 2008; or
 - (b) for an income year beginning on or after 1 April 2007, if the life insurer makes an election under this paragraph, stating the relevant date in a notice received by the Commissioner before 1 April 2008.
 
+<a id="LMS45216"></a>
+
 #### 101 Sections FC 8H and FC 8I replaced
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for leases entered on or after 20 May 1999 and for income years including 20 June 2007 and later income years.
+
+<a id="LMS45217"></a>
 
 #### 102 Variations in control or income interests in foreign companies
 
@@ -81245,11 +81672,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
 
+<a id="LMS45218"></a>
+
 #### 128 Net loss offset between group companies
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="LMS45219"></a>
 
 #### 129 Rebate in respect of gifts of money
 
@@ -81259,11 +81690,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (3) Subsection (2) applies for the 2007–08 and later tax years.
 
+<a id="LMS45220"></a>
+
 #### 130 New section KC 6 inserted
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for redundancy payments paid on or after 1 December 2006.
+
+<a id="LMS45221"></a>
 
 #### 131 Amendments to subpart KD made in schedule 1
 
@@ -81271,17 +81706,23 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (2) Subsection (1) applies for the 2007–08 and later income years.
 
+<a id="LMS45222"></a>
+
 #### 133 Calculation of subpart KD credit
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the income year corresponding to the 2006–07 and later tax years.
 
+<a id="LMS45223"></a>
+
 #### 143 Estimation method
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later tax years.
+
+<a id="LMS45224"></a>
 
 #### 144 GST ratio method
 
@@ -81290,6 +81731,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for provisional tax payments for the 2008–09 and later income years.
+
+<a id="LMS45225"></a>
 
 #### 145 Provisional tax payable in instalments
 
@@ -81301,11 +81744,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (4) Subsections (1), (2), and (3) apply for provisional tax payments for the 2008–09 and later income years.
 
+<a id="LMS45226"></a>
+
 #### 146 Calculating amount of instalment under standard and estimation methods
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
+
+<a id="LMS45227"></a>
 
 #### 147 Who may use GST ratio?
 
@@ -81317,6 +81764,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (4) Subsections (1), (2), and (3) apply for provisional tax payments for the 2008–09 and later income years.
 
+<a id="LMS45228"></a>
+
 #### 148 Changing determination method
 
 (1) *Amendment incorporated in the principal Act.*
@@ -81325,11 +81774,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (3) Subsections (1) and (2) apply for provisional tax payments for the 2008–09 and later income years.
 
+<a id="LMS45229"></a>
+
 #### 149 Disposal of assets
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
+
+<a id="LMS45230"></a>
 
 #### 150 Paying provisional tax in transitional years
 
@@ -81337,11 +81790,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
 
+<a id="LMS45231"></a>
+
 #### 151 Consequences of change in balance date
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
+
+<a id="LMS45232"></a>
 
 #### 152 Registering for GST or cancelling registration
 
@@ -81349,17 +81806,23 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (2) Subsection (1) applies for provisional tax payments for the 2008–09 and later income years.
 
+<a id="LMS45233"></a>
+
 #### 153 Refund of excess tax
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2007–08 and later income years.
 
+<a id="LMS45234"></a>
+
 #### 155 Companies electing to maintain imputation credit account
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="LMS45235"></a>
 
 #### 165 Use of credit to reduce dividend withholding payment, or use of debit to satisfy income tax liability
 
@@ -81369,6 +81832,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (3) If subsection (1) does not apply to a person for an income year because of subsection (2), the person may treat subsection (1) as not existing.
 
+<a id="LMS45236"></a>
+
 #### 167 Use of consolidated group credit to reduce dividend withholding payment, or use of group or individual debit to satisfy income tax liability
 
 (1) *Amendments incorporated in the principal Act.*
@@ -81376,6 +81841,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 (2) Subsection (1) applies for a person for the 2005–06 and later income years, unless the person has, for the relevant income year, taken a tax position in a return of income furnished to the Commissioner before 17 May 2007 that ignores the existence of subsection (1).
 
 (3) If subsection (1) does not apply to a person for an income year because of subsection (2), the person may treat subsection (1) as not existing.
+
+<a id="LMS45237"></a>
 
 #### 176 Private use of motor vehicle: when schedular value not used
 
@@ -81387,11 +81854,15 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (4) Subsections (1) to (3) apply for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
 
+<a id="LMS45238"></a>
+
 #### 177 Private use of motor vehicle: when schedular value used
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
+
+<a id="LMS45239"></a>
 
 #### 180 Resident withholding tax deductions from dividends deemed to be dividend withholding payment credits
 
@@ -81401,6 +81872,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 - (a) for the 2008–09 and later income years, unless paragraph (b) applies:
 - (b) on and after 1 April 2008 for a portfolio tax rate entity that does not choose to be subject to [section HL 22](#DLM264621).
+
+<a id="LMS45240"></a>
 
 #### 182 Definitions
 
@@ -81527,6 +82000,8 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 (60) Subsections (5), (6), (7), (8), (9), (10), (11), (14), (15), (16), (24), (27), (43), (46), (47), (48)(a), (51), (53), and (54) apply for the 2007–08 and later income years.
 
+<a id="LMS45241"></a>
+
 #### 186 Schedule 13—Months for payment of provisional tax and terminal tax
 
 (1) *Amendment incorporated in the principal Act.*
@@ -81615,6 +82090,8 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 (31) Sections 200 and 487 come into force on 30 June 2010.
 
 (32) Sections 33, 49, 55, 94, 132(1), (3), (5), and (6), 185, 186, 187, 189, 190, 193, 194, 199, 296(1), (5), and (7), 297(1), (3), and (4), 307, 310, 325, 326, 327, 372, 373, 374, 375, 380, 381(1), (3), and (5), 382, 386, 388(1), (3), and (4), 392, 396, 399(5) and (9), 400(1), (4), and (5), 402, 410, 411, 418, 420(2) and (4), 439, 445(2), (3), and (5), 447(1), (3), and (4), 449, 450, 451, 452(1), (2), (4), and (5), 454, 458, 459(2) and (4), 460(1), (5), and (6), 461(2) and (4), 467, 469(2) and (4), 483, 484, 557(6), (12), (20), (27), (33), (35), (46), (56), (65), (67), (72), (87), (90), (112), (113), (120), (122), (124), (151), (152), (153), (161), (162), (163), (168), (169), (172), (178), (189), (190), (194), (201), (205), (207), (218), and (226), 577(1) and (3), 629, and 663 come into force on 1 July 2010.
+
+<a id="LMS45243"></a>
 
 ## Part 5 Amendments to Income Tax Act 2004
 
@@ -82115,6 +82592,8 @@ see section 2
 
 This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act [Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226500).
 
+<a id="LMS45244"></a>
+
 #### 2 Commencement
 
 (1) This Act comes into force on the day after the date on which it receives the Royal assent, except as provided in this section.
@@ -82156,6 +82635,8 @@ This Act is the Taxation (Consequential Rate Alignment and Remedial Matters) Act
 (19) Sections 77, 78(2), (3), and (5), 118(35), 119, 122(3), and schedule 1, row 37 comes into force on 1 April 2011.
 
 (20) Sections 73, 78(4) and (6), 79, 80(2), 81, 82, 118(30) and (40), and schedule 1, row 36 come into force on 1 April 2013.
+
+<a id="LMS45245"></a>
 
 ## Part 4 Amendments to Income Tax Act 2004
 
@@ -82291,6 +82772,8 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 (25) Sections 13, 94, 117(3) and (17), 176(1) and (3), 183, 184, 188, and 189(1), (2), (4), and (5) come into force on the first day of the second month after the month in which the Governments of Australia and New Zealand exchange notes, as provided by clause 21 of the Arrangement between them on trans-Tasman retirement savings portability.
 
+<a id="LMS45246"></a>
+
 ## Part 5 Amendments to other Acts and regulations
 
 ### Income Tax Act 2004
@@ -82406,9 +82889,13 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 (22) Sections 21(2) and (4), 37(2), (4), and (6), and 44(2) and (4) come into force on 30 June 2013.
 
+<a id="LMS45251"></a>
+
 ## Part 3 Remedial matters and abolition of gift duty
 
 ### Amendments to Income Tax Act 2004
+
+<a id="LMS45248"></a>
 
 #### 194 New section DB 3B
 
@@ -82418,6 +82905,8 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 - (a) in a return of income that they have furnished on or before 24 November 2010:
 - (b) in a notice of proposed adjustment that is issued on or before 24 November 2010.
+
+<a id="LMS45249"></a>
 
 #### 199 What is included when spreading methods used
 
@@ -82429,6 +82918,8 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) the 2008–09 and later income years, if a person's 2008–09 income starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
 
+<a id="LMS45250"></a>
+
 #### 200 IFRS method
 
 (1) *Amendment(s) incorporated in the Act(s)*.
@@ -82438,6 +82929,358 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 - (a) applies for the 2007–08 and later income years, unless paragraph (b) or (c) applies; or
 - (b) applies for the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
 - (c) does not apply if a person's 2008–09 income year starts before 1 January 2008 and the person has not adopted IFRSs for the purposes of financial reporting before 1 January 2007.
+
+**Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017**
+
+2017-03-30
+
+see section 2
+
+<a id="DLM7234214"></a>
+
+#### 1 Title
+
+This Act is the [Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832300).
+
+<a id="DLM7234215"></a>
+
+#### 2 Commencement
+
+(1) This Act comes into force on the day on which it receives the Royal assent, except as provided in this section.
+
+(2) Section 335 comes into force on the day on which the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Bill is introduced.
+
+(3) Section 347(2) comes into force on 1 October 1986.
+
+(4) Section 297(1) comes into force on 14 December 1993.
+
+(5) Section 351(1) comes into force on 1 August 2003.
+
+(6) Sections 365, 386(1) and (2), 387, 388, 389, 390, 392, 393, and 394(5), (6), and (8) come into force on 1 April 2005.
+
+(7) Sections 385, 386(1) and (3), 391, and 394(2), (3), (4), and (7) come into force on 1 April 2006.
+
+(8) Sections 7, 8, 16, 20, 22(1), (9), and (10), 23(1), (2), (6), (8), and (9), 32, 38, 51, 64, 75, 94, 103, 114, 125, 128, 149(1) and (5), 150, 151, 162, 163, 168(1), 171(1), (2), (3), and (6), 172(1), 196, 206, 234, 256, 259, 263, 264, 288(9), (12), (13), (69), (90), (91), (113), (114), and (123), and 340 come into force on 1 April 2008.
+
+(9) Sections 40, 153(2), 189(2), 191, 198(1) and (3), 214(1), 220, 221, 224(1) and (3), 225(1), 228(2), 230, 236(1) and (3), 239(1), 288(7), (55), (56), (57), (74), (95), (97), (99), (102), (108), and (112), and 290 come into force on 1 April 2009.
+
+(10) Section 288(115) and (124) comes into force on 1 July 2009.
+
+(11) Sections 190 and 229 come into force on 6 October 2009.
+
+(12) Section 23(3) comes into force on 1 April 2010.
+
+(13) Sections 45, 49, 82, 88(1) and (4), and 288(6), (86), and (119) come into force on 1 July 2010.
+
+(14) Section 288(19), (76), (83), and (87) comes into force on 4 September 2010.
+
+(15) Sections 46, 71, 73, 74, 132, 149(2) and (6), 288(103), and 352(3) and (4) come into force on 1 April 2011.
+
+(16) Sections 29 and 33 come into force on 1 July 2011.
+
+(17) Section 360 comes into force on 1 October 2011.
+
+(18) Sections 347(3) and 351 come into force on 1 April 2012.
+
+(19) Section 140 comes into force on 2 November 2012.
+
+(20) Section 297(2) comes into force on 1 April 2013.
+
+(21) Section 50(2) and (3) comes into force on 20 May 2013.
+
+(22) Sections 68, 152, 165, 166, 173(1), (2), (3), and (7), 174(1), 367(3) and (4), and 380 come into force on 1 April 2014.
+
+(23) Section 352(5) and (8) comes into force on 30 June 2014.
+
+(24) Section 376 comes into force on 1 December 2014.
+
+(25) Sections 31, 80(1), (6), and (7), 81, 83, 85, 168(2) and (3), 169, 171(4), (5), and (7), 172(2), (3), and (4), 173(4), (5), and (8), 174(2), and 288(20), (21), (77), (78), (84), (85), (88), and (89) come into force on 1 April 2015.
+
+(26) Sections 9, 10, 11, 12, 30, and 108 come into force on 1 September 2015.
+
+(27) Section 297(3) comes into force on 3 December 2015.
+
+(28) Sections 80(2), (3), and (5), 175, 297(4) and (5), and 310 come into force on 1 April 2016.
+
+(29) Section 303 comes into force on 14 May 2016.
+
+(30) Sections 300, 301, and 325(1) come into force on 2 June 2016.
+
+(31) Section 104 comes into force on 1 July 2016.
+
+(32) Sections 194, 202, 207, 208, 209, 213, 214(4) and (7), 215(4) and (6), 288(51), 349, 353(3) and (5), 362, and 367 come into force on 1 October 2016.
+
+(33) Sections 13, 14, 17, 18, 19, 21, 22(5), (6), (7), and (8), 24, 28, 41, 44, 47, 52, 53, 54, 55, 59, 62, 63(3) and (4), 65, 66, 67, 69, 77, 78, 91, 95, 96, 97, 106, 107, 109, 110, 111, 113, 115, 117, 119, 120, 121, 122, 123, 124, 126, 127, 129, 130, 131, 133, 141, 143, 144, 145, 146, 147(1), (2), (3), and (5), 153(1), 154, 155, 156, 157, 158, 161, 164, 176, 177(3) and (4), 178(1) and (2), 179(1) and (2), 180, 181(1), (3), and (4), 182, 184(2), 185(1), (3), and (4), 186, 188, 189(1), (3), and (4), 192, 193, 195(1), (3), and (5), 197, 198(2) and (4), 199, 200, 201, 203(1), (3), and (5), 204, 210, 211, 212, 214(2), (3), and (6), 215(1), (2), (3), and (5), 216, 219, 222, 223, 224(2) and (4), 225(2), 226, 227, 228(1) and (3), 231, 232, 233, 235, 236(2) and (4), 237, 238, 239(2), (3), and (4), 240, 241, 243, 244, 246, 247, 249, 250, 251, 252, 253, 254, 257, 265, 266, 267, 268, 269, 270, 271, 275, 276, 277, 280, 282, 284, 288(2), (3), (4), (10), (11), (15), (16), (17), (18), (22), (24), (26), (27), (28), (29), (32), (33), (34), (35), (36), (37), (38), (39), (40), (41), (42), (44), (47), (48), (49), (50), (52), (59), (60), (61), (62), (63), (64), (65), (66), (67), (92), (93), (94), (98), (101), (105), (107), (109), (111), (116), (117), (118), and (121), 289, 291, 292, 293, 296, 302, 306, 307, 308, 309, 314, 315, 317, 318, 319, 320, 321, 322, 334, 336, 337, 338, 339, 341, 342, 353(1) and (4), 356(2), 357, and 375(2) come into force on 1 April 2017.
+
+(34) Sections 50(1), 76, and 343 come into force on 1 July 2017.
+
+(35) Sections 288(58) and 361 come into force on 1 April 2018.
+
+(36) Sections 299, 304, 305, 323, 324, 325(2) to (6), 327, 328, 329, 330, 331, 332, 333, 379, 383, 396, and 397 come into force on the date appointed by the Governor-General by Order in Council.
+
+(37) One or more Orders in Council may be made under subsection (36) appointing different dates for different provisions.
+
+### Amendments to Income Tax Act 2004
+
+<a id="DLM7234555"></a>
+
+#### 384 Income Tax Act 2004
+
+Sections 385 to 394 amend the Income Tax Act 2004.
+
+<a id="DLM7234556"></a>
+
+#### 385 Section CD 4 amended (What is a transfer of value?)
+
+(1) Replace section CD 4(2), other than the heading, with:
+
+> (2) A company (the **creditor**) provides money’s worth to a person (the **debtor**) if the debtor is released from an obligation to pay money to the creditor, either by agreement or by operation of law, except to the extent to which—
+>
+> - (a) the obligation the debtor is released from is an amount of debt to which section EW 46B(3) (Consideration when debt forgiven within economic group) applies; and
+> - (b) at the time the debtor is released, the debtor is a company that is a member of the same wholly-owned group as the creditor, and the debtor is described in section EW 46B(1)(a) or (b).
+
+(2) In section CD 4, list of defined terms, insert “wholly-owned group of companies”.
+
+(3) Subsections (1) and (2) apply for the 2006–07 and later income years, except for income years before the 2008–09 income year for which a person has taken a tax position in a return of income that is inconsistent with the amendment made by subsection (1).
+
+<a id="DLM7234557"></a>
+
+#### 386 Section CD 32 amended (Available subscribed capital amount)
+
+(1) After section CD 32(10), insert:
+
+> **When subsection (10D) applies**
+>
+> (10B) Subsection (10D) applies for a company (the **calculation company**) for which the calculation in subsection (1) is being performed if—
+>
+> - (a) section EW 46B(1)(a) or (b) (Consideration when debt forgiven within economic group) applies to a creditor and debtor that are in the same wholly-owned group of companies as the calculation company; and
+> - (b) the creditor is a non-resident company; and
+> - (c) section EW 46B(3) does not apply; and
+> - (d) the calculation company is the debtor, or the calculation company holds, before section OD 3 or OD 4 (which relate to voting interests and market value interests) is applied to the calculation company, voting interests or, if a market value exists for a company that is part of the wholly-owned group of companies, market value interests, in the debtor.
+>
+> **When subsection (10D) applies**
+>
+> (10C) Subsection (10D) also applies if section EW 46B(1)(c) applies to a creditor or single creditor group under that section, and the company for which the calculation in subsection (1) is being performed (the **calculation company**)—
+>
+> - (a) is the creditor’s debtor, to whom section EW 46B(1)(c) applies:
+> - (b) has, before the application of section OD 3 or OD 4, either voting interests in the creditor’s debtor, to whom section EW 46B(1)(c) applies or market value interests in the creditor’s debtor, to whom section EW 46B(1)(c) applies, if a market value circumstance exists for the debtor.
+>
+> **Subscriptions amount: debt forgiven within economic group**
+>
+> (10D) For the calculation company, the subscriptions amount is treated as including the amount of debt to which section EW 46B(5) applies for the creditor, for the class of shares that the creditor has the most voting interests for, or, if the creditor is the single creditor group under section EW 46B(1)(c), for the class of shares that a member of the group has the most voting interests for. The maximum subscriptions amount included for an amount of debt for a calculation company is,—
+>
+> - (a) if the calculation company is the debtor, the amount of debt:
+> - (b) if the calculation company is not the debtor, the amount of debt multiplied by 1 of the following interests, determined before the application of section OD 3 or OD 4:
+>   - (i) the calculation company’s voting interests in the creditor’s debtor; or
+>   - (ii) the calculation company’s market value interest in the creditor’s debtor, if there is a market value circumstance.
+
+(2) In section CD 32, list of defined terms, insert “market value circumstance”, “market value interest”, “non-resident company”, and “voting interest”.
+
+(3) Subsection (1) applies for the 2006–07 and later income years, except for income years before the 2008–09 income year for which a person has taken a tax position in a return of income that is inconsistent with the amendment made by subsection (1).
+
+<a id="DLM7234558"></a>
+
+#### 387 Section CD 33 amended (Available capital distribution amount)
+
+(1) After section CD 33(8), insert:
+
+> **Capital gain amount: consideration when debt forgiven within economic group**
+>
+> (8B) The amount of a debt that section EW 46B (Consideration when debt forgiven within economic group) applies to does not give rise to a capital gain amount if section CD 32(10D) does not apply to it.
+
+(2) Replace section CD 33(9), other than the heading, with:
+
+> (9) For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration that is less than—
+>
+> - (a) the adjusted tax value of the property at the date of disposal, if the property is an item of depreciable property; or
+> - (b) the cost of the property to the company at the date of disposal, if the property is not an item of depreciable property.
+>
+> **Capital loss amount**
+>
+> (9B) The capital loss amount for a disposal referred to in subsection (9) is equal to the deficit referred to in that subsection for the disposal.
+
+(3) In section CD 33, list of defined terms, insert “deduction” and “depreciation loss”.
+
+(4) Subsection (1) applies for a person for the 2005–06 and later income years, except for an income year before the 2008–09 income year for which the person takes a tax position in a return of income that is inconsistent with the amendment made by subsection (1).
+
+(5) Subsection (2) applies for the 2005–06 and later income years.
+
+<a id="DLM7234559"></a>
+
+#### 388 New section CX 17B inserted (Transport in vehicle other than motor vehicle)
+
+(1) After section CX 17, insert:
+
+> #### CX 17B Transport in vehicle other than motor vehicle
+>
+> A benefit that an employer provides to an employee in the form of transport of the employee in a vehicle is not a fringe benefit if the vehicle—
+>
+> - (a) is not a motor vehicle; and
+> - (b) is not designed principally for the carriage of passengers.
+>
+> employer, employee, fringe benefit, motor vehicle
+
+(2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="DLM7234562"></a>
+
+#### 389 New section DV 10C inserted (Cost base for shares when debt forgiven within economic group)
+
+(1) After section DV 10B, insert:
+
+> #### DV 10C Cost base for shares when debt forgiven within economic group
+>
+> For a shareholder of a company that is a calculation company under section CD 32(10B) or (10C) (Available subscribed capital amount), an amount of the subscriptions amount under section CD 32(10D) for the calculation company is treated as expenditure incurred for the purchase of the shareholder’s shares in the calculation company. The maximum expenditure for the shareholder’s shares is the subscriptions amount under section CD 32(10D) for the calculation company multiplied by 1 of the following interests, determined before the application of section OD 3 or OD 4 (which relate to voting interests and market value interests):
+>
+> - (a) the shareholder’s voting interests in the calculation company; or
+> - (b) the shareholder’s market value interest in the calculation company, if there is a market value circumstance.
+>
+> amount, company, expenditure, market value circumstance, market value interest, share, voting interest
+
+(2) Subsection (1) applies for a person for the 2005–06 and later income years, except for an income year before the 2008–09 income year for which the person takes a tax position in a return of income that is inconsistent with the amendment made by this section.
+
+<a id="DLM7234565"></a>
+
+#### 390 Section EE 42 amended (Amount of depreciation recovery income when item partly used for business)
+
+(1) In section EE 42(8), replace “section EE 41(1)” with “section EE 41(1)(a)”.
+
+(2) Subsection (1) applies for the 2005–06 and later income years, except as provided in subsection (3).
+
+(3) Subsection (1) does not apply for a person and an income year that is the 2005–06 or a later income year and a tax position taken by the person—
+
+- (a) before the date on which the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Bill is introduced; and
+- (b) that is inconsistent with the amendment made by subsection (1).
+
+<a id="DLM7234566"></a>
+
+#### 391 New section EW 46B inserted (Consideration when debt forgiven within economic group)
+
+(1) After section EW 46, insert:
+
+> #### EW 46B Consideration when debt forgiven within economic group
+>
+> **When this section applies**
+>
+> (1) This section applies to the extent to which an amount of debt is forgiven and—
+>
+> - (a) the creditor is a member of the same wholly-owned group of companies as the debtor and the debtor is a New Zealand resident company:
+> - (b) the creditor is a member of the same wholly-owned group of companies as the debtor and, for the debtor, a group of persons who are New Zealand resident companies (the **NZ group**) hold, before section OD 3 or OD 4 (which relate to measurement of voting interests and market value interests) is applied to the NZ group in relation to their interests,—
+>   - (i) common voting interests that add up to 100%; and
+>   - (ii) if a market value circumstance exists for a company that is part of a group of companies to which the debtor belongs, common market value interests that add up to 100%:
+> - (c) if the debtor is a company, the creditor is not a member of the same wholly-owned group of companies as the debtor and the creditor has ownership interests or, as applicable, market value interests in the debtor:
+> - (d) if the debtor is a partnership, the creditor has a partner’s interest in the income of the debtor:
+> - (e) if the debtor is a look-through company, the creditor has an effective look-through interest in the debtor.
+>
+> **Some points about this section**
+>
+> (2) For the purposes of this section,—
+>
+> - (a) the means by which an amount of debt is forgiven is immaterial:
+> - (b) a group of natural persons (the **single creditor group**) who are creditors or who have interests in the debtor are treated as one creditor holding the total debts and interests of the single creditor group, if each person has natural love and affection for the others. However, a trust may join the single creditor group if—
+>   - (i) the trust was established mainly to benefit a natural person for whom each person of the single creditor group has natural love and affection; and
+>   - (ii) the amount given by dividing the amount that the trust forgives the debtor by the trust’s proportional ownership ratio is less than the amount given by dividing the amount that the single creditor group forgives the debtor by the group’s proportional ownership ratio (*for example*: $100 forgiven by the trust ÷ 40% ownership is greater than $100 forgiven by group ÷ 50% ownership, so the trust may not join the group, even if the required natural love and affection exists):
+> - (c) a group of persons (the **single corporate creditor group**) that are creditors or that have interests in the debtor are treated as 1 creditor holding the total debts and interests of the single corporate creditor group, if—
+>   - (i) each person is a member of the same wholly-owned group of companies; and
+>   - (ii) the debtor is not a member of the wholly-owned group of companies.
+>
+> **When this section does not apply**
+>
+> (3) This section does not apply if—
+>
+> - (a) the creditor and debtor are members of the same wholly-owned group of companies; and
+> - (b) the creditor is a non-resident; and
+> - (c) the debt has been held by a person that is not a member of the wholly-owned group of companies.
+>
+> **Consideration: debtor**
+>
+> (4) The debtor is treated as having paid the amount of debt on the date on which the creditor forgives it, if—
+>
+> - (a) the relevant debt, creditor, and debtor are described in subsection (1)(a) or (b):
+> - (b) the proportional debt ratio for the amount equals the proportional ownership ratio.
+>
+> **Consideration: creditor**
+>
+> (5) The creditor is treated as having been paid the amount of debt on the date on which the creditor forgives it, if—
+>
+> - (a) the relevant debt, creditor, and debtor are described in subsection (1)(a) or (b):
+> - (b) the proportional debt ratio for the amount equals the proportional ownership ratio.
+>
+> **Some definitions**
+>
+> (6) For the purposes of this section,—
+>
+> **nominal shares** are shares held by the trustee of a share purchase scheme, or employees or former employees of the debtor, if the total of those shares represent voting interests in the debtor that add up to no more than 3%, or, as applicable, market value interests in the company that add up to no more than 3%
+>
+> **proportional debt ratio** means, for a creditor and an amount of debt, the percentage that the creditor’s amount bears to the total amounts of debt to which this section applies forgiven at the time the creditor’s debt is forgiven
+>
+> **proportional ownership ratio** means the creditor’s percentage of the ownership interests or, as applicable, market value interests, total partner’s interests, or total effective look-through interests for the debtor, ignoring nominal shares.
+>
+> amount, consideration, employee, group of persons, income, look-through company, look-through interest, market value interest, New Zealand resident, nominal share, non-resident, partner’s interests, partnership, pay, proportional debt ratio, proportional ownership ratio, share, trustee, voting interest, wholly-owned group of companies
+
+(2) Subsection (1) applies for a person for the 2006–07 and later income years, except for an income year before the 2008–09 income year for which the person takes a tax position in a return of income that is inconsistent with the amendment made by subsection (1).
+
+<a id="DLM7234575"></a>
+
+#### 392 Section HG 10 amended (Taxation of qualifying company)
+
+(1) In section HG 10(a), delete “company which has been at any time before the date of derivation a”.
+
+(2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="DLM7234576"></a>
+
+#### 393 New section HG 10B inserted (Dividends derived by qualifying companies)
+
+(1) After section HG 10, insert:
+
+> #### HG 10B Dividends derived by qualifying companies
+>
+> **When this section applies**
+>
+> (1) This section applies when a company derives a dividend (the **derived dividend**) after it becomes a qualifying company, if—
+>
+> - (a) the derived dividend is derived less than 7 years after the company ceases to be a qualifying company; and
+> - (b) section CW 10 or CW 11 (which relate to exempt dividends) applies to the derived dividend; and
+> - (c) the company paid a dividend that section HG 13(1)(a) or (1A) applied to, when the company was a qualifying company.
+>
+> **Dividend not exempt income**
+>
+> (2) The derived dividend is not exempt income under section CW 10 or CW 11, except to the extent to which section CW 9 (Dividend derived by company from overseas) applies to it.
+>
+> company, dividend, exempt income, qualifying company
+
+(2) Subsection (1) applies for the 2005–06 and later income years.
+
+<a id="DLM7234579"></a>
+
+#### 394 Section OB 1 amended (Definitions)
+
+(1) This section amends section OB 1.
+
+(2) Insert, in appropriate alphabetical order:
+
+> **nominal share** is defined in section EW 46B (Consideration when debt forgiven within economic group) for the purposes of that section
+
+(3) Insert, in appropriate alphabetical order:
+
+> **proportional debt ratio** is defined in section EW 46B (Consideration when debt forgiven within economic group) for the purposes of that section
+
+(4) Insert, in appropriate alphabetical order:
+
+> **proportional ownership ratio** is defined in section EW 46B (Consideration when debt forgiven within economic group)
+
+(5) In the definition of **trading stock**, paragraph (a), repeal subparagraphs (i), (xix), (xxiii), (xxiv), and (xxvii).
+
+(6) In the definition of **trading stock**, after paragraph (a), insert:
+
+> - (ab) in sections CD 37, FB 3, FE 6, FG 4, and HF 1 (which apply to livestock) means property that is—
+>   - (i) trading stock under section EB 2:
+>   - (ii) livestock:
+
+(7) Subsections (2), (3), and (4) apply for the 2006–07 and later income years.
+
+(8) Subsections (5) and (6) apply for the 2005–06 and later income years, except in relation to a tax position taken by a person before 5 December 2014 that is inconsistent with the amendments made by subsections (5) and (6).
 
 **Eprint notes**
 
@@ -82450,6 +83293,8 @@ This is an eprint of the Income Tax Act 2004 that incorporates all the amendment
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 385–394](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832950)
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 284–288](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392018)
 
