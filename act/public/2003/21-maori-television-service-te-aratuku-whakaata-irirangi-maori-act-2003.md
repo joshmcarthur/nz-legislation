@@ -9,9 +9,9 @@ assent: "2003-05-07"
 
 # Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 30 March 2017
 
 **Assent:** 7 May 2003
 
@@ -54,7 +54,13 @@ This Act is administered by Te Puni Kōkiri.
 
 <a id="DLM194302"></a>
 
-## Part 1 Preliminary provisions and provisions to establish Māori Television Service and Te Pūtahi Paoho
+## Part 1 Preliminary provisions and provisions relating to establishment of Māori Television Service and functions, etc, of Service and Te Mātāwai
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: replaced, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194303"></a>
 
@@ -72,9 +78,9 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 In recognition that the Crown and Māori together have an obligation under the Treaty of Waitangi to preserve, protect, and promote te reo Māori, the purpose of this Act is to provide for—
 
-- (a) the establishment and the functions, duties, and powers of the Service and Te Pūtahi Paoho:
-- (b) the transfer to the Service by the Crown of the UHF right for the use and management by the Service in protecting and promoting te reo Māori me ōna tikanga:
-- (c) the transfer of spectrum management rights to Te Pūtahi Paoho:
+- (a) the establishment of the Service and the functions, duties, and powers of the Service and Te Mātāwai:
+- (b) the transfer to the Service by the Crown of the UHF right for the use and management by the Service in protecting and promoting te reo Māori me ngā tikanga Māori:
+- (c) the transfer of spectrum management rights to Te Mātāwai:
 - (ca) the management of the transferred spectrum management rights and related spectrum licences in a manner that ensures that the Service has the opportunity to establish a free-to-air digital terrestrial television network for the purpose of performing its functions:
 - (d) the framework of accountability for the Service:
 - (e) the termination of Te Reo Māori Television Trust (Te Awhiorangi):
@@ -82,8 +88,10 @@ In recognition that the Crown and Māori together have an obligation under the T
 
 <details><summary>Amendment history</summary>
 
-- Section 3(b): amended, on 28 November 2013, by [section 4(1)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662114) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 3(a): replaced, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 3(b): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Section 3(c): replaced, on 28 November 2013, by [section 4(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662114) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 3(c): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Section 3(ca): inserted, on 28 November 2013, by [section 4(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662114) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 
 </details>
@@ -104,16 +112,16 @@ This Act binds the Crown.
 
 - (a) [subpart 1](#DLM194303) contains the preliminary provisions for the commencement of the Act, states its purpose, and defines certain terms:
 - (b) [subpart 2](#DLM194341) contains key provisions about the establishment of the Service, its governing body, and its functions and powers, and provides for its independence in certain respects, and for the protection of certain names:
-- (c) [subpart 3](#DLM194349) contains provisions that establish Te Pūtahi Paoho, provide for its membership, functions, and powers, for the joint responsibilities of the chairperson of Te Pūtahi Paoho and the responsible Ministers, and for the resolution of disputes between Te Pūtahi Paoho and the responsible Ministers.
+- (c) [subpart 3](#DLM194349) provides for the joint responsibilities of the chairperson of Te Mātāwai and the responsible Ministers, and for the resolution of disputes between Te Mātāwai and the responsible Ministers.
 
 (3) [Part 2](#DLM194357) has 5 subparts, as follows:
 
 - (a) [subpart 1](#DLM194358) provides for the appointment of the governing body of the Service and the board of directors, sets out the duties of directors, and provides for the transfer of the UHF right to the Service:
-- (b) [subpart 2](#DLM194365) sets out provisions relating to the transfer of the UHF right by the Crown to the Service, the obligations and powers of the Service in relation to the UHF right, and the role of Te Pūtahi Paoho in safeguarding the UHF right for the purpose of protecting and promoting te reo Māori me ōna tikanga if specified circumstances arise:
+- (b) [subpart 2](#DLM194365) sets out provisions relating to the transfer of the UHF right by the Crown to the Service, the obligations and powers of the Service in relation to the UHF right, and the role of Te Mātāwai in safeguarding the UHF right for the purpose of protecting and promoting te reo Māori me ngā tikanga Māori if specified circumstances arise:
 - (ba) [subpart 2A](#DLM5770058) sets out provisions relating to—
-  - (i) the transfer of the spectrum management rights by the Crown to Te Pūtahi Paoho; and
+  - (i) the transfer of the spectrum management rights by the Crown to Te Mātāwai; and
   - (ii) the use and exercise of those rights; and
-  - (iii) the issuing of spectrum licences to the Service for the purpose of establishing a digital terrestrial television network to protect and promote te reo Māori me ōna tikanga; and
+  - (iii) the issuing of spectrum licences to the Service for the purpose of establishing a digital terrestrial television network to protect and promote te reo Māori me ngā tikanga Māori; and
   - (iv) the issuing of spectrum licences to licensees other than the Service:
 - (c) [subpart 3](#DLM194371) sets out the accountability framework for the Service:
 - (d) [subpart 4](#DLM194520) provides the basis on which the Service may form, or acquire an interest in, a related entity.
@@ -127,7 +135,7 @@ This Act binds the Crown.
 
 (5) There are 2 schedules, as follows:
 
-- (a) [Schedule 1](#DLM194565) lists the organisations that may appoint representatives to Te Pūtahi Paoho, sets out certain procedures for Te Pūtahi Paoho, and provides procedures for dispute resolution:
+- (a) [Schedule 1](#DLM194565) provides procedures for the resolution of disputes between the responsible Ministers and Te Mātāwai:
 - (b) [Schedule 2](#DLM194593) sets out provisions for,—
   - (i) in [Part 1](#DLM194302), the criteria to be taken into account in appointing the directors of the Service:
   - (ii) in [Part 2](#DLM194357), the qualification and term of office of directors and the method of their appointment, disclosure of directors' conflicts of interest, removal of directors from office or their resignation, procedure for board meetings, directors' remuneration, immunity of directors, delegations by directors and the chief executive, and provisions relating to information:
@@ -136,9 +144,13 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
+- Section 5(2)(c): replaced, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Section 5(3): amended, on 28 November 2013, by [section 5(1)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662115) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 5(3)(b): amended, on 28 November 2013, by [section 5(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662115) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 5(3)(b): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Section 5(3)(ba): inserted, on 28 November 2013, by [section 5(3)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662115) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 5(3)(ba)(i): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 5(3)(ba)(iii): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 5(5)(a): replaced, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -166,8 +178,6 @@ In this Act, unless the context otherwise requires,—
 
 **ngā tikanga Māori**, for the purposes of this Act, means Māori customary values and practices
 
-**ōna tikanga**, in relation to te reo Māori, means accepted or customary usage
-
 **output agreement** means the accountability document, the purpose of which is stated in [section 37](#DLM194510)
 
 **prime time** means the times of broadcasting identified by the Service (and included in the statement of intent in accordance with [section 29(1)(g)](#DLM194399)), as having the largest number of viewers for its particular target audiences
@@ -182,7 +192,7 @@ In this Act, unless the context otherwise requires,—
 
 **subsidiary** means a subsidiary of the Service within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
 
-**Te Pūtahi Paoho** means the Māori Television Electoral College established by [section 12](#DLM194350)
+**Te Mātāwai** means the entity established by [section 17](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174569) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016
 
 **te reo Māori** means the Māori language
 
@@ -196,8 +206,10 @@ In this Act, unless the context otherwise requires,—
 - Section 6 **broadcasting**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Section 6 **delivery platform**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Section 6 **digital terrestrial television network**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Section 6 **ōna tikanga**: inserted, on 28 November 2013, by [section 6](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662116) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 6 **ōna tikanga**: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Section 6 **subsidiary**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6 **Te Mātāwai**: inserted, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 6 **Te Pūtahi Paoho**: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -223,7 +235,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 8 Functions of Service
 
-(1) The principal function of the Service is to contribute to the protection and promotion of te reo Māori me ōna tikanga through the provision, in te reo Māori and English, of a high-quality, cost-effective television service that informs, educates, and entertains viewers, and enriches New Zealand's society, culture, and heritage.
+(1) The principal function of the Service is to contribute to the protection and promotion of te reo Māori me ngā tikanga Māori through the provision, in te reo Māori and English, of a high-quality, cost-effective television service that informs, educates, and entertains viewers, and enriches New Zealand's society, culture, and heritage.
 
 (2) The Service must also—
 
@@ -243,6 +255,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 28 November 2013, by [section 7](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662126) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 8(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -264,7 +277,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 10 Independence of Service
 
-(1) The responsible Ministers, or any other Minister, or any person acting by or on behalf of or at the direction of any Minister, or Te Pūtahi Paoho, or a member of Te Pūtahi Paoho, or a director acting without the authority of the board, must not direct the Service, or any subsidiary of the Service, or any director, officer, or employee of the Service in respect of—
+(1) The responsible Ministers, or any other Minister, or any person acting by or on behalf of or at the direction of any Minister, or Te Mātāwai, or a member of Te Mātāwai, or a director acting without the authority of the board, must not direct the Service, or any subsidiary of the Service, or any director, officer, or employee of the Service in respect of—
 
 - (a) a particular programme:
 - (b) a particular allegation or complaint relating to a particular programme:
@@ -272,6 +285,12 @@ In this Act, unless the context otherwise requires,—
 - (d) programme standards.
 
 (2) The other provisions of this Act apply subject to subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194348"></a>
 
@@ -298,63 +317,69 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM194349"></a>
 
-### Subpart 3 Te Pūtahi Paoho
+### Subpart 3 Te Mātāwai
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194350"></a>
 
 #### 12 Establishment
 
-(1) This section establishes Te Pūtahi Paoho.
+<details><summary>Amendment history</summary>
 
-(2) The purpose of Te Pūtahi Paoho is to perform its functions under this Act.
+- Section 12: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
-(3) For the purposes of subsection (2), Te Pūtahi Paoho has full powers, rights, and privileges.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM194351"></a>
 
 #### 13 Membership of Te Pūtahi Paoho
 
-(1) Each of the organisations listed in [Part 1](#DLM194566) of Schedule 1 may appoint 1 representative to be a member of Te Pūtahi Paoho.
+<details><summary>Amendment history</summary>
 
-(2) The chairperson of Te Pūtahi Paoho must notify the chief executive of Te Puni Kōkiri in writing—
+- Section 13: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
-- (a) of the names of the members of Te Pūtahi Paoho at the commencement day, and the organisation that each person represents; and
-- (b) of any changes in the membership of Te Pūtahi Paoho.
+</details>
 
-(3) [Part 2](#DLM194568) of Schedule 1 applies to Te Pūtahi Paoho and its members.
+*\[Repealed\]*
 
 <a id="DLM194352"></a>
 
 #### 14 Change in composition of Te Pūtahi Paoho
 
-(1) The Governor-General may, by Order in Council, amend [Part 1](#DLM194566) of Schedule 1 by adding or removing the name of an organisation.
+<details><summary>Amendment history</summary>
 
-(2) An Order in Council may be made only on the recommendation of the Minister of Māori Affairs.
+- Section 14: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
-(3) The Minister of Maori Affairs may make a recommendation only at the request of, or with the consent of, the chairperson of Te Pūtahi Paoho authorised by a resolution of Te Pūtahi Paoho.
+</details>
 
-(4) Te Pūtahi Paoho must not pass a resolution in relation to—
-
-- (a) an organisation whose name is to be added to [Part 1](#DLM194566) of Schedule 1 unless Te Pūtahi Paoho is satisfied that it is an organisation that has a role in promoting te reo Māori:
-- (b) an organisation whose name is to be omitted from [Part 1](#DLM194566) of Schedule 1 unless—
-  - (i) the organisation wishes to withdraw from Te Pūtahi Paoho; or
-  - (ii) Te Pūtahi Paoho is satisfied that the organisation no longer has a role in promoting te reo Māori.
+*\[Repealed\]*
 
 <a id="DLM194353"></a>
 
-#### 15 Functions of Te Pūtahi Paoho
+#### 15 Functions of Te Mātāwai
 
-The functions of Te Pūtahi Paoho are—
+The functions of Te Mātāwai are—
 
 - (a) to appoint 4 of the 7 directors of the Service in accordance with [section 19(a)](#DLM194362) and, if necessary, remove any of those 4 directors in accordance with [clause 11](#DLM194912) of Schedule 2; and
-- (b) to provide direction to the chairperson of Te Pūtahi Paoho in the performance and exercise of his or her functions and powers under [section 16](#DLM194354); and
-- (c) to consider the need to increase or decrease the number of organisations represented on Te Pūtahi Paoho for the purpose of [section 14](#DLM194352), and to pass resolutions as necessary for that purpose; and
+- (b) to provide direction to the chairperson of Te Mātāwai in the performance and exercise of his or her functions and powers under [section 16](#DLM194354); and
+- (c) *\[Repealed\]*
 - (d) to receive the accountability documents prepared by the board under [subpart 3](#DLM194371) of Part 2; and
 - (e) to safeguard the UHF right in accordance with [section 23](#DLM194369); and
 - (f) to manage spectrum management rights in accordance with [subpart 2A](#DLM5770058).
 
 <details><summary>Amendment history</summary>
 
+- Section 15 heading: amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 15: amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 15(b): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 15(c): repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Section 15(e): replaced, on 28 November 2013, by [section 8](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662128) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Section 15(f): inserted, on 28 November 2013, by [section 8](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662128) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 
@@ -362,9 +387,9 @@ The functions of Te Pūtahi Paoho are—
 
 <a id="DLM194354"></a>
 
-#### 16 Joint responsibilities of responsible Ministers and chairperson of Te Pūtahi Paoho
+#### 16 Joint responsibilities of responsible Ministers and chairperson of Te Mātāwai
 
-(1) The responsible Ministers and the chairperson of Te Pūtahi Paoho, acting jointly,—
+(1) The responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, acting jointly,—
 
 - (a) must appoint one director to be the chairperson of the board and another director to be the deputy chairperson, in accordance with [clause 5](#DLM194903) of Schedule 2; and
 - (b) must determine the remuneration and other benefits for—
@@ -376,26 +401,47 @@ The functions of Te Pūtahi Paoho are—
 - (f) may consent to the reappointment of a director for more than 2 terms, in accordance with [clause 3(1)](#DLM194900) of Schedule 2; and
 - (g) must perform any other functions or duties required by this Act.
 
-(2) For the purpose of carrying out a review of the Service, the responsible Ministers and the chairperson of Te Pūtahi Paoho, acting jointly,—
+(2) For the purpose of carrying out a review of the Service, the responsible Ministers and the chairperson of Te Mātāwai, acting jointly,—
 
 - (a) must give notice in writing to the Service of their intention to conduct a review; and
 - (b) may require any information from the Service relating to its operation and activities that is relevant to that review.
 
 (3) [Clause 29](#DLM194943) of Schedule 2 applies to a requirement under subsection (2)(b).
 
+<details><summary>Amendment history</summary>
+
+- Section 16 heading: amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 16(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 16(2): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
+
 ### Dispute resolution
 
 <a id="DLM194356"></a>
 
-#### 17 Resolution of disagreement between the responsible Ministers and the chairperson of Te Pūtahi Paoho
+#### 17 Resolution of disagreement between the responsible Ministers and the chairperson of Te Mātāwai
 
-(1) If the responsible Ministers and the chairperson of Te Pūtahi Paoho are unable to agree on a matter for which their joint determination is required under [section 16](#DLM194354), they must, for the purpose of endeavouring to reach agreement on that matter, appoint a mediator in accordance with [clauses 13](#DLM194585) and [14](#DLM194586) of Schedule 1.
+(1) If the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, are unable to agree on a matter for which their joint determination is required under [section 16](#DLM194354), they must, for the purpose of endeavouring to reach agreement on that matter, appoint a mediator in accordance with [clauses 13](#DLM194585) and [14](#DLM194586) of Schedule 1.
 
 (2) [Clauses 15 to 20](#DLM194587) of Schedule 1 apply to the process of mediation commenced under this section.
 
+<details><summary>Amendment history</summary>
+
+- Section 17 heading: amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 17(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
+
 <a id="DLM194357"></a>
 
-## Part 2 Key provisions relating to appointment and duties of directors, transfer of UHF right, accountability of Service, and establishment of related entities
+## Part 2 Key provisions relating to appointment and duties of directors, transfer of spectrum management rights, accountability of Service, and establishment of related entities
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194358"></a>
 
@@ -423,12 +469,19 @@ The functions of Te Pūtahi Paoho are—
 
 (1) The board must consist of 7 directors appointed as follows:
 
-- (a) 4 directors appointed by Te Pūtahi Paoho; and
+- (a) 4 directors appointed by Te Mātāwai; and
 - (b) 3 directors appointed by the responsible Ministers.
 
-(2) In making their respective appointments under this section, the responsible Ministers and Te Pūtahi Paoho may appoint a person as a director of the board only if, in their respective opinions, the person has the appropriate skills and experience to assist the Service to perform its functions.
+(2) In making their respective appointments under this section, the responsible Ministers and Te Mātāwai may appoint a person as a director of the board only if, in their respective opinions, the person has the appropriate skills and experience to assist the Service to perform its functions.
 
 (3) The skills and experience referred to in subsection (2) include (but are not limited to) the criteria set out in [Part 1](#DLM194594) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1)(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 19(2): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 ### Duties of directors
 
@@ -553,7 +606,7 @@ See section 20A above for repeal of subpart 2
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Heading: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -563,41 +616,37 @@ See section 20A above for repeal of subpart 2
 
 In this subpart, unless the context otherwise requires,—
 
-**manager** means Te Pūtahi Paoho or any subsequent manager of the whole or any part of the spectrum management rights
+**manager** means Te Mātāwai or any subsequent manager of the whole or any part of the spectrum management rights
 
 **Secretary for Radiocommunications** means the chief executive of the department responsible for the administration of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575)
 
 **spectrum licence** means a licence granted under [section 48(1)](../1989/148-radiocommunications-act-1989.md#DLM196937) of the Radiocommunications Act 1989 in relation to any part of the range of frequencies covered by the spectrum management rights
 
-**spectrum management rights** means the management rights transferred under [section 24B(1)(a)](#DLM5766940).
+**spectrum management rights** means the management right held by Te Mātāwai for the frequency range 606–622 MHz for the period expiring on 30 November 2033.
 
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 24A **manager**: amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 24A **spectrum management rights**: replaced, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
 <a id="DLM5766940"></a>
 
-#### 24B Transfer of spectrum management rights
+#### 24B Terms and conditions for exercise of spectrum management rights
 
-(1) Before 1 December 2013, the responsible Ministers must—
+(1) The terms and conditions under which Te Mātāwai must manage the spectrum management rights must be set out in a deed executed by the responsible Ministers.
 
-- (a) direct the Secretary for Radiocommunications to, and the Secretary must, transfer from the Crown to Te Pūtahi Paoho management rights to two 8 MHz ultra high frequency ranges, within the limits of 502 to 694 MHz, for the period from 1 December 2013 to 30 November 2033; and
-- (b) execute a deed setting out the terms and conditions under which Te Pūtahi Paoho must exercise the spectrum management rights.
+(2) The deed may be modified by written agreement between the responsible Ministers, on behalf of the Crown, and Te Mātāwai.
 
-(2) The deed may be modified by written agreement between the responsible Ministers, on behalf of the Crown, and Te Pūtahi Paoho.
+(3) The responsible Ministers must consult the Minister responsible for the administration of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) before modifying the deed under subsection (2).
 
-(3) The responsible Ministers must consult the Minister responsible for the administration of the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) before—
-
-- (a) executing the deed under subsection (1)(b); or
-- (b) modifying the deed under subsection (2).
-
-(4) The deed may, by agreement, provide that if Te Pūtahi Paoho breaches 1 or more specified terms or conditions (a serious breach), the responsible Ministers may require Te Pūtahi Paoho to transfer the spectrum management rights to the Crown, and in such a case Te Pūtahi Paoho must transfer the spectrum management rights as required by the responsible Ministers.
+(4) The deed may, by agreement, provide that if Te Mātāwai breaches 1 or more specified terms or conditions (a serious breach), the responsible Ministers may require Te Mātāwai to transfer the spectrum management rights to the Crown, and in such case Te Mātāwai must transfer the spectrum management rights as required by the responsible Ministers.
 
 <details><summary>Amendment history</summary>
 
-- Section 24B: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 24B: replaced, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -645,15 +694,17 @@ In this subpart, unless the context otherwise requires,—
 
 <a id="DLM5770069"></a>
 
-#### 24E Resolution of disagreement between responsible Ministers and Te Pūtahi Paoho
+#### 24E Resolution of disagreement between responsible Ministers and Te Mātāwai
 
-(1) If the responsible Ministers and Te Pūtahi Paoho are unable to agree on any matter for which their joint agreement is required under the deed required by [section 24B(1)](#DLM5766940), they must, for the purpose of endeavouring to reach agreement on that matter, appoint a mediator in accordance with [clauses 13](#DLM194585) and [14](#DLM194586) of Schedule 1.
+(1) If the responsible Ministers and Te Mātāwai are unable to agree on any matter for which their joint agreement is required under the deed required by [section 24B(1)](#DLM5766940), they must, for the purpose of endeavouring to reach agreement on that matter, appoint a mediator in accordance with [clauses 13](#DLM194585) and [14](#DLM194586) of Schedule 1.
 
 (2) [Clauses 15 to 20](#DLM194587) of Schedule 1 apply to any mediation commenced under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 24E: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 24E heading: amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 24E(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -722,14 +773,16 @@ In this subpart, unless the context otherwise requires,—
 
 (1) The Service must use any spectrum licences that it holds under this subpart for the purpose of establishing a digital terrestrial television network to be used to—
 
-- (a) protect and promote te reo Māori me ōna tikanga; and
+- (a) protect and promote te reo Māori me ngā tikanga Māori; and
 - (b) broadcast the Service's programmes.
 
-(2) Revenue or benefits in kind received by the manager from any other spectrum licence granted under this subpart must be used for purposes consistent with the protection and promotion of te reo Māori me ōna tikanga.
+(2) Revenue or benefits in kind received by the manager from any other spectrum licence granted under this subpart must be used for purposes consistent with the protection and promotion of te reo Māori me ngā tikanga Māori.
 
 <details><summary>Amendment history</summary>
 
 - Section 24H: inserted, on 28 November 2013, by [section 10](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662131) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 24H(1)(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 24H(2): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -880,8 +933,15 @@ The purpose of a statement of intent is to promote the accountability of the Ser
 
 The statement of intent must identify and state the matters on which the Service will—
 
-- (a) consult the responsible Ministers and the chairperson of Te Pūtahi Paoho before making a decision; and
-- (b) report to the responsible Ministers and the chairperson of Te Pūtahi Paoho and when that will be done.
+- (a) consult the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, before making a decision; and
+- (b) report to the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, and when that will be done.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 30(b): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 ### Process for creating and finalising statement of intent
 
@@ -889,25 +949,36 @@ The statement of intent must identify and state the matters on which the Service
 
 #### 31 Creating and finalising statement of intent
 
-(1) The board must prepare in writing a draft statement of intent and deliver it to the responsible Ministers and the chairperson of Te Pūtahi Paoho not later than 60 days before the beginning of the financial year to which it relates.
+(1) The board must prepare in writing a draft statement of intent and deliver it to the responsible Ministers and the chairperson of Te Mātāwai, who receives it on behalf of Te Mātāwai, not later than 60 days before the beginning of the financial year to which it relates.
 
-(2) The responsible Ministers and the chairperson of Te Pūtahi Paoho may, within 14 working days, jointly provide comments on the draft statement to the board.
+(2) The responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, may, within 14 working days, jointly provide comments on the draft statement to the board.
 
 (3) The board must, within 10 working days of receiving the comments referred to in subsection (2),—
 
 - (a) consider any comments; and
-- (b) provide a second draft to the responsible Ministers and the chairperson of Te Pūtahi Paoho.
+- (b) provide a second draft to the responsible Ministers and the chairperson of Te Mātāwai.
 
-(4) When the responsible Ministers, the chairperson of Te Pūtahi Paoho, and the board have agreed on the text of the draft statement of intent in the course of the process under this section,—
+(4) When the responsible Ministers, the chairperson of Te Mātāwai, on behalf of Te Mātāwai, and the board have agreed on the text of the draft statement of intent in the course of the process under this section,—
 
-- (a) the responsible Ministers and chairperson of Te Pūtahi Paoho must sign and date the agreed statement of intent; and
+- (a) the responsible Ministers and chairperson of Te Mātāwai, on behalf of Te Mātāwai, must sign and date the agreed statement of intent; and
 - (b) the chairperson of the board, on behalf of the board, must also sign the statement of intent.
 
 (5) The statement of intent is final when it has been signed in accordance with subsection (4).
 
 (6) The responsible Ministers must present the statement of intent (and any amendments made under [section 34](#DLM194506)) to the House of Representatives as soon as practicable after it becomes final.
 
-(7) The responsible Ministers, the chairperson of Te Pūtahi Paoho, and the board must endeavour to finalise the statement of intent in time for it to be presented to the House of Representatives before the beginning of the financial year to which it relates.
+(7) The responsible Ministers, the chairperson of Te Mātāwai, and the board must endeavour to finalise the statement of intent in time for it to be presented to the House of Representatives before the beginning of the financial year to which it relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 31(2): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 31(3)(b): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 31(4): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 31(4)(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 31(7): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194503"></a>
 
@@ -932,18 +1003,25 @@ After a statement of intent becomes final under [section 31](#DLM194502), it may
 
 (1) The board must amend a statement of intent if—
 
-- (a) the responsible Ministers and the chairperson of Te Pūtahi Paoho jointly direct an amendment to the statement of intent; or
+- (a) the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, jointly direct an amendment to the statement of intent; or
 - (b) changes in the law materially alter or affect the information contained in the statement of intent; or
 - (c) the information contained in the statement of intent is false or misleading in a material way, and was so at the time when the statement of intent first took effect.
 
 (2) The board must amend the statement of intent as soon as practicable after it becomes aware of the facts that give rise to the obligation to make a mandatory amendment under subsection (1)(b) or (c).
 
-(3) If the responsible Ministers and chairperson of Te Pūtahi Paoho direct the board to amend the statement of intent under subsection (1)(a), they must, jointly,—
+(3) If the responsible Ministers and chairperson of Te Mātāwai direct the board to amend the statement of intent under subsection (1)(a), they must, jointly,—
 
 - (a) give written notice to the board specifying the amendment they propose; and
 - (b) consult the board before the board makes the proposed amendment.
 
 (4) An amendment directed under subsection (1)(a) must be consistent with the functions of the Service.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1)(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 34(3): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194507"></a>
 
@@ -957,8 +1035,15 @@ An amendment made under [section 34](#DLM194506) must be presented to the House 
 
 An amendment is effective,—
 
-- (a) if made under [section 34(2)](#DLM194506), on the day when it is signed by the responsible Ministers and the chairperson of Te Pūtahi Paoho, and by the chairperson of the board, on behalf of the board; and
-- (b) if notified under [section 34(3)](#DLM194506), on the day when it is signed by the responsible Ministers and the chairperson of Te Pūtahi Paoho.
+- (a) if made under [section 34(2)](#DLM194506), on the day when it is signed by the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, and by the chairperson of the board, on behalf of the board; and
+- (b) if notified under [section 34(3)](#DLM194506), on the day when it is signed by the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 36(b): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 ### Key document of accountability: Output agreement
 
@@ -996,7 +1081,7 @@ The purpose of an output agreement is—
 - (a) a clear description of the outputs to be produced under the agreement; and
 - (b) an explanation of the conditions under which the Service will be paid for its outputs; and
 - (c) a description of the delivery standards that the board has agreed to meet; and
-- (d) the amount to be set aside for the operating costs of Te Pūtahi Paoho under [clauses 11](#DLM194581) and [12](#DLM194583) of Schedule 1.
+- (d) the amount to be set aside for the operating costs of Te Mātāwai under [clauses 11](#DLM194581) and [12](#DLM194583) of Schedule 1.
 
 (3) The output agreement must include any other relevant information, such as the purpose for which the outputs are required, that may assist the board and the responsible Ministers to interpret and implement the output agreement.
 
@@ -1004,8 +1089,15 @@ The purpose of an output agreement is—
 
 (5) The amount specified under subsection (2)(d) must be—
 
-- (a) determined in consultation with the chairperson of Te Pūtahi Paoho; and
+- (a) determined in consultation with the chairperson of Te Mātāwai, on behalf of Te Mātāwai; and
 - (b) sufficient to meet the costs of the matters provided for in [clauses 11](#DLM194581) and [12](#DLM194583) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2)(d): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 39(5)(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194513"></a>
 
@@ -1044,7 +1136,7 @@ The purpose of an output agreement is—
 - (h) details of any indemnity provided by the Service, during the financial year, to any member, office holder, or employee; and
 - (i) details of any insurance cover effected by the Service during the financial year in respect of the liability or costs of any member, office holder, or employee; and
 - (j) any direction given in writing to the Service by a responsible Minister under any enactment during the financial year; and
-- (k) any direction given to the Service in writing by the chairperson of Te Pūtahi Paoho under this Act during the financial year; and
+- (k) any direction given to the Service in writing by the chairperson of Te Mātāwai, on behalf of Te Mātāwai, under this Act during the financial year; and
 - (l) details of any act by the Service—
   - (i) that is an act that a natural person of full age and capacity can do and is done contrary to, or outside the authority of, any Act or done otherwise than for the purpose of performing the Service's functions; and
   - (ii) for which a person dealing with the Service takes actions to enforce; and
@@ -1056,6 +1148,7 @@ The purpose of an output agreement is—
 - Section 41(2)(i): inserted, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Section 41(2)(j): inserted, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Section 41(2)(k): inserted, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 41(2)(k): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Section 41(2)(l): inserted, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Section 41(2)(m): inserted, on 28 November 2013, by [section 12](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662154) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 
@@ -1092,9 +1185,15 @@ The purpose of an output agreement is—
 
 #### 44 Annual report presented to House of Representatives
 
-(1) The Service must, as soon as reasonably practicable after receiving the financial report and audit report from the Auditor-General, forward the annual report to the responsible Ministers and the chairperson of Te Pūtahi Paoho.
+(1) The Service must, as soon as reasonably practicable after receiving the financial report and audit report from the Auditor-General, forward the annual report to the responsible Ministers and the chairperson of Te Mātāwai, who receives the report on behalf of Te Mātāwai.
 
 (2) The responsible Ministers must, as soon as reasonably practicable, present the annual report to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194520"></a>
 
@@ -1104,14 +1203,21 @@ The purpose of an output agreement is—
 
 #### 45 Shares or interests in related entities
 
-(1) The Service may, with the joint consent of the responsible Ministers and the chairperson of Te Pūtahi Paoho,—
+(1) The Service may, with the joint consent of the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai,—
 
 - (a) form or hold any shares or interests in any body corporate or in a partnership, joint venture, or other association of persons; or
 - (b) settle, or be or appoint a trustee of, a trust.
 
-(2) The consent referred to in subsection (1) may be given on any conditions that the responsible Ministers and chairperson of Te Pūtahi Paoho jointly specify.
+(2) The consent referred to in subsection (1) may be given on any conditions that the responsible Ministers and chairperson of Te Mātāwai jointly specify.
 
 (3) The Service may only form or hold any shares or interests in a related entity under subsection (1) for the purpose of performing its functions under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Section 45(2): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194522"></a>
 
@@ -1132,10 +1238,16 @@ The Service and any subsidiary of the Service must ensure that the subsidiary—
 
 (1) A director of a subsidiary is entitled to receive, from the funds of the subsidiary,—
 
-- (a) remuneration and other benefits at a rate and of a kind jointly determined by the responsible Ministers and the chairperson of Te Pūtahi Paoho in accordance with the appropriate fees framework determined by the Government; and
+- (a) remuneration and other benefits at a rate and of a kind jointly determined by the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, in accordance with the appropriate fees framework determined by the Government; and
 - (b) payment of reimbursing allowances or actual and reasonable expenses incurred in undertaking his or her duties as a director of the governing body of the subsidiary.
 
 (2) The remuneration and other benefits referred to in subsection (1)(a) must be determined before the Service forms or acquires shares in a subsidiary.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1)(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194524"></a>
 
@@ -1193,7 +1305,13 @@ On and from the commencement day, under this section,—
 
 #### 50 Final report of Trust
 
-The Service must prepare the final audited financial report of the Trust within 3 months after the commencement day and provide copies to the responsible Ministers and the chairperson of Te Pūtahi Paoho.
+The Service must prepare the final audited financial report of the Trust within 3 months after the commencement day and provide copies to the responsible Ministers and the chairperson of Te Mātāwai, who receives the report on behalf of Te Mātāwai.
+
+<details><summary>Amendment history</summary>
+
+- Section 50: amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194552"></a>
 
@@ -1258,7 +1376,7 @@ On the commencement day, the assets and liabilities (if any) of the establishmen
 
 (1) The responsible Ministers may, from time to time, review the operation and effectiveness of this Act in accordance with the terms of reference set by the responsible Ministers.
 
-(2) Prior to commencing a review under subsection (1), the responsible Ministers must consult with Te Pūtahi Paoho on the terms of reference for the review.
+(2) Prior to commencing a review under subsection (1), the responsible Ministers must consult with Te Mātāwai on the terms of reference for the review.
 
 (3) A review under subsection (1) must be completed within 12 months of its commencement.
 
@@ -1270,6 +1388,7 @@ On the commencement day, the assets and liabilities (if any) of the establishmen
 <details><summary>Amendment history</summary>
 
 - Section 56: replaced, on 28 November 2013, by [section 13](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662155) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Section 56(2): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -1311,23 +1430,23 @@ On the commencement day, the assets and liabilities (if any) of the establishmen
 
 ## Part 1 Organisations that may appoint members of Te Pūtahi Paoho
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
+
 <a id="DLM194567"></a>
 
 #### 1 Organisations that may appoint members
 
-The following organisations, which have a role in promoting te reo Māori, are each entitled to appoint 1 representative to be a member of Te Pūtahi Paoho:
+<details><summary>Amendment history</summary>
 
-- (a) Te Kohanga Reo National Trust:
-- (b) Te Runanganui o Ngā Kura Kaupapa Māori o Aotearoa:
-- (c) Te Tau Ihu o Ngā Wananga:
-- (d) Te Ataarangi Incorporated:
-- (e) Te Whakaruruhau o Ngā Reo Irirangi o Aotearoa:
-- (f) Ngā Aho Whakaari Māori in Film, Video and Television Incorporated:
-- (g) Kawea Te Rongo:
-- (h) New Zealand Māori Council:
-- (i) National Māori Congress:
-- (j) Māori Women's Welfare League:
-- (k) Ngā Kaiwhakapumau i te Reo Māori.
+- Schedule 1 clause 1: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM194568"></a>
 
@@ -1337,161 +1456,165 @@ The following organisations, which have a role in promoting te reo Māori, are e
 
 #### 2 Te Pūtahi Paoho may regulate its own procedure
 
-Except as provided in this Act, Te Pūtahi Paoho may regulate its own procedure.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
+
+*\[Repealed\]*
 
 ### Chairperson and deputy chairperson of Te Pūtahi Paoho
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194571"></a>
 
 #### 3 Chairperson and deputy chairperson of Te Pūtahi Paoho
 
-(1) Te Pūtahi Paoho must elect one of its members as its chairperson and another member as its deputy chairperson.
+<details><summary>Amendment history</summary>
 
-(2) The chairperson of Te Pūtahi Paoho (and the deputy chairperson, when acting as the chairperson) must at all times act with the authority of Te Pūtahi Paoho and in accordance with its directions.
+- Schedule 1 clause 3: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
-(3) The deputy chairperson, when acting as the chairperson, has and may exercise all the powers, and perform the functions and duties, of the chairperson.
+</details>
 
-(4) If the chairperson or the deputy chairperson vacates office as a member of Te Pūtahi Paoho, or resigns from the office of chairperson or deputy chairperson, as the case may be, Te Pūtahi Paoho must elect an existing member of Te Pūtahi Paoho to hold the office of chairperson or deputy chairperson, as the case may be.
-
-(5) No person may, at the same time, hold the office of both chairperson and deputy chairperson of Te Pūtahi Paoho.
+*\[Repealed\]*
 
 ### Conduct of meetings
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194573"></a>
 
 #### 4 Meetings
 
-(1) Te Pūtahi Paoho may hold meetings as necessary for the efficient performance of its functions.
-
-(2) The chairperson of Te Pūtahi Paoho must determine the date, time, and place of each meeting of Te Pūtahi Paoho, and must give not less than 7 working days' written notice to members of—
-
-- (a) the date, time, and place of the meeting; and
-- (b) the agenda for the meeting.
-
-(2A) Notice of a meeting may be given by post, personal delivery, or electronic communication.
-
-(3) Notice need not be given under subclause (2)—
-
-- (a) to a member who for the time being is absent from New Zealand; or
-- (b) in respect of an adjourned meeting.
-
-(4) If all members who are entitled to receive notice give their consent, the requirement to notify a meeting may be waived.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 4(2A): inserted, on 28 November 2013, by [section 15](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662160) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 1 clause 4: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM194574"></a>
 
 #### 5 Teleconference meetings
 
-(1) A meeting may be conducted by means of audio, audio and visual, or electronic communication, provided that—
-
-- (a) all of the members who wish to participate in the meeting have access to the technology necessary to participate in the meeting; and
-- (b) a quorum of members can simultaneously communicate with each other throughout the meeting.
-
-(2) All the provisions in this Act relating to the meetings of Te Pūtahi Paoho apply to a meeting held in accordance with this clause.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 5(1): replaced, on 28 November 2013, by [section 16](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662161) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 1 clause 5: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM194575"></a>
 
 #### 6 Quorum
 
-(1) A quorum for a meeting of Te Pūtahi Paoho is—
+<details><summary>Amendment history</summary>
 
-- (a) half the number of members (if Te Pūtahi Paoho has an even number of members) or a majority of the members (if Te Pūtahi Paoho has an odd number of members); but
-- (b) in any case, not less than 6 members.
+- Schedule 1 clause 6: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
-(2) No business may be transacted at a meeting of Te Pūtahi Paoho at any time when a quorum is not present.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM194576"></a>
 
 #### 7 Conduct of meetings
 
-(1) At all meetings of Te Pūtahi Paoho, the chairperson must preside.
+<details><summary>Amendment history</summary>
 
-(2) If the chairperson is not present,—
+- Schedule 1 clause 7: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
-- (a) the deputy chairperson, if present, must preside; or
-- (b) if the deputy chairperson is not present, the members present must elect one of their number to be the chairperson of the meeting.
+</details>
 
-(3) A record must be kept in the minute book of all decisions taken and business transacted at every meeting, signed by the chairperson of the meeting.
-
-(4) The signed minutes of the proceedings of a meeting are evidence—
-
-- (a) of the proceedings; and
-- (b) unless the contrary is proved, that the meeting was properly convened and the proceedings were properly conducted.
+*\[Repealed\]*
 
 <a id="DLM194577"></a>
 
 #### 8 Voting
 
-(1) Except as provided in subclause (3), each member present has 1 vote.
-
-(2) All questions arising at a meeting must be decided by a majority of the votes cast by the members present.
-
-(3) In the case of an equality of votes, the chairperson or member presiding has a second or casting vote.
-
-(4) A resolution signed or assented to in writing by all members (whether sent by post, personal delivery, or electronic communication) is as valid and effectual as if it had been passed at a meeting of the board duly called and constituted.
-
-(5) The resolution may consist of several documents containing the same resolution, each signed or assented to in writing by 1 or more members.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 8(4): replaced, on 28 November 2013, by [section 17](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662162) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
-- Schedule 1 clause 8(5): inserted, on 28 November 2013, by [section 17](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662162) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 1 clause 8: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM194578"></a>
 
 #### 9 Vacancies or irregularities in appointment
 
-(1) Despite a vacancy in its membership, Te Pūtahi Paoho may perform its functions, provided there is a quorum.
+<details><summary>Amendment history</summary>
 
-(2) If subclause (1) applies, Te Pūtahi Paoho may, even if the quorum is not present, request an organisation listed in [clause 1](#DLM194567) that has no representative on Te Pūtahi Paoho to appoint a representative.
+- Schedule 1 clause 9: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
-(3) The decisions and transactions of Te Pūtahi Paoho are not affected if a member's appointment is defective.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM194579"></a>
 
 #### 10 Change in membership of Te Pūtahi Paoho
 
-In determining whether to give consent under [section 14](#DLM194352) to a recommendation of the Minister of Māori Affairs to add the name of an organisation to the list in [clause 1](#DLM194567), or to remove a name of an organisation from that list, Te Pūtahi Paoho must—
+<details><summary>Amendment history</summary>
 
-- (a) make that determination by resolution—
-  - (i) moved by not less than 3 members; and
-  - (ii) approved by not less than 75% of all members; and
-- (b) be satisfied that an organisation whose name is added to the list is an organisation that has a role in promoting te reo Māori.
+- Schedule 1 clause 10: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
+
+*\[Repealed\]*
 
 ### Remuneration for members
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194581"></a>
 
 #### 11 Remuneration for members of Te Pūtahi Paoho
 
-The members of Te Pūtahi Paoho are entitled to receive—
+<details><summary>Amendment history</summary>
 
-- (a) remuneration determined by the responsible Ministers, in accordance with the fees framework for members of statutory and other bodies; and
-- (b) payment of reimbursing allowances or actual and reasonable expenses incurred in undertaking the functions of Te Pūtahi Paoho.
+- Schedule 1 clause 11: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
+
+*\[Repealed\]*
 
 ### Funding for Te Pūtahi Paoho
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194583"></a>
 
 #### 12 Funds for Te Pūtahi Paoho
 
-The operating costs of Te Pūtahi Paoho (including the costs incurred under [clause 11](#DLM194581) and the costs of administrative support for Te Pūtahi Paoho and the chairperson) must be met from money—
+<details><summary>Amendment history</summary>
 
-- (a) appropriated by Parliament for the purposes of this Act; and
-- (b) administered by the chief executive of Te Puni Kōkiri.
+- Schedule 1 clause 12: repealed, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
+
+*\[Repealed\]*
 
 ### Dispute resolution
 
@@ -1499,9 +1622,9 @@ The operating costs of Te Pūtahi Paoho (including the costs incurred under [cla
 
 #### 13 Disputes may be mediated
 
-(1) For the purposes of this clause and [clauses 14 to 20](#DLM194586), the **parties** are the responsible Ministers and the chairperson of Te Pūtahi Paoho.
+(1) For the purposes of this clause and [clauses 14 to 20](#DLM194586), the **parties** are the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai.
 
-(2) This clause and [clauses 14 to 20](#DLM194586) apply if the responsible Ministers and the chairperson of Te Pūtahi Paoho are unable to agree in respect of any of the following matters:
+(2) This clause and [clauses 14 to 20](#DLM194586) apply if the responsible Ministers and the chairperson of Te Mātāwai are unable to agree in respect of any of the following matters:
 
 - (a) the persons to be appointed as the chairperson and the deputy chairperson of the board:
 - (b) whether and when to seek information from, and review the performance of, the Service:
@@ -1512,6 +1635,13 @@ The operating costs of Te Pūtahi Paoho (including the costs incurred under [cla
 (3) In the event of a dispute, either party may give notice that it wishes to submit the dispute to mediation.
 
 (4) [Clauses 14 to 20](#DLM194586) apply to both parties.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 1 clause 13(2): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194586"></a>
 
@@ -1653,23 +1783,30 @@ The criteria of governance experience and key competencies that must be taken in
 
 - (a) holds office for a term not exceeding 3 years, or any shorter term stated in the notice of appointment given under [clause 4](#DLM194901); and
 - (b) may be reappointed for 1 further term; but
-- (c) may not be reappointed for more than 2 continuous terms except with the joint consent of the responsible Ministers and chairperson of Te Pūtahi Paoho.
+- (c) may not be reappointed for more than 2 continuous terms except with the joint consent of the responsible Ministers and chairperson of Te Mātāwai, on behalf of Te Mātāwai.
 
 (2) Subject to [clause 11](#DLM194912) or [clause 12](#DLM194913), on the expiry of a term of office, a director continues in office until—
 
 - (a) the director is reappointed; or
 - (b) the director's successor is appointed; or
-- (c) the director is informed in writing by the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be, that the director is not to be reappointed and that no successor is to be appointed.
+- (c) the director is informed in writing by the responsible Ministers or the chairperson of Te Mātāwai, on behalf of Te Mātāwai, as the case may be, that the director is not to be reappointed and that no successor is to be appointed.
 
 (3) A copy of any notice given under this clause must be provided to the Service.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3(1)(c): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 3(2)(c): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194901"></a>
 
 #### 4 Method of appointment of directors of board
 
-(1) A director is appointed by written notice given by the responsible Ministers or Te Pūtahi Paoho, as the case may be.
+(1) A director is appointed by written notice given by the responsible Ministers or Te Mātāwai, as the case may be.
 
-(2) A copy of the notice of appointment must be provided to the Service by the responsible Ministers or Te Pūtahi Paoho, as the case may be.
+(2) A copy of the notice of appointment must be provided to the Service by the responsible Ministers or Te Mātāwai, as the case may be.
 
 (3) A person must not be appointed until the following matters are agreed:
 
@@ -1679,12 +1816,12 @@ The criteria of governance experience and key competencies that must be taken in
 
 (4) Before a person can be appointed, he or she must—
 
-- (a) disclose to the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be,—
+- (a) disclose to the responsible Ministers or the chairperson of Te Mātāwai, on behalf of Te Mātāwai, as the case may be,—
   - (i) the interests (including monetary value, if quantifiable) the person would have to disclose under [clause 7](#DLM194907) if he or she were a director; and
   - (ii) any other interests or relationships that might give rise to those interests; and
   - (iii) any other matters that, if they were known or occurred while he or she were a director, would be likely to result in that person's removal from office under [clause 11](#DLM194912); and
-- (b) certify in writing to the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be, that he or she is not disqualified from being a director under [clause 2](#DLM194597); and
-- (c) accept the appointment in writing to the responsible Ministers or the chairperson of Te Pūtahi Paoho, as the case may be.
+- (b) certify in writing to the responsible Ministers or the chairperson of Te Mātāwai, on behalf of Te Mātāwai, as the case may be, that he or she is not disqualified from being a director under [clause 2](#DLM194597); and
+- (c) accept the appointment in writing to the responsible Ministers or the chairperson of Te Mātāwai, on behalf of Te Mātāwai, as the case may be.
 
 (5) The lawful acts of a person as a director are valid, even if—
 
@@ -1693,7 +1830,12 @@ The criteria of governance experience and key competencies that must be taken in
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 4(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 4(2): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 4(4)(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Schedule 2 clause 4(4)(a)(i): amended, on 28 November 2013, by [section 19](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662165) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 4(4)(b): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 4(4)(c): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -1703,22 +1845,32 @@ The criteria of governance experience and key competencies that must be taken in
 
 #### 5 Appointment of chairperson and deputy chairperson of board
 
-(1) Subject to subclause (2), the responsible Ministers and the chairperson of Te Pūtahi Paoho acting jointly must appoint one of the directors to be the chairperson of the board and one to be the deputy chairperson.
+(1) Subject to subclause (2), the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, acting jointly must appoint one of the directors to be the chairperson of the board and one to be the deputy chairperson.
 
 (2) If the person appointed to be the chairperson is—
 
-- (a) a director appointed by the responsible Ministers, the deputy chairperson must be appointed from among the directors appointed by Te Pūtahi Paoho; or
-- (b) a director appointed by Te Pūtahi Paoho, the deputy chairperson must be appointed from among the directors appointed by the responsible Ministers.
+- (a) a director appointed by the responsible Ministers, the deputy chairperson must be appointed from among the directors appointed by Te Mātāwai; or
+- (b) a director appointed by Te Mātāwai, the deputy chairperson must be appointed from among the directors appointed by the responsible Ministers.
 
 (3) Every person appointed as the chairperson or deputy chairperson holds that office until the person—
 
 - (a) dies or resigns from that office; or
-- (b) is removed from that office by the responsible Ministers and the chairperson of Te Pūtahi Paoho acting jointly; or
+- (b) is removed from that office by the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, acting jointly; or
 - (c) ceases to hold office as a director.
 
-(4) The chairperson or deputy chairperson may resign from the office of chairperson or deputy chairperson, as the case may be, without resigning as a director, by written notice to the responsible Ministers and to the chairperson of Te Pūtahi Paoho jointly.
+(4) The chairperson or deputy chairperson may resign from the office of chairperson or deputy chairperson, as the case may be, without resigning as a director, by written notice to the responsible Ministers and to the chairperson of Te Mātāwai, on behalf of Te Mātāwai, jointly.
 
 (5) If there is no chairperson or, for any reason, the chairperson is unable to perform his or her functions and duties or to exercise his or her powers as chairperson, the deputy chairperson has all the functions, duties, and powers of the chairperson.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 5(2)(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 5(2)(b): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 5(3)(b): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 5(4): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 ### Conflict of interest of directors
 
@@ -1767,7 +1919,7 @@ A director who is interested in a transaction, or proposed transaction of, or ot
 
 - (a) make the disclosure—
   - (i) to the chairperson of the board; or
-  - (ii) if the director is the chairperson, to the responsible Ministers and the chairperson of Te Pūtahi Paoho; and
+  - (ii) if the director is the chairperson, to the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai; and
 - (b) ensure that the interest is entered in the interests register.
 
 (2) The chairperson of the board must ensure that an interests register is established and maintained for the purpose of subclause (1)(b).
@@ -1775,6 +1927,7 @@ A director who is interested in a transaction, or proposed transaction of, or ot
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 8: replaced, on 28 November 2013, by [section 21](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662170) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 8(1)(a)(ii): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -1803,8 +1956,14 @@ A director who is interested in a transaction or proposed transaction of, or oth
 
 (2) The chairperson of the board must,—
 
-- (a) as soon as practicable after becoming aware of a failure, report to the responsible Ministers and the chairperson of Te Pūtahi Paoho any failure by directors (including that of the chairperson or the deputy chairperson) to disclose an interest in accordance with this Act; and
+- (a) as soon as practicable after becoming aware of a failure, report to the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, any failure by directors (including that of the chairperson or the deputy chairperson) to disclose an interest in accordance with this Act; and
 - (b) record any failure in the annual report of the Service.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10(2)(a): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 ### Removal and resignation of directors
 
@@ -1812,7 +1971,7 @@ A director who is interested in a transaction or proposed transaction of, or oth
 
 #### 11 Removal from office
 
-(1) A director may, at any time, be removed from office for any reason by written notice to the director by the responsible Ministers or by Te Pūtahi Paoho, as the case may be.
+(1) A director may, at any time, be removed from office for any reason by written notice to the director by the responsible Ministers or by Te Mātāwai, as the case may be.
 
 (1A) A copy of the notice must be provided to the Service.
 
@@ -1831,13 +1990,15 @@ A director who is interested in a transaction or proposed transaction of, or oth
 
 (3) Despite subclause (2), a director of the Service or of a subsidiary must not be removed for a reason relating to the matters set out in [section 10(1)(a) to (d)](#DLM194347).
 
-(4) Before removing a director from office, the responsible Ministers or Te Pūtahi Paoho, as the case may be, must give the director a reasonable opportunity to make submissions or be heard on the proposal to remove him or her.
+(4) Before removing a director from office, the responsible Ministers or Te Mātāwai, as the case may be, must give the director a reasonable opportunity to make submissions or be heard on the proposal to remove him or her.
 
 (5) The notice of removal must state the reasons for removal.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 11(1A): inserted, on 28 November 2013, by [section 23](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662173) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 11(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 11(4): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -1845,20 +2006,24 @@ A director who is interested in a transaction or proposed transaction of, or oth
 
 #### 12 Resignation
 
-(1) A director of the board may resign from office by giving written notice to the responsible Ministers or to Te Pūtahi Paoho.
+(1) A director of the board may resign from office by giving written notice to the responsible Ministers or to Te Mātāwai.
 
 (2) A copy of the notice must be provided to—
 
 - (a) the Service; and
-- (b) the responsible Ministers, if the notice was given to Te Pūtahi Paoho; and
-- (c) Te Pūtahi Paoho, if the notice was given to the responsible Ministers.
+- (b) the responsible Ministers, if the notice was given to Te Mātāwai; and
+- (c) Te Mātāwai, if the notice was given to the responsible Ministers.
 
-(3) A resignation is effective on receipt of the notice by the responsible Ministers or Te Pūtahi Paoho, as the case may be, or at a later time, as specified in the notice.
+(3) A resignation is effective on receipt of the notice by the responsible Ministers or Te Mātāwai, as the case may be, or at a later time, as specified in the notice.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 12(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Schedule 2 clause 12(1): amended, on 28 November 2013, by [section 24(1)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662174) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 - Schedule 2 clause 12(2): replaced, on 28 November 2013, by [section 24(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662174) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 12(2)(b): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 12(2)(c): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+- Schedule 2 clause 12(3): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -1885,12 +2050,18 @@ A director ceases to hold office if that person—
 
 #### 15 Vacancy in membership
 
-(1) If a director, for any reason, ceases to hold office, the responsible Ministers or Te Pūtahi Paoho, as the case may be, must appoint another person to act as a director.
+(1) If a director, for any reason, ceases to hold office, the responsible Ministers or Te Mātāwai, as the case may be, must appoint another person to act as a director.
 
 (2) A director appointed under subclause (1) must be appointed in accordance with this Act, and may be appointed either—
 
 - (a) for the balance of the term for which the vacating director was appointed; or
 - (b) for a new term, as provided for under [clause 3(1)](#DLM194900).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 15(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 ### Procedure for meetings of board
 
@@ -1973,7 +2144,13 @@ Except as otherwise provided in this Act, the board may regulate its own procedu
 - (a) the Service; or
 - (b) any related entity.
 
-(2) A director is entitled to receive, from the funds of the Service, remuneration and other benefits for services as a director at a rate and of a kind determined jointly by the responsible Ministers and the chairperson of Te Pūtahi Paoho in accordance with the appropriate fees framework determined by the Government.
+(2) A director is entitled to receive, from the funds of the Service, remuneration and other benefits for services as a director at a rate and of a kind determined jointly by the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, in accordance with the appropriate fees framework determined by the Government.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 21(2): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194927"></a>
 
@@ -2080,7 +2257,7 @@ A Judge who is appointed as a director has the same immunities and limitations o
 
 - (a) must consist of at least—
   - (i) 1 director appointed by the responsible Ministers; and
-  - (ii) 1 director appointed by Te Pūtahi Paoho; and
+  - (ii) 1 director appointed by Te Mātāwai; and
 - (b) may include any other person that the board thinks fit.
 
 (3) The board may delegate the authority of the chairperson to a deputy chairperson for the purpose of [clause 19(2)(b)](#DLM194923).
@@ -2092,12 +2269,14 @@ A Judge who is appointed as a director has the same immunities and limitations o
 - (c) the power to appoint a chief executive; or
 - (d) the power to borrow; or
 - (da) any other function or power that this Act does not allow to be delegated; or
-- (e) any other matter that the responsible Ministers and the chairperson of Te Pūtahi Paoho may stipulate by notice in writing to the board.
+- (e) any other matter that the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, may stipulate by notice in writing to the board.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 26(1): replaced, on 28 November 2013, by [section 29(1)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662183) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 26(2)(a)(ii): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Schedule 2 clause 26(4)(da): inserted, on 28 November 2013, by [section 29(2)](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662183) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 26(4)(e): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
 
@@ -2144,10 +2323,16 @@ A Judge who is appointed as a director has the same immunities and limitations o
 
 #### 29 Provision of information for purpose of review
 
-The Service must, as soon as reasonably practicable, supply information required jointly in writing by the responsible Ministers and the chairperson of Te Pūtahi Paoho under [section 16(2)(b)](#DLM194354)—
+The Service must, as soon as reasonably practicable, supply information required jointly in writing by the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai, under [section 16(2)(b)](#DLM194354)—
 
 - (a) relating to the operation and activities of the Service; and
 - (b) that is reasonably required for the exercise of the power under [section 16(1)(e)](#DLM194354).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 29: amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194944"></a>
 
@@ -2202,7 +2387,7 @@ The Service must, as soon as reasonably practicable, supply information required
 
 #### 33 Restrictions on borrowing
 
-(1) The Service must not, without the prior written permission of the Minister of Finance and the chairperson of Te Pūtahi Paoho,—
+(1) The Service must not, without the prior written permission of the Minister of Finance and the chairperson of Te Mātāwai, on behalf of Te Mātāwai,—
 
 - (a) borrow or contract to borrow from any person; or
 - (b) amend the terms of any borrowing; or
@@ -2211,13 +2396,15 @@ The Service must, as soon as reasonably practicable, supply information required
 - (e) enter into or offer a guarantee; or
 - (f) amend the terms of a guarantee.
 
-(2) However, the Service may, without the prior approval of the responsible Ministers or the chairperson of Te Pūtahi Paoho, borrow, and have borrowings in total of, an amount equivalent to no more than 5% of its net tangible assets.
+(2) However, the Service may, without the prior approval of the responsible Ministers or the chairperson of Te Mātāwai, on behalf of Te Mātāwai, borrow, and have borrowings in total of, an amount equivalent to no more than 5% of its net tangible assets.
 
 (3) In subclause (2), **net tangible assets** means total tangible assets less total liabilities measured in accordance with generally accepted accounting practice.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 33(1): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Schedule 2 clause 33(2): inserted, on 28 November 2013, by [section 31](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662185) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
+- Schedule 2 clause 33(2): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 - Schedule 2 clause 33(3): inserted, on 28 November 2013, by [section 31](../2013/99-maori-television-service-te-aratuku-whakaata-irirangi-maori-amendment-act-2013.md#DLM4662185) of the Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Amendment Act 2013 (2013 No 99).
 
 </details>
@@ -2272,7 +2459,13 @@ The Service must, as soon as reasonably practicable, supply information required
 
 - (a) consult with the State Services Commissioner; and
 - (b) consider any recommendations made by the State Services Commissioner about the terms and conditions of employment; and
-- (c) if the proposed terms and conditions of employment do not comply with the recommendations of the State Services Commissioner, consult with the responsible Ministers and the chairperson of Te Pūtahi Paoho.
+- (c) if the proposed terms and conditions of employment do not comply with the recommendations of the State Services Commissioner, consult with the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 35(4)(c): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM194954"></a>
 
@@ -2386,6 +2579,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016 (2016 No 17): [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
