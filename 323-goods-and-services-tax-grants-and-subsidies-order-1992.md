@@ -10,9 +10,9 @@ gazetted: "1992-11-19"
 
 # Goods and Services Tax (Grants and Subsidies) Order 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/323/en/2017-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/323/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 February 2017
+**Version as at:** 30 March 2017
 
 Catherine A Tizard, Governor-General
 
@@ -56,7 +56,14 @@ The Goods and Services Tax (Non-Taxable Grants or Subsidies) Order 1991 (SR 1991
 
 ## Schedule Non-taxable grants and subsidies
 
-- (1) Any payment made on behalf of the Crown for the purpose of repaying the loans (both as to principal and interest) specified in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/95-petroleum-sector-reform-act-1988.md) of the Petroleum Sector Reform Act 1988.
+- (1)
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 1: revoked, on 30 March 2017, by [section 398](../../../act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832976) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 - (2) Any suspensory loan or advance made on behalf of the Crown or by any public authority before 1 January 1993, other than any suspensory loan or advance that, at the time it was made, was explicitly stated to include the amount of any goods and services tax payable by the person to whom or for whose benefit the loan or advance was made.
 - (3) So much of any payment made by the New Zealand Agency for International Development to a New Zealand organisation that, as a condition of the payment, must be—
   - (a) transferred outside New Zealand; and
@@ -133,6 +140,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [section 398](../../../act/public/2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832976)
 
 [Goods and Services Tax (Grants and Subsidies) Amendment Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/26-goods-and-services-tax-grants-and-subsidies-amendment-order-2017.md) (LI 2017/26)
 
