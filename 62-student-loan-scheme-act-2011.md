@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 March 2017
 
 **Assent:** 29 August 2011
 
@@ -5627,6 +5627,17 @@ where—
 
 (3) If the borrower's employer makes any short term charge facility available to the borrower (the **facility**), and the total value for the income year of any such facilities (excluding any fringe benefit tax) is more than the lesser of $1,200 or 5% of the borrower's salary or wages, then the borrower's adjusted net income for the income year includes the total value of the facilities including any fringe benefit tax.
 
+(4) In calculating under subclause (3) the amount of fringe benefit tax on a facility, the person may use—
+
+- (a) the rate of fringe benefit tax used by the person’s employer in calculating the fringe benefit tax payable on the facility:
+- (b) the maximum basic rate of fringe benefit tax specified in the Income Tax Act 2007, [schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part C, table 1.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 12A(4): inserted (with effect on 1 April 2014), on 30 March 2017, by [section 380(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832945) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM6030554"></a>
 
 #### 13 Income from deposits in main income equalisation accounts
@@ -5649,6 +5660,19 @@ If, in the income year, a borrower derives a pension or an annuity that is exemp
 - (b) does not include the other half of the amount of pension or annuity derived in the income year.
 
 2007 No 97 [s MB 10](../2007/97-income-tax-act-2007.md#DLM3661993)
+
+<a id="DLM7210352"></a>
+
+#### 14B Remission income of discharged bankrupt excluded
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14B: repealed, on 30 March 2017, by [section 381](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832947) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Schedule 3 clause 14B: inserted (with effect on 1 April 2014 and applying for discharges from bankruptcy after 1 April 2014), on 30 March 2017, by [section 380(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832945) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6030556"></a>
 
@@ -6617,6 +6641,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 380–381](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832945)
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [sections 131–133](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034437)
 
