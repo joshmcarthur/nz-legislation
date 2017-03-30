@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 March 2017
 
 **Assent:** 20 December 1994
 
@@ -1544,11 +1544,12 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 (3) Despite [sections 6](#DLM350134), [14B(2)(c)](#DLM350162), and [14C(2)(a)](#DLM350165), and [sections 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002, when there are reasonable grounds to suppose an electronic communication will be received by a person, the consent of the person is not required in order for the Commissioner to communicate in electronic form.
 
-(4) Despite subsection (1), [sections 14C to 14G](#DLM350165) apply when any other Act requires the Commissioner to give notice to a person, or a person to give notice to the Commissioner.
+(4) Despite subsection (1) and the references to this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), [sections 14C to 14G](#DLM350165) apply when any other Act requires the Commissioner to give notice to a person, or a person to give notice to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 14(4): amended (with effect on 2 June 2016), on 30 March 2017, by [section 300](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030606) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -1643,7 +1644,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 #### 14F Giving information by personal delivery, post, fax, or electronic means
 
-(1) This section applies when a provision in this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) requires person A to deliver information to person B.
+(1) This section applies when a provision in this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) requires person A to communicate with person B by delivering the information in the way set out in subsections (2) to (5).
 
 (2) When the Commissioner is person A, the Commissioner may communicate with person B—
 
@@ -1682,6 +1683,7 @@ There shall continue to be a department of State, to be known as the Inland Reve
 <details><summary>Amendment history</summary>
 
 - Section 14F: inserted, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 14F(1): amended (with effect on 2 June 2016), on 30 March 2017, by [section 301](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030607) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -3332,7 +3334,10 @@ provided that this subsection shall not require retention of any records, pay sh
 
 (1) The Commissioner must not allocate a tax file number in response to an offshore person’s request unless the Commissioner first receives a current bank account number for the offshore person.
 
-(1B) Subsection (1) does not apply to a person who requires a tax file number only because they are a non-resident supplier of goods and services under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+(1B) Subsection (1) does not apply to a person who requires a tax file number only because—
+
+- (a) they are a non-resident supplier of goods and services under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034):
+- (b) they are applying to be registered, or are registered, in accordance with [section 54B](../1985/141-goods-and-services-tax-act-1985.md#DLM6032729) of the Goods and Services Tax Act 1985.
 
 (1C) Subsection (1) does not apply to a person for whom a reporting entity under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) has conducted the customer due diligence procedures required for customer due diligence under that Act and regulations made under that Act.
 
@@ -3347,7 +3352,7 @@ provided that this subsection shall not require retention of any records, pay sh
 <details><summary>Amendment history</summary>
 
 - Section 24BA: inserted, on 1 October 2015, by [section 5](../2015/83-tax-administration-amendment-act-2015.md#DLM6581615) of the Tax Administration Amendment Act 2015 (2015 No 83).
-- Section 24BA(1B): inserted, on 14 May 2016, by [section 79(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656304) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24BA(1B): replaced (with effect on 14 May 2016), on 30 March 2017, by [section 303](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030608) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 24BA(1C): inserted, on 14 May 2016, by [section 79(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656304) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24BA(1D): inserted, on 14 May 2016, by [section 79(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656304) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24BA(2): amended, on 14 May 2016, by [section 79(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656304) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -4244,6 +4249,24 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 </details>
 
+<a id="DLM7212407"></a>
+
+#### 30E Statement to transferee by life insurer when transferring life insurance policies
+
+A life insurer (the **transferor**) that transfers a life insurance policy to another life insurer (the **transferee**) in an income year and, immediately before the transfer, has an amount (the **transferred amount**) of policyholder base allowable deductions for the life insurance policy and the income year must, at the time of the transfer, give to the transferee a statement in a form approved by the Commissioner showing—
+
+- (a) the names of the transferor and transferee; and
+- (b) a description identifying the contracts being transferred; and
+- (c) the date of the transfer; and
+- (d) the total of transferred amounts for the contracts; and
+- (e) details of the quantum, timing, and nature of the amounts making up the total transferred amount.
+
+<details><summary>Amendment history</summary>
+
+- Section 30E: inserted (with effect on 1 April 2016), on 30 March 2017, by [section 310](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030611) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM350791"></a>
 
 #### 31 Maori authority to give notice of amounts distributed
@@ -4706,12 +4729,17 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - (b) applying under [section 86G](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400868) of the Stamp and Cheque Duties Act 1971 to register the security; and
 - (c) paying the amount of the levy for the security under [section 86I](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400872) of that Act.
 
-(2B) To become an approved issuer, the person must notify the Commissioner that they wish to have approved issuer status.
+(2B) A person becomes an approved issuer by—
+
+- (a) notifying the Commissioner that they wish to have approved issuer status; or
+- (b) being treated as an approved issuer by the Commissioner because the person has paid interest under a security, and—
+  - (i) the security is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act; or
+  - (ii) an amount of the interest was apportioned to a New Zealand source under [section YD 5(4)](../2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007, and NRWT was not withheld from the amount under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act.
 
 (3) The Commissioner may revoke a person’s approved issuer status at a particular time if—
 
 - (a) the Commissioner considers that the person has been responsible for serious default or neglect in complying with their obligations under the Inland Revenue Acts in the 2-year period leading up to that time; or
-- (b) the person applies for revocation of the status.
+- (b) subsection (2B)(b) does not apply to the person, and the person asks for revocation of the status.
 
 (4) The Commissioner must notify the person of a revocation under subsection (3).
 
@@ -4726,8 +4754,8 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 32M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 32M(1): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 32M(2B): inserted (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 32M(3)(b): amended, on 2 June 2016, by [section 105](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516153) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 32M(2B): replaced, on 30 March 2017, by [section 311(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832868) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 32M(3)(b): replaced, on 30 March 2017, by [section 311(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832868) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 32M(4B): inserted (with effect on 1 August 2010), on 21 December 2010, by [section 145(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(5): amended (with effect on 1 August 2010), on 21 December 2010, by [section 145(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -5327,31 +5355,43 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 #### 39 Consequential adjustments on change in balance date
 
-(1) If the Commissioner approves a change to a new balance date that is earlier in the year than the original balance date, the change is effected by the taxpayer having a transitional year of the period from the original balance date up to and including the new balance date in the next succeeding year.
+(1) If the Commissioner approves a change to a new balance date that is earlier in the calendar year than the original balance date, the change is effected by the taxpayer having a transitional year of the period from the original balance date up to and including the new balance date in the next succeeding calendar year.
 
-(2) If the Commissioner approves a change to a new balance date that is later in the year than the original balance date, the change is effected by the taxpayer having a transitional year of the period from the original balance date up to and including the new balance date in the same year.
+(2) If the Commissioner approves a change to a new balance date that is later in the calendar year than the original balance date, the change is effected by the taxpayer having a transitional year of the period from the original balance date up to and including the new balance date in the same calendar year.
 
 (3) If the change in balance date means that a taxpayer has 2 corresponding income years for the same tax year, the figures for both corresponding income years are aggregated when the taxpayer's net income or net loss is determined.
 
 (4) For the purpose of giving effect to this section and [section 38](#DLM351171), the Commissioner may, for any corresponding income year, make any assessment that the Commissioner considers necessary.
 
-(5) For the tax year corresponding to the income year or years in which the change of balance date occurs, the basic tax rate for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and this Act is the rate that would apply if the person’s taxable income for the tax year were calculated using the formula—
+(5) For the tax year corresponding to the income year or income years in which the change of balance date occurs, the basic tax rate for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and this Act is the rate that would apply if the person’s taxable income for the tax year were calculated using a value for the person’s net income, or net loss, for the tax year equal to the total of—
 
-(365 ÷ income year days) × taxable income.
+- (a) the amount that, if the person had no income or expenditure associated with each business activity affected by a change of balance date for the tax year, would be obtained by subtracting the person’s annual total deduction for the tax year from the person’s annual gross income for the tax year; and
+- (b) for each business activity affected by a change of balance date for the tax year, the amount given by subsection (6) for the tax year and the business activity.
 
-(6) In the formula,—
+(6) The amount given by this subsection, for a tax year and a business activity affected by a change of balance date for the tax year, is calculated using the formula—
 
-- (a) **income year days** is the total days in the income year or years that correspond to the tax year:
-- (b) **taxable income** is the person’s taxable income for the tax year.
+unadjusted business net × year days ÷ income year days.
+
+(7) In the formula,—
+
+- (a) **unadjusted business net** is the amount that, if the person had no income or expenditure other than income and expenditure associated with the business activity, would be the difference between the person’s annual gross income for the tax year and the person’s annual total deduction for the tax year:
+- (b) **year days** is—
+  - (i) 365, if subparagraph (ii) does not apply:
+  - (ii) 366, if the income year or income years corresponding to the tax year include a 29 February:
+- (c) **income year days** is the total days in the income year or income years corresponding to the tax year.
 
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 39(1): amended, on 30 March 2017, by [section 312(1)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832869) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 39(1): amended, on 30 March 2017, by [section 312(1)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832869) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 39(1): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 217(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 39(2): amended, on 30 March 2017, by [section 312(2)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832869) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 39(2): amended, on 30 March 2017, by [section 312(2)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832869) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 39(2): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 217(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370290) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 39(5): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 39(5) formula: replaced (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 147(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123567) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 39(6): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 39(5): replaced, on 30 March 2017, by [section 312(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832869) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 39(6): replaced, on 30 March 2017, by [section 312(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832869) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 39(7): inserted, on 30 March 2017, by [section 312(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832869) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -5619,6 +5659,18 @@ An employer that is not required to furnish an employer monthly schedule electro
 <details><summary>Amendment history</summary>
 
 - Section 42B: inserted, on 1 April 2011, by [section 148](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425825) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+</details>
+
+<a id="DLM7212423"></a>
+
+#### 42C Income tax returns by undischarged bankrupt
+
+A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) and derives an amount of income in an income year while being a bankrupt must make a return of income for the income year, if not relieved of the requirement by [section 33AA](#DLM6803656).
+
+<details><summary>Amendment history</summary>
+
+- Section 42C: inserted, on 30 March 2017, by [section 313](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832871) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -7233,9 +7285,7 @@ Where an FDPA company attaches an FDP credit to a dividend, the company shall in
 - (d) the amount of any imputation penalty tax payable for the tax year:
 - (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
-- (g) when the company is a policyholder credit account (PCA) company,—
-  - (i) the opening balance and closing balance of the company’s policyholder credit account for the tax year:
-  - (ii) the amount and source of all credits and debits to the company’s policyholder credit account for the tax year that have arisen as described in [sections OA 5(7)(a)](../2007/97-income-tax-act-2007.md#DLM1518642) and [OA 6(7)(a)](../2007/97-income-tax-act-2007.md#DLM1518651) of that Act:
+- (g) *\[Repealed\]*
 - (h) when the company is a public unit trust or a group investment fund that derives category A income—
   - (i) the opening and closing balances of the trust’s or fund’s ASC account for the tax year:
   - (ii) the amount and source of all credits and debits that have arisen in the trust’s or fund’s ASC account as described in [sections OA 5(6)](../2007/97-income-tax-act-2007.md#DLM1518642) and [OA 6(6)](../2007/97-income-tax-act-2007.md#DLM1518651) of that Act:
@@ -7251,6 +7301,7 @@ Where an FDPA company attaches an FDP credit to a dividend, the company shall in
 - Section 69: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 69(1)(e): repealed, on 1 July 2012 (applying for returns relating to income years beginning on or after that date), by [section 145(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324221) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 69(1)(f): repealed (with effect on 1 July 2011 and applying for returns relating to income years beginning on or after that date), on 7 May 2012, by [section 145(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324221) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 69(1)(g): repealed, on 30 March 2017, by [section 316](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832875) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -8731,7 +8782,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (eb) communicating to a person who is an employee of the Department of Internal Affairs or the Ministry of Health information that—
   - (i) the person is authorised by the department or Ministry to receive; and
   - (ii) the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to the determination of the problem gambling levy rate:
-- (ec) communicating to a person who is an officer or employee of the Ministry of Business, Innovation and Employment, WorkSafe New Zealand, or an agency designated under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, information that—
+- (ec) communicating to a person who is an officer or employee of the Ministry of Business, Innovation and Employment, WorkSafe New Zealand, or an agency designated under [section 191](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182) of the Health and Safety at Work Act 2015, information that—
   - (i) the person is authorised by the Ministry, WorkSafe New Zealand, or agency, as applicable, to receive under workplace legislation; and
   - (ii) the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable the person to carry out a function, duty, or power conferred on the person under or in relation to workplace legislation:
 - (f) communicating to any person, being an officer, employee, or agent of the responsible department or of the Accident Compensation Corporation or of the Ministry of Justice, any information, being information—
@@ -8871,6 +8922,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(d): amended, on 15 December 1994, pursuant to [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
 - Section 81(4)(eb): inserted, on 25 November 2003, by [section 117(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232685) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)(ec): inserted, on 2 June 2016, by [section 122(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 81(4)(ec): amended (with effect on 2 June 2016), on 30 March 2017, by [section 325(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 81(4)(f): amended (with effect on 21 December 2004), on 3 April 2006, by [section 230(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -8926,11 +8978,12 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 #### 81A Disclosure of information under approved information sharing agreement
 
-Despite any other enactment in the Inland Revenue Acts, the Commissioner may supply personal information about an identifiable individual under an information sharing agreement approved by an Order in Council made under [section 96J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that is for the time being in force. The information sharing agreement may extend a restricted information sharing provision in an Inland Revenue Act, as contemplated by the Privacy Act 1993, without further authority than this section.
+Despite any other enactment in the Inland Revenue Acts, the Commissioner may supply information under an information sharing agreement approved by an Order in Council made under [section 96J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that is for the time being in force. The information sharing agreement may extend a restricted information sharing provision in an Inland Revenue Act, as contemplated by the Privacy Act 1993, without further authority than this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 81A: inserted, on 27 February 2013, by [section 4](../2013/2-tax-administration-amendment-act-2013.md#DLM5020507) of the Tax Administration Amendment Act 2013 (2013 No 2).
+- Section 81A: amended, on 30 March 2017, by [section 326](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832883) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 81A: amended, on 24 February 2016, by [section 256(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391985) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81A: amended, on 24 February 2016, by [section 256(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391985) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81A: amended (with effect on 27 February 2013), on 30 June 2014, by [section 157](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6145416) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -13788,6 +13841,15 @@ the Commissioner may not amend the assessment so as to increase the amount asses
   - (i) has not issued a notice of proposed adjustment to the Commissioner for an amount of a tax credit for research and development expenditure for the relevant tax year within the relevant response period; and
   - (ii) has not asked for an assessment to be amended under [section 113](#DLM354948), having provided a detailed research and development statement under [section 68D](#DLM1189156) or [68E](#DLM1189157), as applicable, within the time limit referred to in paragraph (b).
 
+(1C) The Commissioner may not amend an assessment so as to increase an amount assessed when—
+
+- (a) a taxpayer furnishes—
+  - (i) a return for an amount of ancillary tax for a period which, for the purposes of this section, is treated as the making of an assessment of the amount of the tax by the taxpayer:
+  - (ii) a statement in relation to approved issuer levy payable under [section 86K](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400880) of the Stamp and Cheque Duties Act 1971 for a period which, for the purposes of this section, is treated as the making of an assessment of the levy by the taxpayer; and
+- (b) 4 years have passed from the end of the period in which the taxpayer furnished the return or statement, as applicable.
+
+(1D) For the purposes of the time bar in subsection (1C)(b), a taxpayer who furnishes a statement referred to in subsection (1C)(a)(ii) is treated as having met the requirements for furnishing a tax return for non-resident withholding tax.
+
 (2) If the Commissioner is of the opinion that a tax return provided by a taxpayer—
 
 - (a) is fraudulent or wilfully misleading; or
@@ -13819,6 +13881,8 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 - Section 108(1B): replaced, on 19 December 2007 (applying for 2008–09 and 2009–10 income years), by [section 232(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172207) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 108(1B)(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 659(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401665) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 108(1B)(c): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 659(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401665) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 108(1C): inserted (with effect on 3 May 2016), on 30 March 2017, by [section 335](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832888) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 108(1D): inserted (with effect on 3 May 2016), on 30 March 2017, by [section 335](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832888) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 108(2): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 108(2)(b): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -19719,14 +19783,14 @@ Despite [sections 173L](#DLM357958) and [173M](#DLM357961), a taxpayer may not r
 Despite any other provision of this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), the Commissioner may write off tax, refrain from making an assessment of tax, refrain from collecting tax or refrain from refunding tax if—
 
 - (a) the balance of the tax payable is not more than $20; or
-- (b) the tax paid, withheld, or deducted is $5 or less than the amount of the tax for which the taxpayer is liable.
+- (b) the tax paid, withheld, or deducted is not more than $5.
 
 <details><summary>Amendment history</summary>
 
 - Section 174AA: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 113(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29331) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 174AA: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 174AA: amended, on 1 April 2003, by [section 146](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186797) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 174AA(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 174AA(b): replaced (with effect on 1 April 2008), on 30 March 2017 (applying to the tax on income derived in the 2008–09 and later income years), by [section 340(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832893) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -22711,6 +22775,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 298–343](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832862)
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [Part 1 subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912429), [Part 3 subpart 2](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912621)
 
