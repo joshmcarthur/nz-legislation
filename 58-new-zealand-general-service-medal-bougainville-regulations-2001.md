@@ -10,15 +10,15 @@ gazetted: "2001-04-05"
 
 # New Zealand General Service Medal (Bougainville) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/58-new-zealand-general-service-medal-bougainville-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/58-new-zealand-general-service-medal-bougainville-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/58-new-zealand-general-service-medal-bougainville-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/58/en/2001-04-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/58-new-zealand-general-service-medal-bougainville-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/58-new-zealand-general-service-medal-bougainville-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/58-new-zealand-general-service-medal-bougainville-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/58/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 April 2001
+**Version as at:** 30 March 2017
 
 Elizabeth R
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Defence.
 
@@ -44,7 +44,13 @@ These regulations come into force on the 28th day after the date of their notifi
 
 (1) The award of the New Zealand General Service Medal in bronze with the clasp “BOUGAINVILLE” in bronze is approved.
 
-(2) The Medal and the Clasp are awarded subject to the [Royal Warrant](../1992/101-the-new-zealand-general-service-medal-1992.md#DLM154624) and to [regulation 5](#DLM24147).
+(2) The Medal and the Clasp are awarded subject to the [Royal Warrant](../1992/101-the-new-zealand-general-service-medal-1992.md#DLM154624) and to [regulations 5](#DLM24147) and [5A](#DLM7198404).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(2): amended, on 30 March 2017, by [regulation 4](../2017/42-new-zealand-general-service-medal-bougainville-amendment-regulations-2016.md#DLM7023917) of the New Zealand General Service Medal (Bougainville) Amendment Regulations 2016 (LI 2017/42).
+
+</details>
 
 <a id="DLM24145"></a>
 
@@ -54,20 +60,48 @@ In these regulations, **operational area** means the islands of Bougainville and
 
 <a id="DLM24147"></a>
 
-#### 5 Qualifications for award
+#### 5 Eligibility
 
-(1) A person qualifies for the award of the Medal and Clasp if he or she meets the requirements of subclause (2) and—
+A person is eligible for the medal and clasp if he or she—
 
-- (a) is a member of the New Zealand Defence Force, or a civilian, posted to or attached to the Bougainville Truce Monitoring Group, the Bougainville Peace Monitoring Group, or any subsequent replacement force after 19 November 1997; or
-- (b) is a member of the New Zealand Defence Force, or a civilian, not posted to or attached to the Bougainville Truce Monitoring Group, the Bougainville Peace Monitoring Group, or any subsequent replacement force after 19 November 1997, but who is or has been deployed in support of, or has worked with or alongside, the Bougainville Truce Monitoring Group, the Bougainville Peace Monitoring Group, or any subsequent replacement force after 19 November 1997.
+- (a) was posted or attached to, or was deployed in support of, or worked with or alongside, any of the following:
+  - (i) Ministry of External Relations and Trade efforts in the operational area between 1 December 1989 and 31 May 1990 (inclusive):
+  - (ii) the peace talks (Operation Big Talk) between 28 July 1990 and 5 August 1990 (inclusive):
+  - (iii) the South Pacific Peace Keeping Force (Operation Portus) between 5 October 1994 and 19 October 1994 (inclusive):
+  - (iv) the transportation of representatives for peace talks (Operation Coracle Phase 1) on 3 July 1997:
+  - (v) the transportation of representatives of the Bougainville Revolutionary Army and Bougainville Transitional Government and of Papua New Guinea prisoners of war (Operation Coracle Phase 3) between 23 July 1997 and 25 July 1997 (inclusive):
+  - (vi) the Bougainville Truce Monitoring Group, the Bougainville Peace Monitoring Group, or any subsequent replacement force on or after 19 November 1997; and
+- (b) was, at that time,—
+  - (i) a member of the Armed Forces (within the meaning of section 2(1) of the Defence Act 1971 or [section 2(1)](../../../act/public/1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990); or
+  - (ii) a Police employee (within the meaning of [section 4](../../../act/public/2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008 or, in relation to the period before the commencement of section 4 of the Policing Act 2008, a member of the Police, within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958); or
+  - (iii) a New Zealand citizen (within the meaning of [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009); or
+  - (iv) a permanent resident of New Zealand (within the meaning of [section 73](../../../act/public/1993/87-electoral-act-1993.md#DLM308824) of the Electoral Act 1993); or
+  - (v) any other person who the Minister of Defence, on the advice of the Chief of the Defence Force, determines is eligible for the medal and clasp.
 
-(2) The member of the New Zealand Defence Force, or a civilian, qualifies under this regulation if he or she—
+<details><summary>Amendment history</summary>
 
-- (a) has had 30 days or more service, not necessarily continuous, in the operational area; or
-- (b) has had his or her period of service in the operational area terminated before the completion of 30 days' service by death or evacuation owing to wounds or other disability caused by that service; or
-- (c) did not complete 30 days' service, but has been given a New Zealand Royal honour for gallantry or bravery in the operational area; or
-- (d) has had his or her period of service in the operational area terminated before the completion of 30 days' service owing to the withdrawal of the New Zealand Defence Force from the operational area at the direction of the New Zealand Government; or
-- (e) has had his or her period of service in the operational area terminated before the completion of 30 days' service at the direction of the Chief of Defence Force for service reasons (not personal or compassionate).
+- Regulation 5: replaced, on 30 March 2017, by [regulation 5](../2017/42-new-zealand-general-service-medal-bougainville-amendment-regulations-2016.md#DLM7023918) of the New Zealand General Service Medal (Bougainville) Amendment Regulations 2016 (LI 2017/42).
+
+</details>
+
+<a id="DLM7198404"></a>
+
+#### 5A Qualification for award
+
+An eligible person qualifies for the award of the medal and clasp if he or she—
+
+- (a) was engaged in service described in [regulation 5(a)](#DLM24147) in the operational area for 30 days or more, continuous or aggregated; or
+- (b) was engaged in service described in [regulation 5(a)](#DLM24147) in the operational area for less than 30 days, but—
+  - (i) the service was terminated due to the person’s death or evacuation owing to wounds or disability caused to the person by that service; or
+  - (ii) the person has been given a New Zealand Royal honour for gallantry or bravery for acts while engaged in that service; or
+  - (iii) the service was terminated due to the withdrawal of the New Zealand Defence Force from the operational area at the direction of the New Zealand Government; or
+  - (iv) an operational order, a fragmentary order, or an operational instruction stated that the person was to serve for 30 days or more in service as described in [regulation 5(a)](#DLM24147), but the person had his or her period of service terminated after less than 30 days at the direction of the New Zealand Government department or agency that deployed the person, and the termination was for official reasons rather than for personal, compassionate, or disciplinary reasons.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 30 March 2017, by [regulation 5](../2017/42-new-zealand-general-service-medal-bougainville-amendment-regulations-2016.md#DLM7023918) of the New Zealand General Service Medal (Bougainville) Amendment Regulations 2016 (LI 2017/42).
+
+</details>
 
 <a id="DLM24148"></a>
 
@@ -85,51 +119,24 @@ Dated at Wellington this 27th day of March 2001.
 
 Mark Burton,<br>Minister of Defence.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 April 2001.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the New Zealand General Service Medal (Bougainville) Regulations 2001. The reprint incorporates all the amendments to the regulations as at 6 April 2001, as specified in the list of amendments at the end of these notes.
+This is a reprint of the New Zealand General Service Medal (Bougainville) Regulations 2001 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[New Zealand General Service Medal (Bougainville) Amendment Regulations 2016](../2017/42-new-zealand-general-service-medal-bougainville-amendment-regulations-2016.md#DLM7023909) (LI 2017/42)
