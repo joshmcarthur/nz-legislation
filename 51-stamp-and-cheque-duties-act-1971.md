@@ -2,16 +2,16 @@
 title: "Stamp and Cheque Duties Act 1971"
 work: "act/public/1971/51"
 number: "1971 No 51"
-assent: "1971-11-19"
+assent: "1971-11-18"
 ---
 
 <a id="DLM399728"></a>
 
 # Stamp and Cheque Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 30 March 2017
 
 **Assent:** 19 November 1971
 
@@ -1325,10 +1325,14 @@ In this Part, unless the context otherwise requires,—
 
 **paid** and **payment** each has the meaning corresponding to paragraph (a) of the definition of pay in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**registered security** means at any time any transaction involving money lent to an approved issuer that is—
+**registered security** means—
 
-- (a) registered by the Commissioner under [section 86H](#DLM400870) on the application of the approved issuer; or
-- (b) one of a class of transactions so registered.
+- (a) at any time any transaction involving money lent to an approved issuer that is—
+  - (i) registered by the Commissioner under [section 86H](#DLM400870) on the application of the approved issuer; or
+  - (ii) one of a class of transactions so registered; or
+- (b) a transaction involving money lent to an approved issuer that is treated by the Commissioner as a registered security because the approved issuer has paid interest under the transaction, and—
+  - (i) the transaction is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act; or
+  - (ii) an amount of the interest was apportioned to a New Zealand source under [section YD 5(4)](../2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007, and NRWT was not withheld from the amount under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1340,6 +1344,7 @@ In this Part, unless the context otherwise requires,—
 - Section 86F **paid** and **payment**: further amended (with effect on 1 April 2008), on 6 October 2009 (applying for the 2008–09 and later income years), by [section 858(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179055) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 86F **paid** and **payment**: amended (with effect on 1 April 2005), on 6 October 2009 (applying for the 2005–06 and later income years), by [section 858(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2179055) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 86F **paid** and **payment**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 86F **registered security**: replaced, on 30 March 2017, by [section 373](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832931) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -1357,6 +1362,23 @@ as a registered security or registered securities for the purposes of this Part.
 <details><summary>Amendment history</summary>
 
 - Section 86G: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+
+</details>
+
+<a id="DLM7208414"></a>
+
+#### 86GB Treatment of approved issuer levy when prepayments or transfer pricing adjustment made
+
+(1) A person may apply to the Commissioner for a refund of an amount of approved issuer levy if and to the extent to which—
+
+- (a) the levy is, or has been, paid by a person in relation to an amount that is treated as paid under section RZ 13(2) of the Income Tax Act 2007:
+- (b) a reduction in the interest payable, or an amount treated as interest under section FG 3 of that Act, arises through the application of a transfer pricing adjustment under [section GC 7](../2007/97-income-tax-act-2007.md#DLM1517093) of that Act.
+
+(2) The person may ask the Commissioner to apply some or all of the amount of a refund under this section to satisfy, or partly satisfy, a liability under the Inland Revenue Acts.
+
+<details><summary>Amendment history</summary>
+
+- Section 86GB: inserted, on 30 March 2017, by [section 374](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030638) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -1410,7 +1432,7 @@ For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-incom
 
 - (a) the security is denominated in New Zealand dollars; and
 - (b) the issue of the security—
-  - (i) was under a regulated offer for the purposes of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), an offer referred to in [clause 19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of that Act, or an offer to the public for the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
+  - (i) was under a regulated offer for the purposes of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), an offer referred to in [clause 19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702326) or [21(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of that Act, or an offer to the public for the purposes of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
   - (ii) was not a private placement; and
 - (c) the security is not an asset-backed security; and
 - (d) the activities of the registrar and the paying agent for the security are carried on through a fixed establishment in New Zealand; and
@@ -1432,7 +1454,23 @@ For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-incom
 
 - Section 86IB: inserted, on 7 May 2012, by [section 149](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324226) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 86IB(1)(b)(i): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 86IB(1)(b)(i): amended (with effect on 1 December 2014), on 30 March 2017, by [section 376](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030640) of the  Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 86IB(1)(e)(i): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM7210300"></a>
+
+#### 86IC When payment of approved issuer levy compulsory
+
+An approved issuer must pay approved issuer levy if they pay interest under a transaction, and—
+
+- (a) the transaction is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act; or
+- (b) an amount of the interest was apportioned to a New Zealand source under [section YD 5(4)](../2007/97-income-tax-act-2007.md#DLM1523145) of that Act, and NRWT was not withheld from the amount under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 86IC: inserted, on 30 March 2017, by [section 377](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832942) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -2325,6 +2363,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 373–377](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832931)
 
 Cheque Duty Repeal Act 2014 (2014 No 29): [sections 3(1)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110415), [5(2), (3)](../2014/29-cheque-duty-repeal-act-2014.md#DLM6110417)
 
