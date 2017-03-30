@@ -10,9 +10,9 @@ gazetted: "2016-06-30"
 
 # Local Government Members (2016/17) (Canterbury Regional Council) Determination 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/159/en/2017-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/159-local-government-members-2016-17-canterbury-regional-council-determination-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/159/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 March 2017
+**Version as at:** 30 March 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -32,7 +32,13 @@ This determination is the Local Government Members (2016/17) (Canterbury Regiona
 
 #### 2 Commencement
 
-This determination comes into force on the day after the date on which the official result of the 2016 triennial general election of members of the Canterbury Regional Council is declared.
+This determination comes into force on 18 October 2016.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2: amended (with effect on 18 October 2016), on 30 March 2017, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/57-local-government-members-2016-17-canterbury-regional-council-amendment.md) of the Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination (No 2) 2017 (LI 2017/57).
+
+</details>
 
 <a id="DLM6881458"></a>
 
@@ -43,6 +49,21 @@ This determination expires on the close of 30 June 2017.
 2017-07-01
 
 [Local Government Members (2016/17) (Canterbury Regional Council) Determination 2016](#DLM6881452)
+
+<a id="DLM7213504"></a>
+
+#### 3A Application
+
+This determination applies to—
+
+- (a) appointed members of the Canterbury Regional Council from 18 October 2016; and
+- (b) elected members of the Canterbury Regional Council from 19 October 2016.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3A: inserted (with effect on 18 October 2016), on 30 March 2017, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/57-local-government-members-2016-17-canterbury-regional-council-amendment.md) of the Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination (No 2) 2017 (LI 2017/57).
+
+</details>
 
 ### Interpretation
 
@@ -212,6 +233,32 @@ where—
 - (a) the distance equivalent to a round trip between the member’s residence and the nearest office of the Canterbury Regional Council by the most direct route that is reasonable in the circumstances; or
 - (b) 30 kilometres, if the distance equivalent to a round trip between the member’s residence and the nearest office of the Canterbury Regional Council is greater than 30 kilometres by the most direct route that is reasonable in the circumstances.
 
+<a id="DLM7213505"></a>
+
+#### 10A Travel time allowance
+
+(1) The Canterbury Regional Council may pay a member a travel time allowance if the office of the member cannot be properly regarded as a full-time position.
+
+(2) An allowance may be paid to a member under subclause (1) for each day within the period of this determination that—
+
+- (a) the member is travelling—
+  - (i) on the Council’s business; and
+  - (ii) by the quickest form of transport that is reasonable in the circumstances; and
+- (b) the travel time of the member exceeds 1 hour.
+
+(3) The allowance is payable, in relation to each day for which the member qualifies under subclause (2),—
+
+- (a) at $37.50 per hour; but
+- (b) only in respect of the travel time for that day that exceeds 1 hour.
+
+(4) In this clause, **on the Council’s business** includes travel between a member's residence and an office of the Canterbury Regional Council.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10A: inserted (with effect on 18 October 2016), on 30 March 2017, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/57-local-government-members-2016-17-canterbury-regional-council-amendment.md) of the Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination (No 2) 2017 (LI 2017/57).
+
+</details>
+
 <a id="DLM6881443"></a>
 
 #### 11 Communications allowance
@@ -301,7 +348,7 @@ where—
 | Chairperson | 159,718 |
 | Deputy Chairperson | 89,437 |
 | Chairperson, Audit and Risk Committee | 79,855 |
-| Chairperson, Regional Hearing Committee | 77,000 |
+| Chairperson, Regulation Hearing Committee | 77,000 |
 | Canterbury Water Management Strategy Zone Committee Member (9) | 71,884 |
 | Councillor | 63,884 |
 
@@ -312,6 +359,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended (with effect on 17 November 2016), on 30 March 2017, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/57-local-government-members-2016-17-canterbury-regional-council-amendment.md) of the Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination (No 2) 2017 (LI 2017/57).
 - Schedule: amended (with effect on 8 December 2016), on 2 March 2017, by [clause 4(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/40-local-government-members-2016-17-canterbury-regional-council-amendment.md) of the Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017 (LI 2017/40).
 - Schedule: amended (with effect on 17 November 2016), on 2 March 2017, by [clause 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/40-local-government-members-2016-17-canterbury-regional-council-amendment.md) of the Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017 (LI 2017/40).
 - Schedule: amended (with effect on 17 November 2016), on 2 March 2017, by [clause 4(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/40-local-government-members-2016-17-canterbury-regional-council-amendment.md) of the Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017 (LI 2017/40).
@@ -334,6 +382,7 @@ Geoff Summers,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination (No 2) 2017**
 - **Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
@@ -346,6 +395,7 @@ The remuneration for the Deputy Chairperson and Committee Chairpersons has been 
 
 **Note: The preceding explanatory note memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- **Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination (No 2) 2017**
 - **Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -367,5 +417,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/57-local-government-members-2016-17-canterbury-regional-council-amendment.md) (LI 2017/57)
 
 [Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/40-local-government-members-2016-17-canterbury-regional-council-amendment.md) (LI 2017/40) (as amended by the [Local Government Members (2016/17) (Canterbury Regional Council) Amendment Determination 2017 Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/58-local-government-members-2016-17-canterbury-regional-council-amendment.md) (LI 2017/58))
