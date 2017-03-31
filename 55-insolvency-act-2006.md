@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 31 March 2017
 
 **Assent:** 7 November 2006
 
@@ -126,6 +126,18 @@ In this Part and [Parts 2 to 7](#DLM385864), unless the context otherwise requir
 <details><summary>Amendment history</summary>
 
 - Section 3 **student loan balance**: replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+
+</details>
+
+<a id="DLM7203300"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7203308) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 31 March 2017, by [section 108](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138518) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -3718,9 +3730,20 @@ If a person who is a party to a netting agreement is bankrupt,—
 
 #### 258 Mutuality required for transactions under bilateral netting agreements
 
-[Sections 255 to 263](#DLM387245) apply to transactions that are subject to a bilateral netting agreement only if those transactions constitute mutual credits or mutual debts.
+(1) [Sections 255 to 263](#DLM387245) apply to transactions that are subject to a bilateral netting agreement only if those transactions constitute mutual credits or mutual debts.
+
+(2) Subsection (3) applies for the purpose of determining under this section whether there are mutual credits or mutual debts.
+
+(3) A debt or other liability incurred by a person (**T**) who holds property as a trustee is to be regarded as incurred by T in the same capacity as that in which T holds the property, if T incurs, and is authorised by the terms of the trust to incur, the debt or other liability acting as the trustee.
 
 1967 No 54 [s 93D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 258(2): inserted, on 31 March 2017, by [section 110](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971819) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 258(3): inserted, on 31 March 2017, by [section 110](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971819) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM387265"></a>
 
@@ -6912,6 +6935,76 @@ A person who searches a public register for a purpose that is not a purpose set 
 
 The Crown and the Assignee cannot be sued for any act or omission in relation to the maintenance of a public register under this subpart done or omitted to be done in good faith and with reasonable care.
 
+<a id="DLM7203308"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 3A](#DLM7203300)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 31 March 2017, by [section 120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7203309"></a>
+
+## Part 1 Provisions relating to Regulatory Systems (Commercial Matters) Amendment Act 2017
+
+<a id="DLM7203310"></a>
+
+#### 1 Assignee’s final statement of receipts and payments
+
+The amendments made by [sections 109](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971818), [119](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971833), and [122](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971835) of the Regulatory Systems (Commercial Matters) Amendment Act 2017—
+
+- (a) apply whether the bankruptcy commenced before or after the commencement of those sections; but
+- (b) do not apply if the final statement of receipts and payments was prepared before the commencement of those sections.
+
+<a id="DLM7203311"></a>
+
+#### 2 Bilateral netting agreements
+
+[Section 258(2) and (3)](#DLM387264), as inserted by [section 110](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971819) of the Regulatory Systems (Commercial Matters) Amendment Act 2017,—
+
+- (a) applies to a bilateral netting agreement whether made before or after the commencement of [section 258(2) and (3)](#DLM387264); but
+- (b) does not apply if the bankruptcy commenced before the commencement of [section 258(2) and (3)](#DLM387264).
+
+<a id="DLM7203312"></a>
+
+#### 3 Summary instalment orders: termination of supervisor’s appointment
+
+[Section 348](#DLM387592), as replaced by [section 111](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971821) of the Regulatory Systems (Commercial Matters) Amendment Act 2017,—
+
+- (a) applies to a supervisor’s appointment whether made before or after the commencement of [section 111](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971821) of that Act; but
+- (b) [section 348(a)(ii)](#DLM387592) applies only to offences committed after the commencement of [section 111](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971821) of that Act.
+
+<a id="DLM7203313"></a>
+
+#### 4 Summary instalment orders: cancellation of orders
+
+The amendments made by [sections 112 to 115](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971823) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 apply to a summary instalment order whether made before or after the commencement of those sections.
+
+<a id="DLM7203314"></a>
+
+#### 5 No asset procedure
+
+The amendments made by [sections 116](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971830) and [117](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971831) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 apply only in cases where the debtor applies for entry to the no asset procedure after the commencement of those sections.
+
+<a id="DLM7203315"></a>
+
+#### 6 Order of release for Assignee
+
+The amendments made by [section 118](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971832) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 apply to the estate of a bankrupt—
+
+- (a) whether the bankruptcy commenced before or after the commencement of that section; and
+- (b) if the bankruptcy commenced before the commencement of that section, even if the filing of the final statement of accounts and statement of financial position was advertised before the commencement of that section.
+
+<a id="DLM7203316"></a>
+
+#### 7 Assignee’s general powers
+
+The amendment made by [section 121](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971834) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 applies only to bankruptcies that commence after the commencement of that section.
+
 <a id="DLM387876"></a>
 
 ## Schedule 1 Assignee's general powers
@@ -7558,6 +7651,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [sections 108](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138518), [110](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971819), [120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520)
 
 [Insolvency Amendment Act 2016](../2016/64-insolvency-amendment-act-2016.md#DLM6944602) (2016 No 64)
 
