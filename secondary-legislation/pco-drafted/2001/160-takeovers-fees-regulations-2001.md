@@ -10,9 +10,9 @@ gazetted: "2001-06-28"
 
 # Takeovers (Fees) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/160/en/2014-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/160/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2014
+**Version as at:** 31 March 2017
 
 Silvia Cartwright, Governor-General
 
@@ -70,6 +70,7 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) an application for an exemption under [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Act:
 - (aa) considering an application for an order under [section 236(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321187) of the Companies Act 1993 that affects the voting rights of a code company (within the meaning of that term in [section 236A](../../../act/public/1993/105-companies-act-1993.md#DLM6183122) of the Companies Act 1993), and indicating whether or not the Panel has an objection to such an order:
+- (ab) an application for a determination under [section 48(2)(b)](../../../act/public/1993/107-takeovers-act-1993.md#DLM326766) or [49(2)(b)](../../../act/public/1993/107-takeovers-act-1993.md#DLM326769) of the Act:
 - (b) an application for approval under [rule 39(c)](../2000/210-takeovers-code-approval-order-2000.md#DLM10507) of the Code:
 - (c) an application for approval to act as an independent adviser under the Code:
 - (d) an application for consent to withdraw an offer under [rule 26(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10377) of the Code:
@@ -79,6 +80,7 @@ In these regulations, unless the context otherwise requires,—
 
 - Regulation 4(1)(b)(ii): amended, on 1 May 2011, by [section 82](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Regulation 4(2)(aa): inserted, on 3 July 2014, by [section 33](../../../act/public/2014/46-companies-amendment-act-2014.md#DLM6144111) of the Companies Amendment Act 2014 (2014 No 46).
+- Regulation 4(2)(ab): inserted, on 31 March 2017, by [section 136(2)](../../../act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971866) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -147,6 +149,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [section 136](../../../act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971866)
 
 Companies Amendment Act 2014 (2014 No 46): [section 33](../../../act/public/2014/46-companies-amendment-act-2014.md#DLM6144111)
 
