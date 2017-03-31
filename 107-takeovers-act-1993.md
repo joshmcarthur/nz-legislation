@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 31 March 2017
 
 **Assent:** 28 September 1993
 
@@ -64,7 +64,7 @@ Title
 - (a) in relation to a company, means a person occupying the position of a director of the company, by whatever name called; and
 - (b) in relation to a partnership (other than a special partnership or a limited partnership), means a partner; and
 - (c) in relation to a special partnership or a limited partnership, means a general partner; and
-- (d) in relation to a body corporate or unincorporate not referred to in paragraphs (a) to (c), means a person occupying a position in the body corporate that is comparable with that of a director of a company; and
+- (d) in relation to a body corporate or unincorporate not referred to in paragraphs (a) to (c), means a person occupying a position in the body corporate or unincorporate that is comparable with that of a director of a company; and
 - (e) in relation to any other person, means that person; and
 - (f) includes a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (e) may be required or is accustomed to act in respect of the performance or exercise of duties or powers as, or comparable to those of, a director
 
@@ -129,6 +129,7 @@ Title
 - Section 2(1) **company**: replaced, on 25 October 2006, by [section 4(1)](../2006/48-takeovers-amendment-act-2006.md#DLM384523) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) **court**: replaced, on 1 December 2002, by [section 4(1)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **director**: replaced, on 3 July 2014, by [section 31(2)](../2014/46-companies-amendment-act-2014.md#DLM4095000) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 2(1) **director** paragraph (d): amended, on 31 March 2017, by [section 126](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971843) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 2(1) **document**: replaced, on 1 December 2002, by [section 4(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162667) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) **financial product**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -175,6 +176,18 @@ Title
 - Section 2A: inserted, on 31 August 2012, by [section 5](../2012/68-takeovers-amendment-act-2012.md#DLM4444810) of the Takeovers Amendment Act 2012 (2012 No 68).
 - Section 2A(1)(a): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2A(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="DLM7205302"></a>
+
+#### 2B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7205341) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2B: inserted, on 31 March 2017, by [section 127](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971845) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -365,6 +378,7 @@ The object of this Act is to—
 - (c) for the purposes of paragraph (a), to keep under review practices relating to takeovers of code companies:
 - (d) to investigate any act or omission or practice for the purpose of exercising its powers and functions under [Parts 3](#DLM325882) and [4](#DLM326752):
 - (e) to make determinations and orders and make applications to the court in accordance with [Part 3](#DLM325882):
+- (eaa) to make determinations in relation to the reimbursement of expenses under [sections 47 to 53](#DLM326763):
 - (ea) to co-operate with any overseas regulator and, for that purpose (but without limiting this function), to communicate, or make arrangements for communicating, to that overseas regulator information obtained by the Panel in the performance of its functions and powers (whether or not confidential) that the Panel considers may assist that overseas regulator in the performance of its functions:
 - (eb) to consider applications for an order under [section 236(1)](105-companies-act-1993.md#DLM321187) of the Companies Act 1993 that affects the voting rights of a code company (within the meaning of that term in [section 236A](105-companies-act-1993.md#DLM6183122) of the Companies Act 1993), and to indicate whether or not it has an objection to such an order:
 - (f) to promote public understanding of the law and practice relating to takeovers:
@@ -385,6 +399,7 @@ The object of this Act is to—
 - Section 8(1)(c): amended, on 7 July 2010, by [section 6(1)](../2010/88-takeovers-amendment-act-2010.md#DLM3044611) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 8(1)(c): amended, on 1 December 2002, by [section 11(2)](../2002/45-takeovers-amendment-act-2002.md#DLM162683) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 8(1)(d): amended, on 7 July 2010, by [section 6(2)](../2010/88-takeovers-amendment-act-2010.md#DLM3044611) of the Takeovers Amendment Act 2010 (2010 No 88).
+- Section 8(1)(eaa): inserted, on 31 March 2017, by [section 128](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971847) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 8(1)(ea): inserted, on 1 December 2002, by [section 11(3)](../2002/45-takeovers-amendment-act-2002.md#DLM162683) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 8(1)(eb): inserted, on 3 July 2014, by [section 31(3)](../2014/46-companies-amendment-act-2014.md#DLM4095000) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 8(2): amended, on 7 July 2010, by [section 6(3)](../2010/88-takeovers-amendment-act-2010.md#DLM3044611) of the Takeovers Amendment Act 2010 (2010 No 88).
@@ -633,7 +648,13 @@ The object of this Act is to—
 
 #### 18 Further provisions applying to Panel
 
-The provisions set out in the [Schedule](#DLM326773) apply in respect of the Panel.
+The provisions set out in [Schedule 1](#DLM326773) apply in respect of the Panel.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 31 March 2017, by [section 129](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971848) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM325851"></a>
 
@@ -2641,11 +2662,15 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 44Q Jurisdiction of courts in New Zealand
 
-The High Court has exclusive jurisdiction to hear and determine proceedings in New Zealand under this Act, other than proceedings for offences against this Act or appeals under [section 31G](#DLM326123).
+The High Court has exclusive jurisdiction to hear and determine proceedings in New Zealand under this Act, other than the following:
+
+- (a) proceedings for offences against this Act:
+- (b) proceedings in relation to recovery or enforcement as referred to in [sections 52](#DLM7205318) and [53](#DLM7205320):
+- (c) proceedings for appeals under [section 31G](#DLM326123).
 
 <details><summary>Amendment history</summary>
 
-- Section 44Q: inserted, on 25 October 2006, by [section 24](../2006/48-takeovers-amendment-act-2006.md#DLM384586) of the Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44Q: replaced, on 31 March 2017, by [section 130](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971849) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -2764,6 +2789,14 @@ A person cannot be ordered to pay a pecuniary penalty and be liable for a fine u
 
 </details>
 
+### Exemptions and regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2017, by [section 131](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971851) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 <a id="DLM326754"></a>
 
 #### 45 Panel may grant exemptions
@@ -2841,61 +2874,171 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 </details>
 
-<a id="DLM326763"></a>
-
-#### 47 Amendment to Official Information Act 1982
+### Reimbursement of expenses incurred in connection with offer or takeover notice
 
 <details><summary>Amendment history</summary>
 
-- Section 47: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Heading: inserted, on 31 March 2017, by [section 132](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971853) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM326763"></a>
+
+#### 47 Interpretation for sections 48 to 53
+
+In [sections 48 to 53](#DLM326766), the following terms have the same meanings as in the takeovers code:
+
+- (a) equity security:
+- (b) offer:
+- (c) offeror:
+- (d) takeover notice:
+- (e) target company.
+
+<details><summary>Amendment history</summary>
+
+- Section 47: replaced, on 31 March 2017, by [section 132](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971853) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM326766"></a>
 
-#### 48 Amendment to Public Finance Act 1989
+#### 48 Reimbursement of directors
+
+(1) Despite anything in the constitution of a target company, each director of the target company is entitled to be reimbursed by the target company for any expenses properly incurred by the director on behalf, and in the interests, of holders of equity securities of the target company in relation to the offer or takeover notice.
+
+(2) The amount to be reimbursed to a director is the amount—
+
+- (a) agreed between the director and the target company; or
+- (b) determined by the Panel on an application made by the director or the target company (*see* [section 50](#DLM326771)).
 
 <details><summary>Amendment history</summary>
 
-- Section 48: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 48: replaced, on 31 March 2017, by [section 132](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971853) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
-*\[Repealed\]*
-
 <a id="DLM326769"></a>
 
-#### 49 Repeal of Companies Amendment Act 1963
+#### 49 Reimbursement of target company
 
-(1) The Companies Amendment Act 1963 is repealed.
+(1) A target company is entitled to be reimbursed by the offeror for any expenses properly incurred by the target company in relation to the offer or takeover notice, whether as a result of [section 48](#DLM326766) or otherwise.
 
-(2) Despite subsection (1), Part 1 of the Companies Amendment Act 1963 continues in force in respect of the acquisition of shares in a company in any case where notice of a takeover scheme has, before the commencement of this section, been served on the company under section 4 of the Companies Amendment Act 1963.
+(2) The amount to be reimbursed to the target company is the amount—
+
+- (a) agreed between the target company and the offeror; or
+- (b) determined by the Panel on an application made by the target company or the offeror (*see* [section 50](#DLM326771)).
 
 <details><summary>Amendment history</summary>
 
-- Section 49: replaced, on 1 July 2001, by [section 12(1)](../2001/30-takeovers-amendment-act-2001.md#DLM91747) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 49: replaced, on 31 March 2017, by [section 132](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971853) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
 <a id="DLM326771"></a>
 
-#### 50 Amendment to Public Finance Act 1989
+#### 50 Determinations by Panel of amount to be reimbursed
+
+If the Panel receives an application under [section 48(2)(b)](#DLM326766) or [49(2)(b)](#DLM326769), the Panel must (unless an agreement is reached beforehand under section 48(2)(a) or 49(2)(a))—
+
+- (a) determine the amount to be reimbursed for the purposes of [section 48(2)(b)](#DLM326766) or [49(2)(b)](#DLM326769); and
+- (b) order that amount to be paid, as the case may be,—
+  - (i) by the target company to the director; or
+  - (ii) by the offeror to the target company.
 
 <details><summary>Amendment history</summary>
 
-- Section 50: repealed, on 1 July 2001, by [section 12(1)](../2001/30-takeovers-amendment-act-2001.md#DLM91747) of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 50: replaced, on 31 March 2017, by [section 132](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971853) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
-*\[Repealed\]*
+<a id="DLM7205316"></a>
+
+#### 51 Appeals against Panel’s determination
+
+(1) The director or the target company may appeal to the High Court against the Panel’s determination for the purposes of [section 48(2)(b)](#DLM326766).
+
+(2) The target company or the offeror may appeal to the High Court against the Panel’s determination for the purposes of [section 49(2)(b)](#DLM326769).
+
+(3) An appeal under this section must be made—
+
+- (a) within 21 days of the date on which the appellant was notified of the Panel’s determination; or
+- (b) within any longer time allowed by the High Court.
+
+(4) The High Court must determine the appeal by either dismissing the appeal or giving such directions or making such determination in the matter as it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 51: inserted, on 31 March 2017, by [section 132](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971853) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7205318"></a>
+
+#### 52 Enforcement of agreement of amount to be reimbursed
+
+If the amount to be reimbursed is agreed, the amount is recoverable as a debt due in any court of competent jurisdiction, as the case may be,—
+
+- (a) by the director from the target company; or
+- (b) by the target company from the offeror.
+
+<details><summary>Amendment history</summary>
+
+- Section 52: inserted, on 31 March 2017, by [section 132](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971853) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7205320"></a>
+
+#### 53 Enforcement of Panel’s order for payment of amount to be reimbursed
+
+(1) If the amount to be reimbursed is determined by the Panel, the Panel’s order under [section 50](#DLM326771) may be enforced as if it were a judgment by the court for the payment of a sum of money.
+
+(2) In this section, **court** means—
+
+- (a) the District Court, if the amount to be reimbursed is no more than $350,000; or
+- (b) the High Court, if the amount to be reimbursed is more than $350,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 53: inserted, on 31 March 2017, by [section 132](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971853) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7205341"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2B](#DLM7205302)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 31 March 2017, by [section 133](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971863) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7205342"></a>
+
+## Part 1 Provisions relating to Regulatory Systems (Commercial Matters) Amendment Act 2017
+
+<a id="DLM7205343"></a>
+
+#### 1 Application of sections 47 to 53
+
+(1) [Sections 47 to 53](#DLM326763) apply in relation to an offer or a takeover notice only if the takeover notice is received by the target company on or after the date on which this clause comes into force (and rule 49 of the takeovers code continues to apply in any other case accordingly).
+
+(2) In this clause, **offer**, **takeover notice**, and **target company** have the same meanings as in the takeovers code.
 
 <a id="DLM326773"></a>
 
-## Schedule Provisions applying to Takeovers Panel
+## Schedule 1 Provisions applying to Takeovers Panel
 
 [s 18](#DLM325850)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 31 March 2017, by [section 134](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971864) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM326774"></a>
 
@@ -2903,7 +3046,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 1: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2915,7 +3058,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 2: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2927,7 +3070,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 3: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2949,10 +3092,10 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 4(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule clause 4(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule clause 4(2A): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule clause 4(4): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 4(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 4(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 4(2A): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 4(4): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2962,7 +3105,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 5: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2974,7 +3117,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 6: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2986,7 +3129,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 7: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -2998,7 +3141,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 8: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3010,7 +3153,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 9: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3022,7 +3165,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 clause 10: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
 
@@ -3122,6 +3265,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 12](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971840)
 
 Companies Amendment Act 2014 (2014 No 46): [section 31](../2014/46-companies-amendment-act-2014.md#DLM4095000)
 
