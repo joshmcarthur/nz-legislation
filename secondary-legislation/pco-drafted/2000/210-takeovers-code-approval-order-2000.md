@@ -10,9 +10,9 @@ gazetted: "2000-10-19"
 
 # Takeovers Code Approval Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 31 March 2017
 
 Michael Hardie Boys, Governor-General
 
@@ -1666,9 +1666,13 @@ The offeror must notify the target company, as soon as practicable before it sen
 
 #### 49 Reimbursement of directors and target company
 
-(1) Despite anything in the constitution of the target company, each director of the target company is entitled to have refunded to the director by the target company any expenses properly incurred by the director on behalf, and in the interests, of holders of equity securities of the target company in relation to an offer or a takeover notice.
+<details><summary>Amendment history</summary>
 
-(2) The target company may recover from the offeror, as a debt due to the target company, any expenses properly incurred by the target company in relation to an offer or a takeover notice, whether as a result of refunds made under subclause (1) or otherwise.
+- Schedule rule 49: revoked, on 31 March 2017, by [section 135(2)](../../../act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971865) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM10546"></a>
 
@@ -2400,9 +2404,15 @@ The names of any person who has agreed conditionally or unconditionally to accep
 
 #### 9 Arrangements to pay consideration
 
-(1) Confirmation by the offeror that resources will be available to the offeror sufficient to meet the consideration to be provided on full acceptance of the offer and to pay any debts incurred in connection with the offer (including the debts arising under [rule 49](#DLM10545)).
+(1) Confirmation by the offeror that resources will be available to the offeror sufficient to meet the consideration to be provided on full acceptance of the offer and to pay any debts incurred in connection with the offer (including the debts arising under [sections 47 to 53](../../../act/public/1993/107-takeovers-act-1993.md#DLM326763) of the Act).
 
 (2) A statement setting out the rights of the offeree under [rule 34](#DLM10398).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 1 clause 9(1): amended, on 31 March 2017, by [section 135(3)](../../../act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971865) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM10720"></a>
 
@@ -3117,87 +3127,6 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 19 October 2000.
 
-**Takeovers Amendment Act 2006**
-
-24 October 2006
-
-see section 2
-
-#### 1 Title
-
-This Act is the [Takeovers Amendment Act 2006](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384516).
-
-#### 2 Commencement
-
-(1) This Act comes into force on the day after the date on which it receives the Royal assent.
-
-(2) However, the following provisions only come into force on a date to be appointed by the Governor-General by Order in Council:
-
-- (a) new sections 44B, 44C, 44D, and 44E of the Takeovers Act 1993 as inserted by section 24:
-- (b) section 29.
-
-(3) For the purposes of subsection (2), 1 or more orders may be made bringing different provisions into force on different dates.
-
-<details><summary>Amendment history</summary>
-
-- Section 2(2)(a): sections 44B–44E of the Takeovers Act 1993 as inserted by section 24 brought into force, on 29 February 2008, by [clause 2(1)](../2007/368-takeovers-amendment-act-2006-commencement-order-2007.md#DLM1061129) of the Takeovers Amendment Act 2006 Commencement Order 2007 (SR 2007/368).
-- Section 2(2)(b): section 29 brought into force, on 29 February 2008, by [clause 2(2)](../2007/368-takeovers-amendment-act-2006-commencement-order-2007.md#DLM1061129) of the Takeovers Amendment Act 2006 Commencement Order 2007 (SR 2007/368).
-
-</details>
-
-### Transitional provisions
-
-#### 31 Transitional provision for acquisitions made or committed to before commencement of this section
-
-No amendment made by this Act requires a person to comply with the principal Act or the code—
-
-- (a) by reason only of the fact that, on the commencement of this section, a particular proportion of securities have been acquired in a specified company, whether by that person or any other person before the commencement of this section; or
-- (b) by reason of the acquisition of securities in a specified company, whether by that person or any other person, on or after the commencement of this section, if the acquisition arises from the performance of a contractual obligation incurred, or the exercise of a right acquired, before the commencement of this section.
-
-#### 32 Transitional provision for existing offences and contraventions
-
-(1) The principal Act and the code continue to have effect as if they were not amended by this Act for the purpose of—
-
-- (a) investigating an existing offence or contravention:
-- (b) commencing or completing proceedings for an existing offence or contravention:
-- (c) imposing a penalty or other remedy, or making an order, in relation to an existing offence or contravention.
-
-(2) In this section, **existing offence or contravention** means an offence under, or contravention of, the principal Act or the code that was committed or done before the commencement of this Act.
-
-**Takeovers Code Approval Amendment Regulations 2007**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 21st day of May 2007
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to section 19(1) of the Takeovers Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister formulated and made in accordance with Part 2 of the Takeovers Act 1993, makes the following regulations.
-
-**Regulations**
-
-#### 1 Title
-
-These regulations are the [Takeovers Code Approval Amendment Regulations 2007](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436602).
-
-#### 2 Commencement
-
-These regulations come into force on 1 July 2007.
-
-#### 48 Transitional provision
-
-The Code that is in force immediately before the commencement of these regulations (the **pre-amendment Code**) applies, and the Code as amended by these regulations does not apply, to—
-
-- (a) any offer made pursuant to a takeover notice that has been sent to a target company before the commencement of these regulations:
-- (b) any compulsory sale or voluntary sale pursuant to an acquisition notice that is sent by the dominant owner who becomes the dominant owner by reason of acceptances of an offer to which paragraph (a) applies:
-- (c) any notice of meeting of shareholders to be held for the purposes of rule 7(c) or 7(d) of the pre-amendment Code that has been sent to shareholders before the commencement of these regulations.
-
-Rebecca Kitteridge,<br>for Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 24 May 2007.
-
 **Reprints notes**
 
 ### 1 General
@@ -3213,6 +3142,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [section 135](../../../act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971865)
 
 [Takeovers Code Approval Amendment Regulations 2014](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288543) (LI 2014/340)
 
