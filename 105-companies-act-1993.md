@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 31 March 2017
 
 **Assent:** 28 September 1993
 
@@ -434,6 +434,18 @@ In determining whether a company is a subsidiary of another company,—
   - (ii) the shares are held or the power is exercisable by way of security only for the purposes of a transaction entered into in the ordinary course of that business.
 
 Corporations Act 1989 s 48 (Aust)
+
+<a id="DLM7202200"></a>
+
+#### 8A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7202218) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 31 March 2017, by [section 14](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971652) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM320105"></a>
 
@@ -9285,11 +9297,17 @@ as the case may be.
 
 #### 239AEJ Mutuality required for transactions under bilateral netting agreements
 
-[Sections 239AEI to 239AEP](#DLM321650) apply to transactions that are subject to a bilateral netting agreement only if those transactions constitute mutual credits, mutual debts, or other mutual dealings.
+(1) [Sections 239AEI to 239AEP](#DLM321650) apply to transactions that are subject to a bilateral netting agreement only if those transactions constitute mutual credits, mutual debts, or other mutual dealings.
+
+(2) Subsection (3) applies for the purpose of determining under this section whether there are mutual credits, mutual debts, or other mutual dealings.
+
+(3) A debt or other liability incurred by a person (**T**) who holds property as a trustee is to be regarded as incurred by T in the same capacity as that in which T holds the property, if T incurs, and is authorised by the terms of the trust to incur, the debt or other liability acting as the trustee.
 
 <details><summary>Amendment history</summary>
 
 - Section 239AEJ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AEJ(2): inserted, on 31 March 2017, by [section 30](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971675) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 239AEJ(3): inserted, on 31 March 2017, by [section 30](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971675) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -11646,11 +11664,17 @@ If a company that is a party to a netting agreement is in liquidation,—
 
 #### 310D Mutuality required for transactions under bilateral netting agreements
 
-[Sections 310A to 310O](#DLM322351) apply to transactions that are subject to a bilateral netting agreement only if those transactions constitute mutual credits, mutual debts, or other mutual dealings.
+(1) [Sections 310A to 310O](#DLM322351) apply to transactions that are subject to a bilateral netting agreement only if those transactions constitute mutual credits, mutual debts, or other mutual dealings.
+
+(2) Subsection (3) applies for the purpose of determining under this section whether there are mutual credits, mutual debts, or other mutual dealings.
+
+(3) A debt or other liability incurred by a person (**T**) who holds property as a trustee is to be regarded as incurred by T in the same capacity as that in which T holds the property, if T incurs, and is authorised by the terms of the trust to incur, the debt or other liability acting as the trustee.
 
 <details><summary>Amendment history</summary>
 
 - Section 310D: inserted, on 26 April 1999, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 310D(2): inserted, on 31 March 2017, by [section 31](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971677) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 310D(3): inserted, on 31 March 2017, by [section 31](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971677) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -14875,6 +14899,54 @@ A reference in any enactment to a company incorporated under the Companies Act 1
 
 </details>
 
+<a id="DLM7202218"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 8A](#DLM7202200)
+
+<a id="DLM7202219"></a>
+
+## Part 1 Provisions relating to Regulatory Systems (Commercial Matters) Amendment Act 2017
+
+<a id="DLM7202220"></a>
+
+#### 1 Financial assistance not exceeding 5% of shareholders’ funds
+
+This Act, as amended by [section 17](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971656) of the Regulatory Systems (Commercial Matters) Amendment Act 2017, applies only to financial assistance given after the commencement of that section.
+
+<a id="DLM7202221"></a>
+
+#### 2 Financial reporting and annual report amendments
+
+This Act, as amended by [sections 20 to 27](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971659) of the Regulatory Systems (Commercial Matters) Amendment Act 2017, applies to a company or an overseas company in relation to the following accounting periods:
+
+- (a) an accounting period that commenced before, but ends on or after, the commencement of those sections:
+- (b) accounting periods that commence on or after the commencement of those sections.
+
+<a id="DLM7202222"></a>
+
+#### 3 Variation of compromise
+
+[Section 231(1A)](#DLM321174) (as inserted by [section 29](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138509) of the Regulatory Systems (Commercial Matters) Amendment Act 2017)—
+
+- (a) applies to a compromise whether approved before or after the commencement of [section 231(1A)](#DLM321174); but
+- (b) does not apply to a variation made before the commencement of [section 231(1A)](#DLM321174).
+
+<a id="DLM7202223"></a>
+
+#### 4 Mutuality required for transactions under bilateral netting agreements
+
+(1) [Section 239AEJ(2) and (3)](#DLM321651) (as inserted by [section 30](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971675) of the Regulatory Systems (Commercial Matters) Amendment Act 2017)—
+
+- (a) applies to a bilateral netting agreement whether made before or after the commencement of [section 239AEJ(2) and (3)](#DLM321651); but
+- (b) does not apply if the administration of the company began before the commencement of [section 239AEJ(2) and (3)](#DLM321651).
+
+(2) [Section 310D(2) and (3)](#DLM322373) (as inserted by [section 31](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971677) of the Regulatory Systems (Commercial Matters) Amendment Act 2017)—
+
+- (a) applies to a bilateral netting agreement whether made before or after the commencement of [section 310D(2) and (3)](#DLM322373); but
+- (b) does not apply if the liquidation of the company began before the commencement of [section 310D(2) and (3)](#DLM322373).
+
 <a id="DLM323288"></a>
 
 ## Schedule 1 Proceedings at meetings of shareholders
@@ -16145,6 +16217,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [sections 14](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971652), [30](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971675), [31](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971677), [35](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971682)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 7](../2016/104-statutes-amendment-act-2016.md#DLM7017911)
 
