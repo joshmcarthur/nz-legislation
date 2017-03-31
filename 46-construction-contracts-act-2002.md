@@ -9,9 +9,9 @@ assent: "2002-11-26"
 
 # Construction Contracts Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 31 March 2017
 
 **Assent:** 26 November 2002
 
@@ -65,6 +65,7 @@ In this Act,—
 - (b) provisions invalidating any contractual clause that makes payment to any party to a construction contract conditional on the payer first receiving payment from someone else are set out in [section 13](#DLM163272):
 - (c) provisions confirming that parties are free to agree on a mechanism for determining payments are set out in [section 14](#DLM163282):
 - (d) default provisions relating to payments are set out in [sections 15 to 18](#DLM163284):
+- (da) provisions relating to retentions are set out in [sections 18A to 18I](#DLM7202402):
 - (e) provisions establishing a procedure that allows a party to a construction contract to recover a payment by making a payment claim, and the party who is liable for that payment to respond by means of a payment schedule, are set out in [sections 19 to 24](#DLM163290):
 - (f) provisions granting a party to a construction contract who is owed money a statutory right to suspend work until payment is made are set out in [section 24A](#DLM6675872):
 - (g) provisions relating to the adjudication of disputes are set out in [sections 25 to 71](#DLM163406):
@@ -75,6 +76,7 @@ In this Act,—
 
 - Section 4(c): amended, on 1 December 2015, by [section 4(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 4(d): replaced, on 1 December 2015, by [section 4(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 4(da): inserted, on 31 March 2017, by [section 4(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 4(e): amended, on 1 December 2015, by [section 4(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 4(f): replaced, on 1 December 2015, by [section 4(4)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 4(g): replaced, on 1 December 2015, by [section 4(4)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
@@ -402,10 +404,16 @@ This Act does not apply to—
 - (a) the contract is renewed for a further term on or after 1 September 2016 (in which case that section applies only in relation to those obligations that are incurred or undertaken on or after 1 September 2016); or
 - (b) the parties agree that [section 6(1A)](#DLM163241) will apply.
 
+(3) [Subpart 2A](#DLM163280) of Part 2 (which relates to retention money) does not apply to a construction contract that was entered into before 31 March 2017 unless—
+
+- (a) the contract is renewed for a further term on or after 31 March 2017 (in which case that subpart applies only in relation to retention money withheld during the further term); or
+- (b) the parties agree that [subpart 2A](#DLM163280) will apply.
+
 <details><summary>Amendment history</summary>
 
 - Section 11A: inserted, on 1 December 2015, by [section 10](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560041) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 11A(2): inserted, on 1 September 2016, by [section 11](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560043) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 11A(3): inserted, on 31 March 2017, by [section 146](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971893) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -443,7 +451,7 @@ This Act has effect despite any provision to the contrary in any agreement or co
 - (a) that makes the obligation of one party (**party A**) to pay an amount owed to another party (**party B**) conditional on party A receiving payment from a further party (**party C**); or
 - (b) that makes the due date for payment of an amount owed by party A to party B contingent on the date on which party A receives payment from party C; or
 - (c) that is commonly referred to in the construction industry as a “pay when paid” or “pay if paid” clause of a construction contract; or
-- (ca) that is of a kind described in section 18I(1)(a); or
+- (ca) that is of a kind described in [section 18I(1)(a)](#DLM7202413); or
 - (d) that is of a prescribed kind (if any).
 
 <details><summary>Amendment history</summary>
@@ -549,6 +557,287 @@ A payment (as that term is defined in [section 19](#DLM163290)) under a construc
 <details><summary>Amendment history</summary>
 
 - Section 18: amended, on 1 December 2015, by [section 17](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467106) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM7202401"></a>
+
+### Subpart 2A Retention money
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM7202402"></a>
+
+#### 18A Interpretation
+
+In this subpart, unless the context otherwise requires, **retention money** means an amount withheld by a party to a construction contract (**party A**) from an amount payable to another party to the contract (**party B**) as security for the performance of party B’s obligations under the contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM7202406"></a>
+
+#### 18B Application of this subpart
+
+(1) This subpart applies to commercial construction contracts where the amount of retention money is more than the de minimis amount.
+
+(2) Regulations may prescribe the de minimis amount for the purpose of subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM7202407"></a>
+
+#### 18C Default arrangement: trust over retention money
+
+(1) All retention money must be held on trust by party A, as trustee, for the benefit of party B.
+
+(1A) However, *see* [section 18D](#DLM7202408) (which allows for an alternative arrangement, involving a complying instrument, to protect payment to party B if party A fails to pay).
+
+(2) Retention money held on trust may be held in the form of cash or other liquid assets that are readily converted into cash.
+
+(3) A trust over retention money ends when—
+
+- (a) the money is paid to party B; or
+- (b) party B, in writing, agrees to give up any claim to the money; or
+- (c) the money ceases to be payable to party B under the contract or otherwise by operation of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 18C heading: amended, on 31 March 2017, by [section 147(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138521) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18C(1A): inserted, on 31 March 2017, by [section 147(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138521) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18C(2): amended, on 31 March 2017, by [section 147(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138521) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7202408"></a>
+
+#### 18D Alternative arrangement: complying instrument protects payment of retention money
+
+Party A does not need to hold an amount of retention money on trust if and for so long as there is an instrument that complies with [section 18FB](#DLM7202443) in respect of the payment to party B of that amount.
+
+<details><summary>Amendment history</summary>
+
+- Section 18D: replaced, on 31 March 2017, by [section 148](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138522) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+### Retention money: held on trust
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2017, by [section 149](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138524) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7202409"></a>
+
+#### 18E Use of retention money
+
+(1) Party A must not appropriate any retention money held on trust to a use other than to remedy defects in the performance of party B’s obligations under the contract.
+
+(2) Retention money held in trust by party A—
+
+- (a) does not need to be paid into a separate trust account; and
+- (b) may be commingled with other moneys.
+
+<details><summary>Amendment history</summary>
+
+- Section 18E: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 18E(1): amended, on 31 March 2017, by [section 150](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138526) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7202410"></a>
+
+#### 18F Investment of retention money
+
+(1) Retention money held on trust may be invested by party A in accordance with the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) in relation to investment of trust funds.
+
+(2) If, upon the realisation of any investment, the amount received is—
+
+- (a) less than the amount invested, party A must make up the difference between the amount invested and the amount realised:
+- (b) more than the amount invested, party A may retain the benefit of the amount that exceeds the amount invested.
+
+(3) Party A may retain the benefit of any interest earned on retention money on or before the date on which it is payable under the contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 18F: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 18F(1): amended, on 31 March 2017, by [section 151](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138527) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7202441"></a>
+
+#### 18FA Protection of retention money
+
+Retention money held on trust—
+
+- (a) is not available for the payment of debts of any creditor of party A (other than party B):
+- (b) is not liable to be attached or taken in execution under the order or process of any court at the instance of any creditor of party A (other than party B).
+
+2006 No 1 [s 113(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366143)
+
+<details><summary>Amendment history</summary>
+
+- Section 18FA: inserted, on 31 March 2017, by [section 152](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138528) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+### Retention money: payment protected by complying instrument
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2017, by [section 152](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138528) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7202443"></a>
+
+#### 18FB Complying instruments
+
+(1) Subsections (2) to (4) set out what is required for an instrument in order for party A to rely, and continue to rely, on [section 18D](#DLM7202408) in relation to an amount of retention money.
+
+(2) The issuer of the instrument must be—
+
+- (a) a licensed insurer:
+- (b) a registered bank:
+- (c) any other person, who is not an associate of party A, prescribed or within a class prescribed in regulations.
+
+(3) The instrument must—
+
+- (a) be issued in favour of party B or endorsed with party B’s interest; and
+- (b) require the issuer to pay the retention money to party B if party A fails to pay that money on the date on which it is payable under the construction contract; and
+- (c) enable party B to enforce that promise against the issuer; and
+- (d) comply with any requirements that are prescribed in regulations and that apply in respect of the instrument.
+
+(4) The premium or other money that is payable, or that may become payable, to the issuer for the instrument must have been fully paid by party A and all terms and conditions must have been satisfied so that the instrument is, and remains, in effect.
+
+(5) An instrument may be of any kind (for example, insurance, a bond, or a guarantee) as long as it complies with the requirements in subsections (2) to (4).
+
+(6) Nothing in subsection (3)(b) or (c) prevents the instrument from containing reasonable terms and conditions that relate to the manner or time in which party B must submit a claim.
+
+(7) Regulations for the purpose of this section may, without limitation,—
+
+- (a) apply for all instruments or for classes of instruments (and a class of instrument may be defined by reference to a construction contract or class of construction contract, including a contract entered into or renewed on or after a specified date):
+- (b) include minimum or prohibited terms and conditions for instruments (including terms and conditions that relate to the manner or time in which party B must submit a claim):
+- (c) prescribe forms for instruments.
+
+(8) In this section,—
+
+**licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
+
+**registered bank** has the same meaning as in [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 18FB: inserted, on 31 March 2017, by [section 152](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138528) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+### Further provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 March 2017, by [section 152](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138528) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7202449"></a>
+
+#### 18FC Accounting and records
+
+(1) Party A must keep proper accounting records of all retention money that—
+
+- (a) correctly record—
+  - (i) all retention money held on trust; and
+  - (ii) all amounts of retention money protected by instruments issued for the purpose of this subpart; and
+  - (iii) all dealings and transactions in relation to retention money or instruments; and
+- (b) comply with generally accepted accounting practice; and
+- (c) are readily and properly auditable.
+
+(2) Party A must keep proper and readily verifiable records of all instruments issued for the purpose of this subpart, including—
+
+- (a) a copy of all instruments; and
+- (b) for each instrument,—
+  - (i) a record of party B’s interest in the instrument, including the amount of retention money protected by the instrument; and
+  - (ii) all amounts of retention money protected by the instrument; and
+  - (iii) if the issuer’s liability under the instrument is limited to an amount, that amount; and
+  - (iv) evidence that the premium or other money that is payable, or that may become payable, to the issuer for the instrument has been fully paid by party A; and
+  - (v) any failure to comply with the terms and conditions of the instrument.
+
+(3) Subsection (2) does not limit subsection (1).
+
+(4) Party A must make the accounting and other records available for inspection by party B at all reasonable times and without charge.
+
+(5) Regulations may prescribe further methods of accounting for retention money or requirements for records.
+
+<details><summary>Amendment history</summary>
+
+- Section 18FC: inserted, on 31 March 2017, by [section 152](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138528) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7202411"></a>
+
+#### 18G Interest on late payment
+
+(1) Interest on retention money is payable to party B from the date on which it is payable under the construction contract until the date on which it is paid.
+
+(2) The interest referred to in subsection (1) is payable—
+
+- (a) at the rate agreed under the construction contract; or
+- (b) if the parties have not agreed a rate under the construction contract, at the rate or rates prescribed in regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 18G: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 18G(1): amended, on 31 March 2017, by [section 153](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138538) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18G(2)(a): amended, on 31 March 2017, by [section 153](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138538) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 18(2)(b): amended, on 31 March 2017, by [section 153](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138538) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7202412"></a>
+
+#### 18H Protection of retention money
+
+<details><summary>Amendment history</summary>
+
+- Section 18H: repealed, on 31 March 2017, by [section 154](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138539) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM7202413"></a>
+
+#### 18I Prohibited provisions
+
+(1) Any term in a construction contract is void that purports to—
+
+- (a) make the payment of retention money conditional on anything other than the performance of party B’s obligations under the contract; or
+- (b) make the date on which payment of retention money is payable later than the date on which party B has performed all of its obligations under the contract to the standard agreed under the contract; or
+- (c) require party B to pay any fees or costs for administering a trust or an instrument under this subpart.
+
+(2) Any provision in a construction contract is void if the purpose, or one of the purposes, of the provision is to avoid the application of any of the provisions of this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 18I: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 18I(1)(c): amended, on 31 March 2017, by [section 155](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138540) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -2100,6 +2389,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 4](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971890)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
