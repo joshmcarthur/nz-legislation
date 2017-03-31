@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 31 March 2017
 
 **Assent:** 19 August 2000
 
@@ -2241,7 +2241,7 @@ The object of this Part is—
 
 (2) An employee whose employment agreement is terminated in accordance with subsection (1) may not bring a personal grievance or legal proceedings in respect of the dismissal.
 
-(3) Neither this section nor a trial provision prevents an employee from bringing a personal grievance or legal proceedings on any of the grounds specified in [section 103(1)(b) to (h)](#DLM60322).
+(3) Neither this section nor a trial provision prevents an employee from bringing a personal grievance or legal proceedings on any of the grounds specified in [section 103(1)(b) to (j)](#DLM60322).
 
 (4) An employee whose employment agreement contains a trial provision is, in all other respects (including access to mediation services), to be treated no differently from an employee whose employment agreement contains no trial provision or contains a trial provision that has ceased to have effect.
 
@@ -2253,7 +2253,7 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
-- Section 67B(3): amended, on 4 April 2016, by [section 4](../2015/73-employment-relations-amendment-act-2015.md#DLM6565308) of the Employment Relations Amendment Act 2015 (2015 No 73).
+- Section 67B(3): amended, on 31 March 2017, by [section 4](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM7148301) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 
 </details>
 
@@ -6022,7 +6022,7 @@ For the purposes of [sections 103(1)(e)](#DLM60322) and [123(d)](#DLM60364), an 
 
 (4) For the purposes of subsection (3), a prohibited health and safety reason is presumed to be a substantial reason for the conduct unless the employer proves, on the balance of probabilities, that the reason was not a substantial reason for the conduct.
 
-(5) It is a defence to an action for a personal grievance under [section 103(1)(h)(i)](#DLM60322) if the employer proves that—
+(5) It is a defence to an action for a personal grievance under [section 103(1)(j)(i)](#DLM60322) if the employer proves that—
 
 - (a) the conduct was reasonable in the circumstances; and
 - (b) a substantial reason for the conduct was to comply with the requirements of the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) or other relevant health and safety legislation (as defined in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of that Act).
@@ -6037,6 +6037,7 @@ For the purposes of [sections 103(1)(e)](#DLM60322) and [123(d)](#DLM60364), an 
 <details><summary>Amendment history</summary>
 
 - Section 110A: replaced, on 4 April 2016, by [section 8](../2015/73-employment-relations-amendment-act-2015.md#DLM6565312) of the Employment Relations Amendment Act 2015 (2015 No 73).
+- Section 110A(5): amended, on 31 March 2017, by [section 5](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM7148302) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 
 </details>
 
@@ -7300,21 +7301,23 @@ To avoid doubt, in proceedings under this Part for a declaration of breach, pecu
 - (c) has been in any way, directly or indirectly, knowingly concerned in, or party to, the breach; or
 - (d) has conspired with others to effect the breach.
 
-(2) However, if the person in breach is a company, partnership, limited partnership, or sole trader, a person holding a position in relation to the person in breach may be treated as a person involved in a breach only if the person is an officer of the person in breach.
+(2) However, if the breach is a breach by an entity such as a company, partnership, limited partnership, or sole trader, a person who occupies a position in the entity may be treated as a person involved in the breach only if that person is an officer of the entity.
 
-(3) For the purposes of subsection (2), the following persons are to be treated as officers of a person in breach:
+(3) For the purposes of subsection (2), the following persons are to be treated as officers of an entity:
 
-- (a) a person occupying the position of a director of a company if the person in breach is a company:
-- (b) a partner if the person in breach is a partnership:
-- (c) a general partner if the person in breach is a limited partnership:
-- (d) a person occupying a position comparable with that of a director of a company if the person in breach is not a company, partnership, or limited partnership:
-- (e) any other person occupying a position in relation to the person in breach if the person is in a position to exercise significant influence over the management or administration of the person in breach.
+- (a) a person occupying the position of a director of a company if the entity is a company:
+- (b) a partner if the entity is a partnership:
+- (c) a general partner if the entity is a limited partnership:
+- (d) a person occupying a position comparable with that of a director of a company if the entity is not a company, partnership, or limited partnership:
+- (e) any other person occupying a position in the entity if the person is in a position to exercise significant influence over the management or administration of the entity.
 
 (4) This section does not apply to proceedings for offences.
 
 <details><summary>Amendment history</summary>
 
 - Section 142W: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 142W(2): replaced, on 31 March 2017, by [section 6](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972014) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
+- Section 142W(3): replaced, on 31 March 2017, by [section 6](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972014) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 
 </details>
 
@@ -12925,6 +12928,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13): [Part 1](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972011)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 11](../2016/104-statutes-amendment-act-2016.md#DLM6875701)
 
