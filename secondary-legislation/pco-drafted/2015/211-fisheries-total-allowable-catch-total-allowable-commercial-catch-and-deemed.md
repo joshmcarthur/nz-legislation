@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2017-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2017
+**Version as at:** 31 March 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -269,11 +269,11 @@ See cl 9(2)
 | **Rock lobster—spiny (red)** |  |  |  |  |  |
 | CRA1 | 273.062 | 131.062 | 99.00 | 110.00 | Standard |
 | CRA2 | 416.500 | 200.000 | 99.00 | 110.00 | Standard |
-| CRA3 | 389.950 | 260.950 | 99.00 | 110.00 | Standard |
-| CRA4 | 592.000 | 397.000 | 99.00 | 110.00 | Standard |
+| CRA3 | 366.860 | 237.860 | 99.00 | 110.00 | Standard |
+| CRA4 | 484.000 | 289.000 | 99.00 | 110.00 | Standard |
 | CRA5 | 514.000 | 350.000 | 99.00 | 110.00 | Standard |
 | CRA6 | 370.000 | 360.000 | 99.00 | 110.00 | Standard |
-| CRA7 | 117.720 | 97.720 | 99.00 | 110.00 | Standard |
+| CRA7 | 132.520 | 112.520 | 99.00 | 110.00 | Standard |
 | CRA8 | 1 053.000 | 962.000 | 99.00 | 110.00 | Standard |
 | CRA9 | 115.800 | 60.800 | 99.00 | 110.00 | Standard |
 | CRA10 |  | 0.086 | 40.00 | 80.00 | Standard |
@@ -694,9 +694,9 @@ See cl 9(2)
 | SAE8 | 1 821 | 1 720 | 0.51 | 1.02 | Special |
 | SAE9 | 8 | 8 | 0.51 | 1.02 | Special |
 | **Southern blue whiting** |  |  |  |  |  |
-| SBW1 | 8 | 8 | 0.41 | 0.46 | Standard |
+| SBW1 | 100 | 98 | 0.41 | 0.46 | Standard |
 | SBW6A | 1 640 | 1 640 | 0.41 | 0.46 | Special |
-| SBW6B | 3 000 | 2 940 | 0.41 | 0.46 | Special |
+| SBW6B | 2 426 | 2 377 | 0.41 | 0.46 | Special |
 | SBW6I | 40 000 | 39 200 | 0.41 | 0.46 | Special |
 | SBW6R | 5 500 | 5 500 | 0.41 | 0.46 | Special |
 | **Scallop** |  |  |  |  |  |
@@ -924,6 +924,7 @@ See cl 9(2)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 31 March 2017 (applies on and from 1 April 2017), by [clause 5](../2017/47-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM7156809) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2017 (LI 2017/47).
 - Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 7(1)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956713) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
 - Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 7(2)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956713) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
 - Schedule 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 7(3)](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956713) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016 (LI 2016/203).
@@ -1186,6 +1187,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2017](../2017/47-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM7156800) (LI 2017/47)
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice (No 2) 2016](../2016/203-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6956700) (LI 2016/203)
 
