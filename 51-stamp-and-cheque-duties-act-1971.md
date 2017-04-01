@@ -9,9 +9,9 @@ assent: "1971-11-18"
 
 # Stamp and Cheque Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/51-stamp-and-cheque-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/51/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2017
+**Version as at:** 1 April 2017
 
 **Assent:** 19 November 1971
 
@@ -1331,7 +1331,7 @@ In this Part, unless the context otherwise requires,—
   - (i) registered by the Commissioner under [section 86H](#DLM400870) on the application of the approved issuer; or
   - (ii) one of a class of transactions so registered; or
 - (b) a transaction involving money lent to an approved issuer that is treated by the Commissioner as a registered security because the approved issuer has paid interest under the transaction, and—
-  - (i) the transaction is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act; or
+  - (i) the transaction is a notional loan under [section FG 2](../2007/97-income-tax-act-2007.md#DLM7219803) of the Income Tax Act 2007, and NRWT was not withheld from the interest under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act; or
   - (ii) an amount of the interest was apportioned to a New Zealand source under [section YD 5(4)](../2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007, and NRWT was not withheld from the amount under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act.
 
 <details><summary>Amendment history</summary>
@@ -1372,7 +1372,7 @@ as a registered security or registered securities for the purposes of this Part.
 (1) A person may apply to the Commissioner for a refund of an amount of approved issuer levy if and to the extent to which—
 
 - (a) the levy is, or has been, paid by a person in relation to an amount that is treated as paid under section RZ 13(2) of the Income Tax Act 2007:
-- (b) a reduction in the interest payable, or an amount treated as interest under section FG 3 of that Act, arises through the application of a transfer pricing adjustment under [section GC 7](../2007/97-income-tax-act-2007.md#DLM1517093) of that Act.
+- (b) a reduction in the interest payable, or an amount treated as interest under [section FG 3](../2007/97-income-tax-act-2007.md#DLM7219805) of that Act, arises through the application of a transfer pricing adjustment under [section GC 7](../2007/97-income-tax-act-2007.md#DLM1517093) of that Act.
 
 (2) The person may ask the Commissioner to apply some or all of the amount of a refund under this section to satisfy, or partly satisfy, a liability under the Inland Revenue Acts.
 
@@ -1408,7 +1408,7 @@ the Commissioner shall, within 20 working days after receipt of the application 
 
 #### 86I Application of approved issuer levy and zero-rating
 
-For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), an exemption under a double tax agreement, and [section 86J](#DLM400878) of this Act, and notwithstanding any provision of the NRWT rules of the Income Tax Act 2007, a payment of interest shall be treated as being paid by an approved issuer in respect of a registered security only where,—
+(1) For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), an exemption under a double tax agreement, and [section 86J](#DLM400878) of this Act, and notwithstanding any provision of the NRWT rules of the Income Tax Act 2007, a payment of interest shall be treated as being paid by an approved issuer in respect of a registered security only where,—
 
 - (a) and to the extent that, payment is made by or on behalf of the approved issuer of approved issuer levy on the leviable value of the registered security at the time of the payment of interest—
   - (i) at the rate specified in [section 86J](#DLM400878); and
@@ -1417,10 +1417,16 @@ For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-incom
   - (i) showing the details prescribed by the Commissioner under [section 86K(2)](#DLM400880) for a statement relating to payments of interest under such a registered security and provided to the Commissioner within the time given by subparagraph (ii); and
   - (ii) by the time that would be required by [section 86K(1)(b)](#DLM400880) for a payment of the levy in relation to the payment of interest, or by a later date for the statement if that date is set by the Commissioner in a notice given to the approved issuer.
 
+(2) For the purposes of [section 86G](#DLM400868) and [subpart FG](../2007/97-income-tax-act-2007.md#DLM7219699) of the Income Tax Act 2007, when a payment is made by a New Zealand branch of a foreign bank that is notional interest under [section FG 3](../2007/97-income-tax-act-2007.md#DLM7219805) of that Act,—
+
+- (a) the payment is treated as made by an approved issuer; and
+- (b) the notional loan referred to in [section FG 2(1)](../2007/97-income-tax-act-2007.md#DLM7219803) of that Act is a registered security.
+
 <details><summary>Amendment history</summary>
 
 - Section 86I: replaced, on 7 May 2012, by [section 149](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324226) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section 86I: amended (with effect on 7 May 2012), on 17 July 2013, by [section 149](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166156) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 86I(1): amended (with effect on 7 May 2012), on 17 July 2013, by [section 149](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166156) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 86I(2): inserted, on 1 April 2017, by [section 375](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832940) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -1465,7 +1471,7 @@ For the purposes of the NRWT rules of the [Income Tax Act 2007](../2007/97-incom
 
 An approved issuer must pay approved issuer levy if they pay interest under a transaction, and—
 
-- (a) the transaction is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act; or
+- (a) the transaction is a notional loan under [section FG 2](../2007/97-income-tax-act-2007.md#DLM7219803) of the Income Tax Act 2007, and NRWT was not withheld from the interest under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act; or
 - (b) an amount of the interest was apportioned to a New Zealand source under [section YD 5(4)](../2007/97-income-tax-act-2007.md#DLM1523145) of that Act, and NRWT was not withheld from the amount under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act.
 
 <details><summary>Amendment history</summary>
