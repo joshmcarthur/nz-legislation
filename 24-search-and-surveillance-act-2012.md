@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2017-03-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 March 2017
+**Version as at:** 1 April 2017
 
 **Assent:** 5 April 2012
 
@@ -6679,9 +6679,9 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [118(1)](../1993/95-biosecurity-act-1993.md#DLM316318) | Person exercising power of search conferred by [section 111](../1993/95-biosecurity-act-1993.md#DLM316300) of Biosecurity Act 1993 may seize things | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 | [Boxing and Wrestling Act 1981](../1981/28-boxing-and-wrestling-act-1981.md#DLM44851) | [9](../1981/28-boxing-and-wrestling-act-1981.md#DLM44873) | Constable may obtain and execute search warrant to obtain evidence of offence against [Boxing and Wrestling Act 1981](../1981/28-boxing-and-wrestling-act-1981.md#DLM44851) | [Subparts 1](#DLM2136771), [3](#DLM2136781), [4](#DLM2136801), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 | [Chemical Weapons (Prohibition) Act 1996](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386863) | [23](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388306) | Constable or appointed person may apply for search warrant | [Subparts 3](#DLM2136781) and [4](#DLM2136801) |
-| [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) | [39(1) and (3)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150002) | Constable or social worker may obtain and execute place of safety warrant authorising search for, and removal of, child at risk of harm | [Sections 99](#DLM2136790), [101](#DLM2136792), and [105](#DLM2136797) |
-|  | [40(1) and (4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005) | On application for order that child is in need of care and protection, constable or social worker may obtain and execute search warrant authorising search for and removal of child | [Sections 99](#DLM2136790), [101](#DLM2136792), and [105](#DLM2136797) |
-|  | [386(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154515) | If child or young person absconds, constable or social worker may obtain and execute search warrant authorising search for, and removal and return of, child or young person | [Sections 99](#DLM2136790), [101](#DLM2136792), and [105](#DLM2136797) |
+| [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) | [39(1) and (3)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150002) | Constable or chief executive may obtain and execute place of safety warrant authorising search for, and removal of, child at risk of harm | [Sections 99](#DLM2136790), [101](#DLM2136792), and [105](#DLM2136797) |
+|  | [40(1) and (4)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150005) | On application for order that child is in need of care and protection, constable or chief executive may obtain and execute search warrant authorising search for and removal of child | [Sections 99](#DLM2136790), [101](#DLM2136792), and [105](#DLM2136797) |
+|  | [386(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154515) | If child or young person absconds, constable or chief executive may obtain and execute search warrant authorising search for, and removal and return of, child or young person | [Sections 99](#DLM2136790), [101](#DLM2136792), and [105](#DLM2136797) |
 | [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | [24(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | Authorised person may obtain and execute warrant to enter dwellinghouse or marae for purposes of exercising powers of inspection conferred on Director of Civil Aviation by [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | [Subparts 1](#DLM2136771), [3](#DLM2136781), [4](#DLM2136801), [5](#DLM2136842), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) | [98A(2)](../1986/5-commerce-act-1986.md#DLM89919) | Authorised employee of Commerce Commission may obtain and execute warrant to search for evidence of offence against most provisions of [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 | [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) | [19(1)](../1990/127-commodity-levies-act-1990.md#DLM227348) | Constable or designated person may obtain and execute warrant to enter and search for evidence of offence against [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
@@ -6854,6 +6854,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 April 2017, by [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Schedule: amended, on 13 March 2017, by [section 13(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667631) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Schedule: amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Schedule: amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
@@ -6889,6 +6890,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Wildlife (Powers) Amendment Act 2017 (2017 No 2): [section 13(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667631)
+
+Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
