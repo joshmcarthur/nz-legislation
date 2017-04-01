@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2016
+**Version as at:** 1 April 2017
 
 **Assent:** 26 June 1975
 
@@ -901,6 +901,8 @@ Ministry for Pacific Peoples
 
 Ministry for Primary Industries
 
+Ministry for Vulnerable Children, Oranga Tamariki
+
 Ministry for Women
 
 Ministry of Business, Innovation, and Employment
@@ -981,6 +983,7 @@ Treasury
 - Schedule 1 Part 1 Ministry for the Environment: inserted, on 17 December 1985, by section 7(3) of the State Services Amendment Act (No 2) 1985 (1985 No 197).
 - Schedule 1 Part 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md#DLM6627335) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 - Schedule 1 Part 1 Ministry for Primary Industries: inserted, on 30 April 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/56-ombudsmen-act-schedule-1ministry-for-primary-industries-order-2012.md#DLM4361558) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
+- Schedule 1 Part 1 Ministry for Vulnerable Children, Oranga Tamariki: inserted, on 1 April 2017, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/178-ombudsmen-act-schedule-1ministry-for-vulnerable-children-oranga-tamariki-order.md) of the Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016 (LI 2016/178).
 - Schedule 1 Part 1 Ministry for Women: inserted, on 1 December 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2015/247-ombudsmen-act-schedule-1ministry-for-women-order-2015.md#DLM6627352) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 - Schedule 1 Part 1 Ministry of Agriculture: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Schedule 1 Part 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
@@ -1932,6 +1935,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/178-ombudsmen-act-schedule-1ministry-for-vulnerable-children-oranga-tamariki-order.md) (LI 2016/178)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
