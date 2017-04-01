@@ -9,9 +9,9 @@ assent: "1996-07-01"
 
 # Inspector-General of Intelligence and Security Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 April 2017
 
 **Assent:** 1 July 1996
 
@@ -336,7 +336,7 @@ Notwithstanding any other provision of this Act, but subject to [section 8](http
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 26 September 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Heading: repealed, on 1 April 2017, pursuant to [section 242(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -344,108 +344,73 @@ Notwithstanding any other provision of this Act, but subject to [section 8](http
 
 #### 15A Advisory panel established
 
-This section establishes an advisory panel.
-
 <details><summary>Amendment history</summary>
 
-- Section 15A: inserted, on 26 September 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 15A: repealed, on 1 April 2017, by [section 242(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5645652"></a>
 
 #### 15B Function of advisory panel
 
-(1) The function of the advisory panel is to provide advice to the Inspector-General.
-
-(2) The advisory panel may provide advice—
-
-- (a) on request from the Inspector-General; or
-- (b) on its own initiative.
-
-(3) To assist the advisory panel to perform its function,—
-
-- (a) the advisory panel may ask the Inspector-General to provide information; and
-- (b) the Inspector-General may provide information to the advisory panel, whether in response to a request under paragraph (a) or on his or her own initiative.
-
-(4) The advisory panel may make a report to the Prime Minister on any matter relating to intelligence and security, if the advisory panel considers that the matter should be drawn to the attention of the Prime Minister.
-
 <details><summary>Amendment history</summary>
 
-- Section 15B: inserted, on 26 September 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 15B: repealed, on 1 April 2017, by [section 242(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5645653"></a>
 
 #### 15C Membership of advisory panel
 
-(1) The advisory panel consists of—
-
-- (a) 2 members appointed under subsection (2), one of whom must also be appointed as the chairperson of the panel; and
-- (b) the Inspector-General.
-
-(2) The members and chairperson appointed under this subsection are appointed by the Governor-General on the recommendation of the Prime Minister after consulting the Intelligence and Security Committee.
-
-(3) One of the members appointed under subsection (2) must be a lawyer within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) who has held a practising certificate as a barrister or barrister and solicitor for not less than 7 years.
-
-(4) Both of the members appointed under subsection (2) must have an appropriate security clearance.
-
-(5) A member appointed under subsection (2)—
-
-- (a) holds office for a term not exceeding 5 years; and
-- (b) may from time to time be reappointed; and
-- (c) may at any time resign office by notice in writing to the Prime Minister; and
-- (d) may be removed from office by notice in writing from the Prime Minister for misconduct, inability to perform the functions of office, or neglect of duty.
-
 <details><summary>Amendment history</summary>
 
-- Section 15C: inserted, on 26 September 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 15C: repealed, on 1 April 2017, by [section 242(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5645654"></a>
 
 #### 15D Remuneration of appointed members of advisory panel
 
-(1) A member of the advisory panel appointed under [section 15C(1)(a)](#DLM5645653) is entitled—
-
-- (a) to receive remuneration not within paragraph (b) for services as a member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
-- (b) in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
-
-(2) For the purposes of subsection (1), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
-
 <details><summary>Amendment history</summary>
 
-- Section 15D: inserted, on 26 September 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 15D: repealed, on 1 April 2017, by [section 242(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5645656"></a>
 
 #### 15E Clerical and secretarial services
 
-(1) The Department of the Prime Minister and Cabinet is responsible for providing to the advisory panel the clerical and secretarial services necessary for the advisory panel to perform its function effectively and efficiently.
-
-(2) A person providing clerical and secretarial services under subsection (1) must have an appropriate security clearance.
-
 <details><summary>Amendment history</summary>
 
-- Section 15E: inserted, on 26 September 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 15E: repealed, on 1 April 2017, by [section 242(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5645657"></a>
 
 #### 15F Advisory panel to determine own procedure
 
-The advisory panel may determine its own procedure.
-
 <details><summary>Amendment history</summary>
 
-- Section 15F: inserted, on 26 September 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 15F: repealed, on 1 April 2017, by [section 242(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
+
+*\[Repealed\]*
 
 ### Complaints
 
@@ -853,6 +818,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Intelligence and Security Act 2017 (2017 No 10): [section 242(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921292)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
