@@ -10,7 +10,9 @@ gazetted: "2015-10-29"
 
 # Veterans' Support Amendment Regulations (No 3) 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/251/en/2015-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/251/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,18 @@ Jerry Mateparae, Governor-General
 At Wellington this 27th day of October 2015
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the New Zealand Defence Force.
+
+<details><summary>Amendment history</summary>
+
+- Veterans’ Support Amendment Regulations (No 3) 2015: revoked, on 1 April 2017, by [regulation 8(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) of the Veterans’ Support Amendment Regulations 2017 (LI 2017/37).
+
+</details>
 
 Pursuant to [sections 7](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537730), [30](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639033), [31](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639034), [88](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5957910), [96](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5602247), [140](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618927), [141](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618928), [144](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618930), [157](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5944342), [221](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5559115), [265](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5551225), and [269](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5600005) and [clauses 44](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5602395), [46](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5602401), and [64](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5944334) of Schedule 2 of the Veterans’ Support Act 2014, His Excellency the Governor-General makes the following regulations, acting—
 
@@ -734,4 +748,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 29 October 2015.
 
-These regulations are administered by Veterans’ Affairs New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Veterans’ Support Amendment Regulations (No 3) 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Veterans’ Support Amendment Regulations 2017 (LI 2017/37): [regulation 8(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md)
