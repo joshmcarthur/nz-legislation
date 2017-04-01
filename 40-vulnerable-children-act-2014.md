@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Vulnerable Children Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 April 2017
 
 **Assent:** 30 June 2014
 
@@ -244,8 +244,8 @@ The purpose of this Part is to require child protection policies (that must cont
 **child** means a person who is—
 
 - (a) a child as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989 (because the person is a boy or girl under the age of 14 years); or
-- (b) a young person as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989 (because the person is—
-  - (i) a boy or girl of or over the age of 14 years but under 17 years; and
+- (b) a young person as defined in paragraphs (a) and (e) of the definition of young person in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989 (because the person is,—
+  - (i) for the purposes of [Parts 2 to 3A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of that Act, a person of or over the age of 14 years but under the age of 18 years; and
   - (ii) not a person who is or has been married or in a civil union)
 
 **children's services** means services that are any of the following:
@@ -292,6 +292,12 @@ The purpose of this Part is to require child protection policies (that must cont
 
 - (a) DHBs; nor
 - (b) school boards.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(1) **child** paragraph (b): replaced, on 1 April 2017, by [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
 
 <a id="DLM5501666"></a>
 
@@ -936,6 +942,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 28](../2016/104-statutes-amendment-act-2016.md#DLM6623915)
+
+Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733)
 
 Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164): [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310)
 
