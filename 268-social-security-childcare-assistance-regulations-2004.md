@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Social Security (Childcare Assistance) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 1 April 2017
 
 Silvia Cartwright, Governor-General
 
@@ -559,22 +559,34 @@ An OSCAR subsidy may be paid to the provider of the OSCAR programme concerned, o
 
 #### 25 Approval of programmes
 
-(1) The chief executive of the Department of Child, Youth, and Family Services, if satisfied, in the light of the matters stated in [regulation 27](#DLM282573), that an out-of-school programme or proposed out-of-school programme is or will be properly run, may, by written notice to the provider, approve it for the purposes of this Part.
+The chief executive, if satisfied, in the light of the matters stated in [regulation 27](#DLM282573), that an out-of-school programme or proposed out-of-school programme is or will be properly run, may, by written notice to the provider, approve it for the purposes of this Part.
 
 (2) An approval—
 
 - (a) may be unconditional or subject to conditions stated in the notice; and
 - (b) may be for an indefinite period or for a period stated in the notice.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 25(1): replaced, on 1 April 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
+
+</details>
+
 <a id="DLM282572"></a>
 
 #### 26 Suspension and revocation of approvals
 
-The chief executive of the Department of Child, Youth, and Family Services may, by written notice to its provider, suspend or revoke the approval of a programme under [regulation 25](#DLM282571),—
+The chief executive may, by written notice to its provider, suspend or revoke the approval of a programme under [regulation 25](#DLM282571),—
 
-- (a) if he or she is satisfied, in the light of the matters stated in [regulation 27](#DLM282573), that it is not properly run; or
-- (b) if, after making reasonable efforts to do so, he or she has been unable to obtain enough information to be satisfied, in the light of the matters stated in [regulation 27](#DLM282573), that it is properly run; or
-- (c) if he or she is satisfied that there has been a breach of a condition subject to which the approval was given.
+- (a) if the chief executive is satisfied, in the light of the matters stated in [regulation 27](#DLM282573), that it is not properly run; or
+- (b) if, after making reasonable efforts to do so, the chief executive has been unable to obtain enough information to be satisfied, in the light of the matters stated in [regulation 27](#DLM282573), that it is properly run; or
+- (c) if the chief executive is satisfied that there has been a breach of a condition subject to which the approval was given.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26: replaced, on 1 April 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
+
+</details>
 
 <a id="DLM282573"></a>
 
@@ -664,39 +676,45 @@ The approval of an out-of-school programme or proposed out of school programme b
 |  |  |  |  |
 | --- | --- | --- | --- |
 | 1 | For a principal caregiver with 1 dependent child where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $800 a week | $5.00 per hour |
-|  | (ab) | $800 or more but less than $1,200 a week | $4.00 per hour |
-|  | (b) | $1,200 or more but less than $1,300 a week | $2.79 per hour |
-|  | (c) | $1,300 or more but less than $1,400 a week | $1.55 per hour |
+|  | (a) | less than $800 a week | $5.06 per hour |
+|  | (ab) | $800 or more but less than $1,200 a week | $4.04 per hour |
+|  | (b) | $1,200 or more but less than $1,300 a week | $2.82 per hour |
+|  | (c) | $1,300 or more but less than $1,400 a week | $1.57 per hour |
 |  | (d) | $1,400 or more a week | Nil |
 | 2 | For a principal caregiver with 2 dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $920 a week | $5.00 per hour |
-|  | (ab) | $920 or more but less than $1,380 a week | $4.00 per hour |
-|  | (b) | $1,380 or more but less than $1,490 a week | $2.79 per hour |
-|  | (c) | $1,490 or more but less than $1,600 a week | $1.55 per hour |
+|  | (a) | less than $920 a week | $5.06 per hour |
+|  | (ab) | $920 or more but less than $1,380 a week | $4.04 per hour |
+|  | (b) | $1,380 or more but less than $1,490 a week | $2.82 per hour |
+|  | (c) | $1,490 or more but less than $1,600 a week | $1.57 per hour |
 |  | (d) | $1,600 or more a week | Nil |
 | 3 | For a principal caregiver with 3 or more dependent children where household income before the deduction of income tax is— |  |  |
-|  | (a) | less than $1,030 a week | $5.00 per hour |
-|  | (ab) | $1,030 or more but less than $1,540 a week | $4.00 per hour |
-|  | (b) | $1,540 or more but less than $1,670 a week | $2.79 per hour |
-|  | (c) | $1,670 or more but less than $1,800 a week | $1.55 per hour |
+|  | (a) | less than $1,030 a week | $5.06 per hour |
+|  | (ab) | $1,030 or more but less than $1,540 a week | $4.04 per hour |
+|  | (b) | $1,540 or more but less than $1,670 a week | $2.82 per hour |
+|  | (c) | $1,670 or more but less than $1,800 a week | $1.57 per hour |
 |  | (d) | $1,800 or more a week | Nil |
 | 4 | *\[Revoked\]* |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1(a): replaced, on 4 April 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/47-social-security-childcare-assistance-amendment-regulations-2016.md) of the Social Security (Childcare Assistance) Amendment Regulations 2016 (LI 2016/47).
+- Schedule 1 clause 1(a): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
 - Schedule 1 clause 1(ab): inserted, on 4 April 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/47-social-security-childcare-assistance-amendment-regulations-2016.md) of the Social Security (Childcare Assistance) Amendment Regulations 2016 (LI 2016/47).
-- Schedule 1 clause 1(b): amended, on 1 April 2015, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/30-social-security-childcare-assistance-amendment-regulations-2015.md) of the Social Security (Childcare Assistance) Amendment Regulations 2015 (LI 2015/30).
-- Schedule 1 clause 1(c): amended, on 1 April 2015, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/30-social-security-childcare-assistance-amendment-regulations-2015.md) of the Social Security (Childcare Assistance) Amendment Regulations 2015 (LI 2015/30).
+- Schedule 1 clause 1(ab): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
+- Schedule 1 clause 1(b): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
+- Schedule 1 clause 1(c): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
 - Schedule 1 clause 2(a): replaced, on 4 April 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/47-social-security-childcare-assistance-amendment-regulations-2016.md) of the Social Security (Childcare Assistance) Amendment Regulations 2016 (LI 2016/47).
+- Schedule 1 clause 2(a): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
 - Schedule 1 clause 2(ab): inserted, on 4 April 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/47-social-security-childcare-assistance-amendment-regulations-2016.md) of the Social Security (Childcare Assistance) Amendment Regulations 2016 (LI 2016/47).
-- Schedule 1 clause 2(b): amended, on 1 April 2015, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/30-social-security-childcare-assistance-amendment-regulations-2015.md) of the Social Security (Childcare Assistance) Amendment Regulations 2015 (LI 2015/30).
-- Schedule 1 clause 2(c): amended, on 1 April 2015, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/30-social-security-childcare-assistance-amendment-regulations-2015.md) of the Social Security (Childcare Assistance) Amendment Regulations 2015 (LI 2015/30).
+- Schedule 1 clause 2(ab): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
+- Schedule 1 clause 2(b): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
+- Schedule 1 clause 2(c): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
 - Schedule 1 clause 3(a): replaced, on 4 April 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/47-social-security-childcare-assistance-amendment-regulations-2016.md) of the Social Security (Childcare Assistance) Amendment Regulations 2016 (LI 2016/47).
+- Schedule 1 clause 3(a): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
 - Schedule 1 clause 3(ab): inserted, on 4 April 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/47-social-security-childcare-assistance-amendment-regulations-2016.md) of the Social Security (Childcare Assistance) Amendment Regulations 2016 (LI 2016/47).
-- Schedule 1 clause 3(b): amended, on 1 April 2015, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/30-social-security-childcare-assistance-amendment-regulations-2015.md) of the Social Security (Childcare Assistance) Amendment Regulations 2015 (LI 2015/30).
-- Schedule 1 clause 3(c): amended, on 1 April 2015, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/30-social-security-childcare-assistance-amendment-regulations-2015.md) of the Social Security (Childcare Assistance) Amendment Regulations 2015 (LI 2015/30).
+- Schedule 1 clause 3(ab): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
+- Schedule 1 clause 3(b): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
+- Schedule 1 clause 3(c): amended, on 1 April 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations 2017 (LI 2017/31).
 - Schedule 1 clause 4: revoked, on 4 April 2016, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/47-social-security-childcare-assistance-amendment-regulations-2016.md) of the Social Security (Childcare Assistance) Amendment Regulations 2016 (LI 2016/47).
 
 </details>
@@ -734,6 +752,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Childcare Assistance) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/31-social-security-childcare-assistance-amendment-regulations-2017.md) (LI 2017/31)
 
 [Social Security (Childcare Assistance) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/47-social-security-childcare-assistance-amendment-regulations-2016.md) (LI 2016/47)
 
