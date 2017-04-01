@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Accident Compensation Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/71-accident-compensation-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/71-accident-compensation-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/71-accident-compensation-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/71/en/2016-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/71-accident-compensation-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/71-accident-compensation-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/71-accident-compensation-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/71/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 July 2016
+**Version as at:** 1 April 2017
 
 **Former title:** Health and Safety Reform Bill
 
@@ -43,6 +43,7 @@ This Act is the Accident Compensation Amendment Act 2015.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1): sections 4, 9, and 16, brought into force, on 1 April 2017, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2016/10-accident-compensation-amendment-act-2015-commencement-order-2016.md#DLM6727492) of the Accident Compensation Amendment Act 2015 Commencement Order 2016 (LI 2016/10).
 - Section 2(1): this Act, except sections 4, 9, 13, and 16, brought into force, on 4 April 2016, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2016/10-accident-compensation-amendment-act-2015-commencement-order-2016.md#DLM6727492) of the Accident Compensation Amendment Act 2015 Commencement Order 2016 (LI 2016/10).
 - Section 2(1): section 13 brought into force, on 4 July 2016, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2016/10-accident-compensation-amendment-act-2015-commencement-order-2016.md#DLM6727492) of the Accident Compensation Amendment Act 2015 Commencement Order 2016 (LI 2016/10).
 
