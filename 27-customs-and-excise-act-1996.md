@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 April 2017
 
 **Assent:** 4 June 1996
 
@@ -2660,6 +2660,12 @@ This order is revoked at the close of 31 December 2017 unless it is earlier conf
 
 This order is revoked at the close of 30 June 2018 unless it is earlier confirmed by an Act of Parliament.
 
+2019-01-01
+
+[Customs Import Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md)
+
+This order is revoked at the close of 31 December 2018 unless it is earlier confirmed by Act of Parliament.
+
 <details><summary>Amendment history</summary>
 
 - Section 54A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -2819,6 +2825,12 @@ The explanatory note of an Order in Council made under [section 56(2)](#DLM37846
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+2019-01-01
+
+[Customs Export Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md)
+
+This order is revoked at the close of 31 December 2018 unless it is earlier confirmed by Act of Parliament.
 
 <details><summary>Amendment history</summary>
 
@@ -9698,60 +9710,69 @@ In [sections 280K](#DLM1507313) and [280L](#DLM1507314), unless the context othe
 
 <a id="DLM6352401"></a>
 
-#### 280M Direct access to database information for counter-terrorism investigation purposes
+#### 280M Direct access to database information for purposes of counter-terrorism and national security
 
-(1) The purpose of this section is to facilitate access by the New Zealand Security Intelligence Service and the New Zealand Police, for counter-terrorism investigation purposes, to information stored in a database.
+(1) The purpose of this section is to facilitate an agency’s access to information stored in a database for the purpose of assisting the agency to perform its functions related to, or involving, all or any of the following:
 
-(2) The chief executive may allow the following persons to access a database to search for information, including personal information, for counter-terrorism investigation purposes:
+- (a) the prevention, detection, or investigation of any potential, suspected, or actual—
+  - (i) terrorist act; or
+  - (ii) facilitation of a terrorist act:
+- (b) national security.
 
-- (a) the Director of Security:
-- (b) 1 or more suitable employees or officers of the New Zealand Security Intelligence Service designated by the Director of Security:
-- (c) the Commissioner of Police:
-- (d) 1 or more suitable Police employees designated by the Commissioner.
+(2) The chief executive of the Customs may, for the purpose of this section, allow the chief executive of an agency to access 1 or more databases to search for information, including personal information.
 
-(3) Before allowing access to a database in accordance with subsection (2), the chief executive must enter into a written agreement with the Director of Security or the Commissioner of Police (as the case may be).
+(3) Before allowing the chief executive of an agency access to any database in accordance with subsection (2), the chief executive of the Customs must enter into a written agreement with the chief executive of the agency.
 
-(4) Before entering into a written agreement under subsection (3), the chief executive must consult with the Privacy Commissioner.
+(4) The written agreement must specify—
 
-(5) The Director of Security and the Commissioner of Police must take all reasonable steps to ensure that—
+- (a) the database or databases that may be accessed:
+- (b) the particular information that may be accessed:
+- (c) the particular purpose or purposes for which the information is accessed:
+- (d) how the information accessed is to be used by the agency to achieve those particular purposes:
+- (e) the positions or designations of the persons in the agency who may access the database or databases:
+- (f) the records to be kept in relation to each occasion on which a database is accessed:
+- (g) the safeguards that are to be applied for protecting personal information that is disclosed:
+- (h) the requirements relating to storage and disposal of information obtained by the agency from the database or databases:
+- (i) the circumstances (if any) in which the information may be disclosed by the agency to another specified agency, and how that disclosure may be made:
+- (j) the requirements for reviewing the agreement.
 
-- (a) a record is kept of—
-  - (i) every occasion on which persons access a database; and
-  - (ii) the reason for accessing the database; and
-  - (iii) the identity of the person who accessed the database; and
-- (b) every person who accesses a database—
-  - (i) searches only for information for counter-terrorism investigation purposes; and
-  - (ii) complies with the terms of the written agreement referred to in subsection (3).
+(5) An agreement may be varied by the chief executive of the Customs and the chief executive of the agency.
 
-(6) In this section,—
+(6) Before entering into an agreement, or varying an agreement, the chief executive of the Customs must consult the Privacy Commissioner.
 
-**access a database** includes remote access to a database
+(7) In this section,—
 
-**counter-terrorism investigation purposes** means the detection, investigation, and prevention of any actual, potential, or suspected—
+**access**, in relation to a database, includes remote access to the database
 
-- (a) terrorist act; or
-- (b) facilitation of a terrorist act
+**agency** means—
 
-**database** means any information recording system used by the Customs to store information
+- (a) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, other than—
+  - (i) the Government Communications Security Bureau; and
+  - (ii) the New Zealand Security Intelligence Service:
+- (b) a departmental agency that is part of a department referred to in paragraph (a):
+- (c) the New Zealand Police:
+- (d) the New Zealand Defence Force
 
-**Director of Security** means the Director of Security holding office under the [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+**chief executive of an agency**—
+
+- (a) means the head of that agency; and
+- (b) includes the Commissioner of Police
+
+**database** means any information recording system or facility used by the Customs to store information
 
 **information**—
 
 - (a) means—
-  - (i) any information held by the Customs that relates to goods, passengers, crew, or craft and their movements:
+  - (i) any information held by the Customs that relates to goods, passengers, crew, or craft and the movements of the goods, passengers, crew, or craft:
   - (ii) any other border-related information held by the Customs; and
 - (b) includes, but is not limited to,—
   - (i) arrival and departure information:
-  - (ii) information the Customs is entitled to view under any of [sections 38G to 38K](#DLM378275):
-  - (iii) information specified in [section 282(1)](#DLM380154):
+  - (ii) information specified in [section 282(1)](#DLM380154):
+  - (iii) biometric information:
   - (iv) border information (as defined in [section 282D](#DLM4421617)):
-  - (v) information collected or generated by the Customs in the course of preventing, detecting, or investigating border-related offences; but
-- (c) except as provided in paragraph (b)(i) and (iii) to (iv), does not include information which the Customs is not entitled to view under [sections 38G to 38K](#DLM378275)
+  - (v) information collected or generated by the Customs in the course of preventing, detecting, or investigating a border-related offence (as defined in [section 132B(1)](#DLM6169887))
 
 **terrorist act** has the same meaning as in [section 5(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002.
-
-(7) This section is repealed on 1 April 2017.
 
 2017-04-01
 
@@ -9761,7 +9782,7 @@ Applies to section 280M only
 
 <details><summary>Amendment history</summary>
 
-- Section 280M: inserted, on 12 December 2014, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/72-customs-and-excise-amendment-act-2014.md) of the Customs and Excise Amendment Act 2014 (2014 No 72).
+- Section 280M: replaced, on 1 April 2017, by [section 257](../2017/10-intelligence-and-security-act-2017.md#DLM7119066) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
 
@@ -11035,6 +11056,18 @@ Any act done pursuant to and in accordance with the provisions of the Customs Du
 #### 293 Savings provision in relation to Customs officers
 
 A person who, immediately before the commencement of this Act, was an officer of Customs appointed in accordance with section 8 of the Customs Act 1966 shall be deemed to be a Customs officer appointed by the chief executive for the purposes of this Act.
+
+<a id="DLM7212323"></a>
+
+#### 293A Saving of agreements made under section 280M before commencement of section 257 of Intelligence and Security Act 2017
+
+Every agreement made under [section 280M](#DLM6352401) between the chief executive and the Commissioner of Police that is in force immediately before the commencement of [section 257](../2017/10-intelligence-and-security-act-2017.md#DLM7119066) of the Intelligence and Security Act 2017 is to be treated as if it were made under section 280M as in force after the commencement of section 257 of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 293A: inserted, on 1 April 2017, by [section 258](../2017/10-intelligence-and-security-act-2017.md#DLM7119080) of the Intelligence and Security Act 2017 (2017 No 10).
+
+</details>
 
 ### Transitional provisions
 
@@ -12913,6 +12946,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Intelligence and Security Act 2017 (2017 No 10): [sections 257](../2017/10-intelligence-and-security-act-2017.md#DLM7119066), [258](../2017/10-intelligence-and-security-act-2017.md#DLM7119080)
+
 Companies Amendment Act 2016 (2016 No 57): [section 10](../2016/57-companies-amendment-act-2016.md#DLM6945118)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -12930,8 +12965,6 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section
 [Customs and Excise Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/57-customs-and-excise-amendment-act-2015.md) (2015 No 57)
 
 [Customs and Excise (Objectionable Publications) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/43-customs-and-excise-objectionable-publications-amendment-act-2015.md) (2015 No 43)
-
-[Customs and Excise Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/72-customs-and-excise-amendment-act-2014.md) (2014 No 72)
 
 Trade (Safeguard Measures) Act 2014 (2014 No 66): [section 29](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488)
 
