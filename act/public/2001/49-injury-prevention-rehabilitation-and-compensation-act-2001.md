@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 April 2017
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -97,6 +97,18 @@ In general terms, this Act is arranged as follows:
 This Act binds the Crown.
 
 1998 No 114 s 3
+
+<a id="DLM7211420"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7211427) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 April 2017, by [section 4](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564808) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
 
 <a id="DLM100103"></a>
 
@@ -698,6 +710,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - (aa) any parental leave payments paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987; or
 - (b) any student allowance established in accordance with regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
 - (c) any amount allocated to a person or persons, other than the person who is the employee in question, under [sections CD 11](../2007/97-income-tax-act-2007.md#DLM1512564), [CW 63](../2007/97-income-tax-act-2007.md#DLM1513322), [DB 58](../2007/97-income-tax-act-2007.md#DLM1513753), [GB 23](../2007/97-income-tax-act-2007.md#DLM1516959), and [GB 24](../2007/97-income-tax-act-2007.md#DLM1516961) of the Income Tax Act 2007; or
+- (cb) any benefit arising from a share purchase agreement under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 when the employer makes an election under section RD 7B of that Act to withhold and pay tax in relation to the benefit; or
 - (d) any amount deemed to be a dividend paid by any person, to the person who is the employee in question, under [section GB 25](../2007/97-income-tax-act-2007.md#DLM1516963) of the Income Tax Act 2007; or
 - (e) any redundancy payment; or
 - (f) any retiring allowance; or
@@ -718,6 +731,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 11(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(aa): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 11(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(1)(cb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years, or as described in [s 228(2)(b)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016), by [section 228](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(g): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 11(1)(h): added, on 1 July 2005, by [section 4](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347065) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -820,6 +834,8 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 - (a) first, determine the total amount the company pays or provides to the person in any capacity in the tax year; and
 - (b) second, deduct the **subsection (3) amount** from that total amount, and the result is the dividend of the person as a shareholder of the company and is not earnings of the person.
 
+(7) For the purposes of this section, **earnings as a shareholder-employee** do not include a benefit arising under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 in relation to which an employer has made an election under section RD 7B to withhold an amount of tax.
+
 1998 No 114 s 21
 
 <details><summary>Amendment history</summary>
@@ -832,6 +848,7 @@ The Corporation must treat the earnings of a private domestic worker as earnings
 - Section 15(3)(a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 15(3)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 15(6)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 15(7): inserted, on 1 April 2017 (applying for the 2017–18 and later income years, or as described in [s 229(2)(b)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786837) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016), by [section 229](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786837) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -4706,19 +4723,13 @@ The Corporation must include in its annual report under [section 150](../2004/11
 
 #### 175 Risk adjustment of Work Account levies
 
-(1) A Work Account levy determined for the purposes of [sections 168](#DLM101876), [168B](#DLM101883), or [211](#DLM102814) may be adjusted down, in accordance with regulations made under this Act, for a particular employer or a particular self-employed person on the basis of—
+(1) *\[Repealed\]*
 
-- (a) an audit of the employer's or the self-employed person's safety management practices; or
-- (b) an assessment of the self-employed person's safety management capabilities (including, for example, practices and qualifications).
-
-(2) To avoid doubt, regulations may limit the application of subsection (1) to—
-
-- (a) any 1 or more industries or risk classes:
-- (b) particular types of employers or self-employed persons classified in the same industry or risk class.
+(2) *\[Repealed\]*
 
 (3) A Work Account levy determined for the purposes of [section 168](#DLM101876) may be adjusted up, in accordance with regulations made under this Act, for a particular employer on the basis of an audit of the employer's safety management practices.
 
-(4) An audit of an employer's or a self-employed person's safety management practices must, and an assessment of a self-employed person's safety management capabilities may, be conducted in accordance with an audit tool or audit tools that—
+(4) An audit of an employer's safety management practices must be conducted in accordance with an audit tool or audit tools that—
 
 - (a) are approved by the Minister; and
 - (b) measure safety management practice or safety management capability, as the case may be, against independent New Zealand or foreign standards.
@@ -4727,11 +4738,11 @@ The Corporation must include in its annual report under [section 150](../2004/11
 
 (6) Adjustments to levies may be reassessed on the basis of any new audits or assessments.
 
-(7) Regulations made for the purposes of subsection (1)(a) or (3) must, and regulations made for the purposes of subsection (1)(b) may, provide for the following matters:
+(7) Regulations made for the purposes of subsection (3) must provide for the following matters:
 
 - (a) the level or levels of levy adjustment for different levels of compliance assessed by the audit tool or tools:
 - (b) the basis and conditions on which, and periods for which, Work Account levies may be adjusted:
-- (c) the frequency of, and circumstances under which, there may be additional audits or assessments of an employer's or a self-employed person's safety management practices or capabilities:
+- (c) the frequency of audits of an employer's safety management practices and the circumstances under which additional audits may be required:
 - (d) the order in which applications for audits or assessments are to be dealt with:
 - (e) the approval of auditors by the Corporation.
 
@@ -4745,6 +4756,11 @@ The Corporation must include in its annual report under [section 150](../2004/11
 <details><summary>Amendment history</summary>
 
 - Section 175: substituted, on 1 April 2007, by [section 11](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405601) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 175(1): repealed, on 1 April 2017, by [section 9(1)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564822) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Section 175(2): repealed, on 1 April 2017, by [section 9(1)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564822) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Section 175(4): amended, on 1 April 2017, by [section 9(2)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564822) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Section 175(7): amended, on 1 April 2017, by [section 9(3)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564822) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Section 175(7)(c): replaced, on 1 April 2017, by [section 9(4)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564822) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 
 </details>
 
@@ -9532,6 +9548,73 @@ From the commencement of this Act,—
 
 (2) Unless the context otherwise requires, all references in any enactment or document to levies paid or payable under this Act must be read as including a reference to premiums or levies paid or payable under any former Act.
 
+<a id="DLM7211427"></a>
+
+## Schedule 1AA Transitional and savings provisions relating to amendments to this Act made by Accident Compensation Amendment Act 2015
+
+[s 5A](#DLM7211420)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA : inserted, on 1 April 2017, by [section 16](../2015/71-accident-compensation-amendment-act-2015.md#DLM6565200) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
+
+<a id="DLM7211415"></a>
+
+#### 1 Transitional provision relating to risk adjustment of Work Account levies
+
+(1) This clause applies to any employer or self-employed person if the Work Account levy payable by that person immediately before the commencement of this schedule has been adjusted down in accordance with regulations made for the purposes of [section 175(1)](#DLM102418).
+
+(2) A person to whom this clause applies continues to be eligible to pay a Work Account levy at an adjusted rate until—
+
+- (a) the person gives notice in writing to the Corporation that the person no longer wishes to pay the levy at the adjusted rate; or
+- (b) the person's adjusted levy is cancelled or discontinued in accordance with the regulations; or
+- (c) the period to which the adjustment relates expires.
+
+(3) For the purposes of subclause (2),—
+
+- (a) [section 175](#DLM102418), including the power to make regulations, continues to apply as if it had not been amended by the [Accident Compensation Amendment Act 2015](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564802); and
+- (b) the regulations in force immediately before the commencement of this schedule in accordance with which the person's rate was adjusted, or the person's adjusted rate was continued, continue to apply until—
+  - (i) they are replaced by regulations made under paragraph (a); or
+  - (ii) this clause is repealed.
+
+(4) This clause is repealed on 30 June 2019.
+
+2019-06-30
+
+[Accident Compensation Act 2001](#DLM99493)
+
+Schedule 1AA clauses 1 and 2 are repealed on 30 June 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 April 2017, by [section 16](../2015/71-accident-compensation-amendment-act-2015.md#DLM6565200) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
+
+<a id="DLM7211430"></a>
+
+#### 2 Transitional provision relating to Accredited Employers Programme
+
+(1) This clause applies to any employer who—
+
+- (a) is an accredited employer under the accredited employers programme framework established by the Minister under [section 183](#DLM102437); and
+- (b) is entitled to a safety management practices discount set out in regulations made under [section 175](#DLM102418).
+
+(2) For the purposes of calculating the premium payable by a person to whom this clause applies, the regulations made under [section 175](#DLM102418) that were in force immediately before the commencement of this schedule, and any replacement regulations made under [clause 1(3)(a)](#DLM7211415), continue to apply until—
+
+- (a) the accredited employers programme framework is amended or revoked; or
+- (b) this clause is repealed.
+
+(3) This clause is repealed on 30 June 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 April 2017, by [section 16](../2015/71-accident-compensation-amendment-act-2015.md#DLM6565200) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
+
 <a id="DLM104541"></a>
 
 ## Schedule 1 Entitlements
@@ -13243,6 +13326,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2016 (2016 No 104): [Part 1](../2016/104-statutes-amendment-act-2016.md#DLM6623736)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
+
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 228](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516295), [229](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786837)
 
 Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015 (LI 2015/221): [clause 3](../../../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md#DLM6606716)
 
