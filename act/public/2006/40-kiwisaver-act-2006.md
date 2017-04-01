@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 June 2016
+**Version as at:** 1 April 2017
 
 **Assent:** 6 September 2006
 
@@ -278,7 +278,8 @@ This Act is the KiwiSaver Act 2006.
   - (iv) for the purposes of contributions to complying superannuation funds, bonuses, commissions, and other amounts not included in an employee’s gross base salary or wages by the relevant complying superannuation fund; and
   - (v) for the purposes of [subpart 3A](#DLM1233468) of Part 3 of this Act,—
     - (A) salary or wages described in [section RD 5(1)(b)(iii), (6)(bd) to (bg), and (7)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007; and
-    - (B) payments of weekly compensation, as defined in the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages:
+    - (B) payments of weekly compensation, as defined in the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages; and
+  - (vi) the amount of a benefit that an employee receives under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 under a share purchase agreement when the amount is treated as an amount of extra pay of the employee:
 - (b) it includes extra pay (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), unless—
   - (i) otherwise excluded under paragraph (a) of this definition; or
   - (ii) the amount is a **redundancy payment** for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
@@ -373,6 +374,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **salary or wages** paragraph (a)(v)(A): amended, on 31 March 2015, by [section 4(c)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320710) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 4(1) **salary or wages** paragraph (a)(v)(A): amended (with effect on 7 December 2014), on 31 March 2015, by [section 4(b)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320710) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section 4(1) **salary or wages** paragraph (a)(v)(B): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 4(1) **salary or wages** paragraph (a)(vi): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 209(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516265) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 4(1) **salary or wages** paragraph (b): substituted, on 1 April 2008, by [section 27(13)(b)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **salary or wages** paragraph (b)(ii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 147(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 4(1) **scheme**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -6728,7 +6730,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 210–218](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516267)
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 209–218](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516267)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
