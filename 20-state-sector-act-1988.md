@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 1 April 2017
 
 **Assent:** 30 March 1988
 
@@ -3612,6 +3612,8 @@ Ministry for Pacific Peoples
 
 Ministry for Primary Industries
 
+Ministry for Vulnerable Children, Oranga Tamariki
+
 Ministry for Women
 
 Ministry for the Environment
@@ -3672,6 +3674,7 @@ The Treasury
 - Schedule 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Schedule 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md) of the State Sector (Ministry for Pacific Peoples) Order 2015 (LI 2015/244).
 - Schedule 1 Ministry for Primary Industries: inserted, on 30 April 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362115) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
+- Schedule 1 Ministry for Vulnerable Children, Oranga Tamariki: inserted, on 1 April 2017, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/177-state-sector-ministry-for-vulnerable-children-oranga-tamariki-order-2016.md) of the State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016 (LI 2016/177).
 - Schedule 1 Ministry for Women: inserted, on 1 December 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md) of the State Sector (Ministry for Women) Order 2015 (LI 2015/245).
 - Schedule 1 Ministry of Agriculture: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Schedule 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
@@ -4398,6 +4401,38 @@ Michael Webster,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 29 October 2015.
 
+**State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 15th day of August 2016
+
+Present:<br>His Excellency the Governor-General in Council
+
+This order is made under sections 30A and 30K of the State Sector Act 1988 on the advice and with the consent of the Executive Council.
+
+**Order**
+
+#### 1 Title
+
+This order is the [State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/177-state-sector-ministry-for-vulnerable-children-oranga-tamariki-order-2016.md).
+
+#### 2 Commencement
+
+This order comes into force on 1 April 2017.
+
+#### 4 Application of consequential changes to reference provisions
+
+(1) This clause applies in respect of all functions that are transferred from the Ministry of Social Development to the Ministry for Vulnerable Children, Oranga Tamariki.
+
+(2) Sections 30H and 30I of the State Sector Act 1988 apply to enactments or other things coming into force, entered into, or created during the transitional period beginning 1 April 2017 and ending on 31 March 2018, after the transfer of functions referred to in subclause (1).
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 18 August 2016.
+
 **Reprints notes**
 
 ### 1 General
@@ -4417,6 +4452,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2016 (2016 No 104): [Part 27](../2016/104-statutes-amendment-act-2016.md#DLM6623899)
 
 Education Legislation Act 2016 (2016 No 72): Part 2 [subpart 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
+
+[State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/177-state-sector-ministry-for-vulnerable-children-oranga-tamariki-order-2016.md) (LI 2016/177)
 
 Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 152(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579365)
 
