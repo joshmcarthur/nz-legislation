@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2016
+**Version as at:** 1 April 2017
 
 Jerry Mateparae, Governor-General
 
@@ -4855,8 +4855,17 @@ The SDS must contain all of the information specified in [Part 1](#DLM6294862) o
 - (c) information about a disclosure year under subclause (1)(b) is not required if the investor did not have an investor’s portfolio over the whole of that period:
 - (d) the information under subclause (1)(c) may be provided in a table (instead of a bar graph):
 - (e) information under subclause (1)(f) about the beginning of a disclosure year is not required if the investor does not have an investor’s portfolio at the beginning of that disclosure year:
+- (ea) if the category “other” is used in providing the information specified in subclause (1)(l), the information must include, as a note to the pie graph, an explanation of the nature of each of the financial products included in that category:
+- (eb) the information specified in subclause (1)(l) must be based on the information that the provider judges to be the most appropriate to produce an accurate representation of the assets:
 - (f) **return** has the same meaning as in [clause 34](#DLM6294922) of Schedule 21:
 - (g) the information may be combined in a document that includes information under [regulation 210](#DLM6293585).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 211(2)(ea): inserted, on 1 April 2017, by [regulation 12](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984850) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Regulation 211(2)(eb): inserted, on 1 April 2017, by [regulation 12](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984850) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6293603"></a>
 
