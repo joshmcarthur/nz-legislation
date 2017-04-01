@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2016-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2016
+**Version as at:** 1 April 2017
 
 **Assent:** 13 September 2013
 
@@ -9437,10 +9437,10 @@ The FMA must pay all infringement fees received into a Crown Bank Account.
 
 - (a) a pecuniary penalty order has been made against A under this Act; or
 - (b) A has been convicted of an offence under any Act referred to in [Part 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011; or
-- (c) A has been convicted of an offence under any Act referred to in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232238) of Schedule 1 of the Financial Markets Authority Act 2011 (where A is, or has been, a financial markets participant); or
+- (c) A has been convicted of an offence under any Act referred to in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011 (where A is, or has been, a financial markets participant); or
 - (d) A has, while a director of an entity,—
   - (i) persistently contravened, or been involved in the contravention of, any Act specified in [Part 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011; or
-  - (ii) persistently contravened, or been involved in the contravention of, any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232238) of Schedule 1 of the Financial Markets Authority Act 2011 (where A is, or has been, a financial markets participant); or
+  - (ii) persistently contravened, or been involved in the contravention of, any Act specified in [Part 2](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of Schedule 1 of the Financial Markets Authority Act 2011 (where A is, or has been, a financial markets participant); or
   - (iii) if the entity has persistently contravened any of the Acts referred to in subparagraph (i) or (ii), persistently failed to take all reasonable steps to obtain compliance with those Acts; or
 - (e) A has been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961 (where A is, or has been, a financial markets participant); or
 - (f) A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in [section 518](#DLM4091752) in connection with a contravention of any law relating to the offering or trading of financial products or the supply of financial services.
@@ -10226,7 +10226,7 @@ See s547(4).
 - (d) providing for matters relating to terms defined in this Act and related matters, including the following:
   - (i) excluding dealing from being dealing in financial products for the purposes of this Act:
   - (ii) declaring classes of services not to be financial services for the purposes of any provision of this Act:
-  - (iii) excluding workplace savings schemes or [Schedule 3](#DLM4092522) schemes (or any class of them) from being retirement schemes for the purposes of any enactment:
+  - (iii) *\[Repealed\]*
   - (iv) prescribing services for the purposes of the definition of prescribed intermediary services and applying [subpart 4](#DLM4091610) or [5](#DLM4091618) of Part 6 (or both) to those services:
   - (v) declaring interests or rights not to be securities for the purposes of this Act:
   - (vi) prescribing circumstances for the purposes of [section 6(3)](#DLM4090590) (whether in relation to the redemption date, the interest rate, or both):
@@ -10296,6 +10296,12 @@ See s547(4).
 [Financial Markets Conduct Act 2013](#DLM4090503)
 
 s 548(1)(d)(iii) repealed on 1 April 2017. See s 548(3).
+
+<details><summary>Amendment history</summary>
+
+- Section 548(1)(d)(iii): repealed, on 1 April 2017, by section 548(3).
+
+</details>
 
 <a id="DLM4702294"></a>
 
@@ -13198,4 +13204,4 @@ Non-bank Deposit Takers Act 2013 (2013 No 104): [section 102](104-non-bank-depos
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 46–61](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295)
 
-Financial Markets Conduct Act 2013 (2013 No 69): Schedule 4 [clauses 27(5)](#DLM4702408), [28(5)](#DLM4702409)
+Financial Markets Conduct Act 2013 (2013 No 69): [section 548(3)](#DLM4091810), Schedule 4 [clauses 27(5)](#DLM4702408), [28(5)](#DLM4702409)
