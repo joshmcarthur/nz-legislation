@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2017
+**Version as at:** 1 April 2017
 
 **Assent:** 1 November 2007
 
@@ -1838,104 +1838,108 @@ amount, claim of right, income, income year, possession, property, trustee
 
 #### CB 32B Owners of look-through companies
 
-A person who has an effective look-through interest for a look-through company has an amount of income to the extent to which an amount of income results from the application of [subpart HB](#DLM3683716) (Look-through companies) to them and the look-through company.
+A person who has an effective look-through interest for a look-through company has an amount of income to the extent to which an amount of income results from the application of [subpart HB](#DLM3683716) (Look-through companies) or [section HZ 8](#DLM7284222) (Retrospective transitional provision for market valuation under [section HB 4](#DLM3676684)) to them and the look-through company.
 
 amount, effective look-through interest, income, look-through company
 
 <details><summary>Amendment history</summary>
 
 - Section CB 32B: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 26(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425503) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CB 32B: amended, on 1 April 2017, by [section 13](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832331) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
 <a id="DLM3683701"></a>
 
-#### CB 32C Income for first year of look-through company
+#### CB 32C Dividend income for first year of look-through company
+
+**When this section applies**
+
+(1) This section applies for an income year when, in the income year, the person has—
+
+- (a) an effective look-through interest for a look-through company (**LTC**) on the first day of that year, and the company existed in the previous income year, but was not a look-through company in that previous year:
+- (b) an effective look-through interest for a look-through company on the day after the LTC amalgamates in that year with a company that ceases to exist after the amalgamation (the **amalgamating company**), and the amalgamating company was not a look-through company immediately before the amalgamation.
 
 **Income**
 
-(1) A person has an amount of income for an income year equal to the amount given by the formula in subsection (3) if the income year is one in which the person has,—
+(2) The person has an amount of income under—
 
-- (a) on the first day of that year, an effective look-through interest for a look-through company (**LTC**), and the company existed in the previous income year, but was not a look-through company in that previous year:
-- (b) on the day after a look-through company amalgamates in that year with a company that ceases to exist after the amalgamation (the **amalgamating company**), an effective look-through interest for the LTC, and the amalgamating company was not a look-through company immediately before the amalgamation.
+- (a) subsection (4); or
+- (b) subsection (8), if—
+  - (i) the relevant LTC was a qualifying company in the relevant previous year; and
+  - (ii) a dividend under subsection (4) would not be fully imputed.
 
-**Exclusion**
+**Dividend**
 
-(2) A person does not have income under this section if the income year is 1 of the first or second income year that starts on or after 1 April 2011, and—
+(3) An amount of income under subsection (4) or (8) is treated as a dividend including an attached imputation credit, as provided by the relevant subsection.
 
-- (a) the LTC was a qualifying company that first becomes a look-through company for the income year; and
-- (b) subsection (1)(b) does not apply for the income year.
+**Formula**
 
-**Income formula**
+(4) For the purposes of subsection (2)(a), the amount of income is a positive amount calculated using the formula—
 
-(3) For the purposes of subsection (1), the amount of income is a positive amount calculated using the following formula:
-
-untaxed reserves × effective interest.
-
-**Definition of items in formula**
-
-(4) In the formula in subsection (3),—
-
-- (a) **untaxed reserves** is the amount given by the formula in subsection (5):
-- (b) **effective interest** is the person's effective look-through interest for a look-through company on the relevant day under subsection (1)(a) or (b).
-
-**Untaxed reserves formula**
-
-(5) For the purposes of subsections (3) and (4), the amount of untaxed reserves is calculated using the following formula:
-
-dividends + balances − assessable income − (balances ÷ tax rate)<br>− exit exemption.
+(untaxed reserves + reserves imputation credit) × effective interest.
 
 **Definition of items in formula**
 
-(6) The items in the formula in subsection (5) are defined in subsections (7) to (11).
+(5) In the formula in subsection (4),—
 
-**Dividends**
+- (a) **untaxed reserves** is the amount given by the formula in subsection (6):
+- (b) **reserves imputation credit** is the total amount of credits in the company’s imputation account, up to the maximum permitted ratio for the untaxed reserves under [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios) and is treated as an attached imputation credit included in the dividend calculated under this section:
+- (c) **effective interest** is the person’s effective look-through interest for an LTC on the relevant day under subsection (1)(a) or (b).
 
-(7) **Dividends** is the sum of the amounts that would be dividends if the following events occurred for the company or the amalgamating company (the **company**), immediately before it became a look-through company or amalgamated with a look-through company:
+**Formula**
 
-- (a) it disposed of all of its property, other than cash, to an unrelated person at market value for cash; and
-- (b) it met all of its liabilities at market value, excluding income tax payable through disposing of the property or meeting the liabilities; and
-- (c) it was liquidated, with the amount of cash remaining being distributed to shareholders without imputation credits or FDP credits attached.
+(6) For the purposes of subsection (5)(a), the amount of untaxed reserves is calculated using the formula—
 
-**Balances**
+dividends – assessable income – exit exemption.
 
-(8) **Balances** is the sum of the following amounts:
+**Definition of items in formula**
 
-- (a) the balance in the company's imputation credit account:
-- (b) the balance in the company's FDP account:
-- (c) an amount of income tax payable for an earlier income year but not paid before the relevant date, less refunds due for the earlier income year but paid after the relevant date.
+(7) In the formula in subsection (6),—
 
-**Assessable income**
+- (a) **dividends** is the sum of the amounts that would be dividends if the following events occurred for the company or the amalgamating company (the **company**), immediately before it became an LTC or amalgamated with an LTC:
+  - (i) it disposed of all of its property, other than cash, to an unrelated person at market value for cash; and
+  - (ii) it met all of its liabilities at market value, excluding income tax payable through disposing of the property or meeting the liabilities; and
+  - (iii) it was liquidated, with the amount of cash remaining being distributed to shareholders without imputation credits attached:
+- (b) **assessable income** is the total assessable income that the company would derive by taking the actions described in paragraph (a)(i) and (ii) less the amount of any deduction that the company would have for taking those actions:
+- (c) **exit exemption** is the amount given by the formula in [section CX 63(2)](#DLM3682200) (Dividends derived after ceased to be look-through company), treating the amount described in paragraph (a) as a dividend paid by the company for the purposes of section CX 63(1), if section CX 63 would apply to a dividend paid by the company.
 
-(9) **Assessable income** is the total assessable income that the company would derive by taking the actions described in subsection (7)(a) and (b) less the amount of any deduction that the company would have for taking those actions.
+**Formula**
 
-**Tax rate**
+(8) For the purposes of subsection (2)(b), the amount of income is a positive amount calculated using the formula—
 
-(10) **Tax rate** is the basic tax rate for the income year of the company that contains the relevant day described in subsection (12).
+((balances ÷ tax rate – balances) + balances imputation credit) × effective interest.
 
-**Exit exemption**
+**Definition of items in formula**
 
-(11) **Exit exemption** is the amount given by the formula in [section CX 63(2)](#DLM3682200) (Dividends derived after ceasing to be look-though company), treating the amount described in subsection (7) as a dividend paid by the company for the purposes of section CX 63(1), if section CX 63 would apply to a dividend paid by the company.
+(9) In the formula in subsection (8),—
+
+- (a) **balances** is the sum of the following amounts:
+  - (i) the balance in the company’s imputation credit account:
+  - (ii) an amount of income tax payable for an earlier income year but not paid before the relevant day, less refunds due for the earlier income year but paid after the relevant day:
+- (b) **tax rate** is the basic tax rate for the income year of the company that contains the relevant day described in subsection (10):
+- (c) **balances imputation credit** is the amount of the item **balances** in paragraph (a), and is treated as an attached imputation credit included in the dividend calculated under this section:
+- (d) **effective interest** is the person’s effective look-through interest for an LTC on the relevant day under subsection (1)(a) or (b).
 
 **Relevant day**
 
-(12) In subsections (7) to (9) and (11), the relevant day for measuring items in the formula is—
+(10) In subsections (7) and (9)(a), the relevant day for measuring relevant items in the formulas is—
 
 - (a) the last day of the income year before the income year described in subsection (1)(a), as applicable; or
-- (b) the day of the amalgamation described in subsection (1)(b) as applicable.
+- (b) the day of the amalgamation described in subsection (1)(b), as applicable.
 
 **Income tax and refund**
 
-(13) For the purposes of subsection (8)(c),—
+(11) For the purposes of subsection (9)(a)(ii),—
 
-- (a) income tax payable is income tax that would, when paid, give rise to a credit in the company's imputation credit account under [sections OB 4 to OB 29](#DLM1518705) (which relate to imputation credits):
-- (b) a refund of income tax due is the amount that would, when paid, give rise to a debit to the company's imputation credit account under [sections OB 30 to OB 59](#DLM1518762) (which relate to imputation debits).
+- (a) income tax payable is income tax that would, when paid, give rise to a credit in the company’s imputation credit account under [sections OB 4 to OB 29](#DLM1518705) (which relate to imputation credits):
+- (b) a refund of income tax due is the amount that would, when paid, give rise to a debit to the company’s imputation credit account under [sections OB 30 to OB 59](#DLM1518762) (which relate to imputation debits).
 
-amalgamating company, amalgamation, amount, assessable income, basic tax rate, company, deduction, dispose, dividend, effective look-through interest, FDP account, FDP credit, imputation credit, imputation credit account, income, income tax, income year, liquidation, look-through company, qualifying company
+amalgamating company, amalgamation, amount, assessable income, basic tax rate, company, deduction, dispose, dividend, effective look-through interest, fully imputed, imputation credit, imputation credit account, income, income tax, income year, liquidation, look-through company, qualifying company
 
 <details><summary>Amendment history</summary>
 
-- Section CB 32C: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 26(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425503) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CB 32C: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 14(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832332) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -2939,12 +2943,9 @@ amount, dividend, emigrating company, shareholder
 
 #### CD 15 Tax credits linked to dividends
 
-**Imputation and FDP credits**
+**Imputation credits**
 
-(1) The amount of a dividend is increased by—
-
-- (a) an imputation credit attached to the dividend:
-- (b) a foreign dividend payment (FDP) credit attached to the dividend.
+(1) The amount of a dividend is increased by an imputation credit attached to the dividend.
 
 **Relationship with sections CD 16 and CD 17**
 
@@ -2963,9 +2964,17 @@ amount, dividend, emigrating company, shareholder
 
 (4) [Section GB 37](#DLM1517006) (Arrangements for payment of dividend by other companies) may apply to treat an imputation credit as not being included in the amount of a dividend.
 
-amount, arrangement, dividend, FDP credit, imputation credit, income, tax
+amount, arrangement, dividend, imputation credit, income, tax
 
 2004 No 35 s [CD 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CD 15(1) heading: replaced, on 1 April 2017, by [section 17(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832340) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 15(1): replaced, on 1 April 2017, by [section 17(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832340) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 15 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 17(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832340) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1512574"></a>
 
@@ -2990,17 +2999,22 @@ amount, arrangement, dividend, FDP credit, imputation credit, income, tax
 
 (4) In this section,—
 
-**imputation credit** includes an FDP credit
-
 **unit trust manager** includes—
 
 - (a) a person nominated by the unit trust manager; or
 - (b) a trustee or a manager of a group investment fund that derives category A income; or
 - (c) a person nominated by the trustee or the manager of the group investment fund.
 
-amount, cancellation, dividend, FDP credit, imputation credit, pay, tax, unit trust, unit trust manager
+amount, cancellation, dividend, imputation credit, pay, tax, unit trust, unit trust manager
 
 2004 No 35 s [CD 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CD 16(4) **imputation credit**: repealed, on 1 April 2017, by [section 18(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832341) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 16 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 18(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832341) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1512580"></a>
 
@@ -3023,11 +3037,19 @@ amount, cancellation, dividend, FDP credit, imputation credit, pay, tax, unit tr
 
 **Meaning of imputation credit**
 
-(4) In this section, **imputation credit** includes an FDP credit.
+(4) *\[Repealed\]*
 
-amount, credit transfer notice, dividend, FDP credit, imputation credit, original share, share-lending arrangement, share supplier, share user
+amount, credit transfer notice, dividend, imputation credit, original share, share-lending arrangement, share supplier, share user
 
 2004 No 35 s [CD 10B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CD 17(4) heading: repealed, on 1 April 2017, pursuant to [section 19(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832342) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 17(4): repealed, on 1 April 2017, by [section 19(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832342) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 17 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 19(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832342) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1512583"></a>
 
@@ -3562,19 +3584,24 @@ company, dividend, flat-owning company, New Zealand, shareholder
 
 **FBT rules**
 
-(1) A fringe benefit subject to fringe benefit tax is not a dividend.
+(1) A benefit provided to an employee is not a dividend if—
+
+- (a) it is a fringe benefit subject to fringe benefit tax; or
+- (b) it would be a fringe benefit subject to fringe benefit tax if an election had not been made under [section CX 17(4B)](#DLM1513367) (Benefits provided to employees who are shareholders or investors).
 
 **Board**
 
 (2) An amount that is employment income under [section CE 1B](#DLM6439711) (General rule: accommodation provided by employers) is not a dividend.
 
-amount, dividend, employment income, FBT rules, fringe benefit, fringe benefit tax
+amount, dividend, employee, employment income, FBT rules, fringe benefit, fringe benefit tax
 
 2004 No 35 s [CD 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CD 32(1): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 65(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912552) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section CD 32(2): amended, on 1 April 2015, by [section 12](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047306) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 32 list of defined terms **employee**: inserted (applying for the 2017–18 and later income years), on 1 April 2017, by [section 65(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912552) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -3938,18 +3965,18 @@ accounting period, amount, amount of tax, CFC, Commissioner, company, dividend, 
 
 (1) If a company recovers a dividend from a shareholder under [section 56](../1993/105-companies-act-1993.md#DLM320176) of the Companies Act 1993 or an equivalent provision of foreign law, this section applies to the extent necessary to ensure that—
 
-- (a) the recovered dividend and any attached imputation credit or FDP credit are disregarded for the purposes of this Act; and
+- (a) the recovered dividend and any attached imputation credit are disregarded for the purposes of this Act; and
 - (b) the resulting refunds are made.
 
 **Amendment of assessments**
 
-(2) [Section 113B](../1994/166-tax-administration-act-1994.md#DLM354951) of the Tax Administration Act 1994 requires the Commissioner, if given notice of the recovery of the dividend from a shareholder, to amend an assessment of the company or the shareholder in relation to income tax or under the imputation rules, the NRWT rules, the RWT rules, the FDP rules, or under subpart LP (Tax credits for supplementary dividends), as applicable.
+(2) [Section 113B](../1994/166-tax-administration-act-1994.md#DLM354951) of the Tax Administration Act 1994 requires the Commissioner, if given notice of the recovery of the dividend from a shareholder, to amend an assessment of the company or the shareholder in relation to income tax or under the imputation rules, the NRWT rules, the RWT rules, or under subpart LP (Tax credits for supplementary dividends), as applicable.
 
 **Refunds**
 
 (3) If the Commissioner has been notified of the recovery and has amended an assessment as described in subsection (2), the Commissioner must refund any relevant—
 
-- (a) income tax, FDP, or FDP penalty tax of the shareholder; and
+- (a) income tax of the shareholder; and
 - (b) non-resident withholding tax (NRWT) or resident withholding tax (RWT) of the company.
 
 **Relationship with subpart RM**
@@ -3961,19 +3988,28 @@ accounting period, amount, amount of tax, CFC, Commissioner, company, dividend, 
 (5) If the Commissioner has been notified of the recovery and has amended an assessment as described in subsection (2), a credit or debit (as applicable) arises as at the date of recovery, and must be recorded in—
 
 - (a) the imputation credit account of the company; or
-- (b) if the shareholder is an imputation credit account (ICA) company or foreign dividend payment account (FDPA) company, the imputation credit account or FDP account of the shareholder.
+- (b) if the shareholder is an imputation credit account (ICA) company, the imputation credit account of the shareholder.
 
-assessment, Commissioner, company, dividend, FDP, FDP account, FDP credit, FDP penalty tax, FDP rules, FDPA company, ICA company, imputation credit, imputation credit account, imputation rules, income tax, notice, notify, NRWT, NRWT rules, RWT, RWT rules, shareholder
+assessment, Commissioner, company, dividend, ICA company, imputation credit, imputation credit account, imputation rules, income tax, notice, notify, NRWT, NRWT rules, RWT, RWT rules, shareholder
 
 2004 No 35 s [CD 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CD 40(1)(a): amended, on 1 April 2017, by [section 21(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832344) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 40(2): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 40(2): amended, on 1 April 2017, by [section 21(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832344) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 40(3): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 40(3)(a): replaced, on 1 April 2017, by [section 21(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832344) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 40(4): amended (with effect on 1 April 2013), on 17 July 2013, by [section 9](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165812) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CD 40(5): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section CD 40 list of defined terms **FDP rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 40(5)(b): replaced, on 1 April 2017, by [section 21(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832344) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 40 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 21(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832344) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 40 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 21(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832344) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 40 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 21(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832344) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 40 list of defined terms **FDP penalty tax**: repealed, on 1 April 2017, by [section 21(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832344) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 40 list of defined terms **FDP rules**: repealed, on 1 April 2017, by [section 21(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832344) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 40 list of defined terms **FDPA company**: repealed, on 1 April 2017, by [section 21(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832344) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 40 list of defined terms **imputation rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CD 40 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CD 40 list of defined terms **NRWT rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -4144,7 +4180,7 @@ amount, company, dividend, pay
 
 - (a) an amount received by the company that is mainly attributable, directly or indirectly, to the company paying a dividend to a shareholder,—
   - (i) if the dividend was exempt income of the shareholder under [section CW 9](#DLM1513146) or [CW 10](#DLM1513148), or a corresponding provision of an earlier Act; and
-  - (ii) if the shareholder was not required to withhold and pay an amount of FDP from the dividend by [section RG 3](#DLM1520386) (Obligation to pay FDP); and
+  - (ii) *\[Repealed\]*
   - (iii) to the extent to which the dividend is not fully credited; or
 - (b) an amount received by the company if the amount is mainly attributable, directly or indirectly, to the payment by the company of a dividend to a controlled foreign company at a time when the company is also a controlled foreign company, regardless of whether either company is a grey list company or non-attributing Australian CFC.
 
@@ -4256,8 +4292,8 @@ dividend excluding credits × actual ratio ÷ maximum ratio.
 
 (27) In the formula in subsection (26),—
 
-- (a) **dividend excluding credits** is the dividend excluding any attached imputation credit or FDP credit:
-- (b) **actual ratio** is the total of the imputation ratio and FDP ratio of the dividend (section OZ 13 (Fully credited dividends: modifying actual ratio) may apply to modify this paragraph):
+- (a) **dividend excluding credits** is the dividend excluding any attached imputation credit:
+- (b) **actual ratio** is the imputation ratio of the dividend ([section OZ 13](#DLM1632285) (Fully credited dividends: modifying actual ratio) may apply to modify this paragraph):
 - (c) **maximum ratio** is the maximum imputation ratio specified in [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios).
 
 **Meaning of qualifying share premium**
@@ -4267,7 +4303,7 @@ dividend excluding credits × actual ratio ÷ maximum ratio.
 - (a) the amount was credited to a share premium account in the company’s books; and
 - (b) the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, market value circumstance, market value interest, Maori authority, New Zealand, non-attributing Australian CFC, non-resident company, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest
+amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, market value circumstance, market value interest, Maori authority, New Zealand, non-attributing Australian CFC, non-resident company, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest
 
 2004 No 35 s [CD 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -4290,11 +4326,16 @@ amalgamated company, amalgamating company, amalgamation, amount, associated pers
 - Section CD 43(7)(a): amended, on 30 March 2017, by [section 22(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(7)(a): amended (with effect on 1 October 2012), on 2 November 2012, by [section 10(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985827) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43(7)(ab): inserted, on 30 March 2017, by [section 22(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(8)(a)(ii): repealed, on 1 April 2017, by [section 22(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(8)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 20(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43(9)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 10(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955103) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 43(19) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section CD 43(27)(b): amended, on 1 April 2008, by [section 316](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172374) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 43(27)(a): amended, on 1 April 2017, by [section 22(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(27)(b): replaced, on 1 April 2017, by [section 22(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms **consideration**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 20(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 43 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 22(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 22(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43 list of defined terms **FDP ratio**: repealed, on 1 April 2017, by [section 22(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms **look-through company**: inserted, on 1 April 2011, by [section 29(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425511) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43 list of defined terms **market value circumstance**: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 22(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms **market value interest**: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 22(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -4638,7 +4679,7 @@ adjusted tax value, amalgamated company, amalgamating company, amalgamation, amo
 
 **Treatment of amount**
 
-(2) For the purposes of the other rules, the amount derived by the person from the company is treated as if it were reduced, but not below zero, by the amount of any dividend derived by the person in relation to the cancellation, excluding any attached imputation credit or FDP credit.
+(2) For the purposes of the other rules, the amount derived by the person from the company is treated as if it were reduced, but not below zero, by the amount of any dividend derived by the person in relation to the cancellation, excluding any attached imputation credit.
 
 **Non-taxable dividends**
 
@@ -4666,6 +4707,7 @@ amount, cancellation, company, dividend, exempt income, imputation credit, incom
 
 <details><summary>Amendment history</summary>
 
+- Section CD 53(2): amended, on 1 April 2017, by [section 24](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832348) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 53(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 23(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400138) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 53(3): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 23(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400138) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 53(3): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 6(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324013) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -4995,9 +5037,34 @@ accommodation, amount, business, income year, minister of religion
 
 value before reduction × period employed as non-resident ÷ period employed.
 
-amount, associated person, employee, employer, income year, non-resident, pay, share, share purchase agreement, share purchase scheme, transitional resident
+**When subsection (11) applies**
+
+(10) Subsection (11) applies when an employer to whom [section RD 22(2B)](#DLM1519988) (Returns for amounts of tax paid to Commissioner) and [section 46(1)](../1994/166-tax-administration-act-1994.md#DLM351398) of the Tax Administration Act 1994 apply—
+
+- (a) has made an election under [section RD 7B](#DLM7269557) (Treatment of certain benefits under employee share agreements) to withhold and pay an amount of tax in relation to a benefit received by an employee under subsection (2) or (4); or
+- (b) is required to furnish an employer monthly schedule under [section 46(6B)](../1994/166-tax-administration-act-1994.md#DLM351398) of that Act in relation to a benefit received by an employee under subsection (2) or (4).
+
+**Deferral of income recognition**
+
+(11) The employee is treated as deriving employment income in relation to the benefit in the PAYE income payment form period after the 1 in which they receive the benefit.
+
+amount, amount of tax, associated person, employee, employer, employment income, income year, non-resident, pay, pay period, PAYE income payment form period, share, share purchase agreement, share purchase scheme, transitional resident
 
 2004 No 35 s [CE 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CE 2(10) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2(10): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2(11) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2(11): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2(11): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 66(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912553) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CE 2 list of defined terms **amount of tax**: inserted, on 1 April 2017, by [section 8(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2 list of defined terms **employment income**: inserted, on 1 April 2017, by [section 8(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2 list of defined terms **pay period**: inserted, on 1 April 2017, by [section 8(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CE 2 list of defined terms **PAYE income payment form period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 66(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912553) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1512785"></a>
 
@@ -6084,6 +6151,18 @@ amount, capital contribution, income, income year, return of income
 <details><summary>Amendment history</summary>
 
 - Section CG 8: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by [section 75(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981139) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+</details>
+
+<a id="DLM7274080"></a>
+
+#### CG 9 Recovery of deductions for aircraft engine overhaul
+
+An amount of recovery income that a person has under [section EJ 27](#DLM7281508) (Disposal of aircraft engine or aircraft) is income of the person.
+
+<details><summary>Amendment history</summary>
+
+- Section CG 9: inserted, on 1 April 2017, by [section 28](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832352) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -11038,6 +11117,10 @@ dividend, employee, employer, employment, exempt income, expenditure on account 
 
 (2) Subsection (1) does not apply when the vehicle is a work-related vehicle.
 
+**Exclusion: election by close company**
+
+(2B) Subsection (1) does not apply if the employee is a shareholder-employee of a close company and the close company made an election under [section CX 17(4B)](#DLM1513367) to apply [subpart DE](#DLM1513839) (Motor vehicle expenditure) instead of the FBT rules.
+
 **Exclusion: emergency calls**
 
 (3) Subsection (1) does not apply when the vehicle is used for an emergency call.
@@ -11050,9 +11133,19 @@ dividend, employee, employer, employment, exempt income, expenditure on account 
 
 (5) For the purposes of subsections (3) and (4), the whole of the day on which a motor vehicle is used as described in the applicable subsection is treated as a day on which the vehicle is not available for private use.
 
-emergency call, employee, fringe benefit, lease, motor vehicle, private use, work-related vehicle
+close company, emergency call, employee, FBT rules, fringe benefit, lease, motor vehicle, private use, shareholder-employee, work-related vehicle
 
 2004 No 35 s [CX 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CX 6(2B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 67(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912554) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 6(2B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 67(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912554) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 6 list of defined terms **close company**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 67(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912554) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 6 list of defined terms **FBT rules**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 67(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912554) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 6 list of defined terms **shareholder-employee**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 67(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912554) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1513344"></a>
 
@@ -11288,7 +11381,7 @@ contribution, de facto partner, employee, employer, friendly society, fringe ben
 
 (2) A company or a trustee of a group investment fund that has provided a non-cash benefit to an employee who holds shares in the company or who is an investor in the fund may choose to treat the benefit as a fringe benefit or a dividend. If the company or trustee does not make an election, the benefit is treated as a fringe benefit. If the company or trustee chooses to treat the benefit as a dividend, the FBT rules do not apply.
 
-**Exclusion**
+**Exclusion: benefit provided to non-executive director**
 
 (3) Neither subsection (1) nor subsection (2) applies to a non-cash benefit provided by a company to a non-executive director of the company.
 
@@ -11299,23 +11392,67 @@ contribution, de facto partner, employee, employer, friendly society, fringe ben
 - (a) in the absence of [section CD 32](#DLM1512646) (Employee benefits), be dividends under [section CD 4](#DLM1512548) (Transfers of value generally) if provided to a person in their capacity as a shareholder; and
 - (b) in the absence of [section CX 4](#DLM1513337), be unclassified benefits if provided to a person in their capacity as an employee.
 
-**Notice of election**
+**Exclusion: election by close company**
+
+(4B) Despite subsection (4), subsection (2) does not apply and the benefit is neither a fringe benefit nor a dividend in an income year if—
+
+- (a) the benefit—
+  - (i) arises when a close company makes a motor vehicle available to a shareholder-employee for their private use; and
+  - (ii) would, in the absence of this subsection, be a fringe benefit arising under [section CX 6](#DLM1513342); and
+- (b) the total benefits the close company provides to all employees in the income year are 1 or 2 of the benefits described in paragraph (a); and
+- (c) the close company chooses to apply [subpart DE](#DLM1513839) (Motor vehicle expenditure) for the motor vehicle and the shareholder-employee instead of the FBT rules.
+
+**When election may be made**
+
+(4C) An election by a close company under subsection (4B) may be made for the income year which includes the day on which the close company—
+
+- (a) acquires the motor vehicle; or
+- (b) first starts using the motor vehicle for business use.
+
+**Election continues to apply**
+
+(4D) An election under subsection (4B) applies for the income year described in subsection (4C), and continues to apply until the end of the income year that includes the earlier of—
+
+- (a) the day on which the close company stops using the motor vehicle for business use; or
+- (b) the day on which the close company disposes of the motor vehicle.
+
+**Notice of election under subsection (2)**
 
 (5) The company or trustee must give notice to the Commissioner of the election referred to in subsection (2) in the time allowed for filing a fringe benefit tax return for the period in which the benefit was provided.
+
+**Notice of election under subsection (4B)**
+
+(5B) The close company must give notice to the Commissioner of an election referred to in subsection (4B) in the time allowed for filing a return of income for the income year in which the election was made.
 
 **Relationship with subpart DG**
 
 (6) [Section DG 2(4)](#DLM5494504) (Application of this subpart) may apply to require a company to treat a benefit under this section as a dividend.
 
-Commissioner, company, dividend, employee, employment, FBT rules, fringe benefit, fringe benefit tax, group investment fund, investor, non-executive director, notice, return, share, shareholder, trustee, unclassified benefit
+business use, close company, Commissioner, company, dividend, employee, employment, FBT rules, fringe benefit, fringe benefit tax, group investment fund, income year, investor, motor vehicle, non-executive director, notice, return, return of income, share, shareholder, shareholder-employee, trustee, unclassified benefit
 
 2004 No 35 s [CX 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CX 17(3) heading: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section CX 17(4)(a): amended (with effect on 1 April 2008), on 7 September 2010, by [section 17(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955106) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CX 17(4B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17(4B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17(4C) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17(4C): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17(4D) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17(4D): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17(5) heading: amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17(5B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17(5B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section CX 17(6) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 20(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256217) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section CX 17(6): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 20(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256217) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section CX 17 list of defined terms **business use**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17 list of defined terms **close company**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17 list of defined terms **income year**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17 list of defined terms **motor vehicle**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17 list of defined terms **return of income**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section CX 17 list of defined terms **shareholder-employee**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 68(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912555) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -12236,7 +12373,7 @@ amount, excluded income, share-lending arrangement, share-lending collateral
 - (a) at all times in the income year, a company resident in New Zealand and not treated under and for the purposes of a double tax agreement as not resident in New Zealand; or
 - (b) a company that meets the following requirements:
   - (i) a company that, at all times in the income year, is resident in Australia and not treated as resident in a country other than Australia under an agreement between Australia and the other country, that would be a double tax agreement if negotiated between New Zealand and the other country; and
-  - (ii) a company that, at the start of the income year or at the time the shares are first acquired in the income year, is included in an approved index under the ASX Market Rules made under Chapter 7 of the Corporations Act 2001 (Aust); and
+  - (ii) a company that, at the start of the income year or at the time the shares are first acquired in the income year, is included on the official list of ASX Limited, a market licensee under Chapter 7 of the Corporations Act 2001 (Aust); and
   - (iii) a company that, at all times in the income year, is required under the Income Tax Assessment Act 1997 (Aust) and the Income Tax Assessment Act 1936 (Aust) to maintain a franking account.
 
 **Non-participating redeemable shares**
@@ -12255,6 +12392,7 @@ actuarially determined, amount, arrangement, available subscribed capital, compa
 - Section CX 55(1)(bb): inserted, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(1)(bc): inserted, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(2)(a): amended, on 23 October 2015, by [section 5(2)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(3)(b)(ii): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 9(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786802) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CX 55(4): replaced, on 2 November 2012, by [section 17(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms **available subscribed capital**: inserted, on 2 November 2012, by [section 17(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms **fixed-rate share**: inserted, on 2 November 2012, by [section 17(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -12504,17 +12642,19 @@ exit dividends − dividends after look-through.
 
 - (a) disposed of all of its property, other than cash, to an unrelated person at market value for cash; and
 - (b) met all its liabilities at market value, excluding income tax payable through disposing of the property or meeting the liabilities; and
-- (c) were liquidated, with the amount of cash remaining being distributed to its shareholders without imputation credits or FDP credits attached.
+- (c) were liquidated, with the amount of cash remaining being distributed to its shareholders without imputation credits attached.
 
 **Dividends after look-through**
 
 (5) **Dividends after look-through** is the total dividends paid by the company after it ceases to be a look-through company and before it pays the dividend described in subsection (1) to the person.
 
-amount, company, dispose, dividend, excluded income, FDP credit, imputation credit, income tax, liquidation, look-through company, shareholder
+amount, company, dispose, dividend, excluded income, imputation credit, income tax, liquidation, look-through company, shareholder
 
 <details><summary>Amendment history</summary>
 
 - Section CX 63: added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 36](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425513) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CX 63(4)(c): amended, on 1 April 2017, by [section 41(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832364) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CX 63 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 41(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832364) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -13504,6 +13644,18 @@ accommodation, amount, business, income, income year, minister of religion
 
 </details>
 
+<a id="DLM7276302"></a>
+
+#### CZ 34 Income arising from tax accounting provision for aircraft engine overhauls
+
+Income arising for a person under [section DZ 23(2)(b)](#DLM7279641) (Aircraft maintenance: tax accounting provisions for expenditure incurred after 2016–17 income year) is income of the person.
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 34: inserted, on 1 April 2017, by [section 44](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832365) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM1513553"></a>
 
 ## Part D Deductions
@@ -13948,6 +14100,10 @@ capital limitation, deduction, general limitation, general permission, interest
 
 (6) [Section FM 12](#DLM1516650) (Expenditure when deduction would be denied to consolidated group) may apply to allow a deduction under this section to a company that is part of a consolidated group.
 
+**Relationship with subpart DE**
+
+(6BA) [Subpart DE](#DLM1513839) (Motor vehicle expenditure) overrides this section for expenditure to which that subpart relates, if a company is a close company that has chosen to apply that subpart instead of the FBT rules, in accordance with [section CX 17(4B)(c)](#DLM1513367) (Benefits provided to employees who are shareholders or investors).
+
 **Relationship with subpart DG**
 
 (6B) [Subpart DG](#DLM5494500) (Expenditure related to use of certain assets) overrides this section for expenditure to which that subpart relates.
@@ -13960,7 +14116,7 @@ capital limitation, deduction, general limitation, general permission, interest
 
 (8) This section supplements the general permission and overrides the capital limitation, the exempt income limitation, and the withholding tax limitation. The other general limitations still apply.
 
-business, capital limitation, company, consolidated group, deduction, dividend, exempt income, exempt income limitation, fixed establishment, general limitation, general permission, income, interest, New Zealand, non-resident company, qualifying company, supplement, wholly-owned group of companies, withholding tax limitation
+business, capital limitation, close company, company, consolidated group, deduction, dividend, exempt income, exempt income limitation, FBT rules, fixed establishment, general limitation, general permission, income, interest, New Zealand, non-resident company, qualifying company, supplement, wholly-owned group of companies, withholding tax limitation
 
 2004 No 35 s [DB 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -13969,10 +14125,14 @@ business, capital limitation, company, consolidated group, deduction, dividend, 
 - Section DB 7(3)(a): amended (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by [section 45(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832367) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 7(3)(b): amended (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by [section 45(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832367) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 7(3)(bb): inserted (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by [section 45(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832367) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section DB 7(6BA) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912556) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DB 7(6BA): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912556) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section DB 7(6B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 25(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165833) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 7(6B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 25(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165833) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 7(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 70(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400235) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 7(7): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 70(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400235) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 7 list of defined terms **close company**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912556) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DB 7 list of defined terms **FBT rules**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912556) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -14004,6 +14164,10 @@ business, capital limitation, company, consolidated group, deduction, dividend, 
 
 (6) [Section FM 12](#DLM1516650) (Expenditure when deduction would be denied to consolidated group) may apply to allow a deduction under this section to a company that is part of a consolidated group.
 
+**Relationship with subpart DE**
+
+(6BA) [Subpart DE](#DLM1513839) (Motor vehicle expenditure) overrides this section for expenditure to which that subpart relates, if a company is a close company that has chosen to apply that subpart instead of the FBT rules, in accordance with [section CX 17(4B)(c)](#DLM1513367) (Benefits provided to employees who are shareholders or investors).
+
 **Relationship with subpart DG**
 
 (6B) [Subpart DG](#DLM5494500) (Expenditure related to use of certain assets) overrides this section for expenditure to which that subpart relates.
@@ -14016,16 +14180,20 @@ business, capital limitation, company, consolidated group, deduction, dividend, 
 
 (8) This section supplements the general permission and overrides the capital limitation, the exempt income limitation, and the withholding tax limitation. The other general limitations still apply.
 
-company, consolidated group, deduction, exempt income limitation, general limitation, general permission, group of companies, income year, interest, resident’s restricted amalgamation, share, supplement, withholding tax limitation
+close company, company, consolidated group, deduction, exempt income limitation, FBT rules, general limitation, general permission, group of companies, income year, interest, resident’s restricted amalgamation, share, supplement, withholding tax limitation
 
 2004 No 35 s [DB 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section DB 8(6BA) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 70(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912557) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DB 8(6BA): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 70(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912557) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section DB 8(6B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 26(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165834) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 8(6B): inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 26(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165834) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section DB 8(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 71(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400236) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 8(7): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 71(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400236) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 8 list of defined terms **close company**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 70(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912557) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DB 8 list of defined terms **FBT rules**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 70(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912557) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -14172,11 +14340,11 @@ amount, deduction, general limitation, general permission, supplement
 
 <a id="DLM1513602"></a>
 
-#### DB 13 Repayment of debt disposed of at discount to associate of debtor
+#### DB 13 Repayment of debt in certain circumstances
 
 **Deduction**
 
-(1) When [section EW 49(5)(b)](#DLM1515357) (Income and deduction when debt disposed of at discount to associate of debtor) applies, the debtor is allowed a deduction for the amount quantified in that subsection.
+(1) When [section EW 49(5)(b)](#DLM1515357) (Income and deduction when debt disposed of at discount to associate of debtor) or [EW 49B(5)(b)](#DLM7281579) (Guarantees within economic group) applies, the debtor is allowed a deduction for the amount quantified in the relevant subsection.
 
 **Link with subpart DA**
 
@@ -14188,7 +14356,9 @@ amount, associated person, deduction, general limitation, general permission, su
 
 <details><summary>Amendment history</summary>
 
-- Section DB 13 heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DB 13 heading: amended, on 1 April 2017, by [section 47(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832368) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section DB 13(1): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 47(2)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832368) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section DB 13(1): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 47(2)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832368) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 13(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -14293,6 +14463,45 @@ amount, deduction, imputation credit, pay, replacement payment, share-lending ar
 </details>
 
 ### Premises or land costs
+
+<a id="DLM7270180"></a>
+
+#### DB 18AA Square metre rate method
+
+**When this section applies**
+
+(1) A person may choose to apply this section to determine the amount of a deduction, in an income year, for the proportion of business use of a building (the **premises**) that is used partly for business purposes and partly for other purposes.
+
+**Amount of deduction**
+
+(2) The amount of the deduction allowed in an income year for the business use of the premises is calculated using the formula—
+
+(total premise costs × business proportion) + <br>(business square metres × square metre rate).
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **total premise costs** is the total amount of actual mortgage interest, rates, and rent that the person has paid with respect to the premises in the income year:
+- (b) **business proportion** is determined by dividing business square metres by the total area of the premises in square metres:
+- (c) **business square metres** is the total area, in square metres, of any separately identifiable parts of the premises that are used primarily for business purposes:
+- (d) **square metre rate** is the applicable square metre rate that is published by the Commissioner.
+
+**No other deductions allowed**
+
+(4) A person who makes an election to apply this section under subsection (1) is not entitled to claim any other deductions for the business use of the premises.
+
+**Setting square metre rates**
+
+(5) For the purposes of this section, the Commissioner must from time to time set and publish square metre rates.
+
+amount, business use, Commissioner, deduction, income year
+
+<details><summary>Amendment history</summary>
+
+- Section DB 18AA: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 71(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912558) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM6663117"></a>
 
@@ -17297,15 +17506,28 @@ associated person, business, business contacts, business premises, shareholder
 
 (2) This subpart does not apply—
 
-- (a) to a company:
+- (a) to a company, unless the company is a close company to which [section CX 17(4B)(b) and (c)](#DLM1513367) (Benefits provided to employees who are shareholders or investors) applies:
 - (b) to a person whose only income is income from employment:
 - (c) to a motor vehicle that is used only—
   - (i) for the purpose of deriving income; or
   - (ii) for a purpose that constitutes a fringe benefit.
 
-business use, company, fringe benefit, income, income from employment, motor vehicle
+**Application of subpart to close companies**
+
+(3) When this subpart applies to a close company to which [section CX 17(4B)(b) and (c)](#DLM1513367) (Benefits provided to employees who are shareholders or investors) applies, business use of a motor vehicle by a shareholder-employee of the close company is treated as being business use by the close company.
+
+business use, close company, company, fringe benefit, income, income from employment, motor vehicle
 
 2004 No 35 s [DE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DE 1(2)(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 72(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912562) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 1(3) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 72(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912562) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 1(3): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 72(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912562) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 1 list of defined terms **close company**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 72(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912562) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1513843"></a>
 
@@ -17316,7 +17538,17 @@ business use, company, fringe benefit, income, income from employment, motor veh
 (1) A person is allowed a deduction for—
 
 - (a) expenditure that they incur for the business use of a motor vehicle:
+- (ab) interest on amounts used to fund, directly or indirectly, expenditure the person incurs for the business use of a motor vehicle, if the person is a close company that has chosen to apply this subpart instead of the FBT rules, in accordance with [section CX 17(4B)(c)](#DLM1513367) (Benefits provided to employees who are shareholders or investors):
 - (b) an amount of depreciation loss for the business use of a motor vehicle.
+
+**Costs method or kilometre rate method**
+
+(1B) A person can choose under [section DE 2B](#DLM7271117) to calculate the total amount of the deduction described in subsection (1)—
+
+- (a) under subsections (2) and (4) (the **costs method**) by adding together—
+  - (i) a deduction amount for expenditure, calculated under subsection (2); and
+  - (ii) a deduction amount for depreciation loss, calculated as described in subsection (4); or
+- (b) by using the kilometre rate method described in [section DE 12](#DLM1513881).
 
 **Amount, and timing, of deduction: expenditure**
 
@@ -17326,7 +17558,7 @@ expenditure × business proportion.
 
 **Definition of item in formula**
 
-(3) In the formula in subsection (2), **business proportion** is the proportion of business use of the motor vehicle for the income year, expressed as a decimal, calculated under [sections DE 3 to DE 12](#DLM1513859).
+(3) In the formula in subsection (2), **business proportion** is the proportion of business use of the motor vehicle for the income year, expressed as a decimal, calculated under [sections DE 3 to DE 11](#DLM1513859).
 
 **Amount, and timing, of deduction: depreciation loss**
 
@@ -17347,7 +17579,7 @@ standard calculation × business proportion.
 (6) In the formula in subsection (5),—
 
 - (a) **standard calculation** is the amount resulting from a calculation made for the motor vehicle under [section EE 16](#DLM1514536) (Amount resulting from standard calculation):
-- (b) **business proportion** is the proportion of business use of the motor vehicle for the income year (expressed as a decimal) calculated under [sections DE 3 to DE 12](#DLM1513859).
+- (b) **business proportion** is the proportion of business use of the motor vehicle for the income year (expressed as a decimal) calculated under [sections DE 3 to DE 11](#DLM1513859).
 
 **When subsection (8) applies**
 
@@ -17389,7 +17621,7 @@ disposal depreciation loss × business proportion.
 (12) In the formula in subsection (11),—
 
 - (a) **disposal depreciation loss** is the amount resulting from a calculation made for the vehicle under [section EE 48(2)](#DLM1514660):
-- (b) **business proportion** is the proportion of business use of the vehicle for the income year calculated under [sections DE 3 to DE 12](#DLM1513859), expressed as a decimal.
+- (b) **business proportion** is the proportion of business use of the vehicle for the income year calculated under [sections DE 3 to DE 11](#DLM1513859), expressed as a decimal.
 
 **Link with subpart DA**
 
@@ -17399,19 +17631,66 @@ adjusted tax value, amount, business use, deduction, depreciation loss, general 
 
 2004 No 35 s [DE 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section DE 2(1)(ab): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 73(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912563) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2(1B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 73(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912563) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2(1B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 73(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912563) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2(3): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 73(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912563) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2(6)(b): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 73(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912563) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 2(12)(b): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 73(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912563) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7271117"></a>
+
+#### DE 2B Election to use kilometre rate method or costs method
+
+**Election to use kilometre rate method**
+
+(1) A person may, in their return of income for an income year, choose to apply the kilometre rate method described in [section DE 12](#DLM1513881) to calculate a deduction for the business use of a motor vehicle and for the income year that includes the latest of—
+
+- (a) 1 April 2017, unless the person disposes of the motor vehicle in that income year:
+- (b) the day on which they acquire the motor vehicle:
+- (c) the day on which they first start using the motor vehicle for business purposes.
+
+**Election to use costs method**
+
+(2) If a person does not make an election under subsection (1), they are treated as making an election in the return of income to use the costs method for the corresponding income year.
+
+**Election cannot be revoked**
+
+(3) An election made under subsection (1) or (2) in relation to a particular motor vehicle cannot be revoked, and applies for all subsequent income years until the end of the income year that includes the day on which the person disposes of the motor vehicle.
+
+business, business use, deduction, income year, motor vehicle, return of income
+
+<details><summary>Amendment history</summary>
+
+- Section DE 2B: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 74](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912564) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
 <a id="DLM1513859"></a>
 
 #### DE 3 Methods for calculating proportion of business use
 
-The 3 methods that may be used to calculate the proportion of business use of a motor vehicle are—
+The 2 methods that may be used to calculate the proportion of business use of a motor vehicle are—
 
 - (a) actual records, *see* [section DE 5](#DLM1513864):
-- (b) a logbook, *see* [sections DE 6 to DE 11](#DLM1513867):
-- (c) mileage rates, *see* [section DE 12](#DLM1513881).
+- (b) a logbook, *see* [sections DE 6 to DE 11](#DLM1513867).
+- (c) *\[Repealed\]*
 
 business use, motor vehicle
 
 2004 No 35 s [DE 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DE 3: amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 75(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912567) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 3(b): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 75(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912567) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section DE 3(c): repealed, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 75(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912567) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1513861"></a>
 
@@ -17423,7 +17702,7 @@ business use, motor vehicle
 
 - (a) a person has not maintained actual records to show the proportion of business use of a motor vehicle; or
 - (b) a period is not a term to which a proportion of business use of a motor vehicle established by a logbook applies; or
-- (c) a person cannot use the mileage rate method.
+- (c) the person has not elected to use the kilometre rate method for the motor vehicle.
 
 **Amount of deduction**
 
@@ -17435,6 +17714,12 @@ business use, motor vehicle
 amount, business use, deduction, motor vehicle
 
 2004 No 35 s [DE 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DE 4(1)(c): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 76(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912568) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 ### Actual records
 
@@ -17572,27 +17857,47 @@ business use, income year, logbook term, motor vehicle
 
 2004 No 35 s [DE 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-### Mileage rates
+### Kilometre rates
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 77(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912569) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1513881"></a>
 
-#### DE 12 Mileage rate method
+#### DE 12 Kilometre rate method
 
-**Using mileage rates**
+**When this section applies**
 
-(1) If a person’s business travel is 5,000 kilometres or less in an income year, they may use the mileage rate method to calculate the expenditure or loss on a motor vehicle that represents the proportion of business use of the vehicle.
+(1) This section applies for the purposes of calculating a deduction for the business use of a motor vehicle under [section DE 2(1)](#DLM1513843) if a person made an election under [section DE 2B](#DLM7271117) to apply this section.
 
 **Amount of deduction**
 
-(2) Under the mileage rate method, the person must keep details of the business use of the motor vehicle and calculate the mileage travelled for business purposes for the income year. The amount of the deduction under this method is found by multiplying the mileage rate by the distance that reflects the proportion of business use of the vehicle for the income year.
+(2) The amount of the deduction allowed for the business use of the vehicle in an income year is the sum of the amounts calculated under the following formula for each applicable kilometre rate for the vehicle for the income year:
 
-**Setting mileage rates**
+kilometre rate × kilometres travelled × business proportion.
 
-(3) For the purposes of this section, the Commissioner must from time to time set and publish a mileage rate.
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **kilometre rate** is the applicable kilometre rate that is published by the Commissioner:
+- (b) **kilometres travelled** is the total number of kilometres the vehicle has travelled, for both business purposes and other purposes, to which the applicable kilometre rate applies:
+- (c) **business proportion** is the proportion of business use of the vehicle for the income year, calculated using a method described in [sections DE 5 to DE 11](#DLM1513864), and expressed as a decimal.
+
+**Setting kilometre rates**
+
+(4) For the purposes of this section, the Commissioner must from time to time set and publish kilometre rates.
 
 amount, business, business use, Commissioner, deduction, income year, motor vehicle
 
-2004 No 35 s [DE 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+<details><summary>Amendment history</summary>
+
+- Section DE 12: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 77(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912569) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1513883"></a>
 
@@ -17738,7 +18043,7 @@ amount paid ÷ (1 − tax rate).
 (3) In the formula,—
 
 - (a) **amount paid** is the amount paid by the person for a key aspect of social rehabilitation provided to them for the income year, to the extent to which the amount is less than the amount of personal service rehabilitation payment paid to them for the income year after taking into account any amount of tax withheld:
-- (b) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under [schedule 4](#DLM1523257), part I, clause 1 (Rates of tax for schedular payments).
+- (b) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under [section RD 10B](#DLM7273014) (Amounts of tax for schedular payments).
 
 **Link with subpart DA**
 
@@ -17753,7 +18058,7 @@ amount, amount of tax, assessable income, capital limitation, general limitation
 - Section DF 4: substituted, on 1 July 2008, by [section 343](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172426) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DF 4(1): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 4(3) heading: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section DF 4(3)(b): amended (with effect on 1 July 2008), on 6 October 2009, by [section 88](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400252) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DF 4(3)(b): replaced, on 1 April 2017, by [section 78](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912574) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -22994,6 +23299,122 @@ actuarially determined, amount, best estimate assumptions, capital limitation, d
 
 </details>
 
+<a id="DLM7276307"></a>
+
+#### DW 5 Aircraft operators: aircraft engines and aircraft engine overhauls
+
+**When this section applies**
+
+(1) This section applies for a person when—
+
+- (a) the person carries on a business involving the operation of an aircraft that includes an aircraft engine; and
+- (b) the person is required to maintain and repair the aircraft engine and pieces of the aircraft engine, when operating the aircraft, and to perform successive aircraft engine overhauls of the aircraft engine at intervals no greater than the scheduled overhaul period for the aircraft engine.
+
+**Deduction for aircraft engine overhaul**
+
+(2) For expenditure incurred by the person in carrying out an aircraft engine overhaul of an aircraft engine—
+
+- (a) the person has a deduction to the extent to which the process does not produce a significant increase in the performance of the aircraft engine by comparison with the aircraft engine’s performance specifications before the aircraft engine overhaul:
+- (b) an amount for which the person does not have a deduction under paragraph (a)—
+  - (i) is an increase in the cost of the aircraft to the person, if the aircraft engine is an unpriced aircraft engine; or
+  - (ii) is an increase in the cost of the aircraft engine to the person, otherwise.
+
+**Deduction for aircraft engine when acquired for price**
+
+(3) A person who acquires an aircraft engine for use with an aircraft, other than as an unpriced aircraft engine with the aircraft, has a deduction of an amount given by subsection (4)—
+
+- (a) for expenditure incurred in acquiring the aircraft engine, if the aircraft engine is acquired other than under a finance lease; or
+- (b) for part of the value of the aircraft engine determined under [section EW 32](#DLM1515313) (Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease), if the aircraft engine is acquired under a finance lease.
+
+**Amount of deduction under subsection (3)**
+
+(4) The amount of the person’s deduction under subsection (3) is—
+
+- (a) equal to the estimated cost of an aircraft engine overhaul for the aircraft engine at the time of the acquisition, if—
+  - (i) when the aircraft engine is acquired, the aircraft engine has not been used significantly since being manufactured or having an aircraft engine overhaul; and
+  - (ii) the estimated cost is less than the amount referred to in paragraph (c); or
+- (b) equal to a fraction, calculated from the proportion of the scheduled overhaul period for the aircraft engine that is unexpired when the aircraft engine is acquired, of the estimated cost of an aircraft engine overhaul for the aircraft engine at the time of the acquisition, if the fraction of the estimated cost is less than the amount referred to in paragraph (c); or
+- (c) equal to the expenditure incurred in acquiring the aircraft engine, if the amount is not given by paragraph (a) or (b).
+
+**Deduction for unpriced aircraft engine when acquired**
+
+(5) A person who acquires an aircraft including an unpriced aircraft engine has a deduction of an amount given by subsection (6)—
+
+- (a) for part of the expenditure incurred in acquiring the aircraft, if the aircraft is acquired other than under a finance lease; or
+- (b) for part of the value of the aircraft determined under [section EW 32](#DLM1515313), if the aircraft is acquired under a finance lease.
+
+**Amount of deduction under subsection (5)**
+
+(6) The amount of the person’s deduction under subsection (5) is—
+
+- (a) equal to the estimated cost of an aircraft engine overhaul for the aircraft engine at the time of the acquisition, based on market prices, if the aircraft engine, when acquired, has not been used significantly since being manufactured or having an aircraft engine overhaul; or
+- (b) equal to a fraction, calculated from the proportion of the scheduled overhaul period for the aircraft engine that is unexpired when the aircraft is acquired, of the estimated cost of an aircraft engine overhaul for the aircraft engine at the time of the acquisition based on market prices; or
+- (c) equal to a fraction, agreed with the Commissioner, of the expenditure incurred in acquiring the aircraft including the unpriced aircraft engine.
+
+**Exception: person making election under section EJ 26**
+
+(7) If a person has made an election under [section EJ 26](#DLM7281506) (Allocation of expenditure on aircraft engine overhauls: election by operator of single aircraft),—
+
+- (a) the person is not allowed a deduction referred to in subsection (3) or (5); and
+- (b) each aircraft engine of the person is an unpriced aircraft engine for the purposes of this section.
+
+**Expenditure on piece fitted to aircraft in aircraft engine overhaul**
+
+(8) The amount of expenditure incurred by a person, in carrying out an aircraft engine overhaul, for a piece that is fitted as a replacement piece to the aircraft as part of the aircraft engine overhaul is—
+
+- (a) the adjusted tax value of the piece for the person before the piece is fitted, if the piece is an item of depreciable property before being fitted:
+- (b) the portion of the person’s expenditure on the piece that is unexpired before the piece is fitted, otherwise.
+
+**Link with subpart DA**
+
+(9) This section overrides the capital limitation. The other general limitations still apply.
+
+adjusted tax value, aircraft engine, aircraft engine overhaul, business, capital limitation, deduction, depreciable property, finance lease, general limitation, scheduled overhaul period, unpriced aircraft engine
+
+<details><summary>Amendment history</summary>
+
+- Section DW 5: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 52(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832371) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="DLM7276309"></a>
+
+#### DW 6 Aircraft operators: payments and adjustments under finance leases
+
+**When this section applies**
+
+(1) This section applies when a person leasing under a finance lease an aircraft engine, or an aircraft including an unpriced aircraft engine, meets the requirements of [section DW 5(1)](#DLM7276307) for being allowed a deduction for expenditure incurred in performing an aircraft engine overhaul of the aircraft engine.
+
+**Payments during lease to lessor towards aircraft engine maintenance**
+
+(2) If, during the term of the lease, the person pays an amount under the lease to the lessor towards the cost of aircraft engine overhauls,—
+
+- (a) the person does not have a deduction for the payment; and
+- (b) a payment of a corresponding amount by the lessor to the person when the person incurs expenditure in performing an aircraft engine overhaul of the aircraft engine is not income of the person.
+
+**Deduction for surplus payments**
+
+(3) If, at the end of the lease, the total amount of the payments referred to in subsection (2)(a) exceed the total amount of the payments referred to in subsection (2)(b), the person has a deduction for the income year in which the lease ends equal to the amount of the excess.
+
+**Payments at end of lease by or to lessor for aircraft engine maintenance**
+
+(4) If the lease requires the person to pay to the lessor, or the lessor to pay to the person, at the end of the lease an amount that is calculated from the cost of an aircraft engine overhaul and the proportion of the scheduled overhaul period for the aircraft engine that is expired when the lease ends,—
+
+- (a) an amount that the person is required to pay is allowed as a deduction of the person; and
+- (b) an amount that the person is entitled to receive is income of the person under [section CG 4(2)](#DLM1512836) (Receipts for expenditure or loss from insurance, indemnity, or otherwise).
+
+**Relationship with section CG 4**
+
+(5) This section overrides [section CG 4](#DLM1512836).
+
+aircraft engine, aircraft engine overhaul, deduction, finance lease, lease, lessor, pay, scheduled overhaul period, unpriced aircraft engine
+
+<details><summary>Amendment history</summary>
+
+- Section DW 6: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 52(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832371) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM1514195"></a>
 
 ### Subpart DX Other expenditure
@@ -23698,6 +24119,69 @@ adjusted tax value, amount, asset, company, deduction, depreciation loss, income
 
 </details>
 
+<a id="DLM7279639"></a>
+
+#### DZ 22 Aircraft maintenance: aircraft engines acquired before 2017–18 income year
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person, before the 2017–18 income year, acquires an aircraft engine or an aircraft including an unpriced aircraft engine; and
+- (b) the person is required to perform aircraft engine overhauls of the aircraft engine when operating the aircraft; and
+- (c) the adjusted tax value of the aircraft engine or aircraft is reduced at the beginning of the 2017–18 income year by an amount under [section EZ 23BA](#DLM7281588) (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased); and
+- (d) the person does not make an election under [section EJ 26](#DLM7281506) (Allocation of expenditure on aircraft engine overhauls: election by operator of single aircraft) for the 2017–18 income year.
+
+**Deduction if aircraft engine overhaul since acquisition**
+
+(2) If the person has performed an aircraft engine overhaul of the aircraft engine before the beginning of the 2017–18 income year, the person has a deduction for the 2017–18 income year of an amount equal to the amount of the reduction referred to in subsection (1)(c).
+
+**Deduction in absence of aircraft engine overhaul since acquisition**
+
+(3) If the person has not performed an aircraft engine overhaul of the aircraft engine before the beginning of the 2017–18 income year, the person has a deduction,—
+
+- (a) for the 2017–18 income year, of an amount equal to the amount of the reduction referred to in subsection (1)(c), reduced by an amount that, as a proportion of the reduction, corresponds to the proportion of the scheduled overhaul period for the aircraft engine that is unexpired at the end of the 2017–18 income year:
+- (b) for an income year later than the 2017–18 income year, of an amount that, as a proportion of the reduction referred to in subsection (1)(c), corresponds to the proportion of the scheduled overhaul period of the aircraft engine that is included in the income year.
+
+adjusted tax value, aircraft engine, aircraft engine overhaul, deduction, income year, scheduled overhaul period, unpriced aircraft engine
+
+<details><summary>Amendment history</summary>
+
+- Section DZ 22: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 53(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832376) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="DLM7279641"></a>
+
+#### DZ 23 Aircraft maintenance: tax accounting provisions for expenditure incurred after 2016–17 income year
+
+**When this section applies**
+
+(1) This section applies when a person has at the beginning of the 2017–18 income year an amount (the **anticipated deduction**) of a tax accounting provision, for expenditure on aircraft maintenance, that is included as a deduction in the calculation of the person’s taxable income for an earlier income year although the amount is not a deduction allowed by this Act for the earlier income year.
+
+**Expenditure on aircraft maintenance other than aircraft engine overhauls**
+
+(2) For the earliest income year, after the 2016–17 income year, in which the person incurs expenditure on the maintenance of an aircraft other than an aircraft engine overhaul, the person—
+
+- (a) is not allowed a deduction for the expenditure to the extent to which the expenditure in the income year is offset by an anticipated deduction for expenditure on such maintenance; and
+- (b) if the anticipated deduction for such expenditure exceeds the amount of the expenditure in the income year, derives income under [section CZ 34](#DLM7276302) (Income arising from tax accounting provision for aircraft engine overhauls) equal to the amount of the excess.
+
+**Expenditure on aircraft engine overhauls**
+
+(3) For income years after the 2016–17 income year in which the person incurs expenditure on an aircraft engine overhaul, beginning with the earliest such income year,—
+
+- (a) the person is not allowed a deduction for the expenditure to the extent to which the expenditure in the income year is offset by an anticipated deduction for expenditure on an aircraft engine overhaul; and
+- (b) if the anticipated deduction exceeds the amount of the expenditure in the income year, the excess is carried forward as an anticipated deduction to the next income year in which the person incurs expenditure on an aircraft engine overhaul; and
+- (c) paragraphs (a) and (b) apply as required to income years until the amount of the anticipated deduction at the beginning of the 2017–18 income year is offset completely.
+
+aircraft engine overhaul, deduction, income, income year, taxable income
+
+<details><summary>Amendment history</summary>
+
+- Section DZ 23: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 53(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832376) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM1514266"></a>
 
 ## Part E Timing and quantifying rules
@@ -23754,6 +24238,7 @@ deduction, excepted financial arrangement, income, income year, original share, 
 - (e) a specified lease or a lease to which [section EJ 10](#DLM1515118) (Personal property lease payments) applies:
 - (f) property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which [sections EJ 12 to EJ 20](#DLM1515128) (which relate to petroleum mining) apply:
 - (fb) property that arises as a result of mining development expenditure or mining exploration expenditure to which [sections EJ 20B to EJ 20E](#DLM6036007) (which relate to mineral mining) apply:
+- (fc) property fitted to an aircraft engine as part of an aircraft engine overhaul to which [section DW 5](#DLM7276307) (Aircraft operators: aircraft engines and aircraft engine overhauls) applies:
 - (g) a financial arrangement valued under [subpart EW](#DLM1515229) (Financial arrangements rules).
 
 **Timing of deduction**
@@ -23763,13 +24248,16 @@ deduction, excepted financial arrangement, income, income year, original share, 
 - (a) the income year in which the person disposes of the property; and
 - (b) the income year in which the property ceases to exist.
 
-deduction, excepted financial arrangement, film, film right, financial arrangement, income year, lease, pay, petroleum development expenditure, petroleum exploration expenditure, revenue account property, specified lease, trading stock
+aircraft engine, aircraft engine overhaul, deduction, excepted financial arrangement, film, film right, financial arrangement, income year, lease, pay, petroleum development expenditure, petroleum exploration expenditure, revenue account property, specified lease, trading stock
 
 2004 No 35 s [EA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EA 2(1)(fb): inserted, on 1 April 2014, by [section 45](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747918) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EA 2(1)(fc): inserted, on 1 April 2017, by [section 54(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030422) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EA 2 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 54(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030422) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EA 2 list of defined terms **aircraft engine overhaul**: inserted, on 1 April 2017, by [section 54(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030422) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -23805,7 +24293,7 @@ deduction, excepted financial arrangement, film, film right, financial arrangeme
 (3) The unexpired portion of a person’s expenditure at the end of an income year—
 
 - (a) is income of the person in the income year under [section CH 2](#DLM1512848) (Adjustment for prepayments); and
-- (b) is an amount for which the person is allowed a deduction in the following income year under [section DB 50](#DLM1513728) (Adjustment for prepayments).
+- (b) is an amount for which the person is allowed a deduction in the following income year under [section DB 50](#DLM1513728) (Adjustment for prepayments), if subsection (4B) does not apply.
 
 **Unexpired portion: expenditure on goods**
 
@@ -23813,6 +24301,10 @@ deduction, excepted financial arrangement, film, film right, financial arrangeme
 
 - (a) the person has not used up the goods in deriving income; and
 - (b) the goods are not destroyed or rendered useless for the purpose of deriving income.
+
+**Expenditure on goods used in aircraft engine overhaul**
+
+(4B) The unexpired portion of expenditure on pieces that are fitted to an aircraft engine as part of an aircraft engine overhaul is treated as being expenditure incurred in carrying out the aircraft engine overhaul for the purposes of [sections DW 5](#DLM7276307) and [DW 6](#DLM7276309) (which relate to the acquisition, overhaul, and leasing of aircraft engines).
 
 **Unexpired portion: expenditure on services**
 
@@ -23830,7 +24322,7 @@ deduction, excepted financial arrangement, film, film right, financial arrangeme
 
 (8) The Commissioner may excuse a person from complying with this section under [section 91AAC](../1994/166-tax-administration-act-1994.md#DLM353632) of the Tax Administration Act 1994.
 
-amount, Commissioner, deduction, employee, film, film right, goods, income, income year, land, leasehold estate, pay, revenue account property, services
+aircraft engine, aircraft engine overhaul, amount, Commissioner, deduction, employee, film, film right, goods, income, income year, land, leasehold estate, pay, revenue account property, services
 
 2004 No 35 s [EA 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -23838,8 +24330,13 @@ amount, Commissioner, deduction, employee, film, film right, goods, income, inco
 
 - Section EA 3(2)(db): inserted (with effect on 1 April 2013), on 17 July 2013, by [section 38(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256322) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EA 3(2)(gb): inserted, on 1 April 2014, by [section 46](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747919) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EA 3(3)(b): amended, on 1 April 2017, by [section 55(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030423) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EA 3(4B) heading: inserted, on 1 April 2017, by [section 55(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030423) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EA 3(4B): inserted, on 1 April 2017, by [section 55(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030423) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EA 3(7): amended, on 1 April 2015, by [section 64](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736049) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EA 3(7): amended (with effect on 1 April 2008), on 6 October 2009, by [section 111](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178468) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EA 3 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 55(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030423) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EA 3 list of defined terms **aircraft engine overhaul**: inserted, on 1 April 2017, by [section 55(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030423) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EA 3 list of defined terms **land**: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 38(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256322) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EA 3 list of defined terms **leasehold estate**: inserted (with effect on 1 April 2013), on 17 July 2013, by [section 38(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256322) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
@@ -23856,6 +24353,7 @@ amount, Commissioner, deduction, employee, film, film right, goods, income, inco
 - (a) a person is allowed a deduction in an income year for an amount of expenditure on employment income; and
 - (b) the person has not paid the amount at the end of—
   - (i) the 63rd day after the end of the income year; or
+  - (ib) the income year, if they choose, in a return of income, to not use paragraph (i) or (ii); or
   - (ii) the period described in subsection (3), for employment income paid to a shareholder-employee.
 
 **Unpaid amount**
@@ -23909,6 +24407,7 @@ amount, arrangement, associated person, business, deduction, employee, employmen
 
 <details><summary>Amendment history</summary>
 
+- Section EA 4(1)(b)(ib): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 79(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912575) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section EA 4(4) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EA 4(4): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EA 4(4)(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -26702,12 +27201,13 @@ The following property is not **depreciable property**:
 - (d) financial arrangements:
 - (e) excepted financial arrangements other than depreciable intangible property:
 - (f) property that will not decline in value, as far as its owner is concerned, because, when they dispose of it, they have a right to be compensated for any decline in its value:
+- (fb) property that is a piece of an item of depreciable property that is an aircraft or an aircraft engine, if the expenditure on the piece is treated under [section DW 5(8)](#DLM7276307) (Aircraft operators: aircraft engines and aircraft engine overhauls) as being expenditure incurred in carrying out an aircraft engine overhaul:
 - (g) property that its owner chooses, under [section EE 8](#DLM1514515), to treat as not depreciable:
 - (h) property that its owner chooses, under [section EE 38](#DLM1514633), to deal with under that section:
 - (i) property for whose cost a person other than the property’s owner is allowed a deduction:
 - (j) property for whose cost a person is allowed a deduction under a provision of this Act outside this subpart or under a provision of an earlier Act, except for an asset to which [section DU 6(4)](#DLM1514106) (Depreciation) applies.
 
-building, deduction, depreciable intangible property, depreciable property, dispose, excepted financial arrangement, financial arrangement, land, own, property, trading stock
+aircraft engine, aircraft engine overhaul, building, deduction, depreciable intangible property, depreciable property, dispose, excepted financial arrangement, financial arrangement, land, own, property, trading stock
 
 2004 No 35 s [EE 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -26717,6 +27217,9 @@ building, deduction, depreciable intangible property, depreciable property, disp
 - Section EE 7(ab): inserted, on 1 April 2015, by [section 65(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736050) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 7(c): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 65(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736050) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 7(e): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 46(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EE 7(fb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 59(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832384) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 7 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 59(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832384) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 7 list of defined terms **aircraft engine overhaul**: inserted, on 1 April 2017, by [section 59(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832384) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 7 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 7 list of defined terms **depreciable intangible property**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 46(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 7 list of defined terms **land**: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 46(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256328) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -28375,7 +28878,11 @@ arrangement, consideration, design registration, design registration application
 
 (11) The amount that a person derives from the event referred to in [section EE 47(10)](#DLM1514658) is described in [section EZ 21(1)](#DLM1516056) ([Sections EE 45](#DLM1514651) and [EE 47](#DLM1514658): permanent removal: allowance before 1 April 1995).
 
-amount, consideration, deduction, depreciation loss, dispose, geothermal well, GST, GST charged, New Zealand, registered person, relationship agreement, services, taxable supply
+**Item fitted to aircraft or aircraft engine in aircraft engine overhaul**
+
+(12) The amount that the person derives from the event referred to in [section EE 47(11)](#DLM1514658) is the adjusted tax value of the item before it is fitted as a replacement piece to an aircraft or aircraft engine as part of the aircraft engine overhaul.
+
+adjusted tax value, aircraft engine, aircraft engine overhaul, amount, consideration, deduction, depreciation loss, dispose, geothermal well, GST, GST charged, New Zealand, registered person, relationship agreement, services, taxable supply
 
 2004 No 35 s [EE 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -28398,6 +28905,11 @@ amount, consideration, deduction, depreciation loss, dispose, geothermal well, G
 - Section EE 45(9)(a): amended (with effect on 1 April 2008), on 21 December 2010, by [section 52(6)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425546) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(10): amended (with effect on 1 April 2008), on 21 December 2010, by [section 52(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425546) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(11): amended (with effect on 1 April 2008), on 21 December 2010, by [section 52(8)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425546) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(12) heading: inserted, on 1 April 2017, by [section 62(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030424) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 45(12): inserted, on 1 April 2017, by [section 62(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030424) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 45 list of defined terms **adjusted tax value**: inserted, on 1 April 2017, by [section 62(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030424) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 45 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 62(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030424) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 45 list of defined terms **aircraft engine overhaul**: inserted, on 1 April 2017, by [section 62(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030424) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -28431,7 +28943,7 @@ amount, deduction, depreciable property, depreciation loss, excluded depreciable
 
 **Events to which sections EE 48 to EE 51 apply**
 
-(1) For the purposes of [section EE 44](#DLM1514649), this section describes the events to which sections [EE 48 to EE 51](#DLM1514660) apply.
+(1) For the purposes of [section EE 44](#DLM1514649), this section describes the events to which [sections EE 48 to EE 51](#DLM1514660) apply.
 
 **Change of use or location of use**
 
@@ -28480,7 +28992,11 @@ amount, deduction, depreciable property, depreciation loss, excluded depreciable
 
 (10) The ninth event is described in [section EZ 21(2)](#DLM1516056) ([Sections EE 45](#DLM1514651) and [EE 47](#DLM1514658): permanent removal: allowance before 1 April 1995).
 
-amount, assessable income, business, deduction, depreciation loss, geothermal energy proving period, geothermal well, improvement, income year, lessee, New Zealand, own, pay, property
+**Item fitted to aircraft or aircraft engine in aircraft engine overhaul**
+
+(11) The tenth event is the fitting of an item of property to an aircraft or aircraft engine as a replacement piece as part of an aircraft engine overhaul to which [section DW 5](#DLM7276307) (Aircraft operators: aircraft engines and aircraft engine overhauls) applies.
+
+aircraft engine, aircraft engine overhaul, amount, assessable income, business, deduction, depreciation loss, geothermal energy proving period, geothermal well, improvement, income year, lessee, New Zealand, own, pay, property
 
 2004 No 35 s [EE 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -28491,6 +29007,10 @@ amount, assessable income, business, deduction, depreciation loss, geothermal en
 - Section EE 47(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 53(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425547) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 47(4) heading: substituted (with effect on 4 September 2010), on 29 August 2011, by [section 26](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945113) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 47(4): substituted (with effect on 4 September 2010), on 29 August 2011, by [section 26](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945113) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 47(11) heading: inserted, on 1 April 2017, by [section 63(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832387) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 47(11): inserted, on 1 April 2017, by [section 63(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832387) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 47 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 63(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832387) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 47 list of defined terms **aircraft engine overhaul**: inserted, on 1 April 2017, by [section 63(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832387) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -28579,6 +29099,10 @@ acquire, adjusted tax value, amount, building, capital contribution, considerati
 
 (2) If the consideration referred to in [section EE 44](#DLM1514649) is less than or equal to the cost of the item to the person, the amount of depreciation recovery income that the person has is an amount calculated using the formula in subsection (3).
 
+**No depreciation recovery income**
+
+(2B) Despite subsections (1) and (2), there is no depreciation recovery income under this section for a motor vehicle which is dealt with under [subpart DE](#DLM1513839) if the person has made an election under [section DE 2B(1)](#DLM7271117) (Election to use kilometre rate method or costs method) to use the kilometre rate method described in [section DE 12](#DLM1513881) (Kilometre rate method) for that vehicle.
+
 **Formula**
 
 (3) The formula is—
@@ -28611,6 +29135,8 @@ adjusted tax value, amount, business, deduction, depreciation loss, depreciation
 
 <details><summary>Amendment history</summary>
 
+- Section EE 49(2B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 80(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912576) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section EE 49(2B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 80(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912576) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section EE 49(8): amended (with effect on 1 April 2008), on 30 March 2017, by [section 64(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832388) (and see [section 64(2) and (3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832388)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -28895,7 +29421,7 @@ deduction
 - (cb) expenditure is included in it if the item is a patent application, a patent, a design registration, a design registration application, plant variety rights, or a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and the expenditure has given rise under [section CG 7B](#DLM6191701) (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the item; and
 - (d) expenditure—
   - (i) is not excluded from it if it is described in [section EZ 22(2)(a)](#DLM1516058); and
-  - (ii) is excluded from it if it is described in [section EZ 22(2)(b)](#DLM1516058).
+  - (ii) is excluded from it if it is described in [section EZ 22(2)(b)](#DLM1516058) or [EZ 23BA(2)](#DLM7281588) (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased).
 
 amount, deduction, depreciation loss, design registration, design registration application
 
@@ -28905,6 +29431,7 @@ amount, deduction, depreciation loss, design registration, design registration a
 
 - Section EE 57(3)(cb): inserted (with effect on 1 April 2014 and applying for the 2014–15 and later income years), on 30 June 2014, by [section 67(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736052) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EE 57(3)(cb): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 125(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391698) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EE 57(3)(d)(ii): amended, on 1 April 2017, by [section 65](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030425) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 57 list of defined terms **design registration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 125(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391698) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 57 list of defined terms **design registration application**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 125(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391698) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -28930,14 +29457,16 @@ amount, deduction, depreciation loss, design registration, design registration a
 
 **Base value**
 
-(2) **Base value** is the item’s market value when the person starts to use it, or to have it available for use, for the purpose of deriving assessable income or carrying on a business for the purpose of deriving assessable income.
+(2) **Base value** is the item’s market value when the person starts to use it, or to have it available for use, for the purpose of deriving assessable income or carrying on a business for the purpose of deriving assessable income, reduced for an item that is an aircraft engine or aircraft by an amount referred to in [section EZ 23BA(2)](#DLM7281588) (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased) for the item.
 
-acquire, amount, assessable income, building, business, deduction, depreciation loss, income year, petroleum-related depreciable property
+acquire, aircraft engine, amount, assessable income, building, business, deduction, depreciation loss, income year, petroleum-related depreciable property
 
 2004 No 35 s [EE 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EE 58(2): amended, on 1 April 2017, by [section 66(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030426) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 58 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 66(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030426) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 58 list of defined terms **building**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 84](../2010/27-taxation-budget-measures-act-2010.md#DLM2981164) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 </details>
@@ -29003,7 +29532,8 @@ acquire, amount, associated person, deduction, depreciation loss, own, petroleum
 - (a) [section EE 52(2)](#DLM1514690):
 - (b) [section EE 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004:
 - (c) section EG 19(5) of the Income Tax Act 1994:
-- (d) the provision described in [section EZ 22(4)](#DLM1516058) (Base value and total deductions in [section EE 56](#DLM1514702): before 1 April 1995).
+- (d) the provision described in [section EZ 22(4)](#DLM1516058) (Base value and total deductions in [section EE 56](#DLM1514702): before 1 April 1995); and
+- (e) [section EZ 23BA(3)](#DLM7281588) (Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased).
 
 **Second amount for purposes of subsection (1)**
 
@@ -29048,6 +29578,8 @@ acquire, adjusted tax value, amount, assessable income, associated person, busin
 
 <details><summary>Amendment history</summary>
 
+- Section EE 60(2)(d): amended, on 1 April 2017, by [section 67(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030427) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section EE 60(2)(e): inserted, on 1 April 2017, by [section 67(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030427) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EE 60(3)(a)(ib): inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 126(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391699) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EE 60(3B) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 47(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165958) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EE 60(3B): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 31(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955119) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -33106,6 +33638,168 @@ amount, assessable income, deduction, depreciation loss, development, income yea
 
 2004 No 35 s [EJ 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+### Aircraft engine overhauls
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832390) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="DLM7281502"></a>
+
+#### EJ 24 Allocation of expenditure on aircraft engine overhauls
+
+**When this section applies**
+
+(1) This section applies when a person is allowed a deduction under [section DW 5](#DLM7276307) or [DW 6](#DLM7276309) (which relate to the acquisition, overhaul, and leasing of aircraft engines) for expenditure incurred in acquiring an aircraft engine or in performing an aircraft engine overhaul of an aircraft engine or under a finance lease involving an aircraft engine.
+
+**Allocation of deduction: general rule**
+
+(2) A person who does not make an election under [section EJ 25](#DLM7281504) or [EJ 26](#DLM7281506) must allocate a proportion of the deduction for an acquisition or aircraft engine overhaul to each income year that includes a part of the scheduled overhaul period following the acquisition or aircraft engine overhaul, with the proportion for an income year being equal to the proportion of the scheduled overhaul period that occurs in the income year.
+
+**Exception: allocation of deduction when early aircraft engine overhaul**
+
+(3) If the person performs in an income year an aircraft engine overhaul during the scheduled overhaul period relating to the preceding acquisition or aircraft engine overhaul of the aircraft engine, the person must allocate to the income year the part of the deduction for the preceding acquisition or aircraft engine overhaul that would otherwise be allocated under subsection (2) to a later income year.
+
+**Exception: allocation of deduction when lease ends**
+
+(4) If the person leases an aircraft engine, or an aircraft including an unpriced aircraft engine, under a lease that ends before the end of the scheduled overhaul period relating to the preceding acquisition or aircraft engine overhaul of the aircraft engine, the person must allocate to the income year in which the lease ends the part of the deduction for the preceding acquisition or aircraft engine overhaul that would otherwise be allocated under subsection (2) to a later income year.
+
+aircraft engine, aircraft engine overhaul, associated person, blood relationship, business, deduction, income year, lease, scheduled overhaul period, unpriced aircraft engine
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 24: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832390) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="DLM7281504"></a>
+
+#### EJ 25 Allocation of expenditure on aircraft engine overhauls: election by IFRS user
+
+**Election**
+
+(1) A person may elect to quantify and allocate under this section the amount of a deduction allowed by [section DW 5](#DLM7276307) or [DW 6](#DLM7276309) (which relate to the acquisition, overhaul, and leasing of aircraft engines) in relation to an aircraft or aircraft engine and an income year if—
+
+- (a) the person is a New Zealand resident or holds a valid certificate of registration for the aircraft from the Director of Civil Aviation under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); and
+- (b) the person uses IFRS rules to prepare financial statements; and
+- (c) the aircraft is treated under the IFRS rules as being owned by the person or is leased by the person under a finance lease.
+
+**Adjusted figures from financial statements**
+
+(2) A person who elects to rely on this subsection must quantify and allocate deductions under [section DW 5](#DLM7276307) or [DW 6](#DLM7276309) for an assessment to which the election applies by using the figures relating to aircraft and aircraft engines used in the person’s financial statements and using methods and adjustments agreed with the Commissioner.
+
+**Currency of election**
+
+(3) An election under this section applies for each assessment that is made by the person—
+
+- (a) after the person—
+  - (i) reaches any necessary agreement under subsection (2) with the Commissioner; and
+  - (ii) notifies the Commissioner of the election when or before making a return based on the elected approach; and
+  - (iii) is notified that the Commissioner accepts the election, if the Commissioner has previously notified the person under paragraph (d); and
+- (b) before the person’s return for an income year for which the person does not meet the requirements of subsection (1); and
+- (c) before the person notifies the Commissioner, when or before making a return based on an approach other than the elected approach, that the election is revoked; and
+- (d) before the person is notified that the Commissioner will not accept assessments based on the elected approach.
+
+**Grounds for Commissioner’s refusal**
+
+(4) The Commissioner may give to the person a notice referred to in subsection (3)(d), or may refuse to give to the person a notice referred to in subsection (3)(a)(iii), if the Commissioner considers that the person has, in making an assessment, departed significantly from an agreement with the Commissioner or from the requirements of the IFRS rules.
+
+aircraft engine, Commissioner, deduction, finance lease, financial statements, IFRS, income year, lease, New Zealand resident, notice, notify, return
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 25: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832390) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="DLM7281506"></a>
+
+#### EJ 26 Allocation of expenditure on aircraft engine overhauls: election by operator of single aircraft
+
+**Election**
+
+(1) A person may elect to quantify and allocate under this section the amount of a deduction allowed by [section DW 5](#DLM7276307) or [DW 6](#DLM7276309) (which relate to the acquisition, overhaul, and leasing of aircraft engines) in relation to an aircraft and an income year if—
+
+- (a) no more than 1 aircraft is operated in business by the person and persons who are associated with the person other than by blood relationship; and
+- (b) no more than 1 aircraft is operated in a particular business by the person and a person who is associated with the person by blood relationship.
+
+**Expenditure on acquisition and overhaul of aircraft engines**
+
+(2) A person who elects to rely on this subsection to the income year must—
+
+- (a) allocate a deduction under [section DW 5(2)](#DLM7276307) to the income year of the aircraft engine overhaul to which the deduction relates; and
+- (b) treat each aircraft engine as an unpriced aircraft engine for the purposes of [section DW 5](#DLM7276307).
+
+**Currency of election**
+
+(3) An election under this section applies for each assessment that is made by the person—
+
+- (a) after the person notifies the Commissioner of the election, when or before making a return based on the approach required by subsection (2); and
+- (b) before the person’s return for the third consecutive income year in which the person does not meet the requirements of subsection (1); and
+- (c) before the person notifies the Commissioner, when or before making a return based on an approach other than the elected approach, that the election is revoked.
+
+aircraft engine, associated person, business, blood relationship, business, deduction, income year, notice, notify, return, unpriced aircraft engine
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 26: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832390) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="DLM7281508"></a>
+
+#### EJ 27 Disposal of aircraft engine or aircraft
+
+**When this section applies**
+
+(1) This section applies when a person—
+
+- (a) is allowed a deduction under [section DW 5](#DLM7276307) or [DZ 22](#DLM7279639) (which relate to deductions for expenditure on aircraft engine maintenance) in relation to an aircraft engine or an aircraft including an unpriced aircraft engine; and
+- (b) disposes of the aircraft engine or aircraft.
+
+**Allocation of remaining deductions**
+
+(2) The person must allocate to the income year in which the disposal occurs the part of the deduction under [section DW 5](#DLM7276307) or [DZ 22](#DLM7279639) for the preceding acquisition or aircraft engine overhaul that is not allocated to an earlier income year.
+
+**Allocation of consideration**
+
+(3) The person must allocate the consideration derived for the disposal between—
+
+- (a) the aircraft engine or aircraft as an item of depreciable property; and
+- (b) the unexpired portion of the scheduled overhaul period for the aircraft engine.
+
+**Allocation of consideration by agreement**
+
+(4) The allocation by the person under subsection (3) must be—
+
+- (a) the apportionment agreed with the purchaser; or
+- (b) a fair and reasonable apportionment, if there is no agreed apportionment under paragraph (a).
+
+**Recovery income**
+
+(5) The person derives from the disposal an amount of income equal to—
+
+- (a) the total amount of deductions under [section DW 5](#DLM7276307) or [DZ 22](#DLM7279639) allowed for the aircraft engine or aircraft and the latest scheduled overhaul period beginning before the disposal, if that amount is less than the amount described in paragraph (b); or
+- (b) the amount of consideration allocated under subsection (3) to the unexpired portion of the scheduled overhaul period for the aircraft engine, if paragraph (a) does not apply.
+
+**Sections CC 11 and FA 9: consideration paid by lessee for lease asset**
+
+(6) For the purposes of [sections CC 11](#DLM1512531) and [FA 9](#DLM1516284) (which relate to a lessee acquiring a lease asset when a lease ends), the amount of consideration paid by a lessee or an associated person of a lessee to acquire an aircraft engine or aircraft, after the term of a finance lease of the aircraft engine or aircraft, does not include the amount allocated under subsection (3) to the unexpired portion of the scheduled overhaul period for the aircraft engine or aircraft.
+
+**Sections CC 12 and FA 10: consideration derived by lessor from disposal of lease asset**
+
+(7) For the purposes of [sections CC 12](#DLM1512533) and [FA 10](#DLM1516286) (which relate to a lessor acquiring a lease asset when a lease ends), the amount of consideration received by the lessor for a disposal of an aircraft engine or aircraft after the term of a finance lease of the aircraft engine or aircraft does not include an amount of consideration allocated under subsection (3) to the unexpired portion of the scheduled overhaul period for the aircraft engine or aircraft.
+
+aircraft engine, aircraft engine overhaul, deduction, depreciable year, dispose, finance lease, income, income year, scheduled overhaul period, unpriced aircraft engine
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 27: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832390) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM1515159"></a>
 
 ### Subpart EK Environmental restoration accounts
@@ -36586,7 +37280,7 @@ amount, consideration, pay
 (5) If the debtor later repays the person associated with the debtor more than the amount the associated person paid for the debt, the excess amount paid by the debtor is—
 
 - (a) income, under [section CC 3(1)](#DLM1512512) (Financial arrangements), of the person associated with the debtor; and
-- (b) a deduction that the debtor is allowed under [section DB 13(1)](#DLM1513602) (Repayment of debt disposed of at discount to associate of debtor).
+- (b) a deduction that the debtor is allowed under [section DB 13(1)](#DLM1513602) (Repayment of debt in certain circumstances).
 
 amount, associated person, deduction, income, pay
 
@@ -36598,8 +37292,43 @@ amount, associated person, deduction, income, pay
 - Section EW 49(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EW 49(1): amended, on 1 April 2010, by [section 22](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226531) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EW 49(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section EW 49(5)(b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EW 49(5)(b): amended, on 1 April 2017, by [section 77](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832410) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section EW 49 list of defined terms **1988 version provisions**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="DLM7281579"></a>
+
+#### EW 49B Guarantees for associated persons
+
+**When this section applies**
+
+(1) This section applies when a guarantor pays an amount under a guarantee (a **guarantee payment**) for an associated person’s debt (the **debtor**) to the debtor’s creditor.
+
+**Repayment**
+
+(2) For the debtor, the amount of the guarantee payment is treated as consideration paid or payable by the debtor for the debt.
+
+**New debt**
+
+(3) If the guarantor has recourse to the debtor in relation to the guarantee payment, the guarantor is treated as providing the debtor with an interest-free loan for the amount of the guarantee payment.
+
+**No consideration paid**
+
+(4) For the guarantor, the guarantee payment is treated as not being consideration paid or payable by the guarantor.
+
+**Repayment: income and deduction**
+
+(5) If the debtor later repays the guarantor more than the guarantee payment, the excess paid by the debtor is—
+
+- (a) income, under [section CC 3(1)](#DLM1512512) (Financial arrangements), of the guarantor; and
+- (b) a deduction that the debtor is allowed under [section DB 13(1)](#DLM1513602) (Repayment of debt in certain circumstances).
+
+amount, associated person, base price adjustment, deduction, income
+
+<details><summary>Amendment history</summary>
+
+- Section EW 49B: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 78(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832411) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -39507,7 +40236,7 @@ accounting period, available subscribed capital, company, debenture, direct inco
 - (b) the share is not a share that may not, or ordinarily may not, be disposed of unless together with rights in another company; and
 - (c) the FIF is a company that meets the requirements of subsection (2).
 
-**Australian listed company on approved index**
+**ASX-listed Australian company**
 
 (2) The company must—
 
@@ -39515,7 +40244,7 @@ accounting period, available subscribed capital, company, debenture, direct inco
 - (b) at all times in the year when the person holds a right in the company, not be treated as resident in a country other than Australia under an agreement that—
   - (i) is between Australia and that other country; and
   - (ii) would be a double tax agreement if negotiated between New Zealand and that other country; and
-- (c) have shares included in an index that is an approved index under the ASX Operating Rules—
+- (c) be included on the official list of ASX Limited, a market licensee under Chapter 7 of the Corporations Act 2001 (Aust)—
   - (i) at the beginning of an income year, if subparagraphs (ii) and (iii) do not apply; or
   - (ii) at the earliest date in the income year on which the person owns shares in the company, if the person does not own shares in the company at the beginning of the income year; or
   - (iii) at the beginning of the final month of the preceding income year if, in the first month of an income year, the shares are cancelled or transferred under a scheme of arrangement entered into under Part 5.1 of the Corporations Act 2001 (Aust); and
@@ -39530,9 +40259,9 @@ attributing interest, cancellation, company, double tax agreement, FIF, income y
 
 - Section EX 31(1) heading: inserted, on 1 April 2008, by [section 385(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172503) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 31(1): substituted, on 1 April 2008, by [section 385(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172503) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 31(2) heading: inserted, on 1 April 2008, by [section 385(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172503) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 31(2) heading: replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 38(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516047) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EX 31(2): inserted, on 1 April 2008, by [section 385(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172503) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 31(2)(c): amended (with effect on 1 August 2010), on 2 November 2012, by [section 45](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985848) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 31(2)(c): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 38(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516047) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EX 31(2)(c)(i): amended (with effect on 1 April 2008), on 6 October 2009, by [section 168(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400382) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 31(2)(c)(ii): replaced, on 24 February 2016, by [section 144](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391718) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 31(2)(c)(iii): added (with effect on 1 April 2008), on 6 October 2009, by [section 168(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400382) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -44999,6 +45728,46 @@ Commissioner, depreciable property, diminishing value rate, economic rate, estim
 
 2004 No 35 s [EZ 21B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="DLM7281588"></a>
+
+#### EZ 23BA Aircraft acquired before 2017–18 income year: adjusted tax value, base value, reduced; total deductions increased
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a person, before the 2017–18 income year, acquires an aircraft engine or an aircraft including an unpriced aircraft engine; and
+- (b) the person is required to perform aircraft engine overhauls on the aircraft engine when operating an aircraft; and
+- (c) for the purposes of [section EE 56](#DLM1514702) (Formula), the item base value used to calculate the adjusted tax value of the aircraft engine or aircraft for income years before the 2017–18 income year includes an amount corresponding to the cost of an aircraft engine overhaul of the aircraft engine; and
+- (d) the person does not make an election under [section EJ 26](#DLM7281506) (Allocation of expenditure on aircraft engine overhauls: election by operator of single aircraft) for the 2017–18 income year.
+
+**Base value reduced by cost of overhaul**
+
+(2) The item base value referred to in subsection (1)(c) for the aircraft engine or aircraft is reduced at the beginning of the 2017–18 income year by the included amount referred to in that paragraph.
+
+**Adjusted tax value reduced by depreciated cost of overhaul**
+
+(3) The adjusted tax value of the aircraft engine or aircraft is reduced at the beginning of the 2017–18 income year by the proportion of the adjusted tax value that corresponds to the depreciated cost to the person of the aircraft engine overhaul referred to in subsection (1)(c).
+
+**Total deductions increased by reduction in base value**
+
+(4) For the purposes of [section EE 56](#DLM1514702), the amount of the reduction in base value under subsection (2) is included as an increase in the item total deductions for the aircraft engine or aircraft.
+
+**Fair and reasonable proportion of base value and adjusted tax value**
+
+(5) For the purposes of subsections (2) and (3), the proportion of the base value or adjusted tax value that corresponds to the cost or depreciated cost to the person of the aircraft engine overhaul is the amount that is fair and reasonable, taking into consideration—
+
+- (a) the principles used in determining the amount of a deduction allowed under [section DW 5](#DLM7276307) (Aircraft operators: aircraft engines and aircraft engine overhauls) for an aircraft engine or aircraft in the 2017–18 or a later income year:
+- (b) historical figures for the cost of an aircraft engine overhaul as a proportion of the cost of a similar aircraft and engine.
+
+adjusted tax value, aircraft engine, aircraft engine overhaul, unpriced aircraft engine
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 23BA: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 91(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832432) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM4002466"></a>
 
 #### EZ 23B Property acquired after depreciable property affected by Canterbury earthquakes
@@ -48277,9 +49046,23 @@ finance lease, lessee, lessor, personal property lease asset
 
 (4) Subsection (2) does not apply if the consideration derived on the disposal is income of the lessee or an associated person under a provision of this Act other than this section.
 
-amount, associated person, finance lease, income, income year, lessee, personal property lease asset, term of the lease
+**Payment relating to aircraft engine overhaul**
+
+(5) Expenditure of a person that relates to an aircraft including an unpriced aircraft engine and is deductible under [sections DW 5](#DLM7276307) and [DW 6](#DLM7276309) (which relate to aircraft engine acquisitions and overhauls) is not included in an amount of consideration paid by the person for the aircraft, for the purposes of this section.
+
+aircraft engine, amount, associated person, consideration, finance lease, income, income year, lessee, personal property lease asset, term of the lease, unpriced aircraft engine
 
 2004 No 35 ss [FC 8B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FC 8E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FA 9(5) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 95(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832436) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 9(5): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 95(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832436) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 9 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 95(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832436) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 9 list of defined terms **consideration**: inserted, on 1 April 2017, by [section 95(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832436) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 9 list of defined terms **unpriced aircraft engine**: inserted, on 1 April 2017, by [section 95(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832436) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1516286"></a>
 
@@ -48321,13 +49104,27 @@ outstanding balance − release payment.
 - (a) **outstanding balance** is the amount of the outstanding balance of the loan on the date on which the lease is terminated:
 - (b) **release payment** is the amount the lessee paid to be released from their obligations under the lease.
 
+**Payment relating to aircraft engine overhaul**
+
+(7B) Expenditure of a person that relates to an aircraft including an unpriced aircraft engine and is deductible for the person under [sections DW 5](#DLM7276307) and [DW 6](#DLM7276309) (which relate to aircraft engine acquisitions and overhauls) is not included in an amount of consideration paid by the person for the aircraft, for the purposes of this section.
+
 **Relationship with section EE 45**
 
 (8) Subsections (2) to (6) override [section EE 45](#DLM1514651) (Consideration for purposes of [section EE 44](#DLM1514649)).
 
-amount, finance lease, guaranteed residual value, income, lease, lessee, lessor, loan, notional sale price, outstanding balance, pay, personal property lease asset, term of the lease
+aircraft engine, amount, consideration, finance lease, guaranteed residual value, income, lease, lessee, lessor, loan, notional sale price, outstanding balance, pay, personal property lease asset, term of the lease, unpriced aircraft engine
 
 2004 No 35 ss [FC 8B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FC 8C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FC 8D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FA 10(7B) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 96(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832437) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 10(7B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 96(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832437) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 10 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 96(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832437) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 10 list of defined terms **consideration**: inserted, on 1 April 2017, by [section 96(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832437) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 10 list of defined terms **unpriced aircraft engine**: inserted, on 1 April 2017, by [section 96(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832437) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1516292"></a>
 
@@ -48374,13 +49171,22 @@ finance income − finance expenditure − unadjusted income<br>+ unadjusted exp
 
 (7) If the adjustment is negative, the amount is a deduction of the relevant person under [section DB 51B](#DLM1621318) (Adjustments for leases that become finance leases).
 
-amount, estimated useful life, finance lease, income, income year, lease, lessee, lessor, operating lease, personal property lease asset, return of income, tax year, term of the lease
+**Payment relating to aircraft engine overhaul**
+
+(8) Expenditure of a person that relates to an aircraft including an unpriced aircraft engine and is deductible for the person under [sections DW 5](#DLM7276307) and [DW 6](#DLM7276309) (which relate to aircraft engine acquisitions and overhauls) is not included in an amount of consideration paid by the person for the aircraft, for the purposes of this section.
+
+aircraft engine, amount, consideration, estimated useful life, finance lease, income, income year, lease, lessee, lessor, operating lease, personal property lease asset, return of income, tax year, term of the lease, unpriced aircraft engine
 
 2004 No 35 s [FC 8H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section FA 11: substituted, on 1 April 2008, by [section 406](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172579) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section FA 11(8) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 97(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832438) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 11(8): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 97(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832438) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 11 list of defined terms **aircraft engine**: inserted, on 1 April 2017, by [section 97(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832438) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 11 list of defined terms **consideration**: inserted, on 1 April 2017, by [section 97(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832438) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FA 11 list of defined terms **unpriced aircraft engine**: inserted, on 1 April 2017, by [section 97(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832438) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -52346,7 +53152,7 @@ amount, assessment, Commissioner, company, consolidated group, income, income ta
 
 - (a) the imputation rules:
 - (b) *\[Repealed\]*
-- (c) [sections FM 8(3)(c)](#DLM1516642), [FM 27 to FM 30](#DLM1516701), [GB 38](#DLM1517010), and [OP 3 to OP 50](#DLM1519416) (which relate to dividends and consolidated groups):
+- (c) [sections FM 8(3)(c)](#DLM1516642), [GB 38](#DLM1517010), and [OP 3 to OP 50](#DLM1519416) (which relate to dividends and consolidated groups):
 - (d) *\[Repealed\]*
 - (e) [section 74](../1994/166-tax-administration-act-1994.md#DLM351893) of the Tax Administration Act 1994.
 
@@ -52366,6 +53172,7 @@ amount, assessable income, assessment, attributed CFC net loss, company, consoli
 
 - Section FM 6(3)(b): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 230(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6(3)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 230(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 6(3)(c): amended, on 1 April 2017, by [section 106](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832456) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FM 6(3)(c): amended (with effect on 1 July 2012), on 2 November 2012 (applying for income years beginning on or after 1 July 2012), by [section 71(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691358) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section FM 6(3)(d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 66(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324081) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FM 6(3)(e): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 230(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400570) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -52384,11 +53191,17 @@ amount, assessable income, assessment, attributed CFC net loss, company, consoli
 
 #### FM 7 Treatment of amounts derived or expenditure incurred
 
-[Sections FM 8 to FM 30](#DLM1516642) set out the treatment of certain amounts derived or expenditure incurred while a company is part of a consolidated group. The treatment applies to the part of a company’s income year when the company is in the consolidated group.
+[Sections FM 8 to FM 23](#DLM1516642) set out the treatment of certain amounts derived or expenditure incurred while a company is part of a consolidated group. The treatment applies to the part of a company’s income year when the company is in the consolidated group.
 
 amount, company, consolidated group, income year
 
 2004 No 35 s [HB 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FM 7: amended, on 1 April 2017, by [section 107](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832457) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1516642"></a>
 
@@ -52877,107 +53690,37 @@ amount, arrangement, company, consolidated group, dividend, income, pay, share
 
 #### FM 27 Refunds of FDP
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a company becomes entitled in a tax year to a refund of a FDP paid by it to the Commissioner in an earlier tax year in relation to a foreign dividend received when the company was part of a consolidated group.
+- Section FM 27: repealed, on 1 April 2017, by [section 109](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832458) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Maximum amount of refund**
+</details>
 
-(2) The refund must not be more than the amount set out in the following paragraphs, as applicable:
-
-- (a) if the consolidated group has an FDP account at the time the entitlement arises, a credit balance in the group’s FDP account at the end of the tax year that is before the tax year in which the entitlement arises; or
-- (b) if the consolidated group does not have an FDP account at the time the entitlement arises, a credit balance in the group’s imputation credit account at the end of the tax year that is before the tax year in which the entitlement arises.
-
-**Treatment of excess**
-
-(3) If subsection (2) does not apply to some or all of the payment because it is more than the applicable credit balance, the amount in excess is credited to FDP payable by the company for a tax year in which it is part of the consolidated group.
-
-**Earlier refunds of payments**
-
-(4) The credit balance referred to in subsection (3) is treated as reduced by an earlier refund of FDP that is made in the tax year to the company or to another company in the same consolidated group at the time the dividend is paid or for the income year in which the refund is made.
-
-**Refunds of income tax**
-
-(5) Subsection (4) also applies in relation to a refund of income tax that is, under [sections RM 13 to RM 17](#DLM1520441) (which relate to limit on refunds) no more than the credit balance described in subsection (2).
-
-**Relationship with section RM 18**
-
-(6) This section overrides [section RM 18](#DLM1520452) (Limits on refunds related to foreign dividends). However, [section RM 18](#DLM1520452) does not limit a refund of FDP to a company that is part of a consolidated group at the time the dividend is paid to the extent to which this section would not have limited the refund.
-
-amount, Commissioner, company, consolidated group, FDP, FDP account, foreign dividend, imputation credit account, income tax, pay, tax year
-
-2004 No 35 s [NH 5(5), (6), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1516703"></a>
 
 #### FM 28 Refund when consolidated group has loss
 
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a company has paid FDP to the Commissioner in an income year and, at the time the dividend was paid, the company was part of a consolidated group; and
-- (b) the group has a tax loss component for the tax year that corresponds to the income year that may be used under [section IA 3](#DLM1517691) and [subpart ID](#DLM1517748) (which relate to the treatment of tax losses); and
-- (c) the nominated company of the consolidated group has filed its return of income under [section FM 3(3)](#DLM1516630).
-
-**Applying for refund**
-
-(2) The company may apply to the Commissioner for a refund of the payment. The maximum refund is the smallest of the following amounts:
-
-- (a) the amount of the payment paid in the income year:
-- (b) the amount of the tax loss component multiplied by the rate set out in subsection (4)(b):
-- (c) the credit balance of the group’s FDP account at the end of the tax year just ended.
-
-**Tax loss component reduced**
-
-(3) The amount of the tax loss component is reduced by an amount calculated using the formula—
-
-amount of refund ÷ tax rate.
-
-**Definition of items in formula**
-
-(4) In the formula,—
-
-- (a) **amount of refund** is the amount of the refund paid to the company:
-- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year that corresponds to the income year.
-
-**Relationship with section RM 21**
-
-(5) This section overrides [section RM 21](#DLM1520458) (Refunds when loss balances used to reduce net income).
-
-amount, apply, Commissioner, company, consolidated group, FDP, FDP account, foreign dividend, income tax, income year, nominated company, pay, return of income, tax loss component, tax year
-
-2004 No 35 s [NH 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section FM 28(4)(b): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section FM 28 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section FM 28: repealed, on 1 April 2017, by [section 110](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832459) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1516709"></a>
 
 #### FM 29 Treatment of credit balance in consolidated group’s FDP account
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a consolidated group has a credit balance in its FDP account at the end of a tax year.
+- Section FM 29: repealed, on 1 April 2017, by [section 111](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832460) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Credit and debit**
+</details>
 
-(2) The nominated company of the consolidated group may choose that some or all of the credit balance becomes—
-
-- (a) a credit in the imputation credit account of the group, or of the imputation group to which the consolidated group companies belong; and
-- (b) a debit in the FDP account of the consolidated group.
-
-**How election made**
-
-(3) The company makes the election by recording the debit in the consolidated group’s FDP account.
-
-consolidated group, FDP account, imputation credit account, imputation group, nominated company, tax year
-
-2004 No 35 s [NH 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1516711"></a>
 
@@ -52997,15 +53740,11 @@ consolidated group, FDP account, imputation credit account, imputation group, no
 
 **Section OC 27: FDP credits**
 
-(4) [Section OC 27](#DLM1519025) (FDP credits attached to dividends) applies in relation to a consolidated group as if the reference to an FDPA company includes a reference to a company if, at the time a foreign dividend is paid to it, the company is part of a consolidated group that maintains an FDP account.
+(4) *\[Repealed\]*
 
 **Sections OC 30 to OC 32, and others: liability for payments and penalties**
 
-(5) [Sections OA 2(5)](#DLM1518635) and [OC 30 to OC 32](#DLM1519044) (which relate to further FDP), and [103](../1994/166-tax-administration-act-1994.md#DLM354649), [104](../1994/166-tax-administration-act-1994.md#DLM354662), [139B](../1994/166-tax-administration-act-1994.md#DLM356138), [140C](../1994/166-tax-administration-act-1994.md#DLM356188), [140D](../1994/166-tax-administration-act-1994.md#DLM356194), and [181](../1994/166-tax-administration-act-1994.md#DLM358388) of the Tax Administration Act 1994 apply, modified as necessary in relation to a consolidated group and its FDP account as if—
-
-- (a) the group were a single company:
-- (b) a reference to a provision of this Act were a reference to the equivalent provision applying to a consolidated group:
-- (c) a reference to a liability of a company for further FDP, FDP penalty tax, and a late payment penalty were a reference to the joint and several liability for the payment, tax, or penalty of each company that is part of the group at the time the payment, tax or penalty becomes payable.
+(5) *\[Repealed\]*
 
 **Section RA 19: amalgamations**
 
@@ -53013,9 +53752,9 @@ consolidated group, FDP account, imputation credit account, imputation group, no
 
 **Sections 30 and 68 of Tax Administration Act 1994: FDP accounts**
 
-(7) [Sections 30](../1994/166-tax-administration-act-1994.md#DLM350780) and [68](../1994/166-tax-administration-act-1994.md#DLM351848) of the Tax Administration Act 1994 apply, modified as necessary, in relation to a consolidated group as if a reference to an FDPA company were a reference to a company that is part of a consolidated group that maintains an FDP account.
+(7) *\[Repealed\]*
 
-amalgamated company, amalgamation, company, consolidated group, FDP account, FDP penalty tax, FDPA company, foreign dividend, further FDP, nominated company, pay, resident’s restricted amalgamation, tax
+amalgamated company, amalgamation, company, consolidated group, nominated company, pay, resident’s restricted amalgamation, tax
 
 2004 No 35 ss [NH 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 6(1), (2), (5), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -53027,6 +53766,17 @@ amalgamated company, amalgamation, company, consolidated group, FDP account, FDP
 - Section FM 30(2): repealed, on 30 March 2017, by [section 112(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832461) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FM 30(3) heading: repealed, on 30 March 2017, pursuant to [section 112(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832461) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FM 30(3): repealed, on 30 March 2017, by [section 112(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832461) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(4) heading: repealed, on 1 April 2017, pursuant to [section 113(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(4): repealed, on 1 April 2017, by [section 113(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(5) heading: repealed, on 1 April 2017, pursuant to [section 113(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(5): repealed, on 1 April 2017, by [section 113(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(7) heading: repealed, on 1 April 2017, pursuant to [section 113(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30(7): repealed, on 1 April 2017, by [section 113(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 113(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30 list of defined terms **FDP penalty tax**: repealed, on 1 April 2017, by [section 113(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30 list of defined terms **FDPA company**: repealed, on 1 April 2017, by [section 113(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30 list of defined terms **foreign dividend**: repealed, on 1 April 2017, by [section 113(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FM 30 list of defined terms **further FDP**: repealed, on 1 April 2017, by [section 113(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832462) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FM 30 list of defined terms **policyholder credit account**: repealed, on 30 March 2017, by [section 112(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832461) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -54176,7 +54926,7 @@ amalgamated company, amalgamating company, amount, income, land, resident’s re
 
 **When this section applies**
 
-(1) This section applies when amalgamating companies are parties to a financial arrangement that exists on the date of the amalgamation of the companies.
+(1) This section applies when amalgamating companies are parties to a financial arrangement that exists on the date of the amalgamation of the companies and [section FO 21](#DLM7282449) does not apply.
 
 **Financial arrangement discharged**
 
@@ -54217,6 +54967,8 @@ amalgamated company, amalgamating company, amalgamation, amount, company, consid
 
 <details><summary>Amendment history</summary>
 
+- Section FO 18(1) heading: replaced, on 1 April 2017, by [section 115](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7125836) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section FO 18(1): replaced, on 1 April 2017, by [section 115](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7125836) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FO 18(2) heading: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 66(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123506) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FO 18(2): substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 66(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123506) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FO 18(3) heading: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 66(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123506) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -54288,6 +55040,34 @@ amalgamation, consideration, financial arrangement, income, income year, spreadi
 <details><summary>Amendment history</summary>
 
 - Section FO 20(1): amended, on 30 March 2017, by [section 116](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832464) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="DLM7282449"></a>
+
+#### FO 21 When amalgamating companies are parties to financial arrangements: economic groups
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) amalgamating companies are parties to a financial arrangement that exists on the date of the amalgamation; and
+- (b) [section EW 46C(1)(a) or (b)](#DLM7217226) (Consideration when debt forgiven within economic group) applies to the amalgamating companies as creditor and debtor for the financial arrangement; and
+- (c) [section EW 46C(3)](#DLM7217226) does not apply.
+
+**Consideration: debtor**
+
+(2) The debtor is treated as having paid the amount of the financial arrangement on the date of the amalgamation.
+
+**Consideration: creditor**
+
+(3) The creditor is treated as having been paid the amount of the financial arrangement on the date of the amalgamation.
+
+amalgamating company, amalgamation, amount, financial arrangement, pay
+
+<details><summary>Amendment history</summary>
+
+- Section FO 21: inserted, on 1 April 2017, by [section 117](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7125837) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -55982,7 +56762,7 @@ arrangement, company, imputation credit account, share
 (2) An arrangement is an arrangement to obtain a tax advantage if—
 
 - (a) the arrangement is for the disposal or issue of shares; and
-- (b) a party to the arrangement might reasonably have expected that a dividend would be paid in relation to the shares with an imputation credit or foreign dividend payment (FDP) credit attached; and
+- (b) a party to the arrangement might reasonably have expected that a dividend would be paid in relation to the shares with an imputation credit attached; and
 - (c) a party might reasonably have expected that a party will, or will not, be able to obtain a tax advantage from the credit; and
 - (d) a purpose of the arrangement is that a party will obtain a tax advantage; and
 - (e) the purpose is not a merely incidental one.
@@ -55994,25 +56774,30 @@ arrangement, company, imputation credit account, share
 - (a) the arrangement relates to 1 or more distributions by a company, including bonus issues, during 1 or more tax years; and
 - (b) under the arrangement, the company streams—
   - (i) the payment of dividends; or
-  - (ii) the attachment of imputation credits; or
-  - (iii) the attachment of FDP credits; or
-  - (iv) the attachment of both imputation credits and FDP credits; and
+  - (ii) the attachment of imputation credits; and
 - (c) the streaming will give a higher credit value to a person who will obtain a tax advantage from the higher credit value than to a person who will not or may reasonably be expected to obtain a lesser benefit.
 
 **Meaning of higher credit value**
 
-(4) For the purposes of subsection (3)(c), a dividend has a **higher credit value** than another dividend if any of the following applies:
+(4) For the purposes of subsection (3)(c), a dividend has a **higher credit value** than another dividend if 1 or both of the following applies:
 
 - (a) the dividend has an attached imputation credit and the other dividend does not:
-- (b) the imputation ratio of the dividend is higher than that of the other dividend:
-- (c) the dividend has an attached FDP credit and the other dividend does not:
-- (d) the FDP ratio of the dividend is higher than that of the other dividend:
-- (e) the dividend has attached both an imputation credit and an FDP credit and the other dividend does not have both types of credit attached:
-- (f) the combined imputation ratio and FDP ratio of the dividend is higher than that of the other dividend.
+- (b) the imputation ratio of the dividend is higher than that of the other dividend.
 
-arrangement, combined imputation and FDP ratio, dividend, FDP credit, FDP ratio, higher credit value, imputation credit, imputation ratio, share, tax advantage
+arrangement, dividend, higher credit value, imputation credit, imputation ratio, share, tax advantage
 
 2004 No 35 s [GC 22(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 35(2)(b): amended, on 1 April 2017, by [section 119(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832466) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 35(3)(b): replaced, on 1 April 2017, by [section 119(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832466) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 35(4): replaced, on 1 April 2017, by [section 119(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832466) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 35 list of defined terms **combined imputation and FDP ratio**: repealed, on 1 April 2017, by [section 119(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832466) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 35 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 119(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832466) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 35 list of defined terms **FDP ratio**: repealed, on 1 April 2017, by [section 119(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832466) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1517000"></a>
 
@@ -56023,15 +56808,15 @@ arrangement, combined imputation and FDP ratio, dividend, FDP credit, FDP ratio,
 (1) In the case of a share disposal or issue arrangement described in [section GB 35(2)](#DLM1516997), or a streaming arrangement described in [section GB 35(3)](#DLM1516997), if the Commissioner decides this subsection should apply, the following paragraphs apply:
 
 - (a) a person who would get a tax credit advantage from the arrangement is denied it:
-- (b) a company that would get an account advantage from the arrangement has a debit to its imputation credit account or FDP account, as applicable, in the tax year in which the arrangement began.
+- (b) a company that would get an account advantage from the arrangement has a debit to its imputation credit account in the tax year in which the arrangement began.
 
 **Reconstruction of streaming arrangement**
 
-(2) In the case of a streaming arrangement described in [section GB 35(3)](#DLM1516997) in which the company is the only party, or if the Commissioner decides this subsection should apply, the company has a debit to its imputation credit account or FDP account, as applicable, in the tax year in which the arrangement began. Subsection (1) does not apply to the extent to which this subsection applies to the arrangement.
+(2) In the case of a streaming arrangement described in [section GB 35(3)](#DLM1516997) in which the company is the only party, or if the Commissioner decides this subsection should apply, the company has a debit to its imputation credit account in the tax year in which the arrangement began. Subsection (1) does not apply to the extent to which this subsection applies to the arrangement.
 
 **Amount of adjustment**
 
-(3) The amount of the credit or refund denied under subsection (1)(a) and the debit arising under subsection (1)(b) or (2) is in each case the amount of the imputation credit or FDP credit that the Commissioner determines is subject to the arrangement.
+(3) The amount of the credit or refund denied under subsection (1)(a) and the debit arising under subsection (1)(b) or (2) is in each case the amount of the imputation credit that the Commissioner determines is subject to the arrangement.
 
 **Commissioner’s powers of determination**
 
@@ -56041,20 +56826,24 @@ arrangement, combined imputation and FDP ratio, dividend, FDP credit, FDP ratio,
 
 (5) In this section and [section 90AF](../1994/166-tax-administration-act-1994.md#DLM1264811) of the Tax Administration Act 1994,—
 
-**account advantage** means—
+**account advantage** means a credit arising to an imputation credit account under [sections OB 4 to OB 29](#DLM1518705) (which relate to credits arising to imputation credit accounts)
 
-- (a) a credit arising to an imputation credit account under [sections OB 4 to OB 29](#DLM1518705) (which relate to credits arising to imputation credit accounts); or
-- (b) a credit arising to an FDP account under [sections OC 6 to OC 12](#DLM1518975) (which relate to credits arising to FDP accounts)
+**tax credit advantage** means a tax credit allowed under [section LE 1](#DLM1518026) (Tax credits for imputation credits).
 
-**tax credit advantage** means—
-
-- (a) a tax credit allowed under [section LE 1](#DLM1518026) (Tax credits for imputation credits); or
-- (b) a tax credit allowed under [section LF 1](#DLM1518066) (Tax credits for FDP credits); or
-- (c) a refund of FDP obtained under [section LF 8](#DLM1518093) (Credits for persons who are non-resident or who receive exempt income).
-
-account advantage, arrangement, Commissioner, company, FDP account, FDP credit, imputation credit, imputation credit account, notice, tax credit advantage, tax year
+account advantage, arrangement, Commissioner, company, imputation credit, imputation credit account, notice, tax credit advantage, tax year
 
 2004 No 35 s [GC 22(4), (5), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 36(1)(b): amended, on 1 April 2017, by [section 120(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832467) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 36(2): amended, on 1 April 2017, by [section 120(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832467) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 36(3): amended, on 1 April 2017, by [section 120(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832467) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 36(5): replaced, on 1 April 2017, by [section 120(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832467) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 36 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 120(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832467) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 36 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 120(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832467) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1517006"></a>
 
@@ -56143,21 +56932,13 @@ company, consolidated group, dividend
 
 #### GB 41 FDPA arrangements for carrying amounts forward
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when—
+- Section GB 41: repealed, on 1 April 2017, by [section 121](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832472) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) a share in a foreign dividend payment account (FDPA) company or another company has been subject to an arrangement, including an arrangement directly or indirectly altering rights attached to the share; and
-- (b) the arrangement allows the FDPA company to meet the requirements of [section OC 24](#DLM1519018) (FDPA debit for loss of shareholder continuity); and
-- (c) a purpose of the arrangement is to defeat the intent and application of [section OC 24](#DLM1519018).
+</details>
 
-**Company treated as not meeting requirements**
-
-(2) The FDPA company is treated as not meeting the requirements of [section OC 24](#DLM1519018) in relation to the share.
-
-arrangement, FDPA company, share
-
-2004 No 35 s [GC 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### Arrangements involving Maori authority credits
 
@@ -56499,35 +57280,40 @@ arrangement, Commissioner, returning share transfer, share supplier, share user
 
 2004 No 35 s [GC 14G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-### Arrangements involving partners
+### Arrangements involving partners and owners
 
 <details><summary>Amendment history</summary>
 
 - Heading: added, on 1 April 2008, by [section 17(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185044) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Heading: amended, on 1 April 2017, by [section 122(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832473) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
 <a id="DLM1695717"></a>
 
-#### GB 50 Arrangements involving partners
+#### GB 50 Arrangements involving partners and owners
 
 **When this section applies**
 
 (1) This section applies when—
 
-- (a) a partner of a partnership enters into an arrangement; and
+- (a) a partner of a partnership or an owner of a look-through company enters into an arrangement; and
 - (b) the arrangement involves an amount of consideration (the **arrangement amount of consideration**) that is not a market value amount of consideration; and
-- (c) the arrangement has a purpose or effect of defeating the intent and application of [subpart HG](#DLM1185054) (Joint venturers, partners, and partnerships).
+- (c) the arrangement has a purpose or effect of defeating the intent and application of [subparts HB](#DLM3683716) and [HG](#DLM1185054) (which relate to joint venturers, partners, partnerships, and look-through companies).
 
 **Market value amount substituted**
 
 (2) A market value amount of consideration is substituted for the arrangement amount of consideration.
 
-amount, arrangement, partner, partnership
+amount, arrangement, look-through company, partner, partnership
 
 <details><summary>Amendment history</summary>
 
 - Section GB 50: added, on 1 April 2008, by [section 17(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185044) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section GB 50 heading: amended, on 1 April 2017, by [section 122(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832473) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 50(1)(a): replaced, on 1 April 2017, by [section 122(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832473) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 50(1)(c): amended, on 1 April 2017, by [section 122(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832473) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section GB 50 list of defined terms **look-through company**: inserted, on 1 April 2017, by [section 122(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832473) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -57357,14 +58143,41 @@ Commissioner, company, director, grandparenting income year, income year, notice
 - (b) a company that is resident in New Zealand but is treated under and for the purposes of a double tax agreement, as not resident in New Zealand; or
 - (c) *\[Repealed\]*
 
-company, double tax agreement, flat-owning company, income year, qualifying company, resident in New Zealand, shareholder
+**Exclusion: loss of continuity**
+
+(3) A company is not eligible to be a qualifying company unless, at all times in an income year, a group of persons holds for the QC continuity period, minimum QC interests in the company that add up to at least 50%.
+
+**Exception for close relatives**
+
+(4) For the purposes of subsection (3), a share transferred by a transferor to a close relative is treated as being held by a single notional person for the company from the time that the transferor acquired the share. A share subsequently transferred to a close relative of a subsequent transferor is similarly treated as held by the same single notional person.
+
+**Some definitions**
+
+(5) In this section—
+
+**minimum QC interest**, for a person and the QC continuity period, means the lowest voting interest or market value interest they have in the company during the QC continuity period
+
+**QC continuity period** means the period starting on the day that the [Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832300) receives the Royal assent and ending on the last day in the income year.
+
+close relative, company, double tax agreement, flat-owning company, income year, market value interest, minimum QC interest, QC continuity period, qualifying company, resident in New Zealand, shareholder, voting interest
 
 2004 No 35 ss [HG 1(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “foreign company”, [OB 3(1)(a), (b), (g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section HA 6(2)(c): repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HA 6(3) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 123(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 6(3): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 123(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 6(4) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 123(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 6(4): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 123(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 6(5) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 123(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 6(5): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 123(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 6 list of defined terms **close relative**: inserted, on 1 April 2017, by [section 123(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HA 6 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section HA 6 list of defined terms **market value interest**: inserted, on 1 April 2017, by [section 123(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 6 list of defined terms **minimum QC interest**: inserted, on 1 April 2017, by [section 123(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 6 list of defined terms **QC continuity period**: inserted, on 1 April 2017, by [section 123(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 6 list of defined terms **voting interest**: inserted, on 1 April 2017, by [section 123(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832474) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -57662,20 +58475,20 @@ dividend, exempt income, fully imputed, non-standard balance date, pay, qualifyi
 
 **When this section applies**
 
-(1) This section applies when a qualifying company with an imputation credit account or foreign dividend payment (FDP) account pays a dividend. However, this section does not apply to a non-cash dividend other than a taxable bonus issue.
+(1) This section applies when a qualifying company with an imputation credit account pays a dividend. However, this section does not apply to a non-cash dividend other than a taxable bonus issue.
 
 **Calculating amount of fully imputed distribution**
 
 (2) The amount of a fully imputed distribution is calculated using the formula—
 
-(attached imputation credit + attached FDP credit) ÷ tax rate.
+attached imputation credit ÷ tax rate.
 
 **Definition of items in formula**
 
 (3) In the formula in subsection (2),—
 
 - (a) **attached imputation credit** is the amount determined under subsection (4), and the amount is zero if no imputation credit is attached:
-- (b) **attached FDP credit** is the amount determined under subsection (5), and the amount is zero if no FDP credit is attached:
+- (b) *\[Repealed\]*
 - (c) **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the shareholder derives the dividend, modified as applicable by [section OZ 14](#DLM1632287) (Dividends from qualifying companies).
 
 **ICA companies**
@@ -57687,14 +58500,11 @@ dividend, exempt income, fully imputed, non-standard balance date, pay, qualifyi
 
 **FDPA companies**
 
-(5) A qualifying company that is a foreign dividend payment account (FDPA) company is treated as having attached a FDP credit to the dividend. The amount of the FDP credit is the lesser of—
-
-- (a) the maximum FDP credit that may be attached to the dividend under [section OA 18](#DLM1518689), taking into account any imputation credit attached to the dividend under subsection (4) modified as applicable by [section OZ 14](#DLM1632287); and
-- (b) an amount calculated using the formula in subsection (6).
+(5) *\[Repealed\]*
 
 **Formula**
 
-(6) The formula referred to in subsections (4) and (5) is—
+(6) The formula referred to in subsection (4) is—
 
 attached credits × amount of dividend ÷ amount paid before credits attached.
 
@@ -57702,31 +58512,45 @@ attached credits × amount of dividend ÷ amount paid before credits attached.
 
 (7) In the formula in subsection (6),—
 
-- (a) **attached credits** is the balance in the company’s imputation credit account or FDP account, as applicable, on the last day of the tax year in which the dividend is paid before a debit is made for any imputation credits or FDP credits, as applicable, that are attached:
-- (b) **amount of the dividend** is the amount before any imputation credits or FDP credits, as applicable, are attached:
-- (c) **amount paid before credits attached** is the total amount of dividends, excluding non-cash dividends other than taxable bonus issues, paid by the company during the tax year before any imputation credits or FDP credits, as applicable, are attached.
+- (a) **attached credits** is the balance in the company’s imputation credit account on the last day of the tax year in which the dividend is paid before a debit is made for any imputation credits that are attached:
+- (b) **amount of the dividend** is the amount before any imputation credits are attached:
+- (c) **amount paid before credits attached** is the total amount of dividends, excluding non-cash dividends other than taxable bonus issues, paid by the company during the tax year before any imputation credits are attached.
 
-**Relationship with imputation rules and FDP rules**
+**Relationship with imputation rules**
 
-(8) An imputation credit or an FDP credit may not be attached to a dividend by a qualifying company except under this section.
+(8) An imputation credit may not be attached to a dividend by a qualifying company except under this section.
 
 **Relationship with sections HA 14 and HA 16**
 
-(9) If part of the dividend is exempt income under [sections HA 14](#DLM1517158) and [HA 16](#DLM1517172), an imputation credit or FDP credit is treated as attached to the part that is not exempt income.
+(9) If part of the dividend is exempt income under [sections HA 14](#DLM1517158) and [HA 16](#DLM1517172), an imputation credit is treated as attached to the part that is not exempt income.
 
-amount, dividend, exempt income, FDP, FDP account, FDP credit, FDP rules, FDPA company, ICA company, imputation credit, imputation credit account, imputation rules, income tax, income year, non-cash dividend, pay, qualifying company, resident in New Zealand, shareholder, taxable bonus issue, tax year
+amount, dividend, exempt income, ICA company, imputation credit, imputation credit account, imputation rules, income tax, income year, non-cash dividend, pay, qualifying company, resident in New Zealand, shareholder, taxable bonus issue, tax year
 
 2004 No 35 s [HG 13(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section HA 15(1): amended, on 1 April 2017, by [section 124(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HA 15(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 256(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 15(2) formula: replaced, on 1 April 2017, by [section 124(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15(3)(b): repealed, on 1 April 2017, by [section 124(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HA 15(3)(c): amended, on 1 April 2008, by [section 409(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172595) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HA 15(3)(c): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HA 15(4)(a): amended, on 1 April 2008, by [section 409(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172595) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section HA 15(5)(a): amended, on 1 April 2008, by [section 409(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172595) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HA 15(5) heading: repealed, on 1 April 2017, pursuant to [section 124(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15(5): repealed, on 1 April 2017, by [section 124(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15(6): amended, on 1 April 2017, by [section 124(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15(7): replaced, on 1 April 2017, by [section 124(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15(8) heading: replaced, on 1 April 2017, by [section 124(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15(8): replaced, on 1 April 2017, by [section 124(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HA 15(9) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 256(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 15(9): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 256(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 15(9): amended, on 1 April 2017, by [section 124(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 124(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 124(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 124(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15 list of defined terms **FDP rules**: repealed, on 1 April 2017, by [section 124(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 15 list of defined terms **FDPA company**: repealed, on 1 April 2017, by [section 124(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832479) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -57800,14 +58624,19 @@ company, dividend, exempt income, qualifying company
 
 **Group companies: FDP account**
 
-(4) On the day before the date on which the status ends, the company’s FDP account is debited under [section OC 24](#DLM1519018) (FDPA debit for loss of shareholder continuity) by the lesser of—
+(4) *\[Repealed\]*
 
-- (a) the balance of the credit account on that day after any credits are attached under [section HA 15](#DLM1517160); and
-- (b) the largest debit to the credit account that would have arisen before that day if [section OC 24](#DLM1519018) had applied.
-
-company, dividend, FDP account, imputation credit account, qualifying company, tax year
+company, dividend, imputation credit account, qualifying company, tax year
 
 2004 No 35 s [HG 13(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 18(4) heading: repealed, on 1 April 2017, pursuant to [section 126(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832481) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 18(4): repealed, on 1 April 2017, by [section 126(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832481) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 18 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 126(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832481) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1517178"></a>
 
@@ -57819,7 +58648,7 @@ company, dividend, FDP account, imputation credit account, qualifying company, t
 
 **Credit accounts**
 
-(2) For the purposes of [sections OB 30 to OB 59](#DLM1518762) (which relate to imputation debits) and [OC 13 to OC 26](#DLM1518990) (which relate to FDP debits), if an imputation credit or an FDP credit is attached to the dividend, the amount of the credit is debited to the company’s imputation credit account or FDP account, as applicable. The debit arises on the day the company pays the dividend.
+(2) For the purposes of [sections OB 30 to OB 59](#DLM1518762) (which relate to imputation debits), if an imputation credit is attached to the dividend, the amount of the credit is debited to the company’s imputation account. The debit arises on the day the company pays the dividend.
 
 **Dividend statements**
 
@@ -57836,14 +58665,17 @@ company, dividend, FDP account, imputation credit account, qualifying company, t
 
 (5) In addition to the information required in a shareholder dividend statement, if a shareholder asks the company to include in the statement the amount of a non-cash dividend that the company has paid them in the tax year, the company must provide the information.
 
-amount, ask, assessable income, company dividend statement, dividend, exempt income, FDP account, FDP credit, fully imputed, imputation credit, imputation credit account, non-cash dividend, pay, qualifying company, shareholder, shareholder dividend statement, tax year
+amount, ask, assessable income, company dividend statement, dividend, exempt income, fully imputed, imputation credit, imputation credit account, non-cash dividend, pay, qualifying company, shareholder, shareholder dividend statement, tax year
 
 2004 No 35 s [HG 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section HA 19(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 258(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400605) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 19(2): replaced, on 1 April 2017, by [section 127(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832482) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HA 19 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section HA 19 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 127(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832482) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 19 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 127(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832482) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HA 19 list of defined terms **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 258(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400605) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -58318,14 +59150,14 @@ amalgamated company, amalgamation, amount, company, pay, qualifying company, qua
 
 - (a) disposed of all its property, other than cash, to an unrelated person at market value for cash; and
 - (b) met all its liabilities at market value, excluding income tax payable through disposing of the property or meeting the liabilities; and
-- (c) was liquidated, with the amount of cash remaining being distributed to its shareholders without imputation credits or FDP credits attached.
+- (c) was liquidated, with the amount of cash remaining being distributed to its shareholders without imputation credits attached.
 
 **Balances**
 
 (4) **Balances** is the sum of the following amounts:
 
 - (a) the balance in the company’s imputation credit account:
-- (b) the balance in the company’s FDP account:
+- (b) *\[Repealed\]*
 - (c) an amount of income tax payable for an earlier income year but not paid before the relevant date, less refunds due for the earlier income year but paid after the relevant date.
 - (d) *\[Repealed\]*
 
@@ -58349,17 +59181,21 @@ amalgamated company, amalgamation, amount, company, pay, qualifying company, qua
 - (b) a refund of income tax due is the amount that would, when paid, give rise to a debit to the company’s imputation credit account under [section OB 30 to OB 59](#DLM1518762) (which relate to imputation debits):
 - (c) if the company pays income tax with a purpose or intention of reducing the amount of election tax, the amount of credit in the imputation credit account is reduced by the amount of the credit arising from the company's action, unless that purpose is merely incidental.
 
-amount, assessable income, company, deduction, dividend, FDP account, FDP credit, imputation credit, imputation credit account, income tax, income year, liquidation, pay, qualifying company, qualifying company election tax, shareholder
+amount, assessable income, company, deduction, dividend, imputation credit, imputation credit account, income tax, income year, liquidation, pay, qualifying company, qualifying company election tax, shareholder
 
 2004 No 35 s [HG 11(1B), (2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section HA 41(3)(c): amended, on 1 April 2017, by [section 129(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832484) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 41(4)(b): repealed, on 1 April 2017, by [section 129(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832484) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HA 41(4)(c): amended (with effect on 30 June 2009), on 6 October 2009, by [section 259(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400606) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 41(4)(d): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 259(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400606) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 41(6): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HA 41(8)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 259(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400606) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HA 41 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 259(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400606) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 41 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 129(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832484) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HA 41 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 129(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832484) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -58563,11 +59399,18 @@ amalgamation, company, income year, look-through company, loss balance
 
 (6) A person is treated as disposing of all of their owner's interests for a look-through company to a single third party for a payment equal to the interests' market value, if the look-through company ceases to be a look-through company because of a revocation or otherwise, but excluding cessation as described in subsection (3). The company is treated as acquiring all of the person's interests immediately after the cessation, from the third party, for a payment equal to the interests' market value, and for the purposes of [section CB 15](#DLM1512439) (Transactions between associated persons), the person disposing of, and the company acquiring, the interests are treated as associated persons.
 
-associated person, dispose, look-through company, owner's interests, pay, return of income
+**Market value of debts owed**
+
+(7) In this section the market value of an owner’s interest in a financial arrangement as debtor must take into account the amount of any adjustment for credit impairment.
+
+associated person, dispose, financial arrangement, look-through company, owner's interests, pay, return of income
 
 <details><summary>Amendment history</summary>
 
 - Section HB 4: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by [section 78(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425576) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HB 4(7) heading: inserted, on 1 April 2017, by [section 130(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832485) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HB 4(7): inserted, on 1 April 2017, by [section 130(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832485) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HB 4 list of defined terms **financial arrangement**: inserted, on 1 April 2017, by [section 130(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832485) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -58797,7 +59640,10 @@ amount, cost price, dispose, entering owner, entering partner, income year, look
 
 **When this section applies**
 
-(1) This section applies for a look-through company (the **LTC**) and an income year when, but for this section, a deduction by virtue of [section HB 1](#DLM3676672) or [HB 12(2) or (3)](#DLM3678201) would be allowed to a person who has an effective look-through interest for the LTC.
+(1) This section applies for a look-through company (the **LTC**) and an income year when,—
+
+- (a) but for this section, a deduction by virtue of [section HB 1](#DLM3676672) or [HB 12(2) or (3)](#DLM3678201) would be allowed to a person who has an effective look-through interest for the LTC; and
+- (b) the LTC is a partner in a partnership that includes another look-through company, or the LTC is a member of a joint venture described in [section HG 1](#DLM1185056) (Joint venturers) that includes another LTC.
 
 **No deduction**
 
@@ -58894,11 +59740,12 @@ dividend − FIF amount.
 - (a) the amount of the look-through company's debt ignoring [section HB 1](#DLM3676672) (the **secured debt**) for which the person is a guarantor, divided by the total number of guarantors for the secured debt:
 - (b) the market value of the recourse property for the secured debt to the extent of the interest that the person and their owner's associates have in it, net of higher-ranking calls whether actual, future or contingent, divided by the total number of guarantors described in paragraph (a) of the definition of **guarantor** who have an interest in the recourse property or have an owner's associate with an interest in the recourse property.
 
-amount, assessable income, associated person, company, deduction, dispose, dividend, effective look-through interest, FIF, FIF income, FIF loss, guarantor, income, income year, loan, look-through company, look-through company deduction, loss, net income, net loss, owner's associate, owner's interests, pay, recourse property, secured amounts, share
+amount, assessable income, associated person, company, deduction, dispose, dividend, effective look-through interest, FIF, FIF income, FIF loss, guarantor, income, income year, loan, look-through company, look-through company deduction, loss, net income, net loss, owner's associate, owner's interests, partner, partnership, pay, recourse property, secured amounts, share
 
 <details><summary>Amendment history</summary>
 
 - Section HB 11: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by [section 78(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425576) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HB 11(1): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 131(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832486) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HB 11(5)(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HB 11(5)(c): amended (with effect on 1 April 2011), on 2 November 2012, by [section 80(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505118) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 11(7)(a): replaced (with effect on 1 April 2011), on 2 November 2012, by [section 80(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505118) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -58912,6 +59759,8 @@ amount, assessable income, associated person, company, deduction, dispose, divid
 - Section HB 11 list of defined terms **FIF loss**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 80(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505118) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 11 list of defined terms **guarantor**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 80(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505118) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 11 list of defined terms **owner's associate**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 80(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505118) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 11 list of defined terms **partner**: inserted, on 1 April 2017, by [section 131(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832486) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HB 11 list of defined terms **partnership**: inserted, on 1 April 2017, by [section 131(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832486) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HB 11 list of defined terms **recourse property**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 80(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505118) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -61498,16 +62347,19 @@ airport operator, deduction, income, net income, partner, partnership, tax year
 - (a) expenditure or loss that relates to a person entering a partnership by acquiring partner’s interests disposed of by another partner, to the extent to which [sections HG 5 to HG 10](#DLM1185064) do not apply to the partner’s interests:
 - (b) supplementary dividends, to the extent to which [subpart LP](#DLM1518277) (Tax credits for supplementary dividends) applies:
 - (c) *\[Repealed\]*
-- (d) imputation credits, to the extent to which [section LE 6](#DLM1518046) (Partners in partnerships) applies:
-- (e) FDP credits, to the extent to which [section LF 4](#DLM1518078) (Partners in partnerships) applies.
+- (d) imputation credits, to the extent to which [section LE 6](#DLM1518046) (Partners in partnerships) applies.
+- (e) *\[Repealed\]*
 
-arrangement, FDP credit, imputation credit, income, partner, partnership, partnership share, supplementary dividend, tax credit
+arrangement, imputation credit, income, partner, partnership, partnership share, supplementary dividend, tax credit
 
 <details><summary>Amendment history</summary>
 
 - Section HG 2: inserted, on 1 April 2008, by [section 19(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185053) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 2(4)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 76(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324090) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section HG 2(4)(d): amended, on 1 April 2017, by [section 133(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832488) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HG 2(4)(e): repealed, on 1 April 2017, by [section 133(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832488) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 2 list of defined terms **CTR additional dividend**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HG 2 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 133(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832488) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section HG 2 list of defined terms **rebate**: repealed (with effect on 23 November 2010), on 17 July 2013, by [section 61](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256365) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -63323,19 +64175,21 @@ apply, Commissioner, company, listed company, listed PIE, New Zealand, PIE, reco
 
 **Fully crediting distributions**
 
-(2) When a listed PIE distributes an amount to an investor in an investor class, the distribution must be fully credited as described in [section CD 43(26)](#DLM1512674) (Available subscribed capital (ASC) amount) to the extent permitted by the imputation credits or FDP credits that the directors of the company determine are available.
+(2) When a listed PIE distributes an amount to an investor in an investor class, the distribution must be fully credited as described in [section CD 43(26)](#DLM1512674) (Available subscribed capital (ASC) amount) to the extent permitted by the imputation credits that the directors of the company determine are available.
 
 **Relationship with section CX 56C**
 
 (3) For the treatment of imputation credits when a shareholder chooses to include the distribution as income in their return of income, *see* [section CX 56C(2)](#DLM2891827) (Distributions to investors by listed PIEs).
 
-amount, company, director, FDP credit, imputation credit, income, investor, investor class, life fund PIE, listed PIE, return of income, shareholder
+amount, company, director, imputation credit, income, investor, investor class, life fund PIE, listed PIE, return of income, shareholder
 
 2007 No 97 s HL 8
 
 <details><summary>Amendment history</summary>
 
 - Section HM 19: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 19(2): amended, on 1 April 2017, by [section 141(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832496) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HM 19 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 141(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832496) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -65646,16 +66500,18 @@ class net income − (credits ÷ rate).
   - (i) imputation credits:
   - (ii) Maori authority credits:
   - (iii) RWT credits:
-  - (iv) FDP credits:
+  - (iv) *\[Repealed\]*
 - (c) **rate** is the basic rate for companies set out in [schedule 1](#DLM1523192), part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
-amount, attribution period, company, FDP credit, formation loss, imputation credit, investor class, Maori authority credit, net income, RWT
+amount, attribution period, company, formation loss, imputation credit, investor class, Maori authority credit, net income, RWT
 
 2007 No 97 s HL 30(6), (7)
 
 <details><summary>Amendment history</summary>
 
 - Section HM 70: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 70(2)(b)(iv): repealed, on 1 April 2017, by [section 143(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832498) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section HM 70 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 143(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832498) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -65877,17 +66733,13 @@ amount, company, exempt income, market value, PIE, returning share transfer, sha
 
 #### HM 76 Transition: FDPA companies
 
-When an FDPA company becomes a PIE during a tax year, the balance of the company’s FDP account at the end of the tax year for the purposes of [section RM 21(2)(c)](#DLM1520458) (Refunds when loss balances used to reduce net income) is equal to the balance of the FDP account immediately before the company becomes a PIE.
-
-FDP account, FDPA company, PIE, tax year
-
-2007 No 97 s HL 13(3B)
-
 <details><summary>Amendment history</summary>
 
-- Section HM 76: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 76: repealed, on 1 April 2017, by [section 144](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832499) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517636"></a>
 
@@ -66739,6 +67591,30 @@ ASC, Commissioner, company, income year, Inland Revenue Acts, memorandum account
 
 </details>
 
+<a id="DLM7284212"></a>
+
+#### HZ 4E Transition out of LTC regime for Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017
+
+**When this section applies**
+
+(1) This section applies when an entity that is a look-through company (an **LTC**) at the end of the 2016–17 income year ceases to be an LTC because of an amendment to LTC-related provisions, in [section 288](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (the **cessation**).
+
+**Exemption**
+
+(2) [Section HB 4(6)](#DLM3676684) (General provisions relating to disposals) does not apply to the cessation.
+
+**Company steps into place**
+
+(3) An entity that ceases to be an LTC is treated as having, as a company, the tax position it has, ignoring [section HB 1(4)](#DLM3676672) (Look-through companies are transparent), immediately before it ceases, and the owners are treated as not having that tax position.
+
+company, income year, look-through company, tax position
+
+<details><summary>Amendment history</summary>
+
+- Section HZ 4E: inserted, on 1 April 2017, by [section 145](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030450) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM2900100"></a>
 
 #### HZ 5 Transitional provisions for PIE rules
@@ -66843,6 +67719,33 @@ apply, arrangement, binding ruling, Commissioner, settlement
 
 - Section HZ 7: added (with effect on 1 April 2008), on 7 December 2009, by [section 53](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226543) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HZ 7 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
+<a id="DLM7284222"></a>
+
+#### HZ 8 Retrospective transitional provision for market valuation under section HB 4
+
+**When this section applies**
+
+(1) This section applies for the 2017–18 income year if [section HB 4](#DLM3676684) (General provisions relating to disposals) has applied for a person before the start of the 2017–18 income year.
+
+**Income**
+
+(2) The person has an amount of income for the 2017–18 income year calculated using the formula—
+
+retrospective amount – current amount.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **retrospective amount** is the amount of income, for the person’s owner’s interest in financial arrangements as debtor, that would result from the application of [section HB 4](#DLM3676684) for income years before the 2017–18 income year, treating that section as amended, for the purposes of this definition, as provided by [section 130](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832485) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 for those income years:
+- (b) **current amount** is the amount of income, for the person’s owner’s interest in financial arrangements as debtor from the application of [section HB 4](#DLM3676684), for income years before the 2017–18 income year.
+
+<details><summary>Amendment history</summary>
+
+- Section HZ 8: inserted, on 1 April 2017, by [section 146](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832500) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -66951,9 +67854,9 @@ amount, annual gross income, attributed CFC net loss, Australian ICA company, co
 
 (2) A company that has a tax loss for a tax year may—
 
-- (a) make the amount available to another company under [section IC 5](#DLM1517730) (Company B using company A’s tax loss) to subtract from the other company’s net income for the tax year; or
-- (b) use the amount under [section RG 6](#DLM1520399) (Using loss balances) to satisfy a liability for a foreign dividend payment (FDP) payable in the corresponding income year; or
-- (c) use the amount under [sections FM 26 to FM 28](#DLM1516695), or [RM 21](#DLM1520458), (which relate to FDP) to obtain a refund of an overpayment of FDP made in the corresponding income year.
+- (a) make the amount available to another company under [section IC 5](#DLM1517730) (Company B using company A’s tax loss) to subtract from the other company’s net income for the tax year.
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 
 **Taxable distributions**
 
@@ -66967,15 +67870,20 @@ amount, annual gross income, attributed CFC net loss, Australian ICA company, co
 
 (5) [Sections IA 3B](#DLM7220537), [IA 5](#DLM1517695), [IA 8](#DLM1517708), and [IA 10](#DLM1517713) override this section.
 
-amount, company, corresponding income year, FDP, foreign dividend, loss balance, net income, non-complying trust, pay, shortfall penalty, tax loss, tax year, taxable distribution
+amount, company, corresponding income year, loss balance, net income, non-complying trust, pay, shortfall penalty, tax loss, tax year, taxable distribution
 
 2004 No 35 ss [BC 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HH 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 1(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 4(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 5(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section IA 3(2)(a): amended, on 1 April 2017, by [section 147(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832503) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section IA 3(2)(b): repealed, on 1 April 2017, by [section 147(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832503) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section IA 3(2)(c): repealed, on 1 April 2017, by [section 147(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832503) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 3(5) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 55(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226549) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 3(5): amended, on 30 March 2017, by [section 147(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832503) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 3(5): amended (with effect on 1 April 2008), on 7 December 2009, by [section 55(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226549) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 3 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 147(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832503) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section IA 3 list of defined terms **foreign dividend**: repealed, on 1 April 2017, by [section 147(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832503) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -69535,7 +70443,7 @@ Commissioner, foreign attributed income, foreign income tax, imputation credit, 
 - (c) [section LB 3](#DLM1517919) (Tax credits for resident withholding tax):
 - (cb) [section LB 6](#DLM1517925) (Tax credits for RSCT):
 - (cc) [section LB 6B](#DLM6890116) (Tax credits for RLWT):
-- (d) [subpart LF](#DLM1518065) (Tax credits for foreign dividend payment (FDP) credits):
+- (d) *\[Repealed\]*
 - (db) *\[Repealed\]*
 - (e) [subpart LO](#DLM1518260) (Tax credits for Maori authority credits):
 - (f) [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs):
@@ -69566,6 +70474,7 @@ assessment, Commissioner, income tax liability, PAYE, provisional tax, RWT, tax 
 
 - Section LA 6(1)(cb): inserted, on 1 April 2008, by [section 433(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172631) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LA 6(1)(cc): inserted, on 1 July 2016, by [section 43](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656226) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section LA 6(1)(d): repealed, on 1 April 2017, by [section 153(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832512) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LA 6(1)(db): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 153(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832512) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LA 6(1)(e): amended (with effect on 1 April 2008), on 6 October 2009, by [section 308(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6(1)(f): added (with effect on 1 April 2008), on 6 October 2009, by [section 308(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -69937,9 +70846,7 @@ amount paid × tax rate ÷ (1 − tax rate).
 (4) In the formula,—
 
 - (a) **amount paid** is the amount paid to the provider for providing a key aspect of social rehabilitation to the person for the period, to the extent to which the amount is equal to or less than the amount of the personal service rehabilitation payment for the period after taking into account any amount of tax withheld:
-- (b) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under schedule 4, part I, [clause 1](#DLM1755807) (Rates of tax for schedular payments) unless the payment is 1 of the following kinds, in which case the rate of tax is that set out in the subparagraph:
-  - (i) for a payment to which [section RD 18](#DLM1519978) (Schedular payments without notification) applies, the rate under schedule 4, part I, [clause 1](#DLM1755807) together with any additional amount required to be withheld under section RD 18, determined using the rates set out in that section:
-  - (ii) for a payment to which a special tax rate certificate applies, the rate applying to the payment as determined by the Commissioner under [section 24N](../1994/166-tax-administration-act-1994.md#DLM1252629) of the Tax Administration Act 1994.
+- (b) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under [section RD 10B](#DLM7273014) (Amounts of tax for schedular payments).
 
 amount, amount of tax, income year, pay, personal service rehabilitation payment, tax credit, tax year
 
@@ -69949,7 +70856,7 @@ amount, amount of tax, income year, pay, personal service rehabilitation payment
 
 - Section LB 7: added, on 1 July 2008, by [section 438(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172636) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LB 7(1)(a)(i): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section LB 7(4)(b): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 315(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400841) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 7(4)(b): replaced, on 1 April 2017, by [section 82](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912581) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -69977,9 +70884,7 @@ total tax withheld − (amount paid × tax rate ÷ (1 − tax rate)).
 
 - (a) **total tax withheld** is the total amount of tax withheld from the personal service rehabilitation payment paid to the person for the period:
 - (b) **amount paid** is the amount paid to the provider:
-- (c) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under schedule 4, part I, [clause 1](#DLM1755807) (Rates of tax for schedular payments) unless the payment is 1 of the following kinds, in which case the rate of tax is that set out in the subparagraph:
-  - (i) for a payment to which [section RD 18](#DLM1519978) (Schedular payments without notification) applies, the rate under schedule 4, part I, [clause 1](#DLM1755807) together with any additional amount required to be withheld under section RD 18, determined using the rates set out in that section:
-  - (ii) for a payment to which a special code applies, the rate applying to the payment as determined by the Commissioner under [section 24N](../1994/166-tax-administration-act-1994.md#DLM1252629) of the Tax Administration Act 1994.
+- (c) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under section RD 10B (Amounts of tax for schedular payments).
 
 amount, amount of tax, income year, pay, personal service rehabilitation payment, tax credit, tax year
 
@@ -69989,7 +70894,7 @@ amount, amount of tax, income year, pay, personal service rehabilitation payment
 
 - Section LB 8: added, on 1 July 2008, by [section 438(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172636) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LB 8(1)(a): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section LB 8(3)(c): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 316(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400842) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 8(3)(c): replaced, on 1 April 2017, by [section 83](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912582) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -70563,7 +71468,7 @@ amount, ask, donee organisation, pay, pay period, PAYE income payment, payroll d
 
 **Amount of credit**
 
-(1) A person whose assessable income for an income year includes an imputation credit has a tax credit for the tax year corresponding to the income year of an amount equal to the sum of the amount of the imputation credit and any credit carried forward from an earlier tax year. [Section OZ 11](#DLM1632277) (Tax credits for imputation credits and FDP credits) may apply to modify this section.
+(1) A person whose assessable income for an income year includes an imputation credit has a tax credit for the tax year corresponding to the income year of an amount equal to the sum of the amount of the imputation credit and any credit carried forward from an earlier tax year. [Section OZ 11](#DLM1632277) (Tax credits for imputation credits) may apply to modify this section.
 
 **Multi-rate PIEs and their investors**
 
@@ -70599,6 +71504,7 @@ amount, assessable income, attributing interest, credit transfer notice, dividen
 
 <details><summary>Amendment history</summary>
 
+- Section LE 1(1): amended, on 1 April 2017, by [section 154](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832513) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LE 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 324(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 324(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 324(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -70782,17 +71688,25 @@ amount, distribution, dividend, imputation credit, pay, supplementary dividend, 
 (3) In the formula,—
 
 - (a) **partner’s income** is the total assessable income of the person for the tax year derived as a partner of the partnership excluding—
-  - (i) an imputation credit or a foreign dividend payment (FDP) credit attached to a dividend derived by the person:
+  - (i) an imputation credit attached to a dividend derived by the person:
   - (ii) a supplementary dividend derived by the person as a non-resident partner of the partnership:
 - (b) **partnership income** is the total assessable income for the tax year of all the partners of the partnership excluding—
-  - (i) all imputation credits and FDP credits attached to dividends derived by the partners:
+  - (i) all imputation credits attached to dividends derived by the partners:
   - (ii) all supplementary dividends derived by non-resident partners of the partnership:
 - (c) **partnership imputation credits** is the total imputation credits attached to dividends and total supplementary dividends for the tax year derived by all partners of the partnership:
 - (d) **partner’s supplementary dividend** is the total supplementary dividends for the tax year derived by the person as a non-resident partner of the partnership.
 
-amount, assessable income, dividend, FDP credit, imputation credit, non-resident, supplementary dividend, tax credit, tax year
+amount, assessable income, dividend, imputation credit, non-resident, supplementary dividend, tax credit, tax year
 
 2004 No 35 s [LB 1(1)(b), (4), (4A), (4B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section LE 6(3)(a)(i): amended, on 1 April 2017, by [section 155(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832514) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section LE 6(3)(b)(i): amended, on 1 April 2017, by [section 155(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832514) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section LE 6 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 155(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832514) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1518054"></a>
 
@@ -70844,7 +71758,7 @@ amount, imputation credit, income year, notify, retirement scheme contribution, 
 
 **When this section applies**
 
-(1) This section applies when a person who has a tax credit under [section LE 1](#DLM1518026) receives an imputation credit attached to a dividend, and the dividend has an imputation ratio greater than the maximum permitted ratio calculated under [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios). [Section OZ 10](#DLM1632275) (Modifying ratios for imputation credits and FDP credits) may apply to modify this section.
+(1) This section applies when a person who has a tax credit under [section LE 1](#DLM1518026) receives an imputation credit attached to a dividend, and the dividend has an imputation ratio greater than the maximum permitted ratio calculated under [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios). [Section OZ 10](#DLM1632275) (Modifying ratios for imputation credits) may apply to modify this section.
 
 **Amount of reduction**
 
@@ -70856,6 +71770,7 @@ amount, dividend, imputation credit, imputation ratio, maximum permitted ratio, 
 
 <details><summary>Amendment history</summary>
 
+- Section LE 8(1): amended, on 1 April 2017, by [section 156](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832515) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LE 8(1): amended, on 1 April 2008, by [section 443](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172660) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -70893,34 +71808,13 @@ assessable income, attributing interest, dividend, FIF income, imputation credit
 
 #### LE 9 Application of combined imputation and FDP ratio
 
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a person who has a tax credit under [section LE 1](#DLM1518026) receives an imputation credit and an FDP credit attached to a dividend; and
-- (b) an excess credit amount arises in relation to the dividend; and
-- (c) the FDP credit is equal to or less than the excess credit amount.
-
-**Amount of reduction**
-
-(2) The person’s credit for the dividend is reduced by an amount calculated using the formula—
-
-excess credit amount for dividend − attached FDP credit.
-
-**Relationship with section OZ 10**
-
-(3) [Section OZ 10](#DLM1632275) (Modifying ratios for imputation credits and FDP credits) may apply to modify this section.
-
-amount, combined imputation and FDP ratio, dividend, excess credit amount, FDP credit, imputation credit, tax credit
-
-2004 No 35 s [LB 1(1)(e), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LE 9(3) heading: added, on 1 April 2008, by [section 444](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172661) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LE 9(3): added, on 1 April 2008, by [section 444](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172661) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 9: repealed, on 1 April 2017, by [section 157](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832516) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518061"></a>
 
@@ -70960,275 +71854,131 @@ tax credit
 
 ### Subpart LF Tax credits for foreign dividend payment (FDP) credits
 
+<details><summary>Amendment history</summary>
+
+- Subpart LF: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM1518066"></a>
 
 #### LF 1 Tax credits for FDP credits
 
-**Amount of credit**
-
-(1) A person whose assessable income for an income year includes a foreign dividend payment (FDP) credit has a tax credit equal to the amount of the FDP credit for the tax year corresponding to the income year. [Section OZ 11](#DLM1632277) (Tax credits for imputation credits and FDP credits) may apply to modify this section.
-
-**Exclusion**
-
-(2) For a returning share transfer, a share user does not have a tax credit for an imputation credit attached to a dividend derived in a period in which they hold a share acquired under the transfer. However, a person providing a share under a returning share transfer is allowed a tax credit for the amount of an imputation credit recorded in the credit transfer notice, *see* [section LF 5](#DLM1518086).
-
-**When amount adjusted**
-
-(3) The amount of the person’s credit in subsection (1) may be reduced or increased if any of [sections LF 2 to LF 9](#DLM1518068) apply.
-
-**Multi-rate PIEs and their investors**
-
-(4) For a multi-rate PIE and an investor in a multi-rate PIE, the amount of a tax credit is limited to the extent allowed under [subpart HM](#DLM2918505) (Portfolio investment entities).
-
-**Arrangements for tax advantage**
-
-(5) A person’s tax credit under this section is extinguished if either of the following sections apply:
-
-- (a) [section GB 36](#DLM1517000) (Reconstruction of imputation arrangements to obtain tax advantage):
-- (b) [section GB 38](#DLM1517010) (When [sections GB 35 to GB 37](#DLM1516997) apply to consolidated groups).
-
-**Relationship of sections in this subpart**
-
-(6) [Sections LF 1 to LF 7](#DLM1518066), [LF 9](#DLM1518095), and [LF 10](#DLM1518097) do not apply in relation to a non-resident or a person who receives exempt income as set out in [section LF 8](#DLM1518093).
-
-amount, assessable income, corresponding income year, credit transfer notice, dividend, exempt income, FDP credit, imputation credit, income year, investor, multi-rate PIE, non-resident, returning share transfer, share, share user, tax year
-
-2004 No 35 ss [LB 1(1)(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 8(1), (1B), (1C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LF 1(1): amended, on 1 April 2008, by [section 445](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172662) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LF 1(4) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 328(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400870) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LF 1(4): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 328(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400870) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LF 1 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 328(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400870) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LF 1 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 328(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400870) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LF 1: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518068"></a>
 
 #### LF 2 Trustees for minor beneficiaries
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a person who has a tax credit under [section LF 1](#DLM1518066) is the trustee of a trust for a minor who derives beneficiary income from the trust.
+- Section LF 2: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Trustee treated as beneficiary**
+</details>
 
-(2) To the extent to which [section HC 7(2)](#DLM1517266) (Trustee income) applies, the person is treated as deriving the minor’s beneficiary income as a beneficiary.
-
-beneficiary income, minor, tax credit, trustee
-
-2004 No 35 ss [LB 1(1)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LB 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518070"></a>
 
 #### LF 3 Beneficiaries of trusts
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a person who has a tax credit under [section LF 1](#DLM1518066) is the beneficiary of a trust and, in that capacity, derives a dividend with an FDP credit attached.
+- Section LF 3: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Limitation on amount of credit**
+</details>
 
-(2) The person’s tax credit is limited to an amount calculated using the formula—
-
-(person's distributions ÷ trust distributions)<br>× (total beneficiary credits − person's supplementary dividend).
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **person’s distributions** is the total distributions for the tax year made to the person in their capacity as beneficiary of the trust:
-- (b) **trust distributions** is the total distributions for the tax year made to all beneficiaries of the trust in their capacity as beneficiaries, and includes all supplementary dividends paid to them:
-- (c) **total beneficiary credits** is the total FDP credits attached to dividends and total supplementary dividends for the tax year paid to all beneficiaries of the trust in their capacity as beneficiaries:
-- (d) **person’s supplementary dividend** is the total supplementary dividends for the tax year paid to the person in their capacity as beneficiary of the trust.
-
-amount, distribution, dividend, FDP credit, supplementary dividend, tax credit, tax year
-
-2004 No 35 s [LB 1(1)(a), (2), (3), (3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518078"></a>
 
 #### LF 4 Partners in partnerships
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a person who has a tax credit under [section LF 1](#DLM1518066) is a partner in a partnership and, through the partnership, derives a dividend with an FDP credit attached.
+- Section LF 4: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Limitation on amount of credit**
+</details>
 
-(2) The person’s credit is limited to an amount calculated using the formula—
-
-(partner's income ÷ partnership income)<br>× (partnership FDP credits − partner's supplementary dividend).
-
-**Definition of items in formula**
-
-(3) In the formula,—
-
-- (a) **partner’s income** is the total assessable income of the person for the tax year derived as a partner of the partnership excluding—
-  - (i) an imputation credit or FDP credit attached to a dividend derived by the person:
-  - (ii) a supplementary dividend derived by the person as a non-resident partner of the partnership:
-- (b) **partnership income** is the total assessable income for the tax year of all the partners of the partnership excluding—
-  - (i) all imputation credits and FDP credits attached to any dividends derived by the partners:
-  - (ii) all supplementary dividends derived by non-resident partners of the partnership:
-- (c) **partnership FDP credits** is the total FDP credits attached to dividends and total supplementary dividends derived for the tax year by all partners of the partnership:
-- (d) **partner’s supplementary dividend** is the total supplementary dividends for the tax year derived by the person as a non-resident partner of the partnership.
-
-amount, assessable income, dividend, FDP credit, imputation credit, non-resident, supplementary dividend, tax credit, tax year
-
-2004 No 35 s [LB 1(1)(b), (4), (4A), (4B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518086"></a>
 
 #### LF 5 Credit transfer notices
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a share supplier is given a credit transfer notice under [section 30C](../1994/166-tax-administration-act-1994.md#DLM350789) of the Tax Administration Act 1994 by a share user under a share-lending arrangement.
+- Section LF 5: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Amount of reduction**
+</details>
 
-(2) The share supplier’s tax credit is limited to the amount of FDP shown in the credit transfer notice.
-
-amount, credit transfer notice, FDP, share-lending arrangement, share supplier, share user, tax credit
-
-2004 No 35 s [LD 8(1C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518088"></a>
 
 #### LF 6 Application of FDP ratio
 
-**When this section applies**
-
-(1) This section applies when a person who has a tax credit under [section LF 1](#DLM1518066) receives an FDP credit attached to a dividend, and the dividend has an FDP ratio greater than the maximum permitted ratio calculated under [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios). [Section OZ 10](#DLM1632275) (Modifying ratios for imputation credits and FDP credits) may apply to modify this section.
-
-**Amount of reduction**
-
-(2) The person’s credit is reduced by an amount equal to the amount by which the credit is greater than the maximum permitted ratio.
-
-amount, dividend, FDP credit, FDP ratio, maximum permitted ratio, tax credit
-
-2004 No 35 s [LB 1(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LF 6(1): amended, on 1 April 2008, by [section 446](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172663) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LF 6: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518090"></a>
 
 #### LF 7 Application of combined imputation and FDP ratio
 
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) a person who has a tax credit under [section LF 1](#DLM1518066) receives an imputation credit and an FDP credit attached to a dividend; and
-- (b) an excess credit amount arises in relation to the dividend; and
-- (c) the FDP credit is equal to or less than the excess credit amount.
-
-**Amount of reduction**
-
-(2) The person’s credit is reduced by an amount calculated using the formula—
-
-excess credit amount for dividend − FDP credit attached.
-
-**Relationship with section OZ 10**
-
-(3) [Section OZ 10](#DLM1632275) (Modifying ratios for imputation credits and FDP credits) may apply to modify this section.
-
-amount, dividend, excess credit amount, FDP credit, imputation credit, tax credit
-
-2004 No 35 s [LB 1(1)(e), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LF 7(3) heading: added, on 1 April 2008, by [section 447](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172664) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LF 7(3): added, on 1 April 2008, by [section 447](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172664) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LF 7: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518093"></a>
 
 #### LF 8 Credits for persons who are non-resident or who receive exempt income
 
-**When this section applies**
-
-(1) This section applies for a tax year when a company resident in New Zealand pays a dividend with an FDP credit attached to a person as shareholder if—
-
-- (a) the person is non-resident; or
-- (b) the person is resident in New Zealand and the dividend is exempt income other than under [sections CW 9](#DLM1513146) and [CW 10](#DLM1513148) (which relate to dividends that are exempt income).
-
-**Amount of tax credit**
-
-(2) The person has a tax credit for the tax year equal to the amount of the FDP credit attached to the dividend.
-
-**When amount altered**
-
-(3) The amount of the person’s credit in subsection (2) may be reduced or increased to the extent to which—
-
-- (a) any of [sections LF 2 to LF 7](#DLM1518068) apply:
-- (b) an FDP credit is used for a tax year to reduce the person’s liability under [section RF 14](#DLM1520373) (Treatment of FDP credits).
-
-**Arrangements for tax advantage**
-
-(4) A person’s tax credit under this section is extinguished if [sections GB 35](#DLM1516997) (Imputation arrangements to obtain tax advantage) and GB 36 (Reconstruction of imputation arrangements to obtain tax advantage) apply.
-
-**Refunds**
-
-(5) To obtain a refund of the credit, the person must—
-
-- (a) apply to the Commissioner for the refund after the 31 May that follows the end of the tax year; and
-- (b) meet the requirements of [section 78D](../1994/166-tax-administration-act-1994.md#DLM1264654) of the Tax Administration Act 1994.
-
-amount, apply, Commissioner, company, dividend, exempt income, FDP credit, non-resident, pay, resident in New Zealand, shareholder, tax credit, tax year
-
-2004 No 35 ss [LB 1(1)(d), (l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LF 8(1): substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 108(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123529) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section LF 8(1)(b): amended (with effect on 1 July 2011), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 116(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691365) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section LF 8(5)(a): amended, on 2 June 2016, by [section 49(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516058) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section LF 8 list of defined terms **apply**: inserted, on 2 June 2016, by [section 49(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516058) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section LF 8: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518095"></a>
 
 #### LF 9 When income tax unpaid
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when—
+- Section LF 9: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) a person has a tax credit under [section LF 1](#DLM1518066) and an FDP credit is attached to a dividend; and
-- (b) the dividend is paid by a company that has a debit balance in its FDP account at the end of the tax year; and
-- (c) the company has not paid further income tax by the due date referred to in [section OB 65(3)](#DLM1518870) (Further income tax for ICA closing debit balance).
+</details>
 
-**Amount of reduction**
-
-(2) The Commissioner may reduce the person’s credit by an amount equal to their proportion of the unpaid amount under subsection (1)(c).
-
-**When failure to pay remedied**
-
-(3) To the extent to which a company remedies the failure after the due date, this section does not apply.
-
-amount, Commissioner, company, dividend, FDP account, FDP credit, further income tax, pay, tax credit, tax year
-
-2004 No 35 ss [LB 1(1)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 8(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518097"></a>
 
 #### LF 10 Evidential requirements
 
-If a person who has a tax credit under [section LF 1](#DLM1518066) does not meet the evidential requirements of section 78D of the Tax Administration Act 1994, the person’s credit may be reduced.
+<details><summary>Amendment history</summary>
 
-tax credit
+- Section LF 10: repealed, on 1 April 2017, by [section 158](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832517) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-2004 No 35 ss [LB 1(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1172666"></a>
 
@@ -71758,55 +72508,13 @@ amount, associated person, Commissioner, foreign income tax, income tax liabilit
 
 #### LJ 8 Repaid foreign tax: effect on FDP liability
 
-**Who this section applies to**
-
-(1) This section applies to a person who receives a foreign dividend from a foreign dividend company, and the person or the company has—
-
-- (a) paid an amount of foreign income tax, or in relation to whom an amount of foreign income tax has been paid or withheld; and
-- (b) received a refund, amount, or benefit (the **refund**) determined directly or indirectly by reference to some or all of the payment of foreign income tax.
-
-**When refund received before calculation of FDP**
-
-(2) If the person or company receives the refund before the person calculates the amount of FDP payable under [section RG 4](#DLM1520389) (Calculating amount of FDP) for a tax year, the formula is modified as follows:
-
-- (a) if the refund relates to foreign withholding tax on the dividend, the item **foreign tax** is the amount by which the foreign withholding tax paid is more than the amount of the refund:
-- (b) if the refund relates to foreign income tax taken into account in the item **total tax paid** in [section LL 2(5)](#DLM1518192) (Tax credits for underlying foreign tax) or the item **tax withheld** in [section LL 6(3)](#DLM1518223) (Foreign dividend company lower tier UFTCs), the foreign dividend company's calculation of UFTC is modified as follows:
-  - (i) the item **foreign tax paid** is the amount by which the total income tax or foreign income tax paid by the foreign dividend company is more than the amount of the refund:
-  - (ii) the item **tax withheld** is the amount by which the tax withheld and paid in relation to the standard dividend is more than the amount of the refund.
-
-**When subsection (4) applies**
-
-(3) Subsection (4) applies if—
-
-- (a) the person or company receives the refund after the person has calculated the amount of FDP payable for a tax year under [section RG 4](#DLM1520389); and
-- (b) the person has taken the amount of foreign income tax paid or withheld into account in that calculation in the items **foreign tax** or **underlying credit** in [section RG 4(1)](#DLM1520389); and
-- (c) the person has not taken the refund into account in that calculation.
-
-**When refund received after calculation of FDP**
-
-(4) The person must recalculate the FDP liability for the tax year and pay the difference to the Commissioner as FDP.
-
-**Date for payment**
-
-(5) In subsection (4), the date for payment is 30 days after the later of—
-
-- (a) the date on which the person or the company receives the refund:
-- (b) the date for payment of FDP to the Commissioner in relation to the foreign dividend received for which the recalculation is required.
-
-**Associated persons**
-
-(6) For the purposes of this section, the refund is treated as received by the person or company, whether it is received by the person or company, a person who paid or withheld the foreign income tax, or a person associated with any of them.
-
-amount, associated person, Commissioner, FDP, foreign dividend, foreign dividend company, foreign income tax, income tax, pay, tax year
-
-2004 No 35 [ss LC 1(3A), (3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LC 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section LJ 8: added (with effect on 1 April 2008), on 6 October 2009, by [section 339(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178641) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LJ 8(5): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 103(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819709) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section LJ 8: repealed, on 1 April 2017, by [section 161](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832521) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518133"></a>
 
@@ -72777,7 +73485,7 @@ amount, company, continuity period, corresponding income year, group of persons,
 
 **Applying benchmark dividend rules**
 
-(1) The benchmark dividend rules in [sections OB 61](#DLM1518861) and [OC 28](#DLM1519031) (which relate to the allocation of imputation and FDP credits) and [sections GB 35](#DLM1516997) and [GB 36](#DLM1517000) (which relate to imputation arrangements to obtain a tax advantage) apply as if the company had never paid the supplementary dividend.
+(1) The benchmark dividend rules in [section OB 61](#DLM1518861) (ICA benchmark dividend rules) and [sections GB 35](#DLM1516997) and [GB 36](#DLM1517000) (which relate to imputation arrangements to obtain a tax advantage) apply as if the company had never paid the supplementary dividend.
 
 **Increase in imputation credit**
 
@@ -72793,6 +73501,7 @@ amount, benchmark dividend, company, imputation credit, maximum permitted ratio,
 
 <details><summary>Amendment history</summary>
 
+- Section LP 5(1): amended, on 1 April 2017, by [section 164](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832524) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section LP 5(3) heading: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 72](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256379) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LP 5(3): added, on 1 April 2008, by [section 451](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172747) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -75013,7 +75722,7 @@ civil union partner, de facto partner, income-tested benefit, in-work tax credit
 - (b) income to which [section RD 3(2) to (4)](#DLM1519941) (PAYE income payments) applies; or
 - (c) income from a business carried on for profit; or
 - (d) an amount paid or benefit provided—
-  - (i) by a person (the **claimant**), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at the rate specified in schedule 4, [part I](#DLM1755805) (Rates of tax for schedular payments) or under [section RD 18](#DLM1519978) (Schedular payments without notification); and
+  - (i) by a person (the **claimant**), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at a rate specified in [section RD 10B](#DLM7273014) (Amounts of tax for schedular payments); and
   - (ii) to another person for providing to the claimant a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in [section YA 1](#DLM1520575) (Definitions).
 
 **Exclusions from income**
@@ -75051,6 +75760,7 @@ amount, business, child, child tax credit, civil union partner, close company, c
 - Section MD 9(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 360(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)(c): amended (with effect on 1 July 2008), on 6 October 2009, by [section 360(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)(d): added (with effect on 1 July 2008), on 6 October 2009, by [section 360(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 9(2)(d)(i): replaced, on 1 April 2017, by [section 84](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912583) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section MD 9(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 360(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(3)(b): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 9(3)(c): amended (with effect on 5 January 2010), on 29 August 2011, by [section 109](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819715) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -75483,7 +76193,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $23,764:
+- (a) **prescribed amount** is $23,816:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -75507,7 +76217,7 @@ amount, civil union partner, de facto partner, entitlement period, full-time ear
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): the amount appearing as an item in the formula for the minimum family tax credit in that section is increased to $23,764, on 1 April 2016 (applying in respect of the 2016/17 tax year and later tax years), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/294-income-tax-minimum-family-tax-credit-order-2015.md) of the Income Tax (Minimum Family Tax Credit) Order 2015 (LI 2015/294).
+- Section ME 1(3)(a): the amount appearing as an item in the formula for the minimum family tax credit in that section is increased to $23,816, on 1 April 2017 (applying in respect of the 2017/18 tax year and later tax years), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/282-income-tax-minimum-family-tax-credit-order-2016.md) of the Income Tax (Minimum Family Tax Credit) Order 2016 (LI 2016/282).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -76934,7 +77644,7 @@ memorandum account
 (1) The following accounts are dealt with in this Part:
 
 - (a) an imputation credit account, *see* [subparts OB](#DLM1518694) and [OP](#DLM1519408):
-- (b) a foreign dividend payment (FDP) account, *see* [subparts OC](#DLM1518962) and [OP](#DLM1519408):
+- (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) a branch equivalent tax account, *see* [subpart OE](#DLM1519177):
 - (e) an available subscribed capital (ASC) account, *see* [subpart OF](#DLM1519260):
@@ -76961,15 +77671,18 @@ memorandum account
 
 (5) The Commissioner may issue a determination under [section 104B](../1994/166-tax-administration-act-1994.md#DLM1261623) of the Tax Administration Act 1994 adjusting the amount of a credit or debit, or a credit date or debit date recorded in a memorandum account if the Commissioner considers the amount or date is not correct. The determination may be reviewed in challenge proceedings under [Part 8A](../1994/166-tax-administration-act-1994.md#DLM355922) of that Act.
 
-ASC account, branch equivalent tax account, Commissioner, CTR account, FDP account, imputation credit account, Maori authority credit account, memorandum account, policyholder credit account, tax year
+ASC account, branch equivalent tax account, Commissioner, CTR account, imputation credit account, Maori authority credit account, memorandum account, tax year
 
 2004 No 35 ss [ME 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 10(1), (1A)–(1C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 2(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MJ 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MJ 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MJ 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section OA 2(1)(b): repealed, on 1 April 2017, by [section 176(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832544) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 2(1)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 81(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324098) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 2(1)(d): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 81(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324098) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 2(1)(f): repealed, on 1 July 2010, by [section 372(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400921) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 2 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 176(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832544) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 2 list of defined terms **policyholder credit account**: repealed, on 1 April 2017, by [section 176(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832544) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -77030,10 +77743,7 @@ company, consolidated group, memorandum account
 
 **FDP credits**
 
-(3) A credit is an **FDP credit** if it is an amount—
-
-- (a) set out in any of [sections OA 7](#DLM1518661), [OC 6 to OC 12](#DLM1518975), and [OP 56 to OP 63](#DLM1519543):
-- (b) described in a row of table O3: FDP credits or table O21: FDP credits of consolidated FDP groups.
+(3) *\[Repealed\]*
 
 **CTR credits**
 
@@ -77064,12 +77774,14 @@ company, consolidated group, memorandum account
 - (a) set out in any of [sections OA 7](#DLM1518661) and [OK 2 to OK 9](#DLM1519343):
 - (b) described in a row of table O17: Maori authority credits.
 
-amount, ASC credit, BETA person, branch equivalent tax credit, consolidated FDP group, consolidated group, consolidated imputation group, FDP credit, imputation credit, Maori authority credit, memorandum account
+amount, ASC credit, BETA person, branch equivalent tax credit, consolidated group, consolidated imputation group, imputation credit, Maori authority credit, memorandum account
 
 <details><summary>Amendment history</summary>
 
 - Section OA 5(2)(b): amended, on 30 March 2017, by [section 177(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832545) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 5(2)(c): repealed, on 30 March 2017, by [section 177(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832545) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 5(3) heading: repealed, on 1 April 2017, pursuant to [section 177(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832545) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 5(3): repealed, on 1 April 2017, by [section 177(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832545) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 5(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 82(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 82(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5(5): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 82(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -77077,7 +77789,9 @@ amount, ASC credit, BETA person, branch equivalent tax credit, consolidated FDP 
 - Section OA 5(7): repealed, on 1 July 2010, by [section 373(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 5 list of defined terms **BETA company**: repealed, on 1 July 2012, by [section 82(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 5 list of defined terms **consolidated BETA group**: repealed, on 1 July 2012, by [section 82(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 5 list of defined terms **consolidated FDP group**: repealed, on 1 April 2017, by [section 177(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832545) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 5 list of defined terms **CTR credit**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 82(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324099) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 5 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 177(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832545) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 5 list of defined terms **PCA company**: repealed, on 30 March 2017, by [section 177(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832545) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 5 list of defined terms **PCA person**: repealed, on 30 March 2017, by [section 177(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832545) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 5 list of defined terms **policyholder credit**: repealed, on 1 July 2010, by [section 373(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400922) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -77101,10 +77815,7 @@ amount, ASC credit, BETA person, branch equivalent tax credit, consolidated FDP 
 
 **FDP debits**
 
-(3) A debit is an **FDP debit** if it is an amount—
-
-- (a) set out in any of sections [OA 7](#DLM1518661), [OC 13 to OC 26](#DLM1518990), and [OP 64 to OP 77](#DLM1519560):
-- (b) described in a row of table O4: FDP debits or table O22: FDP debits of consolidated FDP groups.
+(3) *\[Repealed\]*
 
 **CTR debits**
 
@@ -77135,10 +77846,12 @@ amount, ASC credit, BETA person, branch equivalent tax credit, consolidated FDP 
 - (a) set out in any of [sections OA 7](#DLM1518661) and [OK 10 to OK 18](#DLM1519360):
 - (b) described in a row of table O18: Maori authority debits.
 
-amount, ASC debit, BETA person, branch equivalent tax debit, consolidated FDP group, consolidated group, consolidated imputation group, FDP debit, imputation debit, Maori authority debit, memorandum account
+amount, ASC debit, BETA person, branch equivalent tax debit, consolidated group, consolidated imputation group, imputation debit, Maori authority debit, memorandum account
 
 <details><summary>Amendment history</summary>
 
+- Section OA 6(3) heading: repealed, on 1 April 2017, pursuant to [section 178(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832546) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 6(3): repealed, on 1 April 2017, by [section 178(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832546) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 6(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 83(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 83(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6(5): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 83(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -77146,7 +77859,9 @@ amount, ASC debit, BETA person, branch equivalent tax debit, consolidated FDP gr
 - Section OA 6(7): repealed, on 1 July 2010, by [section 374(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400923) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 6 list of defined terms **BETA company**: repealed, on 1 July 2012, by [section 83(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6 list of defined terms **consolidated BETA group**: repealed, on 1 July 2012, by [section 83(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 6 list of defined terms **consolidated FDP group**: repealed, on 1 April 2017, by [section 178(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832546) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 6 list of defined terms **CTR debit**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 83(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324101) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 6 list of defined terms **FDP debit**: repealed, on 1 April 2017, by [section 178(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832546) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 6 list of defined terms **PCA company**: repealed, on 30 March 2017, by [section 178(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832546) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 6 list of defined terms **PCA person**: repealed, on 30 March 2017, by [section 178(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832546) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 6 list of defined terms **policyholder debit**: repealed, on 1 July 2010, by [section 374(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400923) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -77168,7 +77883,7 @@ amount, ASC debit, BETA person, branch equivalent tax debit, consolidated FDP gr
 (2) The credit date or debit date for an opening balance is,—
 
 - (a) for an imputation credit account, the first day of the tax year:
-- (b) for an FDP account, the first day of the tax year:
+- (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) for a branch equivalent tax account of a BETA person, the first day of the income year:
 - (e) for an ASC account, the first day of the tax year:
@@ -77183,18 +77898,20 @@ amount, ASC debit, BETA person, branch equivalent tax debit, consolidated FDP gr
 - (b) when the companies that are part of an imputation group choose to convert their status to that of a consolidated group that is a consolidated imputation group, for which *see* [section OP 3(3)](#DLM1519416):
 - (c) to a resident imputation subgroup associated with a trans-Tasman imputation group, for which *see* [section OP 4](#DLM1519418) (Resident imputation subgroups).
 
-ASC account, BETA person, branch equivalent tax account, company, consolidated group, consolidated imputation group, FDP account, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, resident imputation subgroup, tax year, trans-Tasman imputation group
+ASC account, BETA person, branch equivalent tax account, company, consolidated group, consolidated imputation group, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, resident imputation subgroup, tax year, trans-Tasman imputation group
 
 2004 No 35 ss [ME 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 10(1A)–(1C), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MJ 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section OA 7(2)(b): repealed, on 1 April 2017, by [section 179(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832547) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 7(2)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 84(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7(2)(d): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 84(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7(2)(f): repealed, on 1 July 2010, by [section 375(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400924) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 7 list of defined terms **BETA company**: repealed, on 1 July 2012, by [section 84(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms **consolidated BETA account**: repealed, on 1 July 2012, by [section 84(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 7 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 84(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324103) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 7 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 179(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832547) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 7 list of defined terms **PCA company**: repealed, on 30 March 2017, by [section 179(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832547) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 7 list of defined terms **PCA person**: repealed, on 30 March 2017, by [section 179(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832547) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 7 list of defined terms **policyholder credit account**: repealed, on 1 July 2010, by [section 375(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400924) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -77223,7 +77940,7 @@ ASC account, BETA person, branch equivalent tax account, company, consolidated g
 
 (3B) Subsection (2) does not apply to a qualifying company. But, if [section HA 11(1)](#DLM1517151) (When requirements no longer met) applies to the company,—
 
-- (a) an adjustment must be made under [section HA 18](#DLM1517176) (Treatment of dividends when qualifying company status ends) to the company's imputation credit account and FDP account, as applicable; and
+- (a) an adjustment must be made under [section HA 18](#DLM1517176) (Treatment of dividends when qualifying company status ends) to the company's imputation credit account; and
 - (b) the shareholder continuity requirements apply to the company from the day on which the status as a qualifying company ends.
 
 **Exclusion: ASC accounts**
@@ -77239,11 +77956,11 @@ ASC account, BETA person, branch equivalent tax account, company, consolidated g
 (6) For a memorandum account and for a company or consolidated group that maintains the account when the continuity of shareholding required by subsection (7) is lost, a debit arises under the relevant section in each subpart only to the extent to which an unused amount of credit remains in the memorandum account. The relevant sections are—
 
 - (a) [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity):
-- (b) [section OC 24](#DLM1519018) (FDPA debit for loss of shareholder continuity):
+- (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) [section OK 15](#DLM1519374) (MACA debit for loss of shareholder continuity):
-- (e) [section OP 42](#DLM1519499) (Consolidated ICA debit for loss of shareholder continuity):
-- (f) [section OP 73](#DLM1519578) (Consolidated FDPA debit for loss of shareholder continuity).
+- (e) [section OP 42](#DLM1519499) (Consolidated ICA debit for loss of shareholder continuity).
+- (f) *\[Repealed\]*
 - (g) *\[Repealed\]*
 
 **Shareholder continuity requirement**
@@ -77264,7 +77981,7 @@ ASC account, BETA person, branch equivalent tax account, company, consolidated g
   - (ii) counting an amount of a debit only once in the reduction of some or all of a credit; and
   - (iii) applying any relevant terminating modifications set out in [section OZ 4](#DLM1519716) (Terminating modifications to debits for loss of shareholder continuity) for a credit arising before 1 April 1992.
 
-amount, ASC account, branch equivalent tax account, company, consolidated group, FDP account, group of persons, imputation credit account, Maori authority credit account, market value circumstance, market value interest, memorandum account, minimum market value interest, minimum voting interest, shareholder, tax year, voting interest
+amount, ASC account, branch equivalent tax account, company, consolidated group, group of persons, imputation credit account, Maori authority credit account, market value circumstance, market value interest, memorandum account, minimum market value interest, minimum voting interest, shareholder, tax year, voting interest
 
 2004 No 35 ss [ME 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 12(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 13(2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 5(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 18(1)(e), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 5(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -77273,13 +77990,17 @@ amount, ASC account, branch equivalent tax account, company, consolidated group,
 - Section OA 8(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 376(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(3B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 376(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(3B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 376(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 8(3B)(a): amended, on 1 April 2017, by [section 180(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832548) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 8(4) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 376(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(4): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 376(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(5) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 85(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8(5): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 85(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8(6)(b): repealed, on 1 April 2017, by [section 180(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832548) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 8(6)(c): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 85(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8(6)(f): repealed, on 1 April 2017, by [section 180(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832548) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 8(6)(g): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 85(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 85(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324104) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 180(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832548) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 8 list of defined terms **policyholder credit account**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 376(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400925) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -77334,8 +78055,8 @@ amalgamated company, amalgamating company, consolidated group, memorandum accoun
 
 (1) This section applies on a resident’s restricted amalgamation if, at the time of the amalgamation, an amalgamating company maintains—
 
-- (a) an imputation credit account:
-- (b) an FDP account.
+- (a) an imputation credit account.
+- (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
@@ -77350,21 +78071,23 @@ amalgamated company, amalgamating company, consolidated group, memorandum accoun
 
 **Recording in imputation credit account**
 
-(4) If the amalgamated company does not maintain a memorandum account referred to in subsection (1)(b) and (e), the credit or debit is recorded in the imputation credit account of the amalgamated company. *See* [sections OA 11 to OA 13](#DLM1518673).
+(4) The credit or debit is recorded in the imputation credit account of the amalgamated company.
 
-amalgamated company, amalgamating company, FDP account, imputation credit, imputation credit account, imputation debit, memorandum account, resident’s restricted amalgamation
+amalgamated company, amalgamating company, imputation credit, imputation credit account, imputation debit, memorandum account, resident’s restricted amalgamation
 
 2004 No 35 ss [ME 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section OA 10(1)(b): repealed, on 1 April 2017, by [section 181(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832549) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 10(1)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 87(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 10(1)(d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 87(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 10(1)(e): repealed, on 30 March 2017, by [section 181(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832549) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 10(3): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 87(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OA 10(4): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 87(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 10(4): replaced, on 1 April 2017, by [section 181(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832549) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 10 list of defined terms **branch equivalent tax account**: repealed, on 1 July 2012, by [section 87(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 10 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 87(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324106) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 10 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 181(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832549) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 10 list of defined terms **policyholder credit account**: repealed, on 30 March 2017, by [section 181(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832549) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -77373,24 +78096,13 @@ amalgamated company, amalgamating company, FDP account, imputation credit, imput
 
 #### OA 11 FDP account on resident’s restricted amalgamation
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies on a resident’s restricted amalgamation if—
+- Section OA 11: repealed, on 1 April 2017, by [section 182](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832550) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) an amalgamating company ends its existence on amalgamation; and
-- (b) at the time of amalgamation, the company maintains an FDP account; and
-- (c) the amalgamated company does not maintain an FDP account.
+</details>
 
-**Credits and debits due**
-
-(2) A credit or a debit due to the amalgamating company for the purposes of the FDP account but not recorded before the date of amalgamation is recorded in the imputation credit account of the amalgamated company, as appropriate,—
-
-- (a) under [section OB 24](#DLM1518749) (ICA credit on resident’s restricted amalgamation) as described in table O1: imputation credits, row 22 (credit on resident’s restricted amalgamation); or
-- (b) under [section OB 53](#DLM1518837) (ICA debit on resident’s restricted amalgamation) as described in table O2: imputation debits, row 26 (debit on resident’s restricted amalgamation).
-
-amalgamated company, amalgamating company, FDP account, imputation credit account, resident’s restricted amalgamation
-
-2004 No 35 s [MG 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518675"></a>
 
@@ -77424,7 +78136,7 @@ amalgamated company, amalgamating company, FDP account, imputation credit accoun
 
 **What this section does**
 
-(1) This section and [sections OA 15](#DLM1518682) and [OA 16](#DLM1518684) apply when all the companies in a consolidated group or consolidated imputation group amalgamate on a resident’s restricted amalgamation, and the amalgamation results in—
+(1) This section and [section OA 15](#DLM1518682) apply when all the companies in a consolidated group or consolidated imputation group amalgamate on a resident’s restricted amalgamation, and the amalgamation results in—
 
 - (a) the end of the group’s existence; and
 - (b) the formation of an amalgamated company.
@@ -77458,7 +78170,7 @@ amalgamated company, company, consolidated group, consolidated imputation group,
 
 <details><summary>Amendment history</summary>
 
-- Section OA 14(1): amended, on 30 March 2017, by [section 184(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832552) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 14(1): amended, on 1 April 2017, by [section 184(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832552) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 14(6): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 88(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324107) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
@@ -77471,8 +78183,8 @@ amalgamated company, company, consolidated group, consolidated imputation group,
 
 (1) This section applies on a resident’s restricted amalgamation referred to in [section OA 14](#DLM1518680) when, at the time of the amalgamation, a consolidated group maintains—
 
-- (a) an imputation credit account:
-- (b) an FDP account.
+- (a) an imputation credit account.
+- (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 
@@ -77486,19 +78198,22 @@ amalgamated company, company, consolidated group, consolidated imputation group,
 
 **Recording in imputation credit account**
 
-(4) If the amalgamated company does not maintain a memorandum account referred to in subsection (1)(b) or (d), the credit or debit is recorded in the imputation credit account of the amalgamated company. *See* [sections OA 16](#DLM1518684) and [OA 17](#DLM1518686).
+(4) The credit or debit is recorded in the imputation credit account of the amalgamated company.
 
-amalgamated company, consolidated group, FDP account, imputation credit account, resident’s restricted amalgamation, shareholder, voting interest
+amalgamated company, consolidated group, imputation credit account, resident’s restricted amalgamation, shareholder, voting interest
 
 2004 No 35 ss [ME 29(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MF 16(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 17(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section OA 15(1)(b): repealed, on 1 April 2017, by [section 185(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832553) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 15(1)(c): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 89(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 15(1)(d): repealed, on 30 March 2017, by [section 185(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832553) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 15(3): replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 89(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 15(4): replaced, on 1 April 2017, by [section 185(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832553) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 15 list of defined terms **branch equivalent tax account**: repealed, on 1 July 2012, by [section 89(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 15 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 89(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324108) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 15 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 185(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832553) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 15 list of defined terms **policyholder credit account**: repealed, on 30 March 2017, by [section 185(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832553) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -77507,22 +78222,13 @@ amalgamated company, consolidated group, FDP account, imputation credit account,
 
 #### OA 16 When FDP account ends on resident’s restricted amalgamation
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies on a resident’s restricted amalgamation referred to in [section OA 14](#DLM1518680) if—
+- Section OA 16: repealed, on 1 April 2017, by [section 186](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832554) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) a consolidated group ends its existence on amalgamation; and
-- (b) at the time of amalgamation, the consolidated group maintains an FDP account; and
-- (c) the amalgamated company does not maintain an FDP account.
+</details>
 
-**Credits and debits due**
-
-(2) A credit or a debit due to the group but not recorded before the date of amalgamation is recorded in the imputation credit account of the amalgamated company, as appropriate,—
-
-- (a) under [section OB 24](#DLM1518749) (ICA credit on resident’s restricted amalgamation) as described in table O1: imputation credits, row 22 (credit on resident’s restricted amalgamation); or
-- (b) under [section OB 53](#DLM1518837) (ICA debit on resident’s restricted amalgamation) as described in table O2: imputation debits, row 26 (debit on resident’s restricted amalgamation).
-
-amalgamated company, consolidated group, FDP account, imputation credit account
+*\[Repealed\]*
 
 <a id="DLM1518686"></a>
 
@@ -77544,11 +78250,11 @@ amalgamated company, consolidated group, FDP account, imputation credit account
 
 **When this section applies**
 
-(1) This section applies in relation to an imputation credit, an FDP credit, and a Maori authority credit, for the purposes of the calculation of—
+(1) This section applies in relation to an imputation credit and a Maori authority credit, for the purposes of the calculation of—
 
 - (a) an imputation ratio; and
-- (b) an FDP ratio; and
-- (c) a combined imputation and FDP ratio; and
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
 - (f) a Maori authority credit ratio.
@@ -77570,20 +78276,24 @@ tax rate ÷ (1 − tax rate).
 
 (4) [Sections OZ 8](#DLM1632271) and [OZ 9](#DLM1632273) (which relate to the calculation of maximum permitted ratios in certain income years) may apply to modify this section.
 
-amount, combined imputation and CTR ratio, combined imputation and FDP ratio, dividend, FDP credit, imputation credit, income tax, income year, Maori authority credit ratio, maximum permitted ratio, pay, tax year
+amount, combined imputation and CTR ratio, dividend, imputation credit, income tax, income year, Maori authority credit ratio, maximum permitted ratio, pay, tax year
 
 2004 No 35 ss [ME 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section OA 18(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 90(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324109) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 18(1): amended, on 1 April 2017, by [section 188(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832556) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 18(1)(b): repealed, on 1 April 2017, by [section 188(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832556) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OA 18(1)(c): repealed, on 1 April 2017, by [section 188(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832556) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 18(1)(d): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 90(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324109) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 18(1)(e): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 90(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324109) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 18(3): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 85(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226571) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OA 18(4) heading: added, on 1 April 2008, by [section 492](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172828) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OA 18(4): added, on 1 April 2008, by [section 492](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172828) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OA 18 list of defined terms **basic rate**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section OA 18 list of defined terms **combined imputation and FDP ratio**: repealed, on 1 April 2017, by [section 188(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832556) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 18 list of defined terms **CTR credit**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 90(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324109) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 18 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 188(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832556) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OA 18 list of defined terms **pay**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -77774,11 +78484,11 @@ imputation credit, imputation debit, life insurer, policyholder base
 - (b) income tax paid on income derived when the company is not an ICA company; or
 - (c) income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
 - (d) income tax paid under [sections LA 2](#DLM1517895) and [LE 1](#DLM1518026) (which relate to tax credits for imputation credits and their use) by crediting an imputation credit; or
-- (e) income tax paid under [subpart LA](#DLM1517892) and [section LF 1](#DLM1518066) (which relate to tax credits for FDP credits and their use) by crediting a foreign dividend payment (FDP) credit; or
+- (e) *\[Repealed\]*
 - (eb) *\[Repealed\]*
 - (f) income tax paid by a tax credit under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends); or
 - (g) further income tax applied under [section OB 69](#DLM1518881) to pay income tax or provisional tax; or
-- (gb) further income tax applied under [section OC 34](#DLM1519052) (Further income tax paid satisfying liability for income tax) to pay income tax; or
+- (gb) *\[Repealed\]*
 - (h) *\[Repealed\]*
 - (i) income tax paid as a trustee, unless paid on category A income of the type described in paragraph (c) of the definition of **company** in [section YA 1](#DLM1520575) (Definitions).
 
@@ -77793,7 +78503,7 @@ imputation credit, imputation debit, life insurer, policyholder base
 
 (5) No amount may give rise to more than 1 imputation credit.
 
-amount, category A income, Commissioner, company, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, notice, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax credit, tax pooling account, tax year, trustee
+amount, category A income, Commissioner, company, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, notice, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax credit, tax pooling account, tax year, trustee
 
 2004 No 35 s [ME 4(1)(a), (1C), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -77801,12 +78511,13 @@ amount, category A income, Commissioner, company, FDP credit, further income tax
 
 - Section OB 4(1): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 112(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388851) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OB 4(3)(c): substituted, on 1 July 2010, by [section 381(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 4(3)(e): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 381(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 4(3)(e): repealed, on 1 April 2017, by [section 189(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832557) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 4(3)(eb): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 189(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832557) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OB 4(3)(gb): inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 129(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985899) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section OB 4(3)(gb): repealed, on 1 April 2017, by [section 189(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832557) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 4(3)(h): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 92(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324111) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 4(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 112(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388851) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OB 4 list of defined terms **branch equivalent tax account**: repealed, on 1 July 2012, by [section 92(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324111) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 4 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 189(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832557) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 4 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section OB 4 list of defined terms **policyholder base income tax liability**: repealed, on 1 July 2010, by [section 381(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4 list of defined terms **schedular income tax liability**: inserted, on 1 July 2010, by [section 381(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -78001,21 +78712,13 @@ amount, attributed PIE income, ICA company, imputation credit, multi-rate PIE
 
 #### OB 10 ICA dividend derived with FDP credit
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) An ICA company has an imputation credit for the amount of an FDP credit attached to a dividend derived by the company when it is not a foreign dividend payment account (FDPA) company.
+- Section OB 10: repealed, on 1 April 2017, by [section 192](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832560) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The imputation credit in subsection (1) is referred to in table O1: imputation credits, row 8 (dividend derived with FDP credit).
-
-**Credit date**
-
-(3) The credit date is the day the dividend is paid.
-
-amount, dividend, FDP credit, FDPA company, ICA company, imputation credit, pay
-
-2004 No 35 s [ME 4(1)(e), (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518720"></a>
 
@@ -78033,21 +78736,13 @@ amount, dividend, FDP credit, FDPA company, ICA company, imputation credit, pay
 
 #### OB 12 ICA transfer from FDP account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) An ICA company has an imputation credit for an amount equal to the amount of an FDP debit transferred from its FDP account under [section OC 18](#DLM1519000) (FDPA transfer to imputation credit account).
+- Section OB 12: repealed, on 1 April 2017, by [section 193](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832561) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table references**
+</details>
 
-(2) The imputation credit in subsection (1) is referred to in table O1: imputation credits, row 10 (transfer from FDP account). The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 7 (transfer to imputation credit account).
-
-**Credit date**
-
-(3) The credit date is the day the amount is transferred.
-
-amount, FDP account, FDP debit, ICA company, imputation credit
-
-2004 No 35 s [ME 4(1)(g), (2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518724"></a>
 
@@ -78354,24 +79049,29 @@ amount, credit transfer notice, ICA company, imputation credit
 (3) The sections are—
 
 - (a) [section OA 10](#DLM1518671) (When credits or debits due to amalgamating company but not recorded) for imputation credits in the imputation credit account of an amalgamating company:
-- (b) [section OA 11](#DLM1518673) (FDP account on resident’s restricted amalgamation) for an FDP credit in the FDP account of an amalgamating company because the amalgamated company does not maintain an FDP account:
+- (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
-- (e) [section OA 14](#DLM1518680) (Continuity of shareholding when group companies amalgamate) for imputation credits in the imputation credit account of a consolidated imputation group that ends its existence on the amalgamation:
-- (f) [section OA 16](#DLM1518684) (When FDP account ends on resident’s restricted amalgamation) for an FDP credit in the FDP account of a consolidated FDP group because the amalgamated company does not maintain an FDP account.
+- (e) [section OA 14](#DLM1518680) (Continuity of shareholding when group companies amalgamate) for imputation credits in the imputation credit account of a consolidated imputation group that ends its existence on the amalgamation.
+- (f) *\[Repealed\]*
 - (g) *\[Repealed\]*
 
-amalgamated company, amalgamating company, amount, consolidated FDP group, consolidated group, consolidated imputation group, FDP account, FDP credit, ICA company, imputation credit, imputation credit account, resident’s restricted amalgamation
+amalgamated company, amalgamating company, amount, consolidated group, consolidated imputation group, ICA company, imputation credit, imputation credit account, resident’s restricted amalgamation
 
 2004 No 35 ss [ME 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section OB 24(3)(b): repealed, on 1 April 2017, by [section 195(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832565) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 24(3)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 93(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324112) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 24(3)(d): repealed, on 30 March 2017, by [section 195(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832565) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 24(3)(f): repealed, on 1 April 2017, by [section 195(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832565) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 24(3)(g): repealed, on 30 March 2017, by [section 195(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832565) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 24 list of defined terms **consolidated FDP group**: repealed, on 1 April 2017, by [section 195(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832565) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 24 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 93(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324112) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 24 list of defined terms **CTR credit**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 93(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324112) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 24 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 195(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832565) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 24 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 195(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832565) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 24 list of defined terms **policyholder credit**: repealed, on 30 March 2017, by [section 195(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832565) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 24 list of defined terms **policyholder credit account**: repealed, on 30 March 2017, by [section 195(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832565) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
@@ -78797,21 +79497,13 @@ ICA company, imputation credit, imputation debit, life insurer, schedular income
 
 #### OB 36 ICA refund of FDP
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) An ICA company has an imputation debit for the amount of a refund of FDP paid to the company when it is not an FDPA company.
+- Section OB 36: repealed, on 1 April 2017, by [section 197](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832567) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The imputation debit in subsection (1) is referred to in table O2: imputation debits, row 8 (refund of FDP).
-
-**Debit date**
-
-(3) The debit date is the day the refund is made.
-
-amount, FDP, FDPA company, ICA company, imputation debit, pay
-
-2004 No 35 s [ME 5(1)(g), (2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518780"></a>
 
@@ -78827,7 +79519,7 @@ amount, FDP, FDPA company, ICA company, imputation debit, pay
 
 **Exclusion: FDPA companies**
 
-(1B) Despite subsection (1), an FDPA company does not have an imputation debit to the extent to which the amount transferred, refunded, or used is a tax credit under [subpart LF](#DLM1518065) (Tax credits for FDP credits).
+(1B) *\[Repealed\]*
 
 **Table reference**
 
@@ -78841,7 +79533,7 @@ amount, FDP, FDPA company, ICA company, imputation debit, pay
 - (b) for a debit referred to in subsection (1)(b), the day the amount is refunded.
 - (c) *\[Repealed\]*
 
-amount, FDPA company, ICA company, imputation debit, pay
+amount, ICA company, imputation debit, pay
 
 2004 No 35 s [ME 5(1)(h), (2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -78850,10 +79542,11 @@ amount, FDPA company, ICA company, imputation debit, pay
 - Section OB 37(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 393(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 37(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 393(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 37(1)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 198(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OB 37(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 393(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 37(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 393(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 37(1B) heading: repealed, on 1 April 2017, pursuant to [section 198(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 37(1B): repealed, on 1 April 2017, by [section 198(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 37(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 393(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 37(3)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 198(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 37 list of defined terms **FDPA company**: repealed, on 1 April 2017, by [section 198(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -78861,25 +79554,13 @@ amount, FDPA company, ICA company, imputation debit, pay
 
 #### OB 38 ICA overpayment of FDP
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) An ICA company has an imputation debit for an amount of overpaid FDP applied to pay an amount due under the Inland Revenue Acts. This subsection applies only to a company at a time when it is not an FDPA company. subsection (3) overrides this subsection.
+- Section OB 38: repealed, on 1 April 2017, by [section 199](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832569) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The imputation debit in subsection (1) is referred to in table O2: imputation debits, row 10 (overpayment of FDP).
-
-**No debit**
-
-(3) The debit does not include an overpayment of FDP applied to satisfy a liability for income tax or provisional tax, or relating to a foreign dividend.
-
-**Debit date**
-
-(4) The debit date is the day the amount is applied.
-
-amount, FDP, foreign dividend, ICA company, imputation debit, income tax, Inland Revenue Acts, pay, provisional tax
-
-2004 No 35 s [ME 5(1)(m), (2)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518784"></a>
 
@@ -79013,7 +79694,7 @@ no s 562 history note as was extra irrelevant seeing as paragraph already substi
 
 (2) In the formula,—
 
-- (a) **net dividends** is the total amount of all dividends paid by the company during the tax year, excluding the amount of imputation credits and FDP credits attached to the dividends:
+- (a) **net dividends** is the total amount of all dividends paid by the company during the tax year, excluding the amount of imputation credits attached to the dividends:
 - (b) **imputation ratio** is the maximum permitted ratio calculated under [section OA 18(2)](#DLM1518689) (Calculation of maximum permitted ratios) for an imputation credit or, if less, the greatest imputation ratio of dividends paid by the company for the tax year:
 - (c) **attached credits** is the total amount of all imputation credits attached to dividends paid by the company for the tax year.
 
@@ -79029,9 +79710,16 @@ no s 562 history note as was extra irrelevant seeing as paragraph already substi
 
 (5) The debit date is the last day of the tax year.
 
-amount, benchmark dividend, dividend, FDP credit, ICA company, imputation credit, imputation debit, imputation ratio, maximum permitted ratio, tax year
+amount, benchmark dividend, dividend, ICA company, imputation credit, imputation debit, imputation ratio, maximum permitted ratio, tax year
 
 2004 No 35 s [ME 5(1)(f), (2)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OB 43(2)(a): amended, on 1 April 2017, by [section 200(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832570) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 43 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 200(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832570) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1518805"></a>
 
@@ -79088,7 +79776,7 @@ credits attached − imputation debits.
 
 (5) In the formula in subsection (4),—
 
-- (a) **credits attached** is the total amount of all imputation credits and FDP credits attached to dividends derived in the circumstances set out in subsection (2) by the company for the income year:
+- (a) **credits attached** is the total amount of all imputation credits attached to dividends derived in the circumstances set out in subsection (2) by the company for the income year:
 - (b) **imputation debits** is the total amount of all imputation debits arising for the income year under—
   - (i) [section OB 41](#DLM1518791) in the company’s imputation credit account; or
   - (ii) [section OP 42](#DLM1519499) (Consolidated ICA debit for loss of shareholder continuity) in the imputation credit account of the consolidated imputation group of which the company is part.
@@ -79103,7 +79791,7 @@ credits attached − imputation debits.
 
 (7) In the formula in subsection (6),—
 
-- (a) **total dividends** is the total amount of all dividends derived in the circumstances set out in subsection (2), including imputation credits and FDP credits attached to the dividends:
+- (a) **total dividends** is the total amount of all dividends derived in the circumstances set out in subsection (2), including imputation credits attached to the dividends:
 - (b) **taxable income** is the taxable income of the company for the income year in which the dividends are derived:
 - (c) **tax liability** is the company’s income tax liability for the income year:
 - (d) **debits** is the imputation credits attached to the dividends that have been cancelled by an imputation debit arising during the income year under—
@@ -79124,9 +79812,17 @@ credits attached − imputation debits.
 
 (9) The debit date is the date on which the company or the group’s nominated company files the return of income for the income year in which the dividend is derived.
 
-amount, Australian ICA company, company, consolidated imputation group, dividend, FDP credit, group investment fund, ICA company, imputation credit, imputation credit account, imputation debit, income, income tax, income tax liability, income year, investor, nominated company, return of income, shareholder, tax, taxable income, trustee, unit trust
+amount, Australian ICA company, company, consolidated imputation group, dividend, group investment fund, ICA company, imputation credit, imputation credit account, imputation debit, income, income tax, income tax liability, income year, investor, nominated company, return of income, shareholder, tax, taxable income, trustee, unit trust
 
 2004 No 35 s [ME 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OB 45(5)(a): amended, on 1 April 2017, by [section 201(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832571) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 45(7)(a): amended, on 1 April 2017, by [section 201(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832571) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 45 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 201(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832571) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1518820"></a>
 
@@ -79372,24 +80068,28 @@ amount, consolidated imputation group, ICA company, imputation credit, imputatio
 (3) The sections are—
 
 - (a) [section OA 10](#DLM1518671) (When credits or debits due to amalgamating company but not recorded) for imputation debits in the imputation credit account of an amalgamating company:
-- (b) [section OA 11](#DLM1518673) (FDP account on resident’s restricted amalgamation) for FDP debits in the FDP account of an amalgamating company because the amalgamated company does not maintain an FDP account:
+- (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
-- (e) [section OA 14](#DLM1518680) (Continuity of shareholding when group companies amalgamate) for imputation debits in the imputation credit account of a consolidated imputation group that ends its existence on the amalgamation:
-- (f) [section OA 16](#DLM1518684) (When FDP account ends on resident’s restricted amalgamation) for FDP debits in the FDP account of a consolidated group because the amalgamated company does not maintain an FDP account.
+- (e) [section OA 14](#DLM1518680) (Continuity of shareholding when group companies amalgamate) for imputation debits in the imputation credit account of a consolidated imputation group that ends its existence on the amalgamation.
+- (f) *\[Repealed\]*
 - (g) *\[Repealed\]*
 
-amalgamated company, amalgamating company, amount, consolidated group, consolidated imputation group, FDP account, FDP debit, ICA company, imputation credit account, imputation debit, resident’s restricted amalgamation
+amalgamated company, amalgamating company, amount, consolidated group, consolidated imputation group, ICA company, imputation credit account, imputation debit, resident’s restricted amalgamation
 
 2004 No 35 ss [ME 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section OB 53(3)(b): repealed, on 1 April 2017, by [section 203(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832575) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 53(3)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 94(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324113) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 53(3)(d): repealed, on 30 March 2017, by [section 203(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832575) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 53(3)(f): repealed, on 1 April 2017, by [section 203(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832575) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 53(3)(g): repealed, on 30 March 2017, by [section 203(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832575) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 53 list of defined terms **CTR account**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 94(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324113) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 53 list of defined terms **CTR debit**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 94(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324113) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 53 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 203(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832575) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 53 list of defined terms **FDP debit**: repealed, on 1 April 2017, by [section 203(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832575) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 53 list of defined terms **policyholder credit account**: repealed, on 30 March 2017, by [section 203(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832575) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 53 list of defined terms **policyholder debit**: repealed, on 30 March 2017, by [section 203(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832575) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
@@ -79540,7 +80240,7 @@ credit attached ÷ net dividend paid.
 (4) In the formula in subsection (3),—
 
 - (a) **credit attached** is the amount of the imputation credit attached to the dividend:
-- (b) **net dividend paid** is the amount of the dividend paid, excluding the amount of the imputation credit and FDP credit attached.
+- (b) **net dividend paid** is the amount of the dividend paid, excluding the amount of the imputation credit attached.
 
 **Maximum permitted ratio**
 
@@ -79561,9 +80261,16 @@ Australian dollar value × exchange rate.
   - (i) the day the dividend is declared if that day is no more than 3 months before the dividend is paid; or
   - (ii) the day the dividend is paid if that day is more than 3 months after the dividend is declared.
 
-amount, Australian ICA company, close of trading spot exchange rate, dividend, FDP credit, ICA company, imputation credit, imputation ratio, income year, maximum permitted ratio, pay, tax year
+amount, Australian ICA company, close of trading spot exchange rate, dividend, ICA company, imputation credit, imputation ratio, income year, maximum permitted ratio, pay, tax year
 
 2004 No 35 ss [ME 1B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 8(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OB 60(4)(b): amended, on 1 April 2017, by [section 204(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832576) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 60 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 204(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832576) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1518861"></a>
 
@@ -80409,21 +81116,13 @@ amount, Commissioner, company, dividend, imputation credit, income tax, income y
 
 #### OB 76 Statutory producer boards attaching FDP credits
 
-**FDP credits attached**
+<details><summary>Amendment history</summary>
 
-(1) A statutory producer board that is an FDPA company may choose, for an income year, to attach an FDP credit to a cash distribution or a notional distribution. An FDP credit may be attached in conjunction with an imputation credit.
+- Section OB 76: repealed, on 1 April 2017, by [section 210](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832582) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Application of provisions**
+</details>
 
-(2) [Sections OB 73 to OB 75](#DLM1518899) and [OB 77](#DLM1518930) apply, modified as necessary, to the producer board, the distribution, and the FDP credit.
-
-**Both credits at once**
-
-(3) A producer board may choose to attach both an imputation credit and an FDP credit as part of 1 distribution.
-
-FDP credit, FDPA company, imputation credit, income year, statutory producer board
-
-2004 No 35 s [ME 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518930"></a>
 
@@ -80597,21 +81296,13 @@ amount, co-operative company, dividend, imputation credit, income tax, income ye
 
 #### OB 81 Co-operative companies attaching FDP credits
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A co-operative company that is an FDPA company may choose, for an income year, to attach an FDP credit to a cash distribution. The FDP credit may be attached in conjunction with an imputation credit.
+- Section OB 81: repealed, on 1 April 2017, by [section 211](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832583) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Application of provisions**
+</details>
 
-(2) [Sections OB 78 to OB 80](#DLM1518932) and [section 64](../1994/166-tax-administration-act-1994.md#DLM351818) of the Tax Administration Act 1994 apply, modified as necessary, to the co-operative company, the distribution, and the FDP credit.
-
-**Both credits at once**
-
-(3) A co-operative company may choose to attach both an imputation credit and an FDP credit as part of 1 distribution.
-
-co-operative company, FDP credit, FDPA company, imputation credit, income year
-
-2004 No 35 s [ME 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518958"></a>
 
@@ -80619,7 +81310,7 @@ co-operative company, FDP credit, FDPA company, imputation credit, income year
 
 **One a year**
 
-(1) A co-operative company may make an election under [section OB 78](#DLM1518932), [OB 79](#DLM1518943), or [OB 81](#DLM1518956) in relation to a distribution for—
+(1) A co-operative company may make an election under [section OB 78](#DLM1518932) or [OB 79](#DLM1518943) in relation to a distribution for—
 
 - (a) only 1 cash distribution during the income year:
 - (b) only 1 notional distribution during the income year.
@@ -80641,6 +81332,7 @@ Commissioner, co-operative company, income year, notice, notify, return of incom
 
 <details><summary>Amendment history</summary>
 
+- Section OB 82(1): amended, on 1 April 2017, by [section 212](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832584) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 82 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -80762,9 +81454,9 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 | 6 | Amount of tax withheld for resident passive income | day on which amount is withheld | [section OB 8](#DLM1518714) |
 | 7 | Imputation credit attached to dividend derived | day on which dividend is paid | [section OB 9](#DLM1518716) |
 | 7B | Attributed PIE income with imputation credit | day of attribution | [section OB 9B](#DLM2569615) |
-| 8 | FDP credit attached to dividend derived when not FDPA company | day on which dividend is paid | [section OB 10](#DLM1518718) |
+| 8 | *\[Repealed\]* |  |  |
 | 9 | *\[Repealed\]* |  |  |
-| 10 | Transfer from FDP account | day of payment | [section OB 12](#DLM1518722) |
+| 10 | *\[Repealed\]* |  |  |
 | 11 | Transfer of debt balance when company leaves wholly-owned group | day on which company leaves group | [section OB 13](#DLM1518724) |
 | 12 | Additional income tax payable when company leaves wholly-owned group | day of payment | [section OB 14](#DLM1518726) |
 | 13 | Additional income tax when company joins wholly-owned group | day of payment | [section OB 15](#DLM1518728) |
@@ -80777,7 +81469,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 | 19 | Transfer of balance of Maori authority credit account | day of transfer | [section OB 21](#DLM1518743) |
 | 20 | Replacement payment paid under share-lending arrangement | day of payment | [section OB 22](#DLM1518745) |
 | 21 | Imputation credit shown in credit transfer notice | day on which notice is given | [section OB 23](#DLM1518747) |
-| 22 | Imputation credit or FDP credit on resident's restricted amalgamation | credit date in account of amalgamating company | [section OB 24](#DLM1518749) |
+| 22 | Imputation credit on resident's restricted amalgamation | credit date in account of amalgamating company | [section OB 24](#DLM1518749) |
 | 23 | Reversal of debt for tax advantage arrangement | debit date of debit | [section OB 25](#DLM1518751) |
 | 24 | Eliminating debit for loss of shareholder continuity cancelling tax pooling account deposit that is refunded or credited | day of refund or credit | [section OB 26](#DLM1518753) |
 | 25 | Amount of tax withheld by Australian ICA company for non-resident passive income | day on which amount is withheld | [section OB 27](#DLM1518755) |
@@ -80789,10 +81481,13 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 - Table O1 row 5B: inserted, on 1 April 2008, by [section 497](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172837) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Table O1 row 5C: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 214(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O1 row 7B: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 399(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O1 row 8: repealed, on 1 April 2017, by [section 214(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O1 row 9: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 399(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O1 row 10: repealed, on 1 April 2017, by [section 214(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O1 row 14: amended (with effect on 1 April 2008), on 6 October 2009, by [section 399(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O1 row 15: repealed, on 1 July 2010, by [section 399(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400953) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O1 row 17B: inserted (with effect on 1 October 2016 and applying for the 2017–18 and later income years), on 30 March 2017, by [section 214(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Table O1 row 22: amended, on 1 April 2017, by [section 214(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O1 row 22: amended, on 30 March 2017, by [section 214(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832592) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
@@ -80809,10 +81504,10 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 | 6 | Refund from tax pooling account | day of refund | [section OB 34](#DLM1518774) |
 | 7 | Transfer of entitlement to another person in tax pooling account | set out in section OB 35 | [section OB 35](#DLM1518776) |
 | 7B | Debit for transfer from tax pooling account for policyholder base liability | 31 March | [section OB 35B](#DLM3113445) |
-| 8 | Refund of FDP when not FDPA company | day of refund | [section OB 36](#DLM1518778) |
+| 8 | *\[Repealed\]* |  |  |
 | 9 | Transfer, refund, or use of tax credit | day of transfer, refund, or use | [section OB 37](#DLM1518780) |
-| 10 | Overpaid FDP applied to satisfy liability when not FDPA company | day of application | [section OB 38](#DLM1518782) |
-| 11 | Overpaid income tax or FDP applied to satisfy pre-imputation income tax when not FDPA company | day of application | [section OZ 3](#DLM1519714) |
+| 10 | *\[Repealed\]* |  |  |
+| 11 | Overpaid income tax applied to satisfy pre-imputation income tax | day of application | [section OZ 3](#DLM1519714) |
 | 12 | *\[Repealed\]* |  |  |
 | 13 | Attribution for personal services | 31 March | [section OB 40](#DLM1518789) |
 | 14 | Debit for loss of shareholder continuity | time of loss of continuity | [section OB 41](#DLM1518791) |
@@ -80829,7 +81524,7 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 | 23 | Credit attached to dividend paid to company shown in returning share transfer | day of payment | [section OB 50](#DLM1518831) |
 | 24 | Credit attached to dividend paid to company shown in credit transfer notice | day of payment | [section OB 51](#DLM1518833) |
 | 25 | Credit that is also credit to imputation credit account of consolidated imputation group | credit date for imputation credit | [section OB 52](#DLM1518835) |
-| 26 | Imputation debit, FDP debit, or policyholder debit in account of amalgamating company | debit date in account of amalgamating company | [section OB 53](#DLM1518837) |
+| 26 | Imputation debit or policyholder debit in account of amalgamating company | debit date in account of amalgamating company | [section OB 53](#DLM1518837) |
 | 27 | Debit for tax advantage arrangement | last day of tax year in which arrangement began | [section OB 54](#DLM1518839) |
 | 28 | Retrospective attachment of imputation credit to non-cash dividend | day of payment of dividend | [section OB 55](#DLM1518841) |
 | 29 | Final balance when ICA company status ends | day of cessation | [section OB 56](#DLM1518843) |
@@ -80840,12 +81535,16 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 <details><summary>Amendment history</summary>
 
 - Table O2 row 7B: inserted, on 1 July 2010, by [section 400(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O2 row 8: repealed, on 1 April 2017, by [section 215(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832594) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O2 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 400(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O2 row 10: repealed, on 1 April 2017, by [section 215(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832594) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Table O2 row 11: amended, on 1 April 2017, by [section 215(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832594) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O2 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 400(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O2 row 14: amended (with effect on 1 April 2008), on 7 December 2009, by [section 88](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516265) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Table O2 row 19B: inserted (with effect on 1 October 2016 and applying for the 2017–18 and later income years), on 30 March 2017, by [section 215(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832594) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O2 row 20: substituted, on 1 July 2010, by [section 400(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400956) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O2 row 20B: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 216(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391832) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Table O2 row 26: amended, on 1 April 2017, by [section 215(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832594) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -80853,159 +81552,99 @@ Commissioner, company, group of companies, imputation credit, notice, notify, pa
 
 ### Subpart OC Foreign dividend payment accounts (FDPA)
 
+<details><summary>Amendment history</summary>
+
+- Subpart OC: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 ### Introductory provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1518964"></a>
 
 #### OC 1 General rules for companies with FDP accounts
 
-**FDPA company**
-
-(1) A company resident in New Zealand may choose to become a foreign dividend payment account (FDPA) company. This subsection does not apply to a multi-rate PIE.
-
-**FDP accounts**
-
-(2) An FDPA company must maintain a foreign dividend payment (FDP) account for a tax year. The account is a record of FDP credits and FDP debits that arise in the account during the tax year.
-
-**Main credit**
-
-(3) *\[Repealed\]*
-
-**Main debit**
-
-(4) An FDPA company has an FDP debit for the amount of an FDP credit attached to a dividend paid to the company’s shareholders.
-
-**Treatment of FDP credit by shareholder**
-
-(5) The amount of an FDP credit attached to a dividend derived by a shareholder is included in the amount of the dividend under [section CD 15](#DLM1512572) (Tax credits linked to dividends).
-
-**Refunds**
-
-(6) When a dividend with an FDP credit attached is derived by a non-resident or by a person who is resident and the dividend is exempt income of the person, they are entitled to a refund under [section LF 8](#DLM1518093) (Credits for persons who are non-resident or who receive exempt income).
-
-**Shareholder continuity requirements**
-
-(7) The carrying forward of a credit in a company’s FDP account is subject to the shareholder continuity requirements of [section OA 8](#DLM1518664) (Shareholder continuity requirements for memorandum accounts).
-
-**Imputation credits**
-
-(8) If a company does not choose to become an FDPA company, a payment of FDP on a dividend derived from a non-resident company is accounted for under the imputation rules under [section OB 11](#DLM1518720) (ICA payment of FDP).
-
-amount, assessable income, company, dividend, exempt income, FDP account, FDP credit, FDP debit, FDPA company, imputation rules, income, multi-rate PIE, non-resident company, pay, resident in New Zealand, shareholder, tax year
-
-2004 No 35 ss [CD 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 4(1)(e), (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 2(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 4(1)(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 1(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 401(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 1(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 401(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 1(3): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 401(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 1 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 401(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 1 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 401(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400960) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 1: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518966"></a>
 
 #### OC 2 FDP accounts
 
-**General rules apply**
+<details><summary>Amendment history</summary>
 
-(1) The general rules on memorandum accounts set out in [sections OA 2](#DLM1518635) and [OA 3](#DLM1518637) (which relate to the treatment of memorandum accounts) apply to the FDP account of an FDPA company.
+- Section OC 2: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Consolidated groups**
+</details>
 
-(2) Under [section OP 54](#DLM1519538) (When credits and debits arise only in consolidated FDP group accounts), certain credits and debits do not arise in the account if the company is part of a consolidated group.
-
-consolidated group, FDP account, FDPA company, memorandum account
-
-2004 No 35 s [MG 16(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM3113512"></a>
 
 #### OC 2B General rule for life insurer's policyholder base
 
-An FDP credit does not arise in relation to a life insurer's policyholder base. Similarly, an FDP debit does not arise in relation to a life insurer's policyholder base.
-
-FDP credit, FDP debit, life insurer, policyholder base
-
 <details><summary>Amendment history</summary>
 
-- Section OC 2B: inserted, on 1 July 2010, by [section 402(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400961) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 2B: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518968"></a>
 
 #### OC 3 Choosing to become FDPA company
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) A company that chooses to become an FDPA company must notify the Commissioner of the election no later than 21 days after the date of the election or by a later date if the Commissioner allows.
+- Section OC 3: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Effect of election**
+</details>
 
-(2) An FDPA company must maintain the FDP account referred to in [section OC 1(2)](#DLM1518964) from the date of election.
-
-Commissioner, company, FDP account, FDPA company, notify
-
-2004 No 35 s [MG 2(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518970"></a>
 
 #### OC 4 When company chooses to stop being FDPA company
 
-**Election**
-
-(1) An FDPA company may choose to stop being an FDPA company.
-
-**When election made**
-
-(2) An FDPA company may make an election under subsection (1) only in a tax year that is later than the tax year in which the company chooses under [section OC 3](#DLM1518968) to become an FDPA company.
-
-**When company’s status ends**
-
-(3) The company ends its status as an FDPA company from the first day of the tax year after the tax year in which the election referred to in subsection (2) is made but only if the company—
-
-- (a) files an annual FDPA return for the year of election in the time allowed by [section 71](../1994/166-tax-administration-act-1994.md#DLM351884) of the Tax Administration Act 1994; and
-- (b) pays any further income tax payable under [section OC 30](#DLM1519044) or [OC 31](#DLM1519046) for the year of election.
-
-amount, annual FDPA return, FDP, FDPA company, further FDP, pay, tax year
-
-2004 No 35 s [MG 2(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 4(3)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 403(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400964) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 4: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518972"></a>
 
 #### OC 5 When company emigrates
 
-**Status ends**
-
-(1) If an emigrating company is an FDPA company immediately before the time of emigration, its status as an FDPA company ends at the time of emigration.
-
-**Further payments and returns**
-
-(2) The company referred to in subsection (1) must—
-
-- (a) file an annual FDPA return for the tax year in which the company becomes non-resident; and
-- (b) pays any further income tax payable under [sections OC 30 to OC 34](#DLM1519044) for the tax year.
-
-annual FDPA return, emigrating company, FDPA company, further FDP, non-resident, pay, tax year, time of emigration
-
-2004 No 35 s [MG 2(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 5(2)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 404(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400965) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 5: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
+*\[Repealed\]*
+
 ### FDP credits
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1518975"></a>
 
@@ -81023,21 +81662,13 @@ annual FDPA return, emigrating company, FDPA company, further FDP, non-resident,
 
 #### OC 7 FDPA dividend derived with FDP credit
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) An FDPA company has an FDP credit for the amount of an FDP credit attached to a dividend derived by the company.
+- Section OC 7: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP credit in subsection (1) is referred to in table O3: FDP credits, row 4 (dividend derived with FDP credit).
-
-**Credit date**
-
-(3) The credit date is the day the dividend is paid.
-
-amount, dividend, FDP credit, FDPA company, pay
-
-2004 No 35 s [MG 4(1)(b), (2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518979"></a>
 
@@ -81079,230 +81710,105 @@ amount, dividend, FDP credit, FDPA company, pay
 
 #### OC 11 FDPA credit transfer to company
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) An FDPA company has an FDP credit for the amount of a credit shown in a credit transfer notice given to the company.
+- Section OC 11: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP credit in subsection (1) is referred to in table O3: FDP credits, row 8 (credit transfer).
-
-**Credit date**
-
-(3) The credit date is the day the notice is given.
-
-amount, credit transfer notice, FDP credit, FDPA company
-
-2004 No 35 s [MG 4(1)(bd), (2)(bd)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518987"></a>
 
 #### OC 12 FDPA reversal of tax advantage arrangement
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when it is established that an FDP credit in an FDPA company’s FDP account was incorrectly determined to be the subject of an arrangement to obtain a tax advantage.
+- Section OC 12: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Credit**
+</details>
 
-(2) The company has an FDP credit for an amount equal to the amount of a debit in the company’s FDP account under [section OC 25](#DLM1519020).
-
-**Table references**
-
-(3) The FDP credit in subsection (2) is referred to in table O3: FDP credits, row 9 (reversal of tax advantage arrangement). The FDP debit in subsection (2) is referred to in table O4: FDP debits, row 14 (tax advantage arrangement).
-
-**Credit date**
-
-(4) The credit date is the same as the debit date recorded for the debit.
-
-amount, FDP account, FDP credit, FDPA company, tax advantage
-
-2004 No 35 s [MG 4(1)(d), (2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### FDP debits
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1518990"></a>
 
 #### OC 13 FDPA payment of dividend
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) An FDPA company has an FDP debit for the amount of an FDP credit attached to a dividend paid by the company.
+- Section OC 13: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 2 (payment of dividend).
-
-**Debit date**
-
-(3) The debit date is the day the dividend is paid.
-
-amount, dividend, FDP credit, FDP debit, FDPA company, pay
-
-2004 No 35 s [MG 5(1)(a), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518992"></a>
 
 #### OC 14 FDPA refund of FDP
 
-**Debit**
-
-(1) An FDPA company has an FDP debit for the amount of a refund of FDP paid to the company. Subsection (3) overrides this subsection.
-
-**Table reference**
-
-(2) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 3 (refund of FDP).
-
-**No debit**
-
-(3) The company does not have a debit for the amount of a refund to the extent to which it refunds FDP paid before a debit arises under [section OC 24](#DLM1519018) (table O4: FDP debits, row 13 (debit for loss of shareholder continuity)).
-
-**Debit date**
-
-(4) The debit date is the day the refund is made.
-
-amount, FDP, FDP account, FDP debit, FDPA company, pay
-
-2004 No 35 s [MG 5(1)(d), (2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 14(3): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 95(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324114) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OC 14: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518994"></a>
 
 #### OC 15 FDPA overpayment of FDP
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) An FDPA company has an FDP debit for the amount of an overpayment of FDP that is applied to pay an amount due under the Inland Revenue Acts. Subsection (3) overrides this subsection.
+- Section OC 15: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 4 (overpayment of FDP).
-
-**No debit**
-
-(3) The company does not have a debit for the amount of an overpayment of FDP—
-
-- (a) that is applied to satisfy a liability for FDP; or
-- (b) that—
-  - (i) relates to a payment of FDP before an FDP debit arises under [section OC 24](#DLM1519018) (table O4: FDP debits, row 13 (debit for loss of shareholder continuity)); and
-  - (ii) is no more than the debit for loss of shareholder continuity.
-
-**Debit date**
-
-(4) The debit date is the day the amount is applied.
-
-amount, FDP, FDP debit, FDPA company, Inland Revenue Acts, pay, shareholder
-
-2004 No 35 s [MG 5(1)(k), (2)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518996"></a>
 
 #### OC 16 FDPA refund of tax credit
 
-**Debit**
-
-(1) An FDPA company has an FDP debit for the amount of a transfer or refund to the company under [section LA 6(2)(d) or (e)](#DLM1517903) (Remaining refundable credits: PAYE, RWT, and certain other items) to the extent to which the amount transferred or refunded is a tax credit under [subpart LF](#DLM1518065) (Tax credits for FDP credits).
-
-**Table reference**
-
-(2) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 5 (refund of tax credit).
-
-**Debit date**
-
-(3) The debit date is the day the transfer or refund is made.
-
-amount, FDP debit, FDPA company
-
-2004 No 35 s [MG 5(1)(e), (2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 16(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 409(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400970) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 16(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 409(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400970) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 16: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1518998"></a>
 
 #### OC 17 FDPA credit transfer by company
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) An FDPA company has an FDP debit for the amount of an FDP credit attached to a dividend paid by the company and shown in a credit transfer notice given by the company.
+- Section OC 17: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 6 (credit transfer).
-
-**Debit date**
-
-(3) The debit date is the day the dividend is paid.
-
-amount, credit transfer notice, dividend, FDP credit, FDP debit, FDPA company, pay
-
-2004 No 35 s [MG 5(1)(ab), (2)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519000"></a>
 
 #### OC 18 FDPA transfer to imputation credit account
 
-**Election**
-
-(1) An FDPA company may choose for a tax year to transfer some or all of a closing credit balance in the company’s FDP account to the imputation credit account of—
-
-- (a) the company; or
-- (b) an imputation group of which the company is part.
-
-**Debit and credit**
-
-(2) The amount transferred is—
-
-- (a) an FDP debit in the company’s FDP account; and
-- (b) an imputation credit under, as applicable,—
-  - (i) [section OB 12](#DLM1518722) (ICA transfer from FDP account) in the company’s imputation credit account; or
-  - (ii) [section OP 18](#DLM1519447) (Consolidated ICA transfer from group company’s FDP account) in the imputation credit account of the consolidated imputation group.
-
-**Table references**
-
-(3) The table references are as follows:
-
-- (a) the FDP debit in subsection (2)(a) is referred to in table O4: FDP debits, row 7 (transfer to imputation credit account):
-- (b) the imputation credit in subsection (2)(b)(i) is referred to in table O1: imputation credits, row 10 (transfer from FDP account):
-- (c) the imputation credit in subsection (2)(b)(ii) is referred to in table O19: imputation credits of consolidated imputation groups, row 13 (transfer from group company’s FDP account).
-
-**Method of election**
-
-(4) The company makes the election by recording the credit balance transferred as—
-
-- (a) a debit in the company’s FDP account; and
-- (b) a credit in the imputation credit account of—
-  - (i) the company; or
-  - (ii) the imputation group.
-
-**CTR companies**
-
-(5) *\[Repealed\]*
-
-**Debit date**
-
-(6) The debit date is the last day of the tax year.
-
-amount, consolidated imputation group, FDP, FDP account, FDP debit, FDPA company, imputation credit, imputation credit account, imputation group, tax year
-
-2004 No 35 ss [MG 5(1)(c), (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 18(5) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 96(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324115) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OC 18(5): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 96(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324115) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OC 18 list of defined terms **CTR company**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 96(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324115) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OC 18: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519002"></a>
 
@@ -81320,79 +81826,37 @@ amount, consolidated imputation group, FDP, FDP account, FDP debit, FDPA company
 
 #### OC 20 Debit for policyholder base FDP credits
 
-**Debit**
-
-(1) An FDP company has an FDP debit for the amount of an FDP credit attached to a dividend derived by the company, to the extent to which it is derived by it as a life insurer and apportioned to their policyholder base.
-
-**Table reference**
-
-(2) The FDP debit in section (1) is referred to in table O4: FDP debits, row 9 (debit for policyholder base FDP credits).
-
-**Debit date**
-
-(3) The debit date is the last day of the tax year.
-
-FDP company, FDP credit, FDP debit, life insurer, policyholder base, tax year
-
 <details><summary>Amendment history</summary>
 
-- Section OC 20: substituted, on 1 July 2010, by [section 410(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400971) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 20: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519006"></a>
 
 #### OC 21 FDPA transfer to group account
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) An FDPA company has an FDP debit for an amount equal to the amount of an FDP credit under [section OP 59](#DLM1519549) (Consolidated FDPA group company’s credit) for the transfer of a credit to the FDP account of the consolidated group of which the company is part.
+- Section OC 21: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table references**
+</details>
 
-(2) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 10 (transfer to group account). The FDP credit in subsection (1) is referred to in table O21: FDP credits of consolidated FDP groups, row 5 (group company’s credit).
-
-**Debit date**
-
-(3) The debit date is the same as the credit date recorded in the consolidated group’s FDP account.
-
-amount, consolidated group, FDP account, FDP credit, FDP debit, FDPA company
-
-2004 No 35 s [MG 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519008"></a>
 
 #### OC 22 FDPA breach of FDP ratio
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) An FDPA company has an FDP debit for a breach of the benchmark dividend rules in [section OC 28(4)](#DLM1519031) for an amount calculated using the formula—
+- Section OC 22: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-net dividends × FDP ratio − credits attached.
+</details>
 
-**Definition of items in formula**
-
-(2) In the formula,—
-
-- (a) **net dividends** is the total amount of all dividends paid by the company during the tax year, excluding imputation credits and FDP credits attached to the dividends:
-- (b) **FDP ratio** is the maximum permitted ratio calculated under [section OA 18(2)](#DLM1518689) (Calculation of maximum permitted ratios) or, if it is less, the greatest FDP ratio of dividends paid by the company during the tax year:
-- (c) **credits attached** is the total amount of all FDP credits attached to dividends paid by the company during the tax year.
-
-**Table reference**
-
-(3) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 11 (breach of FDP ratio).
-
-**Ratio change declaration**
-
-(4) A debit under subsection (1) does not arise if the FDPA company provides a ratio change declaration under [section OC 28(6)](#DLM1519031).
-
-**Debit date**
-
-(5) The debit date is the last day of the tax year.
-
-amount, benchmark dividend, dividend, FDP account, FDP credit, FDP debit, FDP ratio, FDPA company, imputation credit, pay, tax year
-
-2004 No 35 ss [MG 5(1)(f), (2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519014"></a>
 
@@ -81410,239 +81874,87 @@ amount, benchmark dividend, dividend, FDP account, FDP credit, FDP debit, FDP ra
 
 #### OC 24 FDPA debit for loss of shareholder continuity
 
-**Debit**
-
-(1) An FDPA company has an FDP debit for the amount equal to the amount of an FDP credit retained in the FDP account and unused at the time at which shareholder continuity is lost.
-
-**Table reference**
-
-(2) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 13 (debit for loss of shareholder continuity).
-
-**When debit arises**
-
-(3) The debit arises at the time shareholder continuity is lost.
-
-**Qualifying companies**
-
-(3B) This section does not apply to a qualifying company in circumstances other than those set out in [section HA 18](#DLM1517176) (Treatment of dividends when qualifying company status ends), and that section overrides subsections (1) to (3).
-
-**Avoidance arrangements**
-
-(4) [Section GB 41](#DLM1517017) (FDPA arrangements for carrying amounts forward) may apply to treat a company as not meeting the requirements of this section.
-
-amount, FDP account, FDP credit, FDP debit, FDPA company, qualifying company, shareholder
-
-2004 No 35 [ss HG 13(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 5(1)(i), (2)(g), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 24(1): amended (with effect on 1 April 2008), on 7 December 2009, by [section 89(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516266) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OC 24(3) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 89(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516266) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OC 24(3): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 89(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516266) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OC 24(3B) heading: inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 118(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123536) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section OC 24(3B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 118(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123536) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section OC 24 list of defined terms **qualifying company**: inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 118(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123536) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section OC 24 compare note: amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 118(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123536) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section OC 24: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519020"></a>
 
 #### OC 25 FDPA tax advantage arrangement
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) An FDPA company has an FDP debit for the amount of a debit for a tax advantage arrangement determined under [sections GB 35](#DLM1516997) and [GB 36](#DLM1517000) (which relate to imputation arrangements to obtain tax advantage).
+- Section OC 25: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 14 (tax advantage arrangement).
-
-**Debit date**
-
-(3) The debit date is the last day of the tax year in which the tax advantage arrangement began.
-
-amount, arrangement, FDP debit, FDPA company, tax advantage, tax year
-
-2004 No 35 s [MG 5(1)(h), (2)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519022"></a>
 
 #### OC 26 FDPA final balance
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) An FDPA company has an FDP debit for a credit balance in the FDP account when the company stops being an FDPA company.
+- Section OC 26: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 15 (final balance).
-
-**Debit date**
-
-(3) The debit date is the day the company stops being an FDPA company.
-
-FDP account, FDP debit, FDPA company
-
-2004 No 35 s [MG 5(1)(j), (2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### FDP credits attached to dividends
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1519025"></a>
 
 #### OC 27 FDP credits attached to dividends
 
-**Attaching FDP credits**
-
-(1) When an FDPA company pays a dividend, it may attach an FDP credit to the dividend. Subsection (2) overrides this subsection.
-
-**Exclusion**
-
-(2) *\[Repealed\]*
-
-**FDP ratio for dividend**
-
-(3) A dividend with an FDP credit attached has an FDP ratio calculated using the formula—
-
-credit attached ÷ net dividends.
-
-**Definition of items in formula**
-
-(4) In the formula,—
-
-- (a) **credit attached** is the amount of FDP credit attached to the dividend:
-- (b) **net dividends** is the amount of dividends paid, excluding imputation credits and FDP credits.
-
-**Maximum permitted ratio**
-
-(5) A dividend with an FDP credit attached must not have an FDP ratio that is more than the maximum permitted ratio calculated under [section OA 18(2)](#DLM1518689) (Calculation of maximum permitted ratios).
-
-amount, company, dividend, FDP, FDP account, FDP credit, FDP ratio, FDPA company, imputation credit, maximum permitted ratio, pay
-
-2004 No 35 ss [MG 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 8(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 27(2) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 98(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324117) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OC 27(2): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 98(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324117) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section OC 27 list of defined terms **CTR company**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 98(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324117) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OC 27: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519031"></a>
 
 #### OC 28 FDPA benchmark dividend rules
 
-**When this section applies**
-
-(1) This section applies when an FDPA company pays a dividend on more than 1 occasion during a tax year. Subsection (2) overrides this subsection.
-
-**Exclusions**
-
-(2) This section does not apply to a dividend that is the subject of an election by—
-
-- (a) a statutory producer board under [sections OB 73 to OB 75](#DLM1518899) (which relate to statutory boards’ notional distributions); and
-- (b) a co-operative company under [sections OB 78 to OB 80](#DLM1518932) (which relate to co-operative companies’ notional distributions).
-
-**Benchmark dividend**
-
-(3) The first dividend of the tax year is the benchmark dividend.
-
-**Same FDP ratio**
-
-(4) The FDP ratio of a dividend paid after the benchmark dividend must be the same as the FDP ratio of the benchmark dividend. This subsection is modified by [section OZ 9](#DLM1632273) (Benchmark dividends: ratio change).
-
-**Breach of FDP ratio**
-
-(5) A breach of subsection (4) gives rise to an FDP debit under [section OC 22](#DLM1519008) (table O4: FDP debits, row 11 (breach of FDP ratio)) for an amount calculated using the formula in section OC 22(1).
-
-**Ratio change declaration**
-
-(6) An FDPA company may notify the Commissioner that the dividend is not part of an arrangement to obtain a tax advantage by providing a ratio change declaration stating that the dividend is not part of an arrangement to which [sections GB 35](#DLM1516997) and [GB 36](#DLM1517000) (which relate to imputation arrangements to obtain tax advantage) apply. The company must provide the declaration before the dividend is paid, or by a later date if the Commissioner allows. For the purposes of this subsection, the dividend must not be part of an arrangement to obtain a tax advantage. This subsection overrides subsection (5).
-
-**Consolidated group**
-
-(7) This section applies, modified as necessary, to a consolidated group as if it were a single company.
-
-**Group debit**
-
-(8) Under [section OP 54](#DLM1519538) (When credits and debits arise only in consolidated FDP group accounts), a breach of an FDP ratio alternatively gives rise to an FDP debit under [section OP 72](#DLM1519576) (Consolidated FDPA breach of FDP ratio) (table O22: FDP debits of consolidated group, row 10 (breach of FDP ratio)) if the company is part of a consolidated group.
-
-**Treatment of group dividends**
-
-(9) In the application of this section to a consolidated group, a dividend paid between group companies is disregarded.
-
-amount, arrangement, benchmark dividend, Commissioner, company, consolidated group, co-operative company, dividend, FDP, FDP debit, FDP ratio, FDPA company, notify, pay, statutory producer board, tax advantage, tax year
-
-2004 No 35 ss [MG 8(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 16A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 28(4): amended, on 1 October 2010, by [section 13](../2010/27-taxation-budget-measures-act-2010.md#DLM2981028) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OC 28 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section OC 28: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519033"></a>
 
 #### OC 29 FDP credits and imputation credits attached to dividends
 
-**Attaching combined credits**
-
-(1) When an FDPA company pays a dividend, it may attach both an FDP credit and an imputation credit to the dividend.
-
-**Combined ratio**
-
-(2) A dividend with combined credits attached has a combined imputation and FDP ratio calculated using the formula—
-
-combined credits attached ÷ net dividends.
-
-**Definition of items in formula**
-
-(3) In the formula in subsection (2),—
-
-- (a) **combined credits attached** is the total amount of FDP credits and the imputation credits attached to the dividend:
-- (b) **net dividends** is the amount of dividends paid, excluding the amount of FDP credits and the imputation credits.
-
-**Maximum permitted ratio**
-
-(4) A dividend with combined credits attached must not have a combined imputation and FDP ratio that is more than the maximum permitted ratio calculated under [section OA 18(2)](#DLM1518689) (Calculation of maximum permitted ratios).
-
-**Breach of combined ratio breach**
-
-(5) A breach of the maximum ratio referred to in subsection (4) gives rise to an excess credit amount that is calculated using the formula—
-
-net dividends × (combined ratio − maximum ratio).
-
-**Definition of items in formula**
-
-(6) In the formula in subsection (5),—
-
-- (a) **net dividends** is the amount of dividends paid, excluding FDP credits and the imputation credits:
-- (b) **combined ratio** is the combined imputation and FDP ratio of the dividend:
-- (c) **maximum ratio** is the maximum combined imputation and FDP ratio permitted under subsection (4).
-
-**Relationship with section OZ 8**
-
-(7) [Section OZ 8](#DLM1632271) (Attaching imputation credits and FDP credits: maximum permitted ratio) may apply to modify this section.
-
-amount, combined imputation and FDP ratio, company, dividend, excess credit amount, FDP credit, FDP ratio, FDPA company, imputation credit, income tax, income year, maximum permitted ratio, pay, tax year
-
-2004 No 35 s [MG 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 29(7) heading: added, on 1 April 2008, by [section 504](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172846) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OC 29(7): added, on 1 April 2008, by [section 504](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172846) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OC 29 list of defined terms **basic rate**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section OC 29: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 ### Further income tax
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 412](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400975) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Heading: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -81650,176 +81962,61 @@ amount, combined imputation and FDP ratio, company, dividend, excess credit amou
 
 #### OC 30 Payment of further income tax for closing debit balance
 
-**Liability**
-
-(1) An FDPA company or consolidated FDP group is liable to pay further income tax for a closing debit balance in the FDP account of the company or the group.
-
-**Due date**
-
-(2) The company or group must pay the further income tax to the Commissioner no later than the 20 June following the end of the tax year.
-
-**Application of other provisions**
-
-(3) *\[Repealed\]*
-
-**FDP credit for payment under subsection (1)**
-
-(4) An FDPA company has an FDP credit for an amount of further income tax paid under subsection (1).
-
-amount, Commissioner, company, consolidated FDP group, FDP account, FDPA company, FDP credit, further income tax, pay, tax year
-
-2004 No 35 s [MG 9(1), (2), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 30 heading: amended (with effect on 30 June 2009), on 6 October 2009, by [section 413(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 30(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 413(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 30(1): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 413(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 30(2) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 413(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 30(2): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 413(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 30(3) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 413(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 30(3): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 413(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 30(4) heading: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 131(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985901) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section OC 30(4): inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 131(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985901) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section OC 30 list of defined terms **FDP credit**: inserted (with effect on 30 June 2009), on 2 November 2012, by [section 131(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985901) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section OC 30 list of defined terms **FDP rules**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 413(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 30 list of defined terms **further FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 413(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 30 list of defined terms **income tax**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 413(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 30 list of defined terms **further income tax**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 413(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400976) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 30: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519046"></a>
 
 #### OC 31 Payment of further income tax when company no longer New Zealand resident
 
-**Liability**
-
-(1) An FDPA company is liable to pay further income tax for a debit balance in the company's FDP account when the company stops being resident in New Zealand.
-
-**Due date**
-
-(2) The company must pay the further income tax to the Commissioner by the day the company stops being resident in New Zealand.
-
-**Paramount section**
-
-(3) A company to which this section applies that stops being an FDPA company on the last day of a tax year is liable for further income tax under this section and not under [section OC 30](#DLM1519044).
-
-**Application of other provisions**
-
-(4) *\[Repealed\]*
-
-**FDP credit for payment under subsection (1)**
-
-(5) A company that stops being an FDPA company has an FDP credit for an amount of further income tax paid under this section.
-
-Commissioner, FDP account, FDP credit, FDPA company, further income tax, pay, resident in New Zealand, tax year
-
-2004 No 35 s [MG 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 31 heading: amended (with effect on 30 June 2009), on 6 October 2009, by [section 414(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 414(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31(1): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 414(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31(2) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 414(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31(2): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 414(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 414(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31(3): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 414(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31(4) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 414(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31(4): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 414(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31(5) heading: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 132(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985902) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section OC 31(5): inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 132(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985902) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section OC 31 list of defined terms **FDP credit**: inserted (with effect on 30 June 2009), on 2 November 2012, by [section 132(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985902) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section OC 31 list of defined terms **FDP rules**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 414(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31 list of defined terms **further FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 414(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 31 list of defined terms **further income tax**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 414(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400977) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 31: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519048"></a>
 
 #### OC 32 Reduction of further income tax
 
-**Debit at previous year-end**
-
-(1) An FDPA company's liability for further income tax under [section OC 30](#DLM1519044) or [OC 31](#DLM1519046) may be reduced under subsection (2) if—
-
-- (a) a debit balance existed in the company’s FDP account at the end of a tax year; and
-- (b) a credit that arises in the account in the following tax year is less than the debit balance; and
-- (c) the company notifies the Commissioner.
-
-**Amount of reduction**
-
-(2) The liability is reduced by the amount that is the debit balance for the tax year less the total amount of credits for the following tax year.
-
-amount, Commissioner, FDP account, FDP credit, FDPA company, further income tax, notify, tax year
-
-2004 No 35 s [MG 9(7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OC 32 heading: amended (with effect on 30 June 2009), on 6 October 2009, by [section 415(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400978) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 32(1): amended (with effect on 30 June 2009), on 6 October 2009, by [section 415(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400978) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 32 list of defined terms **further FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 415(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400978) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 32 list of defined terms **further income tax**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 415(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400978) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 32: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519050"></a>
 
 #### OC 33 Income tax paid satisfying liability for further income tax
 
-**Election**
-
-(1) On meeting the requirements of subsection (2), an FDPA company that is liable for further income tax may choose to satisfy the liability through a payment of income tax.
-
-**Requirements**
-
-(2) The company must pay the income tax—
-
-- (a) after the end of the tax year in which the relevant debit balance arises; and
-- (b) for an income year corresponding to a tax year in which the company is an FDPA company.
-
-**Payment credited**
-
-(3) The payment of income tax satisfies the company's liability to pay further income tax.
-
-**When treated as paid**
-
-(4) The further income tax is treated as paid on the day the Commissioner receives the payment of income tax.
-
-Commissioner, company, FDPA company, further income tax, income tax, income year, pay, tax year
-
 <details><summary>Amendment history</summary>
 
-- Section OC 33: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 416(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400979) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 33: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519052"></a>
 
 #### OC 34 Further income tax paid satisfying liability for income tax
 
-**Election**
-
-(1) A company that pays further income tax may choose to treat the payment as satisfying a liability of the company to pay income tax.
-
-**FDPA company status**
-
-(2) The liability referred to in subsection (1) must be for an income year that corresponds with a tax year in which the company is an FDPA company.
-
-**Alternative for consolidated group**
-
-(3) A company that is part of a consolidated FDP group may choose that the payment under subsection (1) satisfies a group liability for income tax owed by another group company when or after the payment is made.
-
-company, consolidated FDP group, FDPA company, further income tax, income tax, income year, pay, tax year
-
 <details><summary>Amendment history</summary>
 
-- Section OC 34: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 417(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400982) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 34: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 ### Some definitions
 
@@ -81891,56 +82088,17 @@ company, consolidated FDP group, FDPA company, further income tax, income tax, i
 
 ### Table O3: FDP credits
 
-| **Row** | **FDP credit** | **Credit date** | **Further defined** |
-| --- | --- | --- | --- |
-| 1 | Opening credit balance | 1 April | [section OA 7](#DLM1518661) |
-| 2 | *\[Repealed\]* |  |  |
-| 3 | *\[Repealed\]* |  |  |
-| 4 | FDP credit attached to dividend derived | day on which dividend is paid | [section OC 7](#DLM1518977) |
-| 5 | *\[Repealed\]* |  |  |
-| 6 | *\[Repealed\]* |  |  |
-| 7 | *\[Repealed\]* |  |  |
-| 8 | FDP credit attached to dividend and shown in credit transfer notice | day on which notice is given | [section OC 11](#DLM1518985) |
-| 9 | Reversal of debt for tax advantage arrangement | debit date of debit | [section OC 12](#DLM1518987) |
-
 <details><summary>Amendment history</summary>
 
-- Table O3 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 419(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400986) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O3 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 419(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400986) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O3 row 5: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 419(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400986) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O3 row 6: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 419(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400986) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O3 row 7: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 419(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400986) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O3: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
 ### Table O4: FDP debits
 
-| **Row** | **FDP debit** | **Debit date** | **Further defined** |
-| --- | --- | --- | --- |
-| 1 | Opening debit balance | 1 April | [section OA 7](#DLM1518661) |
-| 2 | FDP credit attached to dividend paid | day of payment | [section OC 13](#DLM1518990) |
-| 3 | Refund of FDP | day of refund | [section OC 14](#DLM1518992) |
-| 4 | Overpaid FDP applied to satisfy tax liability | day of application | [section OC 15](#DLM1518994) |
-| 5 | Transfer or refund of tax credit | day of transfer or refund | [section OC 16](#DLM1518996) |
-| 6 | FDP credit attached to dividend and shown in credit transfer notice | day of payment | [section OC 17](#DLM1518998) |
-| 7 | Transfer of closing credit balance to company's imputation credit account | 31 March | [section OC 18](#DLM1519000) |
-| 8 | *\[Repealed\]* |  |  |
-| 9 | Debit for policyholder base FDP credits | 31 March | [section OC 20](#DLM1519004) |
-| 10 | Transfer of credit to group FDP account | credit date in group account | [section OC 21](#DLM1519006) |
-| 11 | Debit for breach of FDP ratio | 31 March | [section OC 22](#DLM1519008) |
-| 12 | *\[Repealed\]* |  |  |
-| 13 | Debit for loss of shareholder continuity | time of loss of continuity | [section OC 24](#DLM1519018) |
-| 14 | Debit for tax advantage arrangement | last day of tax year in which arrangement began | [section OC 25](#DLM1519020) |
-| 15 | Final balance when FDPA company status ends | day of cessation | [section OC 26](#DLM1519022) |
-
 <details><summary>Amendment history</summary>
 
-- Table O4 row 5: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 420(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400987) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O4 row 8: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 2 November 2012, by [section 133(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691367) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Table O4 row 9: substituted, on 1 July 2010, by [section 420(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400987) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O4 row 10: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Table O4 row 12: repealed, on 30 March 2017, by [section 217](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832598) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Table O4 row 13: amended (with effect on 1 April 2008), on 7 December 2009, by [section 90](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516267) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Table O4: repealed, on 1 April 2017, by [section 216](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832596) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -83356,7 +83514,7 @@ amount, ASC account, ASC account company, ASC debit, ICA company, imputation cre
 
 **Credits**
 
-(3) Credits include an amount of income tax paid during a tax year, an imputation credit attached to a dividend derived by the Maori authority and, if the Maori authority is not also a foreign dividend payment account (FDPA) company, a foreign dividend payment (FDP) credit attached to a dividend derived.
+(3) Credits include an amount of income tax paid during a tax year and an imputation credit attached to a dividend derived by the Maori authority.
 
 **Debits**
 
@@ -83366,9 +83524,17 @@ amount, ASC account, ASC account company, ASC debit, ICA company, imputation cre
 
 (5) The general rules on memorandum accounts set out in [sections OA 2](#DLM1518635) and [OA 3](#DLM1518637) (which relate to the treatment of memorandum accounts) apply to Maori authority credit accounts.
 
-amount, dividend, exempt income, FDP credit, FDPA company, imputation credit, income tax, Maori authority, Maori authority credit, Maori authority credit account, Maori authority debit, member, memorandum account, pay, tax year, taxable Maori authority distribution
+amount, dividend, exempt income, imputation credit, income tax, Maori authority, Maori authority credit, Maori authority credit account, Maori authority debit, member, memorandum account, pay, tax year, taxable Maori authority distribution
 
 2004 No 35 ss [MK 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OK 1(3): replaced, on 1 April 2017, by [section 219(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832601) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 1 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 219(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832601) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 1 list of defined terms **FDPA company**: repealed, on 1 April 2017, by [section 219(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832601) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 ### Maori authority credits
 
@@ -83528,21 +83694,13 @@ amount, attributed PIE income, imputation credit, multi-rate PIE
 
 #### OK 7 MACA dividend derived with FDP credit
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A Maori authority has a Maori authority credit for the amount of an FDP credit attached to a dividend derived by the Maori authority when it is not an FDPA company.
+- Section OK 7: repealed, on 1 April 2017, by [section 222](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832604) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The Maori authority credit in subsection (1) is referred to in table O17: Maori authority credits, row 7 (dividend derived with FDP credit).
-
-**Credit date**
-
-(3) The credit date is the day the dividend is paid.
-
-amount, dividend, FDP credit, FDPA company, Maori authority, Maori authority credit, pay
-
-2004 No 35 s [MK 4(1)(f), (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519355"></a>
 
@@ -83725,21 +83883,13 @@ amount, income tax, income tax liability, income year, Inland Revenue Acts, Maor
 
 #### OK 14 MACA refund of FDP
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A Maori authority has a Maori authority debit for the amount of a refund of FDP paid to the Maori authority when it is not an FDPA company.
+- Section OK 14: repealed, on 1 April 2017, by [section 223](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832605) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The Maori authority debit in subsection (1) is referred to in table O18: Maori authority debits, row 6 (refund of FDP).
-
-**Debit date**
-
-(3) The debit date is the day the refund is made.
-
-amount, FDP, FDPA company, Maori authority, Maori authority debit, pay
-
-2004 No 35 s [MK 5(1)(e), (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM2578307"></a>
 
@@ -83755,7 +83905,7 @@ amount, FDP, FDPA company, Maori authority, Maori authority debit, pay
 
 **Exclusion**
 
-(2) Despite subsection (1), a Maori authority that is an FDPA company does not have a Maori authority debit to the extent to which the amount transferred, refunded, or used is a tax credit under [subpart LF](#DLM1518065) (Tax credits for FDP credits).
+(2) *\[Repealed\]*
 
 **Table reference**
 
@@ -83769,13 +83919,16 @@ amount, FDP, FDPA company, Maori authority, Maori authority debit, pay
 - (b) for a debit referred to in subsection (1)(b), the day the amount is refunded.
 - (c) *\[Repealed\]*
 
-amount, FDPA company, Inland Revenue Acts, Maori authority, Maori authority debit, pay
+amount, Inland Revenue Acts, Maori authority, Maori authority debit, pay
 
 <details><summary>Amendment history</summary>
 
 - Section OK 14B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 443(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401013) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OK 14B(1)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 224(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832606) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 14B(2) heading: repealed, on 1 April 2017, pursuant to [section 224(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832606) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 14B(2): repealed, on 1 April 2017, by [section 224(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832606) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OK 14B(4)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 224(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832606) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OK 14B list of defined terms **FDPA company**: repealed, on 1 April 2017, by [section 224(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832606) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -84064,7 +84217,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 | 5 | Maori authority credit attached to distribution derived | day on which distribution is paid | [section OK 5](#DLM1519349) |
 | 6 | Imputation credit attached to dividend derived | day on which dividend is paid | [section OK 6](#DLM1519351) |
 | 6B | Attributed PIE income with imputation credit | day of attribution | [section OK 6B](#DLM4050500) |
-| 7 | FDP credit attached to dividend derived when not FDP company | day on which dividend is paid | [section OK 7](#DLM1519353) |
+| 7 | *\[Repealed\]* |  |  |
 | 8 | RWT withheld | day on which amount withheld | [section OK 8](#DLM1519355) |
 | 9 | Reversal of debit for tax advantage arrangement | debit date for debit | [section OK 9](#DLM1519357) |
 
@@ -84072,6 +84225,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 
 - Table O17 row 4B: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 225(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832607) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O17 row 6B: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 118(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819722) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Table O17 row 7: repealed, on 1 April 2017, by [section 225(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832607) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -84084,7 +84238,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 | 3 | Allocation of provisional tax | day of notice of allocation | [section OK 11](#DLM1519362) |
 | 4 | Refund of income tax | day of refund | [section OK 12](#DLM1519364) |
 | 5 | Overpaid income tax applied to satisfy another taxation liability | day of application | [section OK 13](#DLM1519370) |
-| 6 | Refund of FDP when not FDPA company | day of refund | [section OK 14](#DLM1519372) |
+| 6 | *\[Repealed\]* |  |  |
 | 6B | Transfer, refund, or use of tax credit | day of transfer, refund, or use | [section OK 14B](#DLM2578307) |
 | 7 | Debit for loss of shareholder continuity for Maori authority that is company | time of loss of continuity | [section OK 15](#DLM1519374) |
 | 8 | Debit for breach of Maori authority credit ratio | 31 March | [section OK 16](#DLM1519376) |
@@ -84093,6 +84247,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 
 <details><summary>Amendment history</summary>
 
+- Table O18 row 6: repealed, on 1 April 2017, by [section 226](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832608) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O18 row 6B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 444(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401016) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O18 row 7: amended (with effect on 1 April 2008), on 7 December 2009, by [section 94](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516271) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -84231,8 +84386,8 @@ company, imputation credit account, imputation group, resident imputation subgro
 - (a) [section OP 7](#DLM1519425), row 2 (payment of tax):
 - (b) [section OP 8](#DLM1519427), row 3 (deposit in tax pooling account):
 - (bb) [section OP 11B](#DLM1632240), row 6B (tax credit for research and development expenditure):
-- (c) [section OP 12](#DLM1519435), row 7 (dividend derived with imputation credit):
-- (d) [section OP 13](#DLM1519437), row 8 (dividend derived with FDP credit).
+- (c) [section OP 12](#DLM1519435), row 7 (dividend derived with imputation credit).
+- (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
 
 **Debits only in the group account**
@@ -84248,7 +84403,7 @@ company, imputation credit account, imputation group, resident imputation subgro
 - (c) [section OP 32](#DLM1519476), row 6 (refund from tax pooling account):
 - (d) [section OP 33](#DLM1519478), row 7 (transfer within tax pooling account):
 - (db) [section OP 33B](#DLM3114222), row 7B (debit for transfer from tax pooling account for policyholder base liability):
-- (e) [section OP 34](#DLM1519480), row 8 (refund of FDP):
+- (e) *\[Repealed\]*
 - (f) [section OP 35](#DLM1519482), row 9 (refund of tax credit):
 - (g) [section OP 37](#DLM1519486), row 11 (group company’s debit):
 - (h) [section OP 39](#DLM1519493), row 13 (replacement payment under share-lending arrangement):
@@ -84264,10 +84419,12 @@ company, consolidated imputation group, imputation credit, imputation credit acc
 <details><summary>Amendment history</summary>
 
 - Section OP 5(2)(bb): inserted, on 1 April 2008, by [section 513](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172858) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OP 5(2)(d): amended (with effect on 1 April 2009), on 6 October 2009, by [section 445(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(2)(c): amended, on 1 April 2017, by [section 227(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832609) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 5(2)(d): repealed, on 1 April 2017, by [section 227(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832609) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 5(2)(e): repealed (with effect on 1 April 2009), on 6 October 2009, by [section 445(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 5(4)(d): amended (with effect on 1 April 2008), on 7 September 2010, by [section 105](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955171) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OP 5(4)(db): inserted, on 1 July 2010, by [section 445(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 5(4)(e): repealed, on 1 April 2017, by [section 227(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832609) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 5(4)(k): amended, on 1 July 2010, by [section 445(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 5(4)(l): added, on 1 July 2010, by [section 445(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401018) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -84376,7 +84533,7 @@ apply, Commissioner, company, consolidated group, consolidated imputation group,
 - (c) income tax paid on income derived by a company that is not an imputation credit account (ICA) company; or
 - (d) income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
 - (e) income tax paid under [section LE 1](#DLM1518026) (Tax credits for imputation credits) by crediting an imputation credit; or
-- (f) income tax paid under [section LF 1](#DLM1518066) (Tax credits for FDP credits) by crediting a foreign dividend payment (FDP) credit; or
+- (f) *\[Repealed\]*
 - (fb) *\[Repealed\]*
 - (g) income tax paid by crediting an amount under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends); or
 - (h) further income tax applied under [section OB 65](#DLM1518870) or [OB 66](#DLM1518872) (which relate to further income tax) to pay income tax or provisional tax; or
@@ -84386,14 +84543,16 @@ apply, Commissioner, company, consolidated group, consolidated imputation group,
 
 (4) The credit date is the day the tax is paid.
 
-amount, category A income, Commissioner, company, consolidated imputation group, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax pooling account, tax year, trustee
+amount, category A income, Commissioner, company, consolidated imputation group, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax pooling account, tax year, trustee
 
 2004 No 35 s [ME 11(1)(a), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section OP 7(3)(d): substituted, on 1 July 2010, by [section 447(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 7(3)(f): repealed, on 1 April 2017, by [section 228(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832610) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 7(3)(fb): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 228(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832610) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 7 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 228(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832610) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 7 list of defined terms **policyholder base income tax liability**: repealed, on 1 July 2010, by [section 447(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7 list of defined terms **schedular income tax liability**: inserted, on 1 July 2010, by [section 447(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 447(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401019) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -84529,24 +84688,13 @@ amount, company, consolidated imputation group, dividend, imputation credit, pay
 
 #### OP 13 Consolidated ICA dividend derived with FDP credit
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated imputation group has an imputation credit for the amount of an FDP credit attached to a dividend derived by a group company that—
+- Section OP 13: repealed, on 1 April 2017, by [section 231](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832613) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) is part of a consolidated group without an FDP account; or
-- (b) does not have an FDP account and is not part of a consolidated group.
+</details>
 
-**Table reference**
-
-(2) The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 8 (dividend derived with FDP credit).
-
-**Credit date**
-
-(3) The credit date is the day the dividend is paid.
-
-amount, company, consolidated group, consolidated imputation group, dividend, FDP account, FDP credit, imputation credit, pay
-
-2004 No 35 s [ME 11(1)(e), (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519439"></a>
 
@@ -84631,41 +84779,25 @@ company, consolidated imputation group, dividend, imputation credit, interest, p
 
 #### OP 18 Consolidated ICA transfer from group company’s FDP account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated imputation group has an imputation credit for an amount equal to the amount of an FDP debit under [section OC 18](#DLM1519000) (FDPA transfer to imputation credit account) transferred from the FDP account of a group company.
+- Section OP 18: repealed, on 1 April 2017, by [section 232](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832614) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table references**
+</details>
 
-(2) The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 13 (transfer from group company’s FDP account). The FDP debit in subsection (1) is referred to in table O4: FDP debits, row 7 (transfer to imputation credit account).
-
-**Credit date**
-
-(3) The credit date is the same as the debit date for the transfer.
-
-amount, company, consolidated imputation group, FDP account, FDP debit, imputation credit
-
-2004 No 35 s [ME 11(1)(fb), (2)(fb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519449"></a>
 
 #### OP 19 Consolidated ICA transfer from group’s FDP account
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated imputation group has an imputation credit for an amount equal to the amount transferred under [section FM 30(3) and (4)](#DLM1516711) (Application of certain provisions to consolidated groups) from the FDP account of a consolidated group.
+- Section OP 19: repealed, on 1 April 2017, by [section 233](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 14 (transfer from consolidated group’s FDP account).
-
-**Credit date**
-
-(3) The credit date is the same as the debit date for the transfer.
-
-amount, consolidated group, consolidated imputation group, FDP account, imputation credit
-
-2004 No 35 s [ME 11(1)(g), (2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519451"></a>
 
@@ -85108,24 +85240,13 @@ ICA company, imputation credit, imputation debit, life insurer, schedular income
 
 #### OP 34 Consolidated ICA refund of FDP
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated imputation group has an imputation debit for the amount of a refund of FDP that relates to a dividend derived by a group company at a time when—
+- Section OP 34: repealed, on 1 April 2017, by [section 235](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832617) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) the group company is part of a consolidated group without an FDP account; or
-- (b) the group company does not have an FDP account and is not part of a consolidated group.
+</details>
 
-**Table reference**
-
-(2) The imputation debit in subsection (1) is referred to in table O20: imputation debits of consolidated imputation groups, row 8 (refund of FDP).
-
-**Debit date**
-
-(3) The debit date is the day the refund is made.
-
-amount, company, consolidated group, consolidated imputation group, dividend, FDP, FDP account, imputation debit
-
-2004 No 35 s [ME 12(1)(f), (2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519482"></a>
 
@@ -85141,12 +85262,7 @@ amount, company, consolidated group, consolidated imputation group, dividend, FD
 
 **Exclusion**
 
-(1B) Despite subsection (1), a consolidated imputation group does not have an imputation debit to the extent to which—
-
-- (a) the amount transferred, refunded, or used is a tax credit for a payment of FDP relating to a dividend derived by a group company; and
-- (b) the dividend was derived when the company—
-  - (i) had an FDP account and was not part of a consolidated group; or
-  - (ii) was part of a consolidated group with an FDP account.
+(1B) *\[Repealed\]*
 
 **Table reference**
 
@@ -85157,10 +85273,10 @@ amount, company, consolidated group, consolidated imputation group, dividend, FD
 (3) The debit date is—
 
 - (a) for a debit referred to in subsection (1)(a), the day the amount is transferred:
-- (b) for a debit referred to in subsection (1)(b), the day the amount is refunded:
+- (b) for a debit referred to in subsection (1)(b), the day the amount is refunded.
 - (c) *\[Repealed\]*
 
-amount, company, consolidated group, consolidated imputation group, dividend, FDP, FDP account, imputation debit, pay, tax credit
+amount, company, consolidated group, consolidated imputation group, dividend, imputation debit, pay, tax credit
 
 2004 No 35 s [ME 12(1)(f), (2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -85168,11 +85284,12 @@ amount, company, consolidated group, consolidated imputation group, dividend, FD
 
 - Section OP 35(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 455(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 35(1)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 236(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OP 35(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 455(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 35(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 455(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 35(1B) heading: repealed, on 1 April 2017, pursuant to [section 236(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 35(1B): repealed, on 1 April 2017, by [section 236(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 35(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 455(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 35(3)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 236(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section OP 35 list of defined terms **FDP**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 455(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 35 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 236(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 35 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 236(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 35 list of defined terms **pay**: added (with effect on 1 April 2008), on 6 October 2009, by [section 455(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 35 list of defined terms **tax credit**: added (with effect on 1 April 2008), on 6 October 2009, by [section 455(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -85182,27 +85299,13 @@ amount, company, consolidated group, consolidated imputation group, dividend, FD
 
 #### OP 36 Consolidated ICA overpayment of FDP
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated imputation group has an imputation debit for the amount of an overpayment of FDP relating to a dividend derived by a group company in the following circumstances:
+- Section OP 36: repealed, on 1 April 2017, by [section 237](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832619) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) the dividend is derived by the company at a time when—
-  - (i) the company is part of a consolidated group without an FDP account; or
-  - (ii) the company does not have an FDP account and is not part of a consolidated group; and
-- (b) the overpayment is applied to pay an amount due under the Inland Revenue Acts other than a liability for income tax or FDP; and
-- (c) the group does not have an FDP account when the amount is applied.
+</details>
 
-**Table reference**
-
-(2) The imputation debit in subsection (1) is referred to in table O20: imputation debits of consolidated imputation groups, row 10 (overpayment of FDP).
-
-**Debit date**
-
-(3) The debit date is the day the amount is applied.
-
-amount, company, consolidated group, consolidated imputation group, dividend, FDP, FDP account, imputation debit, income tax, Inland Revenue Acts, pay
-
-2004 No 35 s [ME 12(1)(m), (2)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519486"></a>
 
@@ -85421,7 +85524,7 @@ credits attached − imputation debits.
 
 (5) In the formula in subsection (4),—
 
-- (a) **credits attached** is the total amount of all imputation credits and FDP credits attached to dividends derived by the group company in the income year in the circumstances set out in subsection (2):
+- (a) **credits attached** is the total amount of all imputation credits attached to dividends derived by the group company in the income year in the circumstances set out in subsection (2):
 - (b) **imputation debits** is the amount of imputation debits in the income year under [section OP 42](#DLM1519499) in the group’s imputation credit account.
 
 **Second amount**
@@ -85434,7 +85537,7 @@ credits attached − imputation debits.
 
 (7) In the formula in subsection (6),—
 
-- (a) **total dividends** is the total amount of all dividends derived in the circumstances set out in subsection (2), including imputation credits and FDP credits attached to the dividends:
+- (a) **total dividends** is the total amount of all dividends derived in the circumstances set out in subsection (2), including imputation credits attached to the dividends:
 - (b) **taxable income** is the taxable income of the group company for the tax year corresponding to the income year in which the dividends are derived:
 - (c) **tax liability** is the group company’s income tax liability for the tax year corresponding to the income year in which the dividends are derived:
 - (d) **continuity debits** is the amount of imputation credits attached to the dividends that have been cancelled by an imputation debit under [section OP 42](#DLM1519499).
@@ -85451,9 +85554,17 @@ credits attached − imputation debits.
 
 (9) The debit date is the day the company or the group’s nominated company files the return of income for the tax year corresponding to the income year in which the dividend is derived.
 
-amount, Australian ICA company, company, consolidated imputation group, dividend, FDP credit, group investment fund, imputation credit, imputation credit account, imputation debit, income tax liability, income year, investor, nominated company, return of income, tax year, taxable income, trustee, unit trust
+amount, Australian ICA company, company, consolidated imputation group, dividend, group investment fund, imputation credit, imputation credit account, imputation debit, income tax liability, income year, investor, nominated company, return of income, tax year, taxable income, trustee, unit trust
 
 2004 No 35 s [ME 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OP 45(5)(a): amended, on 1 April 2017, by [section 238(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832620) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 45(7)(a): amended, on 1 April 2017, by [section 238(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832620) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 45 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 238(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832620) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1519516"></a>
 
@@ -85578,13 +85689,13 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 | 6 | Further income tax paid | day of payment | [section OP 11](#DLM1519433) |
 | 6B | *\[Repealed\]* |  |  |
 | 7 | Imputation credit attached to dividend derived | day on which dividend is paid | [section OP 12](#DLM1519435) |
-| 8 | FDP credit attached to dividend derived | day on which dividend is paid | [section OP 13](#DLM1519437) |
+| 8 | *\[Repealed\]* |  |  |
 | 9 | *\[Repealed\]* |  |  |
 | 10 | Replacement payment paid under share-lending arrangement | day of payment | [section OP 15](#DLM1519441) |
 | 11 | Imputation credit attached to dividend and shown in credit transfer notice | day on which notice is given | [section OP 16](#DLM1519443) |
 | 12 | RWT withheld | day on which interest is paid | [section OP 17](#DLM1519445) |
-| 13 | Transfer from group company's FDP account | debit day for transfer | [section OP 18](#DLM1519447) |
-| 14 | Transfer from consolidated group's FDP account | debit date for transfer | [section OP 19](#DLM1519449) |
+| 13 | *\[Repealed\]* |  |  |
+| 14 | *\[Repealed\]* |  |  |
 | 15 | *\[Repealed\]* |  |  |
 | 16 | *\[Repealed\]* |  |  |
 | 17 | Group company's credit | set out in section OP 22 | [section OP 22](#DLM1519455) |
@@ -85597,7 +85708,10 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 <details><summary>Amendment history</summary>
 
 - Table O19 row 6B: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 239(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Table O19 row 8: repealed, on 1 April 2017, by [section 239(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O19 row 9: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 459(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O19 row 13: repealed, on 1 April 2017, by [section 239(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Table O19 row 14: repealed, on 1 April 2017, by [section 239(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832621) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O19 row 15: repealed, on 1 July 2010, by [section 459(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O19 row 16: repealed, on 1 July 2010, by [section 459(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401034) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O19 row 22: amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 219(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391836) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -85616,9 +85730,9 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 | 6 | Refund from tax pooling account | set out in section OP 32 | [section OP 32](#DLM1519476) |
 | 7 | Transfer to another taxpayer of funds in tax pooling account | set out in section OP 33 | [section OP 33](#DLM1519478) |
 | 7B | Debit for transfer from tax pooling account for policyholder base liability | 31 March | [section OP 33B](#DLM3114222) |
-| 8 | Refund of FDP when no FDP account | day of refund | [section OP 34](#DLM1519480) |
+| 8 | *\[Repealed\]* |  |  |
 | 9 | Transfer, refund, or use of tax credit | day of transfer, refund, or use | [section OP 35](#DLM1519482) |
-| 10 | Overpaid FDP applied, when group does not have FDP account, to satisfy amount due that is not income tax or FDP | day of application | [section OP 36](#DLM1519484) |
+| 10 | *\[Repealed\]* |  |  |
 | 11 | Debit that would increase debit balance for group company | set out in section OP 37 | [section OP 37](#DLM1519486) |
 | 12 | *\[Repealed\]* |  |  |
 | 13 | Credit attached to replacement payment under share-lending arrangement | day of payment | [section OP 39](#DLM1519493) |
@@ -85637,7 +85751,9 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 <details><summary>Amendment history</summary>
 
 - Table O20 row 7B: inserted, on 1 July 2010, by [section 460(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O20 row 8: repealed, on 1 April 2017, by [section 240(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832622) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O20 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 460(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O20 row 10: repealed, on 1 April 2017, by [section 240(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832622) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Table O20 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 460(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Table O20 row 16: amended (with effect on 1 April 2008), on 7 December 2009, by [section 96](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516273) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Table O20 row 18: substituted, on 1 July 2010, by [section 460(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401035) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -85647,148 +85763,87 @@ amount, Australian ICA company, consolidated imputation group, imputation credit
 
 ### Consolidated groups and FDP accounts
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2017, by [section 241(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 ### Introductory provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2017, by [section 241(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1519532"></a>
 
 #### OP 51 FDP accounts of consolidated FDP groups
 
-**Consolidated group account**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated group is a consolidated FDP group for a tax year if—
+- Section OP 51: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) a group company is a foreign dividend payment account (FDPA) company at a time during the tax year; or
-- (b) the group chooses to maintain an FDP account.
+</details>
 
-**Effect of election**
-
-(2) If a consolidated FDP group makes an election under subsection (1)(b), it must maintain the FDP account referred to in [section OC 2](#DLM1518966) (FDP accounts) from the date of election.
-
-**Notifying Commissioner**
-
-(3) The nominated company of a consolidated FDP group must notify the Commissioner of an election under subsection (1)(b)—
-
-- (a) no later than 21 days after the day of election; or
-- (b) by a later date if the Commissioner allows.
-
-Commissioner, company, consolidated FDP group, consolidated group, FDP account, FDPA company, nominated company, notify, tax year
-
-2004 No 35 s [MG 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519534"></a>
 
 #### OP 52 Choosing to stop being consolidated FDP group
 
-**Election**
+<details><summary>Amendment history</summary>
 
-(1) The nominated company of a consolidated FDP group may choose that the group’s status as a consolidated FDP group is to end.
+- Section OP 52: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**When election made**
+</details>
 
-(2) The election referred to in subsection (1) may be made during a tax year that is later than the tax year in which the group chooses under [section OP 51](#DLM1519532) to become a consolidated FDP group.
-
-**When company’s status ends**
-
-(3) The election referred to in subsection (1) takes effect from the first day of the tax year after the tax year in which the election referred to in subsection (2) is made, but only if,—
-
-- (a) the group—
-  - (i) files an annual FDPA return for the year of election in the time allowed by [section 71](../1994/166-tax-administration-act-1994.md#DLM351884) of the Tax Administration Act 1994; and
-  - (ii) pays further FDP, if any, under [section OC 30](#DLM1519044) (Payment of further FDP for closing debit balance) for the year of election; and
-- (b) no group company is an FDPA company in the tax year after the year of election.
-
-annual FDPA return, company, consolidated FDP group, FDPA company, further FDP, nominated company, pay, tax year
-
-2004 No 35 s [MG 2(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519536"></a>
 
 #### OP 53 When group company emigrates
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when an FDPA company in a consolidated FDP group is an emigrating company.
+- Section OP 53: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Status ends**
+</details>
 
-(2) The group’s status as a consolidated FDP group ends at the time of emigration of the company.
-
-**Further payments and returns**
-
-(3) The consolidated FDP group must—
-
-- (a) provide the annual FDPA return required for the group for the tax year in which the company becomes non-resident; and
-- (b) for a debit balance in the consolidated FDP group’s account at the time of emigration, pay further FDP payable for the tax year of an amount equal to the debit balance.
-
-amount, annual FDPA return, consolidated FDP group, emigrating company, FDPA company, further FDP, non-resident, pay, tax year, time of emigration
-
-2004 No 35 s [MG 13(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519538"></a>
 
 #### OP 54 When credits and debits arise only in consolidated FDP group accounts
 
-**Credits to group accounts**
-
-(1) A credit listed in subsection (2) arises only in the FDP account of a consolidated FDP group and not in the FDP account of a group company.
-
-**Particular credits**
-
-(2) The credit referred to in subsection (1) is a credit under [section OP 58](#DLM1519547), described in table O21, row 4.
-
-**Debits only in group accounts**
-
-(3) A debit listed in subsection (4) arises only in the FDP account of a consolidated FDP group and not in the FDP account of a group company.
-
-**Particular debits**
-
-(4) The debit referred to in subsection (3) is a debit under the following sections and described in the following rows of table O22: FDP debits of consolidated FDP groups:
-
-- (a) [section OP 64](#DLM1519560), row 2 (payment of dividend):
-- (b) [section OP 66](#DLM1519564), row 4 (refund of FDP):
-- (c) [section OP 68](#DLM1519568), row 6 (refund of tax credit):
-- (d) [section OP 72](#DLM1519576), row 10 (breach of FDP ratio):
-- (e) [section OP 74](#DLM1519580), row 12 (debit for policyholder base FDP credits).
-
-company, consolidated FDP group, FDP account
-
-2004 No 35 s [MG 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OP 54(2): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 461(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 54(4)(d): amended, on 1 July 2010, by [section 461(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 54(4)(e): added, on 1 July 2010, by [section 461(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401039) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 54: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519540"></a>
 
 #### OP 55 Provisions applying to consolidated FDP groups
 
-**Single company, tax liabilities**
+<details><summary>Amendment history</summary>
 
-(1) The provisions set out in subsection (2) apply, modified as necessary, to a consolidated FDP group and to the FDP account of the group as if—
+- Section OP 55: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) the group were a single company; and
-- (b) a reference to a section of this Act were to an equivalent provision applicable to a consolidated group; and
-- (c) a reference to a company’s liability for further FDP, late payment penalty, or FDP penalty tax were a reference to a joint and several liability owed by group companies when the tax or penalty becomes payable.
+</details>
 
-**Other provisions**
-
-(2) The provisions are—
-
-- (a) [sections OC 30](#DLM1519044) and [OC 31](#DLM1519046) (which relate to further FDP); and
-- (b) [sections 103](../1994/166-tax-administration-act-1994.md#DLM354649), [104](../1994/166-tax-administration-act-1994.md#DLM354662), [139B](../1994/166-tax-administration-act-1994.md#DLM356138), [140C](../1994/166-tax-administration-act-1994.md#DLM356188), [140D](../1994/166-tax-administration-act-1994.md#DLM356194), and [181](../1994/166-tax-administration-act-1994.md#DLM358388) of the Tax Administration Act 1994.
-
-**Consolidation provisions**
-
-(3) [Sections FM 3](#DLM1516630) and [FM 4](#DLM1516632) (which relate to the liabilities of consolidated groups and group companies) overrides subsection (1)(c).
-
-company, consolidated FDP group, consolidated group, FDP account, FDP penalty tax, further FDP, pay
-
-2004 No 35 s [MG 16A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### FDP credits of consolidated FDP groups
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2017, by [section 241(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1519543"></a>
 
@@ -85818,76 +85873,37 @@ company, consolidated FDP group, consolidated group, FDP account, FDP penalty ta
 
 #### OP 58 Consolidated FDPA dividend derived with FDP credit
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP credit for the amount of an FDP credit attached to a dividend derived by a group company.
+- Section OP 58: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP credit in subsection (1) is referred to in table O21: FDP credits of consolidated FDP groups, row 4 (dividend derived with FDP credit).
-
-**Credit date**
-
-(3) The credit date is the day the dividend is paid.
-
-amount, company, consolidated FDP group, dividend, FDP credit, pay
-
-2004 No 35 s [MG 14(1)(b), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519549"></a>
 
 #### OP 59 Consolidated FDPA group company’s credit
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP credit for the amount of a credit arising as follows:
+- Section OP 59: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) an FDP credit described in a row of table O3: FDP credits, arises in the FDP account of a group company; and
-- (b) an FDP debit described in a row of table O22: FDP debits of consolidated FDP groups, arises in the group FDP account; and
-- (c) the debit is not offset by a credit arising in the group account before or on the same date on which the credit arose in the group company’s account.
+</details>
 
-**Table reference**
-
-(2) The FDP credit in subsection (1) is referred to in table O21: FDP credits of consolidated FDP groups, row 5 (group company’s credits).
-
-**Offsetting debits**
-
-(3) For the purposes of subsection (1)(c), to determine whether the debit has been offset by a credit in the group account,—
-
-- (a) credits are treated as reducing debits in the order in which the credits arise; and
-- (b) a credit, whether some or all, is counted only once in determining whether a debit has been offset; and
-- (c) credits in the accounts of more than 1 group company become a credit to the group account—
-  - (i) in the order of their credit date; and
-  - (ii) as chosen by the group, if credits arise on the same credit date; and
-  - (iii) on a pro rata basis, if no election is made under subparagraph (ii).
-
-**Credit date**
-
-(4) The credit date is immediately before the debit date for the debit to the group account.
-
-amount, company, consolidated FDP group, FDP account, FDP credit, FDP debit
-
-2004 No 35 ss [MG 14(1)(e), (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 16(2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519551"></a>
 
 #### OP 60 Consolidated FDPA credit transfer to company
 
-**Credit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP credit for the amount of an FDP credit shown in a credit transfer notice given to a company that is part of the consolidated FDP group when the notice is given.
+- Section OP 60: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP credit in subsection (1) is referred to in table O21: FDP credits of consolidated imputation groups, row 6 (credit transfer).
-
-**Credit date**
-
-(3) The credit date is the day the notice is given.
-
-amount, company, consolidated FDP group, credit transfer notice, FDP credit
-
-2004 No 35 s [MG 14(1)(bb), (2)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519553"></a>
 
@@ -85917,174 +85933,93 @@ amount, company, consolidated FDP group, credit transfer notice, FDP credit
 
 #### OP 63 Consolidated FDPA reversal of tax advantage arrangement
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when it is established that an FDP credit in a consolidated FDP group’s FDP account was incorrectly determined to be the subject of an arrangement to obtain a tax advantage.
+- Section OP 63: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Credit**
+</details>
 
-(2) The consolidated FDP group has an FDP credit for an amount equal to a debit in the group’s FDP account under [section OP 76](#DLM1519584).
-
-**Table references**
-
-(3) The FDP credit in subsection (2) is referred to in table O21: FDP credits of consolidated FDP groups, row 9 (reversal of tax advantage arrangement). The FDP debit in subsection (2) is referred to in table O22: FDP debits of consolidated FDP groups, row 14 (tax advantage arrangement).
-
-**Credit date**
-
-(4) The credit date is the same as the debit date of the debit.
-
-amount, consolidated FDP group, FDP account, FDP credit, tax advantage
-
-2004 No 35 s [MG 14(1)(d), (2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### FDP debits of consolidated FDP groups
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2017, by [section 241(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1519560"></a>
 
 #### OP 64 Consolidated FDPA payment of dividend
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP debit for the amount of an FDP credit attached to a dividend paid by a group company that is part of the group when the dividend is paid.
+- Section OP 64: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 2 (payment of dividend).
-
-**Debit date**
-
-(3) The debit date is the day the dividend is paid.
-
-amount, company, consolidated FDP group, dividend, FDP account, FDP credit, FDP debit, pay
-
-2004 No 35 s [MG 15(1)(a), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519562"></a>
 
 #### OP 65 Consolidated FDPA credit transfer by company
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP debit for the amount of an FDP credit attached to a dividend paid to a company if—
+- Section OP 65: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) at the time of payment, the company is a part of the consolidated FDP group; and
-- (b) the amount is shown in a credit transfer notice given by the company.
+</details>
 
-**Table reference**
-
-(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 3 (credit transfer notice).
-
-**Debit date**
-
-(3) The debit date is the day the dividend is paid.
-
-amount, consolidated FDP group, credit transfer notice, dividend, FDP credit, FDP debit, pay
-
-2004 No 35 s [MG 15(1)(ab), (2)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519564"></a>
 
 #### OP 66 Consolidated FDPA refund of FDP
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP debit for a refund of FDP paid to a group company that is part of the group when it derived the dividend giving rise to the payment of FDP and the refund. Subsection (2) overrides this subsection.
+- Section OP 66: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**No debit**
+</details>
 
-(2) A debit under subsection (1) does not arise if—
-
-- (a) the payment of FDP giving rise to the refund was made before an FDP debit arises under [section OP 73](#DLM1519578); and
-- (b) the debit for the refund is no more than the debit for loss of shareholder continuity.
-
-**Table references**
-
-(3) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 4 (refund of FDP). The FDP debit in subsection (2)(a) is referred to in table O22: FDP debits of consolidated FDP groups, row 11 (debit for loss of shareholder continuity).
-
-**Debit date**
-
-(4) The debit date is the day the refund is made.
-
-company, consolidated FDP group, dividend, FDP, FDP debit, pay, shareholder
-
-2004 No 35 s [MG 15(1)(d), (2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519566"></a>
 
 #### OP 67 Consolidated FDPA overpayment of FDP
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP debit for an overpayment of FDP that is—
+- Section OP 67: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) paid by a group company that is part of the group at the time it derived the dividend giving rise to the overpayment of FDP; and
-- (b) applied to pay an amount due under the Inland Revenue Acts.
+</details>
 
-**No debit**
-
-(2) Despite subsection (1), the debit does not include an overpayment of FDP to the extent to which it is—
-
-- (a) applied to satisfy a liability for FDP; or
-- (b) for a payment of FDP before an FDP debit arises under [section OP 73](#DLM1519578), no more than the debit for loss of shareholder continuity.
-
-**Table references**
-
-(3) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 5 (overpayment of FDP). The FDP debit in subsection (2)(b) is referred to in table O22: FDP debits of consolidated FDP groups, row 11 (debit for loss of shareholder continuity).
-
-**Debit date**
-
-(4) The debit date is the day the amount is applied.
-
-amount, company, consolidated FDP group, dividend, FDP, FDP debit, Inland Revenue Acts, pay, shareholder
-
-2004 No 35 s [MG 15(1)(1), (2)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519568"></a>
 
 #### OP 68 Consolidated FDPA refund of tax credit
 
-**Debit**
-
-(1) A consolidated FDP group has an FDP debit for the amount of a transfer or refund under [section LA 6(2)(d) or (e)](#DLM1517903) (Remaining refundable credits: PAYE, RWT, and certain other items) to the extent to which the amount transferred or refunded is a tax credit under [subpart LF](#DLM1518065) (Tax credits for FDP credits) relating to a dividend derived by a group company that is part of the group at the time it derives the dividend.
-
-**Table reference**
-
-(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 6 (refund of tax credit).
-
-**Debit date**
-
-(3) The debit date is the day the transfer or refund is made.
-
-company, consolidated FDP group, tax credit, dividend, FDP debit
-
-2004 No 35 s [MG 15(1)(e), (2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OP 68(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 466(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401044) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 68(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 466(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401044) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 68: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519570"></a>
 
 #### OP 69 Consolidated FDPA transfer to imputation credit account
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP debit for a tax year for an amount equal to a closing credit balance transferred under [section FM 29](#DLM1516709) (Treatment of credit balance in consolidated group’s FDP account) to the group’s imputation credit account.
+- Section OP 69: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 7 (transfer to imputation credit account).
-
-**Debit date**
-
-(3) The debit date is the last day of the tax year.
-
-amount, consolidated FDP group, FDP debit, imputation credit account, tax year
-
-2004 No 35 s [MG 15(1)(c), (2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519572"></a>
 
@@ -86102,100 +86037,49 @@ amount, consolidated FDP group, FDP debit, imputation credit account, tax year
 
 #### OP 71 Consolidated FDPA group company’s debit
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP debit for an amount to the extent to which it would, in the absence of subsection (2), give rise to—
+- Section OP 71: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) an FDP debit described in a row of table O4: FDP debits, in the FDP account of a group company; and
-- (b) an FDP debit that would create or increase a debit balance in the group company’s FDP account.
+</details>
 
-**Table reference**
-
-(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 9 (group company’s debit).
-
-**No debit for group company**
-
-(3) The amount referred to in subsection (1) does not give rise to an FDP debit in the group company’s account although otherwise eligible to be one.
-
-**Debit date**
-
-(4) The debit date is the day that would be the debit date for the amount in the absence of subsection (3).
-
-amount, company, consolidated FDP group, FDP account, FDP debit
-
-2004 No 35 ss [MG 15(1)(k), (2)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519576"></a>
 
 #### OP 72 Consolidated FDPA breach of FDP ratio
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP debit for a tax year for the amount of a debit that would arise under [section OC 22](#DLM1519008) (FDPA breach of FDP ratio) in the FDP account of a group company in the absence of [section OP 54(3)](#DLM1519538).
+- Section OP 72: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table references**
+</details>
 
-(2) The group’s FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 10 (breach of FDP ratio). The group company’s FDP debit in subsection (1) is referred to in table O4: FDP debits, row 11 (breach of FDP ratio).
-
-**Debit date**
-
-(3) The debit date is the last day of the tax year.
-
-amount, company, consolidated FDP group, FDP account, FDP debit, tax year
-
-2004 No 35 s [MG 15(1)(f), (2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519578"></a>
 
 #### OP 73 Consolidated FDPA debit for loss of shareholder continuity
 
-**Debit**
-
-(1) A consolidated FDP group has an FDP debit for the amount of an FDP credit retained in the group’s FDP account and unused at the time at which shareholder continuity is lost.
-
-**Table reference**
-
-(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 11 (debit for loss of shareholder continuity).
-
-**When debit arises**
-
-(3) The debit arises at the time shareholder continuity is lost.
-
-amount, consolidated FDP group, FDP account, FDP credit, FDP debit, shareholder
-
-2004 No 35 s [MG 15(1)(i), (2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section OP 73(1): amended (with effect on 1 April 2008), on 7 December 2009, by [section 97(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516274) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OP 73(3) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 97(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516274) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section OP 73(3): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 97(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516274) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section OP 73: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519580"></a>
 
 #### OP 74 Consolidated FDPA debit for policyholder base FDP credits
 
-**Debit**
-
-(1) A consolidated FDP group has an FDP debit for the amount of an FDP credit attached to a dividend derived by a group company, to the extent to which it is derived by a group company that is a life insurer and apportioned to that life insurer's policyholder base.
-
-**Table reference**
-
-(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 12 (debit for policyholder base FDP credits).
-
-**Debit date**
-
-(3) The debit date is the last day of the tax year.
-
-consolidated FDP group, FDP credit, FDP debit, life insurer, policyholder base, tax year
-
 <details><summary>Amendment history</summary>
 
-- Section OP 74: substituted, on 1 July 2010, by [section 467(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401046) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 74: repealed, on 1 April 2017, by [section 241(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832623) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519582"></a>
 
@@ -86213,91 +86097,39 @@ consolidated FDP group, FDP credit, FDP debit, life insurer, policyholder base, 
 
 #### OP 76 Consolidated FDPA tax advantage arrangement
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP debit for the amount of a debit for a tax advantage arrangement determined under [sections GB 35](#DLM1516997) and [GB 36](#DLM1517000) (which relate to imputation arrangements to obtain a tax advantage).
+- Section OP 76: repealed, on 1 April 2017, by [section 243](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832625) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 14 (tax advantage arrangement).
-
-**Debit date**
-
-(3) The debit date is the last day of the tax year in which the arrangement began.
-
-amount, arrangement, consolidated FDP group, FDP account, FDP debit, tax advantage, tax year
-
-2004 No 35 s [MG 15(1)(h), (2)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519586"></a>
 
 #### OP 77 Consolidated FDPA final balance
 
-**Debit**
+<details><summary>Amendment history</summary>
 
-(1) A consolidated FDP group has an FDP debit for a credit balance in the FDP account when the group stops being a consolidated FDP group.
+- Section OP 77: repealed, on 1 April 2017, by [section 243](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832625) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Table reference**
+</details>
 
-(2) The FDP debit in subsection (1) is referred to in table O22: FDP debits of consolidated FDP groups, row 15 (final balance).
-
-**Debit date**
-
-(3) The debit date is the day the group stops being a consolidated FDP group.
-
-consolidated FDP group, FDP account, FDP debit
-
-2004 No 35 s [MG 15(1)(j), (2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### Table O21: FDP credits of consolidated FDP groups
 
-| **Row** | **FDP credit** | **Credit date** | **Further defined** |
-| --- | --- | --- | --- |
-| 1 | Opening credit balance | 1 April | [section OA 7](#DLM1518661) |
-| 2 | *\[Repealed\]* |  |  |
-| 3 | *\[Repealed\]* |  |  |
-| 4 | FDP credit attached to dividend derived | day on which dividend is paid | [section OP 58](#DLM1519547) |
-| 5 | Credit of group company | set out in section OP 59 | [section OP 59](#DLM1519549) |
-| 6 | FDP credit attached to dividend and shown in credit transfer notice | day on which notice is given | [section OP 60](#DLM1519551) |
-| 7 | *\[Repealed\]* |  |  |
-| 8 | *\[Repealed\]* |  |  |
-| 9 | Reversal of debit for tax advantage arrangement | debit date for debit | [section OP 63](#DLM1519557) |
-
 <details><summary>Amendment history</summary>
 
-- Table O21 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 468(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401049) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O21 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 468(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401049) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O21 row 7: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 468(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401049) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O21 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 468(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401049) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Table O21: repealed, on 1 April 2017, by [section 244](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832626) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
 ### Table O22: FDP debits of consolidated FDP groups
 
-| **Row** | **FDP debit** | **Debit date** | **Further defined** |
-| --- | --- | --- | --- |
-| 1 | Opening debit balance | 1 April | [section OA 7](#DLM1518661) |
-| 2 | FDP credit attached to dividend paid by group company | day on which dividend is paid | [section OP 64](#DLM1519560) |
-| 3 | FDP credit attached to dividend and shown in credit transfer notice | day on which dividend is paid | [section OP 65](#DLM1519562) |
-| 4 | Refund of FDP | day of refund | [section OP 66](#DLM1519564) |
-| 5 | Overpaid FDP applied to satisfy amount other than FDP due under Inland Revenue Acts | day of application | [section OP 67](#DLM1519566) |
-| 6 | Refund of tax credit | day of refund | [section OP 68](#DLM1519568) |
-| 7 | Transfer of year-end credit balance to imputation credit account | 31 March | [section OP 69](#DLM1519570) |
-| 8 | *\[Repealed\]* |  |  |
-| 9 | Debit that would increase debit balance for group company | set out in section OP 71 | [section OP 71](#DLM1519574) |
-| 10 | Debit for breach of FDP ratio | 31 March | [section OP 72](#DLM1519576) |
-| 11 | Debit for loss of shareholder continuity | time of loss of continuity | [section OP 73](#DLM1519578) |
-| 12 | Debit for policyholder base FDP credits | 31 March | [section OP 74](#DLM1519580) |
-| 13 | *\[Repealed\]* |  |  |
-| 14 | Debit for tax advantage arrangement | last day of tax year in which arrangement began | [section OP 76](#DLM1519584) |
-| 15 | Credit balance when group stops being consolidated FDP group | days on which group stops being consolidated FDP group | [section OP 77](#DLM1519586) |
-
 <details><summary>Amendment history</summary>
 
-- Table O22 row 8: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 469(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401050) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O22 row 11: amended (with effect on 1 April 2008), on 7 December 2009, by [section 98](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516275) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Table O22 row 12: substituted, on 1 July 2010, by [section 469(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401050) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Table O22 row 13: repealed, on 30 March 2017, by [section 245](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832627) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Table O22: repealed, on 1 April 2017, by [section 246](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832628) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -86989,30 +86821,41 @@ ICA company, imputation credit account, imputation debit, income tax, pre-imputa
 
 <a id="DLM1519714"></a>
 
-#### OZ 3 Overpaid income tax or foreign dividend payment for pre-imputation income year
+#### OZ 3 Overpaid income tax for pre-imputation income year
 
 **Debit**
 
-(1) An ICA company has an imputation debit for an amount of overpaid income tax and foreign dividend payment (FDP) that is applied, when the company is not a foreign dividend payment account (FDPA) company, to satisfy the company’s income tax liability under [section BB 1](#DLM1512320) (Imposition of income tax) for a pre-imputation income year. Subsection (2) overrides this subsection.
+(1) An ICA company has an imputation debit for an amount of overpaid income tax that is applied to satisfy the company’s income tax liability under [section BB 1](#DLM1512320) (Imposition of income tax) for a pre-imputation income year. Subsection (2) overrides this section.
 
 **No debit**
 
-(2) The debit does not include an amount of overpaid income tax and FDP that is—
+(2) The debit does not include an amount of overpaid income tax that is—
 
 - (a) paid before an imputation debit under [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity); and
 - (b) no more than the debit for loss of shareholder continuity.
 
 **Table references**
 
-(3) The imputation debit in subsection (1) is referred to in table O2: imputation debits, row 11 (overpayment of income tax or FDP). The imputation debit in subsection (2)(a) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity).
+(3) The imputation debit in subsection (1) is referred to in table O2: imputation debits, row 11 (overpayment of income tax). The imputation debit in subsection (2)(a) is referred to in table O2: imputation debits, row 14 (debit for loss of shareholder continuity).
 
 **Debit date**
 
 (4) The debit date is the day the amount is applied.
 
-amount, company, FDP, FDPA company, ICA company, imputation credit account, imputation debit, income tax, income tax liability, pay, pre-imputation income year, shareholder
+amount, company, ICA company, imputation credit account, imputation debit, income tax, income tax liability, pay, pre-imputation income year, shareholder
 
 2004 No 35 s [ME 5(1)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OZ 3 heading: amended, on 1 April 2017, by [section 247(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832629) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 3(1): replaced, on 1 April 2017, by [section 247(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832629) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 3(2): amended, on 1 April 2017, by [section 247(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832629) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 3(3): amended, on 1 April 2017, by [section 247(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832629) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 3 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 247(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832629) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 3 list of defined terms **FDPA company**: repealed, on 1 April 2017, by [section 247(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832629) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1519716"></a>
 
@@ -87155,7 +86998,7 @@ income year
   - (iv) a reference to an imputation credit had been replaced by a reference to a Maori authority credit:
   - (v) a reference to a benchmark dividend had been replaced by a reference to a benchmark distribution:
   - (vi) a reference to an imputation ratio had been replaced by a reference to a Maori authority credit ratio:
-  - (vii) a reference to an FDP account or FDP credit or FDP ratio had been omitted:
+  - (vii) *\[Repealed\]*
 - (b) in [section OZ 8(2)](#DLM1632271), the reference to 30% had been replaced by a reference to 19.5%:
 - (c) in [section OZ 9](#DLM1632273),—
   - (i) in subsection (1)(b), the reference to [sections OB 61(4)](#DLM1518861) and [OC 28(4)](#DLM1519031) had been replaced by a reference to [section OK 20(3)](#DLM1519393):
@@ -87164,14 +87007,14 @@ income year
 - (d) in [section OZ 10](#DLM1632275),—
   - (i) in subsection (1)(b), a reference to a ratio of 28/72 had been replaced by a reference to a ratio of 17.5/82.5 and a reference to a ratio of 30/70 had been replaced by a reference to a ratio of 19.5/80.5:
   - (ii) subsection (1)(b)(ii) and (iii) were omitted:
-  - (iii) in subsection (2), the reference to [sections LE 8](#DLM1518056), [LE 9](#DLM1518058), [LF 6](#DLM1518088), and [LF 7](#DLM1518090) had been replaced by a reference to [section LO 3](#DLM1518271):
+  - (iii) in subsection (2), the reference to [section LE 8](#DLM1518056) had been replaced by a reference to [section LO 3](#DLM1518271):
   - (iv) in subsection (2), the reference to a ratio of 30/70 had been replaced by a reference to a ratio of 19.5/80.5:
 - (e) in [section OZ 11](#DLM1632277),—
   - (i) in subsection (1)(b)(i), the reference to a ratio of 28/72 had been replaced by a reference to a ratio of 17.5/82.5 and the reference to a ratio of 30/70 had been replaced by a reference to a ratio of 19.5/80.5:
   - (ii) subsection (1)(b)(ii) and (iii) had been omitted:
   - (iii) in subsection (1)(c), a reference to a new company tax rate person had been replaced by a reference to a Maori authority that uses a 17.5% basic tax rate for the 2011–12 income year or later income years:
   - (iv) in subsection (2), in the formula, the figure 0.28 had been replaced by the figure 17.5:
-  - (v) in subsection (3), the reference to [section LE 1(1)](#DLM1518026) or [LF 1(1)](#DLM1518066) had been replaced by a reference to [section LO 1(1)](#DLM1518261):
+  - (v) in subsection (3), the reference to [section LE 1(1)](#DLM1518026) had been replaced by a reference to [section LO 1(1)](#DLM1518261):
   - (vi) subsections (4) and (5) had been omitted:
 - (f) in [section OZ 13](#DLM1632285),—
   - (i) in subsection (1), the reference to the ratio of 28/72 had been replaced by a reference to a ratio of 17.5/82.5 and the reference to a ratio of 30/70 had been replaced by a reference to a ratio of 19.5/80.5:
@@ -87182,30 +87025,38 @@ benchmark distribution, income year, Maori authority, Maori authority credit, Ma
 <details><summary>Amendment history</summary>
 
 - Section OZ 7B: inserted (with effect on 1 October 2010), on 21 December 2010, by [section 120](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425646) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section OZ 7B(2)(a)(vii): repealed, on 1 April 2017, by [section 249(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832631) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 7B(2)(d)(iii): amended, on 1 April 2017, by [section 249(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832631) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 7B(2)(e)(v): amended, on 1 April 2017, by [section 249(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832631) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
 <a id="DLM1632271"></a>
 
-#### OZ 8 Attaching imputation credits and FDP credits: maximum permitted ratio
+#### OZ 8 Attaching imputation credits: maximum permitted ratio
 
 **When this section applies**
 
 (1) This section applies when—
 
 - (a) a company pays a dividend in the transitional period; and
-- (b) the company has a credit balance in its imputation credit account and FDP account from income, expenditure, memorandum account debits, credits, and balances, refunds, tax, tax credits, transfers, amounts withheld, or other items dealt with, arising, or calculated using an old company tax rate.
+- (b) the company has a credit balance in its imputation credit account from income, expenditure, memorandum account debits, credits, and balances, refunds, tax, tax credits, transfers, amounts withheld, or other items dealt with, arising, or calculated using an old company tax rate.
 
 **Rate applying for transitional period**
 
-(2) If the amount of the imputation credit or FDP credit attached to the dividend is limited by the maximum permitted ratio set out in [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios), the company may choose to treat the item **tax rate** in the formula in section OA 18(2) as 30%.
+(2) If the amount of the imputation credit attached to the dividend is limited by the maximum permitted ratio set out in [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios), the company may choose to treat the item **tax rate** in the formula in section OA 18(2) as 30%.
 
-amount, company, dividend, FDP account, FDP credit, imputation credit, imputation credit account, income, maximum permitted ratio, tax credit, tax year, transitional period
+amount, company, dividend, imputation credit, imputation credit account, income, maximum permitted ratio, tax credit, tax year, transitional period
 
 <details><summary>Amendment history</summary>
 
 - Section OZ 8: added, on 1 April 2008, by [section 520](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172868) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OZ 8 heading: amended, on 1 April 2017, by [section 250(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 8(1)(b): amended, on 1 April 2017, by [section 250(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 8(2): amended, on 1 April 2017, by [section 250(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 8(2): amended, on 1 October 2010, by [section 15](../2010/27-taxation-budget-measures-act-2010.md#DLM2981033) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 8 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 250(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 8 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 250(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832632) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 8 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by [section 119](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123537) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -87226,7 +87077,7 @@ amount, company, dividend, FDP account, FDP credit, imputation credit, imputatio
 
 **When ratio treated as same as ratio for benchmark dividend**
 
-(2) If, in the cases set out in subsection (3), the imputation ratio or FDP ratio of the later dividend is less than that of the relevant benchmark dividend, the ratio is treated as the same as that of the relevant benchmark dividend.
+(2) If, in the cases set out in subsection (3), the imputation ratio of the later dividend is less than that of the relevant benchmark dividend, the ratio is treated as the same as that of the relevant benchmark dividend.
 
 **Cases**
 
@@ -87235,56 +87086,60 @@ amount, company, dividend, FDP account, FDP credit, imputation credit, imputatio
 - (a) in the case of a benchmark dividend described in subsection (1)(c)(i), [section OZ 8](#DLM1632271) does not apply to the later dividend through the lack of a relevant credit balance described in section OZ 8(1)(b):
 - (b) in the case of a benchmark dividend described in subsection (1)(c)(ii), the later dividend has a ratio of 28/72.
 
-benchmark dividend, company, dividend, FDP ratio, imputation ratio, transitional period
+benchmark dividend, company, dividend, imputation ratio, transitional period
 
 <details><summary>Amendment history</summary>
 
 - Section OZ 9: added, on 1 April 2008, by [section 520](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172868) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OZ 9(1)(c)(ii): amended, on 1 October 2010, by [section 16(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981034) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 9(2): amended, on 1 April 2017, by [section 251(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832633) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 9(3)(b): amended, on 1 October 2010, by [section 16(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981034) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 9 list of defined terms **FDP ratio**: repealed, on 1 April 2017, by [section 251(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832633) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 9 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by [section 119](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123537) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
 <a id="DLM1632275"></a>
 
-#### OZ 10 Modifying ratios for imputation credits and FDP credits
+#### OZ 10 Modifying ratios for imputation credits
 
 **When this section applies**
 
 (1) This section applies when—
 
 - (a) a person derives a dividend in the period from 1 October 2010 to 31 March 2013; and
-- (b) the dividend and the imputation credits and FDP credits attached to the dividend, as applicable, have—
-  - (i) an imputation ratio greater than 28/72 and less than or equal to 30/70; or
-  - (ii) an FDP ratio greater than 28/72 and less than or equal to 30/70; or
-  - (iii) a combined imputation and FDP ratio greater than 28/72 and less than or equal to 30/70.
+- (b) the dividend and the imputation credits attached to the dividend, as applicable, have—
+  - (i) an imputation ratio greater than 28/72 and less than or equal to 30/70.
+  - (ii) *\[Repealed\]*
+  - (iii) *\[Repealed\]*
 
 **Ratio applying**
 
-(2) For the purposes of [sections LE 8](#DLM1518056), [LE 9](#DLM1518058), [LF 6](#DLM1518088), and [LF 7](#DLM1518090) (which relate to tax credits for imputation credits and FDP credits), if the amount of the imputation credit or FDP credit, as applicable, is limited by the maximum permitted ratio set out in [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios), the relevant ratio is treated as 30/70.
+(2) For the purposes of [section LE 8](#DLM1518056) (Application of imputation ratio), if the amount of the imputation credit is limited by the maximum permitted ratio set out in [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios), the ratio is treated as 30/70.
 
-combined imputation and FDP ratio, dividend, FDP credit, FDP ratio, imputation credit, imputation ratio, maximum permitted ratio, transitional period
+dividend, imputation credit, imputation ratio, maximum permitted ratio, transitional period
 
 <details><summary>Amendment history</summary>
 
 - Section OZ 10: added, on 1 April 2008, by [section 520](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172868) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OZ 10 heading: amended, on 1 April 2017, by [section 252(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 10(1)(a): amended, on 1 October 2010, by [section 17(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981035) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 10(1)(b): amended, on 1 April 2017, by [section 252(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 10(1)(b)(i): amended, on 1 April 2017, by [section 252(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 10(1)(b)(i): amended, on 1 October 2010, by [section 17(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981035) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 10(1)(b)(i): amended, on 1 October 2010, by [section 17(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981035) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 10(1)(b)(ii): amended, on 1 October 2010, by [section 17(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981035) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 10(1)(b)(ii): amended, on 1 October 2010, by [section 17(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981035) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 10(1)(b)(iii): amended, on 1 October 2010, by [section 17(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981035) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 10(1)(b)(iii): amended, on 1 October 2010, by [section 17(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981035) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 10(2): amended, on 1 October 2010, by [section 17(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981035) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 10(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 486(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401072) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OZ 10(1)(b)(ii): repealed, on 1 April 2017, by [section 252(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 10(1)(b)(iii): repealed, on 1 April 2017, by [section 252(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 10(2): replaced, on 1 April 2017, by [section 252(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 10 list of defined terms **combined imputation and FDP ratio**: repealed, on 1 April 2017, by [section 252(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 10 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 252(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 10 list of defined terms **FDP ratio**: repealed, on 1 April 2017, by [section 252(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 10 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by [section 119](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123537) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
 <a id="DLM1632277"></a>
 
-#### OZ 11 Tax credits for imputation credits and FDP credits
+#### OZ 11 Tax credits for imputation credits
 
 **When this section applies**
 
@@ -87293,47 +87148,54 @@ combined imputation and FDP ratio, dividend, FDP credit, FDP ratio, imputation c
 - (a) a person—
   - (i) derives a dividend in the transitional period, if the person is a new company tax rate person that is not a multi-rate PIE:
   - (ii) derives a dividend in the period from 1 October 2010 to 31 March 2013, if the person is a new company tax rate person that is a multi-rate PIE; and
-- (b) the dividend, and the imputation credits and FDP credits attached to the dividend, as applicable, have—
-  - (i) an imputation ratio greater than 28/72 and less than or equal to 30/70; or
-  - (ii) an FDP ratio greater than 28/72 and less than or equal to 30/70; or
-  - (iii) a combined imputation and FDP ratio greater than 28/72 and less than or equal to 30/70; and
+- (b) the dividend, and the imputation credits attached to the dividend, have—
+  - (i) an imputation ratio greater than 28/72 and less than or equal to 30/70; and
+  - (ii) *\[Repealed\]*
+  - (iii) *\[Repealed\]*
 - (c) the person is a new company tax rate person in the period for the dividend.
 
-**Imputation ratio and FDP ratio**
+**Imputation ratio**
 
-(2) For a ratio described in subsection (1)(b)(i) or (ii), the amount of the tax credit that the person has is calculated using the formula—
+(2) For a ratio described in subsection (1)(b)(i), the amount of the tax credit that the person has is calculated using the formula—
 
 dividend and credits × 0.28.
 
 **Definition of item in formula**
 
-(3) In the formula in subsection (2), **dividend and credits** is the amount of the imputation credit or FDP credit, as applicable, included in the person's assessable income for the purposes of [section LE 1(1)](#DLM1518026) or [LF 1(1)](#DLM1518066) (which relate to tax credits for imputation credits and FDP credits), together with the amount of dividend to which the relevant credit is attached.
+(3) In the formula in subsection (2), **dividend and credits** is the amount of the imputation credit included in the person’s assessable income for the purposes of [section LE 1(1)](#DLM1518026) (Tax credits for imputation credits), together with the amount of dividend to which the credit is attached.
 
 **Combined imputation and FDP ratio**
 
-(4) For a ratio described in subsection (1)(b)(iii), the total amount of tax credit that the person has is calculated using the formula—
-
-dividend and credits × 0.28.
+(4) *\[Repealed\]*
 
 **Definition of item in formula**
 
-(5) In the formula in subsection (4), **dividend and credits** is the total amount of the imputation credit and FDP credit included in the person's assessable income for the purposes of [sections LE 1(1)](#DLM1518026) and [LF 1(1)](#DLM1518066), together with the amount of the dividend to which the credits are attached. For the purposes of the calculation of the total tax credit, imputation credits are reduced before FDP credits.
+(5) *\[Repealed\]*
 
-amount, assessable income, basic tax rate, combined imputation and FDP ratio, dividend, FDP credit, FDP ratio, imputation credit, imputation ratio, multi-rate PIE, new company tax rate person, tax credit, total tax credit, transitional period
+amount, assessable income, basic tax rate, dividend, imputation credit, imputation ratio, multi-rate PIE, new company tax rate person, tax credit, total tax credit, transitional period
 
 <details><summary>Amendment history</summary>
 
 - Section OZ 11: added, on 1 April 2008, by [section 520](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172868) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OZ 11 heading: amended, on 1 April 2017, by [section 253(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11(1)(a): substituted, on 1 October 2010, by [section 18(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)(b): amended, on 1 April 2017, by [section 253(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 11(1)(b)(i): amended, on 1 April 2017, by [section 253(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11(1)(b)(i): amended, on 1 October 2010, by [section 18(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(i): amended, on 1 October 2010, by [section 18(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(ii): amended, on 1 October 2010, by [section 18(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(ii): amended, on 1 October 2010, by [section 18(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(iii): amended, on 1 October 2010, by [section 18(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(1)(b)(iii): amended, on 1 October 2010, by [section 18(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(1)(b)(ii): repealed, on 1 April 2017, by [section 253(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 11(1)(b)(iii): repealed, on 1 April 2017, by [section 253(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11(1)(c): amended, on 1 October 2010, by [section 18(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(2) heading: amended, on 1 April 2017, by [section 253(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 11(2): amended, on 1 April 2017, by [section 253(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11(2) formula: amended, on 1 October 2010, by [section 18(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 11(4) formula: amended, on 1 October 2010, by [section 18(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 11(3): replaced, on 1 April 2017, by [section 253(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 11(4) heading: repealed, on 1 April 2017, pursuant to [section 253(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 11(4): repealed, on 1 April 2017, by [section 253(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 11(5) heading: repealed, on 1 April 2017, pursuant to [section 253(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 11(5): repealed, on 1 April 2017, by [section 253(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 11 list of defined terms **combined imputation and FDP ratio**: repealed, on 1 April 2017, by [section 253(11)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 11 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 253(11)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OZ 11 list of defined terms **FDP ratio**: repealed, on 1 April 2017, by [section 253(11)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832635) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 11 list of defined terms **multi-rate PIE**: inserted, on 1 October 2010, by [section 18(6)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11 list of defined terms **new company tax rate person**: inserted, on 1 October 2010, by [section 18(6)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981036) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 11 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by [section 119](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123537) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -87350,7 +87212,7 @@ amount, assessable income, basic tax rate, combined imputation and FDP ratio, di
 
 - (a) a company pays or derives a dividend with an imputation credit attached in the transitional period; and
 - (b) the dividend and imputation credit, to the extent to which, in the absence of [subpart LP](#DLM1518277) (Tax credits for supplementary dividends),—
-  - (i) the combined imputation and FDP ratio is greater than 28/72 and less than or equal to 30/70; or
+  - (i) *\[Repealed\]*
   - (ii) the imputation ratio is greater than 28/72 and less than or equal to 30/70; and
 - (c) [section LP 2(1)](#DLM1518282) (Tax credits for supplementary dividends) applies to the company, or the company is a supplementary dividend holding company.
 
@@ -87364,19 +87226,18 @@ amount, assessable income, basic tax rate, combined imputation and FDP ratio, di
 
 **Benchmark calculations**
 
-(4) In the application of [sections GB 35](#DLM1516997), [GB 36](#DLM1517000), [OA 18](#DLM1518689), [OB 60](#DLM1518852), [OB 61](#DLM1518861), [OC 28](#DLM1519031) (which relate to imputation and FDP credit ratios) under [section LP 5](#DLM1518300) (Application of benchmark dividend rules and imputation credit ratio), the provisions apply using the ratio 30/70 and the old company tax rates.
+(4) In the application of [sections GB 35](#DLM1516997), [GB 36](#DLM1517000), [OA 18](#DLM1518689), [OB 60](#DLM1518852), [OB 61](#DLM1518861) (which relate to imputation credit ratios) under [section LP 5](#DLM1518300) (Application of benchmark dividend rules and imputation credit ratio), the provisions apply using the ratio 30/70 and the old company tax rates.
 
 **Relationship with exempt income rules**
 
 (5) If the company derives a dividend to which this section applies, item **tax rate** in the formula in [section LP 8(2)](#DLM1518308) (Relationship with exempt income rules) is treated as 30%, to the extent to which a part of the supplementary dividend was calculated as described in subsection (2) or (3).
 
-amount, combined imputation and FDP ratio, company, dividend, imputation credit, imputation ratio, non-resident, pay, supplementary dividend, supplementary dividend holding company, tax credit, transitional period
+amount, company, dividend, imputation credit, imputation ratio, non-resident, pay, supplementary dividend, supplementary dividend holding company, tax credit, transitional period
 
 <details><summary>Amendment history</summary>
 
 - Section OZ 12: added, on 1 April 2008, by [section 520](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172868) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OZ 12(1)(b)(i): amended, on 1 October 2010, by [section 19(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981037) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section OZ 12(1)(b)(i): amended, on 1 October 2010, by [section 19(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981037) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 12(1)(b)(i): repealed, on 1 April 2017, by [section 254(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832636) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 12(1)(b)(ii): amended, on 1 October 2010, by [section 19(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981037) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(1)(b)(ii): amended, on 1 October 2010, by [section 19(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981037) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(2): amended, on 1 October 2010, by [section 111(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186438) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -87387,8 +87248,10 @@ amount, combined imputation and FDP ratio, company, dividend, imputation credit,
 - Section OZ 12(3): amended, on 1 October 2010, by [section 19(3)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981037) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(3): amended, on 1 October 2010, by [section 19(3)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981037) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(3): amended (with effect from 1 April 2008), on 29 May 2008, by [section 37(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328078) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section OZ 12(4): amended, on 1 April 2017, by [section 254(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832636) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 12(4): amended, on 1 October 2010, by [section 19(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981037) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 12(5): amended, on 1 October 2010, by [section 19(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981037) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 12 list of defined terms **combined imputation and FDP ratio**: repealed, on 1 April 2017, by [section 254(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832636) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OZ 12 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by [section 119](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123537) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -88085,7 +87948,7 @@ amount of tax, Commissioner, emigrating company, non-resident passive income, pa
 (1) This section applies for a person (the **payer**) and the withholding of an amount of tax that is more than the amount required to be withheld and paid under this Part (the **excess amount**) or an amount mistakenly paid, when—
 
 - (a) the payer withholds and pays to the Commissioner an excess amount of RWT or NRWT:
-- (b) the payer pays FDP of an excess amount:
+- (b) *\[Repealed\]*
 - (c) a PAYE intermediary pays an amount of tax for an employer through an error, or when the payment is not funded by the employer, as described in [section RM 7](#DLM1520426) (Refunds to PAYE intermediaries):
 - (d) the result of a calculation for FBT made by an employer under [sections RD 50 to RD 53](#DLM1520086) (which relate to attributed benefits and non-attributed benefits) is negative.
 
@@ -88093,9 +87956,16 @@ amount of tax, Commissioner, emigrating company, non-resident passive income, pa
 
 (2) The Commissioner must refund the excess amount to the payer.
 
-amount, amount of tax, Commissioner, employer, FBT, FDP, NRWT, pay, PAYE intermediary, RWT
+amount, amount of tax, Commissioner, employer, FBT, NRWT, pay, PAYE intermediary, RWT
 
 2004 No 35 ss [NBA 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 10(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RA 19(1)(b): repealed, on 1 April 2017, by [section 257(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832639) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RA 19 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 257(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832639) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 ### Amalgamations
 
@@ -88758,7 +88628,7 @@ amount, corresponding income year, final instalment, GST, GST ratio, initial pro
 
 | **Categories**: ordinary | **Variables** | **Method** | **Instalments** | **Instalment dates** | **Calculation** | **Interest, penalties** |
 | --- | --- | --- | --- | --- | --- | --- |
-| Standard [RC 5(2), (3)](#DLM1519810) |  | [RC 6](#DLM1519812) | 3: [RC 9(3)](#DLM1519822) | B, D, F | [RC 10](#DLM1519824) | [120KE(1), (2)](../1994/166-tax-administration-act-1994.md#DLM355315) |
+| Standard [RC 5(2), (3)](#DLM1519810) |  | [RC 6](#DLM1519812) | 3: [RC 9(3)](#DLM1519822) | B, D, F | [RC 10](#DLM1519824) | [120KBB](../1994/166-tax-administration-act-1994.md#DLM7227374), [120KE(1), (2)](../1994/166-tax-administration-act-1994.md#DLM355315) |
 | Estimation [RC 5(5)](#DLM1519810) |  | [RC 7](#DLM1519814) | 3: [RC 9(3)](#DLM1519822) | B, D, F | [RC 10](#DLM1519824) | [120KB](../1994/166-tax-administration-act-1994.md#DLM355312) |
 | GST ratio [RC 5(6)](#DLM1519810) | 1 month | [RC 8](#DLM1519816) | 6: [RC 9(6)](#DLM1519822) | A to F | [RC 11](#DLM1519833) | [120KE(3)](../1994/166-tax-administration-act-1994.md#DLM355315), [139C](../1994/166-tax-administration-act-1994.md#DLM356158) |
 |  | 2 month | [RC 8](#DLM1519816) | 6: [RC 9(6)](#DLM1519822) | A to F | [RC 11](#DLM1519833) | [120KE(3)](../1994/166-tax-administration-act-1994.md#DLM355315), [139C](../1994/166-tax-administration-act-1994.md#DLM356158) |
@@ -88774,6 +88644,12 @@ amount, corresponding income year, final instalment, GST, GST ratio, initial pro
 |  |
 | --- |
 | Note: references in the last column are to sections of the Tax Administration Act 1994. |
+
+<details><summary>Amendment history</summary>
+
+- Table R1: amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 85(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912592) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1519824"></a>
 
@@ -89920,7 +89796,7 @@ employer, PAYE income payment, PAYE rules
 - (b) does not include—
   - (i) an amount attributed under [section GB 29](#DLM1516979) (Attribution rule: calculation):
   - (ii) an amount paid to a shareholder-employee in the circumstances set out in [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994):
-  - (iii) an amount paid or benefit provided, by a person (the **claimant**) who receives a personal service rehabilitation payment from which an amount of tax has been withheld at the rate specified in schedule 4, [part I](#DLM1755805) (Rates of tax for schedular payments) or under [section RD 18](#DLM1519978) (Schedular payments without notification), to another person for providing a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in [section YA 1](#DLM1520575) (Definitions).
+  - (iii) an amount paid or benefit provided, by a person (the **claimant**), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at a rate specified in [section RD 10B](#DLM7273014).
 
 **When subsections (3) and (4) apply: close companies and some others**
 
@@ -89945,8 +89821,7 @@ amount, annual gross income, Commissioner, employee, extra pay, income, income y
 <details><summary>Amendment history</summary>
 
 - Section RD 3(1)(b)(ii): amended, on 30 March 2017, by [section 260(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030455) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section RD 3(1)(b)(iii): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 503(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178694) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 3(1)(b)(iii): added, on 1 July 2008, by [section 539](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172918) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 3(1)(b)(iii): replaced, on 1 April 2017, by [section 86](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912598) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 3(2) heading: amended (with effect on 1 April 2008), on 30 March 2017, by [section 259(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832641) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RD 3(2) heading: repealed, on 30 March 2017, pursuant to [section 260(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030455) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RD 3(2): amended (with effect on 1 April 2008), on 30 March 2017, by [section 259(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832641) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -90193,10 +90068,11 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
   - (ii) a pension:
   - (iii) a retiring or other allowance:
   - (iv) an annuity.
+- (d) a benefit under [section CE 2(2) and (4)](#DLM1512781) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under [section RD 7B](#DLM7269557).
 
 **Value or amount included in salary or wages**
 
-(2) The value of the benefit or amount of the payment is treated as—
+(2) For the purposes of subsection (1)(a) to (c), the value of the benefit or amount of the payment is treated as—
 
 - (a) accruing from day to day; and
 - (b) included in the employee’s salary or wages for the pay period or, as applicable, as part of their salary or wages for the pay period.
@@ -90205,19 +90081,31 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 
 (3) If the employee receives the benefit otherwise than in cash, the value is treated as paid—
 
-- (a) for a benefit that constitutes the only salary or wages of the employee, on the last day of the pay period; or
-- (b) for all other benefits, when the last amount of salary or wages for the pay period is paid.
+- (a) for a benefit referred to in subsection (1)(d),—
+  - (i) for an employer described in [section CE 2(10)](#DLM1512781) (Value and timing of benefits under share purchase agreements), on the first day of the PAYE income payment form period in which the employee derives the benefit under section CE 2(11) (Value and timing of benefits under share purchase agreements); or
+  - (ii) for employers not described in [section CE 2(10)](#DLM1512781), on the date the benefit vests in the employee:
+- (ab) *\[Repealed\]*
+- (b) for a benefit referred to in subsection (1)(a) to (c) that constitutes the only salary or wages of the employee, on the last day of the pay period:
+- (c) for a benefit that paragraphs (a) and (b) do not apply to, when the last amount of salary or wages for the pay period is paid.
 
-accommodation, employee, employment, pay, pay period, salary or wages
+accommodation, amount, employee, employer, employment, pay, pay period, PAYE income payment form period, salary or wages, share purchase agreement
 
 2004 No 35 s [NC 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section RD 6(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 505(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401084) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 6(1)(a): amended, on 1 April 2015, by [section 139](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736145) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section RD 6(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 505(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401084) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 6(1)(d): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6(2): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6(3)(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6(3)(ab): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6(3)(ab): repealed, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6(3)(b): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6(3)(c): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 6 list of defined terms **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 505(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401084) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 6 list of defined terms **amount**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6 list of defined terms **employer**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6 list of defined terms **PAYE income payment form period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6 list of defined terms **share purchase agreement**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -90239,6 +90127,7 @@ accommodation, employee, employment, pay, pay period, salary or wages
   - (ii) as a redundancy payment; or
   - (iii) when the person retires from employment; or
   - (iv) as a result of a retrospective increase in salary or wages, but only to the extent described in subsection (2); and
+- (bb) includes a benefit under [section CE 2(2) or (4)](#DLM1512781) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under [section RD 7B](#DLM7269557) to withhold an amount of tax; and
 - (c) includes an amount of income that a person derives under [section CE 9](#DLM1512805) (Restrictive covenants) or [CE 10](#DLM1512809) (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
 - (d) does not include a payment of exempt income.
 
@@ -90249,9 +90138,48 @@ accommodation, employee, employment, pay, pay period, salary or wages
 - (a) it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
 - (b) when a week ends with a Saturday, the total of the increase for the week, and of the salary or wages for the week excluding the increase, and of any other salary or wages that the person earns for the week, is more than $4.
 
-amount, employment, exempt income, income, pay, pay period, salary or wages
+amount, amount of tax, employment, exempt income, income, pay, pay period, salary or wages
 
 2004 No 35 s [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “extra pay”
+
+<details><summary>Amendment history</summary>
+
+- Section RD 7(1)(bb): inserted, on 1 April 2017, by [section 56(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065) (and see [section 56(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7 list of defined terms **amount of tax**: inserted, on 1 April 2017, by [section 56(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
+<a id="DLM7269557"></a>
+
+#### RD 7B Treatment of certain benefits under employee share agreements
+
+**When this section applies**
+
+(1) This section applies, for an employee or a former employee, when—
+
+- (a) an employer has a share purchase agreement that applies for a class of their employees; and
+- (b) the employee who is a member of the class receives a benefit described in [section CE 2(2) or (4)](#DLM1512781) (Value and timing of benefits under share purchase agreements) in relation to the agreement.
+
+**What this section does not apply to**
+
+(2) This section does not apply to a benefit arising under a share purchase scheme approved by the Commissioner on meeting the criteria set out in [sections DC 13](#DLM1513791) and [DC 14](#DLM1513793) (which relate to loans to employees under share purchase schemes).
+
+**Withholding amounts of tax**
+
+(3) The employer may choose, in relation to the share purchase agreement, to withhold and pay an amount of tax for the benefit. The employer makes the election by—
+
+- (a) calculating the amount of tax that must be withheld and paying the amount to the Commissioner as described in [section RD 4(1)](#DLM1519944); and
+- (b) including the amount of the benefit in their employer monthly schedule under [section RD 22(1)](#DLM1519988); and
+- (c) making the disclosure referred to in paragraph (b) within the time required under [section RD 6(3)(a)](#DLM1519950).
+
+amount, amount of tax, associated person, Commissioner, employee, employer, employer monthly schedule, employment income, extra pay, pay, share purchase agreement, share purchase scheme, tax
+
+<details><summary>Amendment history</summary>
+
+- Section RD 7B: inserted, on 1 April 2017, by [section 57(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516066) (and see [section 57(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516066)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7B(3)(c): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 88(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912600) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1519955"></a>
 
@@ -90262,12 +90190,12 @@ amount, employment, exempt income, income, pay, pay period, salary or wages
 (1) A **schedular payment**—
 
 - (a) means—
-  - (i) a payment of a class set out in [schedule 4](#DLM1523257) (Rates of tax for schedular payments); and
+  - (i) a payment of a class set out in [schedule 4](#DLM1523257) (Standard rates of tax for schedular payments); and
   - (ii) in relation to a sale, the net amount paid after subtracting from the purchase price all commission, insurance, freight, classing charges and other expenses incurred by the seller in connection with the sale; and
 - (b) does not include—
   - (i) salary or wages; or
   - (ii) an extra pay; or
-  - (iii) a payment for services provided by a public authority, a local authority, a Maori authority, or a company, other than a non-resident contractor, a non-resident entertainer, or an agricultural, horticultural, or viticultural company; or
+  - (iii) a payment for services provided by a public authority, a local authority, a Maori authority, or a company, other than a non-resident contractor, a non-resident entertainer, a company in relation to a payment described in [schedule 4](#DLM1523257), part J or part W, or an agricultural, horticultural, or viticultural company; or
   - (iv) a payment covered by an exemption certificate provided under [section 24M](../1994/166-tax-administration-act-1994.md#DLM1252627) of the Tax Administration Act 1994; or
   - (v) a payment for services provided by a non-resident contractor who has full relief from tax under a double tax agreement, and is present in New Zealand for 92 or fewer days in a 12-month period; or
   - (vi) a contract payment for a contract activity or service of a non-resident contractor when the total amount paid for those activities to the contractor or another person on their behalf is $15,000 or less in a 12-month period.
@@ -90286,6 +90214,8 @@ agricultural, horticultural, or viticultural company, amount, amount of tax, Com
 
 <details><summary>Amendment history</summary>
 
+- Section RD 8(1)(a)(i): amended, on 1 April 2017, by [section 89(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912601) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 8(1)(b)(iii): amended, on 1 April 2017, by [section 89(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912601) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 8(1)(b)(v): amended (with effect on 1 April 2008), on 6 October 2009, by [section 506](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401085) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -90326,7 +90256,7 @@ amount of tax, pay, PAYE income payment
 
 (3) The amount of tax for a schedular payment is determined—
 
-- (a) at the relevant rate set out in [schedule 4](#DLM1523257) (Rates of tax for schedular payments); and
+- (a) under [section RD 10B](#DLM7273014); and
 - (b) on the basis of the gross amount of the payment, other than GST, whether—
   - (i) some or all of the payment is income; and
   - (ii) the full income tax liability lies with the person receiving the payment, or lies partly with an employee or subcontractor of the person.
@@ -90346,7 +90276,47 @@ amount, amount of tax, Commissioner, employee, employer, extra pay, gross, incom
 - Section RD 10(2)(c): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 10(2B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 103(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226577) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 10(3)(a): replaced, on 1 April 2017, by [section 90](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912602) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 10(3)(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 124(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933103) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM7273014"></a>
+
+#### RD 10B Amounts of tax for schedular payments
+
+**When this section applies**
+
+(1) This section applies to determine the amount of tax for a schedular payment for the purposes of [section RD 10(3)(a)](#DLM1519961).
+
+**Rate when no notification**
+
+(2) The person making the schedular payment must withhold, as tax,—
+
+- (a) 45% of the schedular payment, if the person has not been notified of the payee’s name and tax file number under [section 24L](../1994/166-tax-administration-act-1994.md#DLM1253929) of the Tax Administration Act 1994 and paragraph (b) does not apply:
+- (b) 20% of the schedular payment, if the person has not been notified of the payee’s name and tax file number under [section 24L](../1994/166-tax-administration-act-1994.md#DLM1253929) of the Tax Administration Act 1994 and the payee is a company that is a non-resident contractor.
+
+**Basic rates**
+
+(3) If the person making the schedular payment has been notified of the payee’s name and tax file number under [section 24L](../1994/166-tax-administration-act-1994.md#DLM1253929) of the Tax Administration Act 1994, the tax rate that applies to a schedular payment is—
+
+- (a) the payee’s elected rate under [section 24LB](../1994/166-tax-administration-act-1994.md#DLM7227330) of the Tax Administration Act 1994, if the payee chooses an elected rate under that section and paragraph (c) of this subsection does not apply:
+- (b) the relevant rate set out in [schedule 4](#DLM1523257) (Standard rates of tax for schedular payments), if the payee does not choose an elected rate under [section 24LB](../1994/166-tax-administration-act-1994.md#DLM7227330) of the Tax Administration Act 1994 and paragraph (c) of this subsection does not apply:
+- (c) if the Commissioner has provided the payee with a special tax rate certificate under [section 24N](../1994/166-tax-administration-act-1994.md#DLM1252629) of the Tax Administration Act 1994, the tax rate set out in the certificate.
+
+**Commissioner prescribed tax rate and deduction amount**
+
+(4) Despite subsection (3), if the person making the schedular payment has been notified of an applicable tax rate prescribed by the Commissioner under [section 24LC(1)](../1994/166-tax-administration-act-1994.md#DLM7227331) of the Tax Administration Act 1994, the person must use that prescribed and notified tax rate for the payment. The person must also deduct or extract from schedular payments payable to the payee, the amount prescribed under section 24LC(3) of that Act and pay it to the Commissioner.
+
+**Non-resident entertainer rate**
+
+(5) Despite subsections (2), (3), and (4), the tax rate, if the payee is a non-resident entertainer, is 0.20.
+
+amount of tax, company, non-resident contractor, non-resident entertainer, notify, pay, schedular payment, tax, tax file number
+
+<details><summary>Amendment history</summary>
+
+- Section RD 10B: inserted, on 1 April 2017, by [section 91](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912603) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -90623,39 +90593,13 @@ amount, amount of tax, employee, extra pay, notify, pay, PAYE income payment
 
 #### RD 18 Schedular payments without notification
 
-**When this section applies**
-
-(1) This section applies when a person makes a schedular payment but the notification required under [section 24L](../1994/166-tax-administration-act-1994.md#DLM1253929) of the Tax Administration Act 1994 has not been provided to them.
-
-**When this section does not apply**
-
-(2) This section does not apply when a person other than a company incorporates a company to obtain a reduction in an amount of tax for a schedular payment.
-
-**Additional amount of tax**
-
-(3) The person must withhold, in addition to the amount calculated under [section RD 10(3)](#DLM1519961), an amount of tax for the schedular payment determined as follows:
-
-- (a) 5% of the amount of the schedular payment if—
-  - (i) the person receiving the payment is a company that is a non-resident contractor; and
-  - (ii) the non-resident contractor receives the payment other than as a result of a choice that is made for the purposes that include a purpose of defeating the intent and application of paragraph (b):
-- (b) 15% of the amount of the schedular payment in all other cases.
-
-**Non-application to non-resident entertainers**
-
-(4) This section does not apply if the schedular payment is made to a non-resident entertainer.
-
-amount, amount of tax, company, non-resident contractor, non-resident entertainer, notify, pay, schedular payment
-
-2004 No 35 s [NC 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section RD 18(3) heading: substituted (with effect on 1 April 2008) on 6 October 2009, by [section 512(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401090) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 18(3): substituted (with effect on 1 April 2008) on 6 October 2009, by [section 512(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401090) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 18(4) heading: added (with effect on 1 April 2008) on 6 October 2009, by [section 512(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401090) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 18(4): added (with effect on 1 April 2008) on 6 October 2009, by [section 512(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401090) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 18: repealed, on 1 April 2017, by [section 92](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912606) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1519980"></a>
 
@@ -92141,7 +92085,7 @@ amount, employee, employer, FBT, fringe benefit, pay, quarter, tax year
 
 (1) This section applies in an income year when an employer that is a close company provides a fringe benefit to a shareholder-employee if, in the preceding income year,—
 
-- (a) the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes) for the tax year, as modified by [section RA 20(2)](#DLM1519776) (Amalgamation of companies), were no more than $500,000; or
+- (a) the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes) for the tax year, as modified by [section RA 20(2)](#DLM1519776) (Amalgamation of companies), were no more than $1,000,000; or
 - (b) the only benefit provided by the employer was a fringe benefit—
   - (i) arising under [section CX 6(1)](#DLM1513342) (Private use of motor vehicle); and
   - (ii) limited to making available to shareholder-employees 1 vehicle or 2 vehicles for their private use; or
@@ -92181,8 +92125,8 @@ amount of tax, ask, business, close company, Commissioner, employee, employer, e
 
 - Section RD 60(1): substituted, on 1 April 2009, by [section 18(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825918) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 60(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 517(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 60(1)(a): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 93(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912607) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 60(1)(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 86(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166031) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section RD 60(1)(a): amended (with effect on 1 April 2009), on 6 October 2009, by [section 517(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60(2): amended, on 2 June 2016, by [section 59(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516070) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 60(2)(b): amended, on 1 April 2009, by [section 18(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825918) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 60(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 69(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981126) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -92204,7 +92148,7 @@ amount of tax, ask, business, close company, Commissioner, employee, employer, e
 
 (1) This section applies when an employer provides a fringe benefit to an employee who is not a shareholder-employee in a tax year if, for the preceding tax year,—
 
-- (a) the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes) for the tax year were no more than $500,000; or
+- (a) the gross amounts of tax for both PAYE income payments and employer's superannuation cash contributions withheld under [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes) for the tax year were no more than $1,000,000; or
 - (b) the employer did not employ any employees.
 
 **Annual basis**
@@ -92240,8 +92184,7 @@ amount of tax, ask, business, Commissioner, employee, employer, employer's super
 <details><summary>Amendment history</summary>
 
 - Section RD 61(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 518(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 61(1)(a): amended (with effect on 1 April 2009), on 6 October 2009, by [section 518(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RD 61(1)(a): amended, on 1 April 2009, by [section 19](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825919) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 61(1)(a): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 94(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912608) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 61(2): amended, on 2 June 2016, by [section 60(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516071) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 61(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 70(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981127) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 61(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 70(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981127) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -92698,10 +92641,12 @@ amount, pay, resident passive income, RWT rules
 - (d) a dividend derived by a person who holds an RWT exemption certificate issued under [section RE 27](#DLM1520294):
 - (e) a dividend that is non-resident passive income:
 - (f) a dividend derived by a non-resident other than a dividend that has a source in New Zealand:
+- (fb) a dividend paid by a company and derived by another company, if the dividend is fully imputed and the paying company chooses to exclude the dividend from being resident passive income:
 - (g) a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment:
+- (gb) an amount treated as a dividend under [section CB 32C](#DLM3683701) (Dividend income for first year of look-through company):
 - (h) a dividend that is excluded income under [section CX 50B](#DLM1618725) (Contributions to retirement savings schemes) or would be excluded income under that section in the absence of subsection (2)(a) and (b):
 - (i) a dividend other than a non-cash dividend that—
-  - (i) has an imputation ratio, FDP ratio, or combined imputation and FDP ratio of 30/70 or more; and
+  - (i) has an imputation ratio of 30/70 or more; and
   - (ii) is paid by a unit trust or group investment fund (or RWT proxy on their behalf) that has not withheld RWT from any earlier dividend:
 - (j) a dividend treated as derived by a person under [section GB 1(3)](#DLM1516871) (Arrangements involving dividend stripping).
 
@@ -92717,7 +92662,7 @@ amount, pay, resident passive income, RWT rules
 
 (8) The RWT substitution payment is treated as an amount of resident passive income that is beneficiary income, with the same nature as the RPI beneficiary income. There is no liability or obligation to withhold RWT in relation to the RWT substitution payment.
 
-amount, beneficiary, beneficiary income, building society, combined imputation and FDP ratio, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, FDP ratio, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT exemption certificate, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share
+amount, beneficiary, beneficiary income, building society, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, fully imputed, group investment fund, group of companies, imputation ratio, inflation-indexed instrument, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT exemption certificate, RWT proxy, RWT substitution payment, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share
 
 2004 No 35 s [NF 1(2), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -92732,9 +92677,12 @@ amount, beneficiary, beneficiary income, building society, combined imputation a
 - Section RE 2(5)(bb): inserted (with effect from 1 April 2008), on 29 May 2008, by [section 44(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328085) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2(5)(c): repealed (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 146(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691368) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 2(5)(f): amended, on 21 December 2010, by [section 129(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123542) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section RE 2(5)(fb): inserted, on 1 April 2017, by [section 265(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 2(5)(g): amended, on 1 April 2008, by [section 542(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2(5)(gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 265(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 2(5)(h): added, on 1 April 2008, by [section 542(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(5)(i): added, on 1 April 2008, by [section 542(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2(5)(i)(i): replaced, on 1 April 2017, by [section 265(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 2(5)(j): added (with effect on 1 April 2008), on 7 December 2009, by [section 106(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516280) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 2(7) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by [section 124(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945124) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RE 2(7): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by [section 124(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945124) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -92742,10 +92690,11 @@ amount, beneficiary, beneficiary income, building society, combined imputation a
 - Section RE 2(8): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years if the trustee has taken a tax position in a tax return that is consistent with subsection (1)), by [section 124(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945124) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RE 2 list of defined terms **attributed repatriation**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RE 2 list of defined terms **beneficiary**: inserted (with effect on 1 April 2008), on 29 August 2011, by [section 124(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945124) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section RE 2 list of defined terms **combined imputation and FDP ratio**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms **combined imputation and FDP ratio**: repealed, on 1 April 2017, by [section 265(4)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 2 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 129(2)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123542) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RE 2 list of defined terms **excluded income**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RE 2 list of defined terms **FDP ratio**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms **FDP ratio**: repealed, on 1 April 2017, by [section 265(4)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 2 list of defined terms **fully imputed**: inserted, on 1 April 2017, by [section 265(4)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832650) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 2 list of defined terms **group investment fund**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms **imputation ratio**: inserted, on 1 April 2008, by [section 542(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172921) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 140(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736146) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -93157,6 +93106,14 @@ amount of tax, Commissioner, company, foreign withholding tax, income year, inte
 
 (1) This section applies when a person makes a payment of resident passive income that consists of a dividend other than a non-cash dividend.
 
+**When this section does not apply**
+
+(1B) This section does not apply if,—
+
+- (a) at the same time as making a payment of a dividend other than a non-cash dividend, the person also makes a payment of a non-cash dividend; and
+- (b) they choose to apply [section RE 14B](#DLM7289023); and
+- (c) the requirements of [section RE 14B](#DLM7289023) are met.
+
 **Calculation of amount of tax**
 
 (2) The amount of tax for the payment that the person must withhold and pay to the Commissioner is calculated using the formula—
@@ -93171,17 +93128,22 @@ amount of tax, Commissioner, company, foreign withholding tax, income year, inte
 - (b) **dividend paid** is the amount of the dividend paid before the amount of tax is determined:
 - (c) **tax paid or credit attached** is the total of the following amounts:
   - (i) if the dividend is paid in relation to shares issued by an imputation credit account (ICA) company, the amount of an imputation credit attached to the dividend:
-  - (ii) if the dividend is paid in relation to shares issued by a company not resident in New Zealand, the amount of foreign withholding tax paid or payable on the amount of dividend:
-  - (iii) if the dividend is paid in relation to shares issued by a company resident in New Zealand, the amount of an FDP credit attached to the dividend.
+  - (ii) if the dividend is paid in relation to shares issued by a company not resident in New Zealand, the amount of foreign withholding tax paid or payable on the amount of dividend.
+  - (iii) *\[Repealed\]*
 
-amount, amount of tax, Commissioner, company, dividend, FDP credit, foreign withholding tax, ICA company, imputation credit, non-cash dividend, pay, resident in New Zealand, resident passive income, share
+amount, amount of tax, Commissioner, company, dividend, foreign withholding tax, ICA company, imputation credit, non-cash dividend, pay, resident in New Zealand, resident passive income, share
 
 2004 No 35 s [NF 2(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section RE 13(1B) heading: inserted, on 1 April 2017, by [section 266(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832651) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 13(1B): inserted, on 1 April 2017, by [section 266(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832651) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 13(3)(a) **tax rate**: amended (with effect from 1 April 2008), on 29 May 2008, by [section 45](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328086) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 13(3)(a) **tax rate**: amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 13(3)(c)(ii): amended, on 1 April 2017, by [section 266(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832651) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 13(3)(c)(iii): repealed, on 1 April 2017, by [section 266(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832651) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 13 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 266(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832651) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -93195,6 +93157,14 @@ amount, amount of tax, Commissioner, company, dividend, FDP credit, foreign with
 
 - (a) a bonus issue in lieu:
 - (b) a share issued under a profit distribution plan.
+
+**When this section does not apply**
+
+(1B) This section does not apply if,—
+
+- (a) at the same time as making a payment of a relevant non-cash dividend the person also makes a payment of a dividend other than a non-cash dividend; and
+- (b) they choose to apply [section RE 14B](#DLM7289023); and
+- (c) the requirements of [section RE 14B](#DLM7289023) are met.
 
 **Calculation of amount of tax**
 
@@ -93210,14 +93180,14 @@ amount, amount of tax, Commissioner, company, dividend, FDP credit, foreign with
 - (b) **dividend paid** is the amount of the dividend paid before the amount of tax is determined:
 - (c) **tax paid or credit attached** is the total of the following amounts:
   - (i) if the dividend is paid in relation to shares issued by an ICA company, the amount of an imputation credit attached to the dividend:
-  - (ii) if the dividend is paid in relation to shares issued by a company not resident in New Zealand, the amount of foreign withholding tax paid or payable on the amount of dividend:
-  - (iii) if the dividend is paid in relation to shares issued by a company resident in New Zealand, the amount of an FDP credit attached to the dividend.
+  - (ii) if the dividend is paid in relation to shares issued by a company not resident in New Zealand, the amount of foreign withholding tax paid or payable on the amount of dividend.
+  - (iii) *\[Repealed\]*
 
 **Treatment as if amount of tax withheld**
 
 (4) For the purposes of subsection (2), the person must pay to the Commissioner the amount calculated as if it were the amount of tax required to be withheld and paid under the RWT rules.
 
-amount, amount of tax, bonus issue in lieu, Commissioner, company, FDP credit, foreign withholding tax, ICA company, imputation credit, non-cash dividend, pay, profit distribution plan, resident in New Zealand, resident passive income, RWT rules, share
+amount, amount of tax, bonus issue in lieu, Commissioner, company, foreign withholding tax, ICA company, imputation credit, non-cash dividend, pay, profit distribution plan, resident in New Zealand, resident passive income, RWT rules, share
 
 2004 No 35 s [NF 2(1)(c), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -93225,9 +93195,48 @@ amount, amount of tax, bonus issue in lieu, Commissioner, company, FDP credit, f
 
 - Section RE 14 heading: replaced (with effect on 1 October 2012), on 2 November 2012, by [section 147(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985917) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 14(1): replaced (with effect on 1 October 2012), on 2 November 2012, by [section 147(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985917) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RE 14(1B) heading: inserted, on 1 April 2017, by [section 267(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832652) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 14(1B): inserted, on 1 April 2017, by [section 267(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832652) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 14(2) formula: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 141(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736147) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section RE 14(3)(a) **tax rate**: amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 14(3)(c)(ii): amended, on 1 April 2017, by [section 267(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832652) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 14(3)(c)(iii): repealed, on 1 April 2017, by [section 267(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832652) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 14 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 267(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832652) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 14 list of defined terms **profit distribution plan**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 147(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985917) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+<a id="DLM7289023"></a>
+
+#### RE 14B Combined cash and non-cash dividends
+
+**When this section applies**
+
+(1) This section applies when a person has made an election in accordance with [sections RE 13(1B)](#DLM1520231) and [RE 14(1B)](#DLM1520237) and the amount of the cash dividend paid at the same time as the non-cash dividend is equal to or greater than the amount calculated by the formula in subsection (2).
+
+**Calculation of amount of tax**
+
+(2) The amount of tax for the payment of the cash dividend and the non-cash dividend that the person must withhold and pay to the Commissioner is calculated using the formula—
+
+(tax rate × (dividends + tax paid or credit attached)) − tax paid or credit attached.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (b) **dividends** is the total amount of the cash dividend and the non-cash dividend paid before the amount of tax is determined:
+- (c) **tax paid or credit attached** is the total of the following amounts:
+  - (i) if a dividend is paid in relation to shares issued by an ICA company, the total amount of imputation credits attached to the dividends:
+  - (ii) if a dividend is paid in relation to shares issued by a company not resident in New Zealand, the amount of foreign withholding tax paid or payable on the total amount of the dividends.
+
+**Treatment as if amount of tax withheld for 1 combined dividend**
+
+(4) The total amount of the cash dividend and the non-cash dividend is treated as 1 payment of 1 dividend (the **combined dividend**), and the amount calculated under the formula in subsection (2) is the amount that is required to be withheld from the combined dividend and paid under the RWT rules.
+
+<details><summary>Amendment history</summary>
+
+- Section RE 14B: inserted, on 1 April 2017, by [section 268](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832653) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -93258,10 +93267,10 @@ amount, amount of tax, bonus issue in lieu, Commissioner, company, FDP credit, f
   - (ii) for a share issued under a profit distribution plan, the net amount offered by the company for the reacquisition of the share before the amount of tax is determined:
 - (c) **tax paid or credit attached** is the total of the following amounts:
   - (i) if the dividend is paid in relation to shares issued by an ICA company, the amount of an imputation credit attached to the dividend:
-  - (ii) if the dividend is paid in relation to shares issued by a company not resident in New Zealand, the amount of foreign withholding tax paid or payable on the amount of dividend:
-  - (iii) if the dividend is paid in relation to shares issued by a company resident in New Zealand, the amount of an FDP credit attached to the dividend.
+  - (ii) if the dividend is paid in relation to shares issued by a company not resident in New Zealand, the amount of foreign withholding tax paid or payable on the amount of dividend.
+  - (iii) *\[Repealed\]*
 
-amount, amount of tax, bonus issue in lieu, Commissioner, company, dividend, FDP credit, foreign withholding tax, ICA company, imputation credit, pay, profit distribution plan, RWT rules, resident in New Zealand, resident passive income, share
+amount, amount of tax, bonus issue in lieu, Commissioner, company, dividend, foreign withholding tax, ICA company, imputation credit, pay, profit distribution plan, RWT rules, resident in New Zealand, resident passive income, share
 
 2004 No 35 s [NF 2(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -93272,7 +93281,10 @@ amount, amount of tax, bonus issue in lieu, Commissioner, company, dividend, FDP
 - Section RE 15(3)(a) **tax rate**: amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 15(3)(b) **alternative amount**: replaced (with effect on 1 October 2012), on 2 November 2012, by [section 148(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985918) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15(3)(b)(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RE 15(3)(c)(ii): amended, on 1 April 2017, by [section 269(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832656) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 15(3)(c)(iii): repealed, on 1 April 2017, by [section 269(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832656) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 15 list of defined terms **Commissioner**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 148(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985918) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section RE 15 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 269(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832656) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 15 list of defined terms **profit distribution plan**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 148(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985918) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RE 15 list of defined terms **RWT rules**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 148(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985918) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -93328,7 +93340,7 @@ amount, amount of tax, Commissioner, Maori authority, Maori authority credit, pa
 
 (2) The amount of tax for the payment is calculated using the formula—
 
-(tax rate × payment ÷ (1 − tax rate)) − credit attached<br>− credit transferred − FDP credit transferred.
+(tax rate × payment ÷ (1 − tax rate)) − credit attached − credit transferred.
 
 **Definition of items in formula**
 
@@ -93337,16 +93349,20 @@ amount, amount of tax, Commissioner, Maori authority, Maori authority credit, pa
 - (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **payment** is the amount of the replacement payment excluding an imputation credit attached under [section OB 64](#DLM1518867) (Replacement payments):
 - (c) **credit attached** is the amount of an imputation credit attached to the replacement payment under [section OB 64](#DLM1518867):
-- (d) **credit transferred** is the amount of an imputation credit shown in a credit transfer notice relating to the replacement payment:
-- (e) **FDP credit transferred** is the amount of an FDP credit shown in a credit transfer notice relating to the replacement payment.
+- (d) **credit transferred** is the amount of an imputation credit shown in a credit transfer notice relating to the replacement payment.
+- (e) *\[Repealed\]*
 
-amount, amount of tax, credit transfer notice, FDP credit, imputation credit, pay, replacement payment, resident passive income, share-lending arrangement
+amount, amount of tax, credit transfer notice, imputation credit, pay, replacement payment, resident passive income, share-lending arrangement
 
 2004 No 35 s [NF 2(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section RE 17(2) formula: replaced, on 1 April 2017, by [section 270(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832657) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RE 17(3)(a) **tax rate**: amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 17(3)(d): amended, on 1 April 2017, by [section 270(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832657) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 17(3)(e): repealed, on 1 April 2017, by [section 270(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832657) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RE 17 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 270(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832657) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -93542,23 +93558,13 @@ amount, Commissioner, pay, non-resident, non-resident passive income, NRWT, resi
 
 #### RE 23 When amount of tax treated as FDP credit
 
-**When this section applies**
-
-(1) This section applies when a company withholds RWT for resident passive income consisting of a dividend other than a dividend treated as interest.
-
-**FDP credit**
-
-(2) The amount is treated as an FDP credit attached to the dividend by the company which is treated as a FDPA company for the purposes of [sections LE 6](#DLM1518046), [LF 1](#DLM1518066), [LF 3](#DLM1518070), [LF 4](#DLM1518078), and [LF 9](#DLM1518095) (which relate to the amount and treatment of FDP credits), and [section 185](../1994/166-tax-administration-act-1994.md#DLM358798) of the Tax Administration Act 1994.
-
-company, dividend, dividend treated as interest, FDPA company, FDP credit, resident passive income, RWT
-
-2004 No 35 s [NF 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section RE 23(2): amended, on 1 April 2008, by [section 543](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172922) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 23: repealed, on 1 April 2017, by [section 271](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832659) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1520287"></a>
 
@@ -94185,7 +94191,7 @@ amount of tax, non-resident passive income, NRWT, pay
 - (b) a supplementary dividend under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends); or
 - (c) *\[Repealed\]*
 - (d) a fully imputed dividend; or
-- (e) an amount of a dividend that is fully credited for FDP.
+- (e) *\[Repealed\]*
 - (f) *\[Repealed\]*
 - (g) an amount paid by a foreign investment PIE to a notified foreign investor under [section HM 44B](#DLM4021032) (NRWT calculation option) to the extent to which the amount represents the fully imputed portion of a dividend and the related supplementary dividend derived by the PIE.
 
@@ -94195,16 +94201,18 @@ amount of tax, non-resident passive income, NRWT, pay
 
 dividend payment × 0.3.
 
-amount of tax, dividend, FDP, foreign investment PIE, fully imputed, investment society dividend, non-resident passive income, notified foreign investor, pay, supplementary dividend
+amount of tax, dividend, foreign investment PIE, fully imputed, investment society dividend, non-resident passive income, notified foreign investor, pay, supplementary dividend
 
 2004 No 35 s [NG 2(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RF 8(1)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 128(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324149) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 8(1)(e): repealed, on 1 April 2017, by [section 275(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832671) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 8(1)(f): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 128(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324149) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 8(1)(g): inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 150(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505166) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RF 8 list of defined terms **CTR additional dividend**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 128(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324149) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 8 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 275(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832671) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 8 list of defined terms **foreign investment PIE**: inserted, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 150(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505166) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RF 8 list of defined terms **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 128(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324149) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 8 list of defined terms **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 532](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178717) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -94214,11 +94222,11 @@ amount of tax, dividend, FDP, foreign investment PIE, fully imputed, investment 
 
 <a id="DLM1520331"></a>
 
-#### RF 9 When dividends fully imputed or fully credited
+#### RF 9 When dividends fully imputed
 
 **When this section applies**
 
-(1) This section applies for the purposes of [sections RF 8](#DLM1520328), [RF 10](#DLM1520345), and [RF 11B](#DLM2802201) to determine the extent to which a dividend is fully imputed or fully credited for FDP.
+(1) This section applies for the purposes of [sections RF 8](#DLM1520328), [RF 10](#DLM1520345), and [RF 11B](#DLM2802201) to determine the extent to which a dividend is fully imputed.
 
 **Fully imputed**
 
@@ -94236,16 +94244,11 @@ amount of tax, dividend, FDP, foreign investment PIE, fully imputed, investment 
 
 **Fully credited for FDP**
 
-(4) The extent to which a dividend is fully credited for FDP is calculated using the formula—
-
-FDP credit amount ÷ tax rate.
+(4) *\[Repealed\]*
 
 **Definition of items in formula**
 
-(5) In the formula in subsection (4),—
-
-- (a) **FDP credit amount** is the amount of FDP credit attached to the dividend:
-- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201).
+(5) *\[Repealed\]*
 
 **Fully credited for conduit tax relief**
 
@@ -94255,20 +94258,28 @@ FDP credit amount ÷ tax rate.
 
 (7) *\[Repealed\]*
 
-amount, dividend, FDP, FDP credit, imputation credit, income tax, pay, supplementary dividend, tax year
+amount, dividend, imputation credit, income tax, pay, supplementary dividend, tax year
 
 2004 No 35 ss [NG 2(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “fully conduit tax relief credited”
 
 <details><summary>Amendment history</summary>
 
+- Section RF 9 heading: amended, on 1 April 2017, by [section 276(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832672) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 9(1): amended, on 1 April 2017, by [section 276(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832672) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 9(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 129(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324150) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 9(1): amended, on 1 February 2010, by [section 114](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2587146) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RF 9(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 533(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178718) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 9(3)(c) **tax rate**: amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RF 9(4) heading: repealed, on 1 April 2017, pursuant to [section 276(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832672) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 9(4): repealed, on 1 April 2017, by [section 276(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832672) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 9(5) heading: repealed, on 1 April 2017, pursuant to [section 276(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832672) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 9(5): repealed, on 1 April 2017, by [section 276(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832672) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 9(6) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 129(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324150) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 9(6): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 129(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324150) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 9(7) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 129(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324150) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 9(7): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 129(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324150) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 9 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 276(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832672) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 9 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 276(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832672) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 9 list of defined terms **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 129(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324150) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 </details>
@@ -94285,22 +94296,22 @@ amount, dividend, FDP, FDP credit, imputation credit, income tax, pay, supplemen
 
 (2) The amount of tax, when the payment is not a taxable bonus issue, is calculated using the formula—
 
-(rate A ÷ (1 − rate A) × dividend payment) + (rate B × amount paid).
+rate A ÷ (1 − rate A) × dividend payment.
 
 **Definition of items in formula**
 
 (3) In the formula in subsection (2),—
 
 - (a) **rate A** is the rate of tax set out in [section RF 8](#DLM1520328):
-- (b) **dividend payment** is the amount of the dividend paid to the extent to which the amount of the dividend is not fully imputed or fully credited for FDP, as described in [section RF 9(2) and (4)](#DLM1520331), disregarding the amount of tax to be withheld:
-- (c) **rate B** is the rate set out in [section RF 7](#DLM1520325):
-- (d) **amount paid** is the amount of the dividend paid to the extent to which the amount of the dividend is fully credited for FDP, as described in [section RF 9(4)](#DLM1520331), disregarding the amount of tax to be withheld.
+- (b) **dividend payment** is the amount of the dividend paid to the extent to which the amount of the dividend is not fully imputed, as described in [section RF 9(2)](#DLM1520331), disregarding the amount of tax to be withheld.
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 
 **When amount taxable bonus issue**
 
 (4) The amount of tax, when the payment is a taxable bonus issue, is calculated using the formula—
 
-(rate A × dividend payment) + (rate B × amount paid).
+rate A × dividend payment.
 
 **Definition of items in formula**
 
@@ -94309,9 +94320,9 @@ amount, dividend, FDP, FDP credit, imputation credit, income tax, pay, supplemen
 - (a) **rate A** is the rate of tax set out in [section RF 8](#DLM1520328):
 - (b) **dividend payment** is the amount of the dividend paid calculated under [section CD 7(2)](#DLM1512556), [CD 7B(2)](#DLM4879704), or [CD 8(3)](#DLM1512558) (which relate to bonus issues)—
   - (i) other than a dividend referred to in the item **bonus issue**:
-  - (ii) to the extent to which the amount of the dividend is not fully imputed or fully credited for FDP (as described in [sections RF 9](#DLM1520331) and [RF 14](#DLM1520373)), before the amount of tax is withheld:
-- (c) **rate B** is the rate of tax set out in [section RF 7](#DLM1520325):
-- (d) **amount paid** is the amount of the dividend calculated under [section CD 7(2)](#DLM1512556), [CD 7B(2)](#DLM4879704), or [CD 8(3)](#DLM1512558) together with the amount of an FDP credit attached to the dividend to the extent to which the amount of the dividend is fully credited for FDP, as described in [section RF 9(4)](#DLM1520331), before the amount of tax is withheld.
+  - (ii) to the extent to which the amount of the dividend is not fully imputed (as described in [section RF 9](#DLM1520331)).
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
 
 **Fully imputed non-cash dividends**
@@ -94326,7 +94337,7 @@ amount, dividend, FDP, FDP credit, imputation credit, income tax, pay, supplemen
 
 (7) *\[Repealed\]*
 
-amount, amount of tax, Commissioner, dividend, FDP, FDP credit, fully imputed, non-cash dividend, non-resident passive income, NRWT, NRWT rules, pay, tax, taxable bonus issue
+amount, amount of tax, Commissioner, dividend, fully imputed, non-cash dividend, non-resident passive income, NRWT, NRWT rules, pay, tax, taxable bonus issue
 
 2004 No 35 [ss NG 2(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -94334,18 +94345,24 @@ amount, amount of tax, Commissioner, dividend, FDP, FDP credit, fully imputed, n
 
 - Section RF 10(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 534(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401099) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 534(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401099) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RF 10(2) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 534(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401099) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 10(2) formula: replaced, on 1 April 2017, by [section 277(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832673) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 10(3)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 130(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324151) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section RF 10(4) formula: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 130(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324151) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10(3)(b): replaced, on 1 April 2017, by [section 277(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832673) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 10(3)(c): repealed, on 1 April 2017, by [section 277(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832673) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 10(3)(d): repealed, on 1 April 2017, by [section 277(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832673) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 10(4) formula: replaced, on 1 April 2017, by [section 277(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832673) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 10(5)(b): amended (with effect on 1 October 2012), on 2 November 2012, by [section 151(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985920) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section RF 10(5)(d): amended (with effect on 1 October 2012), on 2 November 2012, by [section 151(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985920) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section RF 10(5)(d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 130(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324151) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10(5)(b)(ii): replaced, on 1 April 2017, by [section 277(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832673) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 10(5)(c): repealed, on 1 April 2017, by [section 277(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832673) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 10(5)(d): repealed, on 1 April 2017, by [section 277(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832673) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 10(5)(e): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 130(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324151) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 10(5B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 534(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401099) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 534(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401099) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10(7) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 130(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324151) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 10(7): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 130(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324151) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 10 list of defined terms **CTR additional dividend**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 130(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324151) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 277(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832673) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 10 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 277(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832673) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RF 10 list of defined terms **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 130(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324151) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 10 list of defined terms **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 534(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401099) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by [section 534(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401099) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -94798,11 +94815,13 @@ amount of tax, Commissioner, NRWT, NRWT rules, pay, tax withheld, tax year
 
 #### RF 14 Treatment of FDP credits
 
-A person who is required under the NRWT rules to withhold NRWT for non-resident passive income consisting of a dividend is treated as having withheld the amount of tax to the extent of an amount of an FDP credit attached to the dividend.
+<details><summary>Amendment history</summary>
 
-amount of tax, dividend, FDP credit, non-resident passive income, NRWT, NRWT rules
+- Section RF 14: repealed, on 1 April 2017, by [section 280](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832695) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-2004 No 35 s [NG 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1520375"></a>
 
@@ -95495,11 +95514,13 @@ amount of tax, assessment, Commissioner, notice, pay, refundable tax credit, tax
 
 #### RM 3 Refunds for overpaid FDP
 
-If a company pays to the Commissioner FDP in relation to a foreign dividend paid to it, and the amount is more than the amount required to be paid under this Part, the Commissioner must refund the overpayment.
+<details><summary>Amendment history</summary>
 
-amount, Commissioner, company, foreign dividend, FDP, pay
+- Section RM 3: repealed, on 1 April 2017, by [section 282](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832697) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-2004 No 35 s [NH 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1520420"></a>
 
@@ -95913,133 +95934,59 @@ amount, company, further income tax, pay
 
 ### Companies receiving foreign dividends
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 April 2017, by [section 284(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832699) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
 <a id="DLM1520452"></a>
 
 #### RM 18 Limits on refunds related to foreign dividends
 
-**Maximum refund**
+<details><summary>Amendment history</summary>
 
-(1) Despite [section RM 3](#DLM1520418), if the overpayment described in that section relates to an earlier tax year, the refund must be no more than the relevant credit balance as follows:
+- Section RM 18: repealed, on 1 April 2017, by [section 284(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832699) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-- (a) for an FDPA company, the credit balance of the company’s FDP account at the end of the tax year that is before the tax year in which the entitlement to the refund arises:
-- (b) for an ICA company that is not an FDPA company, the credit balance of the company’s imputation credit account at the end of the tax year that is before that in which the entitlement to the refund arises:
-- (c) for a company described in paragraph (a) or (b) that ends its residence in New Zealand, the credit balance, just before the company stops being resident, of—
-  - (i) the company’s imputation credit account arising as a debit under [section OC 15](#DLM1518994) (FDPA overpayment of FDP); or
-  - (ii) the company’s FDP account arising as a debit under [section OC 26](#DLM1519022) (FDPA final balance).
+</details>
 
-**Treatment of amount not refunded**
-
-(2) If the amount of a company’s overpayment is not refunded because it is more than the maximum allowed under subsection (1), the amount may still be used to reduce FDP for a foreign dividend paid to the company.
-
-**Reductions in credit balances**
-
-(3) For the purposes of this section, a credit balance referred to in subsection (1) is treated as reduced by an earlier refund under this section paid to the company in the tax year in which the entitlement to the refund arises. The refund of income tax under [sections RM 13 to RM 17](#DLM1520441) in the same tax year must be no more than the relevant credit balance.
-
-amount, company, FDP, FDP account, FDPA company, foreign dividend, ICA company, imputation credit account, income tax, pay, resident in New Zealand, tax year
-
-2004 No 35 s [NH 4(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1520454"></a>
 
 #### RM 19 Treatment of financial arrangements
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a company is entitled to a refund of FDP under [section CD 50(10) to (13)](#DLM1512752) (Outstanding balances of financial arrangements).
+- Section RM 19: repealed, on 1 April 2017, by [section 284(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832699) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Credit balance increased**
+</details>
 
-(2) The amount of the company’s credit balance under [section RM 18(1)](#DLM1520452) is treated as increased by the amount of a debit in the company’s imputation credit account or FDP account arising under [section OB 41](#DLM1518791) or [OC 24](#DLM1519018) (which relate to imputation debits and FDP debits for loss of shareholder continuity), as applicable, after the date on which the payment was made and before the date on which the credit balance is determined under [section RM 18(1)](#DLM1520452).
-
-amount, company, FDP, FDP account, foreign dividend, imputation credit account, pay
-
-2004 No 35 s [NH 4(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1520456"></a>
 
 #### RM 20 Treatment of amounts not refunded
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when, through the application of [section RM 18(1)](#DLM1520452), an overpayment is not refunded.
+- Section RM 20: repealed, on 1 April 2017, by [section 284(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832699) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
-**Satisfying liabilities or retained**
+</details>
 
-(2) The amount prevented from being a refund is—
-
-- (a) applied to satisfy an income tax or provisional tax liability of the company for the tax year of an entitlement to a refund or FDP for a foreign dividend that is payable after the date on which the entitlement to the refund arises; and
-- (b) retained by the Commissioner to the extent to which paragraph (a) does not apply, whether because the company is liquidated or for another reason.
-
-**Credit for provisional tax**
-
-(3) Despite subsection (2), the amount may be credited on a provisional tax instalment date if residual income tax is treated under [section 120KE(5) to (7)](../1994/166-tax-administration-act-1994.md#DLM355315) of the Tax Administration Act 1994 as payable on the date set out in [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of that Act.
-
-amount, Commissioner, company, foreign dividend, FDP, income tax liability, instalment date, liquidation, pay, provisional tax, residual income tax, tax year
-
-2004 No 35 s [NH 4(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1520458"></a>
 
 #### RM 21 Refunds when loss balances used to reduce net income
 
-**When subsection (2) applies**
-
-(1) Subsection (2) applies when a company that is liable to pay FDP to the Commissioner has a loss balance that may be used under [sections IA 2 to IA 9](#DLM1517687) (which relate to the treatment of tax losses) to reduce its net income for the income year in which the foreign dividend is paid.
-
-**Refund**
-
-(2) The company is entitled to a refund of an amount equal to the least of the following, as applicable:
-
-- (a) the amount of FDP that the company pays in the income year in which the foreign dividend is paid; or
-- (b) the amount of the loss balance multiplied by the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year in which the foreign dividend is paid; or
-- (c) the credit balance of the company’s FDP account at the end of the tax year that has just ended.
-
-**Group company’s tax loss**
-
-(3) This section also applies, treating the group of companies as the company, when—
-
-- (a) a company (**group company A**) pays FDP to the Commissioner; and
-- (b) another company (**group company B**) that is part of the same group of companies as group company A, has a tax loss for the income year in which the foreign dividend is paid or an earlier income year that may be used under [sections IA 2 to IA 9](#DLM1517687) to reduce the net income of group company A; and
-- (c) group company B makes the tax loss available so that group company A is able to get a refund of some or all of the payment.
-
-**Application and return requirements**
-
-(4) For this section to apply,—
-
-- (a) the company must apply to the Commissioner; and
-- (b) the company must meet the return requirements of [section 71B](../1994/166-tax-administration-act-1994.md#DLM1261621) of the Tax Administration Act 1994 for the income year in which the dividend is paid; and
-- (c) if group company B’s tax loss is used, group company B must notify the Commissioner of its election to use the tax loss.
-
-**Reduction in tax loss**
-
-(5) When a refund is paid under this section, the amount of tax loss is reduced by an amount calculated using the formula—
-
-refund ÷ tax rate.
-
-**Definition of items in formula**
-
-(6) In the formula,—
-
-- (a) **refund** is the amount of the refund paid to group company A under this section:
-- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) for the income year that corresponds to the tax year referred to in subsection (2)(c).
-
-**Late payment penalties**
-
-(7) Group company A is entitled to a refund of a late payment penalty imposed under [section 139B](../1994/166-tax-administration-act-1994.md#DLM356138) of the Tax Administration Act 1994 in relation to the failure to pay the amount that is refunded.
-
-amount, apply, Commissioner, company, corresponding income year, foreign dividend, FDP, FDP account, group of companies, income tax, income year, loss balance, net income, notify, pay, tax loss, tax year
-
-2004 No 35 s [NH 4(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section RM 21(2)(b): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RM 21(4)(a): amended, on 2 June 2016, by [section 64(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516075) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section RM 21(4)(c): amended, on 2 June 2016, by [section 64(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516075) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section RM 21 list of defined terms **apply**: inserted, on 2 June 2016, by [section 64(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516075) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section RM 21 list of defined terms **notify**: inserted, on 2 June 2016, by [section 64(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516075) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 21: repealed, on 1 April 2017, by [section 284(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832699) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 ### Maori authorities
 
@@ -97657,9 +97604,33 @@ In this Act, unless the context requires otherwise,—
   - (ii) obtain or supply services; and
 - (b) does not include a forward contract, a futures contract, an option, or a specified option
 
-**agricultural, horticultural, or viticultural company** means a company that carries on a business that comprises or includes performing any work or rendering a service set out in schedule 4, [part C](#DLM1523264), clause 1(b) (Rates of tax for schedular payments)
+**agricultural, horticultural, or viticultural company** means a company that carries on a business that comprises or includes performing any work or rendering a service set out in schedule 4, [part C](#DLM1523264), clause 1(b) (Standard rates of tax for schedular payments)
 
 **air transport from New Zealand** is defined in [section CW 56(3)](#DLM1513300) (Non-resident aircraft operators) for the purposes of that section
+
+**aircraft engine** means—
+
+- (a) for an aircraft that is not a helicopter, an engine used for the propulsion of the aircraft:
+- (b) for a helicopter,—
+  - (i) an engine used for the propulsion of, and generation of lift for, the helicopter:
+  - (ii) the main transmission system:
+  - (iii) the main rotor system:
+  - (iv) the swash plate assembly:
+  - (v) the anti-torque system:
+  - (vi) the hydraulic system:
+  - (vii) an assemblage consisting of 2 or more items referred to in subparagraphs (i) to (vi)
+
+**aircraft engine overhaul**—
+
+- (a) for an aircraft that is not a helicopter, means a process that involves removing, if necessary, an aircraft engine from the aircraft, dismantling the aircraft engine and testing pieces, replacing or restoring pieces on the basis of test results or use of the aircraft engine since installation of the piece, restoring the aircraft engine to a condition in which it meets its performance specifications for the scheduled overhaul period before the overhaul, reassembling the aircraft engine, fitting the aircraft engine to the aircraft, and testing the aircraft engine:
+- (b) for a helicopter, means a process that involves the application of the process described in paragraph (a) to—
+  - (i) an engine:
+  - (ii) the main transmission system:
+  - (iii) the main rotor system:
+  - (iv) the swash plate assembly:
+  - (v) the anti-torque system:
+  - (vi) the hydraulic system:
+  - (vii) an assemblage consisting of 2 or more items referred to in subparagraphs (i) to (vi)
 
 **airport** is defined in [section HR 7(2)](#DLM1517669) (Meaning of airport operator’s activities) for the purposes of that section
 
@@ -97724,9 +97695,9 @@ In this Act, unless the context requires otherwise,—
 - (b) further income tax:
 - (c) imputation penalty tax:
 - (d) penalty tax for a Maori authority payable under [section 140DB](../1994/166-tax-administration-act-1994.md#DLM356402) of the Tax Administration Act 1994:
-- (e) FDP:
-- (f) further FDP:
-- (g) FDP penalty tax:
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
+- (g) *\[Repealed\]*
 - (h) qualifying company election tax:
 - (i) PAYE:
 - (j) FBT:
@@ -97739,7 +97710,7 @@ In this Act, unless the context requires otherwise,—
 
 **annual branch equivalent tax account return** means the return to be filed with the Commissioner by a company under [sections 77](../1994/166-tax-administration-act-1994.md#DLM352106) and [78](../1994/166-tax-administration-act-1994.md#DLM352108) of the Tax Administration Act 1994
 
-**annual FDPA return** means the return to be filed with the Commissioner by a company under [sections 71](../1994/166-tax-administration-act-1994.md#DLM351884) and [72](../1994/166-tax-administration-act-1994.md#DLM351890) of the Tax Administration Act 1994
+**annual FDPA return**
 
 **annual gross income** is defined in [section BC 2](#DLM1512333) (Annual gross income)
 
@@ -98115,7 +98086,12 @@ In this Act, unless the context requires otherwise,—
 - (c) if no such rate of a spot contract can be obtained, the cross rate determined as at 3.00 pm New Zealand time on that day by applying the method outlined in paragraph 6(3)(c) of determination G6D made under section 64E of the Income Tax Act 1976 (or in the corresponding paragraph of a determination issued in substitution for that determination); and
 - (d) if no such rate can be obtained, the rate determined by applying the method set out in paragraph 6(2) of determination G9A made under section 64E of the Income Tax Act 1976 (or in the corresponding paragraph of a determination issued in substitution for that determination)
 
-**close relative** is defined in [section FC 1(2)](#DLM1516374) (What this subpart does) for the purposes of [subpart FC](#DLM1516372) (Distribution, transmission, and gifts of property)
+**close relative**,—
+
+- (a) is defined in [section FC 1(2)](#DLM1516374) (Disposals to which this subpart applies) for the purposes of [subpart FC](#DLM1516372) (Distribution, transmission, and gifts of property):
+- (b) in [section HA 6](#DLM1517141) (Corporate requirements), means, for a person—
+  - (i) a spouse, civil union partner, or de facto partner of the person:
+  - (ii) another person who is within the second degree of relationship to the person
 
 **closely-held company** means, at any time, a company to which 1 of the following applies:
 
@@ -98128,7 +98104,7 @@ In this Act, unless the context requires otherwise,—
 
 **combined imputation and CTR ratio**
 
-**combined imputation and FDP ratio** means the ratio set out in [section OC 29](#DLM1519033) (FDP credits and imputation credits attached to dividends)
+**combined imputation and FDP ratio**
 
 **combined tax and earner-related payment** means, for a PAYE income payment, the total of—
 
@@ -98254,7 +98230,7 @@ In this Act, unless the context requires otherwise,—
 
 **consolidated BETA group**
 
-**consolidated FDP group** is defined in [section OP 51(1)](#DLM1519532) (FDP accounts of consolidated FDP groups)
+**consolidated FDP group**
 
 **consolidated group** means, at any time, a consolidated group formed under [section FM 35](#DLM1516725) (Forming consolidated group) as it is constituted at that time
 
@@ -98285,7 +98261,7 @@ In this Act, unless the context requires otherwise,—
 - (f) [section LP 3(4)](#DLM1518289) (Use of remaining credits); and
 - (fb) [section MX 7](#DLM6767150) (Reinstatement of R&D tax losses and R&D repayment tax); and
 - (g) [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity); and
-- (h) [section OC 24](#DLM1519018) (FDPA debit for loss of shareholder continuity); and
+- (h) *\[Repealed\]*
 - (i) *\[Repealed\]*
 - (j) [section OK 15](#DLM1519374) (MACA debit for loss of shareholder continuity)
 
@@ -98303,7 +98279,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) a royalty; or
 - (b) a payment made to the non-resident contractor by or on behalf of a person who is not associated with the contractor to reimburse costs incurred by the contractor; or
-- (c) a payment referred to in schedule 4, [part E](#DLM1523279) (Rates of tax for schedular payments)
+- (c) a payment referred to in schedule 4, [part E](#DLM1523279) (Standard rates of tax for schedular payments)
 
 **contractor R&D consideration** is defined in [section MX 3(5)](#DLM6767139) (Wage intensity criteria)
 
@@ -98359,10 +98335,7 @@ In this Act, unless the context requires otherwise,—
 
 **convert**, for a New Zealand emissions unit, means convert as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
-**convertible credit** means a credit that a person is allowed under [Part L](#DLM1517891) (Tax credits and other credits)—
-
-- (a) for an imputation credit; or
-- (b) for FDP, if the person is not entitled to a refund of the credit under [Part R](#DLM1519723) (General collection rules)
+**convertible credit**
 
 **convertible note** means a document or a combination of documents that—
 
@@ -98437,11 +98410,7 @@ In this Act, unless the context requires otherwise,—
 
 **cover review period** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
 
-**credit account continuity provisions** means—
-
-- (a) [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity); and
-- (b) [section OC 24](#DLM1519018) (FDPA debit for loss of shareholder continuity)
-- (c) *\[Repealed\]*
+**credit account continuity provisions** means [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity)
 
 **credit card repayment insurance** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
 
@@ -98697,22 +98666,22 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [sections CD 3 to CD 20](#DLM1512545) (which relate to income from equity) for the purposes of this Act, except for the definition of **investment society dividend**:
 - (b) in the RWT rules, does not include a dividend of the kind listed in [section RE 2(5)](#DLM1520194) (Resident passive income) and modified by section RE 2(6), as applicable:
 - (c) in the NRWT rules,—
-  - (i) includes an FDP credit attached to the dividend; and
+  - (i) *\[Repealed\]*
   - (ii) includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of [sections CD 26(2)(b)](#DLM1512630) (Capital distributions on liquidation or emigration) and [CD 44](#DLM1512703); and
   - (iii) does not include the amount of any imputation credit attached to the dividend:
 - (d) in [subpart LP](#DLM1518277) (Tax credits for supplementary dividends),—
   - (i) includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of [sections CD 26(2)(b)](#DLM1512630) and [CD 44](#DLM1512703); and
   - (ii) does not include any non-cash dividend; and
   - (iii) does not include any dividend derived by a life insurer from a company treated as resident in New Zealand because of the Commissioner granting an application under [section EY 49](#DLM1515970) (Non-resident life insurer becoming resident):
-- (e) in [sections FM 30](#DLM1516711), [GB 38](#DLM1517010), [OP 58](#DLM1519547), and [OP 64 to OP 68](#DLM1519560) (which relate to consolidated groups), [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), in the FDP rules and the imputation rules, and in the definitions of **benchmark dividend**, **combined imputation and FDP ratio**, **company dividend statement**, **excess credit amount**, **FDP credit**, **FDP ratio**, **foreign dividend**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include any amount treated as a dividend under [section CB 34(5)](#DLM1512503) (Amounts derived by members from mutual associations), [GB 23](#DLM1516959) (Excessive remuneration to relatives), or [GB 25](#DLM1516963) (Close company remuneration to shareholders, directors, or relatives):
-- (f) in [sections FM 30](#DLM1516711), [GB 38](#DLM1517010), [OP 58](#DLM1519547), and [OP 64 to OP 68](#DLM1519560) (which relate to consolidated groups), [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), in the FDP rules and the imputation rules, and in the definitions of **benchmark dividend**, **combined imputation and FDP ratio**, **company dividend statement**, **excess credit amount**, **FDP credit**, **FDP ratio**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include an amount treated as a dividend under [section GB 1(3)](#DLM1516871) (Arrangements involving dividend stripping)
+- (e) in [section GB 38](#DLM1517010) (When sections GB 35 to GB 37 apply to consolidated groups), [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), the imputation rules, and the definitions of **benchmark dividend**, **company dividend statement**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include any amount treated as a dividend under [section CB 34(5)](#DLM1516995), [GB 23](#DLM1516959), or [GB 25](#DLM1516963) (which relate to mutual associations, family-owned businesses, and close companies):
+- (f) in [section GB 38](#DLM1517010) (When sections GB 35 to GB 37 apply to consolidated groups), [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), the imputation rules, and the definitions of **benchmark dividend**, **company dividend statement**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include an amount treated as a dividend under [section GB 1(3)](#DLM1516871) (Arrangements involving dividend stripping)
 
 **dividend treated as interest** means a dividend that is paid in relation to a share issued by a company that is at the time of payment—
 
 - (a) a company not resident in New Zealand; or
 - (b) a company whose constitution prohibits all of its income or property from being distributed to a proprietor, member, or shareholder of the company; or
 - (c) a company all the income of which is exempt income other than under [section CW 9](#DLM1513146) (Dividend derived by company from overseas) or CW 10 (Dividend within New Zealand wholly-owned group); or
-- (d) a company that, in New Zealand, is engaged solely in the business of life insurance referred to in [section EY 8(2)(c)](#DLM1515783) (Meaning of life insurance) and is not a company that maintains an FDP account because of an election made under [section OC 1](#DLM1518964) (General rules for companies with FDP accounts)
+- (d) a company that, in New Zealand, is engaged solely in the business of life insurance referred to in [section EY 8(2)(c)](#DLM1515783) (Meaning of life insurance)
 
 **donee organisation** means an entity described in [section LD 3(2)](#DLM1518022) (Meaning of charitable or other public benefit gift) or listed in [schedule 32](#DLM1523393) (Recipients of charitable or other public benefit gifts)
 
@@ -98788,7 +98757,7 @@ In this Act, unless the context requires otherwise,—
 - (b) in sections [CW 17](#DLM1513183), [CW 17B](#DLM2539604), [CW 17C](#DLM2539606), [CW 17CB](#DLM6440600), [CW 17CC](#DLM6191734), and [CW 18](#DLM1513185) (which relate to expenditure, reimbursement, and allowances of employees) includes a person to whom [section RD 3(2) to (4)](#DLM1519941) (PAYE income payments) applies:
 - (c) in the FBT rules, and in the definition of **shareholder-employee** (paragraph (b)), does not include a person if the only PAYE income payment received or receivable is—
   - (i) a payment referred to in [section RD 5(1)(b)(iii), (3), (3B), (6)(b), (bb), (bc), and (c) and (7)](#DLM1519947) (Salary or wages):
-  - (ii) a schedular payment referred to in [schedule 4](#DLM1523257), parts A and I (Rates of tax for schedular payments) for which the person is liable for income tax under [section BB 1](#DLM1512320) (Imposition of income tax):
+  - (ii) a schedular payment referred to in [schedule 4](#DLM1523257), parts A, I, and W (Standard rates of tax for schedular payments) for which the person is liable for income tax under [section BB 1](#DLM1512320) (Imposition of income tax):
 - (d) is defined in [section DC 15](#DLM1513795) (Some definitions) for the purposes of [sections DC 12 to DC 14](#DLM1513788) (which relate to share purchase schemes):
 - (db) does not include an owner of a look-through company or a person who has a look-through interest for a look-through company, unless the owner or person is a working owner:
 - (e) for an employer, means an employee of the employer
@@ -98812,7 +98781,7 @@ In this Act, unless the context requires otherwise,—
   - (iv) the Crown:
 - (c) in the FBT rules, does not include a person if the only PAYE income payment that they pay or are liable to pay is—
   - (i) a payment referred to in [section RD 5(1)(b)(iii), (3), (3B), (6)(b), (bb), (bc), and (c), and (7)](#DLM1519947) (Salary or wages):
-  - (ii) a schedular payment referred to in [schedule 4](#DLM1523257), parts A and I (Rates of tax for schedular payments):
+  - (ii) a schedular payment referred to in [schedule 4](#DLM1523257), parts A, I, and W (Standard rates of tax for schedular payments):
 - (d) is defined in [section RD 45(6)](#DLM1520066) (Unclassified benefits) for the purposes of that section:
 - (db) is defined in [section CE 1(3)(a)](#DLM1512779) (Amounts derived in connection with employment) for the purposes of that section and [sections CE 1B](#DLM6439711), and [CW 16B to CW 16F](#DLM6439779) (which relate to accommodation provided in connection with employment):
 - (e) for an employee, means the employer of the employee
@@ -98936,7 +98905,7 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section EW 5](#DLM1515242) (What is an excepted financial arrangement?) for the purposes of this Act except the old financial arrangements rules; and
 - (b) is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
 
-**excess credit amount** means an amount calculated under [section OC 29(5)](#DLM1519033) (FDP credits and imputation credits attached to dividends) for a dividend with a combined imputation and FDP ratio
+**excess credit amount**
 
 **excess debt entity** is defined in [section FE 4](#DLM1516404) (Some definitions) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation)
 
@@ -98954,7 +98923,7 @@ In this Act, unless the context requires otherwise,—
 **excluded ancillary tax** means—
 
 - (a) imputation penalty tax:
-- (b) FDP penalty tax:
+- (b) *\[Repealed\]*
 - (c) qualifying company election tax
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
@@ -99105,30 +99074,25 @@ In this Act, unless the context requires otherwise,—
 
 **FBT rules** means the provisions listed in [section RD 25](#DLM1519997) (FBT rules and their application), and **fringe benefit tax rules** has the same meaning
 
-**FDP** means **foreign dividend payment** and refers to an amount payable under the FDP rules to the Commissioner in relation to a foreign dividend
+**FDP**
 
-**FDP account** means a memorandum account referred to in [section OA 2(1)(b)](#DLM1518635) (Memorandum accounts)
+**FDP account**
 
-**FDP credit** is a credit referred to in [section OA 5(3)](#DLM1518642) (Credits)
+**FDP credit**
 
-**FDP debit** is a debit referred to in [section OA 6(3)](#DLM1518651) (Debits)
+**FDP debit**
 
-**FDP penalty tax** means tax payable under [section 140C](../1994/166-tax-administration-act-1994.md#DLM356188) of the Tax Administration Act 1994
+**FDP penalty tax**
 
-**FDP ratio** means the ratio set out in [section OC 27](#DLM1519025) (FDP credits attached to dividends)
+**FDP ratio**
 
-**FDP reference period** is defined in [section OC 35(2)](#DLM1519055) (Meaning of FDP reference period) for the purposes of sections [OC 23](#DLM1519014), and [OC 36 to OC 39](#DLM1519058) (which relate to FDP credits and debits)
+**FDP reference period**
 
-**FDP rules** means—
+**FDP rules**
 
-- (a) [section GB 41](#DLM1517017) (FDPA arrangements for carrying amounts forward):
-- (b) [sections LF 1](#DLM1518066), [LF 5](#DLM1518086), and [LF 8 to LF 10](#DLM1518093) (which relate to tax credits for FDP credits):
-- (c) [subpart OC](#DLM1518962) (Foreign dividend payment accounts (FDPA))
-- (d) *\[Repealed\]*
+**FDPA**
 
-**FDPA** means foreign dividend payment account
-
-**FDPA company** means a company that chooses under [sections OC 1(1)](#DLM1518964) and [OC 3](#DLM1518968) (which relate to companies with FDP accounts) to maintain an FDP account
+**FDPA company**
 
 **feature film** means a film that—
 
@@ -99318,7 +99282,7 @@ In this Act, unless the context requires otherwise,—
 
 **fixed-rate share**,—
 
-- (a) in [sections CD 22](#DLM1512596) (Returns of capital: off-market share cancellations), [CX 55(4)](#DLM1513472) (Proceeds from disposal of investment shares), [GC 8](#DLM1517096), and [GC 14](#DLM1517114) (which relate to transfer pricing arrangements between associated persons), and in the definitions of **excluded fixed rate security** and **pre-1991 budget security**, means a share issued by a company if the only dividend payable on the share, disregarding any dividend payable on the issue of the share, and any imputation credits or FDP credits attached to any dividend, is payable at a rate that—
+- (a) in [sections CD 22](#DLM1512596) (Returns of capital: off-market share cancellations), [CX 55(4)](#DLM1513472) (Proceeds from disposal of investment shares), [GC 8](#DLM1517096), and [GC 14](#DLM1517114) (which relate to transfer pricing arrangements between associated persons), and in the definitions of **excluded fixed rate security** and **pre-1991 budget security**, means a share issued by a company if the only dividend payable on the share, disregarding any dividend payable on the issue of the share, and any imputation credits attached to any dividend, is payable at a rate that—
   - (i) is described in paragraph (b), (c), or (d); and
   - (ii) is not set with a purpose and does not have an effect of defeating the intent and application of any provision of this Act whose application is dependent on the measurement of voting and market value interests:
 - (b) for the purposes of paragraph (a)(i), the rate is a specific fixed percentage of the amount subscribed for the issue of the share:
@@ -99414,6 +99378,11 @@ In this Act, unless the context requires otherwise,—
 - (a) meets the requirements of [section HM 19B](#DLM4020210) (Modified rules for foreign investment zero-rate PIEs); and
 - (b) chooses under [section HM 71B](#DLM4033326) (Choosing to become a foreign investment PIE) to become a foreign investment zero-rate PIE
 
+**foreign LTC holder** means—
+
+- (a) a non-resident:
+- (b) a trustee of a trust, if the trust has a non-resident settlor, but only to the extent of the proportion of the trust’s ownership interests that is equal to the proportion of settlements, by value, made by non-resident settlors, ignoring settlements arising from services provided for less than market value
+
 **foreign non-dividend income** means income that—
 
 - (a) does not have a source in New Zealand; and
@@ -99495,12 +99464,12 @@ In this Act, unless the context requires otherwise,—
 
 **fully imputed**,—
 
-- (a) for the purposes of sections [CB 26](#DLM1512473), [CB 32C](#DLM3683701), [CD 39](#DLM1512666), [EX 20B](#DLM2547211), [RF 8](#DLM1520328), [RF 10](#DLM1520345), and [schedule 6](#DLM2918738), table 1B (which relate to distributions by PIEs and certain dividends), means the amount calculated under [section RF 9(2)](#DLM1520331) (When dividends fully imputed or fully credited):
+- (a) for the purposes of sections [CB 26](#DLM1512473), [CB 32C](#DLM3683701), [CD 39](#DLM1512666), [EX 20B](#DLM2547211), [RF 8](#DLM1520328), [RF 10](#DLM1520345), and [schedule 6](#DLM2918738), table 1B (which relate to distributions by PIEs and certain dividends), means the amount calculated under [section RF 9(2)](#DLM1520331) (When dividends fully imputed):
 - (b) for the purposes of [sections CW 15](#DLM1513178), [HA 14](#DLM1517158), [HA 16](#DLM1517172), and [HA 19](#DLM1517178) (which relate to dividends paid by qualifying companies), and [RE 2](#DLM1520194) (Resident passive income) means the amount calculated under [section HA 15(2)](#DLM1517160) (Fully imputed distributions)
 
 **fund provider**, for a person and a KiwiSaver scheme or a complying superannuation fund of which they are a member, means the trustees of the scheme or fund
 
-**further FDP** means an amount that a company may be liable to pay under [sections OC 30 to OC 34](#DLM1519044) (which relate to further FDP payable by companies)
+**further FDP**
 
 **further income tax** means an amount of tax by way of further income tax that a company may be liable to pay under—
 
@@ -99563,12 +99532,23 @@ In this Act, unless the context requires otherwise,—
 
 **Government Superannuation Fund** means the fund established under the Government Superannuation Fund Act 1956
 
+**grandparented charity** means, for an entity, a charity that, before 3 May 2016,—
+
+- (a) is an owner of the entity:
+- (b) has entered into an arrangement to become an owner of the entity
+
 **grandparented consolidated company**, for a company that is part of a consolidated group and for an income year (the **current income year**), means a company that before 17 May 2006 chose to form or join the consolidated group, when—
 
 - (a) the current income year is the 2005–06 or 2006–07 income year:
 - (b) the company carries on a business, and the total amount of the company’s finance-related deductions allocated to the income year before the current income year (the **previous income year**) is—
   - (i) zero, because no deductions are allocated to the previous income year; or
   - (ii) less than 50% of the company’s total deductions allocated to the previous income year, calculated as if the company were not part of the group and determined under [section FM 3](#DLM1516630) (Liability of consolidated groups and group companies)
+
+**grandparented Maori authority** means, for an entity, a Maori authority that, before 3 May 2016,—
+
+- (a) is an owner of the entity:
+- (b) has entered into an arrangement to become an owner of the entity:
+- (c) is a beneficiary of a trust that is an owner of the entity
 
 **grandparented structure** means, for a person, any item on the following list, if the person acquired the item, or entered into a binding contract for the purchase or construction of the item, on or before 30 July 2009:
 
@@ -99800,7 +99780,7 @@ In this Act, unless the context requires otherwise,—
 **income interest**,—
 
 - (a) for a foreign company, is defined in [sections EX 8 to EX 13](#DLM1515428) (which relate to the calculation of a person’s income interest):
-- (b) in [subparts FE](#DLM1516396) (Interest apportionment on thin capitalisation) and [OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), and in the FDP rules and the imputation rules, means an income interest of 10% or greater under the rules in [sections EX 14 to EX 17](#DLM1515448) (which relate to the 10% threshold and variations in the income interest level)
+- (b) in [subparts FE](#DLM1516396) (Interest apportionment on thin capitalisation) and [OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), and in the imputation rules, means an income interest of 10% or greater under the rules in [sections EX 14 to EX 17](#DLM1515448) (which relate to the 10% threshold and variations in the income interest level)
 
 **income statement** means a statement issued by the Commissioner to a natural person that contains the information required by [section 80E](../1994/166-tax-administration-act-1994.md#DLM352158) of the Tax Administration Act 1994
 
@@ -99860,10 +99840,12 @@ In this Act, unless the context requires otherwise,—
 
 **initial provisional tax liability**, means—
 
-- (a) for a person who is not a natural person, or a person who is a natural person and a trustee of a trust, a provisional tax liability for a tax year in which the person starts to derive income from a taxable activity, when they did not derive income from a taxable activity in any of the 4 previous tax years; and
+- (a) for a person who is not a natural person, or a person who is a natural person and a trustee of a trust, a provisional tax liability for a tax year in which the person starts to derive income from a taxable activity when—
+  - (i) they did not derive income from a taxable activity in any of the 4 previous tax years; and
+  - (ii) they have residual income tax of $60,000 or more in the tax year; and
 - (b) for a person who is a natural person and not a trustee of a trust, a provisional tax liability for a tax year when—
   - (i) they did not have residual income tax of more than $2,500 in any of the 4 previous tax years; and
-  - (ii) they have residual income tax of $50,000 or more in the tax year; and
+  - (ii) they have residual income tax of $60,000 or more in the tax year; and
   - (iii) in the tax year, they stopped deriving income from employment and then started to derive income from a taxable activity
 
 **initial treatment** is defined in [section CU 7(3)](#DLM1512992) (Some definitions)
@@ -100297,6 +100279,14 @@ In this Act, unless the context requires otherwise,—
 - (c) that is not treated under, or for the purposes of, a double tax agreement as not resident in New Zealand; and
 - (d) for which there are 5 or fewer look-through counted owners, treating look-through counted owners who are relatives, ignoring any later death or dissolution of marriage, union, or relationship, as 1 person; and
 - (e) for which all owners have only look-through interests; and
+- (eb) for which an owner that is a trustee of a trust does not make a distribution to a company that is directly or indirectly a beneficiary of the trust; and
+- (ec) for which no owner is a tax charity, unless the tax charity is a grandparented charity for the entity; and
+- (ed) for which an owner that is a trustee of a trust does not make a distribution of income to a tax charity that is a beneficiary of the trust, unless the tax charity has no control or influence in relation to the operation of the entity and no control or influence in relation to the distributions of the trust; and
+- (ee) for which no owner is a Maori authority, unless the Maori authority is a grandparented Maori authority for the entity; and
+- (ef) for which an owner that is a trustee of a trust does not make a distribution to a Maori authority that is directly or indirectly a beneficiary of the trust, unless the Maori authority is a grandparented Maori authority for the entity; and
+- (eg) that, treating the entity as a company for the purposes of this definition, in the case where more than 50% of the total ownership interests in the entity are held by foreign LTC holders, the entity has a foreign-sourced amount for the income year that is not more than—
+  - (i) $10,000; or
+  - (ii) if 20% of the entity’s gross income for the year (the **20% gross amount**) is greater than $10,000, the 20% gross amount; and
 - (f) that is not a flat-owning company; and
 - (g) for which an election under [section HB 13](#DLM3676669) (Valid elections) has been received by the Commissioner
 
@@ -100308,19 +100298,19 @@ In this Act, unless the context requires otherwise,—
   - (i) is not a trustee; and
   - (ii) has a look-through interest for the entity:
 - (b) is a natural person who has derived, as beneficiary income of a trust, income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year or 1 of the last 3 income years:
+- (bb) is a natural person who,—
+  - (i) on or after the first day of the 2017–18 income year, receives a distribution (the **distribution**) from a trust, other than a distribution sourced from income derived by the trust before the 2017–18 income year; and
+  - (ii) the distribution is received in the current income year, or 1 of the last 3 income years if the relevant year is after the 2016–17 income year; and
+  - (iii) the trust has a direct or indirect beneficial interest in a look-through interest for the entity in the current income year, or 1 of the last 3 income years if the relevant year is after the 2016–17 income year:
 - (c) is a trustee of a trust that—
-  - (i) has a look-through interest for the entity or that has a direct or indirect beneficial interest in a look-through interest for the entity, treating co-trustees as 1 person; and
-  - (ii) has not distributed, as beneficiary income, all income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year and all of the last 3 income years:
+  - (i) has a look-through interest for the entity or has a direct or indirect beneficial interest in a look-through interest for the entity, treating co-trustees as 1 person; and
+  - (ii) has no beneficiary that is a look-through counted owner:
 - (d) is a natural person that has a voting interest or a market value interest in relation to a company that has derived, as beneficiary income from a trust, income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year or 1 of the last 3 income years
 
 **look-through interest** means a person's shares in an entity, or in a look-through company (**LTC**) treating the look-through company as a company for the purposes of this definition, if—
 
-- (a) every other shareholder in the entity or LTC has the same rights, proportionally, as the person to vote or participate in any decision-making concerning—
-  - (i) the distributions to be made by the entity or LTC; and
-  - (ii) the entity's or LTC's constitution; and
-  - (iii) varying the capital of the entity or LTC; and
-  - (iv) appointing or electing directors of the entity or LTC; and
-- (b) every other shareholder has the same rights, proportionally, as the person in relation to when the entity or LTC distributes its profits or its assets if the entity or LTC acquires, redeems, or cancels its shares, or reduces or returns its share capital, whether on liquidation or not; and
+- (a) *\[Repealed\]*
+- (b) every other shareholder has the same rights, proportionally, as the person in relation to a distribution by the entity or LTC; and
 - (c) the entity or LTC has only shareholders that are natural persons, or corporate trustees
 
 **loss**—
@@ -100462,11 +100452,11 @@ In this Act, unless the context requires otherwise,—
 
 **maximum account balance** is defined in [section EK 23](#DLM1515222) (Other definitions) for the purposes of [subpart EK](#DLM1515159) (Environmental restoration accounts)
 
-**maximum deficit debit** is defined in [section OC 36](#DLM1519058) (Meaning of maximum deficit debit) for the purposes of [section OC 23](#DLM1519014) (FDPA breach of FDP ratio by PCA company)
+**maximum deficit debit**
 
 **maximum payment** is defined in [section EK 22](#DLM1515214) (Meaning of maximum payment) for the purposes of [subpart EK](#DLM1515159) (Environmental restoration accounts)
 
-**maximum permitted ratio**, for an imputation credit, an FDP credit, or a Maori authority credit, means a ratio calculated under [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios)
+**maximum permitted ratio**, for an imputation credit or a Maori authority credit, means a ratio calculated under [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios)
 
 **maximum pooling value** is defined in [section EE 65](#DLM1514735) (Meaning of maximum pooling value)
 
@@ -100532,6 +100522,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) is defined in [section IA 5(6)](#DLM1517695) (Restrictions on companies’ loss balances carried forward) for the purposes of [Part I](#DLM1517683) (Treatment of tax losses):
 - (b) is defined in [section LP 4(3)](#DLM1518292) (Continuity rules for carrying credits forward) for the purposes of that section
+
+**minimum QC interest** is defined in [section HA 6(5)](#DLM1517141) (Corporate requirements) for the purposes of that section
 
 **minimum voting interest**—
 
@@ -101054,7 +101046,7 @@ In this Act, unless the context requires otherwise,—
 
 **parental tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
-**Part F activity** is defined in [schedule 4](#DLM1523257), part F, clause 7 (Rates of tax for schedular payments)
+**Part F activity** is defined in [schedule 4](#DLM1523257), part F, clause 7 (Standard rates of tax for schedular payments)
 
 **partial reinsurance** is defined in [section EY 12(3)](#DLM1515800) (Meaning of life reinsurance)
 
@@ -101112,6 +101104,8 @@ In this Act, unless the context requires otherwise,—
 - (h) the amount of an employer's superannuation cash contribution and the amount of ESCT withheld and paid; and
 - (i) the amount of an employer's superannuation cash contribution and the amount of tax withheld and paid, other than that described in paragraph (h); and
 - (j) other similar information that the Commissioner may require
+
+**PAYE income payment form period** means the payment period for which an employer must provide a PAYE income payment form under [section RD 22(2)](#DLM1519988) (Returns for amounts of tax paid to Commissioner)
 
 **PAYE intermediary**, for an employer, means—
 
@@ -101618,6 +101612,8 @@ In this Act, unless the context requires otherwise,—
   - (iii) life insurance companies; or
   - (iv) superannuation funds
 
+**QC continuity period** is defined in [section HA 6(5)](#DLM1517141) (Corporate requirements) for the purposes of that section
+
 **QCP transitional process** is defined in [section HZ 4B(7)](#DLM3683722) (Qualifying companies: transition into partnership)
 
 **QCST transitional process** is defined in [section HZ 4D(4)](#DLM3683724) (Qualifying companies: transition into sole traderships)
@@ -101724,14 +101720,14 @@ In this Act, unless the context requires otherwise,—
 
 **redemption payment** means the amount by which a payment made on the redemption of a commercial bill by the person who issued it is more than the money lent to the person, **issue**, in this definition, having the meaning given to it by [section 2](../1908/15-bills-of-exchange-act-1908.md#DLM137816) of the Bills of Exchange Act 1908
 
-**reduced deficit debit** is defined in [section OC 38](#DLM1519074) (Meaning of reduced deficit debit) for the purposes of [section OC 23](#DLM1519014) (FDPA breach of FDP ratio by PCA company)
+**reduced deficit debit**
 
 **redundancy payment**
 
 **refundable tax credit** means—
 
 - (a) a tax credit under [subpart LB](#DLM1517914) (Tax credits for payments, deductions, and family payments):
-- (b) a tax credit under [subpart LF](#DLM1518065) (Tax credits for foreign dividend payment (FDP) credits), excluding [section LF 8](#DLM1518093) (Credits for persons who are non-resident or who receive exempt income):
+- (b) *\[Repealed\]*
 - (bb) *\[Repealed\]*
 - (c) a tax credit under [subpart LO](#DLM1518260) (Tax credits for Maori authority credits):
 - (d) a tax credit under [sections LS 2](#DLM1518354), [LS 3(2)](#DLM1518356), and [LS 4(2)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors), if the person with the tax credit is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
@@ -101903,7 +101899,7 @@ In this Act, unless the context requires otherwise,—
   - (iiibb) [section LB 6B](#DLM6890116) (Tax credits for RLWT):
   - (iiic) [section LC 13](#DLM1949201) (Tax credits for independent earners):
   - (iv) [section LE 1](#DLM1518026) (Tax credits for imputation credits):
-  - (v) [section LF 1](#DLM1518066) (Tax credits for FDP credits):
+  - (v) *\[Repealed\]*
   - (vb) *\[Repealed\]*
   - (vi) [section LJ 2](#DLM1518102) (Tax credits for foreign income tax):
   - (vii) [section LK 1](#DLM1518135) (Tax credits relating to attributed CFC income):
@@ -102028,6 +102024,8 @@ In this Act, unless the context requires otherwise,—
 - (i) income to which [section YD 8](#DLM1523152) (Apportionment of premiums derived by non-resident general insurers) applies
 
 **schedular income tax liability** means the amount determined under [section BC 7](#DLM1512351) (Income tax liability of person with schedular income)
+
+**scheduled overhaul period**, for an aircraft engine and an aircraft and an operator of the aircraft, means the maximum permitted interval between successive aircraft engine overhauls of the aircraft engine that the operator is required to perform
 
 **schedular payment** is defined in [section RD 8](#DLM1519955) (Schedular payments)
 
@@ -102168,7 +102166,7 @@ In this Act, unless the context requires otherwise,—
   - (i) a holder of a share; and
   - (ii) a member of a company, whether the company’s capital is divided into shares or not:
 - (b) does not include a holder of a withdrawable share in a building society, except in the definitions of **investment society dividend** and **withdrawable share**:
-- (c) in [subparts HA](#DLM1517126) (Qualifying companies (QC)) and [OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), in the FDP rules and the imputation rules, and in the definition of **shareholder dividend statement**, includes a sharemilker (as defined in [section 2](../1937/37-share-milking-agreements-act-1937.md#DLM222504) of the Sharemilking Agreements Act 1937), to the extent to which the sharemilker derives payment for produce transactions directly from a co-operative dairy or milk company
+- (c) in [subparts HA](#DLM1517126) (Qualifying companies (QC)) and [OE](#DLM1519177) (Branch equivalent tax accounts (BETA)) and the imputation rules, and in the definition of **shareholder dividend statement**, includes a sharemilker (as defined in [section 2](../1937/37-share-milking-agreements-act-1937.md#DLM222504) of the Sharemilking Agreements Act 1937), to the extent to which the sharemilker derives payment for produce transactions directly from a co-operative dairy or milk company
 
 **shareholder agreement**, for a company,—
 
@@ -102199,7 +102197,7 @@ In this Act, unless the context requires otherwise,—
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 
-**shareholder FDP ratio** is defined in [section OC 39](#DLM1519085) (Meaning of shareholder FDP ratio) for the purposes of [sections OC 23](#DLM1519014) and [OC 36](#DLM1519058) (which relate to FDP credits and debits)
+**shareholder FDP ratio**
 
 **shareholder portion** is defined in [section GB 52](#DLM6663157) (Arrangements involving residential land: companies’ shares) for the purposes of that section
 
@@ -102487,11 +102485,11 @@ In this Act, unless the context requires otherwise,—
 **tax advantage**, in [sections GB 35](#DLM1516997) and [GB 36](#DLM1517000) (which relate to imputation arrangements to obtain a tax advantage), [GB 42](#DLM1517020) and [GB 43](#DLM1517023) (which relate to Maori authority credit arrangements to obtain a tax advantage) and [sections OB 61](#DLM1518861), [OC 28](#DLM1519031), [OD 21](#DLM1519154), and [OK 20](#DLM1519393) (which relate to memorandum accounts), means—
 
 - (a) the allowance, wholly or partly, of a tax credit under [section LE 1](#DLM1518026) (Tax credits for imputation credits):
-- (b) the allowance, wholly or partly, of a tax credit under [section LF 1](#DLM1518066) (Tax credits for FDP credits):
-- (c) the obtaining of a refund of FDP under [section LF 8](#DLM1518093) (Credits for persons who are non-resident or who receive exempt income):
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) the allowance, wholly or partly, of a tax credit under [section LO 1](#DLM1518261) (Tax credits for Maori authority credits):
 - (e) the arising of a credit to an imputation credit account under [sections OB 4 to OB 29](#DLM1518705) (which relate to credits arising to imputation credit accounts):
-- (f) the arising of a credit to an FDP account under [sections OC 6 to OC 12](#DLM1518975) (which relate to credits arising to FDP accounts):
+- (f) *\[Repealed\]*
 - (g) the arising of a credit to a Maori authority credit account under [sections OK 2 to OK 9](#DLM1519343) (which relate to credits arising to Maori authority credit accounts)
 
 **tax agent** means a person—
@@ -102776,6 +102774,7 @@ In this Act, unless the context requires otherwise,—
 - (e) [subpart HC](#DLM1517249) (Trusts):
 - (f) [subpart HZ](#DLM1517678) (Terminating provisions):
 - (g) [sections LE 4](#DLM1518036), [LE 5](#DLM1518038), [LF 2](#DLM1518068), [LF 3](#DLM1518070), and [LO 2](#DLM1518263) (which relate to tax credits for beneficiary minors):
+- (gb) the definitions of **look-through company** and **look-through counted owner**:
 - (h) [sections 43B](../1994/166-tax-administration-act-1994.md#DLM6661704), [59](../1994/166-tax-administration-act-1994.md#DLM351597), and [93B](../1994/166-tax-administration-act-1994.md#DLM1264858) of the Tax Administration Act 1994
 
 **trustee**,—
@@ -102833,6 +102832,8 @@ In this Act, unless the context requires otherwise,—
 **unlisted trust** is defined in [section CD 22(9)](#DLM1512596) (Returns of capital: off-market share cancellations) for the purposes of that section
 
 **unlisted widely-held trust** means a widely-held trust the units or interests in which are not quoted on the official list of a recognised exchange
+
+**unpriced aircraft engine**, for a person and an aircraft, means an aircraft engine that the person acquires with the aircraft and that does not have, for the person, a price identified separately from the rest of the aircraft
 
 **unwind** is defined in [section HR 10](#DLM2575746) (What happens when vehicle stops being financial institution special purpose vehicle?)
 
@@ -102959,7 +102960,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **actuarially determined**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **after-income tax earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **after-income tax loss**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **agricultural, horticultural, or viticultural company**: amended, on 1 April 2017, by [section 98(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **agricultural, horticultural, or viticultural company**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **aircraft engine**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **aircraft engine overhaul**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **amalgamated company**: substituted (with effect on 30 September 2010), on 29 August 2011, by [section 130(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **amalgamating company**: substituted (with effect on 30 September 2010), on 29 August 2011, by [section 130(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **amalgamation**: substituted (with effect on 30 September 2010), on 29 August 2011, by [section 130(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -102967,9 +102971,13 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **amount of tax**: amended, on 1 July 2016, by [section 50(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **amount of tax**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **amount of tax**: amended, on 1 April 2008, by [section 550(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **ancillary tax** paragraph (e): repealed, on 1 April 2017, by [section 288(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **ancillary tax** paragraph (f): repealed, on 1 April 2017, by [section 288(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **ancillary tax** paragraph (g): repealed, on 1 April 2017, by [section 288(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **ancillary tax** paragraph (kb): inserted, on 1 April 2008, by [section 550(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ancillary tax** paragraph (kc): inserted, on 1 July 2016, by [section 50(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **ancillary tax** paragraph (n): repealed, on 2 June 2016, by [section 71(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 **annual FDPA return**: repealed, on 1 April 2017, by [section 288(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **annual PCA return**: repealed, on 30 March 2017, by [section 288(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **apply**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103038,7 +103046,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **class closing animal balance**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(11)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **class of policies**: inserted, on 1 July 2010, by [section 557(27)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **close company** paragraph (b): repealed (with effect on 1 April 2008), on 30 March 2017, by [section 288(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **close relative**: replaced, on 1 April 2017, by [section 288(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **combined imputation and CTR ratio**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(10)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **combined imputation and FDP ratio**: repealed, on 1 April 2017, by [section 288(11)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **combined tax and earner-related payment** paragraph (b)(iii): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **commercial building**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **commercial fit-out**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -103060,13 +103070,16 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **consideration** paragraph (a): amended, on 30 March 2017, by [section 288(14)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **consideration** paragraph (b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(11)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **consolidated BETA group**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(12)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section YA 1 **consolidated FDP group**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(29)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **consolidated FDP group**: repealed, on 1 April 2017, by [section 288(15)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **continuity provisions** paragraph (fb): inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **continuity provisions** paragraph (h): repealed, on 1 April 2017, by [section 288(16)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **continuity provisions** paragraph (i): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(13)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **contract of employment**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(8)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **contract payment** paragraph (c): amended, on 1 April 2017, by [section 98(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **contractor R&D consideration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **control**: repealed, on 1 April 2010, by [section 557(31)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **convert**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(32)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **convertible credit**: repealed, on 1 April 2017, by [section 288(17)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **conveyancer**: inserted, on 1 July 2016, by [section 50(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **core technology**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **corpus**: replaced (with effect on 4 September 2010), on 27 February 2014, by [section 127(6)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -103075,8 +103088,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 2 December 2011, by [section 14(1)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 **cover review period**: inserted, on 1 July 2010, by [section 557(33)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **credit account continuity provisions** paragraph (b): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(14)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section YA 1 **credit account continuity provisions** paragraph (c): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(14)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **credit account continuity provisions**: replaced, on 1 April 2017, by [section 288(18)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **credit card repayment insurance**: inserted, on 1 July 2010, by [section 557(35)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **creditable membership**: inserted, on 1 April 2008, by [section 135(3)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **creditable membership** paragraph (b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(36)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103130,11 +103142,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **district health board**: repealed, on 1 October 2009, by [section 20(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **dividend** paragraph (a): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(43)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dividend** paragraph (b): replaced (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years), by [section 154(7)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **dividend** paragraph (c)(i): repealed, on 1 April 2017, by [section 288(22)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **dividend** paragraph (c)(ii): substituted, on 1 April 2010, by [section 557(44)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dividend** paragraph (d)(i): substituted, on 1 April 2010, by [section 557(44)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **dividend** paragraph (e): amended, on 30 March 2017, by [section 288(23)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 **dividend** paragraph (f): added (with effect on 1 April 2008), on 7 December 2009, by [section 118(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section YA 1 **dividend** paragraph (f): amended, on 30 March 2017, by [section 288(25)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **dividend** paragraph (e): replaced, on 1 April 2017, by [section 288(24)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **dividend** paragraph (f): replaced, on 1 April 2017, by [section 288(26)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **dividend treated as interest** paragraph (d): replaced, on 1 April 2017, by [section 288(27)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **donee organisation**: inserted, on 6 January 2010, by [section 557(45)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dwelling**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(11)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **dwelling** paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(a)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
@@ -103156,6 +103169,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employee** paragraph (c)(i): amended (with effect on 5 January 2010), on 24 February 2016, by [section 235(16)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **employee** paragraph (c)(i): amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(9)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **employee** paragraph (c)(i): amended, on 1 April 2008, by [section 550(12)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **employee** paragraph (c)(ii): amended, on 1 April 2017, by [section 98(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **employee** paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(50)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employee** paragraph (db): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(14)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **employee's superannuation accumulation** paragraph (a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(51)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103164,6 +103178,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employer** paragraph (c)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(52)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer** paragraph (c)(i): amended (with effect on 5 January 2010), on 24 February 2016, by [section 235(17)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **employer** paragraph (c)(i): amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(10)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **employer** paragraph (c)(ii): amended, on 1 April 2017, by [section 98(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **employer** paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(52)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer** paragraph (db): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 144(12)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **employer contribution**: inserted, on 1 April 2008, by [section 135(5)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -103189,7 +103204,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **estate**: replaced (with effect on 1 October 2015), on 16 November 2015, by [section 19(6)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(60)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(61)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **excess credit amount**: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(17)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **excess credit amount**: repealed, on 1 April 2017, by [section 288(28)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **excluded ancillary tax** paragraph (b): repealed, on 1 April 2017, by [section 288(29)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **excluded ancillary tax** paragraph (d): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(62)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excluded ancillary tax** paragraph (e): repealed, on 2 June 2016, by [section 71(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **excluded fixed rate security**: amended, on 1 April 2015 (not applying, for an income year, to a debenture that a person is party to, if the debenture is issued under an arrangement entered into before 22 November 2013; and a binding ruling on the application of section FA 2(5) was issued to the person in relation to the arrangement; and the binding ruling would continue to apply but for the repeal of the substituting debenture rule by the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (the **Act**); and for the whole of the income year, the total amount and the term of all debentures issued under the arrangement are not more than those disclosed in the application for the binding ruling; and the person makes an irrevocable election in writing, received by the Commissioner on or before 31 July 2014, that the repeal of the substituting debenture rule in the Act does not apply to their debenture), by [section 144(13)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -103214,8 +103230,16 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **family support**: repealed, on 1 April 2008, by [section 550(18)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **farm-out arrangement**: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(8)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **farmland**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(7)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
-- Section YA 1 **FDP rules**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(70)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **FDP rules** paragraph (d): repealed (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 98(18)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **FDP**: repealed, on 1 April 2017, by [section 288(32)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **FDP account**: repealed, on 1 April 2017, by [section 288(33)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **FDP credit**: repealed, on 1 April 2017, by [section 288(34)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **FDP debit**: repealed, on 1 April 2017, by [section 288(35)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **FDP penalty tax**: repealed, on 1 April 2017, by [section 288(36)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **FDP ratio**: repealed, on 1 April 2017, by [section 288(37)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **FDP reference period**: repealed, on 1 April 2017, by [section 288(38)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **FDP rules**: repealed, on 1 April 2017, by [section 288(39)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **FDPA**: repealed, on 1 April 2017, by [section 288(40)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **FDPA company**: repealed, on 1 April 2017, by [section 288(41)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **FIF net loss**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(18)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **FIF superannuation interest**: replaced (with effect on 1 April 2014), on 24 February 2016, by [section 235(21)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **finance lease** paragraph (b): amended, on 1 April 2008, by [section 550(19)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -103235,6 +103259,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **fishing quota emissions unit**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 117(7)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **fixed establishment** paragraph (c)(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **fixed-rate foreign equity**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(75)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **fixed-rate share** paragraph (a): amended, on 1 April 2017, by [section 288(42)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **fixed-rate share** paragraph (a): amended, on 2 November 2012, by [section 154(13)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **fixed-rate share** paragraph (e): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(76)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fixed-rate share** paragraph (f): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -103262,6 +103287,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **foreign investment variable-rate PIE** paragraph (a): amended, on 2 November 2012, by [section 154(15)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **foreign investment zero-rate PIE**: inserted, on 29 August 2011, by [section 130(7)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **foreign investment zero-rate PIE** paragraph (a): amended, on 2 November 2012, by [section 154(16)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **foreign LTC holder**: inserted, on 1 April 2017 (applying for income years beginning on or after this date), by [section 288(44)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **foreign non-dividend income**: substituted, on 21 December 2010, by [section 132(18)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 557(81)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **foreign public official**: repealed, on 7 November 2015, by [section 5(1)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
@@ -103280,9 +103306,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **former generally accepted accounting practice without IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(21)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(84)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **fully imputed** paragraph (a): amended, on 1 April 2017, by [section 288(47)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **fully imputed** paragraph (a): amended, on 30 March 2017, by [section 288(46)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **fully imputed** paragraph (a): amended, on 1 April 2013, by [section 154(18)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **fully imputed** paragraph (b): amended, on 30 March 2017, by [section 288(46)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **further FDP**: repealed, on 1 April 2017, by [section 288(48)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **FX hedge**: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 144(18)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **general insurance contract**: repealed (with effect on 1 April 2008), on 7 September 2010, by [section 117(10)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **general partner**: inserted, on 1 April 2008, by [section 23(7)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -103292,6 +103320,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **goods**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(22)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **goods**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(22)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **government screen production payment**: repealed (with effect on 1 January 2010), on 7 September 2010, by [section 117(11)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **grandparented charity**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(49)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **grandparented Maori authority**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(50)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **grandparented structure**: inserted (with effect on 30 July 2009), on 28 May 2010, by [section 96(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **grandparenting income year**: inserted, on 1 April 2011, by [section 132(19)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **grandparenting start day**: inserted, on 1 July 2010, by [section 557(87)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103323,6 +103353,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **IFRS 4**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(93)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **IFRS designated FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(22)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **IFRSE**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(94)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **income interest** paragraph (b): amended, on 1 April 2017, by [section 288(52)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **impaired credit adjustment**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **imputation additional tax**: amended (with effect on 1 October 2016), on 30 March 2017, by [section 288(51)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **income derived from New Zealand**: repealed, on 21 December 2010, by [section 132(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -103346,7 +103377,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **industry research co-operative**: repealed, on 1 October 2009, by [section 20(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 144(23)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **inform**: inserted, on 2 June 2016, by [section 71(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2009, by [section 22(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826023) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section YA 1 **initial provisional tax liability** paragraph (a): replaced, on 1 April 2017, by [section 98(6)(a)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2017, by [section 98(6)(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **initial treatment**: amended, on 1 April 2014, by [section 127(15)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **institution**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(9)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **insurance** paragraph (b): amended, on 24 February 2016, by [section 235(25)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -103429,9 +103461,19 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **local authority** paragraph (b)(ix): added, on 2 December 2011, by [section 14(2)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 **local authority** paragraph (b)(x): inserted (with effect on 1 November 2010), on 2 November 2012, by [section 154(22)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **look-through company**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(24)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **look-through company** paragraph (eb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(59)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **look-through company** paragraph (ec): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(59)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **look-through company** paragraph (ed): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(59)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **look-through company** paragraph (ee): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(59)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **look-through company** paragraph (ef): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(59)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **look-through company** paragraph (eg): inserted, on 1 April 2017 (applying for income years beginning on or after this date), by [section 288(60)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **look-through company deduction**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(25)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **look-through counted owner**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(26)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **look-through counted owner** paragraph (bb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(61)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **look-through counted owner** paragraph (c): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(62)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **look-through interest**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(27)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **look-through interest** paragraph (a): repealed, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(63)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **look-through interest** paragraph (b): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(64)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **loss** paragraph (c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(24)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **loss-attributing qualifying company**: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(28)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **loss balance**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(13)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -103448,7 +103490,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **market value circumstance** paragraph (a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(118)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **market value interest** paragraph (a): amended, on 2 November 2012, by [section 154(23)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **market value interest** paragraph (b): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **maximum deficit debit**: repealed, on 1 April 2017, by [section 288(65)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **maximum permitted ratio**: amended, on 1 April 2017, by [section 288(66)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **maximum permitted ratio**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(25)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **minimum QC interest**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(67)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **member** paragraph (b): repealed, on 1 April 2011, by [section 117(16)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **member credit contribution**: inserted, on 1 April 2008, by [section 135(6)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **member credit contribution** paragraph (a)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103588,6 +103633,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **owner's interests**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(33)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **paid work**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(11)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **Part F activity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(144)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **Part F activity**: amended, on 1 April 2017, by [section 98(8)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **partner**: substituted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partner’s associate**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **partner’s interests**: inserted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -103601,6 +103647,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **PAYE income payment form** paragraph (g): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **PAYE income payment form** paragraph (h): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PAYE income payment form** paragraph (i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(146)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **PAYE income payment form period**: inserted, on 1 April 2017, by [section 98(9)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **payroll donation**: inserted, on 6 January 2010, by [section 557(147)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **PCA**: repealed, on 30 March 2017, by [section 288(80)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **PCA company**: repealed, on 30 March 2017, by [section 288(81)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -103726,6 +103773,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **public unit trust** paragraph (a): amended, on 24 February 2016, by [section 235(49)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **public unit trust** paragraph (b)(vi): replaced, on 24 February 2016, by [section 235(49)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **public unit trust** paragraph (b)(vii): replaced, on 24 February 2016, by [section 235(49)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **QC continuity period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(92)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **QCP transitional process**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(37)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **QCST transitional process**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(38)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **qualifying debenture** paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -103748,8 +103796,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **recovery**: inserted (with effect on 4 September 2010 and applying for a person's income year that includes that date and for all later income years), on 30 June 2014, by [section 144(41)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **recourse property**: replaced (with effect on 1 April 2012), on 2 November 2012, by [section 154(33)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **recourse property**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(32)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **reduced deficit debit**: repealed, on 1 April 2017, by [section 288(93)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **redundancy payment**: repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(6)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **refundable tax credit** paragraph (a): amended, on 1 April 2008, by [section 550(52)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **refundable tax credit** paragraph (b): repealed, on 1 April 2017, by [section 288(94)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **refundable tax credit** paragraph (bb): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(95)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **refundable tax credit** paragraph (d): substituted, on 1 April 2010, by [section 557(177)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **refundable tax credit** paragraph (d): amended, on 17 July 2013, by [section 98(39)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -103787,6 +103837,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **residual income tax** paragraph (b)(iiib): inserted, on 1 April 2008, by [section 550(56)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **residual income tax** paragraph (b)(iiibb): inserted, on 1 July 2016, by [section 50(10)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **residual income tax** paragraph (b)(iiic): inserted (with effect on 1 April 2009), on 21 December 2010, by [section 132(39)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **residual income tax** paragraph (b)(v): repealed, on 1 April 2017, by [section 288(98)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **residual income tax** paragraph (b)(vb): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(99)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **residual income tax** paragraph (d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(31)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **residual income tax** paragraph (e): repealed, on 30 March 2017, by [section 288(100)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -103821,6 +103872,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **schedular income** paragraph (f): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(193)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **schedular income** paragraph (h): repealed, on 2 November 2012, by [section 154(36)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **schedular policyholder base income**: inserted, on 1 July 2010, by [section 557(194)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **scheduled overhaul period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(101)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **scientific or technological uncertainty**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(102)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **secured amounts**: substituted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(40)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **self-remission**: inserted (with effect on 1 April 2011), on 30 March 2017, by [section 288(103)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -103840,6 +103892,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **share purchase agreement**: amended (with effect on 1 October 2012), on 2 November 2012, by [section 154(37)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **share purchase agreement**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(29)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **share reorganisation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(199)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **shareholder** paragraph (c): amended, on 1 April 2017, by [section 288(105)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder** paragraph (c): amended, on 30 March 2017, by [section 288(104)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder** paragraph (c): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **shareholder agreement**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(200)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103849,6 +103902,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **shareholder-employee** paragraph (a): amended, on 30 March 2017, by [section 288(106)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder-employee** paragraph (b): repealed, on 30 March 2017, by [section 288(106)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder-employee** paragraph (c): repealed, on 30 March 2017, by [section 288(106)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **shareholder FDP ratio**: repealed, on 1 April 2017, by [section 288(107)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder portion**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(13)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **shareholding**: inserted, on 24 February 2016, by [section 235(60)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **significant capital activity**: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(40)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -103878,6 +103932,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **surrender value**: inserted, on 1 July 2010, by [section 557(207)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **systematic, investigative, and experimental activities**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(108)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **tax-base property**: amended, on 30 March 2017, by [section 288(110)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **tax advantage** paragraph (b): repealed, on 1 April 2017, by [section 288(109)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **tax advantage** paragraph (c): repealed, on 1 April 2017, by [section 288(109)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **tax advantage** paragraph (f): repealed, on 1 April 2017, by [section 288(109)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **tax charity**: inserted, on 1 July 2008, by [section 48(5)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **tax loss**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(31)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **tax pooling account**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 557(209)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103919,10 +103976,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **transfer of value** paragraph (b)(ii): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 132(46)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **transitional period**: inserted, on 1 April 2008, by [section 550(66)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **trust rules** paragraph (a): repealed, on 1 April 2011, by [section 117(30)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **trust rules** paragraph (gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(116)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **trust rules** paragraph (h): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 19(15)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **turnover**: amended, on 1 April 2008, by [section 23(14)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **UFTC**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(215)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **UFTC accounting period**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(216)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **unpriced aircraft engine**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(117)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **unwind**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(217)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **unwind**: amended (with effect on 1 June 2010), on 7 September 2010, by [section 117(31)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **valuation premiums**: inserted, on 1 July 2010, by [section 557(218)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -103997,15 +104056,15 @@ In this Act, unless the context requires otherwise,—
 
 (6) *\[Repealed\]*
 
-**FDP, imputation, and BETA rules**
+**Imputation and BETA rules**
 
 (7) The term **income tax**, in relation to tax that has been paid by a person, includes provisional tax in—
 
-- (a) the FDP rules:
+- (a) *\[Repealed\]*
 - (b) the imputation rules:
 - (c) [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)).
 
-after-income tax earnings, ancillary tax, BETA, double tax agreement, excluded ancillary tax, FDP rules, fixed-rate share, imputation rules, income tax, NRWT, PAYE, provisional tax, RWT, tax, tax avoidance, taxable income
+after-income tax earnings, ancillary tax, BETA, double tax agreement, excluded ancillary tax, fixed-rate share, imputation rules, income tax, NRWT, PAYE, provisional tax, RWT, tax, tax avoidance, taxable income
 
 2004 No 35 ss [HG 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IZ 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MB 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 9(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MI 21(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MK 8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 1W(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NE 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -104014,6 +104073,9 @@ after-income tax earnings, ancillary tax, BETA, double tax agreement, excluded a
 - Section YA 2(5): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 133(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353325) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 2(6) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 558(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401494) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 2(6): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 558(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401494) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 2(7) heading: replaced, on 1 April 2017, by [section 289(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832847) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 2(7)(a): repealed, on 1 April 2017, by [section 289(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832847) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 2 list of defined terms **FDP rules**: repealed, on 1 April 2017, by [section 289(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832847) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -105040,12 +105102,19 @@ associated person, company, co-operative company, double tax agreement, limited 
 (4) The notional single person is treated as having accumulated and as having always existed in relation to the balances, at the start of the 2001–02 tax year, of the unit trust’s—
 
 - (a) imputation credit account:
-- (b) foreign dividend payment (FDP) account:
+- (b) *\[Repealed\]*
 - (c) loss balances.
 
-company, FDP account, imputation credit account, loss balance, public unit trust, share, shareholder, tax year, unit trust
+company, imputation credit account, loss balance, public unit trust, share, shareholder, tax year, unit trust
 
 2004 No 35 s [OD 4(5A)–(5C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section YC 12(4)(b): repealed, on 1 April 2017, by [section 291(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832850) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YC 12 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 291(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832850) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
 
 <a id="DLM1523097"></a>
 
@@ -105285,22 +105354,24 @@ company, continuity provisions, market value, market value interest, share
 
 - (a) an insurer undergoes demutualisation; and
 - (b) the insurer or another company that is part of the same group of companies has, at the time of the commencement of the process of demutualisation, a credit that arose before 1 April 1992 in—
-  - (i) its imputation credit account:
-  - (ii) its FDP account.
+  - (i) its imputation credit account.
+  - (ii) *\[Repealed\]*
   - (iii) *\[Repealed\]*
 
 **Credit treated as arising on 1 April 1992**
 
 (13) Despite [section OZ 4](#DLM1519716) (Terminating modifications to debits for loss of shareholder continuity), for the purposes of [Part O](#DLM1518630) (Memorandum accounts), with effect from the date on which the insurer stops being a special corporate entity on the demutualisation, the credit is treated as having first arisen in the account on 1 April 1992 and not when it actually arose.
 
-branch equivalent tax account, community trust, company, direct market value interest, direct voting interest, FDP account, imputation credit account, insurer, life insurer, market value interest, net income, net loss, share, special corporate entity, tax year, trustee, voting interest
+branch equivalent tax account, community trust, company, direct market value interest, direct voting interest, imputation credit account, insurer, life insurer, market value interest, net income, net loss, share, special corporate entity, tax year, trustee, voting interest
 
 2004 No 35 s [OD 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section YC 17(12)(b)(ii): amended, on 1 July 2012 (applying for income years beginning on or after that date), by [section 133(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324208) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YC 17(12)(b)(i): amended, on 1 April 2017, by [section 292(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832851) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YC 17(12)(b)(ii): repealed, on 1 April 2017, by [section 292(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832851) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YC 17(12)(b)(iii): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 133(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324208) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YC 17 list of defined terms **FDP account**: repealed, on 1 April 2017, by [section 292(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832851) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -105327,7 +105398,7 @@ branch equivalent tax account, community trust, company, direct market value int
 
 **Credit account continuity**
 
-(3) If the initial owners hold a total of 66% or more of the ownership interests in the new parent immediately after the changeover, the new parent is treated for the purposes of subparts OB, OC, and OP (which relate to imputation credit accounts and FDP credit accounts) as—
+(3) If the initial owners hold a total of 66% or more of the ownership interests in the new parent immediately after the changeover, the new parent is treated for the purposes of [subparts OB](#DLM1518694) and [OP](#DLM1519408) (which relate to imputation credit accounts) as—
 
 - (a) holding, immediately after the changeover, the ownership interests in the subsidiary that the initial parent held immediately before the changeover; and
 - (b) having held the ownership interests for the period for which the ownership interests were treated as held by the initial parent.
@@ -105360,6 +105431,7 @@ amalgamation, company, continuity provisions, limited attribution company, marke
 
 <details><summary>Amendment history</summary>
 
+- Section YC 18(3): amended, on 1 April 2017, by [section 293](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832852) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YC 18(6): amended (with effect on 1 January 2011), on 2 November 2012, by [section 156(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985949) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YC 18(6)(a): amended (with effect on 1 January 2011), on 2 November 2012, by [section 156(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985949) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YC 18(6)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 569(1)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178913) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -106924,10 +106996,11 @@ The payment rate for an amount of a retirement scheme contribution made by a ret
 
 The shoulder references for this schedule are the following sections:
 
-[CB 28](#DLM1512479), [CD 53](#DLM1512767), [CS 1](#DLM1512902), [EK 8](#DLM1515178), [EK 12](#DLM1515190), [EK 23](#DLM1515222), [EX 20](#DLM1515467), [EX 50](#DLM1515572), [EY 43](#DLM1515935), [FE 22](#DLM1516488), [FM 28](#DLM1516703), [HA 15](#DLM1517160), [HA 24](#DLM1517190), [HC 22](#DLM1517310), [HC 34](#DLM1517358), [HF 1](#DLM1517472), [HL 29](#DLM1517602), [LC 1](#DLM1517930), [LC 2](#DLM1517937), [LE 2](#DLM1518028), [LJ 5](#DLM1518110), [LP 8](#DLM1518308), [LP 10](#DLM1518317), [OA 18](#DLM1518689), [OB 19](#DLM1518736), [OB 42](#DLM1518793), [OB 46](#DLM1518820), [OB 69](#DLM1518881), [OB 73](#DLM1518899), [OB 75](#DLM1518922), [OB 78](#DLM1518932), [OB 80](#DLM1518950), [OC 36](#DLM1519058), [OC 38](#DLM1519074), [OE 7](#DLM1519200), [OE 8](#DLM1519207), [OP 100](#DLM1519653), [OP 102](#DLM1519665), [RD 50](#DLM1520086), [RD 51](#DLM1520091), [RD 66](#DLM1520164), [RD 67](#DLM1520168), [RD 69](#DLM1520172), [RD 70](#DLM1520174), [RD 72](#DLM1520184), [RE 11–RE 19](#DLM1520222), [RF 9](#DLM1520331), [RF 12](#DLM1520364), [RM 21](#DLM1520458), [YA 1](#DLM1520575).
+[CB 28](#DLM1512479), [CD 53](#DLM1512767), [CS 1](#DLM1512902), [EK 8](#DLM1515178), [EK 12](#DLM1515190), [EK 23](#DLM1515222), [EX 20](#DLM1515467), [EX 50](#DLM1515572), [EY 43](#DLM1515935), [FE 22](#DLM1516488), [HA 15](#DLM1517160), [HA 24](#DLM1517190), [HC 22](#DLM1517310), [HC 34](#DLM1517358), [HF 1](#DLM1517472), [HL 29](#DLM1517602), [LC 1](#DLM1517930), [LC 2](#DLM1517937), [LE 2](#DLM1518028), [LJ 5](#DLM1518110), [LP 8](#DLM1518308), [LP 10](#DLM1518317), [OA 18](#DLM1518689), [OB 19](#DLM1518736), [OB 42](#DLM1518793), [OB 46](#DLM1518820), [OB 69](#DLM1518881), [OB 73](#DLM1518899), [OB 75](#DLM1518922), [OB 78](#DLM1518932), [OB 80](#DLM1518950), [OE 7](#DLM1519200), [OE 8](#DLM1519207), [OP 100](#DLM1519653), [OP 102](#DLM1519665), [RD 50](#DLM1520086), [RD 51](#DLM1520091), [RD 66](#DLM1520164), [RD 67](#DLM1520168), [RD 69](#DLM1520172), [RD 70](#DLM1520174), [RD 72](#DLM1520184), [RE 11–RE 19](#DLM1520222), [RF 9](#DLM1520331), [RF 12](#DLM1520364), [RM 21](#DLM1520458), [YA 1](#DLM1520575).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 part E: amended, on 1 April 2017, by [section 296](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832858) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 1 part E: amended (with effect on 30 June 2009), on 6 October 2009, by [section 577(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -107169,9 +107242,15 @@ For the purposes of counting months under this schedule, the number is reckoned 
 
 <a id="DLM1523257"></a>
 
-## Schedule 4 Rates of tax for schedular payments
+## Schedule 4 Standard rates of tax for schedular payments
 
 [ss RD 8](#DLM1519955), [YA 1](#DLM1520575)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 heading: replaced, on 1 April 2017, by [section 99(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523258"></a>
 
@@ -107181,32 +107260,57 @@ For the purposes of counting months under this schedule, the number is reckoned 
 
 #### 1
 
-A contract payment that relates to a non-resident contractor’s contract activity or service has a 0.15 rate of tax for each dollar of the payment, if the payment is—
+A contract payment that relates to a non-resident contractor’s contract activity or service has a standard rate of tax of 0.15 for each dollar of the payment, if the payment is—
 
 - (a) to the non-resident contractor:
 - (b) to an agent of the non-resident contractor:
 - (c) to a person acting on behalf of the non-resident contractor.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part A clause 1: amended, on 1 April 2017, by [section 99(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
 <a id="DLM1523260"></a>
 
 ### Part B Payments of company directors’ fees, examiners’ fees, honoraria, and other payments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part B heading: amended (with effect on 1 April 2008), on 7 September 2010, by [section 121(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955206) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+</details>
 
 <a id="DLM1523261"></a>
 
 #### 1
 
-A payment of a company director’s fee, or an examiner’s fee, or an honorarium, has a 0.33 rate of tax for each dollar of the payment.
+A payment of a company director’s fee, or an examiner’s fee, or an honorarium, has a standard rate of tax of 0.33 for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part B clause 1: amended, on 1 April 2017, by [section 99(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM3244600"></a>
 
 #### 1B
 
-A payment has a 0.33 rate of tax for each dollar of the payment, if it is for work or services performed by—
+A payment has a standard rate of tax of 0.33 for each dollar of the payment, if it is for work or services performed by—
 
 - (a) a local government elected representative:
 - (b) an official of a community organisation, society, or club:
 - (c) a chair or member of a committee, board, or council:
 - (d) an official, chair, or member of a body or organisation similar to one described in paragraph (b) or (c).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part B clause 1B: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 121(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955206) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Schedule 4 part B clause 1B: amended, on 1 April 2017, by [section 99(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523262"></a>
 
@@ -107219,13 +107323,6 @@ In this part, **examiner’s fee** means fees or remuneration for work or servic
 - (c) examining a candidate orally:
 - (d) examining a candidate’s practical work or performance.
 
-<details><summary>Amendment history</summary>
-
-- Schedule 4 part B heading: amended (with effect on 1 April 2008), on 7 September 2010, by [section 121(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955206) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Schedule 4 part B clause 1B: inserted (with effect on 1 April 2008), on 7 September 2010, by [section 121(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955206) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-
-</details>
-
 <a id="DLM1523264"></a>
 
 ### Part C Payments for work or services relating to primary production
@@ -107234,7 +107331,7 @@ In this part, **examiner’s fee** means fees or remuneration for work or servic
 
 #### 1
 
-A payment for work or services referred to in the following paragraphs has a 0.15 rate of tax for each dollar of the payment:
+A payment for work or services referred to in the following paragraphs has a standard rate of tax of 0.15 for each dollar of the payment:
 
 - (a) farming contract work:
 - (b) cultivation contract work:
@@ -107247,6 +107344,7 @@ A payment for work or services referred to in the following paragraphs has a 0.1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 part C clause 1: amended, on 1 April 2017, by [section 99(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Schedule 4 part C clause 1(b): substituted, on 1 April 2010, by [section 579(1)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Schedule 4 part C clause 1(e): repealed, on 1 April 2010, by [section 579(1)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -107292,13 +107390,19 @@ In this part,—
 
 #### 1
 
-A payment for commercial cleaning or maintenance work has a 0.20 rate of tax for each dollar of the payment.
+A payment for commercial cleaning or maintenance work has a standard rate of tax of 0.20 for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part D clause 1: amended, on 1 April 2017, by [section 99(6)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523273"></a>
 
 #### 2
 
-A payment for work or services referred to in the following paragraphs has a 0.15 rate of tax for each dollar of the payment:
+A payment for work or services referred to in the following paragraphs has a standard rate of tax of 0.15 for each dollar of the payment:
 
 - (a) mail delivery or collection:
 - (b) transporting school children:
@@ -107306,6 +107410,12 @@ A payment for work or services referred to in the following paragraphs has a 0.1
 - (d) refuse removal:
 - (e) caretaking or acting as a guard:
 - (f) street or road cleaning.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part D clause 2: amended, on 1 April 2017, by [section 99(7)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523274"></a>
 
@@ -107335,7 +107445,13 @@ In this part,—
 
 #### 1
 
-A payment for labour-only building work, or for labour-only fishing boat work, has a 0.20 rate of tax for each dollar of the payment.
+A payment for labour-only building work, or for labour-only fishing boat work, has a standard rate of tax of 0.20 for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part E clause 1: amended, on 1 April 2017, by [section 99(8)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523281"></a>
 
@@ -107366,25 +107482,43 @@ In this part,—
 
 #### 1
 
-A payment of a media contribution fee, or of a promotional appearance fee, has a 0.25 rate of tax for each dollar of the payment.
+A payment of a media contribution fee, or of a promotional appearance fee, has a standard rate of tax of 0.25 for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part F clause 1: amended, on 1 April 2017, by [section 99(9)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523288"></a>
 
 #### 2
 
-A payment that relates to media production work has a 0.20 rate of tax for each dollar of the payment, if part A of this schedule, and clauses 4 and 5 of this part do not apply to the payment.
+A payment that relates to media production work has a standard rate of tax of 0.20 for each dollar of the payment, if part A of this schedule, and clauses 4 and 5 of this part do not apply to the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part F clause 2: amended, on 1 April 2017, by [section 99(10)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523289"></a>
 
 #### 3
 
-A payment of a modelling fee has a 0.20 rate of tax for each dollar of the payment.
+A payment of a modelling fee has a standard rate of tax of 0.20 for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part F clause 3: amended, on 1 April 2017, by [section 99(11)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523290"></a>
 
 #### 4
 
-A payment for services connected with a non-resident entertainer providing or performing a Part F activity has a 0.20 rate of tax for each dollar of the payment, if the payment is—
+A payment for services connected with a non-resident entertainer providing or performing a Part F activity has a standard rate of tax of 0.20 for each dollar of the payment, if the payment is—
 
 - (a) to the non-resident entertainer:
 - (b) to an agent of the non-resident entertainer:
@@ -107392,7 +107526,8 @@ A payment for services connected with a non-resident entertainer providing or pe
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 part F clause 4: amended (with effect on 1 April 2008), on 6 October 2009, by [section 579(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 4 part F clause 4: amended, on 1 April 2017, by [section 99(12)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Schedule 4 part F clause 4: amended (with effect on 1 April 2008), on 6 October 2009, by [section 579(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -107400,7 +107535,7 @@ A payment for services connected with a non-resident entertainer providing or pe
 
 #### 5
 
-A payment for services connected with a New Zealand resident providing or performing a Part F activity has a 0.20 rate for each dollar of the payment, if clause 6 does not apply to the payment and it is—
+A payment for services connected with a New Zealand resident providing or performing a Part F activity has a standard rate of tax of 0.20 for each dollar of the payment, if clause 6 does not apply to the payment and it is—
 
 - (a) to the New Zealand resident:
 - (b) to an agent of the resident:
@@ -107408,7 +107543,8 @@ A payment for services connected with a New Zealand resident providing or perfor
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 part F clause 5: amended (with effect on 1 April 2008), on 6 October 2009, by [section 579(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 4 part F clause 5: amended, on 1 April 2017, by [section 99(13)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Schedule 4 part F clause 5: amended (with effect on 1 April 2008), on 6 October 2009, by [section 579(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -107416,7 +107552,7 @@ A payment for services connected with a New Zealand resident providing or perfor
 
 #### 6
 
-A payment for services connected with a New Zealand resident providing or performing a Part F activity has a 0.15 rate for each dollar of the payment, if the payment relates to shares of riding or driving fees and it is—
+A payment for services connected with a New Zealand resident providing or performing a Part F activity has a standard rate of tax of 0.15 for each dollar of the payment, if the payment relates to shares of riding or driving fees and it is—
 
 - (a) to the New Zealand resident, and the resident is an apprentice jockey or an apprentice driver:
 - (b) to an agent of the apprentice jockey or apprentice driver:
@@ -107424,7 +107560,8 @@ A payment for services connected with a New Zealand resident providing or perfor
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 part F clause 6: amended (with effect on 1 April 2008), on 6 October 2009, by [section 579(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 4 part F clause 6: amended, on 1 April 2017, by [section 99(14)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Schedule 4 part F clause 6: amended (with effect on 1 April 2008), on 6 October 2009, by [section 579(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -107460,8 +107597,8 @@ In this part,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 part F clause 7 **Part F activity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 579(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Schedule 2 part F clause 7 **schedular entertainment activities**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 579(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 4 part F clause 7 **Part F activity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 579(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Schedule 4 part F clause 7 **schedular entertainment activities**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 579(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178917) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -107473,7 +107610,13 @@ In this part,—
 
 #### 1
 
-A payment of commission or remuneration to an insurance agent or sub-agent, or to a salesperson has a 0.20 rate of tax for each dollar of the payment.
+A payment of commission or remuneration to an insurance agent or sub-agent, or to a salesperson has a standard rate of tax of 0.20 for each dollar of the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part G clause 1: amended, on 1 April 2017, by [section 99(15)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523307"></a>
 
@@ -107483,13 +107626,25 @@ A payment of commission or remuneration to an insurance agent or sub-agent, or t
 
 #### 1
 
-A payment that relates to a purchase of schedular natural products has a 0.25 rate of tax for each dollar of the payment, if the payment is made to the seller and it is not an exempt natural products payment.
+A payment that relates to a purchase of schedular natural products has a standard rate of tax of 0.25 for each dollar of the payment, if the payment is made to the seller and it is not an exempt natural products payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part H clause 1: amended, on 1 April 2017, by [section 99(16)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523309"></a>
 
 #### 2
 
-A payment that relates to a purchase of game has a 0.25 rate of tax for each dollar of the payment, if the payment is made to the seller.
+A payment that relates to a purchase of game has a standard rate of tax of 0.25 for each dollar of the payment, if the payment is made to the seller.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part H clause 2: amended, on 1 April 2017, by [section 99(17)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523310"></a>
 
@@ -107533,13 +107688,63 @@ In this part,—
 
 #### 1
 
-A personal service rehabilitation payment for a person under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) has a 0.105 rate of tax for each dollar of the payment.
+A personal service rehabilitation payment for a person under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) has a standard rate of tax of 0.105 for each dollar of the payment.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 part 1 clause 1: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Schedule 4 part I clause 1: amended, on 1 October 2010, by [section 38](../2010/27-taxation-budget-measures-act-2010.md#DLM2981075) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Schedule 4 part I clause 1: amended, on 1 October 2008, by [section 51](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328103) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Schedule 4 part I clause 1: amended, on 1 April 2017, by [section 99(18)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Schedule 4 part I clause 1: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+</details>
+
+<a id="DLM7306060"></a>
+
+### Part J Payments under labour-hire arrangements
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part J: inserted, on 1 April 2017, by [section 99(19)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) (and see [section 99(21)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618)) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7306062"></a>
+
+#### 1
+
+A payment by a person (the **payer**) to another person (the **payee**) has a standard rate of tax of 0.20 for each dollar of the payment if—
+
+- (a) 1 of the payer’s main activities is the business of arranging for a person or persons to perform work or services directly for clients of the payer; and
+- (b) the payment is made under an arrangement the performance of which, in whole or in part, involves the performance of work or services by the payee directly for a client of the payer, or directly for a client of another person; and
+- (c) in the case of the payer and the payee being associated persons described in [section YB 2](#DLM1523001) or [YB 3](#DLM1523003), the payer has chosen to apply this part to the payment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part J clause 1: inserted, on 1 April 2017, by [section 99(19)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) (and see [section 99(21)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618)) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7306064"></a>
+
+### Part W Voluntary schedular payments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part W: inserted, on 1 April 2017, by [section 99(20)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7306066"></a>
+
+#### 1
+
+A payment to a person is treated as a schedular payment (a **voluntary schedular payment**) and has a standard rate of tax of 0.20 for each dollar of the payment if—
+
+- (a) there is no obligation to withhold an amount from the payment under this Act or under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); and
+- (b) the payer and the payee have agreed that the payment is a voluntary schedular payment, and have recorded their agreement in a document.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 part W clause 1: inserted, on 1 April 2017, by [section 99(20)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912618) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -124705,6 +124910,8 @@ Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912421) of Part 1, [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912487) of Part 2, [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912550) of Part 3
 
+Income Tax (Minimum Family Tax Credit) Order 2016 (LI 2016/282): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/282-income-tax-minimum-family-tax-credit-order-2016.md)
+
 [Taxation (Thresholds for Community Housing Entities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md#DLM6958714) (LI 2016/220)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [Part 1](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516014)
@@ -124716,8 +124923,6 @@ Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [sectio
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [Part 3](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391614)
 
 Taxation (Support for Children in Hardship) Act 2015 (2015 No 118): [sections 4](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653410), [5](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653411)
-
-Income Tax (Minimum Family Tax Credit) Order 2015 (LI 2015/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/294-income-tax-minimum-family-tax-credit-order-2015.md)
 
 Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111): [Part 1](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567210)
 
