@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 April 2017
 
 **Assent:** 27 May 1989
 
@@ -181,11 +181,24 @@ An Act to reform the law relating to children and young persons who are in need 
   - (i) the day observed as the anniversary of the province in which the court is situated; and
   - (ii) any other day that is observed by the court as a court holiday
 
-**young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include any person who is or has been married or in a civil union
+**young person**,—
+
+- (a) in [Parts 2 to 3A](#DLM149452), means a person of or over the age of 14 years but under the age of 18 years:
+- (b) in [Parts 4](#DLM152191) and [5](#DLM154027), means a person of or over the age of 14 years but under the age of 17 years:
+- (c) in every other provision in this Act, means a person to whom the provision applies because he or she is or was a young person within the meaning of either paragraph (a) or (b):
+- (d) in any provision in any other enactment that defines the term young person by reference to this section or the meaning in this Act,—
+  - (i) has the meaning given in paragraph (b) if the provision relates to—
+    - (A) a criminal investigation, the commission of an offence, or criminal proceedings; or
+    - (B) any process associated with a criminal investigation, the commission of an offence, or criminal proceedings; or
+    - (C) [Parts 4](#DLM152191) and [5](#DLM154027) of this Act; or
+  - (ii) in any other case, has the meaning given in paragraph (a):
+- (e) does not include a person who is or has been married or in a civil union
 
 **youth advocate** means a barrister or solicitor appointed pursuant to [section 323](#DLM154035) to represent a child or young person
 
 **youth justice co-ordinator** means a youth justice co-ordinator appointed by the chief executive pursuant to [section 425](#DLM155030).
+
+(1A) In this Act, any reference to the chief executive includes a person who is a delegate of the chief executive or a subdelegate of that delegate irrespective of whether the provision in which the chief executive is referred to contains a reference to a delegate of the chief executive.
 
 (2) Where any proceedings are being considered or have been taken in respect of any offence allegedly committed by a person when that person was a child or young person, the age of that person at the date of the alleged offence shall be that person's age for the purpose of—
 
@@ -254,8 +267,9 @@ but nothing in this subsection shall—
 - Section 2(1) **victim**: replaced, on 6 December 2014, by [section 4](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054007) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Section 2(1) **working day**: replaced, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
-- Section 2(1) **young person**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **young person**: replaced, on 1 April 2017, by [section 4(1)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856711) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 2(1) **youth justice co-ordinator**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1A): inserted, on 1 April 2017, by [section 4(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856711) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 2(2): replaced, on 8 January 1995, by [section 2(6)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(2)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2(2)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
@@ -269,18 +283,13 @@ but nothing in this subsection shall—
 
 <a id="DLM5801106"></a>
 
-#### 2A Transitional and savings provisions relating to amendments to this Act
+#### 2A Transitional, savings, and related provisions
 
-(1) [Schedule 1AA](#DLM5801132) contains transitional and savings provisions—
-
-- (a) relating to amendments made to this Act on or after the commencement of the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002); and
-- (b) that affect other provisions of this Act (*see* subsection (2)).
-
-(2) The transitional and savings provisions set out in [Schedule 1AA](#DLM5801132), which relate to amendments made to this Act on or after the commencement of the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002), have effect for the purposes of this Act.
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM5801132) have effect according to their terms.
 
 <details><summary>Amendment history</summary>
 
-- Section 2A: inserted, on 5 December 2013, by [section 4](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621008) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
+- Section 2A: replaced, on 1 April 2017, by [section 5](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856715) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -411,7 +420,7 @@ In all matters relating to the administration or application of this Act (other 
 - (a) that the objects of this Act are attained; and
 - (b) that those objects are attained in a manner that is consistent with the principles set out in [sections 5](#DLM149440) and [6](#DLM149441).
 
-(2) In carrying out the duty imposed by subsection (1), the chief executive shall—
+(2) In carrying out the duty imposed by subsection (1), the chief executive must—
 
 - (a) monitor, and advise the Minister on, the effect of social policies and social issues on children, young persons, families, whanau, hapu, iwi, and family groups:
 - (b) promote—
@@ -423,9 +432,13 @@ In all matters relating to the administration or application of this Act (other 
 - (ba) in relation to child abuse,—
   - (i) promote, by education and publicity, among members of the public (including children and young persons) and members of professional and occupational groups, awareness of child abuse, the unacceptability of child abuse, the ways in which child abuse may be prevented, the need to report cases of child abuse, and the ways in which child abuse may be reported; and
   - (ii) develop and implement protocols for agencies (both governmental and non-governmental) and professional and occupational groups in relation to the reporting of child abuse, and monitor the effectiveness of such protocols:
+- (bb) ensure that services are available to children and young persons who are subject to any action or receiving any service under [Parts 2 to 7](#DLM147094) (with particular consideration to be given to the needs of those in care) that provide them with an opportunity and support to express their views about—
+  - (i) matters that are important to them in relation to that action or service; and
+  - (ii) the operation and effectiveness of processes and services under this Act, for the purpose of contributing to the improvement of these:
 - (c) ensure, wherever possible, that all policies adopted by the department, and all services provided by the department,—
   - (i) recognise the social, economic, and cultural values of all cultural and ethnic groups; and
   - (ii) have particular regard for the values, culture, and beliefs of the Maori people; and
+  - (iia) have regard to the views of children and young persons, including the views received by the services referred to in subsection (2)(bb):
   - (iii) support the role of families, whanau, hapu, iwi, and family groups; and
   - (iv) avoid the alienation of children and young persons from their family, whanau, hapu, iwi, and family group:
 - (d) establish and fund care and protection resource panels:
@@ -433,14 +446,146 @@ In all matters relating to the administration or application of this Act (other 
 - (f) ensure that persons providing services under this Act receive adequate training and comply with appropriate standards:
 - (g) monitor and assess the services provided under this Act by the department and by other organisations, groups, and individuals.
 
+(3) The services referred to in subsection (2)(bb) must operate independently from other services provided under this Act.
+
+(4) In this section, **in care** means—
+
+- (a) placed or detained in the custody or care of the chief executive, a person, a body, or an organisation under this Act; or
+- (b) remanded in the custody of the chief executive under [section 173](../2011/81-criminal-procedure-act-2011.md#DLM3360302) or [174](../2011/81-criminal-procedure-act-2011.md#DLM3360303) of the Criminal Procedure Act 2011; or
+- (c) detained in a residence under [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004.
+
 1974 No 72 ss 5, 6
 
 <details><summary>Amendment history</summary>
 
 - Section 7 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 7(2): amended, on 1 April 2017, by [section 6(1)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 7(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 7(2)(ba): inserted, on 1 July 1995, by [section 4(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343896) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 7(2)(bb): inserted, on 1 April 2017, by [section 6(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 7(2)(c)(iia): inserted, on 1 April 2017, by [section 6(3)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 7(3): inserted, on 1 April 2017, by [section 6(4)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 7(4): inserted, on 1 April 2017, by [section 6(4)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856717) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM7220900"></a>
+
+#### 7A Delegations made under section 41 of State Sector Act 1988 to social workers
+
+(1) A delegation made under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 by the chief executive of any of the functions or powers in the Act to a social worker is subject to this section.
+
+(2) Despite [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act, a social worker may not subdelegate any functions or powers delegated to him or her.
+
+(3) [Section 7F](#DLM7220905) applies to any delegation made to a social worker.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM7220901"></a>
+
+#### 7B Delegations made under section 41 of State Sector Act 1988 to persons who are not social workers
+
+A delegation made under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 by the chief executive of any of the functions or powers in the Act to a person who is not a social worker is subject to [section 7D](#DLM7220903), and [sections 7F](#DLM7220905) and [7G](#DLM7220906) apply to the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM7220902"></a>
+
+#### 7C Delegation of functions and powers conferred by court order or warrant
+
+(1) The chief executive may delegate his or her functions and powers under all or any of [sections 39](#DLM150002), [40](#DLM150005), [122](#DLM150481), [157](#DLM151074), [181](#DLM151622), [205](#DLM151666), or [386](#DLM154515) to a social worker or to any other person, even though those functions and powers are conferred by a court order or a warrant that is made or issued after the delegation is made.
+
+(2) The following apply to a delegation referred to in this section:
+
+- (a) [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, as if the delegation were made under that section; and
+- (b) if the delegation is to a social worker, [sections 7A](#DLM7220900) and [7F](#DLM7220905); and
+- (c) if the delegation is to a person who is not a social worker, [sections 7B](#DLM7220901), [7D](#DLM7220903), [7F](#DLM7220905), and [7G](#DLM7220906).
+
+<details><summary>Amendment history</summary>
+
+- Section 7C: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM7220903"></a>
+
+#### 7D Requirements for delegation to persons who are not social workers
+
+(1) This section applies to a delegation referred to in [section 7B](#DLM7220901) or [7C](#DLM7220902).
+
+(2) Before making a delegation to a person who is not a social worker, the chief executive must be satisfied that, in addition to any relevant requirements of [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 being met,—
+
+- (a) the person is appropriately qualified to perform the function or exercise the power, taking into account the person’s training, experience, and interpersonal skills; and
+- (b) if the person is outside the State services, the person will be bound by contractual obligations that are sufficient to support the appropriate exercise of the delegation.
+
+(3) The chief executive may make a delegation to a person who does not meet the requirement in subsection (2)(a) if the delegation is made for the sole purpose of that delegate subdelegating the function or power to a person—
+
+- (a) who works under the management or supervision of the delegate; and
+- (b) who is a social worker or meets the requirement in subsection (2)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 7D: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM7220904"></a>
+
+#### 7E Subdelegation of functions and powers by delegates who are not social workers
+
+(1) This section applies if a delegation referred to in [section 7B](#DLM7220901) or [7C](#DLM7220902) is made to a person—
+
+- (a) for the sole purpose of subdelegation (*see* [section 7D(3)](#DLM7220903)); or
+- (b) to whom the chief executive otherwise gives approval to subdelegate.
+
+(2) A subdelegation by the delegate of a function or power under [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 is subject to subsection (3).
+
+(3) Before subdelegating any function or power to a person, the delegate must be satisfied that the person is a social worker or meets the requirement in [section 7D(2)(a)](#DLM7220903).
+
+<details><summary>Amendment history</summary>
+
+- Section 7E: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM7220905"></a>
+
+#### 7F Delegations and subdelegations to be publicly notified
+
+(1) The delegations referred to in [sections 7A to 7C](#DLM7220900) and a subdelegation referred to in [section 7E](#DLM7220904) must be publicly notified, and information about all delegations and subdelegations must be made available on an Internet site maintained by the department and be available for inspection at the head office of the department, free of charge, until, in any case, the delegation or subdelegation is revoked.
+
+(2) The information required to be made available must include, in each case,—
+
+- (a) a description of the delegate or subdelegate, although the description need not identify any particular individual to whom the delegation or subdelegation is made but may instead give other identifying particulars, for example, the name of the specified office to which the delegation or subdelegation is made; and
+- (b) a description of the function or power that has been delegated or subdelegated; and
+- (c) a reference to the provision in this Act that provides for the function or power that has been delegated or subdelegated.
+
+(3) A failure to notify a delegation or a subdelegation does not affect its validity.
+
+<details><summary>Amendment history</summary>
+
+- Section 7F: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM7220906"></a>
+
+#### 7G Immunity for delegates outside Public Service
+
+[Section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies to a person outside the Public Service acting under a delegation referred to in [section 7B](#DLM7220901) or [7C](#DLM7220902) as if the person were a Public Service employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 7G: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -528,13 +673,40 @@ it is the duty of that court or, as the case requires, that person to ensure tha
 
 <a id="DLM149450"></a>
 
-#### 11 Duty of court and counsel to encourage and assist child or young person to participate in proceedings
+#### 11 Child’s or young person’s participation and views
 
-Where, in any proceedings under this Act, a child or young person appears before the Family Court or the Youth Court, that court and the barrister or solicitor representing the child or young person shall, where necessary and appropriate, encourage and assist the child or young person to participate in those proceedings to the degree appropriate to the age and level of maturity of the child or young person.
+(1) This section applies to the following proceedings and processes:
+
+- (a) proceedings under this Act in a District Court, Family Court, or Youth Court (all being first instance courts) and proceedings in the High Court, Court of Appeal, or Supreme Court on an appeal (other than on a point of law only) against a decision, finding, or order under this Act of a first instance court:
+- (b) the process for convening, and the proceedings of, a family group conference convened under this Act:
+- (c) the preparation or review of a plan for a child or young person (a **planning process**) under this Act:
+- (d) the taking of any other action or making of any other decision (any **other process**) under this Act that would or does significantly affect a child or young person who is the subject of that process.
+
+(2) In proceedings or a process to which this section applies,—
+
+- (a) the child or young person must be encouraged and assisted to participate in the proceedings or process to the degree appropriate for his or her age and level of maturity unless, in the view of a person specified in subsection (3), that participation is not appropriate, having regard to the matters to be heard or considered; and
+- (b) the child or young person must be given reasonable opportunities to freely express his or her views on matters affecting him or her; and
+- (c) if a child or young person has difficulties in expressing his or her views or being understood (for example, because of his or her age or language, or because of a disability), support must be provided to assist him or her to express his or her views and to be understood; and
+- (d) any views that the child or young person expresses (either directly or through a representative) must be taken into account.
+
+(3) The following persons must either perform the duties imposed by subsection (2)(a) to (c) or be satisfied, before undertaking any proceeding or process involving the child or young person, that those duties have been performed by another person:
+
+- (a) for proceedings before a court, the Judge or other person presiding and the barrister or solicitor representing the child or young person:
+- (b) for the process for convening, and the proceedings of, a family group conference, the person responsible for convening the conference:
+- (c) for a planning process, the person directed by the court to prepare or review the plan:
+- (d) for any other process, the person responsible for taking the action or making the decision.
+
+(4) Despite anything to the contrary in this Act and subject to subsection (5), a person providing support to a child or young person under subsection (2)(c) is entitled to be present at a proceeding or a meeting relating to a process referred to in subsection (1) at which the child or young person is present, to continue to provide that support to him or her but for no other purpose.
+
+(5) If the person responsible for a proceeding or process referred to in subsection (1) considers it is impracticable or inappropriate for the person providing support to be present at the proceeding or meeting, that person may not be present.
+
+(6) This section is not limited by [section 5(d)](#DLM149440) (which sets out a principle relating to ascertaining, considering, and giving weight to the wishes of the child or young person).
+
+(7) In this section, **support** includes support from a member of the child’s or young person’s family group or other person supporting the child or young person, a specialist service provider, or any other service under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 11: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 11: replaced, on 1 April 2017, by [section 8](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856725) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -597,7 +769,7 @@ Every medical practitioner who carries out a medical examination of any child or
 
 - (a) the child or young person is being, or is likely to be, harmed (whether physically or emotionally or sexually), ill-treated, abused, or seriously deprived; or
 - (b) the child's or young person's development or physical or mental or emotional well-being is being, or is likely to be, impaired or neglected, and that impairment or neglect is, or is likely to be, serious and avoidable; or
-- (ba) the child is a subsequent child of a parent to whom [section 18A](#DLM6889643) applies, and the parent has not demonstrated to the satisfaction of a social worker (under section 18A) or the court (under [section 18C](#DLM6889625)) that he or she meets the requirements of section 18A(3); or
+- (ba) the child is a subsequent child of a parent to whom [section 18A](#DLM6889643) applies, and the parent has not demonstrated to the satisfaction of the chief executive (under section 18A) or the court (under [section 18C](#DLM6889625)) that he or she meets the requirements of section 18A(3); or
 - (c) serious differences exist between the child or young person and the parents or guardians or other persons having the care of the child or young person to such an extent that the physical or mental or emotional well-being of the child or young person is being seriously impaired; or
 - (d) the child or young person has behaved, or is behaving, in a manner that—
   - (i) is, or is likely to be, harmful to the physical or mental or emotional well-being of the child or young person or to others; and
@@ -623,6 +795,7 @@ Every medical practitioner who carries out a medical examination of any child or
 <details><summary>Amendment history</summary>
 
 - Section 14(1)(ba): inserted, on 30 June 2016, by [section 7](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110523) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 14(1)(ba): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 14(2)(c): replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 
 </details>
@@ -645,10 +818,11 @@ For the purposes of this Act, it does not matter whether the conduct constitutin
 
 #### 15 Reporting of ill-treatment or neglect of child or young person
 
-Any person who believes that any child or young person has been, or is likely to be, harmed (whether physically, emotionally, or sexually), ill-treated, abused, neglected, or deprived may report the matter to a social worker or a constable.
+Any person who believes that any child or young person has been, or is likely to be, harmed (whether physically, emotionally, or sexually), ill-treated, abused, neglected, or deprived may report the matter to the chief executive or a constable.
 
 <details><summary>Amendment history</summary>
 
+- Section 15: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 15: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -669,40 +843,37 @@ No civil, criminal, or disciplinary proceedings shall lie against any person in 
 
 #### 17 Investigation of report of ill-treatment or neglect of child or young person
 
-(1) Where any social worker or constable receives a report pursuant to [section 15](#DLM149467) relating to a child or young person, that social worker or constable shall, as soon as practicable after receiving the report, undertake or arrange for the undertaking of such investigation as may be necessary or desirable into the matters contained in the report and shall, as soon as practicable after the investigation has commenced, consult with a care and protection resource panel in relation to the investigation.
+(1) If the chief executive or a constable receives a report under [section 15](#DLM149467) relating to a child or young person, he or she must,—
 
-(2) Where, after an investigation under subsection (1) into the matters contained in a report under [section 15](#DLM149467), the social worker or constable to whom the report was made reasonably believes that the child or young person to whom the report relates is in need of care or protection, that social worker or constable shall, as soon as practicable, notify a care and protection co-ordinator of those matters in accordance with [section 18](#DLM149472).
+- (a) as soon as practicable after receiving the report, if it appears that an investigation is necessary or desirable, commence an investigation or arrange for an investigation to be commenced into the matters contained in the report to the extent that an investigation is necessary or desirable; and
+- (b) as soon as practicable after an investigation has commenced, consult a care and protection resource panel in relation to the investigation; and
+- (c) unless it is impracticable or undesirable to do so, as soon as practicable after a decision is made not to investigate or the investigation has concluded, inform the person who made the report—
+  - (i) whether the report has been investigated; and
+  - (ii) if so, whether any further action has been taken.
 
-(3) Where any person receives a report pursuant to [section 15](#DLM149467) relating to a child or young person, that person shall, as soon as practicable after—
-
-- (a) that report is investigated under subsection (1); or
-- (b) a decision is made not to investigate the report,—
-
-unless it is impracticable or undesirable to do so, inform the person who made the report whether or not the report has been investigated and, if so, whether any further action has been taken with respect to it.
+(2) If, after an investigation, the chief executive or constable reasonably believes that the child or young person is in need of care or protection, he or she must, as soon as practicable, notify a care and protection co-ordinator in accordance with [section 18](#DLM149472).
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1): replaced, on 8 January 1995, by [section 6](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343898) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 17(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 17(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 17: replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
 <a id="DLM149472"></a>
 
-#### 18 Referral of care or protection cases to care and protection co-ordinator or youth justice co-ordinator by social workers or constables
+#### 18 Referral of care or protection cases to care and protection co-ordinator or youth justice co-ordinator
 
-(1) Where any social worker or constable believes, after inquiry, that any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(ba) or (e)](#DLM149457)), that social worker or constable shall forthwith report the matter to a care and protection co-ordinator, who shall convene a family group conference in accordance with [section 20](#DLM149478).
+(1) If the chief executive or a constable believes, after inquiry, that any child or young person is in need of care or protection (otherwise than on the ground specified in [section 14(1)(ba) or (e)](#DLM149457)), he or she must immediately report the matter to a care and protection co-ordinator, who must convene a family group conference under [section 20](#DLM149478).
 
-(2) Where any social worker suspects that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), that social worker may refer the matter to the appropriate enforcement agency.
+(2) If the chief executive suspects that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), the chief executive may refer the matter to the appropriate enforcement agency.
 
 (3) Where any enforcement officer believes, after inquiry, that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), that enforcement officer shall forthwith report the matter to a youth justice co-ordinator, who after consulting with that enforcement officer, and if that enforcement officer believes that the making of an application for a declaration under [section 67](#DLM150051) in respect of that child is required in the public interest, shall convene a family group conference in accordance with [section 247](#DLM152971).
 
 <details><summary>Amendment history</summary>
 
-- Section 18 heading: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 18(1): amended, on 30 June 2016, by [section 8](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110524) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
-- Section 18(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 18 heading: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18(1): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18(2): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -717,7 +888,7 @@ unless it is impracticable or undesirable to do so, inform the person who made t
 - (c) has, or is likely to have, the care or custody of the subsequent child; and
 - (d) is not a person to whom subsection (7) applies.
 
-(2) If a social worker believes on reasonable grounds that a person is a person to whom this section applies, the social worker must, after informing the person (where practicable) that he or she is to be assessed under this section, assess whether the person meets the requirements of subsection (3) in respect of the subsequent child.
+(2) If the chief executive believes on reasonable grounds that a person is a person to whom this section applies, the chief executive must, after informing the person (where practicable) that he or she is to be assessed under this section, assess whether the person meets the requirements of subsection (3) in respect of the subsequent child.
 
 (3) A person meets the requirements of this subsection if,—
 
@@ -726,23 +897,29 @@ unless it is impracticable or undesirable to do so, inform the person who made t
 
 (4) Following the assessment,—
 
-- (a) if subsection (5) applies, the social worker must apply for a declaration under [section 67](#DLM150051) that the subsequent child is in need of care or protection on the ground in [section 14(1)(ba)](#DLM149457); or
-- (b) in any other case, the social worker must decide not to apply as described in paragraph (a), and must instead apply under [section 18C](#DLM6889625) for confirmation of the decision not to apply under [section 67](#DLM150051).
+- (a) if subsection (5) applies, the chief executive must apply for a declaration under [section 67](#DLM150051) that the subsequent child is in need of care or protection on the ground in [section 14(1)(ba)](#DLM149457); or
+- (b) in any other case, the chief executive must decide not to apply as described in paragraph (a), and must instead apply under [section 18C](#DLM6889625) for confirmation of the decision not to apply under [section 67](#DLM150051).
 
-(5) The social worker must apply as described in subsection (4)(a) if the social worker is not satisfied that the person, following assessment under this section, has demonstrated that he or she meets the requirements of subsection (3).
+(5) The chief executive must apply as described in subsection (4)(a) if the chief executive is not satisfied that the person, following assessment under this section, has demonstrated that he or she meets the requirements of subsection (3).
 
 (6) No family group conference need be held before any application referred to in subsection (4) is made to the court, and nothing in [section 70](#DLM150054) applies.
 
 (7) This subsection applies to the parent of a subsequent child if, since he or she last became a person described in [section 18B](#DLM6889619),—
 
-- (a) the parent has been assessed under this section by a social worker in relation to a subsequent child and, following that assessment,—
+- (a) the parent has been assessed under this section in relation to a subsequent child and, following that assessment,—
   - (i) the court has confirmed, under [section 18C](#DLM6889625), a decision made under subsection (4)(b); or
-  - (ii) the social worker applied for a declaration under [section 67](#DLM150051) that the child was in need of care or protection on the ground in [section 14(1)(ba)](#DLM149457), but the application was refused on the ground that the court was satisfied that the parent had demonstrated that he or she met the requirements of subsection (3); or
+  - (ii) the chief executive applied for a declaration under [section 67](#DLM150051) that the child was in need of care or protection on the ground in [section 14(1)(ba)](#DLM149457), but the application was refused on the ground that the court was satisfied that the parent had demonstrated that he or she met the requirements of subsection (3); or
 - (b) the parent was, before this section came into force, subject to an investigation carried out by a social worker under [section 17](#DLM149470) in relation to a child who would, at that time, have fallen within the definition of a subsequent child, and the social worker did not at that time form the belief that the child was in need of care or protection on a ground in [section 14(1)(a) or (b)](#DLM149457).
 
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 30 June 2016, by [section 9](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110525) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 18A(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18A(4)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18A(4)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18A(5): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18A(7)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18A(7)(a)(ii): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -776,7 +953,7 @@ unless it is impracticable or undesirable to do so, inform the person who made t
 (1) An application under this section for confirmation of a decision under [section 18A(4)(b)](#DLM6889643) relating to the parent of a subsequent child must include—
 
 - (a) information showing that the person is a person to whom [section 18A](#DLM6889643) applies; and
-- (b) an affidavit, signed by the social worker, setting out the circumstances of the application and the reasons for the social worker’s belief that the parent meets the requirements of [section 18A(3)](#DLM6889643).
+- (b) an affidavit by the person making the application setting out the circumstances of the application and the reasons for the person’s belief that the parent meets the requirements of [section 18A(3)](#DLM6889643).
 
 (2) The application must be served in accordance with [section 152(1)](#DLM151060) as if it were an application for a declaration under [section 67](#DLM150051).
 
@@ -784,20 +961,25 @@ unless it is impracticable or undesirable to do so, inform the person who made t
 
 (4) After considering the application, the court may,—
 
-- (a) if subsection (5) applies, confirm the social worker’s decision under [section 18A(4)(b)](#DLM6889643) not to apply for a declaration under [section 67](#DLM150051); or
-- (b) decline to confirm the social worker’s decision under [section 18A(4)(b)](#DLM6889643), in which case [section 18D](#DLM6889654) applies; or
+- (a) if subsection (5) applies, confirm the chief executive’s decision under [section 18A(4)(b)](#DLM6889643) not to apply for a declaration under [section 67](#DLM150051); or
+- (b) decline to confirm the chief executive’s decision under [section 18A(4)(b)](#DLM6889643), in which case [section 18D](#DLM6889654) applies; or
 - (c) dismiss the application on the ground that it does not relate to a person to whom [section 18A](#DLM6889643) applies; or
-- (d) adjourn the hearing and require the social worker to—
+- (d) adjourn the hearing and require the chief executive to—
   - (i) provide such information as the court specifies, within the period specified by the court; or
   - (ii) reconsider all or any aspect of the assessment and report to the court within a period specified by the court.
 
-(5) The court may confirm the decision of a social worker under [section 18A(4)(b)](#DLM6889643) only if it is satisfied, on the basis of the written material before it (and, if the court has heard any person under subsection (3), any other material heard), that the parent in respect of whom the application is made has demonstrated that he or she meets the requirements of section 18A(3).
+(5) The court may confirm the decision of the chief executive under [section 18A(4)(b)](#DLM6889643) only if it is satisfied, on the basis of the written material before it (and, if the court has heard any person under subsection (3), any other material heard), that the parent in respect of whom the application is made has demonstrated that he or she meets the requirements of section 18A(3).
 
 (6) Except as provided in this section, nothing in Part 3 applies in respect of an application for, or a decision of a court on, confirmation of a decision made under [section 18A(4)(b)](#DLM6889643).
 
 <details><summary>Amendment history</summary>
 
 - Section 18C: inserted, on 30 June 2016, by [section 9](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110525) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 18C(1)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18C(4)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18C(4)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18C(4)(d): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18C(5): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -805,14 +987,16 @@ unless it is impracticable or undesirable to do so, inform the person who made t
 
 #### 18D Court declining to confirm decision
 
-If, under [section 18C(4)(b)](#DLM6889625), the court declines to confirm a social worker’s decision under [section 18A(4)(b)](#DLM6889643), the court must give written reasons for its decision, and the application for confirmation—
+If, under [section 18C(4)(b)](#DLM6889625), the court declines to confirm the chief executive’s decision under [section 18A(4)(b)](#DLM6889643), the court must give written reasons for its decision, and the application for confirmation—
 
-- (a) must be treated as an application for a declaration under [section 67](#DLM150051) made by the chief executive on the ground in [section 14(1)(ba)](#DLM149457), as if leave of the court had been granted under [section 68(c)](#DLM150052); and
+- (a) must be treated as an application for a declaration under [section 67](#DLM150051) on the ground in [section 14(1)(ba)](#DLM149457); and
 - (b) must be served and heard in accordance with [Part 3](#DLM151052) and the rules of court, except that, although [section 70](#DLM150054) does not apply, if a family group conference is convened pursuant to [section 72(3)](#DLM150060), the chief executive (or his or her representative) is entitled to attend the conference as if he or she were entitled to do so under [section 22(1)(a) to (h)](#DLM149480).
 
 <details><summary>Amendment history</summary>
 
 - Section 18D: inserted, on 30 June 2016, by [section 9](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110525) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 18D: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 18D(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -842,7 +1026,7 @@ believes that any child or young person is in need of care or protection on 1 or
 - (b) where the child is believed to be in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), report the matter to the appropriate enforcement agency; or
 - (c) take such other action as is appropriate in the circumstances.
 
-(3) For the purposes of determining whether or not it is necessary to convene a family group conference pursuant to subsection (2)(a), a care and protection co-ordinator may arrange for a case to be investigated by a social worker.
+(3) For the purposes of determining whether or not it is necessary to convene a family group conference pursuant to subsection (2)(a), a care and protection co-ordinator may arrange for a case to be investigated by the chief executive.
 
 (4) Every care and protection co-ordinator to whom a case is referred pursuant to subsection (1) by a court shall,—
 
@@ -860,6 +1044,7 @@ believes that any child or young person is in need of care or protection on 1 or
 - Section 19(1): amended, on 30 June 2016, by [section 10](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110530) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 19(1): amended, on 8 January 1995, by [section 7(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 19(1A): inserted, on 8 January 1995, by [section 7(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 19(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 19(4): inserted, on 8 January 1995, by [section 7(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
@@ -902,7 +1087,10 @@ Every care and protection co-ordinator shall, before convening any family group 
   unless the care and protection co-ordinator convening the conference is of the opinion that that person's attendance would not be in the interests of the child or young person, or would be undesirable for any other reason:
 
 - (c) the care and protection co-ordinator who is convening the conference, or any care and protection co-ordinator who is acting for that person:
-- (d) where the conference has been convened on the basis of a report under [section 18(1)](#DLM149472) from a social worker or a constable, that social worker or constable, or any social worker or constable who is acting for that person:
+- (d) if the conference was convened on the basis of a report under [section 18(1)](#DLM149472),—
+  - (i) the person who made the report (**A**); or
+  - (ii) if A was a delegate of the chief executive, a person acting for A (who must also be a person who has been delegated the chief executive’s power to make reports under [section 18(1)](#DLM149472)); or
+  - (iii) if A was a constable, another constable acting for him or her:
 - (e) where the conference has been convened on the basis of a referral of a matter under [section 19(1)(a)](#DLM149473) by any body or organisation, a representative of that body or organisation:
 - (f) where the conference has been convened or reconvened, for the purposes of [section 145](#DLM151043), in respect of a child or young person, a representative of the person who has the care of that child or young person pursuant to an agreement to which that section applies, or who it is proposed should have the care of that child or young person pursuant to such an agreement:
 - (g) if the child or young person is under the guardianship of the court under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), any person appointed as agent for the court under that Act, or any representative of that person:
@@ -915,7 +1103,7 @@ Every care and protection co-ordinator shall, before convening any family group 
 
 <details><summary>Amendment history</summary>
 
-- Section 22(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 22(1)(d): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 22(1)(g): replaced, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 22(1)(g): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 22(3): inserted, on 30 June 2016, by [section 11](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110532) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
@@ -1022,9 +1210,13 @@ The functions of a family group conference convened under this Part are as follo
 
 (1) Where a family group conference makes any decision or recommendation, or formulates any plan, pursuant to [section 29(1)](#DLM149489) or subsection (4) of this section, the care and protection co-ordinator who convened that conference shall,—
 
-- (a) where the conference was convened under [section 18(1)](#DLM149472) on the basis of a report from a social worker or a constable,—
-  - (i) communicate that decision, recommendation, or plan to that social worker or constable (or any person acting for that social worker or that constable), and to every person who will be directly involved in the implementation of the decision, recommendation, or plan; and
-  - (ii) seek the agreement of that social worker or constable (or any person acting for that social worker or that constable), and of every other person to whom that decision, recommendation, or plan is communicated pursuant to subparagraph (i), to that decision, recommendation, or plan:
+- (a) if the conference was convened on the basis of a report under [section 18(1)](#DLM149472),—
+  - (i) communicate that decision, recommendation, or plan to—
+    - (A) the person who made the report (**A**); or
+    - (B) if A was a delegate of the chief executive, a person acting for A (who must also be a person who has been delegated the chief executive’s power to make reports under [section 18(1)](#DLM149472)); or
+    - (C) if A was a constable, another constable acting for him or her; and
+  - (ii) communicate that decision, recommendation, or plan to every person who will be directly involved in its implementation; and
+  - (iii) seek the agreement of the persons described in paragraph (a)(i)(A), (B), or (C) (as relevant in any case) and paragraph (a)(ii) to that decision, recommendation, or plan:
 - (b) where the conference was convened under [section 19(2)(a)](#DLM149473) on the basis of a referral from any body, organisation, or court,—
   - (i) communicate that decision, recommendation, or plan to that body, organisation, or court, and to every person who will be directly involved in the implementation of that decision, recommendation, or plan; and
   - (ii) seek the agreement of that organisation or body, and of every other person (other than a court) to whom that decision, recommendation, or plan is communicated pursuant to subparagraph (i), to that decision, recommendation, or plan.
@@ -1039,9 +1231,7 @@ The functions of a family group conference convened under this Part are as follo
 
 <details><summary>Amendment history</summary>
 
-- Section 30(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 30(1)(a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 30(1)(a)(ii): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 30(1)(a): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -1056,18 +1246,18 @@ The functions of a family group conference convened under this Part are as follo
 
 the care and protection co-ordinator who convened the conference—
 
-- (c) shall,—
-  - (i) where the conference was convened under [section 18(1)](#DLM149472) on the basis of a report from a social worker or a constable, make a report on the matter to that social worker or constable; or
-  - (ii) in any other case, report the matter to a social worker:
+- (c) must,—
+  - (i) if the conference was convened on the basis of a report under [section 18(1)](#DLM149472), make a report on the matter to the person who made the report; or
+  - (ii) in any other case, report the matter to the chief executive:
 - (d) shall, where proceedings have been commenced under this Act in any court in relation to the child or young person in respect of whom the conference was convened, report the matter to that court:
 - (e) shall, in every case, consult with a care and protection resource panel.
 
-(2) Where a care and protection co-ordinator makes a report, under subsection (1)(c)(i) or (ii), to any social worker or constable, that social worker or constable may take such action under this Act as that person considers appropriate.
+(2) If a care and protection co-ordinator makes a report under subsection (1)(c)(i) or (ii), the person to whom that report is made may take any action under this Act that he or she considers appropriate.
 
 <details><summary>Amendment history</summary>
 
-- Section 31(1)(c)(i): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 31(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 31(1)(c): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 31(2): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -1102,22 +1292,29 @@ the care and protection co-ordinator who convened the conference—
 
 - (a) any person to whom a copy of that record is required to be sent pursuant to [section 32](#DLM149492):
 - (b) any care and protection co-ordinator:
-- (c) any social worker:
+- (c) the chief executive:
 - (d) any other person who, in the opinion of a care and protection co-ordinator, has a genuine and proper interest in the matter.
 
 (3) Nothing in this section limits or affects the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2)(c): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
 
 <a id="DLM149495"></a>
 
 #### 34 Chief executive to give effect to decisions, recommendations, and plans of family group conference
 
-(1) The chief executive shall consider every decision, recommendation, or plan that is made or formulated by a family group conference pursuant to this Part (other than a decision, recommendation, or plan to which the agreement of a social worker is not secured under [section 30](#DLM149490)), and, unless the chief executive considers that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
+(1) The chief executive shall consider every decision, recommendation, or plan that is made or formulated by a family group conference pursuant to this Part (other than a decision, recommendation, or plan for which agreement of a delegate of the chief executive is not secured under [section 30](#DLM149490)), and, unless the chief executive considers that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
 
 (2) The chief executive may, from time to time, make such grants or provide such financial assistance as may be necessary to give effect to any decision, recommendation, or plan made or formulated by a family group conference pursuant to this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 34 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 34(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 34(1): amended, on 30 June 2016, by [section 14](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110536) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 34(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 34(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -1149,7 +1346,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 (1) For the purpose of reviewing a decision, recommendation, or plan made or formulated by a family group conference, the care and protection co-ordinator who convened the conference—
 
 - (a) must (subject to subsection (1A)) reconvene the conference on or before the review date (if any) specified in the plan; and
-- (b) must reconvene the conference if required to do so, in accordance with subsection (1B), by a social worker; and
+- (b) must reconvene the conference if required to do so, in accordance with subsection (1B), by the chief executive; and
 - (c) must reconvene the conference if required to do so, in accordance with subsection (1B), by an iwi social service, a cultural social service, or a child and family support service, but only if that service—
   - (i) was the body or organisation that referred the relevant child or young person to a care and protection co-ordinator under [section 19](#DLM149473); or
   - (ii) is a body or organisation directly involved in the implementation of the decision, recommendation, or plan to be considered; and
@@ -1157,7 +1354,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 (1A) Subsection (1)(a) does not apply if—
 
-- (a) the care and protection co-ordinator, after consulting the social worker, is of the view that no further action under the plan is required; or
+- (a) the care and protection co-ordinator, after consulting the chief executive, is of the view that no further action under the plan is required; or
 - (b) before the review date, a court makes any of the following orders in respect of the child or young person to whom the plan relates:
   - (i) a services order under [section 86](#DLM150089):
   - (ii) a support order under [section 91](#DLM150402):
@@ -1165,7 +1362,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
   - (iv) a guardianship order under [section 110](#DLM150441) that appoints any person as the sole guardian of the child or young person:
   - (v) a special guardianship order under [section 113A](#DLM6890569).
 
-(1B) A social worker, or a service referred to in subsection (1)(c), may require a care and protection co-ordinator to reconvene a family group conference under subsection (1)(b) or (c) only if the social worker or service is satisfied that there has been a change of circumstances such that the decision, recommendation, or plan no longer adequately addresses the needs of the child or young person to whom it relates.
+(1B) The chief executive, or a service referred to in subsection (1)(c), may require a care and protection co-ordinator to reconvene a family group conference under subsection (1)(b) or (c) only if the chief executive or service is satisfied that there has been a change of circumstances such that the decision, recommendation, or plan no longer adequately addresses the needs of the child or young person to whom it relates.
 
 (2) [Sections 20 to 35](#DLM149478) shall apply, with all necessary modifications, with respect to every family group conference reconvened under this section.
 
@@ -1173,8 +1370,11 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 - Section 36 heading: amended, on 30 June 2016, by [section 16(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110538) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 36(1): replaced, on 30 June 2016, by [section 16(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110538) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 36(1)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 36(1A): inserted, on 30 June 2016, by [section 16(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110538) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 36(1A)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 36(1B): inserted, on 30 June 2016, by [section 16(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110538) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 36(1B): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -1216,11 +1416,13 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 #### 39 Place of safety warrants
 
-(1) Any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application in writing verified in accordance with [section 99](#DLM150416) of that Act, is satisfied that there are reasonable grounds for suspecting that a child or young person is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm may issue a warrant authorising any constable or a social worker, either by name or generally, to search for the child or young person.
+(1) Any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application in writing verified in accordance with [section 99](#DLM150416) of that Act, is satisfied that there are reasonable grounds for suspecting that a child or young person is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm may issue a warrant authorising any constable, either by name or generally, or the chief executive, to search for the child or young person.
 
-(2) An application for a warrant under subsection (1) may be made by a constable or a social worker.
+(1A) The function of executing a warrant issued in the name of the chief executive may be performed by a social worker or any other person authorised under a delegation to carry out that function (*see* [section 7C](#DLM7220902)).
 
-(3) Any person authorised by warrant under this section to search for any child or young person may—
+(2) An application for a warrant under subsection (1) may be made by a constable or the chief executive.
+
+(3) Any person executing a warrant to search for any child or young person may—
 
 - (a) enter and search, by force if necessary, any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises or place:
 - (b) if that person believes, on reasonable grounds, that the child or young person has suffered, or is likely to suffer, ill-treatment, serious neglect, abuse, serious deprivation, or serious harm,—
@@ -1233,9 +1435,12 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 <details><summary>Amendment history</summary>
 
+- Section 39(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 39(1): amended, on 1 October 2012, by [section 207(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136936) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 39(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 39(1A): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 39(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 39(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 39(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 39(3)(b)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 39(4): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -1252,13 +1457,15 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
   - (i) to act in a manner harmful to the child or young person or any other person; or
   - (ii) to cause serious damage to property,—
 
-  issue a warrant authorising any constable or a social worker, either by name or generally, to search for the child or young person.
+issue a warrant authorising any constable, either by name or generally, or the chief executive, to search for the child or young person.
 
-(2) An application for a warrant under subsection (1) may be made by a constable or a social worker.
+(1A) The function of executing a warrant issued in the name of the chief executive may be performed by a social worker or any other person authorised under a delegation to carry out that function (*see* [section 7C](#DLM7220902)).
+
+(2) An application for a warrant under subsection (1) may be made by a constable or the chief executive.
 
 (3) The alleged commission of an offence shall not of itself be sufficient grounds for the issue of a warrant under this section.
 
-(4) Any person authorised by warrant under this section to search for any child or young person may—
+(4) Any person executing a warrant to search for any child or young person may—
 
 - (a) enter and search, by force if necessary, any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises or place:
 - (b) either—
@@ -1271,8 +1478,12 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 40(1): amended, on 1 October 2012, by [section 207(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136936) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 40(1A): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 40(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 40(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 40(4): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 40(4)(b)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 40(5): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -1326,7 +1537,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 - (a) a parent or guardian of the child or young person; or
 - (b) any other person who previously had the care of the child or young person; or
 - (c) any member of the child's or young person's family, whanau, or family group; or
-- (d) any person approved by a social worker.
+- (d) any person approved by the chief executive.
 
 (2) If it is not practicable or appropriate to place the child or young person with any of the persons specified in any of paragraphs (a) to (d) of subsection (1), the chief executive may place the child or young person in a residence.
 
@@ -1336,6 +1547,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 - Section 43 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 43(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 43(1)(d): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 43(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 43(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -1395,14 +1607,14 @@ Where an application is made to the court under [section 44](#DLM150014), or a c
 
 <a id="DLM150020"></a>
 
-#### 47 Social worker or constable to furnish report to Commissioner where child or young person released before required to be brought before court
+#### 47 Report to be furnished to Commissioner where child or young person released before required to be brought before court
 
 (1) Where—
 
 - (a) a child or young person is placed in the custody of the chief executive pursuant to [section 39](#DLM150002) or [section 40](#DLM150005) or [section 42](#DLM150010); and
 - (b) the child or young person is released from that custody before the child or young person is required by [section 45(a)](#DLM150016) to be brought before the court,—
 
-the social worker or constable who placed the child or young person in that custody shall, as soon as practicable after the release of the child or young person, send to the Commissioner a report containing the details required by subsection (2).
+the person who placed the child or young person in that custody shall, as soon as practicable after the release of the child or young person, send to the Commissioner a report containing the details required by subsection (2).
 
 (2) The details to be included in a report required by subsection (1) in relation to the placing of a child or young person in the custody of the chief executive are as follows:
 
@@ -1411,19 +1623,19 @@ the social worker or constable who placed the child or young person in that cust
 - (c) where and with whom the chief executive placed the child or young person while the child or young person was in the chief executive's custody:
 - (d) whether a medical examination of the child or young person was carried out pursuant to [section 53](#DLM150032), and, if so, the findings of that examination:
 - (e) the reason for releasing the child or young person from the custody of the chief executive:
-- (f) the details of any further action that the social worker or constable has taken, or is proposing to take, in relation to the child or young person.
+- (f) the details of any further action that the person who placed the child or young person in that custody has taken, or is proposing to take, in relation to the child or young person.
 
 <details><summary>Amendment history</summary>
 
-- Section 47 heading: amended, on 1 October 2008, pursuant to [section 116(a)(i)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 47(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 47 heading: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 47(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 47(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 47(2)(e): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 47(2)(f): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 47(2)(f): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -1438,9 +1650,9 @@ the social worker or constable who placed the child or young person in that cust
   - (i) the child or young person does not wish to be returned to a parent or guardian or other person having the care of the child or young person; or
   - (ii) no parent or guardian or other such person is willing or able to have custody of the child or young person,—
 
-  place the child or young person in the custody of the chief executive by delivering the child or young person to a social worker.
+place the child or young person in the custody of the the chief executive (acting through his or her delegate) by delivering the child or young person to a social worker.
 
-(2) Placement of a child or young person in the custody of the chief executive shall be sufficient authority for the detention of the child or young person by a social worker or in a residence under this Act until—
+(2) Placement of a child or young person in the custody of the chief executive shall be sufficient authority for the detention of the child or young person by the delegate or in a residence under this Act until—
 
 - (a) the child or young person agrees to being returned to a parent or guardian or other person usually having the care of the child or young person who is willing to have the care of the child or young person; or
 - (b) an application is made to the court for a declaration under [section 67](#DLM150051) and the child or young person is brought before the court for the purpose of determining whether the child or young person is to be held in custody pending the disposal of the application; or
@@ -1448,16 +1660,18 @@ the social worker or constable who placed the child or young person in that cust
 
 whichever first occurs.
 
-(3) In subsections (1) and (2) the term **young person** means a person of or over the age of 14 years but under the age of 17 years.
+(3) In subsections (1) and (2) the term **young person** means a person of or over the age of 14 years but under the age of 18 years.
 
 1974 No 72 s 12; 1981 No 113 [s 50](../1981/113-summary-offences-act-1981.md#DLM53756); 1982 No 135 s 4
 
 <details><summary>Amendment history</summary>
 
+- Section 48(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 48(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 48(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 48(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 48(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 48(3): amended, on 8 January 1995, by [section 8](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344600) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 48(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -1474,7 +1688,7 @@ whichever first occurs.
 
 the court may order the child or young person to attend for a medical examination by a medical practitioner.
 
-(2) An application for an order under subsection (1) may be made by a social worker or a constable.
+(2) An application for an order under subsection (1) may be made by the chief executive or a constable.
 
 (3) Every application for an order under subsection (1) shall be served on the barrister or solicitor representing the child or young person and on such other persons as the court directs.
 
@@ -1487,6 +1701,7 @@ the court may order the child or young person to attend for a medical examinatio
 <details><summary>Amendment history</summary>
 
 - Section 49(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 49(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 49(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1523,21 +1738,24 @@ Any order under [section 49](#DLM150027) may be made on such terms and condition
 
 <a id="DLM150032"></a>
 
-#### 53 Medical examination of child or young person at request of social worker
+#### 53 Medical examination of child or young person at request of chief executive
 
 (1) This section applies to any child or young person—
 
 - (a) in respect of whom a warrant has been issued under [section 39](#DLM150002); or
 - (b) who is placed in the custody of the chief executive under that section or under [section 40](#DLM150005) or [section 42](#DLM150010).
 
-(2) A social worker may, with the consent of any parent or guardian of the child or young person, arrange for any child or young person to whom this section applies to be medically examined by a medical practitioner.
+(2) The chief executive may, with the consent of any parent or guardian of the child or young person, arrange for any child or young person to whom this section applies to be medically examined by a medical practitioner.
 
-(3) Where, after making reasonable efforts to do so, a social worker does not obtain the consent of a parent or guardian of a child or young person to a medical examination under subsection (2), a social worker may require the child or young person to be medically examined by a medical practitioner.
+(3) Where, after making reasonable efforts to do so, the chief executive does not obtain the consent of a parent or guardian of a child or young person to a medical examination under subsection (2), the chief executive may require the child or young person to be medically examined by a medical practitioner.
 
 <details><summary>Amendment history</summary>
 
+- Section 53 heading: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 53(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 53(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 53(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 52(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 53(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -1548,8 +1766,14 @@ Any order under [section 49](#DLM150027) may be made on such terms and condition
 
 Every child or young person who is medically examined under [section 53](#DLM150032) is entitled to have present during that examination 1 adult—
 
-- (a) who is nominated for that purpose by that child or young person or, if the age or level of maturity of the child or young person makes it impracticable for him or her to make such a nomination, by a social worker; and
+- (a) who is nominated for that purpose by that child or young person or, if the age or level of maturity of the child or young person makes it impracticable for him or her to make such a nomination, by the chief executive; and
 - (b) who consents to be present.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
 
 <a id="DLM150036"></a>
 
@@ -1568,17 +1792,24 @@ Every child or young person who is medically examined under [section 53](#DLM150
 
 #### 56 Medical practitioner to prepare report on examination
 
-Every medical practitioner who carries out a medical examination of a child or young person under [section 53](#DLM150032) shall forthwith prepare a written report of the results of that examination and shall supply that report to the social worker by whom the examination was arranged or required, as the case may be.
-
-<a id="DLM150038"></a>
-
-#### 57 Social worker to make report to chief executive
-
-A social worker who exercises the power under [section 53(3)](#DLM150032) to require a medical examination to be carried out shall, within 3 days after the day on which that examination is carried out, forward to the chief executive a written report on the exercise of that power and the circumstances in which it came to be exercised.
+Every medical practitioner who carries out a medical examination of a child or young person under [section 53](#DLM150032) shall forthwith prepare a written report of the results of that examination and shall supply that report to the person who arranged or required the examination.
 
 <details><summary>Amendment history</summary>
 
-- Section 57 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 56: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM150038"></a>
+
+#### 57 Report to chief executive following medical examination
+
+A delegate of the chief executive who exercises the power under [section 53(3)](#DLM150032) to require a medical examination to be carried out shall, within 3 days after the day on which that examination is carried out, forward to the chief executive a written report on the exercise of that power and the circumstances in which it came to be exercised.
+
+<details><summary>Amendment history</summary>
+
+- Section 57 heading: replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 57: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 57: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -1598,12 +1829,10 @@ Where any person prepares a report pursuant to [section 52](#DLM150031) or [sect
 
 #### 59 Application for production of documents relevant to investigation of whether child or young person in need of care or protection
 
-(1) Subject to subsection (4), where—
+(1) Subject to subsection (4), the chief executive or a constable may apply to the court for an order requiring a person to produce a document for inspection by the chief executive or that constable if—
 
-- (a) any social worker or constable believes, on reasonable grounds, that any person has in that person's possession, custody, or power any document that contains, or that the social worker or constable considers is likely to contain, information necessary or relevant for the purpose of determining whether any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)); and
-- (b) that person has refused to allow that document to be inspected by that social worker or constable,—
-
-that social worker or constable may apply to the court for an order requiring that person to produce that document for inspection by that social worker or constable.
+- (a) he or she believes on reasonable grounds that any person has, in that person’s possession, custody, or power, any document that contains, or he or she thinks is likely to contain, information necessary or relevant for the purpose of determining whether any child or young person is in need of care or protection (otherwise than on the ground specified in [section 14(1)(e)](#DLM149457)); and
+- (b) that person has refused to allow that document to be inspected.
 
 (2) Subject to [section 60](#DLM150043), notice of an application under subsection (1) for an order for the production of a document shall be given by the applicant to the person in respect of whom the order is sought and to such other person or persons as the court directs.
 
@@ -1613,9 +1842,7 @@ that social worker or constable may apply to the court for an order requiring th
 
 <details><summary>Amendment history</summary>
 
-- Section 59(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 59(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 59(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 59(1): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -1658,14 +1885,14 @@ that social worker or constable may apply to the court for an order requiring th
 
 #### 63 Right to remove, retain, and make copies of document produced under section 61
 
-A social worker or constable to whom a document is produced for inspection under [section 61](#DLM150044) may—
+A person to whom a document is produced for inspection under [section 61](#DLM150044) may—
 
 - (a) remove and retain that document for so long as is necessary for a full inspection of that document:
 - (b) make copies of that document.
 
 <details><summary>Amendment history</summary>
 
-- Section 63: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 63: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -1673,7 +1900,7 @@ A social worker or constable to whom a document is produced for inspection under
 
 #### 64 Document produced under section 61 not to be used for any other purpose
 
-(1) A social worker or constable to whom a document is produced for inspection under [section 61](#DLM150044)—
+(1) A person to whom a document is produced for inspection under [section 61](#DLM150044)—
 
 - (a) shall make use of that document, and any copy of that document taken pursuant to [section 63(b)](#DLM150046), only for the purposes of this Part; and
 - (b) except for the purposes of this Part, shall not disclose that document, or any copy of that document taken pursuant to [section 63(b)](#DLM150046), to any other person.
@@ -1682,7 +1909,7 @@ A social worker or constable to whom a document is produced for inspection under
 
 <details><summary>Amendment history</summary>
 
-- Section 64(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 64(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 64(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
 </details>
@@ -1691,13 +1918,13 @@ A social worker or constable to whom a document is produced for inspection under
 
 #### 65 Use of documents in subsequent proceedings
 
-(1) No document produced, pursuant to an order under [section 61](#DLM150044), to any social worker or constable shall be admissible as evidence in any proceedings under this Act or any other Act if, but for the provisions of [section 62](#DLM150045), that document could not, by virtue of any enactment, rule of law, or privilege, have been ordered to be so produced.
+(1) No document produced, pursuant to an order under [section 61](#DLM150044),is admissible as evidence in any proceedings under this Act or any other Act if, but for the provisions of [section 62](#DLM150045), that document could not, by virtue of any enactment, rule of law, or privilege, have been ordered to be so produced.
 
 (2) No document or information shall be privileged from being given in evidence in any proceedings under this Act or any other Act, and no objection to the admissibility of any document or information in any such proceedings shall be upheld, merely because the document or information was obtained as a result of the production of any document pursuant to an order under [section 61](#DLM150044).
 
 <details><summary>Amendment history</summary>
 
-- Section 65(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 65(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -1705,7 +1932,7 @@ A social worker or constable to whom a document is produced for inspection under
 
 #### 66 Government departments may be required to supply information
 
-(1) Every government department, agent, or instrument of the Crown and every statutory body shall, when required, supply to every care and protection co-ordinator, social worker, or constable such information as it has in its possession relating to any child or young person where that information is required—
+(1) Every government department, agent, or instrument of the Crown and every statutory body shall, when required, supply to a care and protection co-ordinator, the chief executive, or a constable such information as it has in its possession relating to any child or young person where that information is required—
 
 - (a) for the purposes of determining whether that child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)); or
 - (b) for the purposes of any proceedings under this Part.
@@ -1719,6 +1946,7 @@ A social worker or constable to whom a document is produced for inspection under
 
 <details><summary>Amendment history</summary>
 
+- Section 66(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 66(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1747,7 +1975,7 @@ A social worker or constable to whom a document is produced for inspection under
 
 An application for a declaration that a child or young person is in need of care or protection may be made by—
 
-- (a) a social worker; or
+- (a) the chief executive; or
 - (b) a constable; or
 - (c) with the leave of the court, any other person.
 
@@ -1755,6 +1983,7 @@ An application for a declaration that a child or young person is in need of care
 
 <details><summary>Amendment history</summary>
 
+- Section 68(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 68(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -1763,11 +1992,11 @@ An application for a declaration that a child or young person is in need of care
 
 #### 69 Joint applications
 
-An application for a declaration that a child or young person is in need of care or protection may be made jointly by a social worker or constable and a parent or guardian or other person having the care of the child or young person.
+An application for a declaration that a child or young person is in need of care or protection may be made jointly by the chief executive or a constable and a parent or guardian or other person having the care of the child or young person.
 
 <details><summary>Amendment history</summary>
 
-- Section 69: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 69: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -2008,18 +2237,18 @@ the person may direct that other person to return the child or young person to t
 
 without first consulting with the barrister or solicitor representing that child or young person.
 
-(6) Where a person gives a direction under subsection (4),—
+(6) If a person gives a direction under subsection (4),—
 
-- (a) any social worker acting under the specific or general authority of that person may—
+- (a) the chief executive (acting through his or her delegate) may—
   - (i) remove the child or young person to whom the direction relates, using such force as is reasonably necessary for the purpose; and
-  - (ii) place the child or young person with such person, or (where the person giving the direction is the chief executive) in such residence, as the person giving the direction thinks fit:
-- (b) subsections (2) and (3) of [section 105](#DLM150432) shall apply, so far as applicable and with all necessary modifications, in relation to the removal of the child or young person pursuant to the direction.
+  - (ii) place the child or young person with a person or, if the person giving the direction is the chief executive, in a residence, as the person giving the direction thinks appropriate; and
+- (b) [section 105(2) and (3)](#DLM150432) applies (as applicable and with all necessary modifications) to the removal of the child or young person.
 
 <details><summary>Amendment history</summary>
 
 - Section 82: replaced, on 8 January 1995, by [section 11](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344603) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 82(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 82(6)(a)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 82(6): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -2084,7 +2313,7 @@ without first consulting with the barrister or solicitor representing that child
 
 (1) Where the court makes an order under [section 83(1)(b)](#DLM150083), the court may, at any time during the duration of the order, direct, on the application of—
 
-- (a) a social worker; or
+- (a) the chief executive; or
 - (b) a constable; or
 - (c) the applicant in the proceedings in which the order was made,—
 
@@ -2100,6 +2329,7 @@ the issue to the person in respect of whom the order was made of a summons, in a
 <details><summary>Amendment history</summary>
 
 - Section 85(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 85(1)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 85(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2289,34 +2519,36 @@ Where an order is made under [section 91](#DLM150402) or [section 92](#DLM150405
 
 #### 94 Duty of chief executive to appoint social worker to provide support
 
-Where, pursuant to [section 91](#DLM150402) or [section 92](#DLM150405), the chief executive is directed to provide support to a child or young person, the chief executive shall from time to time appoint a social worker to provide support to the child or young person on behalf of the chief executive.
-
-1974 No 72 s 45A; 1983 No 129 s 12(1)
-
 <details><summary>Amendment history</summary>
 
-- Section 94 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 94: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 94: repealed, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM150411"></a>
 
 #### 95 Conditions of support order or interim support order
 
-Where the court makes an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing a person or organisation specified in the order to provide support to a child or young person, the following conditions shall apply:
+(1) If a court makes an order under [section 91](#DLM150402) or [92](#DLM150405) directing that support be provided to a child or young person, the following conditions apply:
 
-- (a) the social worker or person or organisation that is to provide the support may, at all reasonable times, visit and enter the building or place in which the child or young person is living:
-- (b) the child or young person shall not reside at an address at which, or with a person with whom, that social worker or person or organisation has directed the child or young person not to reside:
-- (c) every person—
-  - (i) who is a parent or guardian or other person having the care of the child or young person; and
-  - (ii) with whom the child or young person is residing—
+- (a) the support person may, at all reasonable times, visit and enter the building or place in which the child or young person is living:
+- (b) the child or young person must not reside at an address at which, or with a person with whom, the support person has directed him or her not to reside:
+- (c) the parent or guardian or other person having the care of the child or young person and with whom the child or young person is residing must ensure that the support person knows at all times the address at which the child or young person is residing:
+- (d) in the case of a child or young person who is the subject of a declaration made on a ground in [section 14(1)(d) or (e)](#DLM149457), he or she must not associate with any specified person or any specified class of persons that the support person has, in writing, warned him or her not to associate with.
 
-  shall ensure that the social worker or person or organisation knows at all times of the address at which the child or young person is residing for the time being:
+(2) For the purposes of this section and [section 97](#DLM150413), **support person** means any of the following people who are to provide or are providing support to a child or young person:
 
-- (d) in the case of a child or young person in respect of whom a declaration is made on the ground specified in [section 14(1)(d)](#DLM149457) or [(e)](#DLM149457), the child or young person shall not associate with any specified person, or with persons of any specified class, with whom the social worker or person or organisation has, in writing, warned the child or young person not to associate.
+- (a) a person who has been delegated the chief executive’s functions or powers under [section 93](#DLM150406):
+- (b) a person named in the order:
+- (c) a person acting on behalf of an organisation named in the order.
 
-1974 No 72 s 46(1); 1983 No 129 s 12(1)
+<details><summary>Amendment history</summary>
+
+- Section 95: replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
 
 <a id="DLM150412"></a>
 
@@ -2339,9 +2571,18 @@ Where the court makes an order under [section 91](#DLM150402) or [section 92](#D
 
 #### 97 Court may impose conditions in respect of parent, guardian, etc, of child or young person
 
-(1) The court, in making an order under [section 91](#DLM150402) or [section 92](#DLM150405) directing any person or organisation to provide support to a child, or to a young person of or over the age of 14 years and under 16 years, may impose such conditions as the court thinks fit for the purpose of assisting any parent or guardian or other person having the care of the child or young person, or any other person residing with the child or young person, to carry out their duties and responsibilities and to promote co-operation between the parents or other persons, the child or young person, and the social worker or person or organisation that is to provide support to the child or young person.
+(1) If a court makes an order under [section 91](#DLM150402) or [92](#DLM150405) directing that support be provided to a child or young person of or over the age of 14 years and under 16 years, the court may impose any conditions the court thinks fit for the purposes of—
+
+- (a) assisting any parent or guardian or other person having the care of the child or young person, or any other person residing with the child or young person, to carry out his or her duties and responsibilities; and
+- (b) promoting co-operation between the parents or guardians or other persons, the child or young person, and the support person.
 
 (2) The court shall not impose any conditions under subsection (1) unless the parent or guardian or other person having the care of, or residing with, the child or young person has been given an opportunity to make representations to the court and the court has regard to those representations.
+
+<details><summary>Amendment history</summary>
+
+- Section 97(1): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
 
 <a id="DLM150414"></a>
 
@@ -2368,7 +2609,17 @@ The court shall not impose any condition under [section 96](#DLM150412) or [sect
 
 #### 99 Person or organisation providing support to child or young person to report to court
 
-Where, pursuant to [section 91](#DLM150402), any person or organisation is directed to provide support to a child or young person, that person or organisation shall, on the expiry of the period specified in the order, furnish to the court a report in writing containing an assessment of the effectiveness of the order, the child's or young person's response to it, and such other information as that person or organisation considers relevant.
+If, under [section 91](#DLM150402), the chief executive or any other person or organisation is directed to provide support to a child or young person, the chief executive, person, or organisation must, on the expiry of the period stated in the order in which the direction is made, provide a written report to the court containing—
+
+- (a) an assessment of the effectiveness of the order; and
+- (b) a description of the child’s or young person’s response to it; and
+- (c) any other information that he, she, or it considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 99: replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
 
 <a id="DLM150417"></a>
 
@@ -2459,7 +2710,7 @@ Where the court makes an order under [section 101](#DLM150420) placing a child o
   - (i) the order constitutes an order about the role of providing day-to-day care for the child or young person; and
   - (ii) the person in whose custody the child or young person is placed is a person who, under the order, has the role of providing day-to-day care for the child or young person.
 
-(2) Any custody order shall be sufficient authority for any constable or any social worker or any other person authorised in that behalf by the chief executive to place the child or young person to whom the order relates—
+(2) Any custody order shall be sufficient authority for any constable or the chief executive (acting through his or her delegate) or any other person authorised in that behalf by the chief executive to place the child or young person to whom the order relates—
 
 - (a) where the order places the child or young person in the custody of the chief executive, with such person, or in such residence, as the principal manager of the department for the area in which the court is situated may direct:
 - (b) where the order places the child or young person in the custody of an iwi social service or a cultural social service, with such person as the convener of the social service directs:
@@ -2476,6 +2727,7 @@ Where the court makes an order under [section 101](#DLM150420) placing a child o
 
 - Section 104(1)(a): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 104(1)(c): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 104(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 104(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 104(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 104(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -2490,16 +2742,16 @@ Where the court makes an order under [section 101](#DLM150420) placing a child o
 (1) Where the court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of the chief executive,—
 
 - (a) the chief executive may transfer the child or young person from one residence under this Act to any other residence under this Act:
-- (b) any social worker, acting with the specific or general authority of the chief executive, may arrange for the child or young person—
+- (b) the chief executive, may arrange for the child or young person—
   - (i) to be placed in any residence:
   - (ii) to be placed in any school or other institution that provides care or training or physical or mental health care:
   - (iii) to undertake employment or any training for employment:
-- (c) any social worker, acting with the specific or general authority of the chief executive, may arrange for the child or young person to live temporarily with the parents or guardians or other person previously having the care of the child or young person or with any other person, on such terms and conditions as the social worker may specify:
-- (d) any social worker, acting with the specific or general authority of the chief executive, may at any time cancel any arrangement made under paragraph (b) or paragraph (c) and, after any such cancellation, may remove the child or young person to a residence or to such other place as the social worker may decide, using such force as is reasonably necessary for that purpose.
+- (c) the chief executive (acting through his or her delegate), may arrange for the child or young person to live temporarily with the parents or guardians or other person previously having the care of the child or young person or with any other person, on such terms and conditions as the delegate may specify:
+- (d) the chief executive (acting through his or her delegate), may at any time cancel any arrangement made under paragraph (b) or paragraph (c) and, after any such cancellation, may remove the child or young person to a residence or to such other place as the delegate may decide, using such force as is reasonably necessary for that purpose.
 
-(2) For the purpose of removing any child or young person pursuant to subsection (1)(d), a social worker may enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
+(2) For the purpose of removing any child or young person pursuant to subsection (1)(d), a delegate may enter and search any dwellinghouse, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
 
-(3) The social worker exercising any powers under subsection (2) shall, on first entering any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, and, if requested, at any subsequent time—
+(3) A delegate exercising any powers under subsection (2) shall, on first entering any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, and, if requested, at any subsequent time—
 
 - (a) produce evidence of identity; and
 - (b) disclose that those powers are being exercised under subsection (2).
@@ -2509,9 +2761,11 @@ Where the court makes an order under [section 101](#DLM150420) placing a child o
 - Section 105 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 105(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 105(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 105(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 105(1)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 105(1)(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 105(1)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 105(1)(c): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 105(1)(d): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 105(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 105(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -2522,14 +2776,18 @@ Where the court makes an order under [section 101](#DLM150420) placing a child o
 (1) Where the court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of an iwi social service or a cultural social service or the director of a child and family support service, the convener of the social service or the director of that support service, as the case may require,—
 
 - (a) may from time to time direct that the child or young person be removed from the person with whom or the residence in which that child or young person was placed pursuant to [section 104](#DLM150427) and placed with some other person or in some other residence; and
-- (b) may request any social worker or any constable to assist in carrying out any direction given under paragraph (a), and any social worker or constable so assisting may use such force as is reasonably necessary for that purpose.
+- (b) may request the chief executive or any constable to assist in carrying out any direction given under paragraph (a).
 
-(2) For the purposes of assisting in the carrying out of any direction given under subsection (1)(a), any social worker or constable may exercise the powers conferred by [section 105(2)](#DLM150432), and the provisions of subsections (2) and (3) of section 105 shall apply accordingly with all necessary modifications.
+(1A) Any delegate of the chief executive or any constable who is providing assistance under subsection (1)(b) may use such force as is reasonably necessary to do so.
+
+(2) For the purposes of assisting in the carrying out of any direction given under subsection (1)(a), any delegate or constable may exercise the powers conferred by [section 105(2)](#DLM150432), and the provisions of subsections (2) and (3) of section 105 shall apply accordingly with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 106: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 106(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 106(1)(b): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 106(1A): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 106(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 106(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2559,7 +2817,7 @@ Where the court makes an order under [section 101](#DLM150420) placing a child o
 
 - (a) the order expires in accordance with [section 102](#DLM150423); or
 - (b) the terms of the order expire; or
-- (c) in the case of a young person, that young person attains the age of 17 years; or
+- (c) in the case of a young person, that young person attains the age of 18 years; or
 - (d) in the case of a young person, that young person marries or enters into a civil union; or
 - (e) the child or young person is adopted by any person other than a parent of the child or young person—
 
@@ -2567,6 +2825,7 @@ whichever first occurs.
 
 <details><summary>Amendment history</summary>
 
+- Section 108(c): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 108(d): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -2726,7 +2985,7 @@ Where the court makes an order under [section 110](#DLM150441) appointing the ch
 
 (5) Every special guardianship order must require that, if the child or young person to whom the order applies begins to live with anyone other than the special guardian on more than a temporary basis, the special guardian must,—
 
-- (a) if the child or young person, immediately before the guardianship order was made, was in the custody of the chief executive or a natural person, advise a social worker; or
+- (a) if the child or young person, immediately before the guardianship order was made, was in the custody of the chief executive or a natural person, advise the chief executive; or
 - (b) if the child or young person, immediately before the guardianship order was made, was in the custody of an iwi social service, cultural social service, or the director of a child and family support service, advise that service or director, as appropriate.
 
 (6) The obligation on the chief executive imposed by [section 7(2)(e)](#DLM149444) does not apply in respect of a child or young person in respect of whom a special guardianship order is made.
@@ -2737,6 +2996,7 @@ Where the court makes an order under [section 110](#DLM150441) appointing the ch
 
 - Section 113B: inserted, on 30 June 2016, by [section 22](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110551) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 113B(2)(a): amended, on 17 December 2016, by [section 13](../2016/104-statutes-amendment-act-2016.md#DLM6623756) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 113B(5)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -2929,7 +3189,9 @@ it may, on making the order, or at any time after making the order, on applicati
 
 #### 122 Enforcement of access rights
 
-(1) The court may at any time, on the application of any person entitled to access to a child or young person under an order made under [section 121](#DLM150478), issue a warrant authorising any social worker or any constable or any other person named in the warrant to take possession of the child or young person and deliver him or her to the person entitled to access in accordance with the order.
+(1) The court may at any time, on the application of any person entitled to access to a child or young person under an order made under [section 121](#DLM150478), issue a warrant authorising the chief executive or any constable or any other person named in the warrant to take possession of the child or young person and deliver him or her to the person entitled to access in accordance with the order.
+
+(1A) The function of executing a warrant issued in the name of the chief executive may be performed by a social worker or any other person authorised under a delegation to carry out that function (*see* [section 7C](#DLM7220902)).
 
 (2) The power conferred on the court by subsection (1) may, if the court thinks fit, be exercised on the making of the order.
 
@@ -2939,7 +3201,9 @@ it may, on making the order, or at any time after making the order, on applicati
 
 <details><summary>Amendment history</summary>
 
+- Section 122(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 122(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 122(1A): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -2947,12 +3211,13 @@ it may, on making the order, or at any time after making the order, on applicati
 
 #### 123 Power of entry
 
-For the purpose of executing any warrant issued under [section 122](#DLM150481), any social worker or constable or any other person named in the warrant may enter and search any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
+For the purpose of executing any warrant issued under [section 122](#DLM150481), any delegate of the chief executive or constable or any other person named in the warrant may enter and search any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, with or without assistance and by force if necessary.
 
 1968 No 63 s 19(4)
 
 <details><summary>Amendment history</summary>
 
+- Section 123: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 123: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2989,7 +3254,7 @@ For the purpose of executing any warrant issued under [section 122](#DLM150481),
 
 (1A) Leave of the court must be obtained before an application is made for the variation or discharge of a special guardianship order made under [section 113A](#DLM6890569), unless—
 
-- (a) the application is made by the chief executive, a social worker, an iwi social service, a cultural social service, or the director of a child and family support service; or
+- (a) the application is made by the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service; or
 - (b) all parties to the proposed application agree to the making of the application.
 
 (1B) Leave may be given for the purpose of subsection (1A) only if—
@@ -3007,6 +3272,7 @@ For the purpose of executing any warrant issued under [section 122](#DLM150481),
 - Section 125(1)(d): replaced, on 8 January 1995, by [section 16(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 125(1)(ga): inserted, on 30 June 2016, by [section 23(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110556) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 125(1A): inserted, on 30 June 2016, by [section 23(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110556) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 125(1A)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 125(1B): inserted, on 30 June 2016, by [section 23(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110556) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
@@ -3120,7 +3386,7 @@ The following persons may make an application under [section 125](#DLM150486) in
 - (c) the making of the order would be in accordance with a decision, recommendation, or plan made or formulated by a family group conference; and
 - (d) that conference has already formulated, in respect of the child or young person, a plan that complies with the requirements of [section 130](#DLM151007); and
 - (e) either—
-  - (i) that plan was prepared in consultation with the chief executive or a social worker; or
+  - (i) that plan was prepared in consultation with the chief executive; or
   - (ii) the chief executive consents to that plan being treated as a plan obtained by the court pursuant to subsection (1),—
 
 the court may treat that plan as a plan obtained by the court pursuant to subsection (1), and that subsection and the other provisions of this Act that relate to plans obtained pursuant to that subsection shall apply accordingly as if the plan had been prepared by the chief executive.
@@ -3131,6 +3397,7 @@ the court may treat that plan as a plan obtained by the court pursuant to subsec
 - Section 128(2)(e): inserted, on 30 June 2016, by [section 24](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110557) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 128(4): inserted, on 8 January 1995, by [section 20(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344612) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 128(4): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 128(4)(e)(i): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 128(4)(e)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 128(4)(e)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -3145,7 +3412,7 @@ the court may treat that plan as a plan obtained by the court pursuant to subsec
 (1A) Where—
 
 - (a) a person is directed, pursuant to subsection (1), to prepare a plan; and
-- (b) that person is not a social worker; and
+- (b) that person is not the chief executive (acting through his or her delegate); and
 - (c) that plan has any implications for the chief executive,—
 
 the plan shall be of no effect unless it has been prepared in consultation with the chief executive or his or her representative, and contains an express statement to the effect.
@@ -3171,6 +3438,7 @@ the plan shall be of no effect unless it has been prepared in consultation with 
 
 - Section 129(1A): inserted, on 8 January 1995, by [section 21](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344613) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 129(1A): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 129(1A)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 129(1A)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 129(1B): inserted, on 8 January 1995, by [section 21](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344613) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 129(1B): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -3742,7 +4010,9 @@ Where any person cannot be served with an application in accordance with [sectio
 
 (1) Where the court considers that the presence of the child or young person in respect of whom any application is made under [Part 2](#DLM149452) or [Part 3A](#DLM151673) is necessary to enable the court to hear and determine that application, the court may direct the Registrar to issue a summons in a form prescribed by rules of court requiring the person who has custody of the child or young person to ensure that the child or young person is present at the hearing.
 
-(2) In any case where a summons under this section has been served on any person, a Family Court Judge may, if the child or young person in respect of whom the summons is issued does not appear at the hearing when required to do so, issue a warrant authorising any social worker or any constable or any other person named in the warrant to take possession of that child or young person and bring him or her before the court.
+(2) In any case where a summons under this section has been served on any person, a Family Court Judge may, if the child or young person in respect of whom the summons is issued does not appear at the hearing when required to do so, issue a warrant authorising the chief executive or any constable or any other person named in the warrant to take possession of that child or young person and bring him or her before the court.
+
+(2A) The function of executing a warrant issued in the name of the chief executive may be performed by a social worker or any other person authorised under a delegation to carry out that function (*see* [section 7C](#DLM7220902)).
 
 (3) [Section 123](#DLM150482) shall apply, with all necessary modifications, in relation to every warrant issued under subsection (2) as if every such warrant were a warrant issued under [section 122](#DLM150481).
 
@@ -3754,7 +4024,9 @@ Where any person cannot be served with an application in accordance with [sectio
 
 - Section 157(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 157(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 157(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 157(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 157(2A): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 157(3): amended, on 2 September 1996, by section 2(3) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 - Section 157(4): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 
@@ -3952,7 +4224,7 @@ for such purpose as the court may specify.
   - (iii) any person who is a party to the proceedings:
 - (j) any barrister or solicitor appointed under [section 160](#DLM151086) to assist the court:
 - (k) any care and protection co-ordinator:
-- (l) any social worker:
+- (l) the chief executive:
 - (m) any lay advocate who appears in support of the child or young person or any parent or guardian or other person having the care of the child or young person:
 - (n) witnesses:
 - (na) accredited news media reporters:
@@ -3982,6 +4254,7 @@ for such purpose as the court may specify.
 - Section 166(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 166(1): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 166(1)(g): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 166(1)(l): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 166(1)(na): inserted, on 18 May 2009, by [section 6(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 166(1)(nb): inserted, on 18 May 2009, by [section 6(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 166(2): replaced, on 18 May 2009, by [section 6(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301909) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
@@ -4214,7 +4487,7 @@ The Family Court Judge who presides over a mediation conference shall be entitle
 
 (4) Every child or young person who is examined under [section 178(1)](#DLM151614) is, where practicable, entitled to have present during that examination 1 adult—
 
-- (a) who is nominated for that purpose by that child or young person or, if the age or level of maturity of the child or young person makes it impracticable for him or her to make such a nomination, by a social worker; and
+- (a) who is nominated for that purpose by that child or young person or, if the age or level of maturity of the child or young person makes it impracticable for him or her to make such a nomination, by the chief executive; and
 - (b) who consents to be present.
 
 1974 No 72 s 42A(4); 1977 No 126 s 13
@@ -4224,6 +4497,7 @@ The Family Court Judge who presides over a mediation conference shall be entitle
 - Section 179(2): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
 - Section 179(3): replaced, on 8 January 1995, by [section 27](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344619) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 179(3)(a): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 179(4)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -4252,17 +4526,21 @@ the court may, if it considers it expedient, make an order for the detention and
 
 (4) An order made under subsection (1) in respect of any child or young person is sufficient authority—
 
-- (a) for the detention of the child or young person by a social worker or any constable for the purpose of ensuring compliance with the order:
+- (a) for the detention of the child or young person by the chief executive or any constable for the purpose of ensuring compliance with the order:
 - (b) for the transfer of the child or young person from a residence to a psychiatric hospital:
 - (c) for the detention of the child or young person and examination in a psychiatric hospital:
 - (d) for the return to any residence in which the child or young person was detained at the time of transfer to a psychiatric hospital.
+
+(5) The power to detain a child or young person may be exercised by a social worker or any other person authorised under a delegation by the chief executive to exercise that power (*see* [section 7C](#DLM7220902)).
 
 1974 No 72 s 42A(3), (4); 1977 No 126 s 13
 
 <details><summary>Amendment history</summary>
 
 - Section 181(3): replaced, on 1 July 1996, by section 143(1) of the Medical Practitioners Act 1995 (1995 No 95).
+- Section 181(4)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 181(4)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 181(5): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -4364,11 +4642,17 @@ In respect of any person to whom an application for a declaration under [section
   - (ii) the child or young person:
 - (d) any barrister or solicitor appointed under [section 160](#DLM151086) to assist the court:
 - (e) any lay advocate who appears in support of the child or young person or any parent or guardian or other person having the care of the child or young person:
-- (f) any social worker after consultation, where appropriate, with a Maatua Whangai worker.
+- (f) the chief executive after consultation, where appropriate, with a Maatua Whangai worker.
 
 (3) Unless it is impracticable or inappropriate to do so, the court shall ascertain and have regard to the wishes of the child or young person and the child's or young person's family, whanau, or family group in determining the person required to furnish a report under this section.
 
 (4) The fees and expenses of any person who furnishes a report under this section shall, if the court so directs, be paid out of money appropriated by Parliament for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 187(2)(f): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
 
 <a id="DLM151634"></a>
 
@@ -4621,7 +4905,11 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 (2) Where this section applies, the District Court Judge or Registrar—
 
 - (a) may order that any tickets or travel documents (including the passport) of the child or young person, or of the person believed to be about to take the child or young person out of New Zealand, or of both, be surrendered to the court for such period and upon such conditions as the court thinks fit; and
-- (b) may, in addition, issue a warrant directing any social worker or constable to take possession of the child or young person (using such reasonable force as may be necessary) and place the child or young person in the custody of the chief executive pending the order or further order of the court.
+- (b) may, in addition, issue a warrant directing the chief executive or any constable to take possession of the child or young person and place the child or young person in the custody of the chief executive pending the order or further order of the court.
+
+(2A) The function of executing a warrant issued in the name of the chief executive may be performed by a social worker or any other person authorised under a delegation to carry out that function (*see* [section 7C](#DLM7220902)).
+
+(2B) A delegate or a constable executing a warrant may use such reasonable force as may be necessary to do so.
 
 (3) Any person against whom an order under subsection (2)(a) is in force may apply to the court for the discharge of the order, and the court, in its discretion, may discharge the order.
 
@@ -4633,8 +4921,9 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 
 - Section 205(1)(a): amended, on 1 November 1999, by [section 6](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43940) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 205(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 205(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 205(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 205(2)(b): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 205(2A): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 205(2B): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 205(4): amended, on 2 September 1996, by section 2(4) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 
 </details>
@@ -4684,7 +4973,7 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 - (a) every party to the new proceeding consents to its commencement; or
 - (b) the new proceeding is commenced by—
   - (i) the chief executive; or
-  - (ii) a social worker; or
+  - (ii) *\[Repealed\]*
   - (iii) an iwi social service; or
   - (iv) a cultural social service; or
   - (v) the director of a child and family support service; or
@@ -4694,6 +4983,7 @@ In any proceedings under [Part 2](#DLM149452) or [Part 3A](#DLM151673), the cour
 
 - Section 206A: inserted, on 31 March 2014, by [section 8](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616414) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
 - Section 206A(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 206A(4)(b)(ii): repealed, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -4814,13 +5104,14 @@ In this Part, unless the context otherwise requires,—
 
 **young person** includes a person—
 
-- (a) who is 17 years old or older; and
+- (a) who is 18 years old or older; and
 - (b) to whom a guardianship order made under [section 110](#DLM150441) applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 207B: inserted, on 1 November 1999, by [section 3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
 - Section 207B **review proceedings** paragraph (a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
+- Section 207B **young person** paragraph (a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -4911,7 +5202,7 @@ In deciding whether to transfer a protection order, the chief executive must hav
 
 - (a) the home order is a support order made under [section 91](#DLM150402); or
 - (b) the home order is a custody order made under [section 101](#DLM150420) placing the child or young person in the custody of any of the persons specified in paragraphs (a) to (d) of that section; or
-- (c) the home order is a custody order made under [section 101(e)](#DLM150420) and made subject to a condition that the chief executive or a social worker supervises the order; or
+- (c) the home order is a custody order made under [section 101(e)](#DLM150420) and made subject to a condition that the chief executive supervises the order; or
 - (d) the home order is a sole guardianship order made under [section 110](#DLM150441).
 
 (2) If this section applies, consent to the transfer of the order is required from—
@@ -4927,6 +5218,7 @@ In deciding whether to transfer a protection order, the chief executive must hav
 <details><summary>Amendment history</summary>
 
 - Section 207F: inserted, on 1 November 1999, by [section 3](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43462) of the Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999 (1999 No 116).
+- Section 207F(1)(c): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 207F(2)(c): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 
 </details>
@@ -6148,13 +6440,13 @@ Subject to [sections 235](#DLM152943), [236](#DLM152945), and [244](#DLM152967),
 
 (2) A child or young person shall be placed in the custody of the chief executive pursuant to this section by—
 
-- (a) delivering the child or young person to a social worker; and
-- (b) presenting to the social worker, on the prescribed form, details relating to—
+- (a) delivering the child or young person to the chief executive (acting through his or her delegate); and
+- (b) presenting to the delegate, on the prescribed form, details relating to—
   - (i) the identity of the child or young person; and
   - (ii) the circumstances of the arrest of the child or young person; and
   - (iii) the date and time of the intended appearance of the child or young person before the court having jurisdiction in the matter in relation to which the child or young person was arrested.
 
-(3) Placement of a child or young person in the custody of the chief executive under subsection (1) shall be sufficient authority for the detention of the child or young person by a social worker or in a residence under this Act, or under the care of any suitable person approved by a social worker.
+(3) Placement of a child or young person in the custody of the chief executive under subsection (1) shall be sufficient authority for the detention of the child or young person by a delegate or in a residence under this Act, or under the care of any suitable person approved by a delegate.
 
 (4) No constable shall exercise the power conferred by subsection (1) merely because the constable believes that any child or young person is in need of care or protection (as defined in [section 14](#DLM149457)).
 
@@ -6166,6 +6458,9 @@ Subject to [sections 235](#DLM152943), [236](#DLM152945), and [244](#DLM152967),
 - Section 235(1): replaced, on 4 September 2013, by [section 41(4)](../2013/66-bail-amendment-act-2013.md#DLM4454301) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 235(1A): inserted, on 4 September 2013, by [section 41(4)](../2013/66-bail-amendment-act-2013.md#DLM4454301) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 235(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 235(2)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 235(2)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 235(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 235(3): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 235(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -6175,29 +6470,33 @@ Subject to [sections 235](#DLM152943), [236](#DLM152945), and [244](#DLM152967),
 
 #### 236 Young person who is arrested may be detained in Police custody
 
-(1) Notwithstanding the provisions of [sections 234](#DLM152939) and [235](#DLM152943) but subject to [section 244](#DLM152967), where a senior social worker and a constable, being a senior sergeant or a constable who is of or above the level of position of inspector, are satisfied on reasonable grounds—
+(1) Notwithstanding the provisions of [sections 234](#DLM152939) and [235](#DLM152943) but subject to [section 244](#DLM152967), where the chief executive (acting through his or her delegate) and a constable, being a senior sergeant or a constable who is of or above the level of position of inspector, are satisfied on reasonable grounds—
 
 - (a) that a young person who has been arrested is likely to abscond or be violent; and
 - (b) that suitable facilities for the detention in safe custody of that young person are not available to the chief executive,—
 
-the young person may, on the joint certificate in the prescribed form of that senior social worker and that constable, be detained in Police custody for a period exceeding 24 hours and until appearance before the court.
+the young person may, on the joint certificate in the prescribed form of the delegate and that constable, be detained in Police custody for a period exceeding 24 hours and until appearance before the court.
 
-(2) Where a senior social worker and a constable issue a joint certificate under subsection (1), there shall, within 5 days after the day on which the certificate is issued, be furnished by the senior social worker to the chief executive and by the constable to the Commissioner of Police—
+(2) If a joint certificate is issued under subsection (1), there shall, within 5 days after the day on which the certificate is issued, be furnished by the delegate to the chief executive and by the constable to the Commissioner of Police—
 
 - (a) a copy of the certificate; and
 - (b) a written report stating—
   - (i) the circumstances in which the certificate came to be issued; and
   - (ii) the duration of the period for which the young person has been detained, or is likely to be detained, in Police custody.
 
+(3) Any delegation by the chief executive of a function or power under this section must be made to a senior employee or senior employees of the department.
+
 1974 No 72 s 43(3), (4); 1982 No 135 s 10
 
 <details><summary>Amendment history</summary>
 
+- Section 236(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 236(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 236(1): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 236(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 236(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 236(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 236(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 236(3): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -6223,7 +6522,7 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 
 - (a) release the child or young person; or
 - (b) release the child or young person on bail; or
-- (c) order that the child or young person be delivered into the custody of the parents or guardians or other persons having the care of the child or young person or any person approved by a social worker for the purpose; or
+- (c) order that the child or young person be delivered into the custody of the parents or guardians or other persons having the care of the child or young person or any person approved by the chief executive for the purpose; or
 - (d) subject to [section 239(1)](#DLM152953), order that the child or young person be detained in the custody of the chief executive, an iwi social service, or a cultural social service; or
 - (e) subject to [section 239(2)](#DLM152953), order that the young person (but cannot under this paragraph order that the child) be detained in Police custody.
 
@@ -6259,6 +6558,7 @@ Subject to [section 244](#DLM152967), a child or young person to whom [section 2
 <details><summary>Amendment history</summary>
 
 - Section 238(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 238(1)(c): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 238(1)(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 238(1)(d): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 238(1)(e): amended, on 1 October 2010, by [section 7(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
@@ -6352,21 +6652,25 @@ The Youth Court or the High Court may, from time to time, review any order made 
 (1) The making of an order under [section 238(1)(d)](#DLM152948) for the detention of a child or young person in the custody of the chief executive shall be sufficient authority—
 
 - (a) for the detention of the child or young person in a residence under this Act; and
-- (b) for the detention of the child or young person in Police custody for a period of not more than 24 hours at any one time if a senior social worker and a constable, being a senior sergeant or a constable who is of or above the level of position of inspector, are satisfied on reasonable grounds—
+- (b) for the detention of the child or young person in Police custody for a period of not more than 24 hours at any one time if the chief executive (acting through his or her delegate) and a constable, being a senior sergeant or a constable who is of or above the level of position of inspector, are satisfied on reasonable grounds—
   - (i) that the child or young person is likely to abscond or be violent; and
   - (ii) that suitable facilities for the detention in safe custody of that child or young person are not available to the chief executive.
 
 (2) The making of an order under [section 238(1)(e)](#DLM152948) for the detention of a young person in Police custody shall be sufficient authority for the detention of the young person in Police custody.
+
+(3) Any delegation by the chief executive of a function or power under this section must be made to a senior employee or senior employees of the department.
 
 1974 No 72 s 43(8); 1982 No 135 s 10
 
 <details><summary>Amendment history</summary>
 
 - Section 242(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 242(1)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 242(1)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 242(1)(b): amended, on 1 October 2008, pursuant to [section 116(b)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 242(1)(b)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 242(2): amended, on 1 October 2010, by [section 7(3)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581867) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 242(3): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -6598,7 +6902,7 @@ in relation to the date on which, and the time and place at which, the conferenc
 - (e) if the prosecutor or the person intending to commence those proceedings is not an enforcement officer acting in that capacity, a representative of the appropriate enforcement agency:
 - (f) any victim of the offence or alleged offence to which the conference relates, or a representative of that victim:
 - (g) any barrister or solicitor or youth advocate or lay advocate representing the child or young person:
-- (h) a social worker, in any case where—
+- (h) the chief executive, in any case where—
   - (i) the chief executive is a guardian of the child or young person; or
   - (ii) the chief executive has the role of providing day-to-day care for the child or young person under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), or is entitled to custody of the child or young person under an order or agreement made under [Part 2](#DLM149452) of this Act; or
   - (iii) the chief executive is required, pursuant to an order made under [section 91](#DLM150402), to provide support to the child or young person; or
@@ -6613,7 +6917,7 @@ in relation to the date on which, and the time and place at which, the conferenc
 - (k) if the child or young person is under the guardianship of the court under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232), any person appointed as agent for the court under that Act, or any representative of that person:
 - (l) where the child or young person is subject to an order made under [section 91](#DLM150402), a representative of the person or organisation required, pursuant to that order to provide support to that child or young person:
 - (m) where the young person is under the supervision of any person (not being the chief executive), or any organisation, pursuant to an order made under [section 283(k)](#DLM153436) or [section 307](#DLM153497), that person or a representative of that organisation:
-- (n) where a community work order made under [section 283(l)](#DLM153436) is in force with respect to the young person, the social worker or person or a representative of the organisation supervising the order:
+- (n) where a community work order made under [section 283(l)](#DLM153436) is in force with respect to the young person, the chief executive or person or a representative of the organisation supervising the order:
 - (o) any other person whose attendance at that conference is in accordance with the wishes of the family, whanau, or family group of the child or young person as expressed under [section 250](#DLM152977).
 
 (1A) A person referred to in subsection (1) who does not, for any reason, attend any meeting of a family group conference is not solely by reason of that non-attendance precluded from attending any subsequent meeting of that family group conference, or any meeting of the family group conference reconvened under [section 270](#DLM153415).
@@ -6628,6 +6932,7 @@ in relation to the date on which, and the time and place at which, the conferenc
 
 - Section 251(1)(d): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 251(1)(e): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 251(1)(h): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 251(1)(h)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 251(1)(h)(ii): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 251(1)(h)(iii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -6637,6 +6942,7 @@ in relation to the date on which, and the time and place at which, the conferenc
 - Section 251(1)(k): replaced, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 251(1)(k): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 251(1)(m): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 251(1)(n): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 251(1A): inserted, on 6 December 2014, by [section 7(1)](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054026) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Section 251(2): replaced, on 6 December 2014, by [section 7(2)](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054026) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Section 251(3): inserted, on 8 January 1995, by [section 37](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344629) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -6880,7 +7186,7 @@ the youth justice co-ordinator who convened the conference shall—
 
 - (a) any person who is required, by [section 265](#DLM153406), to be sent a copy of that record:
 - (b) any youth justice co-ordinator:
-- (c) any social worker:
+- (c) the chief executive:
 - (d) any other person who, in the opinion of a youth justice co-ordinator, has a genuine and proper interest in the matter.
 
 (3) Nothing in this section limits or affects the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
@@ -6888,6 +7194,7 @@ the youth justice co-ordinator who convened the conference shall—
 <details><summary>Amendment history</summary>
 
 - Section 266(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 266(2)(c): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -6982,10 +7289,10 @@ The chief executive may, from time to time, make such grants or provide such fin
 
 (1A) However, for the purpose of reviewing a decision, recommendation, or plan made or formulated by a family group conference under [section 261](#DLM153402), the youth justice co-ordinator who convened the conference—
 
-- (a) must reconvene the conference if required to do so by a social worker, an iwi social service, a cultural social service, or the director of a child and family support service; and
+- (a) must reconvene the conference if required to do so by the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service; and
 - (b) may reconvene the conference at any time, at the co-ordinator's own motion or at the request of at least 2 members of that conference.
 
-(1B) A social worker may require a youth justice co-ordinator to reconvene a family group conference under subsection (1A)(a) only if the chief executive is required under [section 34](#DLM149495) to give effect to the decision, recommendation, or plan to be reviewed.
+(1B) The chief executive may require a youth justice co-ordinator to reconvene a family group conference under subsection (1A)(a) only if the chief executive is required under [section 34](#DLM149495) to give effect to the decision, recommendation, or plan to be reviewed.
 
 (1C) An iwi social service, a cultural social service, or the director of a child and family support service may require a youth justice co-ordinator to reconvene a family group conference under subsection (1A)(a) only if the service is directly involved in the implementation of the decision, recommendation, or plan to be reviewed and has agreed to it under [section 30](#DLM149490).
 
@@ -6994,7 +7301,9 @@ The chief executive may, from time to time, make such grants or provide such fin
 <details><summary>Amendment history</summary>
 
 - Section 270(1A): inserted, on 30 June 2016, by [section 35](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110571) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 270(1A)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 270(1B): inserted, on 30 June 2016, by [section 35](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110571) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 270(1B): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 270(1C): inserted, on 30 June 2016, by [section 35](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110571) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
@@ -7872,7 +8181,7 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 
 #### 295 Recall to come before court
 
-(1) Where the court makes an order under [section 283(c)](#DLM153436), the court may, at any time during the duration of the order, direct, on the application of a social worker or constable, the issue to the young person in respect of whom the order was made of a summons, in a form prescribed by rules of court, to appear before the court.
+(1) Where the court makes an order under [section 283(c)](#DLM153436), the court may, at any time during the duration of the order, direct, on the application of the chief executive or a constable, the issue to the young person in respect of whom the order was made of a summons, in a form prescribed by rules of court, to appear before the court.
 
 (2) Where a young person appears before the court on a summons issued under subsection (1), the court may consider the matter and after taking into account such factors as may be relevant since the making of the order, exercise any of the powers conferred on it under [section 283](#DLM153436), except that,—
 
@@ -7885,7 +8194,7 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 
 <details><summary>Amendment history</summary>
 
-- Section 295(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 295(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 295(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 
 </details>
@@ -7967,10 +8276,10 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 
 (1) If the young person has without reasonable excuse failed to comply satisfactorily with a term, condition, or other requirement of an order specified in [section 296A(1)](#DLM3275478), an application for a declaration to that effect may be made by—
 
-- (a) a social worker, if the order is one under [section 283(ja), (jb), or (jc)](#DLM153436); or
+- (a) the chief executive, if the order is one under [section 283(ja), (jb), or (jc)](#DLM153436); or
 - (b) the chief executive or, as the case may be, the person or organisation specified in the order under whose supervision the young person has been placed, if the order is one under [section 283(k)](#DLM153436), [296G](#DLM3275488), or [307](#DLM153497); or
 - (c) a constable, if the order is one under [section 296G](#DLM3275488) and the failure to comply is with a curfew condition imposed under [section 296J(1)](#DLM3275491); or
-- (d) a social worker or the person or organisation supervising the order, if the order is one under [section 298](#DLM153478).
+- (d) the chief executive or the person or organisation supervising the order, if the order is one under [section 298](#DLM153478).
 
 (2) Every application under subsection (1) must be served on the young person to whom the order relates and on any parent or guardian or other person having the care of the young person.
 
@@ -7987,6 +8296,8 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 <details><summary>Amendment history</summary>
 
 - Section 296B: inserted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296B(1)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 296B(1)(d): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -8049,9 +8360,9 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 (2) The application may be made only by 1 or more of the following persons or organisations:
 
 - (a) the young person, or any parent or guardian or other person having the care of the young person:
-- (b) the provider of the parenting education, mentoring, or alcohol or drug rehabilitation programme concerned, or a social worker, if the order is one under [section 283(ja), (jb), or (jc)](#DLM153436):
+- (b) the provider of the parenting education, mentoring, or alcohol or drug rehabilitation programme concerned, or the chief executive, if the order is one under [section 283(ja), (jb), or (jc)](#DLM153436):
 - (c) the chief executive or, as the case may be, the person or organisation specified in the order under whose supervision the young person has been placed, if the order is one under [section 283(k)](#DLM153436), [296G](#DLM3275488), or [307](#DLM153497):
-- (d) a social worker or the person or organisation supervising the order, if the order is one under [section 298](#DLM153478).
+- (d) the chief executive or the person or organisation supervising the order, if the order is one under [section 298](#DLM153478).
 
 (3) The application must be served on—
 
@@ -8065,6 +8376,8 @@ the young person is, unless the charge is discharged under [section 282](#DLM153
 <details><summary>Amendment history</summary>
 
 - Section 296E: inserted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296E(2)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 296E(2)(d): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -8110,13 +8423,13 @@ In the situation specified in [section 296B(3)(c)](#DLM3275479), the court may m
 
 <a id="DLM3275489"></a>
 
-#### 296H Duty of chief executive to provide for supervision under intensive supervision order
+#### 296H Duty of chief executive to provide supervision under intensive supervision order
 
-If, under [section 296G](#DLM3275488), a young person is placed under the supervision of the chief executive, the chief executive must from time to time appoint a social worker to supervise the young person on behalf of the chief executive.
+If a young person is placed under the supervision of the chief executive by an order under [section 296G](#DLM3275488), the chief executive must provide supervision for that young person.
 
 <details><summary>Amendment history</summary>
 
-- Section 296H: inserted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296H: replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -8124,20 +8437,29 @@ If, under [section 296G](#DLM3275488), a young person is placed under the superv
 
 #### 296I Conditions of intensive supervision order
 
-An order under [section 296G](#DLM3275488) is subject to—
+(1) An order under [section 296G](#DLM3275488) is subject to—
 
 - (a) the conditions specified in [section 305](#DLM153493) (except paragraph (b)):
-- (b) a condition that the young person must report to the social worker or person or organisation—
+- (b) a condition that the young person must report to the supervisor—
   - (i) at least once each week during the first 3 months of the order, and at least once each month after the first 3 months of the order:
-  - (ii) as and when the young person is required to do so at other times by the social worker or person or a representative of the organisation:
+  - (ii) as and when the young person is required to do so at other times by the supervisor:
 - (c) any additional conditions under [section 306](#DLM153495) the court imposes:
 - (d) any additional conditions (imposing a curfew, with or without electronic monitoring of compliance with that curfew) the court imposes under [section 296J](#DLM3275491):
 - (e) a condition (if the court under this paragraph imposes one) that the young person attend and remain at, for any weekday, evening, and weekend hours each week and for any number of months the court thinks fit, any specified centre approved by the department, and take part in any activity required by the person in charge of the centre:
 - (f) a condition (if the court under this paragraph imposes one) that the young person undertake any specified programme or activity.
 
+(2) In this section, **supervisor** means any of the following people who are to provide or are providing supervision of a young person:
+
+- (a) a person who has been delegated the chief executive’s functions or powers under [section 296H](#DLM3275489):
+- (b) the person named in the order:
+- (c) a person who is acting on behalf of the organisation named in the order.
+
 <details><summary>Amendment history</summary>
 
 - Section 296I: inserted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296I(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 296I(b)(ii): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 296I(2): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -8218,7 +8540,7 @@ An order under [section 296G](#DLM3275488) is subject to—
 
 #### 296L Powers to detain and return, and arrest, young person breaching curfew condition
 
-(1) A constable or social worker may (using such reasonable force as may be necessary) detain without warrant and return to the curfew address a young person subject to a curfew condition under [section 296J](#DLM3275491) and found at a place other than the curfew address if the constable or social worker believes on reasonable grounds that the young person has failed to comply with the curfew condition by—
+(1) A constable or the chief executive (acting through his or her delegate) may (using such reasonable force as may be necessary) detain without warrant and return to the curfew address a young person subject to a curfew condition under [section 296J](#DLM3275491) and found at a place other than the curfew address if the constable or delegate believes on reasonable grounds that the young person has failed to comply with the curfew condition by—
 
 - (a) leaving, or being taken without authority, from the curfew address; or
 - (b) refusing or neglecting to return to the curfew address.
@@ -8233,6 +8555,7 @@ An order under [section 296G](#DLM3275488) is subject to—
 <details><summary>Amendment history</summary>
 
 - Section 296L: inserted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296L(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -8368,7 +8691,7 @@ Where a court finds a charge against a young person proved, and that young perso
 
 - (a) be performed within such period not exceeding 12 months as the court shall specify:
 - (b) be performed under the supervision of—
-  - (i) a social worker; or
+  - (i) the chief executive; or
   - (ii) any person or organisation (being a person or organisation approved by the chief executive either generally or in the particular case) who or which agrees to supervise the order.
 
 (3) The Youth Court must not make a community work order unless it is satisfied that suitable work is available for the young person to perform for the purposes of the order.
@@ -8379,6 +8702,7 @@ Where a court finds a charge against a young person proved, and that young perso
 
 - Section 298(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 298(1): amended, on 1 October 2010, by [section 31](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1805202) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 298(2)(b)(i): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 298(2)(b)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 298(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -8464,16 +8788,13 @@ the community work order shall be deemed to be cancelled unless the court imposi
 
 <a id="DLM153491"></a>
 
-#### 304 Duty of chief executive to provide for supervision
+#### 304 Duty of chief executive to provide supervision
 
-Where, pursuant to [section 283(k)](#DLM153436) or [section 307(1)](#DLM153497), a young person is placed under the supervision of the chief executive, the chief executive shall from time to time appoint a social worker to supervise the young person on behalf of the chief executive.
-
-1974 No 72 s 45A; 1983 No 129 s 12(1)
+If a young person is placed under the supervision of the chief executive by an order under [section 283(k)](#DLM153436) or [307(1)](#DLM153497), the chief executive must provide supervision for that young person.
 
 <details><summary>Amendment history</summary>
 
-- Section 304 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 304: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 304: replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -8481,20 +8802,24 @@ Where, pursuant to [section 283(k)](#DLM153436) or [section 307(1)](#DLM153497),
 
 #### 305 Conditions of supervision order
 
-Where the court makes an order under [section 283(k)](#DLM153436) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, the following conditions shall apply:
+(1) If the court makes an order under [section 283(k)](#DLM153436), the following conditions apply:
 
-- (a) the social worker or person or organisation under whose supervision the young person is may, at all reasonable times, visit and enter the building or place in which the young person is living:
-- (b) the young person shall report to the social worker or person or organisation as and when the young person is required to do so by the social worker or person or a representative of the organisation:
-- (c) the young person shall not reside at an address at which that social worker or person or organisation has directed the young person not to reside:
-- (d) the young person shall only continue in employment, or continue to engage in any occupation, approved by that social worker or person or organisation:
-- (e) the young person shall ensure that the social worker or person or organisation knows at all times of the address at which the young person is residing for the time being:
-- (f) the young person shall not associate with any specified person, or with persons of any specified class, with whom the social worker or person or organisation has, in writing, warned the young person not to associate.
+- (a) the supervisor may, at all reasonable times, visit and enter the building or place in which the young person is living:
+- (b) the young person must report to the supervisor as and when he or she is required to do so by the supervisor:
+- (c) the young person must not reside at an address at which the supervisor has directed him or her not to reside:
+- (d) the young person may only continue in employment, or continue to engage in any occupation, approved by the supervisor:
+- (e) the young person must ensure that the supervisor knows at all times the address at which he or she is residing:
+- (f) the young person must not associate with any specified person or any specified class of persons that the supervisor has, in writing, warned him or her not to associate with.
 
-1974 No 72 s 46(1); 1983 No 129 s 12(1)
+(2) For the purposes of this section and [section 306](#DLM153495), **supervisor** means any of the following people who are to provide or are providing supervision of a young person:
+
+- (a) a person who has been delegated the chief executive’s functions or powers under [section 283(k)](#DLM153436):
+- (b) the person named in the order:
+- (c) a person who is acting on behalf of the organisation named in the order.
 
 <details><summary>Amendment history</summary>
 
-- Section 305: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 305: replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -8504,7 +8829,7 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 (1) The court, in making an order under [section 283(k)](#DLM153436) placing a young person under the supervision of the chief executive or a person or organisation specified in the order, may, in its discretion, impose any or all of the following conditions:
 
-- (a) that any sum required to be paid by that young person pursuant to an order made under paragraph (e) or paragraph (f) of [section 283](#DLM153436) shall be paid within such period and by such instalments as may from time to time be directed by the social worker or person or organisation under whose supervision the young person is:
+- (a) that any sum required to be paid by that young person pursuant to an order made under paragraph (e) or paragraph (f) of [section 283](#DLM153436) shall be paid within such period and by such instalments as may from time to time be directed by the supervisor under whose supervision the young person is:
 - (b) that the young person shall not own or drive a motorcycle or any other kind of motor vehicle:
 - (c) that the young person shall not associate with any specified person or with persons of any specified class:
 - (d) that the young person shall undergo any specified medical examination and treatment or any specified psychological or psychiatric examination, counselling, and therapy:
@@ -8524,6 +8849,7 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 <details><summary>Amendment history</summary>
 
 - Section 306(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 306(1)(a): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 306(2)(b)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 306(2)(b)(iii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -8609,13 +8935,14 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 - (a) monitor the young person's compliance with the conditions that are the subject of the direction; and
 - (b) review the young person's progress in achieving the goals of the plan prepared under [section 335](#DLM154056) in respect of the order the conditions of which are the subject of the direction.
 
-(2) The court may, at any time during the duration of a direction under [section 308A](#DLM3277606), direct, on the application of a social worker or constable, that the young person in respect of whom the direction under section 308A was given be issued with a summons, in a form prescribed by rules of court, to appear before the court.
+(2) The court may, at any time during the duration of a direction under [section 308A](#DLM3277606), direct, on the application of the chief executive or a constable, that the young person in respect of whom the direction under section 308A was given be issued with a summons, in a form prescribed by rules of court, to appear before the court.
 
 (3) If a young person does not appear in answer to a summons that has been served under this section, a Youth Court Judge or District Court Judge may direct that a warrant to arrest that young person and bring that young person before the court be issued.
 
 <details><summary>Amendment history</summary>
 
 - Section 308B: inserted, on 1 October 2010, by [section 34](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837990) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 308B(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -8623,22 +8950,25 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 
 #### 308C Progress reports
 
-(1) If the court has given a direction under [section 308A](#DLM3277606) in respect of a young person and in respect of specified conditions of an order, a social worker must prepare and furnish to the court a written progress report on the young person's compliance with those conditions.
+(1) If the court has given a direction under [section 308A](#DLM3277606) in respect of a young person and in respect of specified conditions of an order, the chief executive must prepare and furnish to the court a written progress report on the young person's compliance with those conditions.
 
 (2) The written progress report must be furnished to the court before the young person's compliance with those conditions is monitored judicially for the first time.
 
 (3) The progress report—
 
 - (a) must contain information on the young person's compliance with those conditions and on his or her progress in achieving the goals of the plan prepared under [section 335](#DLM154056) in respect of the order the conditions of which are the subject of the direction; and
-- (b) may contain any other information that the social worker considers relevant to the judicial monitoring of the young person's compliance with those conditions.
+- (b) may contain any other information that the chief executive considers relevant to the judicial monitoring of the young person's compliance with those conditions.
 
-(4) The social worker must prepare and furnish to the court further progress reports at specified intervals of not less than 3 months if directed to do so by the court.
+(4) The chief executive must prepare and furnish to the court further progress reports at specified intervals of not less than 3 months if directed to do so by the court.
 
 2002 No 9 [s 80ZJ](../2002/9-sentencing-act-2002.md#DLM136437)
 
 <details><summary>Amendment history</summary>
 
 - Section 308C: inserted, on 1 October 2010, by [section 34](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837990) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 308C(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 308C(3)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 308C(4): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -8716,7 +9046,7 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
   - (i) the order constitutes an order about the role of providing day-to-day care for the child or young person; and
   - (ii) the chief executive is a person who, under the order, has the role of providing day-to-day care for the child or young person.
 
-(2) Any order made under [section 311(1)](#DLM154005) shall be sufficient authority for any constable or any social worker or any other person authorised in that behalf by the chief executive to take the young person to whom the order relates to such residence as is specified in the plan prepared under [section 335](#DLM154056) in relation to that young person and approved by the court, and to use such force as is reasonably necessary for that purpose.
+(2) Any order made under [section 311(1)](#DLM154005) shall be sufficient authority for any constable or the chief executive (acting through his or her delegate) or any other person authorised in that behalf by the chief executive to take the young person to whom the order relates to such residence as is specified in the plan prepared under [section 335](#DLM154056) in relation to that young person and approved by the court, and to use such force as is reasonably necessary for that purpose.
 
 (3) Where the court makes an order under [section 311](#DLM154005) placing a young person in the custody of the chief executive, the chief executive may, with the approval of the court, transfer the young person from any residence to any other residence, and may, for that purpose, use such force as is reasonably necessary.
 
@@ -8725,6 +9055,7 @@ Where the court makes an order under [section 283(k)](#DLM153436) placing a youn
 - Section 312(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 312(1)(a): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
 - Section 312(1)(c): replaced, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 312(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 312(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 312(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 312(3): amended, on 1 October 2010, by [section 37](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581883) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
@@ -8837,9 +9168,9 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 #### 318 Search without warrant
 
-(1) For the purpose of exercising the powers conferred by [section 312](#DLM154007) in respect of any young person, any constable or any social worker or any other person authorised in that behalf by the chief executive may, without a warrant, enter and search, by force if necessary, any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, and remove the young person.
+(1) For the purpose of exercising the powers conferred by [section 312](#DLM154007) in respect of any young person, any constable or the chief executive (acting through his or her delegate) or any other person authorised in that behalf by the chief executive may, without a warrant, enter and search, by force if necessary, any dwelling house, building, aircraft, ship, carriage, vehicle, premises, or place, and remove the young person.
 
-(2) Every constable or social worker or other person who exercises any powers under this section shall, on entering any dwelling house, building, aircraft, ship, carriage, vehicle, premises or place, and, if requested at any subsequent time,—
+(2) A person who exercises any powers under this section shall, on entering any dwelling house, building, aircraft, ship, carriage, vehicle, premises or place, and, if requested at any subsequent time,—
 
 - (a) produce evidence of identity; and
 - (b) disclose that those powers are being exercised under this section.
@@ -8848,9 +9179,10 @@ Where a young person who is subject to an order made under [section 311(1)](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 318(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 318(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 318(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 318(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 318(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -8928,7 +9260,7 @@ No young person who has been placed in the custody of the chief executive pursua
 
 #### 320 Report to be made to court on effectiveness of certain orders
 
-(1) Where the court makes a community work order under [section 298](#DLM153478), the social worker or, as the case may be, the person or organisation supervising the order shall, on the expiry of the order, furnish to the court a report in writing.
+(1) Where the court makes a community work order under [section 298](#DLM153478), the chief executive or, as the case may be, the person or organisation supervising the order shall, on the expiry of the order, furnish to the court a report in writing.
 
 (1A) If the court makes a parenting education programme order under [section 238(ja)](#DLM152948), a mentoring programme order under section 283(jb), or an alcohol or drug rehabilitation programme order under section 283(jc), the person or organisation providing the programme specified in the order must, on the expiry of the order, furnish to the court a report in writing.
 
@@ -8953,6 +9285,7 @@ No young person who has been placed in the custody of the chief executive pursua
 
 <details><summary>Amendment history</summary>
 
+- Section 320(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 320(1A): inserted, on 1 October 2010, by [section 41(1)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839103) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 320(2): amended, on 1 October 2010, by [section 41(2)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839103) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 320(2): amended, on 1 October 2010, by [section 41(3)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839103) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
@@ -9158,7 +9491,7 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 - (f) any barrister or solicitor or youth advocate representing the child or young person:
 - (g) any barrister or solicitor representing any parent or guardian of the child or young person:
 - (h) any youth justice co-ordinator:
-- (i) any social worker:
+- (i) the chief executive:
 - (j) any lay advocate who appears in support of the child or young person or any parent or guardian or other person having the care of the child or young person:
 - (ja) a victim of the offence or alleged offence, or his or her representative:
 - (jb) any 1 or more support persons (subject to any limitation on numbers imposed by the Judge) for the victim of the offence, or the victim's representative:
@@ -9176,6 +9509,7 @@ Subsections (2) and (3) of [section 324](#DLM154036) shall apply, with all neces
 
 - Section 329(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 329(1)(c): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 329(1)(i): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 329(1)(ja): inserted, on 6 December 2014, by [section 9(1)](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054029) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Section 329(1)(jb): inserted, on 6 December 2014, by [section 9(1)](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054029) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Section 329(2): replaced, on 6 December 2014, by [section 9(2)](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054029) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
@@ -9317,7 +9651,7 @@ So far as practicable the sittings of the Youth Court shall be so arranged that�
 (2) Every plan required by subsection (1) shall be prepared—
 
 - (a) where it is proposed to place the young person under the supervision of any person (other than the chief executive), or any organisation, by that person or organisation:
-- (b) by a social worker in any other case.
+- (b) by the chief executive in any other case.
 
 <details><summary>Amendment history</summary>
 
@@ -9325,6 +9659,7 @@ So far as practicable the sittings of the Youth Court shall be so arranged that�
 - Section 335(1): amended, on 1 October 2010, by [section 43(b)](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1839105) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 335(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 335(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 335(2)(b): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -10168,7 +10503,7 @@ whichever first occurs.
   - (i) the child or young person; or
   - (ii) any parent or guardian of the child or young person:
 - (i) the manager of the residence in which the child or young person is detained, or a representative of that manager:
-- (j) any social worker:
+- (j) the chief executive:
 - (k) witnesses:
 - (ka) persons whom the Judge permits to be present as support persons for any person described in paragraphs (b) to (f) on a request by that person:
 - (l) any person whom the court permits to be present.
@@ -10186,6 +10521,7 @@ whichever first occurs.
 <details><summary>Amendment history</summary>
 
 - Section 373(1)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 373(1)(j): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 373(1)(ka): inserted, on 18 May 2009, by [section 7(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 373(1A): inserted, on 18 May 2009, by [section 7(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 373(2): amended, on 18 May 2009, by [section 7(3)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301910) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
@@ -10656,11 +10992,11 @@ A child or young person who has had his or her mail inspected under [section 384
 - (c) leaves or is taken without authority from the care of any person or organisation in whose charge that child or young person was placed pursuant to [section 362](#DLM154313):
 - (d) refuses or neglects to return to the care of any such person or organisation.
 
-(2) Any child or young person to whom this section applies may be detained without warrant by any constable or a social worker and returned to any residence or to the care of any person or organisation, as the case may be, or otherwise dealt with in accordance with this Act.
+(2) Any child or young person to whom this section applies may be detained without warrant by any constable or the chief executive (acting through his or her delegate) and returned to any residence or to the care of any person or organisation, as the case may be, or otherwise dealt with in accordance with this Act.
 
 (3) A child or young person to whom this section applies, unless that child or young person was being detained pursuant to [section 238(1)(d) or (e)](#DLM152948) or [section 34A](../2004/50-corrections-act-2004.md#DLM5340700) of the Corrections Act 2004, does not, by reason only of an act or omission referred to in subsection (1), commit an offence against [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961.
 
-(4) For the purpose of detaining without warrant any child or young person who leaves or is taken without authority from a residence under this Act, every member of the staff of any such residence shall, if it is administered by the Crown, have the powers conferred on a social worker by subsection (2).
+(4) For the purpose of detaining without warrant any child or young person who leaves or is taken without authority from a residence under this Act, every member of the staff of any such residence shall, if it is administered by the Crown, have the powers conferred on the chief executive by subsection (2).
 
 (5) Subsection (6) applies if a young person in respect of whom a supervision with residence order is made under [section 283(n)](#DLM153436)—
 
@@ -10673,8 +11009,10 @@ A child or young person who has had his or her mail inspected under [section 384
 
 <details><summary>Amendment history</summary>
 
+- Section 385(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 385(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 385(3): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 385(4): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 385(5): inserted, on 6 December 2014, by [section 10](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054030) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 - Section 385(6): inserted, on 6 December 2014, by [section 10](../2014/36-children-young-persons-and-their-families-amendment-act-2014.md#DLM6054030) of the Children, Young Persons, and Their Families Amendment Act 2014 (2014 No 36).
 
@@ -10684,7 +11022,7 @@ A child or young person who has had his or her mail inspected under [section 384
 
 #### 386 Search warrants
 
-(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application in writing verified in accordance with [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) of that Act by any constable or a social worker, is satisfied that there are reasonable grounds for suspecting that a child or young person to whom [section 385](#DLM154514) applies is for the time being at any known premises or place, may issue a warrant authorising any constable or social worker to—
+(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application in writing verified in accordance with [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) of that Act by any constable or the chief executive, is satisfied that there are reasonable grounds for suspecting that a child or young person to whom [section 385](#DLM154514) applies is for the time being at any known premises or place, may issue a warrant authorising any constable or the chief executive to—
 
 - (a) enter and search, by force if necessary, any such premises or place specified in the warrant; and
 - (b) remove the child or young person, using such force as may reasonably be necessary; and
@@ -10692,14 +11030,18 @@ A child or young person who has had his or her mail inspected under [section 384
   - (i) in the case of a child or young person who has absconded or is absent from a residence, return that child or young person to the residence from which that child or young person absconded or from which that child or young person is absent or place that child or young person in any other residence under this Act; or
   - (ii) in the case of a child or young person who has absconded or is absent from the care of any person or organisation in whose charge that child or young person was placed pursuant to [section 362](#DLM154313), return that child or young person to the care of that person or organisation.
 
+(1A) The function of executing a warrant issued in the name of the chief executive may be performed by a social worker or any other person authorised under a delegation to carry out that function (*see* [section 7C](#DLM7220902)).
+
 (2) *\[Repealed\]*
 
 1974 No 72 s 104A; 1982 No 135 s 17
 
 <details><summary>Amendment history</summary>
 
+- Section 386(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 386(1): amended, on 1 October 2012, by [section 207(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136936) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 386(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 386(1A): inserted, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 386(2): repealed, on 2 September 1996, by section 2(2) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
 
 </details>
@@ -11155,18 +11497,20 @@ The chief executive shall not decline an application for an approval under [sect
 
 #### 400 Assessment of iwi social services, etc
 
-(1) Any social worker or other officer of the department authorised by the chief executive may, from time to time, carry out an assessment of an iwi social service or a cultural social service or a child and family support service for the purpose of assessing—
+(1) The chief executive may, from time to time, carry out an assessment of an iwi social service or a cultural social service or a child and family support service for the purpose of assessing—
 
 - (a) the operation of that social service or support service:
 - (b) the standards of care being provided for the children and young persons who are in the care or custody or under the guardianship of that social service or support service:
 - (c) the practices and procedures applying in respect of the social service or support service.
 
-(2) Every social worker or officer of the department who carries out an assessment of an iwi social service or a cultural social service or a child and family support service under subsection (1) shall prepare a report on that assessment for the chief executive, and a copy of that report shall be supplied by the chief executive to that social service or support service.
+(2) The chief executive’s delegate who carries out an assessment of an iwi social service or a cultural social service or a child and family support service under subsection (1) shall prepare a report on that assessment for the chief executive, and a copy of that report shall be supplied by the chief executive to that social service or support service.
 
 <details><summary>Amendment history</summary>
 
 - Section 400: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 400(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 400(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 400(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 400(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -11175,7 +11519,7 @@ The chief executive shall not decline an application for an approval under [sect
 
 #### 401 Powers of persons carrying out assessment of iwi social service, etc
 
-(1) For the purpose of carrying out an assessment of an iwi social service or a cultural social service or a child and family support service under [section 400](#DLM154564), a social worker or other officer of the department authorised by the chief executive may—
+(1) For the purpose of carrying out an assessment of an iwi social service or a cultural social service or a child and family support service under [section 400](#DLM154564), the chief executive’s delegate or an officer of the department authorised by the chief executive may—
 
 - (a) at any reasonable time enter any premises that are occupied by the social service or support service and that provide residential accommodation for children or young persons who are in the care or custody or under the guardianship of the social service or support service and inspect any part of those premises:
 - (b) interview—
@@ -11184,19 +11528,23 @@ The chief executive shall not decline an application for an approval under [sect
 - (c) communicate with any person having the care of any child or young person who is in the care or custody or under the guardianship of that social service or support service and with that child or young person:
 - (d) examine any documents or records that are held by that social service or support service and that relate to any child or young person who is in the care or custody or under the guardianship of the social service or support service.
 
-(2) Every social worker or officer shall give reasonable notice of that person's intention to enter any premises pursuant to subsection (1)(a) to the social service or support service concerned.
+(2) A person intending to enter any premises must give reasonable notice of his or her intention to do so to the social service or support service concerned.
 
-(3) Every social worker or officer shall, on entering any premises under this section, and when requested at any subsequent time, produce—
+(3) The person must on entering any premises, and if requested at any subsequent time, produce—
 
 - (a) evidence of that person's authority to enter the premises; and
 - (b) evidence of that person's identity.
 
-(4) Any social worker or officer who is carrying out an assessment under [section 400](#DLM154564) may at any time be accompanied by such other person or persons (including a medical practitioner) as may be necessary to carry out the assessment.
+(4) The person who is carrying out an assessment under [section 400](#DLM154564) may at any time be accompanied by such other person or persons (including a medical practitioner) as may be necessary to carry out the assessment.
 
 <details><summary>Amendment history</summary>
 
 - Section 401: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 401(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 401(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 401(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 401(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 401(4): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 401(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -11309,17 +11657,19 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 
 #### 408 Assessment of community services
 
-(1) Any social worker or other officer of the department authorised by the chief executive may, from time to time, carry out an assessment of a community service for the purpose of assessing—
+(1) The chief executive may, from time to time, carry out an assessment of a community service for the purpose of assessing—
 
 - (a) the operation of that community service:
 - (b) the standard of the services being provided by that service:
 - (c) the practices and procedures applying in respect of the service.
 
-(2) Every social worker or officer of the department who carries out an assessment of a community service under subsection (1) shall prepare a report on that assessment for the chief executive, and a copy of that report shall be supplied by the chief executive to that service.
+(2) The chief executive’s delegate who carries out an assessment of a community service under subsection (1) shall prepare a report on that assessment for the chief executive, and a copy of that report shall be supplied by the chief executive to that service.
 
 <details><summary>Amendment history</summary>
 
+- Section 408(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 408(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 408(2): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 408(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -11328,25 +11678,29 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 
 #### 409 Powers of person carrying out assessment of community service
 
-(1) For the purpose of carrying out an assessment of a community service under [section 408](#DLM154584), a social worker or other officer of the department authorised by the chief executive may—
+(1) For the purpose of carrying out an assessment of a community service under [section 408](#DLM154584), the chief executive’s delegate or an officer of the department authorised by the chief executive may—
 
 - (a) at any reasonable time enter any premises that are occupied by the service and inspect any part of those premises:
 - (b) interview any officer or employee of the service:
 - (c) communicate with any person to whom the service is providing, or has provided, any service:
 - (d) examine any documents or records that are held by the service and that relate to the provision by that service of any service to which the approval granted under [section 403](#DLM154574) relates.
 
-(2) Every social worker or officer shall give reasonable notice of that person's intention to enter any premises pursuant to subsection (1)(a) to the service concerned.
+(2) A person intending to enter any premises must give reasonable notice of his or her intention to do so to the service concerned.
 
-(3) Every social worker or officer shall, on entering any premises under this section, and when requested at any subsequent time, produce—
+(3) The person must, on entering any premises under this section, and when requested at any subsequent time, produce—
 
 - (a) evidence of that person's authority to enter the premises; and
 - (b) evidence of that person's identity.
 
-(4) Any social worker or officer who is carrying out an assessment under [section 408](#DLM154584) may at any time be accompanied by such other person or persons (including a medical practitioner) as may be necessary to carry out the assessment.
+(4) The person who is carrying out an assessment under [section 408](#DLM154584) may at any time be accompanied by such other person or persons (including a medical practitioner) as may be necessary to carry out the assessment.
 
 <details><summary>Amendment history</summary>
 
+- Section 409(1): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 409(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 409(2): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 409(3): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 409(4): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 409(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -11704,14 +12058,14 @@ The duties of a youth justice co-ordinator are as follows:
 
 The functions of every care and protection resource panel shall be—
 
-- (a) to provide advice to social workers, care and protection co-ordinators, and constables on the exercise or performance, by such persons, of the functions, powers, and duties conferred or imposed on them by or under [Part 2](#DLM149452) or [Part 3](#DLM151052):
+- (a) to provide advice to social workers, other delegates of the chief executive, subdelegates, care and protection co-ordinators, and constables on the exercise or performance, by those persons, of the functions, powers, and duties conferred or imposed on them by or under [Part 2](#DLM149452) or [3](#DLM151052), a delegation referred to in [sections 7A to 7C](#DLM7220900), or a subdelegation referred to in [section 7E](#DLM7220904):
 - (b) to receive reports from care and protection co-ordinators on matters relating to the exercise or performance, by such co-ordinators, of the functions, powers, and duties conferred or imposed on them by or under this Act:
 - (c) to promote co-ordination of the provision of services by the community to children and young persons in need of care or protection, and to the families and family groups of such children and young persons:
 - (d) to advise the chief executive on matters relating to the appointment of care and protection co-ordinators.
 
 <details><summary>Amendment history</summary>
 
-- Section 429(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 429(a): replaced, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 429(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -11897,7 +12251,7 @@ The District Court has a division known as the Youth Court.
 
 - (a) any report in any publication that—
   - (i) is of a bona fide professional or technical nature; and
-  - (ii) is intended for circulation among members of the legal, medical, or teaching professions, officers of the Public Service, psychologists, counsellors carrying out duties under this Act, counsellors and mediators carrying out duties under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), or social workers:
+  - (ii) is intended for circulation among members of the legal, medical, or teaching professions, officers of the Public Service, psychologists, counsellors carrying out duties under this Act, counsellors and mediators carrying out duties under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), or social workers, or other delegates of the chief executive or subdelegates:
 - (b) statistical information relating to proceedings under this Act:
 - (c) the results of any bona fide research relating to proceedings under this Act.
 
@@ -11924,6 +12278,7 @@ The District Court has a division known as the Youth Court.
 
 - Section 438 heading: replaced, on 18 May 2009, by [section 9(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 438(1): amended, on 18 May 2009, by [section 9(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 438(2)(a)(ii): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 438(2)(a)(ii): amended, on 18 May 2009, by [section 9(3)(a)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 438(2)(a)(ii): amended, on 18 May 2009, by [section 9(3)(b)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 438(3): amended, on 18 May 2009, by [section 9(4)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
@@ -12035,7 +12390,7 @@ No person who furnishes a report to any court for the purposes of any proceeding
 
 #### 445A Person executing warrant to produce evidence of authority and identity
 
-Every social worker, constable, or other person executing any warrant issued under [section 122](#DLM150481) or [section 157(2)](#DLM151074) or [section 205(2)(b)](#DLM151666) or [section 296C](#DLM3275480)—
+Any person executing any warrant issued under [section 122](#DLM150481) or [section 157(2)](#DLM151074) or [section 205(2)(b)](#DLM151666) or [section 296C](#DLM3275480)—
 
 - (a) shall have that warrant with him or her; and
 - (b) shall produce it on initial entry and, if requested, at any subsequent time; and
@@ -12049,10 +12404,10 @@ Every social worker, constable, or other person executing any warrant issued und
 <details><summary>Amendment history</summary>
 
 - Section 445A: inserted, on 2 September 1996, by section 2(1) of the Children, Young Persons, and Their Families Amendment Act 1996 (1996 No 112).
+- Section 445A: amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 445A: amended, on 1 October 2012, by [section 208(1)(a)](../2012/24-search-and-surveillance-act-2012.md#DLM3330256) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 445A: amended, on 1 October 2012, by [section 208(1)(b)](../2012/24-search-and-surveillance-act-2012.md#DLM3330256) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 445A: amended, on 1 October 2010, by [section 51](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM2581887) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
-- Section 445A: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 445A(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -12139,7 +12494,7 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - (a) incites or knowingly assists any child or young person to depart without proper authority from any residence under this Act, or from the custody and care of any person who for the time being has been lawfully entrusted under this Act with the custody or care of the child or young person:
 - (b) without lawful authority removes any child or young person from any residence under this Act, or from the custody or care of any person as aforesaid:
 - (c) harbours or conceals any child or young person who has departed without proper authority or been removed without lawful authority from any residence under this Act, or from the custody or care of any person as aforesaid:
-- (d) obstructs any social worker or other officer of the department in obtaining possession of any child or young person for the time being in the care of the chief executive or placed under the guardianship of the chief executive, or in carrying out any order under this Act.
+- (d) obstructs any social worker or other officer of the department or delegate of the chief executive or subdelegate in obtaining possession of any child or young person for the time being in the care of the chief executive or placed under the guardianship of the chief executive, or in carrying out any order under this Act.
 
 1974 No 72 s 103
 
@@ -12148,6 +12503,7 @@ Any warrant issued under any provision of this Act may be issued or executed at 
 - Section 446(1): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 446(1)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 446(2): amended, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
+- Section 446(2)(d): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 446(2)(d): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -12592,13 +12948,24 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 <a id="DLM5801132"></a>
 
-## Schedule 1AA Transitional and savings provisions relating to amendments to this Act
+## Schedule 1AA Transitional, savings, and related provisions
 
 [s 2A](#DLM5801106)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA: inserted, on 5 December 2013, by [section 9](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621015) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2013 (2013 No 110).
+- Schedule 1AA heading: replaced, on 1 April 2017, by [section 9(1)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856730) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM7226637"></a>
+
+## Part 1 Provisions relating to Children, Young Persons, and Their Families Amendment Act (No 2) 2013
+
+<details><summary>Amendment history</summary>
+
+- Part 1: inserted, on 1 April 2017, by [section 9(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856730) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 
 </details>
 
@@ -12608,14 +12975,64 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 [Sections 311](#DLM154005), [314](#DLM154012), and [317](#DLM154018), as those sections are amended by the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002), apply to a supervision with residence order under section 311(1)—
 
-- (a) made, and that has not expired, before that Act's commencement; or
+- (a) made, and that had not expired, before that Act's commencement; or
 - (b) made after that Act's commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1 clause 1: replaced, on 1 April 2017, by [section 9(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856730) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
 
 <a id="DLM5801134"></a>
 
 #### 2 Adjournment date of pre-commencement supervision with residence orders
 
-[Section 314](#DLM154012) as amended by the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002) applies to an order specified in clause (1)(a) as if the adjournment date under section 311(2A)(a) (as in force before that Act's commencement) were the adjournment date under [section 311(2A)(a)](#DLM154005) (as in force after that commencement).
+Section 314 as amended by the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002) applies to an order specified in [clause (1)(a)](#DLM5801133) as if the adjournment date under [section 311(2A)(a)](#DLM154005) (as in force before that Act's commencement) were the adjournment date under section 311(2A)(a) (as in force after that commencement).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1 clause 2: replaced, on 1 April 2017, by [section 9(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856730) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM7222909"></a>
+
+## Part 2 Provisions relating to Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 April 2017, by [section 9(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856730) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
+
+<a id="DLM7222910"></a>
+
+#### 3 Process or proceeding commenced but not completed before commencement date
+
+(1) In this clause, **commencement date** means the date on which this clause comes into force.
+
+(2) This clause applies to a process or proceeding that has been commenced by a social worker under the Act but has not been completed before the commencement date.
+
+(3) On and after the commencement date, a process or proceeding to which this clause applies must be treated as if it were commenced by the chief executive.
+
+(4) However, for the purposes of continuing and completing the process or proceeding, any provision relating to the process or proceeding that, immediately before the commencement date, contained any of the references listed in subclause (5) must be read as if those references had not been affected by the commencement of the [Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856702).
+
+(5) The references are to—
+
+- (a) a social worker’s belief:
+- (b) a decision by a social worker:
+- (c) a social worker being satisfied or not satisfied of something:
+- (d) an assessment by a social worker:
+- (e) a social worker considering something:
+- (f) a social worker suspecting something:
+- (g) any reference similar to those in paragraphs (a) to (f).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2 clause 3: inserted, on 1 April 2017, by [section 9(2)](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856730) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+
+</details>
 
 <a id="DLM155340"></a>
 
@@ -12944,6 +13361,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 4](../2016/104-statutes-amendment-act-2016.md#DLM6623753)
+
+[Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856702) (2016 No 98)
 
 [Children, Young Persons, and Their Families Amendment Act 2016](../2016/56-children-young-persons-and-their-families-amendment-act-2016.md#DLM6944100) (2016 No 56)
 
