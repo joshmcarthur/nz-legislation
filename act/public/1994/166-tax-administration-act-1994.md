@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2017
+**Version as at:** 1 April 2017
 
 **Assent:** 20 December 1994
 
@@ -85,6 +85,8 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 **apply**, for a mode of communication, has the meaning set out in [section 14C](#DLM350165)
 
 **approved advisor group** is defined in [section 20B(5)](#DLM350419)
+
+**approved credit reporting agency** is defined in [section 85N](#DLM7227350) for the purposes of [Part 4](#DLM352408)
 
 **approved organisation** is an organisation—
 
@@ -224,6 +226,8 @@ as the context requires
 **Corporation** is defined in section 82(9) for the purposes of that section
 
 **correct tax position** means the correct tax position established under 1 or more tax laws
+
+**credit report** is defined in [section 85N](#DLM7227350) for the purposes of [Part 4](#DLM352408)
 
 **date interest starts** is defined in [section 120C](#DLM354996) for the purposes of [Part 7](#DLM354985)
 
@@ -399,6 +403,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **instalment date**, in [sections 120KB to 120KE](#DLM355312), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**interest concession provisional taxpayer** is defined in [section 120KBB(4)](#DLM7227374) for the purposes of [Part 7](#DLM354985)
+
 **interest instalment date** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **interest liability period** is defined in [section 121](#DLM355601) for the purposes of that section
@@ -441,7 +447,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 **non-qualifying objection**, for the purposes of [Part 8](#DLM355624) and in relation to a person, being a taxpayer, and to any assessment, means an objection made by the person, to the assessment, in accordance with [section 126](#DLM355655) where, and to the extent that, any ground of objection stated by the person is that—
 
 - (a) the return of income furnished by the taxpayer or the other particulars supplied together with the return of income, being the return and the other particulars from and by reference to which the assessment has been made, is deficient or, as the case may be, are deficient or insufficient; or
-- (b) the assessment has been made, under [section 106](#DLM354673), in the absence of the return of income or the particulars from or by reference to which, had that return of income or those particulars been furnished to the Commissioner, the assessment would have been made; or
+- (b) the assessment has been made, under [section 106](#DLM354673), in the absence of the return of income or the particulars from or by reference to which, had that return of income or those particulars been furnished to the Commissioner, the assessment would have been made
 - (c) *\[Repealed\]*
 
 **non-resident seasonal worker** has the meaning given in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
@@ -458,7 +464,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 - (a) means to give notice; and
 - (b) for a mode of communication, has the meaning set out in [section 14C](#DLM350165) or [14D](#DLM6866172), as appropriate
 
-**officer**, in for the purposes of [sections 89C](#DLM353145), [141F](#DLM356485), [141G](#DLM356604), [142C](#DLM356671), and [147](#DLM356923) and the definition of taxpayer in [section 157(10)](#DLM356984), in relation to a corporate body, includes—
+**officer**, for the purposes of [sections 89C](#DLM353145), [141F](#DLM356485), [141G](#DLM356604), [142C](#DLM356671), and [147](#DLM356923) and the definition of taxpayer in [section 157(10)](#DLM356984), in relation to a corporate body, includes—
 
 - (a) a director or secretary or other statutory officer of the corporate body:
 - (b) a receiver or a manager of any property of the corporate body, or a person having powers or responsibilities, similar to those of such a receiver or manager, in relation to the corporate body:
@@ -543,6 +549,10 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (c) what is the value of a thing:
 - (d) what is commercially acceptable practice, for the purposes of any provision of that Act that expressly refers to commercially acceptable practice
 
+**provisional tax associate** is defined in [section 120KBB(4)](#DLM7227374) for the purposes of [Part 7](#DLM354985)
+
+**provisional tax interest avoidance arrangement** is defined in [section 120KBB(4)](#DLM7227374) for the purposes of [Part 7](#DLM354985)
+
 **provisional tax paid** is defined in [section 139C](#DLM356158)
 
 **provisional tax payable** is defined in [section 139C](#DLM356158)
@@ -577,6 +587,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (c) the taxpayer is a shareholder-employee, and the company satisfies paragraphs (a) and (c) of the definition of **close company** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **relinquishment**, in [section 91](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**reportable unpaid tax** is defined in [section 85N](#DLM7227350) for the purposes of [Part 4](#DLM352408)
 
 **request**, for a mode of communication, has the meaning set out in [section 14B](#DLM350162)
 
@@ -823,6 +835,7 @@ under the tax law
 - Section 3(1) **additional tax**: repealed, on 26 July 1997 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by[section 3(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **apply**: inserted, on 2 June 2016, by [section 76(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **approved advisor group**: inserted, on 21 June 2005, by [section 120(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 3(1) **approved credit reporting agency**: inserted, on 1 April 2017, by [section 101(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **approved organisation**: inserted, on 1 October 2006, by [section 210(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **arrangement**: replaced, on 26 March 2003, by [section 82(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **ask**: inserted, on 2 June 2016, by [section 76(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -874,6 +887,7 @@ under the tax law
 - Section 3(1) **contract payment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **co-operative company**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **correct tax position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(10)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **credit report**: inserted, on 1 April 2017, by [section 101(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **date interest starts**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(10)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **day of determination of final liability**: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(11)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **day of determination of final liability** paragraph (a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -964,6 +978,7 @@ under the tax law
 - Section 3(1) **instalment portion**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(30)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **instrument**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8 and 8A of the Tax Administration Act 1994), by [section 3(31)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **instrument**, **instrument of conveyance**, and **instrument of nomination of shares**: repealed, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 3(1) **interest concession provisional taxpayer**: inserted, on 1 April 2017, by [section 101(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **interest instalment date**: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(7)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **interest instalment date**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **interest paid to a taxpayer**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(32)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1029,6 +1044,8 @@ under the tax law
 - Section 3(1) **property**: amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(e)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **proposed adjustment**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **proscribed question**: inserted, on 7 September 2010, by [section 126(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 3(1) **provisional tax associate**: inserted, on 1 April 2017, by [section 101(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 3(1) **provisional tax interest avoidance arrangement**: inserted, on 1 April 2017, by [section 101(6)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **provisional tax paid**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **provisional tax payable**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(47)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1047,6 +1064,7 @@ under the tax law
 - Section 3(1) **relative**: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 73(5)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **relief company**: inserted, on 30 June 2014, by [section 151(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **relinquishment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **reportable unpaid tax**: inserted, on 1 April 2017, by [section 101(7)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912623) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 3(1) **request**: inserted, on 2 June 2016, by [section 76(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **resident foreign trustee**: inserted, on 1 October 2006, by [section 210(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **resident foreign trustee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1890,7 +1908,7 @@ A taxpayer must do the following:
 
 - (a) meet the requirements of [section 15D](#DLM2459371); and
 - (b) have completed and filed the returns of income required from them; and
-- (c) paid the required amounts of tax due from them.
+- (c) have paid the required amounts of tax due from them.
 
 (2) A PAYE intermediary is a listed PAYE intermediary only for a period that is no more than the period for which they have been approved as a PAYE intermediary.
 
@@ -3024,7 +3042,7 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - (eb) has a tax credit under [section LH 2](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) of the Income Tax Act 2007:
 - (ec) is a listed research provider under [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of that Act:
 - (ed) is an employer to whom [section RD 13B](../2007/97-income-tax-act-2007.md#DLM2781804) of that Act applies in relation to the treatment of a tax credit for a payroll donation:
-- (f) is a company that is an ICA company, a FDPA company, a BETA person, a PCA company, or a PCA person:
+- (f) is a company that is an ICA company, a BETA person, a PCA company, or a PCA person:
 - (fb) is a resident foreign trustee of a foreign trust in any income year:
 - (fc) is a borrower under [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011 who has adjusted net income as defined in [section 73](../2011/62-student-loan-scheme-act-2011.md#DLM3180163) of that Act,—
 
@@ -3082,7 +3100,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 - (a) books of account (whether contained in a manual, mechanical, or electronic format) recording receipts or payments or income or expenditure:
 - (b) vouchers, bank statements, invoices, receipts, and such other documents as are necessary to verify the entries in the books of account referred to in paragraph (a):
-- (c) accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, the FDP rules, or [section OA 3](../2007/97-income-tax-act-2007.md#DLM1518637) for accounts under [subparts OE](../2007/97-income-tax-act-2007.md#DLM1519177) and [OJ](../2007/97-income-tax-act-2007.md#DLM1519284), of the Income Tax Act 2007, and any statement to be retained under [section 31](#DLM350791) or [71](#DLM351884) of this Act:
+- (c) accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, or [section OA 3](../2007/97-income-tax-act-2007.md#DLM1518637) for accounts under [subpart OE](../2007/97-income-tax-act-2007.md#DLM1519177), of the Income Tax Act 2007, and any statement to be retained under [section 31](#DLM350791) of this Act:
 - (d) in the case of a foreign trust, other than for the period for which [section 59C(3)](#DLM7127020) applies,—
   - (i) *\[Repealed\]*
   - (ii) *\[Repealed\]*
@@ -3146,6 +3164,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(ec): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(ed): inserted (with effect on 6 January 2010), on 6 October 2009, by [section 605(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401602) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 22(2)(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)(f): amended, on 1 April 2017, by [section 302(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832863) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 22(2)(f): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by [section 140(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2)(fb): amended, on 14 May 2016, by [section 77(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -3187,8 +3206,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(6): amended (with effect on 1 April 2005), on 1 October 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(8)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(6)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(7)(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(7)(c): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by [section 140(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 22(7)(c): replaced, on 1 April 2017, by [section 302(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832863) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 22(7)(d): inserted, on 1 October 2006, by [section 211(9)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(7)(d): amended, on 21 February 2017, by [section 10(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 22(7)(d)(i): repealed, on 21 February 2017, by [section 10(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912450) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -3529,19 +3547,23 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 <a id="DLM1253919"></a>
 
-#### 24G Use of incorrect tax codes
+#### 24G Use of incorrect tax codes or tax rates
 
-(1) This section applies when the Commissioner considers that an employer or PAYE intermediary has used an incorrect tax code in relation to a PAYE income payment to an employee.
+(1) This section applies when the Commissioner considers that an employer or PAYE intermediary has used an incorrect tax code or tax rate in relation to a PAYE income payment to an employee.
 
-(2) The Commissioner may notify the employer or PAYE intermediary of the incorrect code and provide the tax code that should apply to the PAYE income payment.
+(2) The Commissioner may notify the employer or PAYE intermediary of the incorrect code or tax rate, and provide the correct tax code and tax rate, as required, that should apply to the PAYE income payment.
 
-(3) The employer or PAYE intermediary must use the tax code provided by the Commissioner in relation to a PAYE income payment made to the employee after the date of notification. But the tax code does not apply if the employee notifies their employer that their circumstances have changed and, as a result, a different tax code should apply.
+(3) The employer or PAYE intermediary must use the tax code provided by the Commissioner in relation to a PAYE income payment made to the employee after the date of notification. But the tax code or tax rate does not apply if the employee notifies their employer that their circumstances have changed and, as a result, a different tax code or tax rate should apply.
 
 2004 No 35 [s NC 12A(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 24G: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24G heading: amended, on 1 April 2017, by [section 102(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912637) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 24G(1): amended, on 1 April 2017, by [section 102(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912637) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 24G(2): amended, on 1 April 2017, by [section 102(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912637) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 24G(3): amended, on 1 April 2017, by [section 102(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912637) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -3653,15 +3675,9 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 #### 24K Certain information required in returns
 
-(1) This section applies for the purposes of [sections RE 23](../2007/97-income-tax-act-2007.md#DLM1520285) and [RE 24](../2007/97-income-tax-act-2007.md#DLM1520287) of the Income Tax Act 2007 when—
+(1) This section applies for the purposes of [section RE 24](../2007/97-income-tax-act-2007.md#DLM1520287) of the Income Tax Act 2007 when an amount of tax for a taxable Maori authority distribution is treated as a Maori authority credit attached to the distribution.
 
-- (a) an amount of tax for resident passive income paid in a tax year by a company is treated as an FDP credit:
-- (b) an amount of tax for a taxable Maori authority distribution is treated as a Maori authority credit attached to the distribution.
-
-(2) The company paying the dividend and withholding the amount of tax under [section RA 6(1)](../2007/97-income-tax-act-2007.md#DLM1519737) of that Act must provide to the Commissioner information in relation to the amount of tax in—
-
-- (a) its annual FDPA return under [section 71](#DLM351884); or
-- (b) if paragraph (a) does not apply, its annual ICA return under [section 69](#DLM351858).
+(2) The company paying the dividend and withholding the amount of tax under [section RA 6(1)](../2007/97-income-tax-act-2007.md#DLM1519737) of that Act must provide to the Commissioner information in relation to the amount of tax in its annual ICA return under [section 69](#DLM351858).
 
 (3) For the purposes of subsection (2) and the payment of the dividend, the company must provide to the Commissioner information in relation to the dividend in—
 
@@ -3677,6 +3693,8 @@ An employee who wishes to have a tax code for their employment as a private dome
 <details><summary>Amendment history</summary>
 
 - Section 24K: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24K(1): replaced, on 1 April 2017, by [section 306(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832864) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 24K(2): replaced, on 1 April 2017, by [section 306(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832864) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -3686,7 +3704,11 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 (1) This section applies to a person who is entitled to receive a schedular payment described in [section RD 8](../2007/97-income-tax-act-2007.md#DLM1519955) of the Income Tax Act 2007.
 
-(2) Before the person receives the schedular payment, they must notify the person making the payment of the applicable schedular tax code.
+(2) Before the person (the **payee**) receives the schedular payment, the payee must give the person making the payment a notice that states—
+
+- (a) if the payee has elected a tax rate to be applied to the schedular payment, as provided by [section 24LB](#DLM7227330), that elected tax rate:
+- (b) if the Commissioner has notified the payee that a different tax rate applies to the schedular payment, as provided by [section 24LC](#DLM7227331), that different tax rate:
+- (c) the payee’s name and tax file number.
 
 (3) The notification referred to in subsection (2) must be in a form authorised by the Commissioner.
 
@@ -3695,6 +3717,62 @@ An employee who wishes to have a tax code for their employment as a private dome
 <details><summary>Amendment history</summary>
 
 - Section 24L: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24L(2): replaced, on 1 April 2017, by [section 103](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912638) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7227330"></a>
+
+#### 24LB Schedular tax rate elected by payee
+
+(1) A person who is entitled to receive a schedular payment (the **payee**) may choose the tax rate, to 1 decimal place, to be applied to the payment for the purposes of section RD 10B(3)(a) of the Income Tax Act 2007 (the **elected rate**).
+
+(2) The elected rate must be a minimum of—
+
+- (a) 15% if the payee is—
+  - (i) a non-resident:
+  - (ii) a holder of a temporary entry class visa as defined in [section 4](../2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009; or
+- (b) 10% for all other payees.
+
+(3) Despite subsection (1), if the payee has notified a person making a schedular payment (the **payer**) of 2 different elected rates within 12 months of each other, then the last notified rate is the elected rate, and the payee may not choose another elected rate in relation to the payer within a 12 month period of the first notified rate.
+
+(4) Despite subsection (3), the payee may choose another elected rate under subsection (1) in relation to the payer in the 12 month period and notify it to the payer, if the payer and the payee agree that the payee may choose and notify that other rate.
+
+<details><summary>Amendment history</summary>
+
+- Section 24LB: inserted, on 1 April 2017, by [section 104](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912639) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7227331"></a>
+
+#### 24LC Schedular tax rate prescribed by Commissioner
+
+(1) Where a person who is entitled to receive a schedular payment (a **payee**) has not met a liability under the Inland Revenue Acts, the Commissioner may prescribe the tax rate to be applied to the payee’s schedular payments by notifying the rate to—
+
+- (a) the payee; or
+- (b) the payee and a person (a **payer**) making a schedular payment to the payee.
+
+(2) Upon the request of the payee, the Commissioner must rescind a rate prescribed and notified under subsection (1), by notifying the relevant persons described in subsection (1), if the Commissioner is satisfied that all liabilities under the Inland Revenue Acts have been met, and is reasonably satisfied that all liabilities under the Inland Revenue Acts will be met in the future.
+
+(3) The Commissioner may also prescribe and notify, at the same time as prescribing and notifying a tax rate under subsection (1), a percentage of the payee’s schedular payments that payers must—
+
+- (a) deduct or extract from schedular payments payable to the payee; and
+- (b) pay to the Commissioner.
+
+(4) Upon the request of the payee, the Commissioner must rescind a percentage prescribed and notified under subsection (3), by notifying the payer, if the Commissioner is satisfied that the payee has paid all tax due and payable.
+
+(5) The tax rate prescribed under subsection (1) and the percentage prescribed under subsection (3) must not total more than 50%.
+
+(6) An amount received by the Commissioner under subsection (3) is to the credit of the payee’s liabilities under the Inland Revenue Acts and is not a tax credit under [part L](../2007/97-income-tax-act-2007.md#DLM1517891) of the Income Tax Act 2007.
+
+(7) The Commissioner may revoke or prescribe and notify a new tax rate under subsection (1) and percentage under subsection (3) from time to time.
+
+(8) The Commissioner does not have to notify the payee under subsection (1)(b), if, after making reasonable inquiries, the Commissioner does not have a valid address for the payee.
+
+<details><summary>Amendment history</summary>
+
+- Section 24LC: inserted, on 1 April 2017, by [section 104](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912639) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -3704,7 +3782,10 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 (1) The Commissioner may provide a person who is entitled to receive a schedular payment with an exemption certificate setting out the payments for a period for which no amount of tax is to be withheld.
 
-(2) Subsection (1) does not apply to a payment to a non-resident entertainer.
+(2) Subsection (1) does not apply to a payment—
+
+- (a) to a non-resident entertainer:
+- (b) that is a payment, described in [schedule 4](../2007/97-income-tax-act-2007.md#DLM1523257), part J of the Income Tax Act 2007, to a New Zealand resident.
 
 (3) The Commissioner may cancel an exemption certificate at any time.
 
@@ -3714,13 +3795,22 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 (6) A person must not use an exemption certificate that is not in force, or has been altered, to cause a person to refrain from withholding an amount of tax from a schedular payment.
 
+(7) A person who is provided with an exemption certificate before 1 April 2017 for a period ending on or after 1 April 2017 is treated as having a special rate certificate under [section 24N](#DLM1252629) with a 0% rate for schedular payments the person is entitled to receive, to the extent to which—
+
+- (a) the schedular payments—
+  - (i) are received between 31 March 2017 and 1 April 2018; or
+  - (ii) if the period set out in the certificate of exemption ends before 31 March 2018, are received before the end of that period; and
+- (b) the certificate of exemption is not in force on or after 1 April 2017 because of amendments made to this Act by the [Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912402).
+
 SR 1979/259 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 24M: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24M(2): replaced, on 1 April 2017, by [section 105(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912642) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 24M(5): replaced (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 127(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546389) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 24M(6): inserted (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by [section 127(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546389) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 24M(7): inserted, on 1 April 2017, by [section 105(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912642) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -4092,7 +4182,7 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 
 #### 29 Shareholder dividend statement to be provided by company
 
-(1) A company that pays to a shareholder a dividend (not being a dividend treated as interest) from which RWT has been withheld, or a dividend with an imputation credit, or an FDP credit attached or a conduit tax relief credit attached must give to the shareholder a shareholder dividend statement in a form approved by the Commissioner, showing—
+(1) A company that pays to a shareholder a dividend (not being a dividend treated as interest) from which RWT has been withheld, or a dividend with an imputation credit, must give to the shareholder a shareholder dividend statement in a form approved by the Commissioner, showing—
 
 - (a) the name of the company:
 - (b) the date of payment of the dividend:
@@ -4102,7 +4192,7 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 - (f) the amount of the dividend paid to the shareholder:
 - (g) the amount of any imputation credit attached to that dividend:
 - (h) the aggregate of the amount of the dividend and the amount of any imputation credit attached to that dividend:
-- (i) where an FDP credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with [section 30](#DLM350780):
+- (i) *\[Repealed\]*
 - (ia) *\[Repealed\]*
 - (ib) the amount, if any, of the dividend paid to a retirement savings scheme as a retirement scheme contribution for the shareholder:
 - (ic) the name of the retirement savings scheme to which any retirement scheme contribution was paid:
@@ -4126,12 +4216,12 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 
 <details><summary>Amendment history</summary>
 
-- Section 29(1): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 141(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324216) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 29(1): amended, on 1 April 2017, by [section 307(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832865) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 29(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1): amended, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 213(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370279) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 29(1)(d): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1)(e): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 29(1)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 29(1)(i): repealed, on 1 April 2017, by [section 307(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832865) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 29(1)(ia): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 141(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324216)of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 29(1)(ib): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 29(1)(ic): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 193(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172152) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -4151,25 +4241,13 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 
 #### 30 Statement to shareholder when FDP credit attached to dividend
 
-Where an FDPA company attaches an FDP credit to a dividend under [section OC 27](../2007/97-income-tax-act-2007.md#DLM1519025) of the Income Tax Act 2007, the company shall include in the shareholder dividend statement required to be given in accordance with [section 29](#DLM350771), the following information:
-
-- (a) the amount of the FDP credit:
-- (b) the aggregate of—
-  - (i) the dividend paid to the shareholder; and
-  - (ii) the sum of the imputation credit and the FDP credit:
-- (c) the aggregate of the imputation credit and the FDP credit.
-
-1976 No 65 s 394ZZB
-
 <details><summary>Amendment history</summary>
 
-- Section 30 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 30: repealed, on 1 April 2017, by [section 308](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832866) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM350782"></a>
 
@@ -4218,16 +4296,16 @@ A share user under a share-lending arrangement who pays a replacement payment to
 (2) A credit transfer notice must—
 
 - (a) be in a form approved by the Commissioner:
-- (b) show the amount of imputation credit, if any, and the amount of FDP credit, if any, attached to the dividend, if the dividend is derived by the share user:
-- (c) state that any imputation credit and any FDP credit is to be transferred to the share supplier, if the dividend is derived by the share user:
+- (b) show the amount of imputation credit, if any, attached to the dividend, if the dividend is derived by the share user:
+- (c) state that any imputation credit is to be transferred to the share supplier, if the dividend is derived by the share user:
 - (d) attach a copy of the shareholder dividend statement for the dividend, if the dividend is derived by the share user:
 - (e) be given to the relevant share supplier and the Commissioner when the dividend is paid or as soon as possible after it is paid.
 
 <details><summary>Amendment history</summary>
 
 - Section 30C: inserted, on 1 July 2006, by [section 214](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370280) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 30C(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 30C(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 30C(2)(b): amended, on 1 April 2017, by [section 309(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832867) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 30C(2)(c): amended, on 1 April 2017, by [section 309(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832867) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -4579,9 +4657,12 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 (1) This section applies when the Commissioner has received an application for an RWT exemption certificate from a person who meets the requirements of [section 32E](#DLM1258114).
 
-(2) The Commissioner must provide the certificate to the person, setting out the person’s tax file number. The certificate is valid from the starting date set out in the certificate.
+(2) The Commissioner must provide the certificate to the person, setting out the person’s tax file number. The certificate is valid on and after the starting date set out in the certificate, and is valid for an unlimited period if no end date is specified under subsection (3).
 
-(3) The Commissioner may determine that a person’s application should have an end date, and this date must be set out in the certificate.
+(3) An end date—
+
+- (a) must be set out in the certificate by the Commissioner if the person is described in [section 32E(2)(j)](#DLM1258114):
+- (b) may be set out in the certificate by the Commissioner in exceptional circumstances.
 
 (4) The Commissioner may provide a replacement certificate if an original certificate is lost or destroyed.
 
@@ -4590,6 +4671,8 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 <details><summary>Amendment history</summary>
 
 - Section 32H: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 32H(2): amended, on 1 April 2017, by [section 106(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912643) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 32H(3): replaced, on 1 April 2017, by [section 106(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912643) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -4597,7 +4680,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 #### 32I Providing RWT exemption certificate to person who does not meet requirements
 
-(1) Despite [section 32H](#DLM1258124), the Commissioner may provide an RWT exemption certificate for a period to a person who does not meet the requirements in [section 32E(2)](#DLM1258114) if the person—
+(1) Despite [section 32H](#DLM1258124), the Commissioner may provide an RWT exemption certificate for a period, including an unlimited period, to a person who does not meet the requirements in [section 32E(2)](#DLM1258114) if the person—
 
 - (a) will, or is likely to, have for the period, total deductions under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) that are not less than the total amount of assessable income of the person for the period; or
 - (b) would have, or would likely have, in a part of a tax year that falls in the period, total tax credits under [section LB 3](../2007/97-income-tax-act-2007.md#DLM1517919) of the Income Tax Act 2007 for resident passive income that are more than the income tax liability of the person for the tax year by an amount not less than $500.
@@ -4611,7 +4694,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 (3) For the purposes of subsection (2), the Commissioner may require the person to provide further information.
 
-(4) A certificate provided under this section is cancelled under [section 32L](#DLM1258117) at the expiry date set out in the certificate.
+(4) A certificate provided under this section is cancelled under [section 32L](#DLM1258117) at the end date set out in the certificate, or at the date notified to the person by the Commissioner if no end date is set out in the certificate.
 
 (5) If a person provided with a certificate under this section notifies another person that they hold the certificate, the notification must include a copy of the certificate.
 
@@ -4620,7 +4703,9 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 <details><summary>Amendment history</summary>
 
 - Section 32I: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 32I(1): amended, on 1 April 2017, by [section 107(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034427) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 32I(2): amended, on 2 June 2016, by [section 104](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516152) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 32I(4): amended, on 1 April 2017, by [section 107(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034427) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -4733,7 +4818,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 - (a) notifying the Commissioner that they wish to have approved issuer status; or
 - (b) being treated as an approved issuer by the Commissioner because the person has paid interest under a security, and—
-  - (i) the security is a notional loan under section FG 2 of the Income Tax Act 2007, and NRWT was not withheld from the interest under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act; or
+  - (i) the security is a notional loan under [section FG 2](../2007/97-income-tax-act-2007.md#DLM7219803) of the Income Tax Act 2007, and NRWT was not withheld from the interest under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act; or
   - (ii) an amount of the interest was apportioned to a New Zealand source under [section YD 5(4)](../2007/97-income-tax-act-2007.md#DLM1523145) of the Income Tax Act 2007, and NRWT was not withheld from the amount under [section RF 3](../2007/97-income-tax-act-2007.md#DLM1520316) of that Act.
 
 (3) The Commissioner may revoke a person’s approved issuer status at a particular time if—
@@ -5222,7 +5307,7 @@ The Commissioner may prescribe 1 or more electronic formats in which details tha
 
 #### 36C Particulars furnished in electronic format
 
-(1) In the application of any of [section 35](#DLM351125), [36](#DLM351127), [36A](#DLM351131), [36AB](#DLM351136), [36B](#DLM351137), [36BB](#DLM351145), or [36BC](#DLM351149), information that is required to be furnished electronically is not in a prescribed format unless it is furnished in an electronic format certified by the Commissioner as being the prescribed electronic format.
+(1) In the application of any of [sections 35](#DLM351125), [36](#DLM351127), [36A](#DLM351131), [36AB](#DLM351136), [36B](#DLM351137), [36BB](#DLM351145), or [36BC](#DLM351149), information that is required to be furnished electronically is not in a prescribed format unless it is furnished in an electronic format certified by the Commissioner as being the prescribed electronic format.
 
 (2) The production by the Commissioner of a document purporting to be a printed copy of a specification of an electronic format or a part of that specification, in all courts and in all proceedings (including proceedings before a Taxation Review Authority), is sufficient evidence that the electronic format was prescribed.
 
@@ -5719,7 +5804,7 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
   - (i) give rise to income in any person's hands; or
   - (ii) give rise to fringe benefits to any employee or to any former employee; or
   - (iib) *\[Repealed\]*
-  - (iii) give rise to a debit in the company's imputation credit account or FDP account.
+  - (iii) give rise to a debit in the company's imputation credit account.
 
 (3) In determining whether a company complies with the requirements of subsection (2), no account shall be taken of any—
 
@@ -5735,7 +5820,7 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
 
 - (a) notify the Commissioner that it has ceased to be a non-active company; and
 - (b) provide the Commissioner with a statement, in a form approved by the Commissioner, as to—
-  - (i) whether or not the company had any loss balance to be carried forward or set off against the net income of the company or any other person, or any credit balance in its imputation credit account or FDP account, at the start of the tax year that began its period of non-activity; and
+  - (i) whether or not the company had any loss balance to be carried forward or set off against the net income of the company or any other person, or any credit balance in its imputation credit account, at the start of the tax year that began its period of non-activity; and
   - (ii) whether or not there has been any change of ownership in the company since that time, whether direct or indirect; and
   - (iii) whether or not the application of any of the continuity provisions would preclude the carrying forward, offsetting, or other utilisation of any tax loss or loss balance or credit balance of the company referred to in subparagraph (i).
 
@@ -5757,7 +5842,7 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
 - Section 43A(2)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)(d)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)(d)(iib): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 26(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 43A(2)(d)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 43A(2)(d)(iii): amended, on 1 April 2017, by [section 314(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832873) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 43A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(3)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, unless the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -5766,7 +5851,7 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
 - Section 43A(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(5): amended (with effect on 1 April 2003), on 25 November 2003, by [section 109(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232677) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 43A(6)(a): amended, on 2 June 2016, by [section 112(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516160) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 43A(6)(b)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 43A(6)(b)(i): amended, on 1 April 2017, by [section 314(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832873) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 43A(6)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(6)(b)(i): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(6)(b)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -6008,9 +6093,16 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
   - (ii) the employment of any class or description of employee; or
   - (iii) the employment of employees by any class or description of employer,—
 
-  specified by the Commissioner as not requiring to be included in a certificate under this section; or
+  specified by the Commissioner as not requiring to be included in a certificate under this section.
 
 - (c) *\[Repealed\]*
+
+(6B) For the purposes of subsection (1), other emoluments—
+
+- (a) includes a benefit that an employee receives under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 in relation to which the employer has not made an election under section RD 7B of that Act to withhold an amount of income tax:
+- (b) does not include—
+  - (i) a benefit under a share purchase agreement received by a former employee:
+  - (ii) a benefit arising under a share purchase scheme approved by the Commissioner on meeting the criteria set out in [sections DC 13](../2007/97-income-tax-act-2007.md#DLM1513791) and [DC 14](../2007/97-income-tax-act-2007.md#DLM1513793) of that Act.
 
 (7) In this section, **employee** includes any person who receives or is entitled to receive a payment that would, but for [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007, be a PAYE income payment.
 
@@ -6031,6 +6123,7 @@ A person who is adjudicated bankrupt under the [Insolvency Act 2006](../2006/55-
 - Section 46(5B): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 46(6): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(3)(a)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(6)(c): repealed, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(3)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(6B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 114(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516162) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -7151,23 +7244,13 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 #### 68 Statement when FDP credit attached to dividend
 
-Where an FDPA company attaches an FDP credit to a dividend, the company shall include in the company dividend statement required by [section 67](#DLM351841) the following information:
-
-- (a) the total amount of the FDP credits attached in respect of the dividend:
-- (b) the FDP ratio of the dividend:
-- (c) where any imputation credit has also been attached to the dividend, the combined imputation and FDP ratio of the dividend.
-
-1976 No 65 s 394ZZA
-
 <details><summary>Amendment history</summary>
 
-- Section 68 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 68: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 68(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 68(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 68(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 68: repealed, on 1 April 2017, by [section 315](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832874) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351849"></a>
 
@@ -7418,27 +7501,19 @@ Where an FDPA company attaches an FDP credit to a dividend, the company shall in
 
 #### 71 Annual FDPA return
 
-A foreign dividend payment (FDPA) company must, not later than the time allowed under [section 37](#DLM351161) for providing a return of income for an income year, provide to the Commissioner an annual FDPA return in the prescribed form for the tax year corresponding to the income year, showing—
-
-- (a) the opening and closing balances of the FDP account for the tax year:
-- (b) the amount and source of all credits and debits that have arisen during the tax year as described in [sections OA 5(3)](../2007/97-income-tax-act-2007.md#DLM1518642) and [OA 6(3)](../2007/97-income-tax-act-2007.md#DLM1518651) of the Income Tax Act 2007:
-- (c) the amount of FDP payable for the tax year under [sections OC 30 to OC 32](../2007/97-income-tax-act-2007.md#DLM1519044) of that Act:
-- (d) the amount of FDP penalty tax payable for the tax year:
-- (e) whether the company has chosen under [section OC 4(1)](../2007/97-income-tax-act-2007.md#DLM1518970) of that Act to stop being an FDPA company:
-- (f) the amount and source of every foreign dividend paid to the company during the year, and the amount of FDP paid for the foreign dividend:
-- (g) further information as may be prescribed or required by the Commissioner.
-
 <details><summary>Amendment history</summary>
 
-- Section 71: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 71: repealed, on 1 April 2017, by [section 317](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832876) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 ### Foreign dividends
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Heading: repealed, on 1 April 2017, by [section 318](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832877) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -7446,68 +7521,37 @@ A foreign dividend payment (FDPA) company must, not later than the time allowed 
 
 #### 71B Return requirements for refunds: foreign dividends
 
-(1) This section applies for the purposes of [section RM 21(3)](../2007/97-income-tax-act-2007.md#DLM1520458) of the Income Tax Act 2007 when a loss balance is used to reduce a company’s net income for an income year in which a foreign dividend is paid.
-
-(2) The company described in [section RM 21(1)](../2007/97-income-tax-act-2007.md#DLM1520458) of that Act must—
-
-- (a) file a return of income under [section 33](#DLM351027) for the income year in which the tax loss arose; and
-- (b) file a return of income under [section 33](#DLM351027) for the current income year; and
-- (c) apply to the Commissioner for the refund of the FDP.
-
-(3) The company described as group company B in [section RM 21(2)](../2007/97-income-tax-act-2007.md#DLM1520458) of that Act must—
-
-- (a) file a return of income under [section 33](#DLM351027) for the income year in which the tax loss arose; and
-- (b) notify the Commissioner that payment of some or all of the FDP is satisfied by reducing the tax loss.
-
-2004 No 35 [s NH 4(5)(b), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 71B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 71B: repealed, on 1 April 2017, by [section 319](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832878) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351890"></a>
 
 #### 72 Annual FDPA return to be furnished where Commissioner so requires, or where company ceases to be resident in New Zealand
 
-(1) The Commissioner may require an FDPA company to furnish, within such time as the Commissioner may allow, an FDPA return in respect of any period specified by the Commissioner.
-
-(2) An FDPA company that in any tax year ceases to be resident in New Zealand shall furnish to the Commissioner, not later than 2 calendar months after the last day on which it is still resident, an FDPA return in respect of the period commencing on the first day of the tax year and ending with the last day on which the company is so resident.
-
-(3) A return required to be furnished under this section shall, except where the Commissioner otherwise specifies, contain the matters referred to in [section 71](#DLM351884) as if the references in that section to a tax year were—
-
-- (a) in the case of a return required to be furnished under subsection (1) of this section, references to the period specified by the Commissioner:
-- (b) in the case of a return required to be furnished under subsection (2) of this section, references to the period referred to in that subsection.
-
-1976 No 65 s 394ZZD
-
 <details><summary>Amendment history</summary>
 
-- Section 72 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 72(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 72(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 72(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 72: repealed, on 1 April 2017, by [section 320](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832879) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351891"></a>
 
 #### 73 Annual FDPA returns of consolidated groups
 
-The nominated company for a consolidated group shall, in respect of that consolidated group, comply with [sections 71](#DLM351884) and [72](#DLM351890) as if—
-
-- (a) the group were a single company; and
-- (b) each reference in those sections to a provision of this Act or of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) were, where appropriate, a reference to the equivalent provision applicable to consolidated groups.
-
-1976 No 65 s 191UD
-
 <details><summary>Amendment history</summary>
 
-- Section 73 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 73(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 73: repealed, on 1 April 2017, by [section 321](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832880) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351893"></a>
 
@@ -7681,10 +7725,10 @@ A taxpayer must provide to the Commissioner, as soon as possible, all relevant i
 
 #### 78D Evidential requirements for tax credits
 
-A taxpayer who has a tax credit under [section LB 3](../2007/97-income-tax-act-2007.md#DLM1517919) or [subparts LE](../2007/97-income-tax-act-2007.md#DLM1518025), [LF](../2007/97-income-tax-act-2007.md#DLM1518065), or [LO](../2007/97-income-tax-act-2007.md#DLM1518260) of the Income Tax Act 2007, must provide the Commissioner with sufficient evidence of the credit, including, as applicable—
+A taxpayer who has a tax credit under [section LB 3](../2007/97-income-tax-act-2007.md#DLM1517919) or [subparts LE](../2007/97-income-tax-act-2007.md#DLM1518025) or [LO](../2007/97-income-tax-act-2007.md#DLM1518260) of the Income Tax Act 2007, must provide the Commissioner with sufficient evidence of the credit, including, as applicable—
 
 - (a) for an imputation credit, a shareholder dividend statement:
-- (b) for an FDP credit, a shareholder dividend statement for the FDP credit:
+- (b) *\[Repealed\]*
 - (c) for a credit for RWT, an RWT withholding certificate for the amount of RWT:
 - (d) for a Maori authority credit, a Maori authority distribution statement for the credit:
 - (e) any other information that the Commissioner may require.
@@ -7694,6 +7738,8 @@ A taxpayer who has a tax credit under [section LB 3](../2007/97-income-tax-act-2
 <details><summary>Amendment history</summary>
 
 - Section 78D: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 78D: amended, on 1 April 2017, by [section 322(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832881) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 78D(b): repealed, on 1 April 2017, by [section 322(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832881) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -8741,7 +8787,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 (1C) For the purposes of subsection (1), the legislation is—
 
 - (a) the Inland Revenue Acts, or another Act that is or was administered by or in Inland Revenue:
-- (b) the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), the Injury Prevention, Rehabilitation, and Compensation Act 2001, the Accident Insurance Act 1998, the Accident Rehabilitation and Compensation Insurance Act 1992, or the Accident Compensation Act 1982:
+- (b) the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), the Accident Insurance Act 1998, the Accident Rehabilitation and Compensation Insurance Act 1992, or the Accident Compensation Act 1982:
 - (c) the New Zealand Superannuation Act 1974:
 - (d) any Act that imposes taxes or duties payable to the Crown.
 
@@ -8782,7 +8828,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (eb) communicating to a person who is an employee of the Department of Internal Affairs or the Ministry of Health information that—
   - (i) the person is authorised by the department or Ministry to receive; and
   - (ii) the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to the determination of the problem gambling levy rate:
-- (ec) communicating to a person who is an officer or employee of the Ministry of Business, Innovation and Employment, WorkSafe New Zealand, or an agency designated under [section 191](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182) of the Health and Safety at Work Act 2015, information that—
+- (ec) communicating to a person who is an officer or employee of the Ministry of Business, Innovation, and Employment, WorkSafe New Zealand, or an agency designated under [section 191](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182) of the Health and Safety at Work Act 2015, information that—
   - (i) the person is authorised by the Ministry, WorkSafe New Zealand, or agency, as applicable, to receive under workplace legislation; and
   - (ii) the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable the person to carry out a function, duty, or power conferred on the person under or in relation to workplace legislation:
 - (f) communicating to any person, being an officer, employee, or agent of the responsible department or of the Accident Compensation Corporation or of the Ministry of Justice, any information, being information—
@@ -8847,6 +8893,8 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (s) communicating to any person, being a member of the New Zealand Police, any information, being information—
   - (i) that the person is authorised by the Commissioner of Police to receive; and
   - (ii) that is communicated to that person for the purposes of [section 85K](#DLM352885):
+- (sb) communicating, for the purpose of [section 85M](#DLM7227349), information relating to some offences under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) to the Registrar of Companies:
+- (sc) communicating, for the purpose of [section 85N](#DLM7227350), information relating to a taxpayer and reportable unpaid tax to an approved credit reporting agency:
 - (t) communicating to any person who is an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007:
 - (u) communicating to a person's fund provider under [section 220B](../2006/40-kiwisaver-act-2006.md#DLM3478017) of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section:
 - (v) communicating to the chief executive, or an authorised employee, of Land Information New Zealand under [section 156J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 any information specified in subsection (1) of that section for the purpose set out in that subsection:
@@ -8958,6 +9006,8 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(s): inserted, on 26 September 2006, by [section 51(2)](../2006/42-child-support-amendment-act-2006.md#DLM381381) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(s): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)(sb): inserted, on 1 April 2017, by [section 110](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912646) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 81(4)(sc): inserted, on 1 April 2017, by [section 110](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912646) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 81(4)(t): inserted (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(u): inserted, on 21 December 2010, by [section 150](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123569) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(4)(u): amended, on 1 April 2016, by [section 255(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -9838,6 +9888,95 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 <details><summary>Amendment history</summary>
 
 - Section 85L: inserted, on 26 September 2006, by [section 52](../2006/42-child-support-amendment-act-2006.md#DLM381382) of the Child Support Amendment Act 2006 (2006 No 42).
+
+</details>
+
+<a id="DLM7227349"></a>
+
+#### 85M Disclosure of information relating to some offences to the Registrar of Companies
+
+(1) The purpose of this section is to facilitate the exchange between the Commissioner and the Registrar of Companies (the **Registrar**) of information for the purpose of preventing, detecting, investigating, or providing evidence of, some offences under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) that have been, are being, or will be committed.
+
+(2) The Commissioner may communicate the information only if—
+
+- (a) the Commissioner or the Registrar reasonably suspects that—
+  - (i) an offence under [section 138A(1)](../1993/105-companies-act-1993.md#DLM6183100), [377](../1993/105-companies-act-1993.md#DLM323244), [382(4)](../1993/105-companies-act-1993.md#DLM323249), [383(6)](../1993/105-companies-act-1993.md#DLM323252), [385(9)](../1993/105-companies-act-1993.md#DLM323259), [385AA(9)](../1993/105-companies-act-1993.md#DLM6463614), or [386A(2)](../1993/105-companies-act-1993.md#DLM323263) of the Companies Act 1993 has been, is being, or will be committed; and
+  - (ii) the information is relevant for the purposes of preventing, detecting, investigating, or providing evidence of, the offence; and
+- (b) the Commissioner is satisfied that the information is readily available, that it is reasonable and practicable to communicate the information, and that communication of the information is in the public interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 85M: inserted, on 1 April 2017, by [section 111](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912647) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
+<a id="DLM7227350"></a>
+
+#### 85N Disclosure of information to approved credit reporting agencies
+
+(1) The purpose of this section is to facilitate the exchange between the Commissioner and approved credit reporting agencies of information relating to a taxpayer’s reportable unpaid tax.
+
+(2) Subsections (4), (5), and (6) apply when—
+
+- (a) a taxpayer has an amount of reportable unpaid tax; and
+- (b) the Commissioner has formally notified the taxpayer that—
+  - (i) the taxpayer has reportable unpaid tax; and
+  - (ii) the Commissioner may give an approved credit reporting agency information in relation to the taxpayer and any amount of reportable unpaid tax under this section; and
+- (c) the Commissioner has made reasonable efforts to recover reportable unpaid tax from the taxpayer before the day on which the taxpayer is formally notified under paragraph (b); and
+- (d) 30 days after the formal notification under paragraph (b),—
+  - (i) the taxpayer has an amount of reportable unpaid tax that is greater than the amount prescribed, from time to time, by the Governor-General by Order in Council:
+  - (ii) the taxpayer has an amount of reportable unpaid tax that has been unpaid for a year, and, in the Commissioner’s judgement, the proportion of the unpaid amount to the taxpayer’s assessable income for that year is 30% or more.
+
+(3) Subsections (4), (5), and (6) also apply when—
+
+- (a) a taxpayer has an amount of reportable unpaid tax; and
+- (b) the Commissioner has formally notified the taxpayer that—
+  - (i) the taxpayer has reportable unpaid tax; and
+  - (ii) the Commissioner may give an approved credit reporting agency information in relation to the taxpayer and any amount of reportable unpaid tax under this section; and
+- (c) the Commissioner has formally notified the taxpayer under subsection (2)(b) twice in the year before the notice in paragraph (b) of this subsection, but did not communicate information relating to the taxpayer under subsection (4) or (5) in the year, because the taxpayer partially paid the total relevant amount of reportable unpaid tax; and
+- (d) the Commissioner has made reasonable efforts to recover an amount of reportable unpaid tax from the taxpayer before the day on which the taxpayer is formally notified under paragraph (b) of this subsection.
+
+(4) The Commissioner may communicate to an approved credit reporting agency information relating to the taxpayer and any amount of reportable unpaid tax for the purposes of—
+
+- (a) enabling the approved credit reporting agency to include information in the taxpayer’s credit report; and
+- (b) evidencing and maintaining the accuracy of the credit report in relation to the information.
+
+(5) The Commissioner may also communicate to an approved credit reporting agency information for the purposes described in subsection (4) if—
+
+- (a) the information relates to the taxpayer and any amount that would be reportable unpaid tax if it was not subject to an instalment arrangement requested by the taxpayer and entered into by the Commissioner (the **instalment arrangement**); and
+- (b) the instalment arrangement was entered into by the Commissioner after the Commissioner has communicated to an approved credit reporting agency information relating to the taxpayer under subsection (4).
+
+(6) The Commissioner may not communicate to an approved credit reporting agency until the Commissioner has finished considering an application under [section 177](#DLM358340) or [183H](#DLM358776), if the application was made in the 30 days after the day on which the taxpayer is formally notified under subsection (2)(b) or (3)(b).
+
+(7) The Commissioner must publish annually, in a publication chosen by the Commissioner, the following:
+
+- (a) the number of taxpayers that the Commissioner has formally notified under this section in the previous tax year; and
+- (b) the number of taxpayers that the Commissioner has communicated information in relation to, under subsection (4) or (5), in the previous tax year; and
+- (c) the number of taxpayers that the Commissioner has formally notified and communicated information in relation to, under subsection (4) or (5), but who paid the total relevant amount of reportable unpaid tax in the previous tax year; and
+- (d) any other matter relating to the Commissioner’s use of this section that the Commissioner decides it is appropriate to publish, including revoking an approval under subsection (8).
+
+(8) The Commissioner may approve, or revoke the approval of, an organisation described in subsection (9)(a), if the approval or revocation positively affects the integrity of the tax system.
+
+(9) For the purposes of this Part, **approved credit reporting agency** means an organisation that—
+
+- (a) carries on a business of reporting to other organisations, for payment, information relevant to the assessment of a person’s creditworthiness; and
+- (b) is approved by the Commissioner under subsection (8); and
+- (c) the Commissioner has published the name of, in a publication chosen by the Commissioner.
+
+(10) For the purposes of this Part, **credit report** means credit information about a person that is disclosed by an approved credit reporting agency.
+
+(11) For the purposes of this Part, **reportable unpaid tax**—
+
+- (a) means, for a taxpayer, unpaid tax—
+  - (i) that results from liability for or excess refunds of income tax, excluding refunds under [section MF 5](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits; and
+  - (ii) that results from liability for or refunds of GST, amounts required to be deducted under the PAYE rules, amounts required to be deducted under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903), amounts required to be deducted under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150), ESCT, RSCT, or any tax credits under [Part L](../2007/97-income-tax-act-2007.md#DLM1517891) of the Income Tax Act 2007 excluding tax credits under [section LB 4](../2007/97-income-tax-act-2007.md#DLM1517921) of that Act; and
+  - (iii) that is not subject to a dispute or challenge under [Part 4A](#DLM353135) or [8A](#DLM355922) of this Act; and
+  - (iv) that is not subject to an instalment arrangement requested by the taxpayer and entered into by the Commissioner; and
+- (b) includes, for a taxpayer, unpaid interest under [Part 7](#DLM354985) and unpaid civil penalties, to the extent to which they relate to an amount of reportable unpaid tax described in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Section 85N: inserted, on 1 April 2017, by [section 111](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912647) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -10818,18 +10957,18 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 
 (1) For the purpose of the financial arrangements rules in [subpart EW](../2007/97-income-tax-act-2007.md#DLM1515229) of the Income Tax Act 2007, the Commissioner may determine the following:
 
-- (a) how the yield to maturity method applies to a financial arrangement or class of financial arrangements under [section EW 16](../2007/97-income-tax-act-2007.md#DLM1515229) of the that Act:
-- (b) how the straight line method applies to a financial arrangement or class of financial arrangements under [section EW 17](../2007/97-income-tax-act-2007.md#DLM1515270) of the that Act:
+- (a) how the yield to maturity method applies to a financial arrangement or class of financial arrangements under [section EW 16](../2007/97-income-tax-act-2007.md#DLM1515229) of that Act:
+- (b) how the straight line method applies to a financial arrangement or class of financial arrangements under [section EW 17](../2007/97-income-tax-act-2007.md#DLM1515270) of that Act:
 - (bb) the method that may be applied to determine the income derived or expenditure incurred for a financial arrangement or class of financial arrangements under [section EW 15E(2)(d)](../2007/97-income-tax-act-2007.md#DLM1629855) or [EW 15I(2)(c)](../2007/97-income-tax-act-2007.md#DLM1629867) of the Income Tax Act 2007:
-- (c) the market, the method, and the source of information, that a person may use to determine market value under [section EW 18](../2007/97-income-tax-act-2007.md#DLM1515272) of the that Act:
-- (d) the method for determining the income derived or expenditure incurred for a financial arrangement or class of financial arrangements under [section EW 20](../2007/97-income-tax-act-2007.md#DLM1515276) of the that Act:
+- (c) the market, the method, and the source of information, that a person may use to determine market value under [section EW 18](../2007/97-income-tax-act-2007.md#DLM1515272) of that Act:
+- (d) the method for determining the income derived or expenditure incurred for a financial arrangement or class of financial arrangements under [section EW 20](../2007/97-income-tax-act-2007.md#DLM1515276) of that Act:
 - (e) the alternative method that may be applied to determine the income derived or expenditure incurred for a financial arrangement or class of financial arrangements under either [section EW 16(2)](../2007/97-income-tax-act-2007.md#DLM1515268) or [EW 20(2)](../2007/97-income-tax-act-2007.md#DLM1515276) of that Act:
 - (f) whether a method meets the requirements of [section EW 23(2)](../2007/97-income-tax-act-2007.md#DLM1515282) of that Act and may be treated as complying with the consistency requirement:
 - (g) whether or not a method may be changed under [section EW 23(3)](../2007/97-income-tax-act-2007.md#DLM1515282) of that Act and the circumstances or conditions under which a change in method is allowed:
 - (h) if an excepted financial arrangement is part of a financial arrangement, the method for determining the portion of the income, gain, loss, expenditure, consideration paid, or consideration received that is solely attributable to the excepted financial arrangement:
-- (i) the method for determining the future value, discounted value, or a combination of both the future and discounted values of amounts paid or payable on the date the first right in the contracted property is transferred or services are provided under an agreement to which either [section EW 32(5) or (6)](../2007/97-income-tax-act-2007.md#DLM1515313) of the that Act applies:
+- (i) the method for determining the future value, discounted value, or a combination of both the future and discounted values of amounts paid or payable on the date the first right in the contracted property is transferred or services are provided under an agreement to which either [section EW 32(5) or (6)](../2007/97-income-tax-act-2007.md#DLM1515313) of that Act applies:
 - (j) the method for determining under [sections FM 18 to FM 20](../2007/97-income-tax-act-2007.md#DLM1516669) of that Act the consideration to be taken into account under [section EW 31](../2007/97-income-tax-act-2007.md#DLM1515304) of that Act in the case of a financial arrangement that is disposed of between members of the same consolidated group of companies:
-- (k) the exchange rate that a taxpayer or a class of taxpayer may use, and the circumstances in which the rate may be used under [section EW 34(4)](../2007/97-income-tax-act-2007.md#DLM1515317) of the that Act, having regard to the costs that the taxpayer or class of taxpayer would incur in using a rate available under section EW 34(4)(a) or (b) of that Act.
+- (k) the exchange rate that a taxpayer or a class of taxpayer may use, and the circumstances in which the rate may be used under [section EW 34(4)](../2007/97-income-tax-act-2007.md#DLM1515317) of that Act, having regard to the costs that the taxpayer or class of taxpayer would incur in using a rate available under section EW 34(4)(a) or (b) of that Act.
 
 (2) The Commissioner may also determine the class of persons that may apply a determination.
 
@@ -10931,7 +11070,7 @@ A person who enters into a financial arrangement before the date of notification
 
 - (a) a determination whether the arrangement results in an account advantage, a tax credit advantage, or both:
 - (b) a determination whether a streaming arrangement as described in [section GB 35(3)](../2007/97-income-tax-act-2007.md#DLM1516997) of that Act is subject to [section GB 36(1) or (2)](../2007/97-income-tax-act-2007.md#DLM1516997) of that Act:
-- (c) a determination of the amount of the imputation credit or FDP credit that is subject to the arrangement:
+- (c) a determination of the amount of the imputation credit that is subject to the arrangement:
 - (d) a determination of the tax year in which the arrangement commenced, being the year in which the first reasonably identifiable step in the arrangement took place.
 
 (2) The Commissioner must give notice of any determination under subsection (1) to the company whose account is affected by the arrangement, as soon as is convenient.
@@ -10946,6 +11085,7 @@ A person who enters into a financial arrangement before the date of notification
 <details><summary>Amendment history</summary>
 
 - Section 90AF: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 90AF(1)(c): amended, on 1 April 2017, by [section 334](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832884) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -11408,7 +11548,7 @@ This subsection is overridden by subsection (4).
 - (a) the difference between the economic rate already applicable to the item and an appropriate special rate would be less than 50% of the difference between the already applicable economic rate and the next higher or lower rate, as applicable, in—
   - (i) [Schedule 11](../2007/97-income-tax-act-2007.md#DLM1523342) of the Income Tax Act 2007, if the item is acquired on or after 1 April 2005; or
   - (ii) [Schedule 12](../2007/97-income-tax-act-2007.md#DLM1523344) of that Act, if the item is acquired before 1 April 2005; or
-- (b) the Commissioner is reviewing the economic rate applicable to the item and intends to set a new economic rate equal to or more than an appropriate special rate within 6 months of the Commissioner's receiving the person's application for a special rate; or
+- (b) the Commissioner is reviewing the economic rate applicable to the item and intends to set a new economic rate equal to or more than an appropriate special rate within 6 months of the Commissioner receiving the person's application for a special rate; or
 - (c) the person has supplied insufficient information to enable the Commissioner to calculate an appropriate rate.
 
 (3) For the purposes of subsection (1)(b), the circumstances are as follows:
@@ -11417,7 +11557,7 @@ This subsection is overridden by subsection (4).
 - (ab) if a default rate applies to the item, the difference between the default rate and the provisional rate would be less than 50% of the difference between the default rate and the next higher or lower rate, as applicable, in—
   - (i) [Schedule 11](../2007/97-income-tax-act-2007.md#DLM1523342) of the Income Tax Act 2007, if the item is acquired on or after 1 April 2005; or
   - (ii) [Schedule 12](../2007/97-income-tax-act-2007.md#DLM1523344) of that Act, if the item is acquired before 1 April 2005; or
-- (b) the Commissioner is in the process of determining an economic rate applicable to the item for the income year to which the application relates and intends to set it within 6 months of the Commissioner's receiving the person's application for a provisional rate; or
+- (b) the Commissioner is in the process of determining an economic rate applicable to the item for the income year to which the application relates and intends to set it within 6 months of the Commissioner receiving the person's application for a provisional rate; or
 - (c) the person has supplied insufficient information to enable the Commissioner to calculate an appropriate rate.
 
 1994 No 164 s EG 10(4)
@@ -11722,8 +11862,8 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 - (a) the group is a group of companies that, before and after 30 June 2009,—
   - (i) was controlled by a New Zealand resident; and
   - (ii) had, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
-- (b) each CFC is—
-  - (i) controlled by a company resident in New Zealand that has a business of insurance to which [section 60(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794839) of the Insurance (Prudential Supervision) Act 2010 applies or that is in the same group of companies as such a company; and
+- (b) each CFC—
+  - (i) is controlled by a company resident in New Zealand that has a business of insurance to which [section 60(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794839) of the Insurance (Prudential Supervision) Act 2010 applies or that is in the same group of companies as such a company; and
   - (ii) is incorporated in the same country or territory as the other CFCs; and
   - (iii) is subject to the laws of the country or territory; and
   - (iv) is liable in the country or territory to income tax on its income; and
@@ -13857,7 +13997,7 @@ the Commissioner may not amend the assessment so as to increase the amount asses
 
 the Commissioner may amend the assessment at any time so as to increase its amount.
 
-(2B) A period equal to the number of days in the period described in this subsection is added to the 4 years under [subsection 108(1)](#DLM354691), if a taxpayer successfully challenges a Commissioner's refusal under [section 89K(4)](#DLM353191). The relevant period—
+(2B) A period equal to the number of days in the period described in this subsection is added to the 4 years under subsection (1), if a taxpayer successfully challenges a Commissioner's refusal under [section 89K(4)](#DLM353191). The relevant period—
 
 - (a) starts on the day of the refusal:
 - (b) finishes on the day on which that challenge is finally judged successful by the relevant Taxation Review Authority or court, or the day on which the Commissioner concedes.
@@ -14096,7 +14236,7 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 
 - (a) a person has provided a return in which the assessment of their liability for income tax, fringe benefit tax, or goods and services tax contains 1 or more minor errors; and
 - (b) the error was caused by a clear mistake, simple oversight, or mistaken understanding on the person's part; and
-- (c) for a single return, the total discrepancy in the assessment that is caused by the error is $500 or less.
+- (c) for a single return, the total discrepancy in the assessment that is caused by the error is $1,000 or less.
 
 (2) The Commissioner may allow the person to correct the error in the next return that is due after the discovery of the error.
 
@@ -14105,6 +14245,7 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 <details><summary>Amendment history</summary>
 
 - Section 113A: inserted, on 8 December 2009, by [section 140](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226660) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 113A(1)(c): amended, on 1 April 2017, by [section 112](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912650) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -14119,7 +14260,7 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 - (c) close company expenditure to which [section CD 41(2)](../2007/97-income-tax-act-2007.md#DLM1512670) of the Income Tax Act 2007 applies is treated as a dividend and the expenditure is repaid; or
 - (d) a loan made before 1 April 1992 was treated as a dividend under section 4(1)(b) of the Income Tax Act 1976 and the loan is repaid.
 
-(2) If the Commissioner is given notice of the recovery or repayment, the Commissioner must amend each relevant assessment to the extent necessary to ensure that the dividend and any attached imputation credit or FDP credit are disregarded.
+(2) If the Commissioner is given notice of the recovery or repayment, the Commissioner must amend each relevant assessment to the extent necessary to ensure that the dividend and any attached imputation credit are disregarded.
 
 (3) This section applies despite the time bar.
 
@@ -14129,7 +14270,7 @@ it shall not be necessary to set forth in the notice of the assessment any parti
 
 - Section 113B: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 113B(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 113B(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 113B(2): amended, on 1 April 2017, by [section 336](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832889) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
@@ -14682,7 +14823,7 @@ The Governor-General may from time to time, by Order in Council,—
 
 (3) If a provisional taxpayer uses a GST ratio to determine the amount of provisional tax payable, and an adjustment to a base amount referred to in [section RC 8](../2007/97-income-tax-act-2007.md#DLM1519816) of the Income Tax Act 2007 will, or is likely to, change the amount payable, the taxpayer may ask the Commissioner to make the adjustment and reassess their liability.
 
-(4) For the purposes of this section and [sections 120KC to 120KE](#DLM355313), **residual income tax** means a person's residual income tax for a tax year as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007—
+(4) For the purposes of this section and [sections 120KBB to 120KE](#DLM7227374), **residual income tax** means a person's residual income tax for a tax year as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007—
 
 - (a) as increased by an amount calculated in relation to the person and the income year under [section MF 6(2)](../2007/97-income-tax-act-2007.md#DLM1518595) of that Act; or
 - (b) as reduced by an amount calculated in relation to the person and the income year under [section LA 4(1)](../2007/97-income-tax-act-2007.md#DLM1517899) of that Act.
@@ -14692,9 +14833,50 @@ The Governor-General may from time to time, by Order in Council,—
 - Section 120KB: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 243(1)](#DLM355166)of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120KB(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KB(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KB(4): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 114(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912653) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KB(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KB(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KB(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
+
+<a id="DLM7227374"></a>
+
+#### 120KBB Interest for most standard method and some estimation method provisional taxpayers
+
+(1) This section applies if, for a tax year and a provisional taxpayer (the **person**),—
+
+- (a) [section 120KE](#DLM355315) does not apply for the person for the tax year (*for example*: a person does not make a required payment, so section 120KE does not apply); and
+- (b) the person is an interest concession provisional taxpayer; and
+- (c) all provisional tax associates of the person that are liable to pay provisional tax are either interest concession provisional taxpayers or use, for the tax year, the GST ratio method described in [section RC 5(6)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007; and
+- (d) there is no provisional tax interest avoidance arrangement in relation to the person.
+
+(2) If the person pays the amount of the instalments for the tax year other than the last 1, on or before those relevant instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007, then, despite [section 120KB(2)](#DLM355312) of this Act,—
+
+- (a) the person’s residual income tax for the tax year is not due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 for those relevant instalment dates; and
+- (b) the amount of their residual income tax minus the total amount of those relevant instalments for the tax year is due and payable on the last instalment date for the tax year. A negative amount is treated as overpaid tax on the last instalment date, with nothing due and payable on the date.
+
+(3) If the person fails to pay the amount of any instalments for the tax year other than the last 1 on or before the relevant instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007, then, despite [section 120KB(2)](#DLM355312) of this Act,—
+
+- (a) the person’s residual income tax is not due and payable as set out in [section RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 for an instalment; and
+- (b) the amount of unpaid tax that a person has in relation to an instalment is equal to the lesser of the following amounts, treating a negative amount as zero:
+  - (i) 1 divided by the number of instalment dates for the tax year, multiplied by their residual income tax, minus the amount paid in relation to the instalment:
+  - (ii) the amount they are liable to pay in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007 in relation to the instalment date minus the amount paid in relation to the instalment date.
+
+(4) In this Part,—
+
+- (a) **interest concession provisional taxpayer** means a person that is liable to pay provisional tax for an income year if—
+  - (i) the person uses 1 of the standard methods described in [section RC 5(2) or (3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007 for the tax year:
+  - (ii) the person uses the estimation method described in [section RC 5(5)](../2007/97-income-tax-act-2007.md#DLM1519810) of that Act but their payments of provisional tax on or before the instalment dates for the tax year, other than the last 1, are not under the estimation method and are equal to the amounts given by [section RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of that Act, using [section RC 10(3)(a)(i) or (ii)](../2007/97-income-tax-act-2007.md#DLM1519824) as applicable, for those relevant instalments:
+- (b) **provisional tax interest avoidance arrangement** means an arrangement involving the manipulation of 1 or more amounts of residual income tax, including a zero amount of residual income tax, with the purpose or effect of defeating the intent and application of this Part:
+- (c) **provisional tax associate** means, for a person (**person A**),—
+  - (i) if person A is a company, another company in the same wholly-owned group of companies as person A:
+  - (ii) if person A is a company, another person that is associated with person A under [section YB 3](../2007/97-income-tax-act-2007.md#DLM1523003) of the Income Tax Act 2007, treating section YB 3 as requiring 50% voting interests and market value interests instead of 25% and also ignoring section YB 3(3) and (4):
+  - (iii) if person A is not a company or is a company acting as a trustee, another person that is associated with person A, treating [section YB 3](../2007/97-income-tax-act-2007.md#DLM1523003) of the Income Tax Act 2007 as requiring 50% voting interests and market value interests, instead of 25% and also ignoring section YB 3(3) and (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 115(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912654) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -14818,11 +15000,11 @@ Estimation instalments: interest calculated on unpaid tax of:
 
 (1) A provisional taxpayer's residual income tax for a tax year is due and payable in 1 instalment on their terminal tax date if—
 
-- (a) they are a natural person, other than in their capacity as trustee; and
-- (b) their residual income tax is less than $50,000 for the tax year; and
+- (a) they have paid all instalments under 1 of the standard methods described in [section RC 5(2) or (3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007 on or before the instalment dates for the tax year in accordance with [sections RC 9](../2007/97-income-tax-act-2007.md#DLM1519822) and [RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of that Act, or they have no obligation to pay provisional tax for the tax year under section RC 3(3) of that Act; and
+- (b) their residual income tax is less than $60,000 for the tax year; and
 - (c) they have not estimated their residual income tax under [section RC 7](../2007/97-income-tax-act-2007.md#DLM1519814) of the Income Tax Act 2007 for the tax year; and
 - (d) they have not used a GST ratio under [section RC 8](../2007/97-income-tax-act-2007.md#DLM1519816) of that Act in the tax year to determine the amount of provisional tax payable for the tax year; and
-- (e) they have not at any time in the tax year held an RWT exemption certificate under [section 32I](#DLM1261607).
+- (e) there is no provisional tax interest avoidance arrangement in relation to the person.
 
 (2) When subsection (1) applies, in relation to the payment of provisional tax under [section RC 9(3) or (5)](../2007/97-income-tax-act-2007.md#DLM1519822), or [RC 21](../2007/97-income-tax-act-2007.md#DLM1519862) of the Income Tax Act 2007, the provisional taxpayer—
 
@@ -14858,10 +15040,11 @@ Estimation instalments: interest calculated on unpaid tax of:
 <details><summary>Amendment history</summary>
 
 - Section 120KE: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 243(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370418) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120KE(1)(b): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 23(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825920) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 120KE(1)(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 116(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912658) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 120KE(1)(b): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 116(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912658) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KE(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 120KE(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(1)(e): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 116(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912658) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 120KE(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(6): replaced (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 240(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172216) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -15185,6 +15368,18 @@ If the Commissioner is required to make a refund of overpaid RWT under [section 
 
 </details>
 
+<a id="DLM7227703"></a>
+
+#### 120VC Interest on some provisional tax
+
+No interest shall be payable by the Commissioner under [section 120D(3)](#DLM355139) on an amount of provisional tax prior to the last instalment if [section 120KBB](#DLM7227374) applies for the provisional tax.
+
+<details><summary>Amendment history</summary>
+
+- Section 120VC: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 117(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
 <a id="DLM3233228"></a>
 
 #### 120W Commissioner's official opinions
@@ -15301,8 +15496,8 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 - (j) any matter which by any provision in—
   - (i) the PAYE rules; or
   - (ii) the provisional tax rules; or
-  - (iii) any of [sections CD 15](../2007/97-income-tax-act-2007.md#DLM1512572), [CD 19](../2007/97-income-tax-act-2007.md#DLM1512588), [HD 2](../2007/97-income-tax-act-2007.md#DLM1517382), [HD 3(2)](../2007/97-income-tax-act-2007.md#DLM1517384), [HD 5(4)](../2007/97-income-tax-act-2007.md#DLM1517388), [HD 15](../2007/97-income-tax-act-2007.md#DLM1517413), [HD 24](../2007/97-income-tax-act-2007.md#DLM1517442), [HD 26 to HD 29](../2007/97-income-tax-act-2007.md#DLM1517447), [LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [LJ 1 to LJ 7](../2007/97-income-tax-act-2007.md#DLM1518100), [RD 3](../2007/97-income-tax-act-2007.md#DLM1519941), [RM 2 to RM 4](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 and [sections 33](#DLM351027), [89](#DLM353134), [92A](#DLM354426) and [184](#DLM358785) of this Act:
-  - (iv) any of [sections 21 to 23](#DLM350437), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [88](#DLM353130), [89C](#DLM353145), [89K](#DLM353191), [89M](#DLM353308), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108](#DLM354691), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113 to 116](#DLM354948), [118](#DLM354965), [120A to 120U](#DLM354989), [131](#DLM355691), [138N](#DLM355994), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM358330), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), and [183F](#DLM358771), [225B](#DLM1265215) of this Act,—
+  - (iii) any of [sections CD 15](../2007/97-income-tax-act-2007.md#DLM1512572), [CD 19](../2007/97-income-tax-act-2007.md#DLM1512588), [HD 2](../2007/97-income-tax-act-2007.md#DLM1517382), [HD 3(2)](../2007/97-income-tax-act-2007.md#DLM1517384), [HD 5(4)](../2007/97-income-tax-act-2007.md#DLM1517388), [HD 15](../2007/97-income-tax-act-2007.md#DLM1517413), [HD 24](../2007/97-income-tax-act-2007.md#DLM1517442), [HD 26 to HD 29](../2007/97-income-tax-act-2007.md#DLM1517447), [LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [LJ 1 to LJ 7](../2007/97-income-tax-act-2007.md#DLM1518100), [RD 3](../2007/97-income-tax-act-2007.md#DLM1519941), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 and [sections 33](#DLM351027), [89](#DLM353134), [92A](#DLM354426) and [184](#DLM358785) of this Act:
+  - (iv) any of [sections 21 to 23](#DLM350437), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [88](#DLM353130), [89C](#DLM353145), [89K](#DLM353191), [89M](#DLM353308), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108](#DLM354691), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113 to 116](#DLM354948), [118](#DLM354965), [120A to 120U](#DLM354989), [131](#DLM355691), [138N](#DLM355994), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM358330), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), [183F](#DLM358771), and [225B](#DLM1265215) of this Act,—
 
   is left to the discretion, judgment, opinion, approval, consent, or determination of the Commissioner; or
 
@@ -15327,6 +15522,7 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 - Section 125(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(j)(i): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 113(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186753) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 125(j)(iii): replaced (with effect on 1 April 1995), on 2 September 1996, by [section 42(b)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407424) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 125(j)(iii): amended, on 1 April 2017, by [section 337](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832890) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 125(j)(iii): amended (with effect on 1 April 2013), on 17 July 2013, by [section 115](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166109) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 125(j)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(j)(iii): amended, on 17 October 2002 (applying on and after 17 October 2002), by [section 86(1)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149707) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -16439,7 +16635,13 @@ The purposes of this Part are—
 
 (2A) *\[Repealed\]*
 
-(2B) *\[Repealed\]*
+(2B) Despite subsection (2)(b), a taxpayer is not liable to pay an incremental late payment penalty to the extent to which the relevant tax to pay is—
+
+- (a) GST for a GST return period ending within 8 days of 31 March 2017:
+- (b) GST for a GST return period ending after 31 March 2017:
+- (c) provisional tax or income tax for the 2017–18 or later income years:
+- (d) described in [section MF 5](../2007/97-income-tax-act-2007.md#DLM1518593) or [MF 6](../2007/97-income-tax-act-2007.md#DLM1518595) of the Income Tax Act 2007, or is otherwise the overpayment or over-crediting of WFF tax credits, and relates to the 2017–18 or later income years:
+- (e) civil penalties for tax and periods described in paragraphs (a) to (d).
 
 (3) An initial late payment penalty is added to the unpaid tax to which it relates—
 
@@ -16448,13 +16650,13 @@ The purposes of this Part are—
 
 (3A) *\[Repealed\]*
 
-(3B) The part of an initial late payment penalty imposed under subsection (2)(a)(ii) is not to be added if the Commissioner has exercised powers available under [section 157](#DLM358330) of this Act or [section 43](../1985/141-goods-and-services-tax-act-1985.md#DLM84542) of the Goods and Services Tax Act 1985 or any similar tax law before the end of the 6th day after the day on which an initial late payment penalty is imposed under subsection (2)(a)(i) and has received the tax withheld or deducted in accordance with the requirements of a notice issued as a result of the Commissioner exercising those powers.
+(3B) The part of an initial late payment penalty imposed under subsection (2)(a)(ii) is not to be added if the Commissioner has exercised powers available under [section 24LC(3)](#DLM7227331) or [157](#DLM356984) of this Act or [section 43](../1985/141-goods-and-services-tax-act-1985.md#DLM84542) of the Goods and Services Tax Act 1985 or any similar tax law before the end of the 6th day after the day on which an initial late payment penalty is imposed under subsection (2)(a)(i) and has received the tax withheld or deducted in accordance with the requirements of a notice issued as a result of the Commissioner exercising those powers.
 
 (4) An incremental late payment penalty is to be added to the tax to pay to which it relates on the day after the last day of successive monthly intervals during which the tax to pay remains unpaid.
 
 (5) If an incremental late payment penalty would, apart from this subsection, be added to any tax to pay on a date that does not exist in a month, the penalty is to be added to the tax to pay on the last day of the month.
 
-(5A) An incremental late payment penalty is not to be added if, for a month during which the tax to pay remains unpaid, the Commissioner has exercised powers available under [section 157](#DLM358330) of this Act or [section 43](../1985/141-goods-and-services-tax-act-1985.md#DLM84542) of the Goods and Services Tax Act 1985 or any similar tax law and has received the tax withheld or deducted in accordance with the requirements for the month of a notice issued as a result of the Commissioner exercising those powers.
+(5A) An incremental late payment penalty is not to be added if, for a month during which the tax to pay remains unpaid, the Commissioner has exercised powers available under [section 24LC(3)](#DLM7227331) or [157](#DLM356984) of this Act or [section 43](../1985/141-goods-and-services-tax-act-1985.md#DLM84542) of the Goods and Services Tax Act 1985 or any similar tax law and has received the tax withheld or deducted in accordance with the requirements for the month of a notice issued as a result of the Commissioner exercising those powers.
 
 (5B) A taxpayer is liable to pay a late payment penalty under subsection (2) in relation to a default date if—
 
@@ -16473,6 +16675,7 @@ The purposes of this Part are—
   - (ii) its collection date, described in [section 142A(6)](#DLM356659), if the amount has a new due date set under section 142A(5):
 - (a) the term **tax to pay** means, at any time, an amount equal to the unpaid tax together with any late payment penalty that has been imposed in whole or in part in respect of the unpaid tax, to the extent that at that time the amount remains unpaid:
 - (b) the unpaid tax is deemed to be the last part of any tax to pay that a taxpayer pays:
+- (bb) for a person that [section 120KBB](#DLM7227374) applies to, the term **unpaid tax** includes, for a failure to pay 1 or both of the first 2 instalments of provisional tax on the relevant instalment dates for the tax year, the amount of unpaid tax given by section 120KBB(3) for the date:
 - (c) the term **unpaid tax** includes an amount of tax that must be withheld or deducted and paid to the Commissioner under a tax law but does not include a late payment penalty or a shortfall penalty imposed under [section 141ED](#DLM1191236).
 
 <details><summary>Amendment history</summary>
@@ -16491,19 +16694,22 @@ The purposes of this Part are—
 - Section 139B(1B): inserted (with effect on 5 February 2017), on 21 February 2017, by [section 119(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912661) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(2): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139B(2B): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(2B): replaced, on 1 April 2017, by [section 120(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912662) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(3): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3B): replaced, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 139B(3B): amended, on 1 April 2017, by [section 120(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912662) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(3B): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(2)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3B): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(2)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139B(5A): replaced, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(6)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 139B(5A): amended, on 1 April 2017, by [section 120(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912662) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(5A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139B(5B): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by [section 672(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178955) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(5C): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by [section 672(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178955) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(6): amended, on 17 October 2002 (applying on and after 1 December 2002), by [section 88(7)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149711) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 139B(6)(aa): inserted (with effect on 5 February 2017), on 21 February 2017, by [section 119(5)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912661) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 139B(6)(bb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 120(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912662) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139B(6)(c): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by [section 672(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178955) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -16544,7 +16750,7 @@ The purposes of this Part are—
 
 #### 139C Late payment penalty and provisional tax
 
-(1) A late payment penalty will only arise on provisional tax that is unpaid at the expiry of an instalment date, or a Commissioner-set instalment date, to the extent that the provisional tax payable exceeds the provisional tax paid. Subsection (1B) overrides this subsection.
+(1) A late payment penalty will only arise on provisional tax that is unpaid at the expiry of an instalment date, or a Commissioner-set instalment date, to the extent that the provisional tax payable exceeds the provisional tax paid. Subsection (1B) overrides this subsection and subsection (1D) modifies this subsection.
 
 (1B) Subsection (1C) applies if—
 
@@ -16555,6 +16761,8 @@ The purposes of this Part are—
 
 - (a) the date that is 30 days after the date on which the Commissioner gives notice of the reassessment, if the Commissioner does not set a date under paragraph (b); or
 - (b) a date set by the Commissioner that is later than the date referred to in paragraph (a).
+
+(1D) Despite subsection (1), for a person that [section 120KBB](#DLM7227374) applies to, the only amount of unpaid tax for a failed instalment described in section 120KBB(3) is the amount of unpaid tax given by section 120KBB(3)(b) for the date.
 
 (2) In subsection (1)—
 
@@ -16581,10 +16789,11 @@ The purposes of this Part are—
 <details><summary>Amendment history</summary>
 
 - Section 139C: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 139C(1): amended, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 247(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(1): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 122(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912664) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139C(1B): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 247(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 139C(1B)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139C(1C): inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 247(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370433) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(1D): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 122(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912664) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 139C(2) **provisional tax paid** paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 139C(2) **provisional tax paid** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 139C(2) **provisional tax payable** paragraph (a): replaced, on 10 October 2000 (applying to 1998–99 and subsequent income years), by [section 73(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70838) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -16639,7 +16848,7 @@ For the purposes of determining a person’s liability to pay a late payment pen
 
 #### 140B Imputation penalty tax payable where end of year debit balance
 
-(1) A company that is liable to pay further income tax under [section OB 65](../2007/97-income-tax-act-2007.md#DLM1518870) or [OC 30](../2007/97-income-tax-act-2007.md#DLM1519044) of the Income Tax Act 2007 in respect of an end of year debit balance or imputation additional tax under [section OB 72](../2007/97-income-tax-act-2007.md#DLM1518894) of that Act is also liable to pay a special tax known as imputation penalty tax.
+(1) A company that is liable to pay further income tax under [section OB 65](../2007/97-income-tax-act-2007.md#DLM1518870) of the Income Tax Act 2007 in respect of an end of year debit balance or imputation additional tax under [section OB 72](../2007/97-income-tax-act-2007.md#DLM1518894) of that Act is also liable to pay a special tax known as imputation penalty tax.
 
 (2) The amount of the imputation penalty tax payable by a company is 10% of the amount of—
 
@@ -16651,6 +16860,7 @@ For the purposes of determining a person’s liability to pay a late payment pen
 <details><summary>Amendment history</summary>
 
 - Section 140B: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 140B(1): amended, on 1 April 2017, by [section 338](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832891) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 140B(1): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 674(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266400) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 140B(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 140B(1): amended (with effect on 16 November 2004), on 21 June 2005, by [section 146(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356081) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
@@ -18564,7 +18774,7 @@ In any proceedings against a person for refusing or failing to provide a tax ret
 - (b) if the penalty is a late filing penalty, for which the tax return is to be provided; or
 - (c) if the penalty is a non-electronic filing penalty, for which the return is provided.
 
-(2) A late filing penalty payable in respect of a reconciliation statement that is to be provided under regulation 3 of the Accident Rehabilitation and Compensation Insurance (Earnings Definition) Regulations 1992 (or any successor to that regulation) or under section 457(2) of the Accident Insurance Act 1998 or under regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or regulations made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) is deemed to be a tax in the nature of income tax for all purposes relating to the recovery of the penalty by the Commissioner.
+(2) A late filing penalty payable in respect of a reconciliation statement that is to be provided under regulation 3 of the Accident Rehabilitation and Compensation Insurance (Earnings Definitions) Regulations 1992 (or any successor to that regulation) or under section 457(2) of the Accident Insurance Act 1998 or under regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or regulations made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) is deemed to be a tax in the nature of income tax for all purposes relating to the recovery of the penalty by the Commissioner.
 
 (3) Without limiting subsection (1), a civil penalty is recoverable from a taxpayer—
 
@@ -18912,7 +19122,7 @@ Every person who under this Act pays any tax for or on behalf of any other perso
 
 #### 166 Tax paid in excess may be set off against additional tax when assessment reopened
 
-(1) Subject to [sections IA 3(2)(c)](../2007/97-income-tax-act-2007.md#DLM1517691), [OA 2(5)](../2007/97-income-tax-act-2007.md#DLM1518635), [RA 19](../2007/97-income-tax-act-2007.md#DLM1519771), [RA 20](../2007/97-income-tax-act-2007.md#DLM1519776), [RM 3](../2007/97-income-tax-act-2007.md#DLM1520418), [RM 13 to RM 21](../2007/97-income-tax-act-2007.md#DLM1520441), [RM 32](../2007/97-income-tax-act-2007.md#DLM1520489), and [RZ 6](../2007/97-income-tax-act-2007.md#DLM1520562) of the Income Tax Act 2007 and [sections 71B](#DLM1261621) and [104B](#DLM1261623), in any case where, upon the investigation by the Commissioner of the liability of a taxpayer for tax over a group of successive years,—
+(1) Subject to [sections OA 2(5)](../2007/97-income-tax-act-2007.md#DLM1518635), [RA 19](../2007/97-income-tax-act-2007.md#DLM1519771), [RA 20](../2007/97-income-tax-act-2007.md#DLM1519776), [RM 13 to RM 17](../2007/97-income-tax-act-2007.md#DLM1520441), [RM 32](../2007/97-income-tax-act-2007.md#DLM1520489), and [RZ 6](../2007/97-income-tax-act-2007.md#DLM1520562) of the Income Tax Act 2007 and [section 104B](#DLM1261623) of this Act, in any case where, upon the investigation by the Commissioner of the liability of a taxpayer for tax over a group of successive years,—
 
 - (a) the Commissioner assesses the taxpayer with tax for a tax year in respect of which no assessment has been made previously, or amends an assessment for any year so as to increase the amount of the assessment; and
 - (b) the Commissioner is satisfied that in respect of a tax year within that group of years tax has been paid in excess of the amount properly payable,—
@@ -18925,7 +19135,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 <details><summary>Amendment history</summary>
 
-- Section 166(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 166(1): amended, on 1 April 2017, by [section 339](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832892) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 166(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 166(1)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 231(1)(b)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116822) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 166(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -19154,7 +19364,7 @@ the Commissioner may, to the extent that in the Commissioner's opinion is equita
 
 #### 172 Unpaid RWT constitutes charge on payer's property
 
-(1) Where a person fails wholly or in part withhold RWT in accordance with that person's obligations under the RWT rules, or is liable to pay any sum to the Commissioner under the RWT rules, an amount equal to the total for the time being unpaid to the Commissioner in respect of that tax or that sum (including any late payment penalty or shortfall penalty), and in respect of any judgment obtained for that amount or sum (including any costs, fees, or expenses included in the judgment or otherwise payable by the person to the Commissioner in respect of it) shall be a charge on all the real and personal property of the person.
+(1) Where a person fails wholly or in part to withhold RWT in accordance with that person's obligations under the RWT rules, or is liable to pay any sum to the Commissioner under the RWT rules, an amount equal to the total for the time being unpaid to the Commissioner in respect of that tax or that sum (including any late payment penalty or shortfall penalty), and in respect of any judgment obtained for that amount or sum (including any costs, fees, or expenses included in the judgment or otherwise payable by the person to the Commissioner in respect of it) shall be a charge on all the real and personal property of the person.
 
 (2) Subject to subsection (3), the provisions of [section 169](#DLM357493) (except subsection (10)) shall apply to every charge created by this section as if that charge were a charge created by section 169(1).
 
@@ -19500,7 +19710,7 @@ In this Part—
 **family trust** means a trust that is established primarily to benefit—
 
 - (a) a natural person for whom the settlor has natural love and affection; or
-- (b) an organisation or a trust whose income is exempt under [section CW 41](../2007/97-income-tax-act-2007.md#DLM1513269) or [CW 42](../2007/97-income-tax-act-2007.md#DLM1513271) of the Income Tax Act 2007 of the Income Tax Act 1994; or
+- (b) an organisation or a trust whose income is exempt under [section CW 41](../2007/97-income-tax-act-2007.md#DLM1513269) or [CW 42](../2007/97-income-tax-act-2007.md#DLM1513271) of the Income Tax Act 2007; or
 - (c) a natural person that satisfies paragraph (a) and an organisation or a trust that satisfies paragraph (b)
 
 **relative** means, in relation to a person, another person connected with the person by blood relationship, marriage, civil union or de facto relationship, or adoption.
@@ -19547,7 +19757,7 @@ Despite [sections 173L](#DLM357958) and [173M](#DLM357961), and [section RP 6(4)
 
 <a id="DLM357975"></a>
 
-#### 173N Transfer of excess tax—tax credits
+#### 173N Transfer of excess tax: tax credits
 
 Despite [sections 173L](#DLM357958) and [173M](#DLM357961), if a taxpayer makes a request to transfer a refund arising from a tax credit referred to in [section 41A](#DLM351302), the taxpayer may choose only the later of the following dates:
 
@@ -20086,7 +20296,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 - (a) liability for the imputation penalty tax arose by virtue of a debit arising to the company's imputation credit account under [section OB 54](../2007/97-income-tax-act-2007.md#DLM1518839) of the Income Tax Act 2007 in relation to an arrangement to obtain a tax advantage, and it is established subsequently that, in relation to any such debit, a credit arises to the imputation credit account in accordance with [section OB 25](../2007/97-income-tax-act-2007.md#DLM1518751) of that Act; or
 - (b) liability for the imputation penalty tax arose by virtue of a refund of income tax having been sent but not having been received by the company, or not having been known by the company to have been received, before the end of the tax year; or
-- (c) liability for the imputation penalty tax arose by virtue of a debit arising under any of [sections OB 33](../2007/97-income-tax-act-2007.md#DLM1518772), [OB 38](../2007/97-income-tax-act-2007.md#DLM1518782), [OP 31](../2007/97-income-tax-act-2007.md#DLM1519474), [OP 36](../2007/97-income-tax-act-2007.md#DLM1519484), and [OZ 3](../2007/97-income-tax-act-2007.md#DLM1519714) of the Income Tax Act 2007, and the taxpayer did not become aware of the arising of the debit in sufficient time to allow it to remove the debit balance before the end of the year.
+- (c) liability for the imputation penalty tax arose by virtue of a debit arising under any of [sections OB 33](../2007/97-income-tax-act-2007.md#DLM1518772), [OP 31](../2007/97-income-tax-act-2007.md#DLM1519474), and [OZ 3](../2007/97-income-tax-act-2007.md#DLM1519714) of the Income Tax Act 2007, and the taxpayer did not become aware of the arising of the debit in sufficient time to allow it to remove the debit balance before the end of the year.
 
 (2) Where the Commissioner remits any imputation penalty tax under this section, the Commissioner shall also remit any late payment penalty imposed under [section 139B](#DLM356138) to the extent that the Commissioner is satisfied that the penalty was imposed in respect of the imputation penalty tax so remitted.
 
@@ -20100,6 +20310,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 180(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 180(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 180(1)(b): amended(with effect on 17 August 1995), on 12 December 1995, by [section 11(1)](#DLM350150) of the Tax Administration Act (No 3) 1995 (1995 No 77).
+- Section 180(1)(c): amended, on 1 April 2017, by [section 341](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832894) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 180(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 180(1)(c): inserted (with effect on 17 August 1995), on 12 December 1995, by [section 11(1)](#DLM350150) of the Tax Administration Act (No 3) 1995 (1995 No 77).
 - Section 180(2): amended, on 26 July 1996, by [section 58(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393211) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -20148,7 +20359,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 (1) This section applies to a company that is liable—
 
-- (a) under [section OB 65](../2007/97-income-tax-act-2007.md#DLM1518870) of the Income Tax Act 2007 to pay an amount of tax by way of further income tax of an amount equal to a debit balance in the company's imputation credit account at the end of an tax year; and
+- (a) under [section OB 65](../2007/97-income-tax-act-2007.md#DLM1518870) of the Income Tax Act 2007 to pay an amount of tax by way of further income tax of an amount equal to a debit balance in the company's imputation credit account at the end of a tax year; and
 - (b) under [section 139B](#DLM356138) to pay a late payment penalty on unpaid income tax that relates to a payment due in the tax year.
 
 (2) The Commissioner must remit any interest under [section 120D](#DLM355139) payable by the company and the late payment penalty relating to the further income tax, to the extent that the amount of further income tax charged in relation to that imputation year is equal to or is less than the amount of unpaid income tax referred to in subsection (1)(b).
@@ -20165,7 +20376,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 #### 181D Remission of late payment penalties and interest incurred due to obligation by Maori authority to pay further income tax
 
-An amount that is interest under [section 120D](#DLM355139), or a late payment penalty relating to further income tax, and that is paid or payable by a Maori authority and to which [sections OK 23](../2007/97-income-tax-act-2007.md#DLM1519400) and [24](../2007/97-income-tax-act-2007.md#DLM1519402) of the Income Tax Act 2007 applies must be remitted by the Commissioner to the extent that the amount of further income tax charged in relation to an tax year is equal to or less than the amount of unpaid income tax.
+An amount that is interest under [section 120D](#DLM355139), or a late payment penalty relating to further income tax, and that is paid or payable by a Maori authority and to which [sections OK 23](../2007/97-income-tax-act-2007.md#DLM1519400) and [24](../2007/97-income-tax-act-2007.md#DLM1519402) of the Income Tax Act 2007 applies must be remitted by the Commissioner to the extent that the amount of further income tax charged in relation to a tax year is equal to or less than the amount of unpaid income tax.
 
 <details><summary>Amendment history</summary>
 
@@ -20674,7 +20885,7 @@ The Governor-General may, by Order in Council, specify the date from which a typ
 (1) All money payable by the Commissioner—
 
 - (a) by way of refund under this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034); or
-- (b) under [sections LA 6](../2007/97-income-tax-act-2007.md#DLM1517903) and [LF 8](../2007/97-income-tax-act-2007.md#DLM1518093) of the Income Tax Act 2007 by way of a refund of FDP credit; or
+- (b) *\[Repealed\]*
 - (c) by way of interest under this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); or
 - (d) *\[Repealed\]*
 - (e) by way of credits of tax under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
@@ -20692,7 +20903,7 @@ shall be paid out of a Crown Bank Account without further appropriation than thi
 - Section 185(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 185(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 185(1)(a): amended, on 21 December 2004, by [section 140](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326435) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 185(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 185(1)(b): repealed, on 1 April 2017, by [section 342](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832895) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 185(1)(c): replaced, on 26 July 1996, by [section 63](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393216) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 185(1)(c): amended (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 24 February 2016, by [section 270(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392001) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 185(1)(d): repealed, on 26 July 1996, by [section 63](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393216) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -21422,7 +21633,7 @@ If a person enters into an arrangement, and a main purpose of the person in ente
 
 <a id="DLM359307"></a>
 
-#### 224 Regulations—Inland Revenue Acts generally
+#### 224 Regulations: Inland Revenue Acts generally
 
 (1) The Governor-General may, by Order in Council, make regulations for the due administration of the Inland Revenue Acts and for the conduct of all persons concerned in the administration of those Acts and generally for carrying the Inland Revenue Acts into effect.
 
@@ -22871,8 +23082,6 @@ Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 216](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451473), [217](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451474)
-
-Taxation (Business Tax Measures) Act 2009 (2009 No 5): [section 23](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825920)
 
 Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 16](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944), [17](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945), [26](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964), [39](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987), [40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988)
 
