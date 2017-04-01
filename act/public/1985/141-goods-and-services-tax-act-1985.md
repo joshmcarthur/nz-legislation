@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2017-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2017
+**Version as at:** 1 April 2017
 
 **Assent:** 3 December 1985
 
@@ -1922,7 +1922,7 @@ amounts received from residents − prizes paid to residents.
   - (iii) the arrangement for the supply of the services is made before the goods are entered; and
   - (iv) the services are reasonably expected to be completed within the period of 28 days that begins on the date of entry of the goods; or
 - (d) the services are the insuring, or the arranging of the insurance, or the arranging of the transport of passengers or goods to which any one of paragraphs (a) to (cb) applies; or
-- (e) the services are supplied directly in connection with land situated outside New Zealand or any improvement to the land; or
+- (e) the services are supplied directly in connection with land situated outside New Zealand, or with an improvement to such land, or are supplied in connection with such land or improvement and are intended to enable or assist a change in the physical condition, or ownership or other legal status, of the land or improvement; or
 - (f) the services are supplied directly in connection with moveable personal property, other than choses in action, situated outside New Zealand when the services are performed; or
 - (g) the services are supplied to overseas postal organisations for the delivery in New Zealand of postal articles mailed outside New Zealand; or
 - (h) the services are supplied directly in connection with goods supplied from outside New Zealand and whose destination is outside New Zealand, including stores for craft, only if the goods are not removed from the ship or aircraft in which they arrived while the ship or aircraft is in New Zealand; or
@@ -1936,10 +1936,9 @@ amounts received from residents − prizes paid to residents.
   - (ii) are not remote services supplied to a New Zealand resident who is not a registered person; or
 - (jc) the services are a supply of services to which [section 60(1C)(a)](#DLM85221) applies, being a supply from an underlying supplier to an operator of a marketplace; or
 - (k) subject to subsection (2), the services are supplied to a person who is a non-resident and who is outside New Zealand at the time the services are performed, not being services which are—
-  - (i) supplied directly in connection with—
-    - (A) land situated in New Zealand or any improvement to the land; or
-    - (B) moveable personal property, other than choses in action or goods to which paragraph (h) or (i) applies, situated in New Zealand at the time the services are performed; or
-  - (ii) the acceptance of an obligation to refrain from carrying on a taxable activity, to the extent that the activity would have occurred within New Zealand; or
+  - (i) supplied directly in connection with land situated in New Zealand, or with an improvement to such land, or are supplied in connection with such land or improvement and are intended to enable or assist a change in the physical condition, or ownership or other legal status, of the land or improvement; or
+  - (ii) supplied directly in connection with moveable personal property, other than choses in action or goods to which paragraph (h) or (i) applies, situated in New Zealand at the time the services are performed; or
+  - (iii) the acceptance of an obligation to refrain from carrying on a taxable activity, to the extent to which the activity would have occurred within New Zealand; or
 - (l) subject to subsection (2), the services are the supply of information to a person who is a non-resident and who is outside New Zealand at the time the services are performed, if the services are supplied directly in connection with moveable personal property situated in New Zealand at the time the services are performed; or
 - (m) the services are supplied—
   - (i) directly in connection with goods, the supply of which was subject to any one of [section 11(1)(a)](#DLM82734) to (eb); and
@@ -2011,11 +2010,15 @@ amounts received from residents − prizes paid to residents.
 - Section 11A(1)(bb): inserted, on 26 March 2003, by [section 156(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187118) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(1)(cb): inserted, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by [section 149(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(d): amended, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by [section 149(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(e): replaced, on 1 April 2017, by [section 353(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(ib): inserted, on 30 March 2017, by [section 353(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(j): replaced (with effect on 1 October 2016), on 30 March 2017, by [section 353(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(jb): inserted (with effect on 1 October 2016), on 30 March 2017, by [section 353(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(jc): inserted (with effect on 1 October 2016), on 30 March 2017, by [section 353(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(k): amended, on 25 November 2003, by [section 149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(k)(i): replaced, on 1 April 2017, by [section 353(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)(k)(ii): replaced, on 1 April 2017, by [section 353(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)(k)(iii): inserted, on 1 April 2017, by [section 353(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(l): amended, on 25 November 2003, by [section 149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(m): substituted, on 25 November 2003, by [section 149(4)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(m)(i): amended (with effect on 17 May 2007), on 19 December 2007, by [section 274](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172274) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -2306,13 +2309,13 @@ by reference to the value of the goods as determined under subsection (2).
   - (iii) the replacement of plant or a capital asset used in a taxable activity carried on by the person:
 - (c) the Governor-General, from time to time, may declare by Order in Council another amount as the limit applying to the value of a person's taxable supplies.
 
-(6) Despite subsections (1) to (4), the taxable period of a non-resident supplier whose only supplies are supplies of remote services to which [section 8(3)(c)](#DLM82299) applies, is a 6-month period. However, the supplier may apply to the Commissioner to pay on the basis of a 2-month period.
+(6) Despite subsections (1) to (4), the taxable period of a non-resident supplier whose only supplies are supplies of remote services to which [section 8(3)(c)](#DLM82299) applies, is a 3-month period, based on a first quarter ending on 31 March.
 
 <details><summary>Amendment history</summary>
 
 - Section 15: substituted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 15(2): replaced, on 30 March 2017, by [section 354](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832912) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 15(6): inserted, on 1 October 2016, by [section 59(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656284) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 15(6): replaced, on 1 April 2017, by [section 59(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656284) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -2831,6 +2834,7 @@ provided that where a tax invoice or debit note or credit note in relation to th
 - (h) any amount calculated in accordance with [section 20C](#DLM83884) in relation to supplies of financial services in respect of that taxable period; and
 - (hb) an amount calculated in accordance with [section 20G](#DLM5499529) in relation to the supply of an asset during the taxable period; and
 - (hc) an amount calculated in accordance with [section 21HC](#DLM6755948) in relation to a supply acquired in the taxable period by a unit title body corporate of which the registered person is a member; and
+- (hd) the amount given by [section 20H](#DLM7236707) in relation to the supply during the taxable period of certain financial services:
 - (i) any amount calculated in accordance with [section 26](#DLM84318); and
 
 provided that a registered person who is entitled to deduct an amount from the output tax attributable to a taxable period may deduct that amount from the output tax attributable to a later taxable period if the amount has not previously been deducted from the output tax of the registered person and—
@@ -3002,6 +3006,7 @@ full input tax deduction × percentage intended use.
 - Section 20(3)(h): added, on 25 November 2003, by [section 154(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3)(hb): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 130(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3)(hc): inserted (with effect on 1 October 2011), on 24 February 2016, by [section 276](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6643909) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 20(3)(hd): inserted, on 1 April 2017, by [section 356(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832914) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 20(3)(i): added, on 25 November 2003, by [section 154(6)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232941) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 20(3) proviso: substituted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 149(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326446) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 20(3) second proviso: repealed (with effect on 1 April 1988), on 24 March 1988 (applying to supplies made on or after 1 April 1988), by section 10(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
@@ -3253,6 +3258,25 @@ input tax for asset × total income-earning days ÷ (total income-earning days +
 <details><summary>Amendment history</summary>
 
 - Section 20G: inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 131](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166130) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM7236707"></a>
+
+#### 20H Goods and services tax incurred in making financial services for raising funds
+
+(1) A registered person who principally makes taxable supplies and who makes supplies of financial services in the course of an activity of raising funds that are intended for use by the registered person for expenditure in a taxable activity has a deduction under [section 20(3)(hc)](#DLM83479) of input tax for the supplies of financial services, if the financial services—
+
+- (a) are not referred to in [section 11A(1)(q) and (r)](#DLM83012); and
+- (b) do not give rise to a deduction under [section 20(3)](#DLM83479) for the registered person in the absence of this section; and
+- (c) are the issue or allotment of a debt security or equity security, the renewal of a debt security or equity security, the payment of an amount of interest, principal, or dividend for a debt security or equity security, or the provision or variation of a guarantee of the performance of obligations in the issue, allotment, or renewal, of a debt security or equity security; and
+- (d) fail to raise the funds or do raise funds that are used by the registered person for expenditure in the taxable activity.
+
+(2) A non-resident person who is registered under [section 54B](#DLM6032729) does not have a deduction of input tax under subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 20G: inserted, on 1 April 2017, by [section 357](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030634) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
 </details>
 
