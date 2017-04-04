@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2017-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2017-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2017
+**Version as at:** 4 April 2017
 
 **Assent:** 28 April 1989
 
@@ -470,7 +470,7 @@ produce the permit or certificate, or cause the permit or certificate to be prod
 
 #### 27 Control of arrivals from overseas
 
-(1) Every person shall, on arriving in New Zealand, permit an Customs officer or any other Endangered Species Officer to inspect and examine any specimen of an endangered, threatened, or exploited species in that person's possession as part of that person's personal effects or baggage, and shall afford to that officer all reasonable facilities and assistance in carrying out any such inspection and examination, and shall produce any permit or certificate granted under this Part or [Part 2](#DLM146568) in respect of that specimen.
+(1) Every person shall, on arriving in New Zealand, permit a Customs officer or any other Endangered Species Officer to inspect and examine any specimen of an endangered, threatened, or exploited species in that person's possession as part of that person's personal effects or baggage, and shall afford to that officer all reasonable facilities and assistance in carrying out any such inspection and examination, and shall produce any permit or certificate granted under this Part or [Part 2](#DLM146568) in respect of that specimen.
 
 (2) Subject to [section 30](#DLM146570), where any person is found to be in possession of any specimen of an endangered, threatened, or exploited species, or a specimen that an Endangered Species Officer has reasonable cause to believe or suspect may be of an endangered, threatened, or exploited species, and has not been granted a permit or certificate in respect of that specimen under this Part or [Part 2](#DLM146568), that person shall—
 
@@ -1012,7 +1012,7 @@ such specimen, receptacle, or thing shall forthwith be released from the custody
 
 (1) It is the duty of all officers and employees of every postal operator within the meaning of the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) to assist in carrying out the provisions of this Part and to prevent the import into and export from New Zealand of any specimen of an endangered, threatened, or exploited species otherwise than in accordance with this Act.
 
-(2) Where any postal article (within the meaning of the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257)) is delivered, pursuant to [section 10(2)(c)](../1998/2-postal-services-act-1998.md#DLM423710) of that Act, to the Director-General or to such other person as the Director-General has directed, the provisions of this Act, so far as applicable and with all necessary modifications, apply as if the postal article had been seized, pursuant to subsection (2) or subsection (3) of [section 39](#DLM146598) of this Act (whichever subsection is applicable), on the date on that delivery.
+(2) Where any postal article (within the meaning of the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257)) is delivered, pursuant to [section 10(2)(c)](../1998/2-postal-services-act-1998.md#DLM423710) of that Act, to the Director-General or to such other person as the Director-General has directed, the provisions of this Act, so far as applicable and with all necessary modifications, apply as if the postal article had been seized, pursuant to subsection (2) or subsection (3) of [section 39](#DLM146598) of this Act (whichever subsection is applicable), on the date of that delivery.
 
 <details><summary>Amendment history</summary>
 
@@ -2381,7 +2381,14 @@ When a species is included in this schedule, all parts and derivatives of the sp
 |  | Lamnidae—Mackerel sharks |  | *Carcharodon carcharias* |  | Great White Shark |  |
 |  |  |  | *Lamna nasus* |  | Porbeagle |  |
 | Myliobatiformes | Myliobatidae—<br>Eagle and mobulid rays |  | *Manta* spp |  | Manta Rays |  |
+|  |  |  | *Mobula* spp |  | Devil Rays |  |
 | Orectolobiformes | Rhincodontidae—Whale sharks |  | *Rhincodon typus* |  | Whale Shark |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 Myliobatiformes: replaced, on 4 April 2017, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/22-trade-in-endangered-species-order-2017.md) of the Trade in Endangered Species Order 2017 (LI 2017/22).
+
+</details>
 
 <a id="DLM7126743"></a>
 
