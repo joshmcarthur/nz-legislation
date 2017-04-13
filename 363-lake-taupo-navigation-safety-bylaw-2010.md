@@ -10,15 +10,21 @@ gazetted: "2010-10-14"
 
 # Lake Taupo Navigation Safety Bylaw 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/363/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/363/en/2017-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 13 April 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This bylaw is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Lake Taupo Navigation Safety Bylaw 2010: revoked, on 13 April 2017, by clause 2 of the Lake Taupo Navigation Safety Bylaw Revocation Notice 2017.
+
+</details>
 
 Pursuant to [sections 650I(2)(c)](../../../act/public/1974/66-local-government-act-1974.md#DLM423547) and [684B](../../../act/public/1974/66-local-government-act-1974.md#DLM423833) of the Local Government Act 1974, the Associate Minister of Local Government makes the following bylaw.
 
@@ -826,10 +832,12 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Lake Taupo Navigation Safety Bylaw Revocation Notice 2017
+
 Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../../../act/public/2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
-Lake Taupo Navigation Safety Amendment Bylaw 2012 (*Gazette* 2012, p 2434)
+[Lake Taupo Navigation Safety Amendment Bylaw 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/276-lake-taupo-navigation-safety-amendment-bylaw-2012.md) (SR 2012/276)
 
 [Lake Taupo Navigation Safety Amendment Bylaw 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) (SR 2011/298)
