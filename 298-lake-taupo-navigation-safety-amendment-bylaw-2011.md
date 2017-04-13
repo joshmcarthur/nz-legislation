@@ -10,7 +10,21 @@ gazetted: "2011-08-25"
 
 # Lake Taupo Navigation Safety Amendment Bylaw 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/298/en/2011-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/298/en/2017-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 April 2017
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This bylaw is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Lake Taupo Navigation Safety Amendment Bylaw 2011: revoked, on 13 April 2017, pursuant to clause 2 of the Lake Taupo Navigation Safety Bylaw Revocation Notice 2017.
+
+</details>
 
 Pursuant to [sections 650I(2)(c)](../../../act/public/1974/66-local-government-act-1974.md#DLM423547) and [684B](../../../act/public/1974/66-local-government-act-1974.md#DLM423833) of the Local Government Act 1974, the Associate Minister of Local Government makes the following bylaw.
 
@@ -46,13 +60,9 @@ This bylaw amends the [Lake Taupo Navigation Safety Bylaw 2010](https://github.c
 
 > **Director** means the person who is for the time being the Director of Maritime New Zealand under section 439 of the Maritime Transport Act 1994
 
-.
-
 (2) [Clause 1.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) is amended by revoking the definition of **Harbourmaster** and substituting the following definition:
 
 > **Harbourmaster** means the person who is appointed by the Secretary for Local Government under section 650B or 650I(3) of the Act to exercise authority under this bylaw and all relevant associated legislation, and includes any deputy of that person
-
-.
 
 (3) [Clause 1.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) is amended by revoking the definition of **personal flotation device** and substituting the following definition:
 
@@ -60,8 +70,6 @@ This bylaw amends the [Lake Taupo Navigation Safety Bylaw 2010](https://github.c
 >
 > - (a) type 401, 402, 403, 404, 405, or 406 in NZS 5823:2001, NZS 5823:2005, or any subsequent New Zealand Standard; or
 > - (b) a national or international standard that the Director is satisfied substantially complies with types 401, 402, 403, 404, 405, or 406 in NZS 5823:1989, NZS 5823:2001, NZS 5823:2005, or any subsequent New Zealand Standard
-
-.
 
 (4) [Clause 1.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) is amended by revoking the definition of **personal watercraft** and substituting the following definition:
 
@@ -71,16 +79,12 @@ This bylaw amends the [Lake Taupo Navigation Safety Bylaw 2010](https://github.c
 > - (b) does not take on water if capsized; and
 > - (c) is designed to be operated by a person standing, sitting astride, or kneeling on it, but not seated within it
 
-.
-
 (5) [Clause 1.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) is amended by revoking the definition of **reserved area** and substituting the following definition:
 
 > **reserved area** means an area of water specified in Schedule 3 as reserved for—
 >
 > - (a) a specified navigation safety purpose approved by the Harbourmaster in accordance with clause 4.2:
 > - (b) a specified area approved by the Harbourmaster in accordance with clause 4.2
-
-.
 
 (6) [Clause 1.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) is amended by inserting the following definitions in their appropriate alphabetical order:
 
@@ -113,8 +117,6 @@ This bylaw amends the [Lake Taupo Navigation Safety Bylaw 2010](https://github.c
 > **sunrise** has the same meaning as in the latest edition of the *New Zealand Nautical Almanac*
 >
 > **sunset** has the same meaning as in the latest edition of *New Zealand Nautical Almanac*
-
-.
 
 <a id="DLM3953134"></a>
 
@@ -323,8 +325,26 @@ This bylaw, which comes into force on 30 September 2011, amends the [Lake Taupo 
 
 *[Clause 12](#DLM3953126)* provides that [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/363-lake-taupo-navigation-safety-bylaw-2010.md) of the bylaw is amended in the manner set out in *[Schedule 3](#DLM3953122)* of this bylaw.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 25 August 2011.
 
 This bylaw is administered by the Department of Internal Affairs.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Lake Taupo Navigation Safety Amendment Bylaw 2011 that incorporates all the amendments to that bylaw as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Lake Taupo Navigation Safety Bylaw Revocation Notice 2017
