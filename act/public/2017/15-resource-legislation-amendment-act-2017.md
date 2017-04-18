@@ -9,7 +9,7 @@ assent: "2017-04-18"
 
 # Resource Legislation Amendment Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/15/en/2017-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/15/en/2017-04-18B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 April 2017
 
@@ -302,7 +302,7 @@ After [section 34A(1)](../1991/69-resource-management-act-1991.md#DLM233006), in
 
 (2) After [section 35A(1)(c)](../1991/69-resource-management-act-1991.md#DLM233021), insert:
 
-> - (d) any Mana Whakahono a Rohe entered into under section 58M.
+> - (d) any Mana Whakahono a Rohe entered into under section 58O.
 
 <a id="DLM6669180"></a>
 
@@ -5338,7 +5338,7 @@ After [section 113](../2012/72-exclusive-economic-zone-and-continental-shelf-env
 > - (b) the board of inquiry whose decision is being appealed; and
 > - (c) the Environmental Protection Authority; and
 > - (d) a person who gives notice of intention to appear under section 113C; and
-> - (e) a person who becomes a party to an appeal under section 113E.
+> - (e) a person who becomes a party to an appeal under section 113I.
 >
 > #### 113E Dismissal of appeal
 >
