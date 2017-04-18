@@ -9,7 +9,7 @@ assent: "2017-04-18"
 
 # Resource Legislation Amendment Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/15/en/2017-04-18B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/15-resource-legislation-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/15/en/2017-04-18C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 18 April 2017
 
@@ -3181,7 +3181,7 @@ In [section 220(1)(d)](../1991/69-resource-management-act-1991.md#DLM237201),—
 >   - (v) leaving it at a document exchange for direction to the document exchange box number that the person has specified as an address for service:
 >   - (vi) sending it to the fax number that the person has specified as an address for service.
 >
-> (1A) However, if the document is to be served on a person to commence, or in the course of, court proceedings, subsection (1) does not apply if the court, whether expressly or in its rules or practices, requires a different method of service.
+> (1AA) However, if the document is to be served on a person to commence, or in the course of, court proceedings, subsection (1) does not apply if the court, whether expressly or in its rules or practices, requires a different method of service.
 
 (2) In [section 352(4A)(b)](../1991/69-resource-management-act-1991.md#DLM239099), replace “email address” with “electronic address”.
 
