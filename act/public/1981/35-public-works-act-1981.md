@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 19 April 2017
 
 **Assent:** 3 October 1981
 
@@ -148,6 +148,18 @@ In this Act, unless the context otherwise requires,—
 
 </details>
 
+<a id="DLM7237201"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7237276) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 19 April 2017, by [section 190](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669506) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM45736"></a>
 
 #### 3 Power to declare specific public work to be essential work
@@ -241,10 +253,7 @@ Without limiting the powers conferred on the Minister of Lands by any other Act,
 
 (1) Any Minister of the Crown may from time to time, either generally or particularly, delegate in writing to any officer of the Minister's department any of the powers conferred on the Minister by this Act, except the power of delegation conferred by this section.
 
-(2) Notwithstanding the provisions of subsection (1), the Minister of Lands may not delegate—
-
-- (a) the power to issue a notice of desire to acquire land under [section 18(1)](#DLM45783); or
-- (b) the power to issue a notice of intention to take land under [section 23(1)](#DLM45793).
+(2) Despite subsection (1), the Minister for Land Information must not delegate the power to issue a notice of intention to take land under [section 23(1)](#DLM45793).
 
 (3) Any delegation under this section may be made to—
 
@@ -266,6 +275,7 @@ Without limiting the powers conferred on the Minister of Lands by any other Act,
 <details><summary>Amendment history</summary>
 
 - Section 4C: inserted, on 1 April 1988, by section 4 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 4C(2): replaced on 19 April 2017, by [section 191](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669508) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -684,6 +694,11 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 (6) At every such hearing the Minister or the local authority may be represented by counsel or by an officer of the Minister's department or local authority, as the case may require, and the objector may appear and act personally or by counsel or any duly authorised representative.
 
+(6A) The Environment Court may, whether or not the parties consent,—
+
+- (a) accept evidence that was presented at a hearing described in [section 39(1)](../1991/69-resource-management-act-1991.md#DLM233065) of the Resource Management Act 1991, or at a related inquiry or appeal heard by the court; and
+- (b) direct how evidence is to be given to the court.
+
 (7) The Environment Court shall—
 
 - (a) ascertain the objectives of the Minister or local authority, as the case may require:
@@ -718,6 +733,7 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 - Section 24(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(5): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(6): amended, on 1 April 1988, by section 8 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 24(6A): inserted, on 19 April 2017, by [section 192](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669509) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 24(7): substituted, on 31 March 1987, by section 8(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 24(7): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(7)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -1504,7 +1520,17 @@ In this Part and in [Part 6](#DLM46963), unless the context otherwise requires,�
 
 **notifying authority** means any person or local authority who or which has the financial responsibility for any public work in respect of which any land has been notified
 
-**owner**, in relation to any land, includes any person who is in occupation of the land under any lease, sublease, or licence, or any renewal of it, granted by the owner of the fee simple, or the lessee, of the land (other than a weekly or monthly tenancy agreement); and also includes a tenant for life of the land and a beneficial owner of the land
+**owner**, in relation to land, includes—
+
+- (a) a person who occupies the land under a lease, sublease, or licence, or a renewal of a lease, sublease, or licence, that—
+  - (i) is granted by the owner of the fee simple of the land or by the lessee of the land; and
+  - (ii) is not—
+    - (A) a weekly tenancy agreement; or
+    - (B) a monthly tenancy agreement; or
+    - (C) a tenancy to which the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) applies; or
+    - (D) a statutory tenancy (as defined in [section 207](../2007/91-property-law-act-2007.md#DLM969396) of the Property Law Act 2007):
+- (b) a tenant for life of the land:
+- (c) a beneficial owner of the land
 
 **respondent** means the Minister in the case of Government works and the local authority in the case of local works.
 
@@ -1516,6 +1542,7 @@ In this Part and in [Part 6](#DLM46963), unless the context otherwise requires,�
 - Section 59 **notified** paragraph (a): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 59 **notified** paragraph (b): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 59 **notified** paragraph (d): repealed, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 59 **owner**: replaced, on 19 April 2017, by [section 193](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669510) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1830,7 +1857,19 @@ and for the purposes of subsection (7), the period between the date of any such 
 
 #### 72 Additional compensation for acquisition of notified dwelling
 
-(1) Subject to the provisions of this section, where any land that has been notified and that contains a dwelling used as a private residence is taken or acquired for the public work for which it was notified there shall be paid to the owner of the land the sum of $2,000 by way of solatium.
+(1) Compensation of up to $50,000 must be paid to the owner of land if—
+
+- (a) the land has been notified; and
+- (b) the land is taken or acquired for the public work for which it was notified; and
+- (c) the land contains a dwelling that is used as the land owner's principal place of residence; and
+- (d) the payment of compensation is not excluded by subsection (2) or (3).
+
+(1A) The amount of compensation paid under subsection (1) must be determined in accordance with [section 72A](#DLM7237216).
+
+(1B) The compensation paid under subsection (1) must not in total exceed $50,000 regardless of—
+
+- (a) the number of owners of the land; or
+- (b) the nature of the estate or interest that the various owners of the land may hold.
 
 (2) Compensation shall not be paid under subsection (1) unless—
 
@@ -1852,7 +1891,7 @@ and for the purposes of subsection (7), the period between the date of any such 
 
 (5) Subject to subsection (6), if any compensation is payable under this section to a lessee or sublessee of land under a lease or sublease which, on the date on which vacant possession was given to the notifying authority, will expire less than 5 years after that date, the amount of compensation shall be reduced so that the amount to be paid bears the same proportion to the amount of compensation that would otherwise be payable as the period from the date on which vacant possession was given to the date of expiry of the lease or sublease bears to a period of 5 years.
 
-(6) The amount of compensation under subsection (5) shall not be reduced under this subsection to less than the amount that the lessee or sublessee would have received under [section 75](#DLM46912) had he been a weekly or a monthly tenant.
+(6) The amount of compensation under subsection (5) shall not be reduced under this subsection to less than the amount that the lessee or sublessee would have received under [section 75](#DLM46912) if the lessee or sublessee had been a tenant (as defined in section 75(4)).
 
 (7) For the purposes of subsection (5), the date on which any lease or sublease containing a right of renewal will expire shall be deemed to be the date on which it would have expired if the right of renewal had been exercised.
 
@@ -1860,8 +1899,168 @@ and for the purposes of subsection (7), the period between the date of any such 
 
 <details><summary>Amendment history</summary>
 
-- Section 72(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 72(1): replaced on 19 April 2017, by [section 194(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669514) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72(1A): inserted on 19 April 2017, by [section 194(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669514) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 72(1B): inserted on 19 April 2017, by [section 194(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669514) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 72(3)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 72(6): amended on 19 April 2017, by [section 194(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669514) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7237216"></a>
+
+#### 72A Amount of compensation to be paid under section 72
+
+(1) The amount of compensation paid under [section 72(1)](#DLM46393) must be determined as follows:
+
+- (a) $35,000 must be paid to the owner of the land if the owner qualifies for compensation under [section 72(1)](#DLM46393); and
+- (b) a further $10,000 must be paid to the owner if—
+  - (i) the Minister or local authority, as applicable, and the owner, within 6 months after the negotiation start date, execute an agreement for the sale and purchase of the land under [section 17](#DLM45778); and
+  - (ii) the agreement specifies a date on which vacant possession of the land, and all buildings and structures on the land, will be given to the notifying authority; and
+- (c) a further $5,000 may be paid to the owner if the Minister (if the land is taken or acquired for a Government work) or local authority (if the land is taken or acquired for a local work) decides, in his, her, or its discretion, that—
+  - (i) the personal circumstances of the owner warrant such a payment and compensation is not otherwise paid under this Act for this purpose; or
+  - (ii) the circumstances concerning the acquisition of the owner's principal place of residence warrant such a payment and compensation is not otherwise paid under this Act for this purpose.
+
+(2) In this section, **negotiation start date** means the earlier of the following:
+
+- (a) the date on which the notifying authority notifies the owner of land in writing that it intends to acquire the land under [section 17](#DLM45778):
+- (b) the date on which the notifying authority serves notice in relation to land in accordance with [section 18(1)(a)](#DLM45783).
+
+<details><summary>Amendment history</summary>
+
+- Section 72A: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7237226"></a>
+
+#### 72B Definitions of terms used in sections 72C and 72D
+
+In this section and [sections 72C](#DLM7237243) and [72D](#DLM7237246), unless the context otherwise requires,—
+
+**category value** means the portion of total land value for each category of interest or estate in land (for example, for all leasehold interests in land)
+
+**individual value** means the portion of category value that is payable to a qualifying owner, determined by the percentage of the relevant category of interest or estate that is held by the owner in land
+
+**land** means all land that is acquired or taken from an owner under this Act by the Minister or a local authority for a particular notified public work
+
+**notification date** means the date on which land is notified
+
+**qualifying owners** means the owners of land who qualify for compensation under [section 72C(1)](#DLM7237243) and are not disqualified under [section 72D(2)](#DLM7237246)
+
+**total land value** means the total amount of compensation payable under this Act, as assessed in accordance with [section 62](#DLM46358), for land
+
+**vacant possession date** means the date on which vacant possession of land, and all buildings and structures on the land, is given to the notifying authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 72B: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7237243"></a>
+
+#### 72C Additional compensation for acquisition of notified land
+
+(1) Compensation must be paid to an owner of land if—
+
+- (a) the land has been notified; and
+- (b) the land is taken or acquired for the public work for which it was notified; and
+- (c) either of the following applies:
+  - (i) the land does not contain a dwelling that was used as the owner of the land's principal place of residence for the period between the notification date and the vacant possession date:
+  - (ii) the owner used a dwelling on the land as his or her principal place of residence for less than a substantial part of the period between the notification date and the vacant possession date; and
+- (d) the payment of compensation is not excluded by [section 72D](#DLM7237246).
+
+(2) The compensation paid under subsection (1) must—
+
+- (a) equal 10% of the total land value; or
+- (b) be $250 if 10% of the total land value is equal to or less than $250; or
+- (c) be $25,000 if 10% of the total land value is equal to or more than $25,000.
+
+(3) However, the compensation paid under subsection (1) must not in total exceed $25,000 regardless of—
+
+- (a) the number of owners of the land; or
+- (b) the nature of the estate or interest each of the owners has in the land.
+
+(4) If compensation is paid under subsection (1) for land that is owned by more than 1 person, the compensation must be—
+
+- (a) paid only to the qualifying owners; and
+- (b) apportioned between the qualifying owners in proportion to the individual value each owner has in the land.
+
+(5) The amount of compensation paid under this section to an owner who is a lessee or sublessee of the land under a lease or sublease that will expire less than 5 years after the vacant possession date—
+
+- (a) must be reduced so that it bears the same proportion as the period from the vacant possession date to the date of expiry of the lease or sublease bears to a period of 5 years; but
+- (b) must not be reduced to less than the amount that the owner would have received under [section 75](#DLM46912) if the owner had been a tenant (as defined in section 75(4)).
+
+(6) For the purposes of subsection (5), the date on which a lease or sublease that contains a right of renewal will expire is deemed to be the date on which it would have expired if the right of renewal had been exercised.
+
+<details><summary>Amendment history</summary>
+
+- Section 72C: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7237246"></a>
+
+#### 72D Circumstances in which compensation must not be paid under section 72C
+
+(1) Compensation must not be paid to an owner of land under [section 72C(1)](#DLM7237243) unless vacant possession of the land and all buildings and structures on the land is given to the notifying authority by that owner—
+
+- (a) on or before the vacant possession date, or any later date that the authority allows, if the land is acquired under an agreement that specifies a vacant possession date:
+- (b) within 1 month after the date on which the authority serves notice on the vendor or the person from whom the land is taken (as the case may be) that vacant possession is required, or within any longer period that the authority allows, if—
+  - (i) the land is acquired under an agreement that does not specify a vacant possession date; or
+  - (ii) no agreement for sale is entered into and the land is taken by Proclamation.
+
+(2) Compensation must not be paid under [section 72C(1)](#DLM7237243) unless the person giving vacant possession—
+
+- (a) is one of the following:
+  - (i) an owner of the land on the notification date:
+  - (ii) the spouse, civil union partner, or de facto partner of an owner of the land on the notification date:
+  - (iii) the person beneficially interested in the land if an owner dies after the notification date; and
+- (b) was an owner of the land on the vacant possession date; and
+- (c) was an owner of the land for a substantial part of the period between the notification date and the vacant possession date; and
+- (d) was—
+  - (i) not a willing party to the taking or acquisition of the land; or
+  - (ii) a willing party to the taking or acquisition principally because the land had been notified.
+
+(3) Compensation must not be paid under [section 72C(1)](#DLM7237243) to an owner of land if that person is paid compensation for the loss of a dwelling on that land under [section 72(1)](#DLM46393).
+
+<details><summary>Amendment history</summary>
+
+- Section 72D: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7237258"></a>
+
+#### 72E Adjustment of compensation payable under section 72 or 72C
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, amend [section 72](#DLM46393), [72A](#DLM7237216), or [72C](#DLM7237243) by doing any or all of the following:
+
+- (a) increasing the compensation limit in [section 72(1)](#DLM46393) and (1B):
+- (b) increasing the compensation limits in [section 72A(1)(a) to (c)](#DLM7237216):
+- (c) increasing or decreasing the percentages in [section 72C(2)(a) to (c)](#DLM7237243):
+- (d) increasing the compensation limits in [section 72C(2)(b)](#DLM7237243) and (c) and (3).
+
+(2) The Minister must not recommend the making of an Order in Council under this section unless the Minister is of the opinion that it is necessary or desirable to do so having regard to the following:
+
+- (a) the purposes of the compensation payable under [sections 72](#DLM46393) and [72C](#DLM7237243) (including the differences between the acquisition of land that includes the owner’s home and the acquisition of land that does not include the owner’s home):
+- (b) national average land and house sale prices:
+- (c) the New Zealand Consumer Price Index:
+- (d) the level of solatium or similar compensation payable in comparable circumstances in jurisdictions outside New Zealand that have similar property rights and land acquisition regimes:
+- (e) changes to the matters referred to in paragraphs (b) to (d) since the compensation limits and percentages were last changed:
+- (f) comments received in response to public consultation under subsection (3).
+
+(3) Before recommending the making of an Order in Council under this section, the Minister must publicly consult about the proposed changes.
+
+(4) An Order in Council cannot be made under subsection (1)—
+
+- (a) until after the expiry of 5 years from the date of commencement of [Part 3](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669503) of the Resource Legislation Amendment Act 2017; or
+- (b) more frequently than once every 5 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 72E: inserted, on 19 April 2017, by [section 195](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669515) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1950,7 +2149,7 @@ is taken or acquired for the public work for which it was notified, and the mark
 (1) Subject to the provisions of this section, where—
 
 - (a) any land has been notified; and
-- (b) the land was, on the date on which it was notified, occupied by a weekly or monthly tenant; and
+- (b) the land was, on the date on which it was notified, occupied by a tenant; and
 - (c) the tenant was on that date in occupation of the land under a tenancy agreement which commenced before the land was taken or otherwise acquired by the notifying authority; and
 - (d) the tenant occupied the land continuously from that date to the date on which he vacated the land so that vacant possession could be given to the notifying authority—
 
@@ -1968,7 +2167,21 @@ there may, in the discretion of the notifying authority, be paid to the tenant b
 - (a) not less than 10 working days' notice of the proposed move has been given by the tenant to the notifying authority; and
 - (b) application for payment by the tenant is made to the notifying authority before the expiry of 2 months after the date on which the transport costs were incurred or on which the abandonment or spoiling of floor coverings or soft furnishings occurred, as the case may be.
 
+(4) In this section, **tenant** means a person who has—
+
+- (a) a weekly tenancy agreement; or
+- (b) a monthly tenancy agreement; or
+- (c) a tenancy to which the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) applies; or
+- (d) a statutory tenancy (as defined in [section 207](../2007/91-property-law-act-2007.md#DLM969396) of the Property Law Act 2007).
+
 1928 No 21 s 101E; 1970 No 145 s 6(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1)(b): amended, on 19 April 2017, by [section 196(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669536) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 75(4): inserted, on 19 April 2017, by [section 196(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669536) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM46913"></a>
 
@@ -5422,18 +5635,82 @@ Every person who wilfully obstructs any engineer, overseer, employee, or other p
 
 #### 249 Transitional provision
 
-Every claim for compensation under the Public Works Act 1928 that—
+<details><summary>Amendment history</summary>
 
-- (a) has not been finally determined by agreement between the parties; or
-- (b) has not been heard or partly heard by the Land Valuation Tribunal—
+- Section 249: repealed, on 19 April 2017, by [section 197](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669538) of the  Resource Legislation Amendment Act 2017 (2017 No 15).
 
-before 1 February 1982 shall be determined under this Act.
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM7237276"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#DLM7237201)
 
 <details><summary>Amendment history</summary>
 
-- Section 249: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Schedule 1AA: inserted, on 19 April 2017, by [section 198](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669539) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+<a id="DLM7237277"></a>
+
+## Part 1 Provisions relating to Part 3 of Resource Legislation Amendment Act 2017
+
+<a id="DLM7237278"></a>
+
+#### 1 Interpretation
+
+In this schedule,—
+
+**amendment Act** means [Part 3](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669503) of the Resource Legislation Amendment Act 2017
+
+**commencement date** means the date on which the amendment Act comes into force.
+
+<a id="DLM7237283"></a>
+
+#### 2 New rule on evidence does not apply to hearings that have begun
+
+[Section 24(6A)](#DLM45797) does not apply to any hearing of the Environment Court under section 24 that begins on or before the commencement date.
+
+<a id="DLM7237284"></a>
+
+#### 3 Circumstances in which this Act applies as if unamended
+
+(1) If the Minister or a local authority, as applicable, and the owner of land have, before the commencement date, executed an agreement for the sale and purchase of the land under [section 17](#DLM45778), this Act continues to apply to the agreement, and to any claim for compensation for or in respect of the land, as if the amendments referred to in subclause (3) had not come into force.
+
+(2) If a Proclamation taking land has been issued in accordance with [section 26](#DLM46014) before the commencement date, this Act continues to apply to the Proclamation, and to any claim for compensation for or in respect of the land, as if the amendments referred to in subclause (3) had not come into force.
+
+(3) The amendments referred to in subclauses (1) and (2) are the amendments, made by the amendment Act, that repeal, amend, replace, or insert the following provisions:
+
+- (a) [section 4C(2)](#DLM45747):
+- (b) [section 24](#DLM45797):
+- (c) [section 59](#DLM46331):
+- (d) [section 72](#DLM46393):
+- (e) [sections 72A to 72E](#DLM7237216):
+- (f) [section 75](#DLM46912).
+
+<a id="DLM7237285"></a>
+
+#### 4 Negotiation start date includes dates before commencement of amendment Act
+
+To avoid doubt, the dates specified in paragraphs (a) and (b) of the definition of **negotiation start date** in [section 72A(2)](#DLM7237216) include dates that occur before the commencement date.
+
+<a id="DLM7237287"></a>
+
+#### 5 Extended time to comply with section 72A(1)(b) in certain circumstances
+
+(1) If the negotiation start date that applies to the owner of land under [section 72A(1)(b)(i)](#DLM7237216) is 4 months or more before the commencement date, section 72A must be read as if—
+
+- (a) it requires the agreement referred to in that section to be executed within 2 months after the commencement date; and
+- (b) the deadline referred to in that section (“within 6 months after the negotiation start date”) does not apply.
+
+(2) However, no compensation must be paid to the owner of land under [section 72A(1)(b)](#DLM7237216) if—
+
+- (a) the negotiation start date that applies to the owner under [section 72A(1)(b)(i)](#DLM7237216) is 6 months or more before the commencement date; and
+- (b) the notifying authority serves notice in relation to the owner's land in accordance with [section 18(1)(a)](#DLM45783) within 2 months after the commencement date.
 
 <a id="DLM48607"></a>
 
@@ -6100,6 +6377,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [Part 3](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669503)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
