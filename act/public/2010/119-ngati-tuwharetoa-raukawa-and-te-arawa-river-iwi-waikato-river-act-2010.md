@@ -9,9 +9,9 @@ assent: "2010-10-26"
 
 # Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 19 April 2017
 
 **Assent:** 26 October 2010
 
@@ -324,15 +324,26 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 (1) The vision and strategy prevails over any inconsistent provision in—
 
 - (a) a national policy statement issued under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991; and
-- (b) a New Zealand coastal policy statement issued under [section 57](../1991/69-resource-management-act-1991.md#DLM233379) of the Resource Management Act 1991.
+- (b) a New Zealand coastal policy statement issued under [section 57](../1991/69-resource-management-act-1991.md#DLM233379) of the Resource Management Act 1991; and
+- (c) a national planning standard published under [section 58F](../1991/69-resource-management-act-1991.md#DLM7236201) of the Resource Management Act 1991, to the extent that it contains provisions referred to in [section 58C(1)(b)](../1991/69-resource-management-act-1991.md#DLM7235898) of that Act (which refers to matters that may be included in a national policy statement):
 
 (2) The Council must not review or amend under [section 79](../1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991 the vision and strategy inserted in the Waikato Regional Policy Statement.
 
 (3) A local authority must not amend under [section 55](../1991/69-resource-management-act-1991.md#DLM233372) of the Resource Management Act 1991 a document defined in section 55(1) of the Act if the amendment would make the document inconsistent with the vision and strategy.
 
+(3A) A local authority must not amend under [section 58I](../1991/69-resource-management-act-1991.md#DLM7236205) of the Resource Management Act 1991 a document defined in that section, to the extent that the document contains provisions referred to in [section 58C(1)(b)](../1991/69-resource-management-act-1991.md#DLM7235898) of that Act, if the amendment would make the document inconsistent with the vision and strategy.
+
 (4) A rule included in a regional or district plan for the purpose of giving effect to the vision and strategy prevails over a national environmental standard made under [section 43](../1991/69-resource-management-act-1991.md#DLM233303) of the Resource Management Act 1991, if it is more stringent than the standard.
 
 (5) A rule included in a regional or district plan for the purpose of giving effect to the vision and strategy prevails over a water conservation order made under [section 214](../1991/69-resource-management-act-1991.md#DLM236777) of the Resource Management Act 1991, if it is more stringent than the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(b): amended, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 13(1)(c): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 13(3A): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM2922909"></a>
 
@@ -2238,6 +2249,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
