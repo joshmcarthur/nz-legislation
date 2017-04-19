@@ -9,9 +9,9 @@ assent: "2005-08-09"
 
 # Resource Management Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/87-resource-management-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/87/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/87-resource-management-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/87-resource-management-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/87/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 19 April 2017
 
 **Assent:** 9 August 2005
 
@@ -1575,7 +1575,7 @@ The principal Act is amended by repealing section [137](../1991/69-resource-mana
 
 The principal Act is amended by repealing the heading above section [139](../1991/69-resource-management-act-1991.md#DLM235278), and substituting the following heading:
 
-> *Certificates of compliance or existing use*
+> ### Certificates of compliance or existing use
 
 <a id="DLM360142"></a>
 
@@ -2046,13 +2046,13 @@ Section [165R(2)](../1991/69-resource-management-act-1991.md#DLM236058) of the p
 
 #### 87 Excluded areas
 
-Section [165W(2)](../1991/69-resource-management-act-1991.md#DLM236072) of the principal Act is amended by omitting the words “clause 3 of Schedule 1, and that clause applies”, and substituting the words “clauses 3 to 3B of Schedule 1, and those clauses apply”.
+[Section 165W(2)](../1991/69-resource-management-act-1991.md#DLM4118215) of the principal Act is amended by omitting the words “clause 3 of Schedule 1, and that clause applies”, and substituting the words “clauses 3 to 3B of Schedule 1, and those clauses apply”.
 
 <a id="DLM360175"></a>
 
 #### 88 Invitation to request change to regional coastal plan or proposed regional coastal plan
 
-Section [165Z](../1991/69-resource-management-act-1991.md#DLM236079) of the principal Act is amended by inserting, after subsection [(1)](../1991/69-resource-management-act-1991.md#DLM236079), the following subsection:
+[Section 165Z](../1991/69-resource-management-act-1991.md#DLM4118222) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) A regional council may give an invitation under subsection (1) only if all the following apply:
 >
@@ -2386,25 +2386,19 @@ Section [307](../1991/69-resource-management-act-1991.md#DLM238501) of the princ
 >   - (i) contrary to section 75(3), does not, or is not likely to, give effect to a provision or proposed provision of a national policy statement, New Zealand coastal policy statement, or regional policy statement; or
 >   - (ii) contrary to section 75(4), is, or is likely to be, inconsistent with a water conservation order or a regional plan for any matter specified in section 30(1); or
 
-(2) Section [310(g)](../1991/69-resource-management-act-1991.md#DLM238510) of the principal Act is amended by adding the word “; or”.
+(2) *\[Repealed\]*
 
-OIC
+(3) *\[Repealed\]*
 
-[s 310(g)](../1991/69-resource-management-act-1991.md#DLM238510)
+(4) *\[Repealed\]*
 
-(3) Section [310](../1991/69-resource-management-act-1991.md#DLM238510) of the principal Act is amended by inserting, after paragraph [(g)](../1991/69-resource-management-act-1991.md#DLM238510), the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (ga) whether a decision made by a consent authority under section 93 or section 94 to notify or not to notify an application for a resource consent was unauthorised or otherwise invalid; or
+- Section 115(2): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 115(3): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 115(4): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-OIC
-
-[s 310(ga)](../1991/69-resource-management-act-1991.md#DLM238510)
-
-(4) Section [310(h)](../1991/69-resource-management-act-1991.md#DLM238510) of the principal Act is amended by omitting the words “, except for an issue as to whether any of sections 93 to 94C have been, or will be contravened”.
-
-OIC
-
-[s 310(h)](../1991/69-resource-management-act-1991.md#DLM238510)
+</details>
 
 <a id="DLM360610"></a>
 
@@ -2418,25 +2412,13 @@ OIC
 
 #### 117 Decision on application
 
-Section [313](../1991/69-resource-management-act-1991.md#DLM238526) of the principal Act is amended by adding, as subsections (2) and (3), the following subsections:
+<details><summary>Amendment history</summary>
 
-> (2) If the Environment Court makes a declaration under section 310(ga) (which relates to a decision made by a consent authority under section 93 or section 94 to notify or not to notify an application for a resource consent), the Court may—
->
-> - (a) make any interim order it considers necessary for the purpose of preserving the position of any party to the application under section 311 for a declaration; and
-> - (b) make an order setting aside a part or the whole of the decision of the consent authority and—
->   - (i) referring a part or the whole of the decision back to the consent authority to reconsider:
->   - (ii) giving the consent authority any directions it thinks just as to the reconsideration of a part or the whole of its decision:
-> - (c) make an order setting aside a part or the whole of a resource consent granted on the basis of a decision made by the consent authority under section 93 or section 94:
-> - (d) despite section 319(2), make an order to prevent the exercise of a resource consent until a decision has been made by the consent authority in accordance with an order of the Court made under paragraph (a).
->
-> (3) If the Environment Court gives directions under subsection (2)(b)(ii),—
->
-> - (a) the Court must give reasons for those directions; and
-> - (b) the consent authority must, in reconsidering its decision in accordance with the directions of the Court, have regard to the reasons of the Court.
+- Section 117: repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-OIC
+</details>
 
-[s 313(2), (3)](../1991/69-resource-management-act-1991.md#DLM238526)
+*\[Repealed\]*
 
 <a id="DLM360612"></a>
 
@@ -2871,9 +2853,9 @@ Omit the words “, in accordance with section 168(3)”.
 
 ###### Clause [5](../1991/69-resource-management-act-1991.md#DLM241213)
 
-Repeal subclause [(4)(b)](../1991/69-resource-management-act-1991.md#DLM242521).
+Repeal subclause (4)(b).
 
-Omit from subclause [(4)(f)](../1991/69-resource-management-act-1991.md#DLM241213), after the word “authorities”, the words “and tribal runanga”.
+Omit from subclause (4)(f), after the word “authorities”, the words “and tribal runanga”.
 
 <a id="DLM360654"></a>
 
@@ -3183,5 +3165,7 @@ This is an eprint of the Resource Management Amendment Act 2005 that incorporate
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
