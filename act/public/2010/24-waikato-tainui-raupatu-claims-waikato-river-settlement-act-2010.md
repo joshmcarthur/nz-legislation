@@ -9,9 +9,9 @@ assent: "2010-05-07"
 
 # Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 19 April 2017
 
 **Assent:** 7 May 2010
 
@@ -179,13 +179,13 @@ The purpose of this Act is to—
 
 **1995 Act** means the [Waikato Raupatu Claims Settlement Act 1995](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892)
 
-**2009 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 17 December 2009
-
-**2008 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 22 August 2008
+**1992 deed** means the deed of settlement between Maori and the Crown dated 23 September 1992 in relation to Maori fishing claims
 
 **1995 deed** means the deed of settlement between the Crown and Waikato dated 22 May 1995
 
-**1992 deed** means the deed of settlement between Maori and the Crown dated 23 September 1992 in relation to Maori fishing claims
+**2008 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 22 August 2008
+
+**2009 deed** means the deed of settlement between the Crown and Waikato-Tainui dated 17 December 2009
 
 **appointer** means a person who appoints a member under [clause 2](#DLM2833969) of Schedule 6
 
@@ -412,7 +412,8 @@ This Act binds the Crown.
 (1) The vision and strategy prevails over any inconsistent provision in—
 
 - (a) a national policy statement issued under [section 52](../1991/69-resource-management-act-1991.md#DLM233367) of the Resource Management Act 1991; and
-- (b) a New Zealand coastal policy statement issued under [section 57](../1991/69-resource-management-act-1991.md#DLM233379) of the Resource Management Act 1991.
+- (b) a New Zealand coastal policy statement issued under [section 57](../1991/69-resource-management-act-1991.md#DLM233379) of the Resource Management Act 1991; and
+- (c) a national planning standard published under [section 58F](../1991/69-resource-management-act-1991.md#DLM7236201) of the Resource Management Act 1991, to the extent that it contains provisions referred to in [section 58C(1)(b)](../1991/69-resource-management-act-1991.md#DLM7235898) of that Act (which refers to matters that may be included in a national policy statement).
 
 (2) The Council must not review or amend under [section 79](../1991/69-resource-management-act-1991.md#DLM233814) of the Resource Management Act 1991 the vision and strategy inserted in the Waikato Regional Policy Statement.
 
@@ -421,6 +422,13 @@ This Act binds the Crown.
 (4) A rule included in a regional or district plan for the purpose of giving effect to the vision and strategy prevails over a national environmental standard made under [section 43](../1991/69-resource-management-act-1991.md#DLM233303) of the Resource Management Act 1991, if it is more stringent than the standard.
 
 (5) A rule included in a regional or district plan for the purpose of giving effect to the vision and strategy prevails over a water conservation order made under [section 214](../1991/69-resource-management-act-1991.md#DLM236777) of the Resource Management Act 1991, if it is more stringent than the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1)(b): amended, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 12(1)(c): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM2833837"></a>
 
@@ -438,6 +446,8 @@ This Act binds the Crown.
 - (a) review the Waikato Regional Policy Statement to see whether it is consistent with the vision and strategy; and
 - (b) if the policy statement is inconsistent with the vision and strategy, initiate an amendment to it to make it consistent, using the process in [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991.
 
+(3A) A local authority must not amend under [section 58I](../1991/69-resource-management-act-1991.md#DLM7236205) of the Resource Management Act 1991 a document defined in that section, to the extent that the document contains provisions referred to in [section 58C(1)(b)](../1991/69-resource-management-act-1991.md#DLM7235898) of that Act, if the amendment would make the document inconsistent with the vision and strategy.
+
 (4) Every local authority must—
 
 - (a) review its regional or district plan to see whether it gives effect to the vision and strategy; and
@@ -451,6 +461,12 @@ This Act binds the Crown.
 - (b) decide jointly with the Trust on the final recommendation on whether to make an amendment to a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document, as provided for in [section 46(2)(b)](#DLM2833865); and
 - (c) decide jointly with the Trust on the final recommendation on the content of a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document to be notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991, as provided for in [section 46(2)(c)](#DLM2833865); and
 - (d) discuss with the Trust the potential for the Trust to participate in the decisions on a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document under [clause 10](../1991/69-resource-management-act-1991.md#DLM241242) of Schedule 1 of the Resource Management Act 1991, as provided for in [section 46(2)(d)](#DLM2833865).
+
+<details><summary>Amendment history</summary>
+
+- Section 13(3A): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM2833838"></a>
 
@@ -980,7 +996,7 @@ In working together to develop the joint management agreement, and in working to
   - (i) the potential for review of [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning documents; and
   - (ii) enforcement under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), including criteria for the commencement of prosecutions, applications for enforcement orders, the service of abatement notices, and the service of infringement notices:
 - (c) agree appropriate procedures for reporting back to the Trust on the enforcement action taken by the local authority:
-- (d) discuss and agree the role of the Trust in the 5 yearly review provided for in [section 35(2A)](../1991/69-resource-management-act-1991.md#DLM233009) of the Resource Management Act 1991:
+- (d) discuss and agree the role of the Trust in the 5-yearly review provided for in [section 35(2A)](../1991/69-resource-management-act-1991.md#DLM233009) of the Resource Management Act 1991:
 - (e) discuss the potential for persons nominated by the Trust to participate in enforcement action under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (3) The local authority and the Trust each bears its own costs of complying with this section.
@@ -995,7 +1011,7 @@ In working together to develop the joint management agreement, and in working to
 
 (2) The part of the joint management agreement on preparing, reviewing, changing, or varying a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document must provide—
 
-- (a) that, before the preparation, review, change, or variation commences, the local authority and the Trust must convene a joint working party to discuss and recommend to the local authority––
+- (a) that, before the preparation, review, change, or variation commences, the local authority and the Trust must convene a joint working party to discuss and recommend to the local authority—
   - (i) the process to be adopted for the preparation, review, change, or variation; and
   - (ii) the general form and content of any document to be drafted for the purposes of consultation or notification under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991:
 - (b) that the local authority and the Trust must decide jointly on the final recommendation to the local authority on whether to commence a review of, and whether to make an amendment to, a [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) planning document:
@@ -1019,7 +1035,7 @@ In working together to develop the joint management agreement, and in working to
   - (ii) discharge a contaminant or water into the Waikato River:
   - (iii) discharge a contaminant onto or into land in circumstances that will result in the contaminant entering the Waikato River:
   - (iv) discharge a contaminant onto or into land in circumstances that will result in another contaminant emanating as a result of natural processes from the former contaminant entering the Waikato River:
-  - (v) alter, demolish, erect, extend, place, reconstruct, remove, or use a structure or part of structure in, on, under, or over the bed or banks of the Waikato River:
+  - (v) alter, demolish, erect, extend, place, reconstruct, remove, or use a structure or part of a structure in, on, under, or over the bed or banks of the Waikato River:
   - (vi) drill, excavate, tunnel, or otherwise disturb the bed or banks of the Waikato River:
   - (vii) deposit a substance in, on, or under the bed or banks of the Waikato River:
   - (viii) reclaim or drain the bed of the Waikato River:
@@ -1912,8 +1928,9 @@ In [sections 66 to 80](#DLM2833906),—
 
 In [sections 82 to 84](#DLM1630149),—
 
-- (a) **Huntly Power Station** means the leasehold estate comprised in computer interest register 74694 (South Auckland) including all lessee's fixtures and improvements:
-- (b) **owner** means the registered proprietor of the Huntly Power Station on the date on which this section comes into force.
+**Huntly Power Station** means the leasehold estate comprised in computer interest register 74694 (South Auckland) including all lessee's fixtures and improvements
+
+**owner** means the registered proprietor of the Huntly Power Station on the date on which this section comes into force.
 
 <a id="DLM1630149"></a>
 
@@ -2006,8 +2023,9 @@ In [sections 82 to 84](#DLM1630149),—
 
 In [section 86](#DLM1630157),—
 
-- (a) **owner** means the original proprietor of the licence:
-- (b) **licence** means the existing privilege under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) registered under number 37152.
+**owner** means the original proprietor of the licence
+
+**licence** means the existing privilege under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) registered under number 37152.
 
 <a id="DLM1630157"></a>
 
@@ -3351,6 +3369,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
