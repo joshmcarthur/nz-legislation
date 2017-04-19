@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2016-12-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 December 2016
+**Version as at:** 19 April 2017
 
 **Assent:** 10 June 1996
 
@@ -6140,9 +6140,9 @@ If a notice is published in the *Gazette* under [section 141B](#DLM2914553) or [
 
 (1) Nothing in this Act shall affect the requirements of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) in relation to any organism.
 
-(2) Every person exercising a power or function under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) relating to the storage, use, disposal, or transportation of any hazardous substance shall comply with the provisions of this Act and with regulations and notices of transfer made under this Act.
+(2) *\[Repealed\]*
 
-(3) Nothing in subsection (2) shall prevent any person lawfully imposing more stringent requirements on the storage, use, disposal, or transportation of any hazardous substance than may be required by or under this Act where such requirements are considered necessary by that person for the purposes of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(3) *\[Repealed\]*
 
 (4) Nothing in this Act shall apply to any resource consent, being—
 
@@ -6161,8 +6161,8 @@ where that resource consent was granted before the coming into force of any regu
 
 <details><summary>Amendment history</summary>
 
-- Section 142(2): amended, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
-- Section 142(3): amended, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
+- Section 142(2): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 142(3): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -9607,6 +9607,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
 [Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050700) (LI 2016/299)
 
