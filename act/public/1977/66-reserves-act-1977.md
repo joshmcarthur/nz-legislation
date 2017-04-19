@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 19 April 2017
 
 **Assent:** 23 December 1977
 
@@ -615,7 +615,7 @@ provided that such a notice of intention shall not be necessary where a district
 
 <a id="DLM444484"></a>
 
-#### 15 Exchange of reserves for other land
+#### 15 Minister may authorise exchange of reserves for other land
 
 (1) The Minister may, by notice in the *Gazette*, authorise the exchange of the land comprised in any reserve or any part or parts thereof for any other land to be held for the purposes of that reserve:
 
@@ -623,7 +623,7 @@ provided that this power shall not be exercised with respect to any reserve vest
 
 (2) No such resolution shall be passed before the expiration of 1 month after notice of intention to pass the resolution and calling for objections thereto in writing has been published in 1 or more newspapers circulating in the district of the administering body or, as the case may be, in the district or locality the inhabitants of which benefit from or enjoy the reserve, and until the administering body has considered all such objections received within that period. A copy of the resolution shall be forwarded to the Commissioner for transmission to the Minister, and shall be accompanied by all objections received as aforesaid and the comments of the local authority thereon:
 
-provided that such a notice of intention shall not be necessary where, in order to enable the exchange to be made, a change has been made in an operative district scheme under the Town and Country Planning Act 1977.
+provided that such a notice of intention shall not be necessary where, in order to enable the exchange to be made, a change has been made in an operative district plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 (3) The Minister in the name and on behalf of the Sovereign or the administering body, as the case may require, may do all things necessary to effect any exchange authorised as aforesaid, including the payment of or receipt of any money by way of equality of exchange.
 
@@ -646,7 +646,60 @@ the District Land Registrar shall, on registration of the memorandum of transfer
 
 <details><summary>Amendment history</summary>
 
+- Section 15 heading: amended, on 19 April 2017, by [section 186(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132720) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 15(2) proviso: amended, on 19 April 2017, by [section 186(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132720) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 15(8): inserted, on 25 November 1994, by section 2 of the Reserves Amendment Act 1994 (1994 No 110).
+
+</details>
+
+<a id="DLM7234104"></a>
+
+#### 15AA Administering body may authorise exchange of recreation reserve land for other land
+
+(1) A person may apply to the administering body of a recreation reserve to exchange all or part of the land comprised in the reserve (the **recreation reserve land**) for other land to be held for the same purposes if—
+
+- (a) the application is made jointly—
+  - (i) with an application for a resource consent under [section 88(1) and (1A)](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991 (the **RMA**); or
+  - (ii) with a request for a change to a district plan or a regional plan (including a regional coastal plan) under [section 65(4) and (4A)](../1991/69-resource-management-act-1991.md#DLM233613) or [73(2) and (2A)](../1991/69-resource-management-act-1991.md#DLM233667) of the RMA; and
+- (b) the recreation reserve land is vested in the administering body for the reserve; and
+- (c) the administering body of the reserve is also the relevant local authority under the [RMA](../1991/69-resource-management-act-1991.md#DLM230264).
+
+(2) If an application is made under subsection (1)(a)(i), subsection (4) applies if—
+
+- (a) the application to exchange the recreation reserve land has been—
+  - (i) processed in accordance with [section 88(6)(a)](../1991/69-resource-management-act-1991.md#DLM233858) of the RMA; and
+  - (ii) publicly notified under [section 95A](../1991/69-resource-management-act-1991.md#DLM2416409) of the RMA; and
+- (b) the resource consent—
+  - (i) has been granted; but
+  - (ii) is subject to the granting of the application to exchange the recreation reserve land; and
+- (c) the time allowed under the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) for appeals against the decision to grant the resource consent has expired and any appeals have been determined.
+
+(3) If an application is made under subsection (1)(a)(ii), subsection (4) applies if—
+
+- (a) the application to exchange the recreation reserve land has been—
+  - (i) processed in accordance with [clause 21(5)(a)](../1991/69-resource-management-act-1991.md#DLM241515) of Schedule 1 of the RMA; and
+  - (ii) publicly notified under [clause 26](../1991/69-resource-management-act-1991.md#DLM241530) of Schedule 1 of the RMA; and
+- (b) the plan change—
+  - (i) has been approved by the local authority; but
+  - (ii) is subject to the granting of the application to exchange the recreation reserve land; and
+- (c) the time allowed under the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) for appeals against the decision to change the plan has expired and any appeals have been determined.
+
+(4) If this subsection applies, the administering body must—
+
+- (a) make a decision on the application to exchange the recreation reserve land; and
+- (b) if it decides to grant the application, authorise the exchange of the recreation reserve land by notice in the *Gazette*; and
+- (c) advise the applicant of the decision.
+
+(5) The administering body must not grant the application unless—
+
+- (a) it has had regard to any submissions that were made on the application during the public notification process under the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) and that relate to the exchange; and
+- (b) it considers that the exchange would result in a net benefit for recreation opportunities for the community that uses, benefits from, or enjoys the reserve.
+
+(6) If the administering body authorises the exchange, [section 15(3) to (8)](#DLM444484) applies as if the exchange were an exchange effected under section 15.
+
+<details><summary>Amendment history</summary>
+
+- Section 15AA: inserted, on 19 April 2017, by [section 187](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132721) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -4207,6 +4260,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [Part 2](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669492)
 
 [Reserves Amendment Act 2015](../2015/32-reserves-amendment-act-2015.md#DLM6404702) (2015 No 32)
 
