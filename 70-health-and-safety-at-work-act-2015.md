@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 19 April 2017
 
 **Assent:** 4 September 2015
 
@@ -4549,9 +4549,9 @@ The publication by the regulator of a notice under [section 223(1)](#DLM5977224)
 
 #### 230 Relationship between regulations relating to hazardous substances under this Act and Resource Management Act 1991
 
-(1) A person performing a function or exercising a power under the Resource Management Act 1991 that relates to the use, handling, manufacture, transport, storage, or disposal of any hazardous substance must comply with the provisions of any regulations for work involving hazardous substances made under this Act, except as provided in subsections (2) and (3).
+(1) *\[Repealed\]*
 
-(2) Nothing in subsection (1) prevents any person lawfully imposing more stringent requirements on the use, handling, manufacture, or storage of any hazardous substance than may be required by regulations for work involving hazardous substances made under this Act where those requirements are considered necessary by that person for the purposes of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(2) *\[Repealed\]*
 
 (3) Nothing prescribed in regulations made under this Act for the safe use, handling, manufacture, or storage of hazardous substances applies in relation to any resource consent to which this subsection applies that is—
 
@@ -4562,6 +4562,13 @@ The publication by the regulator of a notice under [section 223(1)](#DLM5977224)
 (4) Subsection (3) applies where the resource consent concerned was granted before the coming into force of any regulations made under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) and until such time as the conditions on the resource consent are reviewed in accordance with [section 128](../1991/69-resource-management-act-1991.md#DLM235230) of the Resource Management Act 1991.
 
 (5) In this section, **resource consent** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 230(1): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 230(2): repealed, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM5977233"></a>
 
@@ -6981,5 +6988,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
