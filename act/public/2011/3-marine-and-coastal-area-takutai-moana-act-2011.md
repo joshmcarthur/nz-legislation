@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 19 April 2017
 
 **Assent:** 31 March 2011
 
@@ -545,7 +545,27 @@ This Act binds the Crown.
 
 (2) For the purposes of this section, a structure is **abandoned** if the regional council with statutory functions in the part of the common marine and coastal area in which the structure is located has, after due inquiry, been unable to ascertain the identity or the whereabouts of the owner of the structure.
 
-(3) Where the ownership of a structure in the common marine and coastal area is uncertain, the regional council must undertake an inquiry under subsection (2) if there is no current resource consent in respect of the structure.
+(3) This subsection and subsections (3A) to (3C) apply—
+
+- (a) if the ownership is uncertain in respect of a structure in a part of the common marine and coastal area for which a regional council has responsibility; and
+- (b) there is no current resource consent in respect of the structure.
+
+(3A) The regional council must—
+
+- (a) undertake an inquiry under subsection (2); or
+- (b) remove the structure under [section 12(7)](../1991/69-resource-management-act-1991.md#DLM231949) of the Resource Management Act 1991.
+
+(3B) The regional council may take action under subsection (3A)(b) if, in the opinion of the council, an inquiry under subsection (2) is not warranted because—
+
+- (a) the structure is likely to have no, or minimal, value to any owner or to the community; and
+- (b) efforts to locate the owner have not been successful, including, as a minimum,—
+  - (i) a search of the relevant records held by the council; and
+  - (ii) a reasonable effort to locate the owner from any contact details in those records.
+
+(3C) A regional council may determine whether to remove a structure, in whole or in part,—
+
+- (a) in accordance with the provisions of the regional coastal plan; or
+- (b) without complying with any conditions in the regional coastal plan or obtaining a resource consent if, in the council’s opinion, any adverse effects of removing the structure would be no more than minor.
 
 (4) Every inquiry under subsection (2) must be undertaken in accordance with regulations made under [section 118](#DLM3213466).
 
@@ -554,6 +574,15 @@ This Act binds the Crown.
 - (a) for any breaches committed, in respect of a structure, before the Crown became the deemed owner of the structure; or
 - (b) for any effects attributable to anything done or omitted, in respect of a structure, before the Crown became the deemed owner of the structure; or
 - (c) to comply with any requirement in respect of the structure that does not relate to a matter of health or safety or to a significant adverse effect on the environment.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(3): replaced, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 19(3A): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 19(3B): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 19(3C): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3597235"></a>
 
@@ -3876,6 +3905,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
