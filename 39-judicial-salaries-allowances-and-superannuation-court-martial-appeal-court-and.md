@@ -10,9 +10,9 @@ gazetted: "2016-03-03"
 
 # Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Court and Court Martial) Determination 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/39-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/39-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/39-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/39/en/2016-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/39-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/39-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/39-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/39/en/2017-04-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2016
+**Version as at:** 20 April 2017
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Court and Court Martial) Determination 2016: expired, on 31 December 2016, by [clause 3](#DLM6739453).
+- Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Court and Court Martial) Determination 2016: revoked (with effect on 1 January 2017), on 20 April 2017 (after expiring on 31 December 2016), by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/80-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md) of the Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Court and Court Martial) Determination 2017 (LI 2017/80).
 
 </details>
 
@@ -203,5 +203,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Court and Court Martial) Determination 2017 (LI 2017/80): [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/80-judicial-salaries-allowances-and-superannuation-court-martial-appeal-court-and.md)
 
 Judicial Salaries, Allowances, and Superannuation (Court Martial Appeal Court and Court Martial) Determination 2016 (LI 2016/39): [clause 3](#DLM6739453)
