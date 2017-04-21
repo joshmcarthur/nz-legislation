@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2017-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 21 April 2017
 
 Jerry Mateparae, Governor-General
 
@@ -1981,6 +1981,32 @@ Every annual report under [regulation 62](#DLM6293193) must contain,—
 
 (4) In this regulation, **relevant period** means a period in respect of which prospective financial information is included in the PDS referred to in subclause (1).
 
+### KiwiSaver fees information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2017, by [regulation 4](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213296) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+
+</details>
+
+<a id="DLM7242848"></a>
+
+#### 64A Information relating to KiwiSaver fees to be published
+
+For the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act, the manager of a KiwiSaver scheme must, on or before the date on which the confirmation information described in [regulation 70(2)](#DLM6293213) is provided to scheme participants, publish on an Internet site maintained by or on behalf of the manager—
+
+- (a) the method used for calculating the approximate total sum of fees referred to in [regulation 70(2)(c)](#DLM6293213); and
+- (b) a description of the information and assumptions used to estimate any fee or charge in accordance with [regulation 70A(2)](#DLM7242828); and
+- (c) if any information relating to fund charges is omitted under [regulation 70A(3)(b)](#DLM7242828) from the confirmation information provided to 1 or more scheme participants, a statement—
+  - (i) specifying the underlying funds for which information is omitted and, if available, the proportion of the specified fund’s net asset value that those underlying funds represent; and
+  - (ii) if known, specifying which types of fund charges are omitted.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64A: inserted, on 21 April 2017, by [regulation 4](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213296) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+
+</details>
+
 ### Confirmation
 
 <a id="DLM6293199"></a>
@@ -2082,16 +2108,106 @@ Every annual report under [regulation 62](#DLM6293193) must contain,—
 
 (2) For the purposes of [section 100(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197) of the Act, a prescribed circumstance is the expiry of an accounting period of the KiwiSaver scheme, superannuation scheme, or workplace savings scheme.
 
-(3) [Regulations 70](#DLM6293213) and [71](#DLM6293215) apply for the purposes of confirmation in the circumstance specified in subclause (2).
+(3) [Regulations 70 to 71](#DLM6293213) apply for the purposes of confirmation in the circumstance specified in subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 69(3): amended, on 21 April 2017, by [regulation 5](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213299) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+
+</details>
 
 <a id="DLM6293213"></a>
 
-#### 70 Confirmation information for KiwiSaver schemes, superannuation schemes, and workplace savings schemes
+#### 70 Confirmation information for KiwiSaver schemes
 
-The confirmation information that must be provided is, in relation to the accounting period that has expired and a particular scheme participant (**A**),—
+(1) This regulation applies to KiwiSaver schemes.
+
+(2) The confirmation information that must be provided is, in relation to the accounting period that has expired and a particular scheme participant (**A**),—
+
+- (a) A’s balance in the scheme at the relevant date and at the end of the period; and
+- (b) the difference, expressed as a dollar amount, between A’s balance in the scheme at the relevant date and at the end of the period (but *see* subclause (3)); and
+- (c) the approximate total sum, expressed as a dollar amount, of the fees charged to A for the period; and
+- (d) the approximate total sum, expressed as a dollar amount (whether positive or negative), of each type of transaction that occurred during the period; and
+- (e) if, in accordance with [regulation 70A(2)E](#DLM7242828), an estimate is used to calculate fees charged to A,—
+  - (i) a statement of the fees or costs that are estimated; and
+  - (ii) an explanatory note stating that an estimate has been used; and
+- (f) if, in accordance with [regulation 70A(3)(b)](#DLM7242828), fund charges charged in respect of underlying funds have been omitted, a statement recording that the manager is unable to determine those fund charges.
+
+(3) For the purposes of subclause (2)(b),—
+
+- (a) the confirmation information must identify the relevant date; and
+- (b) if there is no difference between A’s balance in the scheme at the relevant date and at the end of the accounting period, the confirmation information must include a statement to that effect.
+
+(4) For the purposes of subclause (2)(c), fees must be calculated—
+
+- (a) net of rebates that are paid or payable to the fund; and
+- (b) in accordance with an applicable framework or methodology (if any).
+
+(5) In this regulation,—
+
+**fees** means—
+
+- (a) fund charges; and
+- (b) individual action fees (as defined in [clause 2(1)](#DLM6294178) of Schedule 4); and
+- (c) other charges (as defined in [clause 2(1)](#DLM6294178) of Schedule 4)
+
+**relevant date** means—
+
+- (a) the date on which the accounting period started; or
+- (b) if A became a member of the scheme during the accounting period, the date on which A became a member
+
+**type of transaction**
+
+- (a) means—
+  - (i) contributions to the scheme in respect of A; and
+  - (ii) returns; and
+  - (iii) tax withdrawals or credits; and
+  - (iv) permitted withdrawals (as defined in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006); and
+  - (v) transfers of money into the scheme from another retirement scheme; and
+  - (vi) any other movement of money that results in an increase or decrease to A’s balance in the scheme; but
+- (b) excludes fees charged to A.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70: replaced, on 21 April 2017, by [regulation 6](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213286) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+
+</details>
+
+<a id="DLM7242828"></a>
+
+#### 70A Requirements if fees required as confirmation information cannot be determined
+
+(1) For the purposes of calculating the fund charges, individual action fees, and other charges referred to in [regulation 70](#DLM6293213), the actual figures for fees and costs in the accounting period must be used or, if actual figures are not available (for example, if underlying fund charges are not available), the best estimate of those figures must be used.
+
+(2) If estimates are used, the estimates must be made by the manager on the basis of the information available after the manager has made reasonable endeavours to obtain all relevant information.
+
+(3) If, after the manager has made reasonable endeavours to obtain all relevant information, the manager cannot make a reasonable estimate of the fund charges charged in respect of 1 or more underlying funds because of a lack of information,—
+
+- (a) all known fund charges must be included in the confirmation information; and
+- (b) other fund charges charged in respect of the underlying funds may be omitted from the confirmation information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70A: inserted, on 21 April 2017, by [regulation 6](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213286) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+
+</details>
+
+<a id="DLM7242872"></a>
+
+#### 70B Confirmation information for superannuation schemes and workplace savings schemes
+
+(1) This regulation applies to superannuation schemes and workplace savings schemes.
+
+(2) The confirmation information that must be provided is, in relation to the accounting period that has expired and a particular scheme participant (**A**),—
 
 - (a) A’s balance in the scheme at the start and at the end of the period; and
 - (b) the amount of each type of contribution received by the manager in respect of A during the period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70B: inserted, on 21 April 2017, by [regulation 6](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213286) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+
+</details>
 
 <a id="DLM6293215"></a>
 
@@ -6960,6 +7076,76 @@ During the transitional period, in [section 474(1)(a)](../../../act/public/2013/
 
 </details>
 
+<a id="DLM7242874"></a>
+
+## Part 3 Provisions relating to Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 21 April 2017, by [regulation 7](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213280) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+
+</details>
+
+<a id="DLM7242876"></a>
+
+#### 32 Interpretation
+
+In this Part, **regulations 64A, 70, and 70A** means [regulations 64A](#DLM7242848), [70](#DLM6293213), and [70A](#DLM7242828) of these regulations, as inserted by [regulations 4](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213296) and [6](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213286) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 32: inserted, on 21 April 2017, by [regulation 7](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213280) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+
+</details>
+
+<a id="DLM7242878"></a>
+
+#### 33 Application of regulations 64A, 70, and 70A
+
+(1) [Regulations 64A](#DLM7242848), [70](#DLM6293213), and [70A](#DLM7242828) apply to a KiwiSaver scheme in relation to the following accounting periods of the scheme:
+
+- (a) an accounting period that commenced before, but ends on or after 31 March 2017 (in respect of which confirmation information must be provided not later than 3 months after the expiry of the accounting period):
+- (b) accounting periods that commence on or after 31 March 2017.
+
+(2) Despite subclause (1), [regulations 64A](#DLM7242848), [70](#DLM6293213), and [70A](#DLM7242828) do not apply in relation to an accounting period for which confirmation information was provided in accordance with regulation 70 before the commencement of regulations 64A, 70, and 70A.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 33: inserted, on 21 April 2017, by [regulation 7](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213280) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+
+</details>
+
+<a id="DLM7242880"></a>
+
+#### 34 KiwiSaver schemes may provide alternative information for accounting periods ending before 31 March 2018
+
+(1) This clause applies to a manager of a KiwiSaver scheme in relation to an accounting period that ends before 31 March 2018.
+
+(2) The manager—
+
+- (a) is not required to comply with the requirements in [regulations 64A](#DLM7242848) and [70(2)](#DLM6293213); but
+- (b) if the manager chooses not to comply, the manager must instead, for the purposes of [section 100(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197) of the Act, provide the following confirmation information to each scheme participant:
+  - (i) the confirmation information required by [regulation 70](#DLM6293213), as in force before the commencement of [regulations 64A](#DLM7242848), 70, and [70A](#DLM7242828); and
+  - (ii) the membership fee; and
+  - (iii) the further information described in subclause (3).
+
+(3) The further information is the actual total fund charges for the disclosure year that ended—
+
+- (a) on the date on which the relevant accounting period ended; or
+- (b) most recently before the date on which the relevant accounting period ended.
+
+(4) In this clause,—
+
+**actual total fund charges** means the fund charges, expressed as a percentage of average net asset value, for the funds in which the scheme participant was invested at the end of the disclosure year
+
+**membership fee** means the amount of any fee charged to the scheme participant during the accounting period in respect of the scheme participant’s membership of, or participation in, the scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 34: inserted, on 21 April 2017, by [regulation 7](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213280) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017 (LI 2017/77).
+
+</details>
+
 <a id="DLM6293903"></a>
 
 ## Schedule 2 Debt securities
@@ -9648,7 +9834,7 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 - (c) if a table prepared under any of [clauses 35 to 38](#DLM6294106) includes prospective financial information, prospective financial statements prepared in accordance with FRS-42:
 - (d) if a table prepared under any of [clauses 35 to 38](#DLM6294106) includes interim financial information derived from interim financial statements, those interim financial statements:
 - (e) if a table prepared under any of [clauses 35 to 38](#DLM6294106) includes pro forma financial information, a description of the principal assumptions on which the pro forma financial information contained in the PDS is based:
-- (f) in the case of [clauses 2(1)(b)](#DLM6294133) and [39(i)(ii) and (m)(iv)](#DLM6294115), a reconciliation for the purposes of that provision.
+- (f) in the case of [clauses 2(1)(b)](#DLM6294046) and [39(i)(ii) and (m)(iv)](#DLM6294115), a reconciliation for the purposes of that provision.
 
 (2) For the purposes of subclause (1)(a),—
 
@@ -18726,6 +18912,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017](../2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md#DLM7213288) (LI 2017/77)
 
 [Financial Markets Conduct Amendment Regulations (No 2) 2016](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984945) (LI 2016/249)
 
