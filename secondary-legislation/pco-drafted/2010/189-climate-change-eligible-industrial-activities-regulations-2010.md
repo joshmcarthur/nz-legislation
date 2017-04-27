@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2016-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2017-04-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 October 2016
+**Version as at:** 27 April 2017
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -161,16 +161,18 @@ The allocation factor for electricity used to determine—
 - (d) 10.441, which is the allocative baseline for any 2013 final allocation:
 - (e) 5.136, which is the allocative baseline for any 2014 final allocation:
 - (f) 5.152, which is the allocative baseline for any 2015 final allocation:
-- (g) 5.130, which is the allocative baseline for any 2016 provisional allocation:
-- (h) 5.130, which is the allocative baseline for any 2017 provisional allocation.
+- (g) 5.160, which is the allocative baseline for any 2016 final allocation:
+- (h) 5.130, which is the allocative baseline for any 2017 provisional allocation:
+- (i) 5.130, which is the allocative baseline for any 2018 provisional allocation.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 - Regulation 7(4): replaced, on 3 April 2015, by [regulation 4](../2015/61-climate-change-eligible-industrial-activities-amendment-regulations-2015.md#DLM6415612) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2015 (LI 2015/61).
 - Regulation 7(4)(f): replaced, on 21 April 2016, by [regulation 4](../2016/62-climate-change-eligible-industrial-activities-amendment-regulations-2016.md#DLM6773465) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2016 (LI 2016/62).
-- Regulation 7(4)(g): replaced, on 21 April 2016, by [regulation 4](../2016/62-climate-change-eligible-industrial-activities-amendment-regulations-2016.md#DLM6773465) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2016 (LI 2016/62).
+- Regulation 7(4)(g): replaced, on 27 April 2017, by [regulation 4(1)](../2017/50-climate-change-eligible-industrial-activities-amendment-regulations-2017.md#DLM7177207) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2017 (LI 2017/50).
 - Regulation 7(4)(h): inserted, on 21 April 2016, by [regulation 4](../2016/62-climate-change-eligible-industrial-activities-amendment-regulations-2016.md#DLM6773465) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2016 (LI 2016/62).
+- Regulation 7(4)(i): inserted, on 27 April 2017, by [regulation 4(2)](../2017/50-climate-change-eligible-industrial-activities-amendment-regulations-2017.md#DLM7177207) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2017 (LI 2017/50).
 
 </details>
 
@@ -971,6 +973,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations 2017](../2017/50-climate-change-eligible-industrial-activities-amendment-regulations-2017.md#DLM7177200) (LI 2017/50)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965767) (LI 2016/214)
 
