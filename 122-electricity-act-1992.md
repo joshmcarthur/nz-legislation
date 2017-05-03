@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2017-05-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 3 May 2017
 
 **Assent:** 17 December 1992
 
@@ -963,11 +963,14 @@ Any existing works, lawfully fixed to or lawfully installed over or under any la
 - (a) any repairs and any other activities for the purpose of maintaining, or that have the effect of maintaining, existing works; and
 - (b) the carrying out of any replacement or upgrade of existing works as long as the land will not be injuriously affected as a result of the replacement or upgrade.
 
+(4) Further rights of entry, which concern the use of existing works to deploy and use fibre optic cable for telecommunications purposes, are provided for in the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960) (*see* [sections 155ZR to 155ZZH](../2001/103-telecommunications-act-2001.md#DLM7242729) of that Act).
+
 [1987 No 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 14
 
 <details><summary>Amendment history</summary>
 
 - Section 23(3): added, on 8 August 2001, by [section 10(1)](../2001/40-electricity-amendment-act-2001.md#DLM97431) of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 23(4): inserted, on 3 May 2017, by [section 19(2)](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM7066680) of the Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16).
 
 </details>
 
@@ -8089,6 +8092,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Telecommunications (Property Access and Other Matters) Amendment Act 2017 (2017 No 16): [section 19](../2017/16-telecommunications-property-access-and-other-matters-amendment-act-2017.md#DLM7066680)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
