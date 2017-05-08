@@ -10,7 +10,7 @@ gazetted: "2017-05-11"
 
 # Social Welfare (Reciprocity with Australia) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/86/en/2017-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/86-social-welfare-reciprocity-with-australia-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/86/en/2017-05-08B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Hon Sir William Young, Administrator of the Government
 
@@ -20,7 +20,7 @@ At Wellington this 8th day of May 2017
 
 Present:<br>His Excellency the Administrator of the Government in Council
 
-This order is made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development (made after the Privacy Commissioner had presented to the Minister for Social Development and the Minister of Justice a report on the matters referred to in subsection (2A) of that section).
+This order is made under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Social Development (made after the Privacy Commissioner had presented to the Minister for Social Development and the Minister of Justice a report on the matters referred to in subsection (2A) of that section).
 
 **Order**
 
@@ -84,13 +84,13 @@ There are no transitional, savings, or related provisions relating to this order
 
 <a id="DLM7241739"></a>
 
-## Schedule 2 Agreement on Social Security between the Government of Australia and the Government of New Zealand entered into at Wellington on 8 December 2016
+## Schedule 2 Agreement on Social Security between the Government of New Zealand and the Government of Australia entered into at Wellington on 8 December 2016
 
 [cl 4](#DLM7241750)
 
-The Government of Australia, and
+The Government of New Zealand, and
 
-The Government of New Zealand
+The Government of Australia
 
 Referred to in this Agreement as “the Parties”
 
@@ -224,7 +224,7 @@ Except as provided for in this Agreement, the persons to whom this Agreement app
 - (8.) Except as provided in paragraph 9, a person who is ordinarily resident in Australia is not entitled to receive, or to continue to receive , a supported living payment if the person:
   - (a) reaches pension age under this Agreement; and
   - (b) is entitled to receive New Zealand superannuation or a veteran’s pension, under this Article or otherwise.
-- (10.) A person who is ordinarily resident in Australia and is married, in a civil union, or in a de facto relationship, is not entitled to receive, or continue to receive, a supported living payment if both the person and his or her spouse or partner have reached pension age.
+- (9.) A person who is ordinarily resident in Australia and is married, in a civil union, or in a de facto relationship, is not entitled to receive, or continue to receive, a supported living payment if both the person and his or her spouse or partner have reached pension age.
 
 <a id="DLM7241775"></a>
 
@@ -254,14 +254,14 @@ Except as provided for in this Agreement, the persons to whom this Agreement app
 
 - (1.) Except as provided in paragraph 3, where a person in Australia is entitled to receive New Zealand superannuation or a veteran’s pension under Article 6, the amount of that benefit shall be calculated in accordance with the following formula:
 
-  number of whole months New Zealand working age residence × maximum benefit rate<br>540 hours
+  number of whole months New Zealand working age residence × maximum benefit rate<br>540
 
   subject to the following provisions:
 
   - (a) all periods of working age residence in New Zealand shall be aggregated;
   - (b) the maximum benefit rate shall be:
-    - (i) in the case of a single person, the maximum rate of benefit (less a percentage agreed in writing from time to time by the competent authorities and published in the New Zealand *Gazette*) payable under the social security law of New Zealand to a single person who is not living alone; and
-    - (ii) in the case of a person who is married, in a civil union or in a de facto relationship, the maximum rate of benefit (less a percentage agreed in writing from time to time by the competent authorities and published in the New Zealand *Gazette*) payable under the social security law of New Zealand to a person who is married, in a civil union or in a de facto relationship whose spouse also qualifies for New Zealand superannuation or a veteran’s pension in his or her own right;
+    - (i) in the case of a single person, the maximum rate of benefit (less a percentage agreed in writing from time to time by the competent authorities and published in the New Zealand Gazette) payable under the social security law of New Zealand to a single person who is not living alone; and
+    - (ii) in the case of a person who is married, in a civil union or in a de facto relationship, the maximum rate of benefit (less a percentage agreed in writing from time to time by the competent authorities and published in the New Zealand Gazette) payable under the social security law of New Zealand to a person who is married, in a civil union or in a de facto relationship whose spouse also qualifies for New Zealand superannuation or a veteran’s pension in his or her own right;
   - (c) in no case shall the rate of benefit exceed 100% of the maximum benefit rate as defined in subparagraph (b);
   - (d) except for a third country pension taken into account under subparagraph (e), or as provided for in paragraph 3 of this Article, no account shall be taken of any benefit that is payable under the social security law of Australia; and
   - (e) no account shall be taken of any third country pension that is payable under the legislation of a third country unless paragraph 2 applies.
@@ -273,15 +273,15 @@ Except as provided for in this Agreement, the persons to whom this Agreement app
 #### Article 10 Rate of New Zealand Supported Living Payment in Australia
 
 - (1.) Except as provided in paragraph 2, when a person in Australia is entitled to receive New Zealand supported living payment under Article 6, the amount of that benefit shall be calculated in accordance with the following formula:
-- number of whole months of
 
-  New Zealand working age residence × maximum benefit rate<br>Y
+  number of whole months of New Zealand working age residence × maximum benefit rate<br>Y
 
-- Where ‘Y’ equals the aggregate of the periods of working age residence in Australia and New Zealand at the date of severe disablement and subject to the following provisions:
+  Where ‘Y’ equals the aggregate of the periods of working age residence in Australia and New Zealand at the date of severe disablement and subject to the following provisions:
+
   - (a) all periods of working age residence in New Zealand shall be aggregated;
   - (b) the maximum benefit rate shall be:
-    - (i) in the case of a single person, the maximum rate (less a percentage agreed in writing from time to time by the competent authorities and published in the New Zealand *Gazette*) of benefit that the person would be entitled to receive under the social security law of New Zealand before any abatement on account of income;
-    - (ii) in the case of a person who is married, in a civil union or in a de facto relationship, the maximum rate (less a percentage agreed in writing from time to time by the competent authorities and published in the New Zealand *Gazette*) of benefit that the person would be entitled to receive under the social security laws of New Zealand before any abatement on account of income;
+    - (i) in the case of a single person, the maximum rate (less a percentage agreed in writing from time to time by the competent authorities and published in the New Zealand Gazette) of benefit that the person would be entitled to receive under the social security law of New Zealand before any abatement on account of income;
+    - (ii) in the case of a person who is married, in a civil union or in a de facto relationship, the maximum rate (less a percentage agreed in writing from time to time by the competent authorities and published in the New Zealand Gazette) of benefit that the person would be entitled to receive under the social security laws of New Zealand before any abatement on account of income;
   - (c) in no case shall the rate of benefit exceed 100% of the maximum benefit rate as defined in subparagraph (b);
   - (d) except for a third country pension taken into account under subparagraph (e), or as provided in paragraph 2, no account shall be taken of any benefit that is payable under the social security law of Australia; and
   - (e) no account shall be taken of any third country pension if that person is a permanent resident of Australia.
@@ -335,43 +335,15 @@ Except as provided for in this Agreement, the persons to whom this Agreement app
   - (a) a New Zealand benefit or benefits; and/or
   - (b) any third country pension;
 - then each of them shall be deemed, for the purpose of this Article and for the social security law of Australia, to receive one half of either the amount of that benefit or the total of both of those benefits, as the case may be.
-- (5.)
-  - (a) Where an age pension is payable, by virtue of this Agreement or otherwise, to a person who is present long term in New Zealand and who has less than 10 years as a New Zealand resident, then the rate of that age pension shall be determined (subject to paragraph 1) in accordance with the following formula:
 
-    |  |  |
-    | --- | --- |
-    | A = (540 − Z) | × R |
-    | 540 |  |
-
-    where,
-
-    *A =* rate payable.
-
-    *Z =* period in months of working age residence in New Zealand.
-
-    *R =* the rate that would have been payable if that person had been in Australia and was qualified under the social security law of Australia to receive age pension.
-
-  - (b) Where an age pension is payable, by virtue of this agreement or otherwise, to a person who is present long term in New Zealand and who has more than 10 years as a New Zealand resident, then the rate of age pension shall be determined (subject to paragraph 1) in accordance with the following formula:
-
-    |  |  |
-    | --- | --- |
-    | A = | W × R |
-    |  | 540 |
-
-    where,
-
-    *A =* rate payable.
-
-    *Z =* period in months of working age residence in Australia with a minimum period of 12 months.
-
-    *R =* the rate that would have been payable if that person had been in Australia and was qualified under the social security law of Australia to receive age pension.
+|  |  |  |
+| --- | --- | --- |
+| 5. | (a) | Where an age pension is payable, by virtue of this Agreement or otherwise, to a person who is present long term in New Zealand and who has less than 10 years as a New Zealand resident, then the rate of that age pension shall be determined (subject to paragraph 1) in accordance with the following formula:<br>A = (540 − Z) × R<br> 540<br>where,<br>*A =* rate payable.<br>*Z =* period in months of working age residence in New Zealand.<br>*R =* the rate that would have been payable if that person had been in Australia and was qualified under the social security law of Australia to receive age pension. |
+|  | (b) | Where an age pension is payable, by virtue of this agreement or otherwise, to a person who is present long term in New Zealand and who has more than 10 years as a New Zealand resident, then the rate of age pension shall be determined (subject to paragraph 1) in accordance with the following formula:<br>A = W × R<br> 540<br>where,<br>*A =* rate payable.<br>*W =* period in months of working age residence in Australia with a minimum period of 12 months.<br>*R =* the rate that would have been payable if that person had been in Australia and was qualified under the social security law of Australia to receive age pension. |
 
 - (6.) Subject to paragraph 1, where a disability support pension is payable, by virtue of this Agreement or otherwise, to a person who is present long term in New Zealand, that pension shall be determined in accordance with the following formula:
 
-  |  |  |
-  | --- | --- |
-  | A = | L × R |
-  |  | N + L |
+  A = L × R<br> N + L
 
   where,
 
@@ -455,7 +427,7 @@ Except as provided for in this Agreement, the persons to whom this Agreement app
 #### Article 18 Exchange of Information
 
 - (1.) The competent authorities shall advise each other:
-  - (a) of laws that amend, supplement or replace the legislation of their respective Parties for the application of this Agreement, promptly after the first mentioned laws are made;
+  - (a) of laws that amend, supplement or replace the legislation of their respective Parties for the application of this Agreement, promptly after the first-mentioned laws are made;
   - (b) directly of internal action to implement this Agreement and any administrative arrangements made for its implementation; and
   - (c) of any technical problems encountered when applying the provisions of this Agreement or of any administrative arrangements made for its implementation.
 - (2.) The competent institutions shall supply each other with any information in their possession or that they are lawfully able to obtain that may assist with verification of the country or countries in which an applicant for benefit to which this Agreement applies has acquired periods of working age residence and each competent institution shall supply that information in the manner specified in the administrative arrangements made pursuant to Article 21. The information supplied may include information that identifies any person, including the person’s name, date of birth, sex, passport number, country of citizenship, the date or dates on which the person arrived or departed from Australia or New Zealand, and information identifying the aircraft or ship on which he or she arrived or departed, as the case may be.
@@ -489,15 +461,15 @@ Except as provided for in this Agreement, the persons to whom this Agreement app
 
 - (3) Where:
   - (a) it appears that a person who is entitled to the payment of a benefit by one of the Parties might also be entitled to the payment of a benefit by the other Party, in either case whether by virtue of this Agreement or otherwise;
-  - (b) the amount of the benefit that might be paid by that other Party would affect the amount of the benefit payable by the first mentioned Party; and
+  - (b) the amount of the benefit that might be paid by that other Party would affect the amount of the benefit payable by the first-mentioned Party; and
   - (c) the amount that could be due in respect of the benefit by that other Party, whether by virtue of this Agreement or otherwise, is likely to include an adjustment for arrears of that benefit.
   - then:
-    - (i) that other Party shall, if the first mentioned Party so requests, pay the amount of those arrears to the first mentioned Party; and
-    - (ii) the first mentioned Party may deduct from the amount of those arrears any excess amount of the benefit paid by it and shall pay any balance remaining to that person.
+    - (i) that other Party shall, if the first-mentioned Party so requests, pay the amount of those arrears to the first-mentioned Party; and
+    - (ii) the first-mentioned Party may deduct from the amount of those arrears any excess amount of the benefit paid by it and shall pay any balance remaining to that person.
 
 **Recovery by instalment or lump sum**
 
-- (4.) Where an amount paid by one of the Parties to a person in respect of a benefit exceeds the amount, if any, that was properly payable, whether by virtue of this Agreement or otherwise, in respect of that benefit, the competent institution of that other Party shall, if requested by the other competent institution to do so, and in accordance with this Article, deduct amounts totalling the excess payment referred to from the regular payments due in respect of the last mentioned benefit.
+- (4.) Where an amount paid by one of the Parties to a person in respect of a benefit exceeds the amount, if any, that was properly payable, whether by virtue of this Agreement or otherwise, in respect of that benefit, the competent institution of that other Party shall, if requested by the other competent institution to do so, and in accordance with this Article, deduct amounts totalling the excess payment referred to from the regular payments due in respect of the last-mentioned benefit.
 - (5.) The amount of an excess payment referred to in paragraph 3 shall be the amount determined by the competent institution of the Party by whom the excess payment was made.
 - (6.) The rate of deductions to be made in accordance with paragraph 4 from the amount due in respect of a benefit, and any incidental or related matters, shall be determined by the competent institution of the Party to whom the debt relates, in accordance with the social security law or administrative practice of that Party.
 - (7.) The competent institution that is making deductions or is about to make deductions under paragraph 4 shall also accept any regular or lump sum payment from the person concerned for the purposes of repaying the excess benefit received by that person.
@@ -579,11 +551,11 @@ The Schedule of this Agreement is an integral part of this Agreement.
 
 IN WITNESS WHEREOF, the undersigned, being duly authorised thereto by their respective Governments, have signed this Agreement.
 
-DONE in two copies in the English language at Wellington on this eighth day of December 2016.
+DONE in two copies in the English language at Wellington on this 8th day of December 2016.
 
-For the Government of Australia
+For the Government of New Zealand<br>Hon Anne Tolley<br>Minister for Social Development
 
-For the Government of New Zealand
+For the Government of Australia<br>His Excellency Peter Woolcott<br>High Commissioner to New Zealand
 
 <a id="DLM7241908"></a>
 
@@ -629,7 +601,7 @@ For the Government of New Zealand
       - (A.) has been exhausted or has expired; or
       - (B.) if there is no time limit for the exercise of any such right, has not been exercised, or has been exercised and the review or appeal has been finally determined; and
     - (iii.) that may be lawfully recovered under the laws of that country; and
-    - (iv.) that may be lawfully recovered under the laws of that country; and
+    - (iv.) that was first found or determined to be owing less than 5 years prior to the date that the request for assistance is made, except as provided in clause 2;
   - (b.) when providing assistance to recover any social security debt of a Party, the Party giving the assistance is not required to:
     - (i.) give priority to the recovery of social security debts of the other Party; and
     - (ii.) take any measures for recovery not provided for under the laws relating to the recovery of debts of that Party;
