@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Carriers' Information Obligations) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/238/en/2015-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/238/en/2017-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2015
+**Version as at:** 8 May 2017
 
 Anand Satyanand, Governor-General
 
@@ -104,19 +104,56 @@ These regulations come into force at 2 am on 29 November 2010.
 
 (2) The information is the following information about every person who intended to board the craft for the purpose of travelling to New Zealand, whether or not he or she did in fact board the craft:
 
-- (a) where the person booked the intended travel:
-- (b) on what date the person booked the intended travel:
-- (c) with whom, if anyone, the person intended to travel:
-- (d) with whom a person has previously travelled:
-- (e) whether or not the person paid for his or her own intended travel, and the manner of payment:
-- (f) the person's travel movements before the intended travel:
-- (g) whether the route of the person's previous travel has changed from the way that he or she originally booked the travel and, if so, in what way:
-- (h) whether the person failed to undertake intended travel on a previous occasion:
-- (i) whether the person has checked baggage.
+- (a) any information prescribed under [regulation 4(2)](#DLM3143408):
+- (b) the person’s full name:
+- (c) all contact details for the person, including (but not limited to) telephone numbers and all contact, destination, and email addresses:
+- (d) where, on what date, and with whom the person’s intended travel was booked:
+- (e) the name, location, and contact details of any travel or booking agent and agency who booked the intended travel for the person, including (but not limited to) the travel or booking agent’s or agency’s identifiers (for example, any International Air Transport Association (**IATA**) codes):
+- (f) the date on which the person intends or intended to travel:
+- (g) all details of the person’s travel itinerary, including (but not limited to) all transport segments before and after the intended travel:
+- (h) whether the date or any route or segment of the person’s travel itinerary was changed, or whether any route or segment of the itinerary was cancelled or the person failed to undertake that travel, and the dates and details relating to any change or cancellation:
+- (i) with whom, if anyone, the person intends or intended to travel, including the name of any travel group:
+- (j) whether the travel itinerary of a person with whom the person intends or intended to travel has changed, and the dates and details relating to any change:
+- (k) whether the person paid for their own intended travel, and the form and manner of payment:
+- (l) information related to the payment for the intended travel, including (but not limited to) the name on any credit card used, the credit card details, the billing address, any breakdown of payment details, and the Internet Protocol address for the computer used to make the payment:
+- (m) the date or dates on which all tickets for the person’s intended travel were issued:
+- (n) the person’s ticketing information, including (but not limited to) ticket class or type, ticket numbers, whether a ticket was reissued or upgraded, ticketing agent details, and ticketing location:
+- (o) the person’s frequent flyer number, type, and status:
+- (p) the person’s travel class type for the intended travel:
+- (q) the name of the carrier or person in charge of the craft on which the person intends or intended to travel, the flight number of the craft, and the details of any other carrier operating a code-share flight with that flight:
+- (r) whether the person has checked baggage for the intended travel and, if so, the number of checked items and the details about each item, including (but not limited to) their weight, identification numbers, pooled baggage status, boarding point, and destination:
+- (s) the seat number allocated to the person for the intended travel and the details relating to any change to the seat allocation, including (but not limited to) the date on which a change was made:
+- (t) the details about the person’s travel status for the intended travel, including (but not limited to) standby or staff status and timing and sequence of check-in and boarding:
+- (u) all service information, including (but not limited to) whether the person has made any service requests for the intended travel and, if so, the details of those requests:
+- (v) any changes made to any of the information that is specified in this regulation after the intended travel was booked:
+- (w) a description of the location of the information about the person that is specified in this regulation (including, if applicable, any electronic address for the information).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6(1): replaced, on 6 June 2015, by [section 64(2)](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM5655115) of the Immigration Amendment Act 2015 (2015 No 48).
+- Regulation 6(2)(a): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(b): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(c): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(d): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(e): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(f): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(g): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(h): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(i): replaced, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(j): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(k): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(l): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(m): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(n): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(o): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(p): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(q): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(r): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(s): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(t): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(u): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(v): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
+- Regulation 6(2)(w): inserted, on 8 May 2017, by [regulation 4](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7105202) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2017 (LI 2017/53).
 
 </details>
 
@@ -152,6 +189,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Carriers' Information Obligations) Amendment Regulations 2017](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7170000) (LI 2017/53)
 
 [Immigration (Carriers' Information Obligations) Amendment Regulations 2015](../2015/231-immigration-carriers-information-obligations-amendment-regulations-2015.md#DLM6595100) (LI 2015/231)
 
