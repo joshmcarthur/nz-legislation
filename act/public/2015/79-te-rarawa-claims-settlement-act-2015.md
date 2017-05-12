@@ -9,13 +9,21 @@ assent: "2015-09-22"
 
 # Te Rarawa Claims Settlement Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/79/en/2015-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/79/en/2017-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 May 2017
 
 **Former title:** Te Hiku Claims Settlement Bill
 
 **Assent:** 22 September 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -4442,6 +4450,88 @@ where—
 
 (2) If this section applies, the distribution must be disregarded for the purposes of [section HF 8](../2007/97-income-tax-act-2007.md#DLM1517489) of the Income Tax Act 2007.
 
+<a id="DLM7258800"></a>
+
+### Subpart 6 Te Rūnanga o Te Rarawa to become mandated iwi organisation
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6: inserted, on 12 May 2017, by [section 15](../2017/18-maori-purposes-act-2017.md#DLM6982908) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7258801"></a>
+
+#### 232 Interpretation
+
+In this subpart, unless the context otherwise requires—
+
+**charitable trust** means the charitable trust of Te Rarawa, Te Runanga o Te Rarawa, with the registered number CC37801
+
+**Te Rūnanga o Te Rarawa** has the meaning given in [section 12](#DLM6577219).
+
+<details><summary>Amendment history</summary>
+
+- Section 232: inserted, on 12 May 2017, by [section 15](../2017/18-maori-purposes-act-2017.md#DLM6982908) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7258806"></a>
+
+#### 233 Recognition of new mandated iwi organisation
+
+(1) Te Rūnanga o Te Rarawa is the mandated iwi organisation for Te Rarawa (listed as Te Rarawa in [Schedule 3](../2004/78-maori-fisheries-act-2004.md#DLM313653) of the Maori Fisheries Act 2004), in place of the charitable trust, as if Te Rūnanga o Te Rarawa were recognised as the mandated iwi organisation under [section 13(1)](../2004/78-maori-fisheries-act-2004.md#DLM312053) of that Act.
+
+(2) Te Waka Pūpuri Pūtea Limited is the asset-holding company of Te Rūnanga o Te Rarawa.
+
+(3) Subsections (1) and (2) are deemed to have taken effect on and from the commencement of this Act.
+
+(4) However, any reference in the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) to the date on which the mandated iwi organisation is recognised must be treated as a reference to the date on which the first mandated iwi organisation for Te Rarawa was recognised.
+
+(5) On and from the commencement of this Act until the commencement of this section, Te Rūnanga o Te Rarawa is deemed to have—
+
+- (a) met the criteria in [section 14](../2004/78-maori-fisheries-act-2004.md#DLM312054) of the Maori Fisheries Act 2004 for continuing recognition as a mandated iwi organisation; and
+- (b) satisfied [section 12(1)(d)](../2004/78-maori-fisheries-act-2004.md#DLM312052) of the Maori Fisheries Act 2004.
+
+(6) To avoid doubt, on and from the commencement of this section, Te Rūnanga o Te Rarawa must—
+
+- (a) meet the criteria in [section 14](../2004/78-maori-fisheries-act-2004.md#DLM312054) of the Maori Fisheries Act 2004 for continuing recognition as a mandated iwi organisation; and
+- (b) satisfy [section 12(1)(d)](../2004/78-maori-fisheries-act-2004.md#DLM312052) of the Maori Fisheries Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 233: inserted, on 12 May 2017, by [section 15](../2017/18-maori-purposes-act-2017.md#DLM6982908) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7258807"></a>
+
+#### 234 Certain effects of recognition of new mandated iwi organisation
+
+(1) Any registered coastline entitlement held by the charitable trust immediately before the commencement of this Act is to be treated as a registered coastline entitlement held by Te Rūnanga o Te Rarawa.
+
+(2) Any coastline claim, agreement, or written statement of the charitable trust made under [Part 1 of Schedule 6](../2004/78-maori-fisheries-act-2004.md#DLM1969416) of the Maori Fisheries Act 2004 before the commencement of this Act is to be treated as a coastline claim, agreement, or written statement of Te Rūnanga o Te Rarawa.
+
+(3) Subsections (1) and (2) are deemed to have taken effect on and from the commencement of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 234: inserted, on 12 May 2017, by [section 15](../2017/18-maori-purposes-act-2017.md#DLM6982908) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7258808"></a>
+
+#### 235 Functions of Te Ohu Kai Moana Trustee Limited
+
+Te Ohu Kai Moana Trustee Limited must, in accordance with the Maori Fisheries Act 2004 (with any necessary modifications), take all actions required to provide administratively for the matters set out in [sections 233(1) to (3)](#DLM7258806) and [234](#DLM7258807), including making the appropriate changes to the iwi register.
+
+<details><summary>Amendment history</summary>
+
+- Section 235: inserted, on 12 May 2017, by [section 15](../2017/18-maori-purposes-act-2017.md#DLM6982908) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
 <a id="DLM6578134"></a>
 
 ## Schedule 1 Hapū
@@ -5319,10 +5409,20 @@ Despite [clause 1](#DLM6578220), a notice given in accordance with subclause (1)
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Legislative history**
+**Reprints notes**
 
-2015-09-08 Divided from Te Hiku Claims Settlement Bill (Bill 201–2), third reading
+### 1 General
 
-2015-09-22 Royal assent
+This is a reprint of the Te Rarawa Claims Settlement Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Ministry of Justice.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Māori Purposes Act 2017 (2017 No 18): [Part 3](../2017/18-maori-purposes-act-2017.md#DLM6982905)
