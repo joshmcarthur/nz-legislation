@@ -1,5 +1,5 @@
 ---
-title: "Maori Purposes Act 1991"
+title: "Māori Purposes (Wi Pere Trust) Act 1991"
 work: "act/public/1991/38"
 number: "1991 No 38"
 assent: "1991-06-20"
@@ -7,182 +7,2229 @@ assent: "1991-06-20"
 
 <a id="DLM229597"></a>
 
-# Maori Purposes Act 1991
+# Māori Purposes (Wi Pere Trust) Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/38-maori-purposes-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/38-maori-purposes-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/38-maori-purposes-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/38/en/2002-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/38-maori-purposes-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/38-maori-purposes-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/38-maori-purposes-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/38/en/2017-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2002
+**Version as at:** 12 May 2017
+
+**Former title:** Maori Purposes Act 1991
 
 **Assent:** 20 June 1991
 
 **Commencement:** 20 June 1991
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Te Puni Kōkiri.
 
-An Act to amend the law relating to the Wi Pere Trust
+<details><summary>Amendment history</summary>
+
+- Act name: amended, on 12 May 2017, by [section 5(1)(a)](../2017/18-maori-purposes-act-2017.md#DLM6532224) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 12 May 2017, by [section 4](../2017/18-maori-purposes-act-2017.md#DLM6532223) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
 
 <a id="DLM229802"></a>
 
-#### 1 Short Title
+#### 1 Title
 
-This Act may be cited as the Maori Purposes Act 1991.
+This Act is the Māori Purposes (Wi Pere Trust) Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 1 heading: amended, on 12 May 2017, by [section 5(2)](../2017/18-maori-purposes-act-2017.md#DLM6532224) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 1: amended, on 12 May 2017, by [section 5(3)](../2017/18-maori-purposes-act-2017.md#DLM6532224) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261503"></a>
+
+## Part 1 Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: inserted, on 12 May 2017, by [section 6](../2017/18-maori-purposes-act-2017.md#DLM6532225) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
 
 <a id="DLM229803"></a>
 
 #### 2 Wi Pere Trust
 
-Whereas by deed dated 14 April 1899 (in this section called the trust deed), made between Wi Pere, Arapera Pere, Hetekia Pere, Moanaroa Pere, Riria Mauaranui, and Riripeti Rangikohera (together in the trust deed and in this section referred to as the assignors) of the one part and Walter George Foster of the other part, certain real and personal property in the Poverty Bay District was transferred to Walter George Foster upon the trusts declared in the trust deed: And whereas by Order in Council dated 9 January 1909 His Excellency the Governor, by virtue of the powers vested in him by section 47 of the Maori Land Claims Adjustment and Laws Amendment Act 1907, removed Walter George Foster as trustee under the trust deed, appointed in his place Henry Cheetham Jackson and Hetekia te Kani Pere as trustees, and declared fresh trusts in respect of the residue of the real and personal property then remaining subject to the trust: And whereas Hetekia te Kani Pere died on or about 21 March 1925, and Henry Cheetham Jackson died on or about 7 April 1925: And whereas by deed dated 1 August 1925 Moanaroa Pere, the then sole survivor of the assignors, in exercise of the powers conferred upon him by the trust deed, appointed himself and Charles Alfred Smith and Heathcote Beetham Williams (together in this section referred to as the former trustees) to be trustees in place of Henry Cheetham Jackson and Hetekia te Kani Pere, and that appointment was approved by His Excellency the Governor-General by writing endorsed upon the deed of appointment: And whereas Moanaroa Pere died on or about 3 February 1935: And whereas, each of the other two former trustees having expressed a desire to resign as trustee, His Excellency the Governor-General, by Order in Council dated 2 March 1938, removed them from office and appointed Owen Neil Campbell, Rongowhakaata Halbert, and Harold Walter Symes to be trustees of the trust: And whereas, by [section 15](../1938/23-native-purposes-act-1938.md#DLM226773) of the Maori Purposes Act 1938, new trusts were declared in respect of the real and personal property then remaining subject to the trust, further powers were conferred upon the trustees, and certain provision was made for the administration of the trusts and the release and discharge of certain former trustees: And whereas, since the passing of that Act, various people have been appointed from time to time as trustees of the trust, namely, Francis Herbert Bull, Robert Graham Dobson, Turuki Pere, Iho-O-Te-Rangi Halbert, Rangiwahipu Arapeta (otherwise known as Rangiwahipu Halbert), Thomas Smiler, Nonoi Haronga (otherwise known as Te Nonoikura or Hinemanuhiri Haronga), and Anthony Halbert, the last 3 being the holders of that office at the time of the enactment of this section: And whereas Nonoi Haronga wishes to retire from the office of trustee and it has been agreed that she should do so and be replaced by her son Alan Parekura Torohina Haronga: And whereas it is expedient, having regard to the intentions express or implied and contained in the trust deed, that new trusts should be declared in respect of the residue of the real and personal property now remaining subject to the trust, and that further powers should be conferred on the trustees, and that provision should be made for the administration of the trusts and the release and discharge of the former trustees as follows: Be it therefore enacted as follows:
+Whereas by deed dated 14 April 1899 (in this section called the trust deed), made between Wi Pere, Arapera Pere, Hetekia Pere, Moanaroa Pere, Riria Mauaranui, and Riripeti Rangikohera (together in the trust deed and in this section referred to as the assignors) of the one part and Walter George Foster of the other part, certain real and personal property in the Poverty Bay District was transferred to Walter George Foster upon the trusts declared in the trust deed: And whereas by Order in Council dated 9 January 1909 His Excellency the Governor, by virtue of the powers vested in him by section 47 of the Maori Land Claims Adjustment and Laws Amendment Act 1907, removed Walter George Foster as trustee under the trust deed, appointed in his place Henry Cheetham Jackson and Hetekia te Kani Pere as trustees, and declared fresh trusts in respect of the residue of the real and personal property then remaining subject to the trust: And whereas Hetekia te Kani Pere died on or about 21 March 1925, and Henry Cheetham Jackson died on or about 7 April 1925: And whereas by deed dated 1 August 1925 Moanaroa Pere, the then sole survivor of the assignors, in exercise of the powers conferred upon him by the trust deed, appointed himself and Charles Alfred Smith and Heathcote Beetham Williams (together in this section referred to as the former trustees) to be trustees in place of Henry Cheetham Jackson and Hetekia te Kani Pere, and that appointment was approved by His Excellency the Governor-General by writing endorsed upon the deed of appointment: And whereas Moanaroa Pere died on or about 3 February 1935: And whereas, each of the other two former trustees having expressed a desire to resign as trustee, His Excellency the Governor-General, by Order in Council dated 2 March 1938, removed them from office and appointed Owen Neil Campbell, Rongowhakaata Halbert, and Harold Walter Symes to be trustees of the trust: And whereas, by [section 15](../1938/23-native-purposes-act-1938.md#DLM226773) of the Maori Purposes Act 1938, new trusts were declared in respect of the real and personal property then remaining subject to the trust, further powers were conferred upon the trustees, and certain provision was made for the administration of the trusts and the release and discharge of certain former trustees: And whereas, since the passing of that Act, various people have been appointed from time to time as trustees of the trust, namely, Francis Herbert Bull, Robert Graham Dobson, Turuki Pere, Iho-O-Te-Rangi Halbert, Rangiwahipu Arapeta (otherwise known as Rangiwahipu Halbert), Thomas Smiler, Nonoi Haronga (otherwise known as Te Nonoikura or Hinemanuhiri Haronga), Anthony Halbert, Albert Horsfall, Alan Parekura Torohina Haronga, Henare Kingi Lardelli, Trudy Vivienne Daisy Meredith, Kingi Winiata Smiler, and Hector John Pere, the last 5 being the trustees of the trust on the day on which the [Māori Purposes Act 2017](../2017/18-maori-purposes-act-2017.md#DLM6532206) is enacted: Now the trust wishes to restructure itself and appoint a trust board to oversee the governance of the trust.
 
-- (1) The trust created as recited in the preamble and known as the Wi Pere Trust shall continue to exist, and the trust property shall comprise all the real and personal property that, at the passing of this Act, is vested in the trustees for the time being, and shall include any real or personal property that may, after the commencement of this Act, be acquired by the trustees for the purposes of the trust.
-- (2) There shall be 5 trustees of the trust.
-- (3) The first trustees of the trust after the passing of this Act shall be—
-  - (a) Thomas Smiler and Anthony Halbert; and
-  - (b) Alan Parekura Torohina Haronga; and
-  - (c) 2 other trustees appointed by the Minister of Maori Affairs on the recommendation of the persons named in paragraphs (a) and (b).
-- (4) The first trustees shall hold office for a period of 3 years beginning with the date of the commencement of this Act.
-- (5) The trustees of the trust (other than the first trustees) shall be appointed by the Minister on the recommendation of the retiring trustees, and shall hold office for a term of 3 years beginning with the date of their appointments.
-- (6) Every trustee shall be eligible, on the expiry of his or her term of office, to be reappointed.
-- (6A) Despite subsection (5), where the term of office of a trustee expires, that trustee, unless sooner vacating office or being removed from office under subsection (7) or subsection (8), continues to hold office by virtue of the appointment for the expired term until—
-  - (a) the trustee is reappointed; or
-  - (b) a successor to the trustee is appointed.
-- (7) The Minister may at any time, by notice in writing signed by the Minister and addressed to the trustee, remove a trustee from office for misconduct or neglect of duty proved to the satisfaction of the Minister.
-- (8) Any trustee may at any time resign by notice in writing signed by the trustee and addressed to the Minister.
-- (9) Where, because of the death, resignation, or removal of any trustee, there are for the time being fewer than 5 trustees, the remaining trustees may exercise all the powers conferred on the trustees by this section as if there were no such vacancy in the office of trustee.
-- (10) Every trustee shall have the same rights and powers as he or she would have had if he or she had been appointed by order of the Maori Land Court and not under this section.
-- (11) There shall be paid to each trustee, out of the trust estate,—
-  - (a) such salary and other remuneration as shall be determined by the trustees with the approval of the Maori Land Court; and
-  - (b) such travelling expenses and allowances as shall be determined by the trustees with the approval of the Minister.
-- (12) Subject to subsection (14), the trustees shall have all such powers as are conferred on trustees generally by [Parts 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 and as are reasonably necessary to enable the trustees to carry out their duties.
-- (13) All freehold land vested in the trustees and for the time being forming part of the trust property shall be deemed to be and at all times and for all purposes to have been Maori freehold land within the meaning of the Maori Affairs Act 1953.
-- (14) Any sale of land for the time being forming part of the trust property shall require confirmation by the Maori Land Court; and for that purpose sections 224 to 232 of the Maori Affairs Act 1953 shall apply with any necessary modifications.
-- (15) No person lending money on the security of the trust property shall be concerned to inquire as to the necessity for the loan, or as to the application by the trustees of the money raised by the loan; and every such security executed by the trustees shall be as valid and effectual for the protection of the mortgagee and his or her assigns as if the trustees had been entitled in their own right to the land or other property comprised in the security; and in any such security, a power of sale on default may be granted.
-- (16) In respect of the trust property vested in the trustees, the Maori Land Court may from time to time, on the application of the trustees or of the beneficiaries,—
-  - (a) settle the lists of the beneficiaries in the trust property or any part of the trust property; and
-  - (b) determine the relative interests of the beneficiaries; and
-  - (c) appoint successors to any deceased beneficiaries; and
-  - (d) appoint trustees for any beneficiary under disability; and
-  - (e) generally exercise jurisdiction so far as the equitable estate of the beneficiaries is concerned.
-- (17) The trustees may from time to time set aside any part of the land comprised in the trust property and allow any beneficiary or beneficiaries of the trust to use it, whether for the purpose of papakainga or otherwise, upon such terms and subject to such conditions as the trustees think fit.
-- (18) The Maori Land Court may from time to time, upon application by all the trustees, order that any part of the land comprised in the trust property and not for the time being subject to any mortgage be transferred to any beneficiary or beneficiaries of the trust, upon such terms and subject to such conditions as the court thinks fit, for the purpose of providing a residential building site or sites for the beneficiary or beneficiaries freed and discharged from the trust.
-- (19) The trustees may from time to time, out of the trust estate, purchase the interest of any beneficiary who wishes to dispose of it, and deal with that interest in any of the following ways:
-  - (a) cancel the interest, so that the shares of the other beneficiaries shall be increased proportionately; or
-  - (b) resell the interest to any other beneficiary; or
-  - (c) retain the interest until such time as any other beneficiary is willing to buy it at a fair price.
-- (20) Subject to subsections (19) and (21), no beneficiary of the trust shall be capable of disposing of his or her interest in the trust property (whether by way of sale, mortgage, assignment, or otherwise), or in the rents, profits, or other income derived from that property, or in any money borrowed upon the security of that property.
-- (21) Notwithstanding the other provisions of this section or of any other Act, for the purposes of succession to an interest in the trust property the following provisions shall apply:
-  - (a) a beneficiary of the trust may dispose of his or her interest by will only to a person who belongs to any 1 or more of the following classes:
-    - (i) children and remoter issue of the beneficiary:
-    - (ii) any other persons who would be entitled, in accordance with section 76A of the Maori Affairs Amendment Act 1967, to succeed to the interest if the beneficiary died intestate:
-    - (iii) any other persons who are related by blood to Wi Pere:
-    - (iv) trustees of persons referred to in any of subparagraphs (i) to (iii):
-  - (b) succession to the interests of a beneficiary of the trust who dies intestate shall be in accordance with section 76A of the Maori Affairs Amendment Act 1967:
-  - (c) a person who is—
-    - (i) the spouse of a beneficiary; or
-    - (ii) the child or a remoter issue of a beneficiary by adoption,—
-
-    shall not be entitled to succeed to any interest in the trust greater than a life interest:
-
-  - (d) the Maori Land Court may, in accordance with the provisions of section 213 of the Maori Affairs Act 1953, make orders under that section vesting the whole or any part of the interest of any beneficiary in any person who belongs to any class of persons described in paragraph (a); and the provisions of sections 213 and 214 of that Act shall apply with any necessary modifications.
-- (22) Nothing in the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) shall apply in respect of interests in the trust estate.
-- (23) The disposition whether by operation of law or otherwise of the interest of a beneficiary in any land comprised in the trust property, whether so expressed or not, shall be deemed to include a disposition of that beneficiary's corresponding interest in all other property comprised in the trust; but no beneficiary shall be capable of disposing of that other property separately.
-- (24) The trustees shall cause to be made up to 30 June in each year a statement of financial position and a statement of accounts setting forth all receipts and payments and income and expenditure of the trustees.
-- (25) The statement of financial position and statement shall be audited by a person to be approved by the Minister, and shall be submitted to the Minister as soon as possible after the audit is completed.
-- (26) Every beneficiary shall be entitled at all reasonable times to inspect and take copies of the accounts, and, at the beneficiary's own expense, to be supplied with copies of the accounts or extracts from them.
-- (27) The former trustees and their respective estates and effects are hereby released and discharged from all actions, claims, and demands for or in respect of any act, matter, or thing done, omitted, or suffered by them or any of them as trustees in good faith under the trust deed, or arising out of the administration of the trust property.
+- (1) *\[Repealed\]*
+- (2) *\[Repealed\]*
+- (3) *\[Repealed\]*
+- (4) *\[Repealed\]*
+- (5) *\[Repealed\]*
+- (6) *\[Repealed\]*
+- (6A) *\[Repealed\]*
+- (7) *\[Repealed\]*
+- (8) *\[Repealed\]*
+- (9) *\[Repealed\]*
+- (10) *\[Repealed\]*
+- (11) *\[Repealed\]*
+- (12) *\[Repealed\]*
+- (13) *\[Repealed\]*
+- (14) *\[Repealed\]*
+- (15) *\[Repealed\]*
+- (16) *\[Repealed\]*
+- (17) *\[Repealed\]*
+- (18) *\[Repealed\]*
+- (19) *\[Repealed\]*
+- (20) *\[Repealed\]*
+- (21) *\[Repealed\]*
+- (22) *\[Repealed\]*
+- (23) *\[Repealed\]*
+- (24) *\[Repealed\]*
+- (25) *\[Repealed\]*
+- (26) *\[Repealed\]*
+- (27) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 2(6A): inserted, on 11 April 2001, by [section 3(1)](../2001/12-maori-purposes-act-1991-amendment-act-2001.md#DLM90113) of the Maori Purposes Act 1991 Amendment Act 2001 (2001 No 12).
-- Section 2(12): amended (with effect on 20 June 1991), on 9 June 1994, by [section 2](../1994/3-maori-purposes-wi-pere-trust-act-1994.md#DLM328964) of the Maori Purposes (Wi Pere Trust) Act 1994 (1994 No 3).
-- Section 2(22): amended, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
-- Section 2(24): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 2(25): amended, on 1 October 1997, pursuant to [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 2 preamble: amended, on 12 May 2017, by [section 7(1)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(1): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(2): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(3): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(4): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(5): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(6): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(6A): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(7): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(8): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(9): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(10): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(11): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(12): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(13): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(14): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(15): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(16): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(17): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(18): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(19): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(20): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(21): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(22): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(23): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(24): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(25): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(26): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 2(27): repealed, on 12 May 2017, by [section 7(2)](../2017/18-maori-purposes-act-2017.md#DLM6532227) of the Māori Purposes Act 2017 (2017 No 18).
 
 </details>
 
-<a id="DLM229808"></a>
+<a id="DLM7261535"></a>
 
-#### 3 Repeals
+#### 3 Interpretation
 
-The following enactments are hereby repealed:
+In this Act, unless the context otherwise requires,—
 
-- (a), (b) *Amendment(s) incorporated in the Act(s)*.
+**1993 Act** means [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
 
-**Maori Purposes Act 1991 Amendment Act 2001**
+**beneficial interest** has the meaning given to it in [section 18](#DLM7261599)
 
-2001-04-10
+**beneficiary** means a beneficiary of the trust who has succeeded to a beneficial interest, but does not include a discretionary beneficiary
 
-see section 2
+**child**, in relation to a person, includes an adopted child or a tamaiti whāngai of the person
 
-#### 1 Title
+**constitution** means the constitution required by [section 15](#DLM7261593)
 
-(1) This Act is the [Maori Purposes Act 1991 Amendment Act 2001](../2001/12-maori-purposes-act-1991-amendment-act-2001.md#DLM90107).
+**court** means the Māori Land Court
 
-(2) In this Act, the Maori Purposes Act 1991 is called “the principal Act”.
+**descendant**, in relation to a person (the **ancestor**), means a person descended from the ancestor, including by legal adoption or whāngai
 
-#### 2 Commencement
+**discretionary beneficiary** means—
 
-This Act comes into force on the day after the date on which it receives the Royal assent.
+- (a) a spouse of a beneficiary; or
+- (b) a child of a beneficiary, if that child is also a lineal descendant of Wi Pere; or
+- (c) any person who can succeed to an interest of a beneficiary under this Act
 
-#### 3 Wi Pere Trust
+**former trustees** means the persons holding office as trustees of the trust immediately before the commencement of this section
 
-(1) *Amendment(s) incorporated in the Act(s)*.
+**general land** has the same meaning given to General land in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of the 1993 Act
 
-(2) Section 2(6A) of the principal Act (as inserted by subsection (1) of this section) has effect, and is deemed always to have had effect, in relation to every trustee whose term of office expired before the commencement of this Act as if that subsection had been in force at the expiration of his or her term of office.
+**lineal descendant of Wi Pere** means a person who is a direct descendant of Wi Pere by blood
 
-**Notes**
+**Māori freehold land** has the same meaning given to Maori freehold land in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of the 1993 Act
+
+**member** means a member of the trust board
+
+**spouse** means—
+
+- (a) a husband or wife by legal marriage; or
+- (b) a partner to a de facto relationship (as defined in [section 2D](../1976/166-matrimonial-property-act-1976.md#DLM441113) of the Property (Relationships) Act 1976); or
+- (c) a partner to a civil union solemnised under the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384); but
+- (d) does not include a person referred to in paragraphs (a) to (c) if—
+  - (i) the marriage, relationship, or union in question is a relationship of short duration (as defined in [section 2E](../1976/166-matrimonial-property-act-1976.md#DLM441117) of the Property (Relationships) Act 1976); or
+  - (ii) a separation order or separation agreement is in force in respect of the marriage, union, or relationship
+
+**trust** means the Wi Pere Trust referred to in [section 4(1)](#DLM7261574)
+
+**trust board** means the Wi Pere Trust Board established by [section 6](#DLM7261577)
+
+**trust property** means all real and personal property that is held by the trust board from time to time.
+
+<details><summary>Amendment history</summary>
+
+- Section 3: replaced, on 12 May 2017, by [section 8](../2017/18-maori-purposes-act-2017.md#DLM6532228) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261572"></a>
+
+## Part 2 Continuation of trust and establishment of trust board
+
+<details><summary>Amendment history</summary>
+
+- Part 2: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+### Continuation of trust
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261574"></a>
+
+#### 4 Trust continues
+
+(1) The trust created as recited in the preamble to [section 2](#DLM229803) and known as the Wi Pere Trust continues to exist.
+
+(2) On the commencement of this section, each beneficiary holds the beneficial interest in the trust property that he or she held immediately before that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Section 4: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261575"></a>
+
+#### 5 Trust subject to Trustee Act 1956 and jurisdiction of High Court
+
+(1) The [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) applies to the trust but subject to the provisions of this Act and the constitution.
+
+(2) The High Court has jurisdiction to determine any dispute relating to the administration and governance of the trust.
+
+(3) To avoid doubt, the Māori Land Court has no jurisdiction to determine any dispute relating to the administration and governance of the trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 5: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+### Establishment of trust board
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261577"></a>
+
+#### 6 Establishment of Wi Pere Trust Board
+
+(1) This section establishes the Wi Pere Trust Board.
+
+(2) The trust board is a body corporate with perpetual succession.
+
+(3) Except as provided in this Act, the trust board has and may exercise—
+
+- (a) all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity; and
+- (b) the power to do any other thing it is authorised or required to do—
+  - (i) by this Act; or
+  - (ii) by the constitution; or
+  - (iii) by the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other enactment; or
+  - (iv) by any rule of law.
+
+(4) The trust board may not exercise any of its rights, powers, or privileges except for the purpose of performing its function.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261578"></a>
+
+#### 7 First members of trust board
+
+(1) The former trustees are the first members of the trust board.
+
+(2) The former trustees and any preceding trustees are released and discharged from all actions, claims, and demands for or in respect of any act, matter, or thing done, omitted, or suffered by them or any of them as trustees in good faith arising out of the administration of the trust property before the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 7: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261579"></a>
+
+#### 8 Trust board succeeds to rights and liabilities of former trustees in relation to trust
+
+(1) On the commencement of this section,—
+
+- (a) the trust board succeeds to the rights and liabilities of the former trustees in relation to the affairs of the trust; and
+- (b) those rights and liabilities are enforceable by and against the trust board and are not enforceable by and against the former trustees.
+
+(2) For the purposes of this section, but without limitation, **rights and liabilities** includes—
+
+- (a) rights and liabilities arising under any contract, agreement, arrangement, or process validly and properly entered into by the former trustees:
+- (b) rights and liabilities under any enactment:
+- (c) rights and liabilities under any order of a court or other tribunal:
+- (d) status as parties to any legal proceeding:
+- (e) liability to taxation, penalties, and local body rates and fees.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261581"></a>
+
+#### 9 Transfer of trust property to trust board
+
+(1) On the commencement of this section, all real and personal property, including the land listed in [Schedules 2](#DLM7262604) and [3](#DLM7262606), held by the former trustees for the purposes of the trust vests in the trust board without the need for an instrument of transfer.
+
+(2) The Registrar-General of Land must, as soon as practicable,—
+
+- (a) register the trust board as the proprietor of the fee simple estate in the land that vests in it under subsection (1); and
+- (b) record any entry on the relevant computer freehold registers for that land, and do anything else necessary to give effect to the vesting of that land in the trust board.
+
+(3) The Registrar of the Māori Land Court must ensure that the records of the court are amended to reflect the changes made under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 9: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261582"></a>
+
+#### 10 Tax
+
+(1) This section applies for the purpose of the Inland Revenue Acts.
+
+(2) On the commencement of this section,—
+
+- (a) the trust board is deemed to be the same person as the former trustees; and
+- (b) everything done by the former trustees before the assets and liabilities and voting interests and market value interests become the trust board’s is deemed to have been done by the trust board on the date on which it was done by the former trustees; and
+- (c) income derived or expenditure incurred by the former trustees before the assets and liabilities become the trust board’s does not become income derived or expenditure incurred by the trust board just because the assets and liabilities become the trust board’s.
+
+(3) The establishment of the trust board and the transfer of trust property to the trust board does not interrupt the voting interests and market value interests—
+
+- (a) of any subsidiaries beneficially owned by the trust; or
+- (b) of the new trust board in relation to its use of tax losses of the trust.
+
+(4) In this section,—
+
+- (a) **assets and liabilities** means the assets and liabilities of the former trustees in relation to the trust; and
+- (b) **Inland Revenue Acts** has the meaning given to it by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994; and
+- (c) **voting interests and market value interests** means the voting interests and market value interests held by the former trustees in relation to the trust; and
+- (d) terms used that are not defined in this Act but are defined in the Inland Revenue Acts have the meanings given to them by those Acts.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261586"></a>
+
+#### 11 Trust board holds property on trust for purpose of trust
+
+The trust board holds the trust property on trust for the purpose of the trust; that is, to receive, hold, manage, and administer the trust property for the benefit and advancement of the beneficiaries, and at the sole discretion of the board, for the benefit of the discretionary beneficiaries.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261587"></a>
+
+#### 12 Trust not subject to rule against perpetuities
+
+The trust is not subject to any enactment or rule of law that restricts the period for which a trust may run.
+
+1993 No 4 [s 235](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292124)
+
+<details><summary>Amendment history</summary>
+
+- Section 12: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+### Trust board
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261589"></a>
+
+#### 13 Function and powers of trust board
+
+(1) The function of the trust board is to hold and manage the trust property.
+
+(2) The trust board must perform its function by exercising its powers in accordance with—
+
+- (a) this Act; and
+- (b) the constitution; and
+- (c) the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other enactment; and
+- (d) any rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261590"></a>
+
+#### 14 Members of trust board not personally liable
+
+(1) A member is not personally liable for his or her acts or omissions as a member unless the act or omission involves dishonesty, wilful breach of trust, or lack of good faith.
+
+(2) A member (**member A**) is not personally liable for acts or omissions of any other member in that person's capacity as member of the trust board unless—
+
+- (a) the act or omission involves dishonesty, wilful breach of trust, or lack of good faith; and
+- (b) member A knew, or should have known, of the dishonesty, wilful breach of trust, or lack of good faith.
+
+(3) The trust board must not indemnify, or directly or indirectly effect insurance for, a member or an employee of the trust board for—
+
+- (a) liability for any act or omission that involves dishonesty, wilful breach of trust, or lack of good faith in his or her capacity as a member or employee of the trust board; or
+- (b) costs incurred by that member or employee in defending any claim or proceeding relating to a liability referred to in paragraph (a), unless judgment is given in his or her favour, or he or she is acquitted, or the claim or proceeding is discontinued.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+### Constitution
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261593"></a>
+
+#### 15 Trust board must have constitution
+
+(1) The trust board must have a constitution.
+
+(2) On the commencement of this section, the first constitution of the trust board is the constitution set out in [Schedule 1](#DLM7262098), but nothing in this Act precludes the subsequent amendment or replacement of the first constitution.
+
+(3) The constitution must include the following matters as a minimum:
+
+- (a) the procedure for electing members:
+- (b) the composition of the trust board:
+- (c) the term of office of members:
+- (d) the resignation and removal of members:
+- (e) the disclosure of members' interests, and how any conflicts of interest must be managed:
+- (f) remuneration of members and payment of expenses:
+- (g) arrangements for meetings of beneficiaries and for voting:
+- (h) provision for beneficiaries to inspect the constitution, the register of beneficial interests, and financial statements:
+- (i) dispute resolution procedures:
+- (j) how the constitution may be varied:
+- (k) the circumstances in which the trust board may indemnify or insure members and employees of the trust board.
+
+(4) The constitution may include—
+
+- (a) the trust board's duties and powers concerning the holding and management of trust property; and
+- (b) any other matter.
+
+(5) However,—
+
+- (a) the constitution must be consistent with this Act; and
+- (b) if there is an inconsistency between the constitution and this Act, this Act prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+### Financial statements and audit
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261595"></a>
+
+#### 16 Preparation of financial statements
+
+(1) The trust board must prepare financial statements for the trust for each accounting period in accordance with the requirements of the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802).
+
+(2) The financial statements must be prepared no later than 5 months after the end of the accounting period to which they relate.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261596"></a>
+
+#### 17 Audit requirements
+
+(1) The trust board must—
+
+- (a) have the trust’s financial statements for each accounting period audited by a qualified auditor; and
+- (b) obtain the auditor's report on the financial statements; and
+- (c) provide the audited financial statements and the auditor's report to the beneficiaries in accordance with the constitution.
+
+(2) In subsection (1), **qualified auditor** has the same meaning as in [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261598"></a>
+
+## Part 3 Beneficial interests in trust property
+
+<details><summary>Amendment history</summary>
+
+- Part 3: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7261599"></a>
+
+#### 18 Meaning of beneficial interest
+
+In this Act, **beneficial interest** means, in relation to trust property, the undivided beneficial interest of a beneficiary in the Māori freehold land vested in the board for the purpose of the trust, and includes that beneficiary's corresponding undivided interest in all other trust property comprised in the trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262001"></a>
+
+#### 19 Manner of holding beneficial interest
+
+(1) A beneficiary may hold his or her beneficial interest only—
+
+- (a) in his or her personal capacity; or
+- (b) through a trust.
+
+(2) [Sections 22 to 26](#DLM7262005), which relate to the disposal of a beneficial interest, apply whether the beneficial interest is held in the beneficiary’s personal capacity or through a trust.
+
+(3) The holding of a beneficial interest through a trust is no bar to succession to that interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262002"></a>
+
+#### 20 Register of beneficial interests in trust property
+
+The trust board must maintain a register that records—
+
+- (a) each beneficiary's beneficial interest; and
+- (b) each beneficiary's beneficial interest as a proportion of the total beneficial interests of all beneficiaries; and
+- (c) all changes to each beneficiary's beneficial interest; and
+- (d) the capacity in which a beneficiary holds his or her beneficial interest, that is,—
+  - (i) in his or her personal capacity; or
+  - (ii) through a trust; and
+- (e) the interest of each person who inherits a life interest in the trust property under [section 24](#DLM7262007) or [25](#DLM7262008); and
+- (f) all orders made by the Māori Land Court that relate to Māori freehold land that is trust property.
+
+<details><summary>Amendment history</summary>
+
+- Section 20: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262003"></a>
+
+#### 21 Notification of changes affecting register
+
+(1) The trust board must notify the Registrar of the Māori Land Court of any change made in the register of beneficial interests in trust property.
+
+(2) The Registrar of the Māori Land Court must notify the trust board of any order of the court that affects the information held in the register of beneficial interests in trust property.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+### Disposal of beneficial interest
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262005"></a>
+
+#### 22 Restrictions on disposal of beneficial interest
+
+(1) A beneficial interest in trust property may not be disposed of except—
+
+- (a) by transfer to a trust through which the beneficiary holds the beneficial interest in accordance with [section 19(1)(b)](#DLM7262001); or
+- (b) by sale to the trust board under [section 23](#DLM7262006) (trust board may purchase beneficial interest); or
+- (c) by gift by will, in accordance with [section 24](#DLM7262007) (disposal of beneficial interest under beneficiary's will); or
+- (d) on intestacy, in accordance with [section 25](#DLM7262008) (disposal of beneficial interest if beneficiary dies intestate); or
+- (e) by gift during the beneficiary’s lifetime, in accordance with [section 26](#DLM7262014) (disposal of beneficial interest by way of gift during beneficiary’s lifetime); or
+- (f) by operation of law.
+
+(2) A beneficial interest may not be split on disposition between the beneficial interest in Māori freehold land and the corresponding beneficial interest in other trust property; that is, the disposition of a beneficial interest in trust property necessarily comprises both the beneficial interest in Māori freehold land and the corresponding beneficial interest in other trust property.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262006"></a>
+
+#### 23 Trust board may purchase beneficial interest
+
+(1) The trust board may purchase the beneficial interest of a beneficiary who wishes to dispose of that interest.
+
+(2) If the trust board purchases the beneficial interest of a beneficiary, the trust board may—
+
+- (a) cancel the interest, and increase the shares of the other beneficiaries proportionately; or
+- (b) resell the interest to any other beneficiary at a price agreed between the trust board and the purchasing beneficiary; or
+- (c) retain the interest until resale under paragraph (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 23: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262007"></a>
+
+#### 24 Disposal of beneficial interest under beneficiary's will
+
+(1) A beneficiary may gift by will his or her beneficial interest only to—
+
+- (a) a lineal descendant of Wi Pere:
+- (b) the beneficiary's spouse who is not also a lineal descendant of Wi Pere, but only to the extent of a life interest in the beneficial interest:
+- (c) a child or further descendant of the beneficiary who is not also a lineal descendant of Wi Pere, but only to the extent of a life interest in the beneficial interest:
+- (d) a trustee of a person referred to in paragraph (a):
+- (e) a trustee of a person referred to in paragraph (b) or (c), but only to the extent of a life interest in the beneficial interest.
+
+(2) To the extent that a provision in a beneficiary’s will purports to dispose of the beneficiary’s beneficial interest in breach of the requirements of subsection (1),—
+
+- (a) the provision is void; and
+- (b) succession to the beneficial interest must be determined under [section 25](#DLM7262008).
+
+(3) Subsection (2) applies regardless of whether the will was made before or after this section came into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 24: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262008"></a>
+
+#### 25 Disposal of beneficial interest if beneficiary dies intestate
+
+If a beneficiary dies intestate or if [section 24(2)](#DLM7262007) applies, succession to the beneficiary’s beneficial interest is determined as follows:
+
+| **Person or people who survive beneficiary** |  | **Who succeeds to beneficial interest** |
+| --- | --- | --- |
+| 1 | Surviving spouse | - (1) The spouse succeeds to an interest in the beneficial interest, but that interest ends on the earliest of—<br>- (a) the date that the spouse surrenders his or her interest in writing; and<br>- (b) the date that the spouse remarries or enters into a civil union or de facto relationship; and<br>- (c) the spouse’s death.<br>- (2) On the extinguishment of the spouse’s interest, the beneficial interest is distributed in accordance with items 2 to 4. |
+| 2 | Descendants; no surviving spouse or surviving spouse’s interest has been extinguished | - (1) The beneficiary’s children succeed to the beneficial interest in equal portions unless paragraph (2) applies.<br>- (2) If 1 or more of the beneficiary’s children died before the beneficiary but left descendants who survived the beneficiary,—<br>- (a) the beneficial interest is divided into equal portions, the number of portions being the number of surviving children plus the number of children who died before the beneficiary but left descendants who survived the beneficiary; and<br>- (b) the surviving children each succeed to a portion; and<br>- (c) a portion is allocated to each child who died before the beneficiary but left descendants who survived the beneficiary and succession to that portion is determined by applying paragraphs (1) and (2) of this item as if the child were a beneficiary and the portion were the child’s beneficial interest.<br>- (3) If a child or descendant who is not a lineal descendant of Wi Pere succeeds to the beneficial interest, the child or descendant succeeds only to a life interest in the beneficial interest. At the extinguishment of that life interest, the reversionary interest in the beneficial interest is succeeded to by the person or people who—<br>- (a) are entitled to succeed to the interest under items 2 to 4; and<br>- (b) are lineal descendants of Wi Pere. |
+| 3 | Siblings; no descendants; no surviving spouse or surviving spouse’s interest has been extinguished | - (1) The beneficiary’s siblings succeed to the beneficial interest in equal portions unless paragraph (2) applies.<br>- (2) If 1 or more of the beneficiary’s siblings died before the beneficiary but left qualifying descendants,—<br>- (a) the beneficial interest is divided into equal portions, the number of portions being the number of surviving siblings plus the number of siblings who died before the beneficiary but left qualifying descendants; and<br>- (b) the surviving siblings each succeed to a portion; and<br>- (c) a portion is allocated to each sibling who died before the beneficiary but left qualifying descendants and succession to that portion is determined by applying paragraphs (1) and (2) of item 2 as if the sibling were a beneficiary and the portion were that sibling’s beneficial interest, except that only lineal descendants of Wi Pere may succeed to the beneficial interest.<br>- (3) In this item,—<br>**qualifying descendant** means a person who—<br>- (a) is a child or descendant of a sibling of the beneficiary; and<br>- (b) survived the beneficiary; and<br>- (c) is a lineal descendant of Wi Pere<br>**sibling**—<br>- (a) includes half-siblings; but<br>- (b) excludes siblings and half-siblings that are not also lineal descendants of Wi Pere. |
+| 4 | No siblings; no descendants; no surviving spouse or surviving spouse’s interest has been extinguished | The beneficiary’s closest living relative or relatives who are lineal descendants of Wi Pere succeed to the beneficial interest in equal portions. |
+
+<details><summary>Amendment history</summary>
+
+- Section 25: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262014"></a>
+
+#### 26 Disposal of beneficial interest by way of gift during beneficiary's lifetime
+
+(1) A beneficiary may transfer his or her beneficial interest by way of gift during the beneficiary's lifetime if—
+
+- (a) the transferee is a lineal descendant of Wi Pere; and
+- (b) the transferor has applied to the trust board for approval of the transfer; and
+- (c) the trust board has approved the transfer.
+
+(2) The transfer of a beneficial interest under this section has no effect unless and until it is registered in the register of beneficial interests.
+
+(3) The trust board may refuse to approve a transfer, but must not unreasonably withhold approval.
+
+<details><summary>Amendment history</summary>
+
+- Section 26: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262015"></a>
+
+#### 27 Māori Land Court may determine who is lineal descendant of Wi Pere
+
+(1) This section applies if there is a dispute as to whether a person is a lineal descendant of Wi Pere and the trust board has been unable to resolve the dispute.
+
+(2) On the application of any interested person, the Māori Land Court may make an order determining whether a person is a lineal descendant of Wi Pere.
+
+(3) In exercising its jurisdiction under this section, the primary objective of the Māori Land Court is to give effect to this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 27: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+### Administration of beneficial interests
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262017"></a>
+
+#### 28 Trust board may adjust beneficial interests
+
+The trust board may increase or decrease a beneficiary's beneficial interest in trust property, provided that—
+
+- (a) the beneficial interest of each beneficiary as a proportion of the total beneficial interests of all beneficiaries remains unchanged; and
+- (b) the increase or decrease is made solely for the ease of the trust board's administration of the trust register.
+
+<details><summary>Amendment history</summary>
+
+- Section 28: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262019"></a>
+
+#### 29 Property (Relationships) Act 1976 does not apply
+
+The [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) does not apply to a beneficial interest in trust property.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262020"></a>
+
+## Part 4 Land held by trust board
+
+<details><summary>Amendment history</summary>
+
+- Part 4: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262021"></a>
+
+### Subpart 1 General land
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262022"></a>
+
+#### 30 Land that is general land
+
+(1) For the purposes of classification of land under the 1993 Act and for the purposes of this Act, the land listed in [Schedule 2](#DLM7262604) is, on the commencement of this section, general land.
+
+(2) The Registrar-General of Land must, as soon as practicable, update the relevant computer freehold register to reflect the changes to the status of the land listed in [Schedule 2](#DLM7262604).
+
+(3) The Registrar of the Māori Land Court must ensure that the records of the court are amended to reflect the changes to the status of the land listed in [Schedule 2](#DLM7262604).
+
+<details><summary>Amendment history</summary>
+
+- Section 30: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262023"></a>
+
+#### 31 Application of 1993 Act to general land excluded
+
+(1) The provisions of the 1993 Act do not apply in respect of general land that is trust property, except for the purpose of classifying land as general land or Māori freehold land (*see* [section 34](#DLM7262029)).
+
+(2) To avoid doubt, the fact that general land is trust property does not make it general land owned by Māori for the purposes of the 1993 Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 31: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262024"></a>
+
+### Subpart 2 Māori freehold land
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262025"></a>
+
+#### 32 Land that is Māori freehold land
+
+(1) For the purposes of the 1993 Act and this Act, the land listed in [Schedule 3](#DLM7262606) continues, on the commencement of this section, to be Māori freehold land.
+
+(2) The Registrar-General of Land must, as soon as practicable, update the relevant computer freehold register to reflect the status of the land listed in [Schedule 3](#DLM7262606).
+
+(3) The Registrar of the Māori Land Court must ensure that the records of the court are amended to reflect the status of the land listed in [Schedule 3](#DLM7262606).
+
+<details><summary>Amendment history</summary>
+
+- Section 32: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262026"></a>
+
+#### 33 Application of 1993 Act to Māori freehold land modified
+
+(1) The provisions of the 1993 Act that are capable of applying in relation to Māori freehold land that is trust property apply or do not apply to that land as set out in [Schedule 4](#DLM7262608), but subject to—
+
+- (a) the modifications and exclusions set out in this Act; and
+- (b) any other necessary modifications.
+
+(2) In the event of any inconsistency between this Act and the 1993 Act not already provided for, the provisions of this Act prevail.
+
+(3) A reference in this Act to a provision of the 1993 Act that is modified by [Schedule 4](#DLM7262608) is a reference to that provision as modified.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262027"></a>
+
+### Subpart 3 Role of Māori Land Court in relation to land that is trust property
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+### General land
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262029"></a>
+
+#### 34 Jurisdiction of Māori Land Court excluded
+
+The Māori Land Court has no jurisdiction to hear any matter relating to general land that is trust property, except that it may make—
+
+- (a) a status order under [section 133](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291294) or [135](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291299) of the 1993 Act; and
+- (b) a vesting order under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of the 1993 Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 34: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+### Māori freehold land
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262031"></a>
+
+#### 35 General objectives of Māori Land Court
+
+(1) In exercising its jurisdiction and powers under the 1993 Act and under this Act in relation to Māori freehold land that is trust property, the primary objective of the Māori Land Court is to give effect to—
+
+- (a) this Act; and
+- (b) the constitution.
+
+(2) In applying subsection (1), the Māori Land Court must also seek to promote and assist in—
+
+- (a) the retention of the land by the trust board; and
+- (b) the effective use, management, and development of the land by or on behalf of the trust board.
+
+1993 No 4 [s 17(1), (2)(a), (b)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290547)
+
+<details><summary>Amendment history</summary>
+
+- Section 35: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262032"></a>
+
+#### 36 General jurisdiction of Māori Land Court
+
+Subject to the specific provisions of this Act, the Māori Land Court has the following jurisdiction in relation to Māori freehold land that is trust property:
+
+- (a) to hear and determine any claim, whether at law or in equity, to the ownership or possession of the land, or to any right, title, estate, or interest in the land, or in the proceeds of the alienation of any such right, title, estate, or interest:
+- (b) to determine the relative interests of the owners in common, whether at law or in equity, of the land:
+- (c) to hear and determine any claim to recover damages for trespass or any other injury to the land:
+- (d) to hear and determine any proceeding founded on contract or on tort where the debt, demand, or damage relates to the land:
+- (e) to determine, for the purposes of any proceedings in the court or for any other purpose, whether any specified person is a Māori or the descendant of a Māori:
+- (f) to determine whether any land or interest in land to which [section 8A](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) or [8HB](../1975/114-treaty-of-waitangi-act-1975.md#DLM435597) of the Treaty of Waitangi Act 1975 applies should, under [section 338](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292881) of the 1993 Act, be set aside as a reservation:
+- (g) to determine, for the purposes of any proceedings in the court or for any other purpose, whether any specified land is or is not Māori customary land or Māori freehold land or general land owned by Māori or general land or Crown land.
+
+1993 No 4 [s 18(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290548)
+
+<details><summary>Amendment history</summary>
+
+- Section 36: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262033"></a>
+
+#### 37 Other jurisdiction of Māori Land Court
+
+Subject to the specific provisions of this Act, the Māori Land Court may, for Māori freehold land that is trust property, and on the application of the trust board or a beneficiary,—
+
+- (a) settle the lists of the beneficiaries in the land or any part of the land; and
+- (b) appoint successors to a deceased beneficiary; and
+- (c) appoint a trustee for a beneficiary under disability; and
+- (d) make an order under a section of this Act that confers jurisdiction on the Māori Land Court; and
+- (e) generally exercise jurisdiction so far as the equitable estate of the beneficiaries is concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 37: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262034"></a>
+
+### Subpart 4 Alienation or other disposition of land by trust board
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262035"></a>
+
+#### 38 Alienation of Māori freehold land
+
+(1) The trust board has the capacity to alienate Māori freehold land that is trust property if—
+
+- (a) the alienation would be permitted by [sections 147](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291513), [147A](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291520), and [150A](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291531) of the 1993 Act if the trust were constituted under [Part 12](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291869) of the 1993 Act; or
+- (b) the alienation is permitted by [section 33](#DLM7262026), [39](#DLM7262037), or [40](#DLM7262038).
+
+(2) [Section 159](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291563) of the 1993 Act does not apply to the alienation of land under subsection (1).
+
+(3) In this section, **alienation**, in relation to Māori freehold land that is trust property, has the same meaning as in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of the 1993 Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 38: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262037"></a>
+
+#### 39 Setting land aside for use by beneficiary
+
+The trust board may from time to time set aside any part of the land that is trust property and allow any beneficiary or beneficiaries to use it, whether for the purpose of papakāinga or other use, on such terms and subject to such conditions as the trust board thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 39: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262038"></a>
+
+#### 40 Transfer of land to beneficiary to provide residential building site
+
+(1) The trust board may apply to the Māori Land Court for an order that any Māori freehold land, or part of any Māori freehold land, that is trust property and is not subject to a mortgage be transferred to a beneficiary for the purpose of providing a residential building site or sites for the beneficiary.
+
+(2) The Māori Land Court may make an order requested under subsection (1) subject to the terms and conditions proposed by the trust board.
+
+(3) Where the court makes an order under subsection (2), the beneficiary's beneficial interest may, depending on the terms agreed between the trust board and the beneficiary,—
+
+- (a) be cancelled in whole; or
+- (b) be cancelled in part; or
+- (c) continue without any cancellation.
+
+(4) Where Māori freehold land has been transferred to a person under this section, there is vested in the trust board (without any further step being required of the trust board) the first option to purchase the land and any improvements at a fair market value if the person—
+
+- (a) dies; or
+- (b) proposes to sell, gift, or otherwise permanently dispose of the land; or
+- (c) proposes to lease the land for more than 10 years; or
+- (d) ceases to personally occupy the land for more than 10 years; or
+- (e) uses the land for a purpose other than a residential building site.
+
+(5) In subsection (4), **fair market value** means the amount for which the land would be sold in a voluntary transaction between a buyer and a seller, neither of whom is under any obligation to buy or sell.
+
+(6) [Section 296](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292558) and [Part 15](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292862) of the 1993 Act do not apply to Māori freehold land held by the trust board.
+
+<details><summary>Amendment history</summary>
+
+- Section 40: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262040"></a>
+
+### Subpart 5 Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262041"></a>
+
+#### 41 Jurisdiction of Māori Land Court under Fencing Act 1978
+
+(1) This section applies if a claim, dispute, or question arises under the [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) that—
+
+- (a) relates to both Māori freehold land and general land held by the trust board; but
+- (b) does not relate to Māori freehold land or general land owned by Māori that is held by another party.
+
+(2) If this section applies, the trust board may elect to—
+
+- (a) make an application to the Māori Land Court in respect of the Māori freehold land and an application to the District Court in respect of the general land; or
+- (b) make an application in respect of both the Māori freehold land and the general land to the District Court.
+
+(3) If the trust board elects to make an application under subsection (2)(b), [section 26(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290564) of the 1993 Act does not apply.
+
+1993 No 4 [s 26(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290564)
+
+<details><summary>Amendment history</summary>
+
+- Section 41: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262098"></a>
+
+## Schedule 1 Initial constitution of trust board
+
+[s 15(2)](#DLM7261593)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262501"></a>
+
+#### 1 Interpretation
+
+(1.1) **Definitions**
+
+In this constitution, unless the context otherwise requires,—
+
+**Act** means the Māori Purposes (Wi Pere Trust) Act 1991
+
+**Annual General Meeting** means a general meeting of the beneficiaries held within 6 months of the end of the trust’s financial year and once every 12 months or as soon thereafter as is practicable
+
+**annual report** means an annual report on the business and affairs of the trust for a financial year, including the audited financial reports referred to in [clause 8](#DLM7262571)
+
+**beneficial interest** means the undivided beneficial interest of a beneficiary in the Māori freehold land vested in the board for the purpose of the trust and includes that beneficiary’s corresponding undivided interest in all other trust property comprised in the trust
+
+**beneficiary** means a beneficiary of the trust who has succeeded to a beneficial interest, but does not include a discretionary beneficiary
+
+**board** means the Wi Pere Trust Board established by the Act
+
+**constitution** means this constitution
+
+**corporate entity** means any company or trust or other entity wholly owned and directly or indirectly controlled by the trust
+
+**corpus** or **corpus lands** means the Māori freehold land owned by Wi Pere and his family in 1899 when the trust was established, as recorded in [Appendix 5](#DLM7262601)
+
+**discretionary beneficiary** means—
+
+- (a) a spouse of a beneficiary; and
+- (b) a child of a beneficiary, if that child is also a lineal descendant; and
+- (c) anyone who can succeed to an interest of a beneficiary pursuant to the Act
+
+**election** means an election to elect members in accordance with the provisions of [Appendix 2](#DLM7262580)
+
+**financial year** means a period of 12 months ending on 30 June or such alternative date as the board nominates as the end of the trust’s financial year
+
+**former trustee** means a person holding office as a trustee of the trust immediately before commencement of the Act
+
+**general meeting** means an Annual General Meeting or a Special General Meeting of beneficiaries convened and conducted in accordance with [clause 9.2](#DLM7262572) and [Appendix 4](#DLM7262597)
+
+**independent member** means a person appointed pursuant to [clause 2.8](#DLM7262565)
+
+**known beneficiary** means any beneficiary for whom the trust has a postal or electronic address and includes any person recorded on the register as holding a beneficial interest in a representative capacity
+
+**lineal descendant** means a person who is a direct descendant of Wi Pere by blood
+
+**major transaction** means—
+
+- (a) the acquisition of, or agreement to acquire (whether contingent or not), real or personal property that is more than 50% of the value of the trust property before the acquisition:
+- (b) the disposition of, or agreement to dispose of (whether contingent or not), any real or personal property that is more than 50% of the value of the trust property before the disposition:
+- (c) a transaction that has or is likely to have the effect of the trust acquiring rights or interests or incurring obligations or liabilities the value of which is more than 50% of the value of the trust property before the transaction; however, this paragraph does not apply by reason only of the board giving, or entering into an agreement to give, a charge secured over assets of the trust the value of which is more than 50% of the value of the trust property for the purpose of securing the repayment of money or the performance of an obligation—
+
+provided that, for the purposes of this definition, the value of the trust property is the value of the trust property as reported in the last audited financial reports, but excluding the value of the corpus lands as recorded in those reports
+
+**Māori freehold land** means land comprised in the trust property that has the status of Māori freehold land in accordance with the Act or has the status of Māori freehold land when acquired by the trust
+
+**member**—
+
+- (a) means a member of the board; and
+- (b) includes—
+  - (i) a former trustee in office pursuant to [clause 2.1](#DLM7262565); and
+  - (ii) a member elected to office pursuant to [clause 2.3](#DLM7262565); and
+  - (iii) an independent member (unless otherwise specified)
+
+**ordinary resolution** means a resolution that is approved by more than 50% of the beneficiaries who cast a vote in respect of the resolution, such votes to be tallied as set out in [clause 9.1](#DLM7262572), except that where the Act or [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) requires a long-term lease be approved by 50% of the beneficiaries, those provisions prevail where there is any inconsistency with this definition
+
+**quorum** variously has the meanings prescribed in [clause 1.6 of Appendix 3](#DLM7262594) and [clause 2.4 of Appendix 4](#DLM7262599)
+
+**register** means the register as provided in [clause 3](#DLM7262566)
+
+**Special General Meeting** means a meeting of the beneficiaries other than an Annual General Meeting, and convened in accordance with [Appendix 4](#DLM7262597)
+
+**special resolution** means a resolution that is approved by more than 75% of the beneficiaries who cast a vote in respect of the resolution, such votes to be tallied as set out in [clause 9.1](#DLM7262572), except that where the Act or [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) requires a sale or gift of Māori freehold land be approved by 75% of the beneficiaries, those provisions prevail where there is any inconsistency with this definition
+
+**spouse** means—
+
+- (a) a husband or wife by legal marriage; or
+- (b) a partner to a de facto relationship, as defined in [section 2D](../1976/166-matrimonial-property-act-1976.md#DLM441113) of the Property (Relationships) Act 1976; or
+- (c) a partner to a civil union solemnised under the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384); but
+- (d) does not include a person referred to in paragraphs (a) to (c) if—
+  - (i) the marriage, relationship, or union in question is a relationship of short duration (as defined in [section 2E](../1976/166-matrimonial-property-act-1976.md#DLM441117) of the Property (Relationships) Act 1976); or
+  - (ii) a separation order or separation agreement is in force in respect of the marriage, union, or relationship
+
+**trust** means the Wi Pere Trust referred to in [section 4(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of the Act
+
+**trust property** means all real and personal property that is held by the board from time to time
+
+**voting paper** means either a physical voting paper by which a postal vote can be made or the means by which an electronic vote can be made as permitted or required in any election or for the purpose of any resolution
+
+**Wi Pere** means Wiremu Pere, born on 7 March 1837 in Gisborne, New Zealand and who died on 9 December 1915
+
+**working day** means a day of the week other than—
+
+- (a) a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, and Labour Day; and
+- (b) a day in the period commencing with 25 December in a year and ending with 2 January in the following year; and
+- (c) if 1 January falls on a Friday, the following Monday; and
+- (d) if 1 January falls on either a Saturday or a Sunday, the following Monday and Tuesday.
+
+(1.2) **Interpretation of appendices**
+
+In the interpretation of each appendix to this constitution, unless the context otherwise requires,—
+
+- (a) terms or expressions have the meanings given to them by this constitution; and
+- (b) a reference to a clause in an appendix is a reference to a clause in the constitution unless it is specified as a reference to a clause within that appendix or another appendix.
+
+(1.3) **Statute**
+
+Reference to a statute or statutory provision in this constitution includes that statute or provision as amended, modified, re-enacted, or replaced from time to time.
+
+(1.4) **General references**
+
+A reference in this constitution to—
+
+- (a) a person includes an individual, a body corporate, an association of persons (whether corporate or not), and a trust (in each case, whether or not having separate legal personality):
+- (b) one gender includes the other gender:
+- (c) the singular includes the plural and vice versa:
+- (d) a clause is a reference to a clause in this constitution and its appendices as provided in clause 1.2(b), and a reference to a section is a reference to a section in the Act; and
+- (e) this constitution includes its appendices.
+
+(1.5) **Headings**
+
+Headings are for ease of reference only and must be ignored in interpreting this constitution.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262565"></a>
+
+#### 2 Members and constitution of the board
+
+**First members**
+
+(2.1) The first members of the board are the former trustees who comprise the board as provided in the Act.
+
+(2.2) Subject to clauses 2.7 and 2.10, each former trustee continuing in office pursuant to clause 2.1 remains in office until he or she is required to retire in accordance with [Appendix 1](#DLM7262579).
+
+**The board**
+
+(2.3) Subject to clauses 2.1 and 2.2, the board must comprise at least 5, but no more than 7, members, who must each be a beneficiary over the age of 18 years elected by the beneficiaries in accordance with the process set out in [Appendix 2](#DLM7262580).
+
+(2.4) Subject to clauses 2.2 and 2.5, a member holds office for a period of 5 years, but on retiring is eligible for re-election.
+
+(2.5) Any person elected to replace a member vacating office prior to the expiry of his or her term serves only for the balance of the term that member had left to serve.
+
+(2.6) Subject to clauses 2.1 to 2.3, the board has the discretion to decide how many members will be elected to the board, and must give notice at the Annual General Meeting of any increase or decrease in the number of members that will be required to hold office from the next Annual General Meeting.
+
+(2.7) Where the term of office of a member expires (but not pursuant to clause 2.10), that member continues to hold office by virtue of the appointment for the expired term until—
+
+- (a) the member is re-elected; or
+- (b) a successor to the member is elected.
+
+(2.8) The members in office pursuant to either or both of clauses 2.1 and 2.3 may decide to appoint up to 2 additional persons to join the board as independent members due to a need for specialist skill or knowledge if doing so would be in the best interests of the trust. Independent members may be appointed for such term as the appointing members decide, but for not more than 5 years. To be eligible for appointment as an independent member, a person need not be a beneficiary, but—
+
+- (a) must be over the age of 18 years; and
+- (b) must not be disqualified from appointment for any of the reasons set out in clause 2.10(d) to (f).
+
+**Resignation**
+
+(2.9) Any member may at any time resign by notice in writing signed by the member and addressed to the board.
+
+**Removal from office**
+
+(2.10) A member will cease to hold office if he or she—
+
+- (a) dies; or
+- (b) resigns as a member by notice in writing to the board; or
+- (c) fails or neglects to attend 3 consecutive meetings of the board or other meetings of members without leave of absence, unless it appears to the board at its first meeting after the last of such absences that there is a proper reason for such non-attendance; or
+- (d) is not capable of undertaking the duties of a member, including becoming subject to an order under [section 12](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587), [30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009), or [31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988; or
+- (e) has committed an act of bankruptcy or is an undischarged bankrupt; or
+- (f) is or has ever been convicted of a crime involving dishonesty as defined in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961, or an offence specified in [section 373(4)](../1993/105-companies-act-1993.md#DLM323231) of the Companies Act 1993; or
+- (g) is removed from office by the High Court.
+
+(2.11) If a member becomes subject to a temporary property order under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988, clause 2.10(d) does not apply by virtue only of that order having been made. However, while such an order remains in force, the member is deemed to have been granted a leave of absence and is not capable of acting as a member during that period. If an order under [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) is subsequently made, clause 2.10(d) applies.
+
+(2.12) If, due to vacancies on the board, there are for the time being less than 5 members in office pursuant to clause 2.1 or 2.3, the remaining members may exercise all the powers of the board as if there were no such vacancy on the board, provided that the remaining members ensure that an election is carried out in accordance with [clause 4(a) of Appendix 2](#DLM7262584).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262566"></a>
+
+#### 3 Register of beneficial interests
+
+**Register**
+
+(3.1) The board must maintain a register to record the beneficial interests of the beneficiaries, life interests as permitted by the Act, and any person entitled to hold a beneficial interest in a representative capacity, in accordance with the Act.
+
+**Adjustment of beneficial interests**
+
+(3.2) The board may increase or decrease the total number of undivided beneficial interests in the Māori freehold land for the purposes of more effective management of the register and to avoid the succession to or acquisition of fractional undivided beneficial interests. If the board increases or decreases the total number of undivided beneficial interests, it must allocate the new beneficial interests in proportion to the beneficial interests that apply immediately prior to any such change.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262567"></a>
+
+#### 4 Powers of the board
+
+**Specific powers**
+
+(4.1) Without limiting any powers of the board provided in the Act, and subject to any restrictions contained in the Act and clauses 4.2 and 4.3, to achieve the purposes of the trust,—
+
+- (a) the board has, in the administration, management, and investment of the trust, all the rights, powers, and privileges of a natural person:
+- (b) subject always to the trust imposed by the Act, the board may deal with the trust property as if the board was the absolute owner of and beneficially entitled to the trust property, but subject to complying with the provisions of the Act and this constitution:
+- (c) accordingly, in addition to any specific powers vested in the board by law, in dealing with the trust property or acting as members of the board, the members or board may do any act or thing or procure the doing of any act or thing or enter into any obligation whatever, including, without limitation, exercising unrestricted powers to borrow and raise money, to give securities and guarantees, and to enter into limited partnerships:
+- (d) except as otherwise expressly provided by the Act or this constitution, the board may exercise all the powers and discretions vested in the board by the Act in the absolute and uncontrolled discretion of the board, at such time or times, upon such terms and conditions, and in such manner as the board may decide:
+- (e) after payment of or provision for all reasonable costs, charges, and expenses of the members in respect of the establishment, management, and administration of the trust,—
+  - (i) the board may at any time pay or apply all or any of the income or capital of the trust for the purpose or purposes contained in the Act, including Māori community purposes, and this constitution; and
+  - (ii) in the case of discretionary beneficiaries, the board may or may not pay or apply the income or capital of the trust for the benefit of a discretionary beneficiary or discretionary beneficiaries as the board, in its absolute discretion, thinks fit from time to time; and the board may apply the income or capital for the benefit of a discretionary beneficiary or discretionary beneficiaries upon such terms and conditions or subject to such limitations as the board may in its absolute discretion impose.
+
+**Limits on powers**
+
+(4.2) The board may alienate Māori freehold land only in accordance with the Act.
+
+(4.3) The board may not enter into a major transaction unless that major transaction—
+
+- (a) has been approved by ordinary resolution; or
+- (b) is contingent upon approval by the beneficiaries and the major transaction is subsequently approved by ordinary resolution; and
+- (c) otherwise complies with any requirements of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262568"></a>
+
+#### 5 Management of the trust
+
+**Officers and employees**
+
+(5.1) The board may from time to time appoint, remunerate, and dismiss officers or employees of the trust, unless, either generally or in a particular case, it has for the time being delegated any 1 or more of the powers of appointment, remuneration, or dismissal, as the case may be, to the Chief Executive of the trust.
+
+(5.2) Any individual may be appointed as an officer or employee of the trust, but no member may be appointed as an employee.
+
+**Corporate entities**
+
+(5.3) The board may incorporate corporate entities to carry out administrative or commercial activities for or on behalf of the trust. The board must ensure that any corporate entity has a constitution that requires the corporate entity to conduct its business in accordance with the purposes of the trust.
+
+(5.4) The board may appoint 1 or more incorporated or unincorporated entities to provide services to the trust. In any case where the entity directly or indirectly procures, causes, permits, or otherwise makes available a member to carry out management services, the appointment will be of no effect and neither that entity nor that person will have any authority on behalf of nor claim against the trust, unless prior to that appointment the full terms and conditions of the proposed appointment were disclosed in writing to the board, and the board voted unanimously (subject to [clause 6.1](#DLM7262569)) in support of that appointment on those terms.
+
+**Office of the trust**
+
+(5.5) The office of the trust will be at such place as the board determines from time to time. The board must notify the beneficiaries of the place of the office of the trust by such means as the board considers appropriate.
+
+**Meetings of the board**
+
+(5.6) The board must convene meetings and conduct the administration, business, and affairs of the trust in accordance with the provisions set out in [Appendix 3](#DLM7262593).
+
+**Delegation of powers**
+
+(5.7) The board may delegate its powers as provided in [Appendix 3](#DLM7262593).
+
+**Reliance on advice**
+
+(5.8) The board, when exercising powers or performing its duties, may rely on reports, statements, financial data, and other information prepared or supplied, and on professional or expert advice given, by any of the following persons:
+
+- (a) an employee of the trust whom the board believes on reasonable grounds to be reliable and competent in relation to the matters concerned:
+- (b) a professional adviser or expert in relation to matters which the board believes on reasonable grounds to be within the person’s professional or expert competence:
+- (c) a committee of the board appointed and acting in accordance with [Appendix 3](#DLM7262593).
+
+(5.9) Clause 5.8 applies only if the board—
+
+- (a) acts in good faith; and
+- (b) makes proper inquiry where the need for inquiry is indicated by the circumstances; and
+- (c) has no knowledge that such reliance is unwarranted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262569"></a>
+
+#### 6 Disclosure and recording of interests
+
+(6.1) Any member who is or may be in any other capacity whatsoever interested or concerned directly or indirectly in any property or undertaking in which the trust is or may be in any way concerned or involved must disclose the nature and extent of that member's interest to the board, and must not take part in any deliberations or decision of the board concerning any matter in which that member is or may be interested other than as a member of the board, and must be disregarded for the purpose of forming a quorum for any such deliberation or decision.
+
+(6.2) For the purpose of clause 6.1, a member will be **interested** in a matter if the member—
+
+- (a) is a party to, or will derive a material financial benefit from, that matter; or
+- (b) has a material financial interest in another party to the matter; or
+- (c) is a director, officer, or trustee of another party to the matter, or a person who will derive a material financial benefit from the matter, not being a party that is wholly owned by the trust or any subsidiary of the trust; or
+- (d) is the parent, child, or spouse of another party to, or person who will or may derive a material financial benefit from, the matter; or
+- (e) is otherwise directly or indirectly materially interested in the matter.
+
+(6.3) Notwithstanding clauses 6.1 and 6.2, no member will be required to disclose an interest in a matter where that member is a member of an iwi, hapū, or whānau and where his or her interest is not different in kind from the interests of other members of that iwi, hapū, or whānau.
+
+(6.4) A disclosure of interest by a member must be recorded in a register of interests to be maintained by the trust. Immediately following his or her election as a member, each member must enter into the register of interests, and must disclose in writing to the others, the name of any iwi of which he or she is a member, and each member must also, at any time after his or her election, enter into the register of interests and disclose to the next meeting of the board any interest of which that member becomes aware.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262570"></a>
+
+#### 7 Remuneration and expenses
+
+(7.1) No private pecuniary profit may be made from the trust by any member or entity associated with a member, except that—
+
+- (a) any member may receive full reimbursement for all expenses properly incurred by that member in connection with the affairs of the trust; and
+- (b) the trust may pay reasonable remuneration to any member for services rendered to the trust as a member, provided that the total amount of remuneration available for payment to the members in any year must be approved by the beneficiaries by ordinary resolution; and
+- (c) any member, or any entity of which that member is a partner, director, shareholder, member, employee, or associate, may be paid professional, business, trade, or director’s fees or charges for services rendered to the trust or any corporate entity.
+
+(7.2) Any member or entity may retain any expenses, fees, or other remuneration properly payable to that member or entity as permitted by clause 7.1(a) to (c), provided that,—
+
+- (a) before any remuneration is regarded as properly incurred or payable that remuneration must have been approved by a resolution of the board; and
+- (b) with the exception of clause 7.1(b) (which is subject to an ordinary resolution of the beneficiaries) the board must not permit any member or any other person who will receive remuneration from the trust to participate in the deliberations or proceedings of the board relating to that remuneration; and
+- (c) the board must disclose such expenses, remuneration, or charges in its annual report next published after payment has been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262571"></a>
+
+#### 8 Accounts and financial reporting
+
+**Financial reports**
+
+(8.1) The board must ensure financial reports are prepared for each financial year in accordance with the requirements of the Act. The audited financial reports must be available within 6 months of the end of the financial year to which the financial reports relate.
+
+**Annual report**
+
+(8.2) The board must ensure an annual report is prepared for each financial year. The annual report must be available within 6 months of the end of the financial year to which the annual report relates.
+
+(8.3) The board must make available to all known beneficiaries, and to any person who has notified the board that he or she holds a power of attorney for a beneficiary, a copy of the annual report by email or other electronic means, or otherwise upon request.
+
+**Bank accounts**
+
+(8.4) The board may keep an account or accounts at such bank or banks as the board may decide. Cheques, withdrawals, and authorities may be signed or endorsed, as the case may be, by such person or persons as the board may decide.
+
+**Reporting responsibilities**
+
+(8.5) Without derogating from its duties under any enactment or at law, the board has, in accordance with the provisions of this clause, the reporting responsibilities in relation to—
+
+- (a) the trust’s performance; and
+- (b) any corporate entity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262572"></a>
+
+#### 9 General meetings, representation, and voting
+
+**Voting entitlement**
+
+(9.1) The number of votes that each beneficiary is entitled to cast is as follows:
+
+- (a) subject to subclauses (b) and (c), in the case of an ordinary resolution taken at a general meeting by a simple show of hands or by any other means, each beneficiary is entitled to cast 1 vote regardless of the beneficial interest he or she holds:
+- (b) subject to subclause (c), in the case of an ordinary resolution taken at a general meeting or by postal or electronic vote, in circumstances where a poll vote has been called for as permitted by [clause 2.10 of Appendix 4](#DLM7262599), each beneficiary is entitled to cast 1 vote in the poll, but that vote must be tallied in accordance with the proportionate beneficial interest held by that beneficiary:
+- (c) in the case of any special resolution, or an ordinary resolution to approve a major transaction, and in the case of an election, each beneficiary is entitled to cast 1 vote, but that vote must be tallied in accordance with the proportionate beneficial interest held by that beneficiary.
+
+**General meetings of beneficiaries**
+
+(9.2) Each year, the board must convene such general meetings as required in [Appendix 4](#DLM7262597), but otherwise may convene general meetings as it thinks fit.
+
+(9.3) The board is entitled to determine the procedures that govern the conduct of such general meetings, including the method of voting, provided that such procedures comply with the provisions of this constitution and [Appendix 4](#DLM7262597).
+
+(9.4) All beneficiaries are eligible to vote on any resolution required pursuant to the Act or this constitution.
+
+**Powers of attorney**
+
+(9.5) Anyone purporting to hold power of attorney from a beneficiary must provide proof of the power of attorney to the board 10 working days before the first general meeting or election at or in which the power of attorney is intended to be acted on. Thereafter, the holder of the power of attorney is entitled to exercise all the rights of the beneficiary including the right to vote, subject to the requirement that a certificate of currency must accompany any vote.
+
+**Manner of holding beneficial interests**
+
+(9.6) If a beneficial interest is held by trustees on behalf of entitled beneficiaries, those trustees must notify the board of the name and address of a trustee who is designated to receive communications from the trust and to vote on their behalf. If no such notification is received, the board is entitled to treat the first named trustee on the Māori Land Court register (where applicable) as the person entitled to receive communications and to vote. In any other case, the board is entitled to treat the first named trustee in the trust deed as the person entitled to receive communications and to vote.
+
+**Access to information**
+
+(9.7) Subject to clause 9.8, every beneficiary is entitled at all reasonable times to inspect this constitution, the register, and any annual report, or to request to be supplied with copies of or extracts from such documents at the beneficiary's own expense, provided that the register or any original documents may not leave the office of the trust.
+
+(9.8) The board must not release information if doing so would infringe the provisions of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), provided that in the case of access to the register, the board is entitled to release the names, addresses, and other details of the beneficial interests of the beneficiaries to other beneficiaries and to any tribunal or court as required.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262573"></a>
+
+#### 10 Dispute resolution procedures
+
+(10.1) If any dispute arises between any of the members or beneficiaries, that dispute must be determined in accordance with the process set out in this clause.
+
+(10.2) Where any dispute arises between the members or beneficiaries concerning this trust, no party may commence any court or arbitration proceedings relating to the dispute unless that party has complied with the procedures set out in this clause, unless urgent injunctive relief is sought.
+
+(10.3) The party initiating the dispute (the **first party**) must provide written notice of the dispute to the board and to any other party to the dispute, and nominate in that notice the details of any representative for the first party for the negotiations. The board and any other party notified must, within 7 days of receipt of the notice, give written notice to the first party naming its representative for the negotiations. Each representative nominated has authority to settle or resolve the dispute.
+
+(10.4) If the parties to the dispute are unable to resolve the dispute by discussion and negotiation between themselves within 30 working days after the date of the written notice from the first party, then the parties may refer the matter to mediation if they mutually agree to do so. Such mediation must be conducted on such terms and conditions as the board and the other parties mutually agree.
+
+(10.5) If the members and parties to the dispute are unable to resolve the matter by discussion and negotiation and do not wish to proceed to a mediation, the dispute must be referred to an Annual General Meeting for further discussion and negotiation or, if the requirements of [clause 1.3 of Appendix 4](#DLM7262598) are met, the dispute must be referred to a Special General Meeting. If the dispute is not resolved at an Annual General Meeting or Special General Meeting, the board, members, or any party to the dispute may apply to any court with jurisdiction for such intervention or orders as may be necessary.
+
+(10.6) The provisions of this clause do not derogate from the rights or obligations of the trust or any beneficiary pursuant to the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other act or provision of law or equity.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262574"></a>
+
+#### 11 Execution of documents
+
+**Contracts and documents**
+
+(11.1) Subject to clause 11.2 and any requirements in the Act, all documents required to be executed by the board will be deemed to be validly executed and binding if those documents have been signed by 2 members or by 1 member and 1 other person whom the board from time to time authorises in writing.
+
+(11.2) Subject to any contrary requirement in the Act, contracts on behalf of the board may be made as follows:
+
+- (a) any contract that if made between private persons must be by deed must, if made by the board, be in writing signed by 2 members or by 1 member and 1 other person authorised by the board, acting pursuant to a resolution of the board to enter into such contract:
+- (b) any contract that if made between private persons must be in writing signed by the parties to be charged therewith must, if made by the board, be in writing signed by 2 members or by 1 member and 1 other person authorised by the board, acting pursuant to a resolution of the board to enter into such contract:
+- (c) any contract that if made between private persons may be made orally, may be similarly made by or on behalf of the board by 2 members or by 1 member and 1 other person authorised by the board, acting pursuant to a resolution of the board to enter into such contract:
+- (d) notwithstanding anything to the contrary in the foregoing provisions of this clause, no contract made by or on behalf of the board is invalid by reason only that it was not made in the manner provided by this clause, provided that it was made pursuant to a resolution of the board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262575"></a>
+
+#### 12 Indemnity and insurance
+
+(12.1) Each member and every past trustee of the trust is entitled to be indemnified out of the trust property against all actions, proceedings, claims, damages, losses, demands, calls, liabilities, costs (including legal costs), and expenses (together called **liabilities**) suffered or incurred by that member or past trustee in connection with the trust, except to the extent that those liabilities are due to—
+
+- (a) that member or past trustee’s own dishonesty or lack of good faith; or
+- (b) that member or past trustee’s wilful commission or omission of an act known by that member or trustee to be a breach of trust.
+
+(12.2) For the avoidance of doubt, references to members in clause 12.1 include independent members.
+
+(12.3) The board may take out insurance for any member, officer, or employee of the trust, or director, officer, or employee of any corporate entity, as the board thinks is just and equitable, subject to the restrictions in the Act or any other applicable legislation.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262576"></a>
+
+#### 13 Variation of constitution
+
+(13.1) Subject to clause 13.2, the board may from time to time amend, revoke, or add to the provisions of this constitution, provided that—
+
+- (a) no such amendment purports to alter or conflicts with the purpose of the trust as expressed in the Act; and
+- (b) no such amendment is otherwise inconsistent with the Act, or any legislation applicable to the trust; and
+- (c) any proposed amendment to this constitution is put to the beneficiaries for their consideration during a consultative process that must consist of 1 or more general meetings, and is subsequently approved by special resolution; and
+- (d) the board must not place a special resolution before the beneficiaries to amend this constitution until professional advice has been obtained confirming that the proposed amendment does not purport to alter the purpose of the trust or conflict with the Act or any other applicable legislation.
+
+(13.2) Notwithstanding clause 13.1, any amendment, revocation, or addition to this constitution may be made without a special resolution, provided that the amendment, revocation, or addition is made to—
+
+- (a) correct a minor mistake in this constitution, provided the correction will not materially change the effect of the relevant provision or provisions of the constitution; or
+- (b) give effect to the Act or any other legislation affecting the operation of the trust (such as the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) and [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)), provided that the amendment, revocation, or addition to this constitution will not materially change the meaning or effect of the relevant clause or clauses of this constitution; and
+- (c) the beneficiaries are subsequently notified of that amendment, revocation, or addition.
+
+(13.3) The board must keep a record of any amendments made to this constitution in accordance with this clause, including records of any special resolution and notification to beneficiaries.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262577"></a>
+
+#### 14 Commencement date
+
+(14.1) The terms of this constitution take effect from the date upon which the Act comes into force, and the board will thereafter have all the powers and duties expressed in this constitution.
+
+(14.2) The coming into force of this constitution will not terminate or invalidate any process validly commenced prior to this constitution coming into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262578"></a>
+
+#### 15 Review
+
+(15.1) Within 5 years after the commencement date, the board must review the operation of the constitution.
+
+(15.2) At the first Annual General Meeting after the completion of the review, the board must report on—
+
+- (a) the effectiveness of the constitution; and
+- (b) any recommended changes to the constitution.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262579"></a>
+
+## Appendix 1 Retirement of members of the board
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 1: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+The members who form the board pursuant to [clause 2.1](#DLM7262565) are as follows and must retire as specified:
+
+- (a) Alan Parekura Torohina Haronga (or his replacement) must retire at the end of the first Annual General Meeting held after the date the Act comes into force; and
+- (b) Trudy Vivienne Daisy Meredith (or her replacement) must retire at the end of the second Annual General Meeting held after the date the Act comes into force; and
+- (c) Henare Kingi Lardelli (or his replacement) must retire at the end of the third Annual General Meeting held after the date the Act comes into force; and
+- (d) Kingi Winiata Smiler (or his replacement) must retire at the end of the fourth Annual General Meeting held after the date the Act comes into force; and
+- (e) Hector John Pere (or his replacement) must retire at the end of the fifth Annual General Meeting held after the date the Act comes into force.
+
+<a id="DLM7262580"></a>
+
+## Appendix 2 Election of members of the board
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262581"></a>
+
+#### 1 Election of members
+
+(1.1) No person may be eligible to be elected as a member who is under the age of 18 years or to whom the criteria in [clause 2.10(d) to (f)](#DLM7262565) apply.
+
+(1.2) At the Annual General Meeting each year the board must announce, pursuant to [clause 2.6](#DLM7262565), any increase or decrease in the number of members that will be required to be elected to the board from the next Annual General Meeting.
+
+(1.3) The board may permit or require beneficiaries to cast a vote in an election by way of postal or electronic vote as the board considers appropriate.
+
+(1.4) The nominee or nominees who have received the highest number of valid votes will be the person or persons elected as members, provided that the number of persons elected as members must not exceed the number of members required to hold office.
+
+(1.5) The term for which any member is elected commences at the end of the Annual General Meeting at which his or her election as a member is announced by the board in accordance with this appendix. However, if there has been a delay in the election process as permitted by this appendix and the board cannot announce the results of the election at the Annual General Meeting in respect of all vacancies in the office of the board, the term for which any member is subsequently elected in accordance with the process set out in this appendix commences on a date to be determined by the board after it receives a declaration pursuant to [clause 10(d)](#DLM7262573) of this appendix. In the event that it is necessary for the board to make an appointment of a member in accordance with [clause 3.3(b)](#DLM7262566) of this appendix, the term of any person appointed as member will also commence on a date to be determined by the board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 1: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262582"></a>
+
+#### 2 Frequency of elections
+
+Elections must be held as necessary by the board in accordance with the requirements of this constitution.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 2: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262583"></a>
+
+#### 3 Necessity for election process
+
+(3.1) If, on the closing of nominations for election of members, the number of persons nominated for election exceeds the number of appointments to be made, an election must be held in accordance with the provisions of this appendix.
+
+(3.2) In any case where the number of nominations received is the same as the number of members required to hold positions on the board so that an election is rendered unnecessary, the persons nominated for election are deemed to have been duly elected as members in accordance with their nominations and the remaining election process set out in [clauses 7 to 11](#DLM7262587) of this appendix does not apply. However, the returning officer must still make a declaration as provided in [clause 10(d)](#DLM7262590) of this appendix.
+
+(3.3) In the event that there is an insufficient number of nominations to enable election of the number of members required to hold office, the following applies:
+
+- (a) those persons nominated are deemed to have been duly elected as members in accordance with their nominations and the remaining election process set out in [clauses 7 to 11](#DLM7262587) of this appendix does not apply in respect of those positions, except that the returning officer must still make a declaration as provided in [clause 10(d)](#DLM7262590) of this appendix; and
+- (b) the election process must be repeated in respect of the remaining vacant positions for which nominations were not received. If this second election process still does not result in the nomination and subsequent election of such number of members as are required to be elected to the board, the members holding office pursuant to [clauses 2.1 and 2.3](#DLM7262565) must, as soon as practicable, by majority decision appoint such persons eligible to hold office as members as they consider suitable to the remaining vacant positions; such persons so appointed are in all respects and for all purposes deemed to have been elected to the position of member in accordance with this appendix.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 3: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262584"></a>
+
+#### 4 Time of elections
+
+The board must arrange and conduct an election in accordance with the provisions set out in this appendix at such times as will ensure that,—
+
+- (a) subject to a change in the number of members to be elected pursuant to [clause 2.6](#DLM7262565), any vacancy in the office of the board that will arise either as a result of the retirement of a member or the expiry of the term of any member will be filled at the time the term of office of the member is due to expire or as soon thereafter as is practicable in all the circumstances; and
+- (b) subject to [clause 2.7](#DLM7262565), no person who is elected as a member may hold office for a period longer than 5 years without facing re-election.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 4: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262585"></a>
+
+#### 5 Eligibility to vote
+
+All beneficiaries are eligible to vote in an election and votes must be cast in accordance with this constitution and this appendix. Each beneficiary is entitled to cast only 1 vote in an election, but that 1 vote must be tallied in accordance with the proportionate beneficial interest held by that beneficiary as provided in [clause 9.1(c)](#DLM7262572).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 5: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262586"></a>
+
+#### 6 Nominations for election as member
+
+(6.1) The board must, no later than 50 working days prior to each Annual General Meeting, notify all known beneficiaries and any person who has notified the board in accordance with [clause 9.5](#DLM7262572) that he or she holds a power of attorney for a beneficiary—
+
+- (a) of the number of members sought to be elected to the board, whether as a result of any vacancy caused by a member vacating office or due to an increase in the number of members required for office as notified by the board pursuant to [clause 1.2](#DLM7262581) of this appendix (if any); and
+- (b) that nominations for the position of member may be lodged with the trust.
+
+(6.2) On the expiry of the term of office of any member (excluding independent members), the member is automatically nominated for re-election as a member, provided that he or she consents to such nomination.
+
+(6.3) A nomination must—
+
+- (a) contain details of the nominee's full name, address, and contact number; and
+- (b) include a declaration signed by the nominee that declares that the nominee is not a person who is precluded from holding office as a member on the basis of 1 or other of the matters specified in [clause 1.1](#DLM7262581) of this appendix; and
+- (c) include the written signature of both the candidate and the nominator; and
+- (d) be accompanied by a brief statement containing details of experience and objectives relevant to the position of member.
+
+(6.4) Subject to clause 6.2 of this appendix, nominations for the position of member may be made only by beneficiaries and must be received at the office of the trust no later than 3 weeks after the nomination process commences in accordance with clause 6.1 of this appendix.
+
+(6.5) On receiving a declaration referred to in clause 6.3(b) of this appendix, the board is entitled to satisfy itself that the declaration is true and correct, and, if the declaration is incorrect, the board may decline to accept the nomination.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 6: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262587"></a>
+
+#### 7 Voting paper
+
+Not less than 25 working days prior to the Annual General Meeting to which the election relates, the board must send or make available a voting paper to all known beneficiaries entitled to vote in the election, and to any person who has notified the board in accordance with [clause 9.5](#DLM7262572) that he or she holds a power of attorney in respect of a beneficiary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 7: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262588"></a>
+
+#### 8 Returning officer
+
+The board must appoint an appropriate person to act as returning officer for the purpose of elections who will be responsible for receiving nominations and receiving and counting all votes cast in every election.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 8: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262589"></a>
+
+#### 9 Voting
+
+All voting papers must be received by the returning officer no later than 10 working days prior to the date of the Annual General Meeting at which the results of the election will be announced.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 9: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262590"></a>
+
+#### 10 Counting of votes
+
+On completion of the voting in an election, the returning officer must—
+
+- (a) reject as invalid—
+  - (i) any voting paper for which there is reasonable cause to believe that it was not prepared by the trust for the purposes of the election; and
+  - (ii) any voting paper that does not clearly indicate the nominees for which the voter intended to vote; and
+  - (iii) any voting paper in which the voter votes for a nominee who has withdrawn his or her nomination—
+
+  provided that no voting paper may be rejected as invalid by reason only of some informality in the manner in which it has been dealt with by the voter if the voting paper is otherwise regular and if, in the opinion of the returning officer, the intention of the voter is clearly indicated; and
+
+- (b) then—
+  - (i) count the number of votes received by each nominee; and
+  - (ii) count the number of votes rejected as invalid; and
+- (c) where there is an equality of votes between nominees who would otherwise be appointed to the last position of member required for election, as soon as practicable commence a second postal or electronic vote in accordance with this appendix regarding which of those nominees should be elected to that position of member; and
+- (d) make a declaration in writing stating—
+  - (i) the number of voting papers received, the number of votes received by each nominee, and the number of voting papers rejected as invalid; and
+  - (ii) the nominees who receive the highest number of votes to be elected as members; and
+  - (iii) whether the election process is complete and, if incomplete, what steps in the process are required to be repeated; and
+  - (iv) if any steps in the election process are required to be completed, what time frames apply in respect of that repeated process; and
+- (e) forward the declaration to the board so that it receives the declaration no later than 3 working days prior to the date of the Annual General Meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 10: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262591"></a>
+
+#### 11 Notification
+
+Upon receipt by the board of a declaration pursuant to [clause 10](#DLM7262590) of this appendix, the board must announce the results of the election at the Annual General Meeting. If any steps in the election process are required to be repeated, the board must announce the subsequent results of the election as soon as is practicable in a manner to be determined by the board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 11: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262592"></a>
+
+#### 12 Retention of election records
+
+The board must keep all documentation relating to an election for a period of 3 months after the election, and thereafter the board may destroy or dispose of such records as it sees fit.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 2 clause 12: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262593"></a>
+
+## Appendix 3 Proceedings of the board
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 3: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262594"></a>
+
+#### 1 Meetings of the board
+
+(1.1) The board may meet to conduct business at such intervals as the board may decide. The board may by a majority vote invite to such meeting whomever the board may decide will assist with their deliberations.
+
+(1.2) Except as expressly provided otherwise by this constitution, any matter requiring a decision at a meeting of the board must be decided by a simple majority of the members personally present and voting on the matter.
+
+(1.3) In the event of an equality of votes, the Chairperson does not have a second or casting vote.
+
+(1.4) Except as expressly provided otherwise by this constitution, a resolution in writing signed by all the members is as valid and effectual as if it had been passed at a meeting of the board duly convened and constituted. Any such resolution may consist of several like documents each signed by 1 or more members. Any such document sent by a member by facsimile or such other electronic means permitted by the board from time to time is deemed to have been duly signed by that member.
+
+(1.5) Any member may at any time give notice convening a meeting of the board. Such notice must be given to each member at least 15 working days before the date of the proposed meeting. No notice or other communication will be effective until received. It will, however, be deemed to have been received by the addressee,—
+
+- (a) in the case of an email or facsimile, on the business day on which it is transmitted or, if transmitted after 5 pm on a working day or dispatched on a non-working day, on the next working day after the date of dispatch; and
+- (b) in the case of personal delivery, when delivered; and
+- (c) in the case of a letter, on the fifth working day after posting by FastPost.
+
+The notice must state the time and place of the meeting and, in sufficient terms, the nature of the business to be transacted.
+
+(1.6) The quorum for a meeting of the board is a majority of the members on the board, excluding independent members (if any).
+
+(1.7) The contemporaneous linking together of the members by telephone or other electronic means of communication constitutes a meeting of the board and the provisions of this appendix as to meetings of the board apply to such meetings provided the following conditions are met:
+
+- (a) each member is entitled to notice of such a meeting and to be linked by electronic means for the purposes of the meeting; and
+- (b) each of the members taking part in the meeting must be able to hear each of the other members taking part during the whole of the meeting; and
+- (c) at the commencement and conclusion of the meeting the Chairperson must call upon each member to acknowledge his or her attendance; and
+- (d) a member may not withdraw from such a meeting unless that member has previously obtained the express consent of the Chairperson of the meeting to do so; and
+- (e) a member is conclusively presumed to have been personally present and to have formed part of the quorum of such a meeting at all times during the meeting unless that member has previously obtained the express consent of the Chairperson to withdraw from such a meeting.
+
+(1.8) Minutes of the proceedings of all meetings of the board must be recorded in a book to be kept for that purpose by the Secretary and must be signed by the Chairperson of the meeting at which the minutes are confirmed. Every such minute purporting to be so signed is prima facie evidence of the matters recorded. A minute of the proceedings of any meeting by telephone or other electronic means of communication is sufficient evidence of the observance of all necessary formalities if the minute of the meeting signed by the Chairperson of the meeting contains a certificate to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 3 clause 1: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262595"></a>
+
+#### 2 Chairperson, Deputy Chairperson, and Secretary
+
+(2.1) The board must elect 1 member to act as Chairperson from year to year.
+
+(2.2) The board may also elect 1 member to act as Deputy Chairperson either as the need arises or from year to year or for such term of years as the board may decide. In the absence of the Chairperson, the Deputy Chairperson has and may exercise all the powers, and perform all the duties, of the Chairperson.
+
+(2.3) The board must appoint a Secretary, who may be a member or any other person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 3 clause 2: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262596"></a>
+
+#### 3 Delegation of powers
+
+(3.1) The board may delegate in writing to any committee of the board, member, employee or officer of the Trust, or other person such of the powers of the board as the board may decide.
+
+(3.2) Any person or committee acting under delegated power must act in accordance with the terms of the Act and this constitution and, in the absence of proof to the contrary, is presumed to be acting within the terms of the delegation.
+
+(3.3) The board may revoke wholly or partly any delegation of the powers of the board at any time.
+
+(3.4) Subject to any directions given by the board or restrictions in this constitution, any person or committee to which any powers of the board have been delegated may exercise the delegation as that person or the committee may decide.
+
+(3.5) The board must, in delegating the powers of the board, provide restrictions or rules by or within which such delegated powers are to be exercised in accordance with this clause and in each case must require the delegate to report to the board on any action or decision taken as delegate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 3 clause 3: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262597"></a>
+
+## Appendix 4 Proceedings at general meetings
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 4: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262598"></a>
+
+#### 1 Meetings
+
+(1.1) The board must convene an Annual General Meeting in accordance with this appendix at which—
+
+- (a) the contents of the annual report must be discussed and considered; and
+- (b) the performance of the trust must be discussed and considered; and
+- (c) the results of any election must be announced as provided in [Appendix 2](#DLM7262580).
+
+(1.2) Annual General Meetings must be held within 6 months of the end of the financial year and no more than 12 months apart, or as soon thereafter as practicable.
+
+(1.3) A Special General Meeting must be convened by the board on the written request of—
+
+- (a) the Chairperson of the board (or the Deputy Chairperson if the Chairperson is indisposed); or
+- (b) not less than 75% of the members; or
+- (c) such number of beneficiaries as hold not less than 10% of the beneficial interests.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 4 clause 1: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262599"></a>
+
+#### 2 General procedures at meetings
+
+**Election**
+
+(2.1) The procedures set out in [Appendix 2](#DLM7262580) must be complied with in respect of any election process that may form part of a general meeting.
+
+**Eligibility to vote**
+
+(2.2) All beneficiaries are eligible to vote on any resolution required by this constitution and votes must be cast in accordance with this constitution and this appendix.
+
+**Notice**
+
+(2.3) Beneficiaries must be given no less than 20 working days’ notice of a general meeting.
+
+**Quorum**
+
+(2.4) No business may be transacted at a general meeting unless a quorum is present. The quorum at a general meeting is—
+
+- (a) a majority of the members on the board, excluding independent members (if any); and
+- (b) more than 10 beneficiaries (not including any member).
+
+**Adjourned meeting**
+
+(2.5) If a quorum is not present within 1 hour of the time appointed for the start of a general meeting,—
+
+- (a) the meeting is to stand adjourned until the same hour at the same place not less than 20 working days following the adjournment of that meeting unless the board otherwise determines; and
+- (b) notwithstanding clause 2.4 of this appendix, at the reconvened meeting the members and beneficiaries present constitute a quorum.
+
+**Chairperson**
+
+(2.6) The Chairperson or, failing him or her, the Deputy Chairperson, will preside over and have control of every general meeting. If there is no Chairperson or Deputy Chairperson present at the time appointed for holding a general meeting, or if either of those persons is unwilling to preside over the meeting, the members present may choose a person to substitute as Chairperson for that meeting.
+
+**Matters for discussion**
+
+(2.7) A beneficiary may propose a matter for discussion at a general meeting, which the Chairperson may or may not permit to proceed after considering a show of hands.
+
+**Ordinary resolutions**
+
+(2.8) Except in the case of special resolutions referred to in clause 2.11 of this appendix, resolutions must be by ordinary resolution.
+
+(2.9) With the exception of any ordinary resolution to approve a major transaction, an ordinary resolution is not binding upon the board, which may still exercise its discretion to adopt another course of action.
+
+**Right to require poll vote in respect of ordinary resolution**
+
+(2.10) Either the board or 5 beneficiaries together may require that a poll vote be taken on any matter that requires an ordinary resolution. Voting on a poll vote must be in accordance with [clause 9.1(b)](#DLM7262572).
+
+**Special resolutions**
+
+(2.11) Special resolutions may only be proposed by the board, with the exception that such number of beneficiaries as hold not less than 10% of the beneficial interests may propose a special resolution to change the constitution, and the Board must facilitate the special resolution in accordance with [clause 13](#DLM7262576) as if the board proposed that special resolution.
+
+**Voting on resolutions**
+
+(2.12) Subject to clause 2.13 of this appendix, voting on an ordinary resolution may be by a simple show of hands at a general meeting or by way of postal or electronic voting, as permitted or required by the board, or both.
+
+(2.13) Voting on an ordinary resolution in respect of a major transaction and voting in respect of any special resolution must be by way of postal or electronic voting as permitted by the board.
+
+(2.14) Where voting on an ordinary resolution is permitted to be by personal vote at a general meeting (ie, show of hands), voting by proxy is permitted as set out in clauses 2.21 to 2.25 of this appendix.
+
+(2.15) The number of votes that each beneficiary is entitled to cast in respect of a resolution, and the tallying of votes cast, is determined by [clause 9.1](#DLM7262572).
+
+**Postal and electronic voting**
+
+(2.16) Subject to [clause 3](#DLM7262600) of this appendix, where postal or electronic voting on any resolution is permitted or required, voting papers must be received by the returning officer by 5 pm on the fourth working day preceding the day of the general meeting to which the resolution relates.
+
+(2.17) Not less than 20 working days prior to the date of the general meeting to which the resolution relates, the board must send or make available a voting paper to all known beneficiaries and to any person who has notified the board in accordance with [clause 9.5](#DLM7262572) that he or she holds a power of attorney in respect of a beneficiary.
+
+(2.18) The board must appoint an appropriate person to act as returning officer for the purpose of any resolution in respect of which postal or electronic voting is permitted. The returning officer will be responsible for receiving and counting all postal and electronic votes cast in respect of that resolution.
+
+(2.19) On completion of the postal and electronic voting on a resolution, the returning officer must—
+
+- (a) reject as invalid—
+  - (i) any voting paper for which there is reasonable cause to believe that it was not prepared by the trust for the purposes of the resolution; and
+  - (ii) any voting paper that does not clearly indicate whether the voter approves the proposed resolution or not—
+
+  provided that no voting paper may be rejected as invalid by reason only of some informality in the manner in which it has been dealt with by the voter if the voting paper is otherwise regular and if, in the opinion of the returning officer, the intention of the voter is clearly indicated; and
+
+- (b) then—
+  - (i) count the number of postal and electronic votes cast in respect of the resolution; and
+  - (ii) count the number of postal and electronic votes rejected as invalid; and
+- (c) advise the board of the outcome of the postal and electronic voting process in respect of the resolution.
+
+(2.20) The board must announce the result of the resolution at the general meeting after the counting of any votes cast in person or by proxy in respect of the resolution at that meeting (if any), or announce the result by such other means as the board considers appropriate, or both.
+
+**Proxies**
+
+(2.21) Where a beneficiary would be entitled to exercise his or her right to vote in respect of an ordinary resolution by being present in person at a general meeting but cannot attend, he or she may appoint a proxy to act on his or her behalf at that general meeting or any adjournment of that general meeting.
+
+(2.22) Subject to clauses 2.23 to 2.25 of this appendix, a proxy for a beneficiary is entitled to attend and be heard at a meeting of beneficiaries as if the proxy were the beneficiary.
+
+(2.23) A proxy must be appointed by notice in writing using a form approved by the board and signed by the beneficiary and the notice must provide that the appointment is for a particular general meeting. The person appointed as proxy need not be a beneficiary, but must not be a member or a person nominated for election as a member.
+
+(2.24) Subject to clause 2.25 of this appendix, if the board receives more than 1 appointment of a proxy from a beneficiary and the proxies purport to relate to the same general meeting, the board is entitled to treat the most recent appointment as valid and to reject any prior appointments.
+
+(2.25) No proxy is effective in relation to a general meeting unless a copy of the notice of appointment is received by the board before 5 pm on the fourth working day preceding the day of the general meeting. If the beneficiary personally attends the general meeting to which the proxy relates, or more than 1 proxy attends a general meeting to which any proxy relates, the board is entitled to treat the appointment of any or all proxies as null and void at its discretion.
+
+**Information provided prior to general meeting**
+
+(2.26) The board must ensure that [clause 8.3](#DLM7262571) has been complied with at least 10 working days prior to an Annual General Meeting.
+
+(2.27) The board must post to all known beneficiaries such information as properly informs them of any proposed resolution for consideration at a general meeting. Any beneficiary may request further information from the board as to the proposed resolution, which, subject to the limitations referred to in [clause 9.8](#DLM7262572), the board must provide at the expense of that beneficiary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 4 clause 2: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262600"></a>
+
+#### 3 Procedures to maximise voting
+
+(3.1) The board may wish to maximise voting in respect of any resolution, whether that resolution is to be considered at an Annual General Meeting or at a Special General Meeting that is convened in stages at 1 or more different times and in 1 or more different locations.
+
+(3.2) In addition to the requirement in [clause 2.17](#DLM7262599) of this appendix regulating when voting papers must be issued, the board may also issue or make available voting papers during or after a general meeting, including during and after any stage of a Special General Meeting.
+
+(3.3) Despite the requirement in [clause 2.16](#DLM7262599) of this appendix, the board may permit beneficiaries to submit a voting paper at a general meeting, including during and after any stage of a Special General Meeting.
+
+(3.4) If the board wishes to adopt voting procedures in accordance with this clause, it must provide beneficiaries with a final date on which any postal or electronic votes must be received and beneficiaries must be permitted to withdraw or amend their vote at any time prior to that final date.
+
+(3.5) If the returning officer is not present at any general meeting or any stage of a Special General Meeting, any voting papers received must be placed in a sealed envelope and delivered to the returning officer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 4 clause 3: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+<a id="DLM7262601"></a>
+
+## Appendix 5 Schedule of corpus lands
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 appendix 5: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+| **Corpus lands set aside as Papakainga and Māra Kai**<br>**Title reference** | **Legal description** |
+| --- | --- |
+| GS2A/336 | Lots 41 and 42, Part Lot 43, and Part Lot 45 Deposited Plan 1154 |
+| GS2A/1029 | Part Pukepapa F Block Deposited Plan 3487 |
+| GS2A/1100 | Lots 1–11 Deposited Plan 3507 |
+| GS2A/1110 | Lots 2–6, 8–9, and 11 Deposited Plan 3488 |
+| GS2B/145 | Lot 1 Deposited Plan 5229 |
+| GS2B/877 | Part Section 83 Block I Waimata Survey District |
+| GS2B/1216 | Karaka No 17 Block |
+| GS4C/1377 | Lot 1 Deposited Plan 6697 |
+| GS4C/1378 | Part Lot 1 Deposited Plan 2274 and Part Lot 25 Deposited Plan 1154 |
+| GS4D/210 | Lot 41 Deposited Plan 3863, Lot 5 Deposited Plan 4591, and Part Lots 2–4 Deposited Plan 3863 |
+
+| **Title reference**<br>**Remainder of corpus lands** | **Legal description** |
+| --- | --- |
+| GS1D/806 | Lot 2 Deposited Plan 5229 |
+| GS2A/1028 | Part Repongaere 4B Block |
+| GS2A/1361 | Part Tangihanga 1A Block |
+| GS2B/1215 | Manukawhitikitiki 2H Block |
+| GS2B/1217 | Puhatikotiko 6B Block |
+| GS2B/1221 | Lot 3 Deposited Plan 1648 |
+| GS2B/1223 | Part Okahuatiu 1D2B1 Block |
+| GS2B/1225 | Part Karaka No 15 Block |
+| GS2B/1226 | Manukawhitikitiki 1B2 Block |
+| GS3B/1247 | Tangihanga 1D Block |
+| GS5D/697 | Lots 1–6 Deposited Plan 8533 |
+| GS125/22 | Lot 1 Deposited Plan 4831 |
+
+<a id="DLM7262604"></a>
+
+## Schedule 2 Land to have status of general land
+
+[s 30](#DLM7262022)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+| **Title reference**<br>GS1A/1233 | **Legal description**<br>Part Puhatikotiko 5B2A Block |
+| --- | --- |
+| GS1D/1410 | Lot 2 Deposited Plan 3168 |
+| GS2A/501 | Lot 1 Deposited Plan 2950 |
+| GS2A/502 | Lot 2 Deposited Plan 2950 |
+| GS2B/291 | Puhatikotiko 5A Block |
+| GS2B/292 | Puhatikotiko 4B1 Block |
+| GS2B/293 | Puhatikotiko 5B1 Block |
+| GS2B/294 | Puhatikotiko 3B1 Block |
+| GS2B/295 | Part Puhatikotiko 1B1 Block and Part Puhatikotiko 4A Block |
+| GS2B/1218 | Lot 1 Deposited Plan 2405 and Lot 2 Deposited Plan 2193 |
+| GS2C/818 | Part Puhatikotiko 7B1 Block |
+| GS2C/1247 | Manukawhitikitiki D2A2 Block |
+| GS2C/1246 | Manukawhitikitiki D2A1 Block |
+| GS3C/1357 | Waituhi 1D2A Block and Section 106 Block VIII Waimata Survey District |
+| GS5B/246 | Lots 1 and 2 Deposited Plan 6892 |
+| GS5D/58 | Puhatikotiko 3A Block |
+| GS5D/59 | Lot 1 Deposited Plan 2596 |
+
+<a id="DLM7262606"></a>
+
+## Schedule 3 Land to have status of Māori freehold land
+
+[s 32](#DLM7262025)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+| **Title reference**<br>GS1D/806<br>GS2A/336<br>GS2A/1028<br>GS2A/1029<br>GS2A/1100<br>GS2A/1110 | **Legal description**<br>Lot 2 Deposited Plan 5229<br>Lots 41 and 42, Part Lot 43, and Part Lot 45 Deposited Plan 1154<br>Part Repongaere 4B Block<br>Part Pukepapa F Block Deposited Plan 3487<br>Lots 1–11 Deposited Plan 3507<br>Lots 2–6, 8–9, and 11 Deposited Plan 3488 |
+| --- | --- |
+| GS2A/1361 | Part Tangihanga 1A Block |
+| GS2B/145 | Lot 1 Deposited Plan 5229 |
+| GS2B/877 | Part Section 83 Block I Waimata Survey District |
+| GS2B/1215 | Manukawhitikitiki 2H Block |
+| GS2B/1216 | Karaka No 17 Block |
+| GS2B/1217 | Puhatikotiko 6B Block |
+| GS2B/1219 | Puhatikotiko 5B2B2B Block |
+| GS2B/1220 | Puhatikotiko 5B2B1 Block |
+| GS2B/1221 | Lot 3 Deposited Plan 1648 |
+| GS2B/1222 | Puhatikotiko 5B2B5 Block |
+| GS2B/1223 | Part Okahuatiu 1D2B1 Block |
+| GS2B/1224 | Poututu B5 Block |
+| GS2B/1225 | Part Karaka No 15 Block |
+| GS2B/1226 | Manukawhitikitiki 1B2 Block |
+| GS2C/908 | Puhatikotiko 6A Block |
+| GS2D/1071 | Puhatikotiko 5B2B2C Block |
+| GS3B/214 | Puhatikotiko 5B2B2A Block |
+| GS3B/1247 | Tangihanga 1D Block |
+| GS4C/1377 | Lot 1 Deposited Plan 6697 |
+| GS4C/1378 | Part Lot 1 Deposited Plan 2274 and Part Lot 25 Deposited Plan 1154 |
+| GS4D/210 | Lot 41 Deposited Plan 3863, Lot 5 Deposited Plan 4591, and Part Lots 2–4 Deposited Plan 3863 |
+| GS5B/255 | Part Repongaere 4C Block |
+| GS5D/697 | Lots 1–6 Deposited Plan 8533 |
+| GS125/22 | Lot 1 Deposited Plan 4831 |
+
+<a id="DLM7262608"></a>
+
+## Schedule 4 Application of provisions of 1993 Act to Māori freehold land that is trust property
+
+[s 33](#DLM7262026)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
+
+| **Provision of 1993 Act** | **Applies** | **Modifications** |
+| --- | --- | --- |
+| [Section 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290547) | No, but *see* [sections 27](#DLM7262015) and [35](#DLM7262031) of this Act |  |
+| [Section 18(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290548) | No, but *see* [sections 27](#DLM7262015) and [36](#DLM7262032) of this Act |  |
+| [Sections 19–26](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290549) | Yes | [Section 26](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290564) is subject to [section 41](#DLM7262041) of this Act. |
+| [Sections 27–29](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290754) | Yes |  |
+| [Sections 31–36](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290785) | Yes |  |
+| [Section 37](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290900) | Yes | To avoid doubt, subject to [sections 34 to 37](#DLM7262029) of this Act. |
+| [Sections 38–49](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290901) | Yes |  |
+| [Parts 2](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290927), [3](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290950) | Yes |  |
+| [Part 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291209) | Yes | Subject to [sections 24](#DLM7262007) and [25](#DLM7262008) of this Act. |
+| [Part 5](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291269) | Yes |  |
+| [Part 6](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291286) (except [sections 136](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291500), [143](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291508)) | Yes | Under [sections 133](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291294) and [135](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291299), in addition to the jurisdiction conferred by those sections, the court may make an order if it is satisfied that the order is necessary to correct an error or omission in [Schedule 2](#DLM7262604) or [3](#DLM7262606) of this Act.<br>Under [sections 133](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291294), [134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297), [135](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291299), and [137](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291502), the court must also be satisfied that the trust board supports the making of the order.<br>For the purposes of [section 137](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291502),—<br>- (a) the trust must be treated as if it were a trust constituted under [Part 12](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291869) of the 1993 Act; and<br>- (b) [section 137(1)(e)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291502) does not apply; and<br>- (c) the court must be satisfied that the requirements of [section 150A(1)(a)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291531) are met by the trust. |
+| [Sections 136](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291500), [143](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291508) | No |  |
+| [Part 7](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291510) (except [sections 145–147](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291511), [150A](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291531)) | No |  |
+| [Sections 145–147](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291511), [150A](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291531) | Yes | Subject to the provisions of this Act.<br>For the purposes of<br>section 147<br>, the trust must be treated as if it were an ahu whenua trust. |
+| [Part 8](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291539) | Yes | For the purposes of<br>section 159<br>, the trust must be treated as if it were an ahu whenua trust.<br>For the purposes of a vesting order under [section 164](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291580), the reference to the provisions of [Part 7](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291510) of the 1993 Act must be read as a reference to [sections 38 to 40](#DLM7262035) of this Act. |
+| [Part 9](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291587) | No |  |
+| [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) | No |  |
+| [Part 11](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291819) | No |  |
+| [Part 12](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291869) (except [section 218](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291892)) | No |  |
+| [Part 13](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292146) | No |  |
+| [Section 218](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291892) | Yes | For the purposes of [section 218](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291892), the trust must be treated as if it were constituted under [Part 12](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291869) of the 1993 Act. |
+| [Part 14](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292542) (except [sections 296](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292558), [298](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292565)) | Yes | Under [section 288(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292547), the court must also have regard to the opinion of the trust board.<br>Under [section 288(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292547), the court must not make an order unless it is also satisfied that the trust board supports the application.<br>Under [section 288(4)(b)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292547), the court must not make a partition order unless it is satisfied that the order effects an alienation of land, by gift, to 1 or more lineal descendants of Wi Pere in accordance with the succession provisions of the trust.<br>For the purposes of [section 308(6)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292596), the trust must be treated as if it were an ahu whenua trust.<br>Under [section 308(6)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292596), the court must not make an aggregation order unless it has first consulted the trust board.<br>Under [section 312(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292804), the court must not make an order unless it is also satisfied that the trust board supports the exchange.<br>For the purposes of [section 317](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292812), the court must also be satisfied that the trust board supports the order. |
+| [Sections 296](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292558), [298](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292565) | No |  |
+| [Part 15](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292862) | No |  |
+| [Parts 16](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292873), [17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) | Yes |  |
+| [Part 18](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292897) (except [sections 350–352](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293008), [354](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293012), [356–358A](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293014), [362](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026)) | Yes |  |
+| [Sections 350–352](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293008), [354](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293012), [356–358A](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293014), [362](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) | No |  |
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Maori Purposes Act 1991. The reprint incorporates all the amendments to the Act as at 1 February 2002, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Māori Purposes (Wi Pere Trust) Act 1991 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-[Maori Purposes Act 1991 Amendment Act 2001](../2001/12-maori-purposes-act-1991-amendment-act-2001.md#DLM90107) (2001 No 12)
-
-Property (Relationships) Amendment Act 2001 (2001 No 5): [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570)
-
-Financial Reporting Amendment Act 1997 (1997 No 17): [section 6(1)](../1997/17-financial-reporting-amendment-act-1997.md#DLM408960)
-
-[Maori Purposes (Wi Pere Trust) Act 1994](../1994/3-maori-purposes-wi-pere-trust-act-1994.md#DLM328958) (1994 No 3)
+Māori Purposes Act 2017 (2017 No 18): [Part 1](../2017/18-maori-purposes-act-2017.md#DLM6532220)
