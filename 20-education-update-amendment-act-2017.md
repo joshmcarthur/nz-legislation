@@ -9,7 +9,7 @@ assent: "2017-05-15"
 
 # Education (Update) Amendment Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/20/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/20/en/2017-05-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 15 May 2017
 
@@ -3277,7 +3277,7 @@ After [Part 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 >
 > #### 10 Repeal of clauses 6 to 9 and this clause
 >
-> (1) Clauses 1 to 4 are repealed on 1 January 2018.
+> (1) Clauses 6 to 9 are repealed on 1 January 2018.
 >
 > (2) This clause is repealed on 2 January 2018.
 
@@ -3976,7 +3976,7 @@ or earlier by OIC (see section 2(4) and (6). Section 161(3)
 
 <a id="DLM6929123"></a>
 
-#### [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) (1964 No 135)
+#### Education Act 1964 (1964 No 135)
 
 In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), repeal the definition of **correspondence school** or **correspondence classes**.
 
@@ -3986,19 +3986,19 @@ Repeal [section 98(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM7137200"></a>
 
-#### [Education Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) (2010 No 25)
+#### Education Amendment Act 2010 (2010 No 25)
 
 Repeal [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md).
 
 <a id="DLM6929126"></a>
 
-#### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+#### Human Rights Act 1993 (1993 No 82)
 
 In [section 28(2)(a) and (b)](../1993/82-human-rights-act-1993.md#DLM304490), replace “section 65 of the Private Schools Conditional Integration Act 1975” with “section 464 of the Education Act 1989”.
 
 <a id="DLM6929127"></a>
 
-#### [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) (1988 No 20)
+#### State Sector Act 1988 (1988 No 20)
 
 In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), definition of **education service**, paragraph (a)(ii), replace “the Private Schools Conditional Integration Act 1975” with “Part 33 of the Education Act 1989”.
 
@@ -4008,19 +4008,19 @@ In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 <a id="DLM6929130"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 In [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113), Part 1, delete “Careers New Zealand”.
 
 <a id="DLM6929131"></a>
 
-#### [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) (1956 No 47)
+#### Government Superannuation Fund Act 1956 (1956 No 47)
 
 In [section 2](../1956/47-superannuation-act-1956.md#DLM446007), definition of **controlling authority**, repeal paragraph (cb).
 
 <a id="DLM6929133"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, delete “Careers New Zealand”.
 
@@ -4030,19 +4030,19 @@ In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, delete “Ca
 
 <a id="DLM6929135"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 In [section 7(1)(d)](../2004/115-crown-entities-act-2004.md#DLM329641), delete “(including correspondence schools)”.
 
 <a id="DLM6929137"></a>
 
-#### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 In [section 60RAB(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), replace “a school that is currently designated under section 152(1) of the Education Act 1989 as a correspondence school” with “Te Aho o Te Kura Pounamu The Correspondence School”.
 
 <a id="DLM6929138"></a>
 
-#### [Taranaki Scholarships Trust Board Act 1957](../1957/108-taranaki-scholarships-trust-board-act-1957.md#DLM317731) (1957 No 108)
+#### Taranaki Scholarships Trust Board Act 1957 (1957 No 108)
 
 In [section 2](../1957/108-taranaki-scholarships-trust-board-act-1957.md#DLM317737), insert in its appropriate alphabetical order:
 
@@ -4054,7 +4054,7 @@ In [section 12(5)](../1957/108-taranaki-scholarships-trust-board-act-1957.md#DLM
 
 <a id="DLM6929141"></a>
 
-#### [Vulnerable Children Act 2014](../2014/40-vulnerable-children-act-2014.md#DLM5501600) (2014 No 40)
+#### Vulnerable Children Act 2014 (2014 No 40)
 
 In [Schedule 1](../2014/40-vulnerable-children-act-2014.md#DLM6006325), after item (27), insert:
 
