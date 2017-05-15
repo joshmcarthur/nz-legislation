@@ -9,9 +9,9 @@ assent: "2014-12-11"
 
 # Public Safety (Public Protection Orders) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 15 May 2017
 
 **Assent:** 11 December 2014
 
@@ -60,6 +60,8 @@ In this Act, unless the context otherwise requires,—
 
 **contract residence** means a residence that is for the time being managed under a residence management contract
 
+**controlled drug** has the same meaning as in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
+
 **corrections officer** has the same meaning as the term officer in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
 **court** means the High Court
@@ -101,9 +103,13 @@ In this Act, unless the context otherwise requires,—
 
 **management plan**, in relation to a resident, means the plan prepared for the resident, under [section 42](#DLM4751138), as varied from time to time under this Act
 
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+
 **mentally disordered** has the same meaning as in the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
 
 **Minister** means the Minister of the Crown for the time being responsible for the department
+
+**precursor substance** has the same meaning as in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
 
 **prison** has the same meaning as in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
@@ -115,8 +121,8 @@ In this Act, unless the context otherwise requires,—
 
 - (a) any article that could, while in the possession of the resident, be harmful to that resident or to any other person:
 - (b) any medicines (within the meaning of [section 3](../1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981), except for medicines prescribed for the resident under that Act:
-- (c) any controlled drugs and precursor substances (specified or described in [Schedule 1](../1975/116-misuse-of-drugs-act-1975.md#DLM436576), [2](../1975/116-misuse-of-drugs-act-1975.md#DLM436586), [3](../1975/116-misuse-of-drugs-act-1975.md#DLM436723), or [4](../1975/116-misuse-of-drugs-act-1975.md#DLM436770) of the Misuse of Drugs Act 1975), except for medicines prescribed for the resident under the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789):
-- (d) any psychoactive substance (within the meaning of [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013):
+- (c) any controlled drugs and precursor substances, except for medicines prescribed for the resident under the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789):
+- (d) any psychoactive substance:
 - (e) any alcohol:
 - (f) any other intoxicating substance:
 - (g) any tobacco:
@@ -131,6 +137,8 @@ In this Act, unless the context otherwise requires,—
 - (p) any other article or substance that the resident is not permitted to possess under rules made under [section 119](#DLM4751251)
 
 **protective supervision order** means an order made under [section 93](#DLM4751221)
+
+**psychoactive substance** has the same meaning as in [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
 
 **public protection order** means an order made under [section 13](#DLM4751106)
 
@@ -175,6 +183,17 @@ In this Act, unless the context otherwise requires,—
 - (b) who has asked for notice or advice of matters or decisions or directions, and copies of orders and conditions, and has given his or her current address, under [section 31](../2002/39-victims-rights-act-2002.md#DLM157897) of the Victims' Rights Act 2002
 
 **x-ray search** has the same meaning as in [section 92](../2004/50-corrections-act-2004.md#DLM296031) of the Corrections Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **controlled drug**: inserted, on 15 May 2017, by [section 4(1)](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017309) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 **medical practitioner**: inserted, on 15 May 2017, by [section 4(1)](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017309) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 **precursor substance**: inserted, on 15 May 2017, by [section 4(1)](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017309) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 **prohibited item** paragraph (c): replaced, on 15 May 2017, by [section 4(2)](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017309) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 **prohibited item** paragraph (d): replaced, on 15 May 2017, by [section 4(2)](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017309) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+- Section 3 **psychoactive substance**: inserted, on 15 May 2017, by [section 4(1)](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017309) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
 
 <a id="DLM4751094"></a>
 
@@ -1523,6 +1542,47 @@ Where, as a result of the cancellation under [section 91](#DLM4751218), a person
 
 ### Subpart 7 Protective supervision
 
+<a id="DLM7253925"></a>
+
+#### 92A Interpretation
+
+In this subpart, unless the context otherwise requires,—
+
+**bodily sample** means—
+
+- (a) a sample of a person’s blood, breath, hair, or urine; or
+- (b) any other sample of a similar kind from the person
+
+**drug or alcohol monitoring device** means a device, connected to a person's body, that is able to detect the presence in the person's body of 1 or more of the following:
+
+- (a) a controlled drug used by the person:
+- (b) a psychoactive substance used by the person:
+- (c) alcohol consumed by the person
+
+**drug or alcohol requirement** means a requirement imposed under [section 94](#DLM4751222) on a person under a protective supervision order that prohibits the person from doing 1 or more of the following:
+
+- (a) using a controlled drug (other than a medicine prescribed for the person under the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789)):
+- (b) using a psychoactive substance:
+- (c) consuming alcohol
+
+**medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
+
+**medical officer** means—
+
+- (a) a person acting in a hospital who, in the normal course of the person's duties, takes blood specimens; or
+- (b) a nurse; or
+- (c) a medical laboratory technologist
+
+**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
+
+**testing** of a person for a controlled drug, a psychoactive substance, or alcohol includes, without limitation, the person’s permitting the collection for analysis of a bodily sample
+
+<details><summary>Amendment history</summary>
+
+- Section 92A: inserted, on 15 May 2017, by [section 5](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017319) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
 <a id="DLM4751221"></a>
 
 #### 93 Replacement of public protection order with protective supervision order
@@ -1560,6 +1620,148 @@ Notice of any requirements imposed by the court on a person under a protective s
 
 2002 No 10 [s 107K(8)](../2002/10-parole-act-2002.md#DLM139638)
 
+### Drug or alcohol requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 May 2017, by [section 6](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017335) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+<a id="DLM7253947"></a>
+
+#### 95A Imposition, and effect, of drug or alcohol requirement
+
+(1) This section applies if a court imposes a drug or alcohol requirement on a person subject to a protective supervision order.
+
+(2) The court cannot direct, indicate, or require that the person subject to the order undergo or submit to drug or alcohol testing or continuous monitoring, but the requirement means that the person must comply with all directions arising from an authorised person giving the person notice under [section 95B(2)](#DLM7253948).
+
+(3) The court must advise the person that the person must do any 1 or more of the following things if directed to do so by notice given by an authorised person under [section 95B(2)](#DLM7253948):
+
+- (a) undergo testing for a controlled drug, a psychoactive substance, or alcohol:
+- (b) submit to continuous monitoring of the person's compliance with the drug or alcohol requirement through a drug or alcohol monitoring device connected to the person’s body:
+- (c) contact an automated system, and undergo testing for a controlled drug, a psychoactive substance, or alcohol if required by a response notice given by the automated system.
+
+<details><summary>Amendment history</summary>
+
+- Section 95A: inserted, on 15 May 2017, by [section 6](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017335) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+<a id="DLM7253948"></a>
+
+#### 95B Person with drug or alcohol requirement may be directed to undergo testing or submit to continuous monitoring
+
+(1) This section applies to a person who is subject to a protective supervision order with a drug or alcohol requirement.
+
+(2) An authorised person may, by notice given to a person to whom this section applies, direct the person to do any 1 or more of the following:
+
+- (a) undergo testing for a controlled drug, a psychoactive substance, or alcohol using a testing procedure prescribed in rules made under [section 103C(a)](#DLM7253992):
+- (b) submit, during a reasonable period specified in the notice, to continuous monitoring of the person's compliance with the drug or alcohol requirement through a drug or alcohol monitoring device of a type prescribed in rules made under [section 103C(d)](#DLM7253992):
+- (c) contact, in 1 or more specified reasonably practicable ways, during 1 or more specified periods on specified days, a specified automated system and, if required by a response notice given by the automated system, undergo testing for a controlled drug, a psychoactive substance, or alcohol, using a specified testing procedure prescribed in rules made under [section 103C(a)](#DLM7253992).
+
+(3) An authorised person exercising that person’s discretion under subsection (2)—
+
+- (a) must comply with any rules made under [section 103C](#DLM7253992); and
+- (b) may—
+  - (i) select a person to do what is specified in subsection (2)(a), (b), or (c) in any manner (including randomly); and
+  - (ii) make a determination in respect of the person with or without evidence that the person has breached the condition; and
+- (c) must, if directing the person to do what is specified in subsection (2)(a) or (c), determine the prescribed testing procedure to be used for the testing the person is directed to do under subsection (2)(a), or required if the person is selected to undergo testing by an automated system that the person is directed to contact under subsection (2)(c).
+
+(4) A notice given to a person under subsection (2)(b) may include a direction that the person comply with instructions specified in the notice that are reasonably necessary for the effective administration of the continuous monitoring (for example, an instruction to charge the monitoring device regularly or protect it from events, such as submersion in water, that may damage it or interfere with its functioning).
+
+(5) An automated system specified in a notice given under subsection (2)(c) must include an automated selection method that determines, in any manner consistent with rules made under [section 103C(b)](#DLM7253992) (including randomly), whether the person is required to undergo testing.
+
+(6) Only a medical practitioner or medical officer may collect a blood sample from a person under this section.
+
+(7) In this section and in [sections 95C to 95E](#DLM7253950) and [103A](#DLM7253988), **authorised person** means a person who is—
+
+- (a) a constable; or
+- (b) an employee of the department authorised by the chief executive to direct persons to whom this section applies to undergo testing or monitoring.
+
+<details><summary>Amendment history</summary>
+
+- Section 95B: inserted, on 15 May 2017, by [section 6](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017335) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+<a id="DLM7253950"></a>
+
+#### 95C How notice of direction to undergo testing or to submit to continuous monitoring may be given
+
+(1) An authorised person may give a person to whom [section 95B](#DLM7253948) applies a notice under section 95B(2) in any of the following ways:
+
+- (a) by giving the notice personally and in writing to the person:
+- (b) by giving the notice personally and orally to the person, then, unless the notice directs the person only to undergo breath screening, as soon as practicable recording it in writing and giving a copy to the person:
+- (c) if the notice is given under [section 95B(2)(a)](#DLM7253948), by giving the notice to the person by telephone or other means of electronic communication (as defined in [section 209](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844433) of the Contract and Commercial Law Act 2017), then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the person.
+
+(2) An automated system must, in response to a person contacting it as directed by a notice given under [section 95B(2)(c)](#DLM7253948) and subsection (1), give the person a spoken or written response notice specifying whether the person is required to undergo testing.
+
+(3) A notice given by an authorised person under subsection (1)(c), or a response notice that is given by an automated system under subsection (2) and that requires a person to undergo testing, must specify the name and location of a testing facility to which the person is required to report to undergo testing, and the time or times when the person is required to report, under [section 95D](#DLM7253951).
+
+<details><summary>Amendment history</summary>
+
+- Section 95C: inserted, on 15 May 2017, by [section 6](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017335) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+<a id="DLM7253951"></a>
+
+#### 95D Where prescribed testing procedure may be carried out
+
+(1) An authorised person may require a person to whom [section 95B](#DLM7253948) applies to undergo testing at the place where the person is given notice under section 95B(2) personally by the authorised person.
+
+(2) Subsection (1) applies even if the place where the person is given notice personally by the authorised person is—
+
+- (a) a public place (as defined in [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981); or
+- (b) a place that is wholly or partly outside a dwelling house, or any other building, at the person’s residential address.
+
+(3) However, a person cannot be required to undergo a prescribed testing procedure in a place specified in subsection (2)(a) or (b) if the testing procedure involves the collection of blood or urine.
+
+(4) A person given notice personally (in writing or orally) by the authorised person may be required by the authorised person, if subsection (3) applies or if it is not reasonably practicable to require the person to undergo testing at the place where the person is given notice, to accompany the authorised person to any other place where it is likely that it will be reasonably practicable for the person to undergo testing.
+
+(5) A person given a notice under [section 95C(1)(c) or (2)](#DLM7253950) that requires the person to undergo testing is required to report to the testing facility whose name and location are specified in the notice, at the time or times specified, to undergo testing.
+
+<details><summary>Amendment history</summary>
+
+- Section 95D: inserted, on 15 May 2017, by [section 6](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017335) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+<a id="DLM7253952"></a>
+
+#### 95E Information obtained from drug and alcohol testing or monitoring
+
+(1) Information obtained following a direction under [section 95B(2)](#DLM7253948) (from a prescribed testing procedure or a drug or alcohol monitoring device) about a person subject to a protected supervision order with a drug or alcohol requirement—
+
+- (a) may be used for all or any of the following purposes:
+  - (i) verifying compliance by the person with the drug or alcohol requirement:
+  - (ii) detecting non-compliance by the person with the drug or alcohol requirement, and providing evidence of that non-compliance:
+  - (iii) verifying that the person has not tampered or otherwise interfered with a drug or alcohol monitoring device:
+  - (iv) any purpose for which the person has requested to use the information or consented to its use; and
+- (b) must not, except at the request or with the consent of the person, be used—
+  - (i) as evidence that the person committed an offence, other than an offence against [section 103](#DLM4751231), [103A](#DLM7253988), or [103B](#DLM7253989); or
+  - (ii) for any other purpose not listed in paragraph (a).
+
+(2) A court may, in the absence of evidence that is available to the court and that is to the contrary effect, presume that any information that an authorised person has certified in writing was obtained from a prescribed testing procedure or a drug or alcohol monitoring device—
+
+- (a) is accurate; and
+- (b) was obtained in the manner required by [sections 95B to 95D](#DLM7253948).
+
+<details><summary>Amendment history</summary>
+
+- Section 95E: inserted, on 15 May 2017, by [section 6](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017335) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+### Variation of requirements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 May 2017, by [section 6](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017335) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
 <a id="DLM4751224"></a>
 
 #### 96 Court may vary requirements of protective supervision order
@@ -1585,6 +1787,14 @@ If the requirements of a protective supervision order are varied or discharged, 
 - (c) the Police.
 
 2002 No 10 [s 107O(1)](../2002/10-parole-act-2002.md#DLM139648)
+
+### Review of order
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 May 2017, by [section 7](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017344) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
 
 <a id="DLM4751227"></a>
 
@@ -1632,11 +1842,154 @@ If the requirements of a protective supervision order are varied or discharged, 
 - (c) the Police:
 - (d) every victim of the person formerly subject to protective supervision; but the chief executive may withhold notice of a particular matter if disclosure of the matter would unduly interfere with the privacy of any other person (other than the person formerly subject to protective supervision).
 
+### Offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 May 2017, by [section 8](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017346) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
 <a id="DLM4751231"></a>
 
 #### 103 Offence to breach protective supervision order
 
 A person who is subject to a protective supervision order and who breaches, without reasonable excuse, any requirements included in that order is liable on conviction to imprisonment for a term not exceeding 2 years.
+
+<a id="DLM7253988"></a>
+
+#### 103A Offences related to drug or alcohol requirements
+
+(1) A person who is subject to a protective supervision order with a drug or alcohol requirement commits an offence if the person—
+
+- (a) refuses or fails, without reasonable excuse,—
+  - (i) to undergo a testing procedure when directed to do so under [section 95B(2)(a)](#DLM7253948) and [95D](#DLM7253951); or
+  - (ii) to submit to continuous monitoring when directed to do so under [section 95B(2)(b)](#DLM7253948); or
+  - (iii) to accompany an authorised person, when required to do so under [section 95D(4)](#DLM7253951), to a place where it is likely that it will be reasonably practicable for the person subject to the order to undergo testing; or
+  - (iv) to contact a specified automated system when directed to do so under [section 95B(2)(c)](#DLM7253948); or
+  - (v) to report, at any time or times when required to do so under [section 95D(5)](#DLM7253951), to a specified testing facility to undergo testing; or
+  - (vi) to undergo a testing procedure when required to do so under [sections 95B(2)(c)](#DLM7253948) and [95D](#DLM7253951); or
+- (b) does anything with the intention of diluting or contaminating a bodily sample required under [section 95B(2)(a) or (c)](#DLM7253948) for the purposes of a prescribed testing procedure; or
+- (c) tampers with a drug or alcohol monitoring device required under [section 95B(2)(b)](#DLM7253948) or does anything with the intention of interfering with the functioning of that device.
+
+(2) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 2 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: inserted, on 15 May 2017, by [section 9](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017348) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+<a id="DLM7253989"></a>
+
+#### 103B Offence to refuse authorised person entry to residential address
+
+(1) This section applies to a person who is—
+
+- (a) subject to a protective supervision order with a drug or alcohol requirement; and
+- (b) directed, under [section 95B(2)(b)](#DLM7253948), to submit to continuous monitoring of the person’s compliance with the requirement.
+
+(2) A person to whom this section applies commits an offence if the person refuses or fails, without reasonable excuse, to allow an authorised person to enter the person’s residential address for all or any of the following purposes:
+
+- (a) attaching a drug or alcohol monitoring device to, or removing the device from, the person:
+- (b) servicing or inspecting the device:
+- (c) installing, removing, servicing, or inspecting any equipment necessary for the operation of the device.
+
+(3) A person who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000.
+
+(4) In subsection (2), **authorised person** means any of the following:
+
+- (a) an authorised person (as defined in [section 95B(7)](#DLM7253948)) who has produced evidence of that person’s identity to the person to whom this section applies:
+- (b) a person accompanying a person described in paragraph (a):
+- (c) a person who—
+  - (i) has produced evidence of that person’s identity to the person to whom this section applies; and
+  - (ii) is authorised in writing by an authorised person (as defined in [section 95B(7)](#DLM7253948)) to enter the residential address of the person to whom this section applies for all or any of the following purposes:
+    - (A) attaching a drug or alcohol monitoring device to, or removing the device from, the person:
+    - (B) servicing or inspecting the device:
+    - (C) installing, removing, servicing, or inspecting any equipment necessary for the operation of the device; and
+  - (iii) has produced that written authority to the person to whom this section applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 103B: inserted, on 15 May 2017, by [section 9](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017348) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+### Rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 May 2017, by [section 9](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017348) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+<a id="DLM7253992"></a>
+
+#### 103C Rules about testing and monitoring of persons with drug or alcohol requirements
+
+The chief executive may, by notice in the *Gazette*, make rules for all or any of the following purposes:
+
+- (a) prescribing, for the purposes of [section 95B(2)(a) and (c)](#DLM7253948), 1 or more types of testing procedure that a person to whom section 95B applies may be directed to undergo:
+- (b) specifying how often each of the prescribed testing procedures may be carried out:
+- (c) prohibiting authorised persons from directing a person to whom [section 95B](#DLM7253948) applies to undergo certain testing procedures if other less intrusive testing procedures are available and are sufficient in the circumstances:
+- (d) prescribing, for the purposes of [section 95B(2)(b)](#DLM7253948), 1 or more types of drug or alcohol monitoring device that may be connected to a person to whom section 95B applies:
+- (e) specifying restrictions as to how often, and for how long,—
+  - (i) continuous monitoring may be carried out:
+  - (ii) a person may be required to contact an automated system:
+- (f) prescribing, for any 1 or more of the following, minimum levels that must be present in a bodily sample collected from a person in order for the sample to be used as evidence that the person has breached a drug or alcohol requirement:
+  - (i) controlled drugs:
+  - (ii) psychoactive substances:
+  - (iii) alcohol.
+
+<details><summary>Amendment history</summary>
+
+- Section 103C: inserted, on 15 May 2017, by [section 9](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017348) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+<a id="DLM7253993"></a>
+
+#### 103D Further provisions concerning rules made under section 103C
+
+(1) Rules made under [section 103C(a)](#DLM7253992) may, without limitation, prescribe testing procedures that do all or any of the following:
+
+- (a) include, as part of the procedure, either or both of the following:
+  - (i) breath screening:
+  - (ii) the collection and analysis of a bodily sample:
+- (b) require a person to be supervised by another person of the same sex during the collection of a bodily sample required for testing:
+- (c) provide for a person to elect, if the person meets in advance all actual and reasonable costs, to have part of a bodily sample (or 1 bodily sample from a set of samples collected at the same time) independently tested in a manner prescribed in the rules.
+
+(2) The chief executive may make rules under [section 103C](#DLM7253992) only if satisfied that the rules—
+
+- (a) prescribe testing procedures that are no more intrusive than is reasonably necessary to ensure compliance with a drug or alcohol requirement; and
+- (b) allow for persons with drug or alcohol requirements to be tested no more often than is reasonably necessary to ensure compliance with the requirement; and
+- (c) ensure that persons liable to testing and monitoring are afforded as much privacy and dignity as is reasonably practicable.
+
+(3) Subsection (1)(b) overrides subsection (2)(c).
+
+<details><summary>Amendment history</summary>
+
+- Section 103D: inserted, on 15 May 2017, by [section 9](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017348) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
+
+<a id="DLM7253994"></a>
+
+#### 103E Availability of rules made under section 103C and status under Legislation Act 2012
+
+(1) The chief executive must ensure that any rules made under [section 103C](#DLM7253992) are, while in force, made available—
+
+- (a) on an Internet site that is maintained by or on behalf of the department and that is, so far as practicable, publicly available free of charge; and
+- (b) for public inspection free of charge; and
+- (c) for purchase at a reasonable price.
+
+(2) Rules made under [section 103C](#DLM7253992) are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 103E: inserted, on 15 May 2017, by [section 9](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017348) of the Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 86).
+
+</details>
 
 <a id="DLM4751232"></a>
 
@@ -2340,6 +2693,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016](../2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md#DLM7017303) (2016 No 86)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
