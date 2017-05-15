@@ -9,11 +9,19 @@ assent: "2016-11-15"
 
 # Sentencing (Drug and Alcohol Testing) Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/85/en/2016-11-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/85/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 May 2017
 
 **Assent:** 15 November 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice and Department of Corrections.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,8 +41,6 @@ This Act is the Sentencing (Drug and Alcohol Testing) Amendment Act 2016.
 - (b) the day immediately after the expiry of the 6-month period.
 
 (2) The **6-month period** is the period of 6 months that commences on the date on which this Act receives the Royal assent.
-
-IMPORTANT NOTE REGARDING COMMENCEMENT: If this Act commences before the [Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016](47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923517) (22 December 2016) complete the amendments in section 17 (add amends note). If the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 commences before this Act, complete the amendments in section 18. Clause 18 is more likely to apply and will apply if there is no OIC. —TJ & SB
 
 <a id="DLM7017207"></a>
 
@@ -101,11 +107,13 @@ In [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350), insert in their a
 
 #### 5 New section 4A inserted (Transitional, savings, and related provisions)
 
-After [section 4](../2002/9-sentencing-act-2002.md#DLM135350), insert:
+<details><summary>Amendment history</summary>
 
-> #### 4A Transitional, savings, and related provisions
->
-> The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+- Section 5: repealed, on 15 May 2017, by [section 18(2)](#DLM7017276).
+
+</details>
+
+*\[Repealed\]*
 
 ### Supervision
 
@@ -137,9 +145,13 @@ After [section 4](../2002/9-sentencing-act-2002.md#DLM135350), insert:
 >   - (ii) using a psychoactive substance:
 >   - (iii) consuming alcohol:
 
-(2) After [section 54I(4)](../2002/9-sentencing-act-2002.md#DLM136039), insert:
+(2) *\[Repealed\]*
 
-> (4A) However, subsection (4)(c) does not prevent the court from imposing a drug or alcohol condition, which would mean that the offender may be required, under section 80ZO(2)(b), to submit to continuous monitoring.
+<details><summary>Amendment history</summary>
+
+- Section 7(2): repealed, on 15 May 2017, by [section 18(2)](#DLM7017276).
+
+</details>
 
 ### Offence: supervision
 
@@ -437,9 +449,13 @@ After [section 80ZM](../2002/9-sentencing-act-2002.md#DLM136440), insert:
 
 #### 15 Section 93 amended (Imposition of conditions on release of offender sentenced to imprisonment for short term)
 
-After [section 93(2B)](../2002/9-sentencing-act-2002.md#DLM136469), insert:
+<details><summary>Amendment history</summary>
 
-> (2C) Subsection (2B) does not prevent the court from imposing a drug or alcohol condition, which would mean that the offender may be required, under section 80ZO(2)(b), to submit to continuous monitoring.
+- Section 15: repealed, on 15 May 2017, by [section 18(2)](#DLM7017276).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7017272"></a>
 
@@ -466,16 +482,13 @@ After [section 96](../2002/9-sentencing-act-2002.md#DLM136481), insert:
 
 #### 17 Consequential amendments and transitional provisions if this Act in force before Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016
 
-(1) This section applies if this Act comes into force before the [Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016](47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923517) comes into force.
+<details><summary>Amendment history</summary>
 
-(2) [Sections 4](47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923523) and [10](47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923536) and the [Schedule](47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923537) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 are repealed.
+- Section 17: repealed, on 15 May 2017, by [section 18(2)](#DLM7017276).
 
-(3) On the day that the [Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016](47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923517) comes into force, the following are repealed:
+</details>
 
-- (a) [section 54I(4A)](../2002/9-sentencing-act-2002.md#DLM136039) of the principal Act (as inserted by [section 7(2)](#DLM7017240) of this Act); and
-- (b) [section 93(2C)](../2002/9-sentencing-act-2002.md#DLM136469) of the principal Act (as inserted by [section 15](#DLM7017271) of this Act).
-
-(4) Insert the Schedule 1AA set out in [Part 1](#DLM7017278) of the Schedule of this Act as the first schedule to appear after the last section of the principal Act.
+*\[Repealed\]*
 
 <a id="DLM7017276"></a>
 
@@ -608,12 +621,20 @@ ss [17](#DLM7017275), [18](#DLM7017276)
 
 Insert as Part 2 of Schedule 1AA the Part 2 set out in [Part 1](#DLM7017278) of this schedule.
 
-**Legislative history**
+**Reprints notes**
 
-2016-11-02 Divided from Drug and Alcohol Testing of Community-based Offenders, Bailees, and Other Persons Legislation Bill (Bill 238–2) as Bill 238–3C
+### 1 General
 
-2016-11-08 Third reading
+This is a reprint of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-11-15 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice and Department of Corrections.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Sentencing (Drug and Alcohol Testing) Amendment Act 2016: [section 18(2)](#DLM7017276)
