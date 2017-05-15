@@ -10,7 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Petroleum Exploration and Extraction) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/18/en/2016-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/18/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 May 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [sections 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the Health and Safety at Work Act 2015—
 
@@ -881,9 +889,15 @@ SR 2013/208 [r 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 This Part applies to—
 
 - (a) a permit operator, in relation to an offshore production installation:
-- (b) a drilling contractor, in relation to a non-production offshore installation.
+- (b) a drilling contractor, in relation to an offshore non-production installation.
 
 SR 2013/208 [r 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(b): amended, on 15 May 2017, by [regulation 4](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187408) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+
+</details>
 
 ### Certificates of fitness
 
@@ -898,11 +912,17 @@ SR 2013/208 [r 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) The matters referred to in subclause (1)(a) and (b) may be covered by 1 certificate, if appropriate.
 
-(3) Subclause (1) does not apply to a permit operator of an offshore production installation or the drilling contractor of a non-production offshore installation who operates a verification scheme.
+(3) Subclause (1) does not apply to a permit operator of an offshore production installation or the drilling contractor of an offshore non-production installation who operates a verification scheme.
 
 (4) The permit operator or the drilling contractor must ensure that a copy of any certificate of fitness is sent to WorkSafe at least 30 days before the operation of the installation commences.
 
 SR 2013/208 [r 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(3): amended, on 15 May 2017, by [regulation 4](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187408) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+
+</details>
 
 <a id="DLM6728914"></a>
 
@@ -1024,7 +1044,7 @@ SR 2013/208 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 48 Duty to develop verification scheme
 
-(1) A permit operator of an offshore production installation or a drilling contractor of a non-production offshore installation (as the case may be) who intends to operate a verification scheme in relation to the installation must ensure that—
+(1) A permit operator of an offshore production installation or a drilling contractor of an offshore non-production installation (as the case may be) who intends to operate a verification scheme in relation to the installation must ensure that—
 
 - (a) a record is made of the safety-critical elements on the installation; and
 - (b) a copy of the record is given to an independent and competent person for review and comment; and
@@ -1033,11 +1053,18 @@ SR 2013/208 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (i) the contents of the record referred to in paragraph (a); or
   - (ii) the verification scheme.
 
-(2) In relation to a new offshore production installation or a new non-production offshore installation, a copy of the verification scheme must be submitted to WorkSafe at least 90 days (or any shorter period specified by WorkSafe) before the date on which the permit operator or the drilling contractor (as the case may be) intends to commence operating the installation.
+(2) In relation to a new offshore production installation or a new offshore non-production installation, a copy of the verification scheme must be submitted to WorkSafe at least 90 days (or any shorter period specified by WorkSafe) before the date on which the permit operator or the drilling contractor (as the case may be) intends to commence operating the installation.
 
 (3) In relation to an existing offshore production installation, a copy of the verification scheme must be submitted to WorkSafe at least 90 days (or any shorter period specified by WorkSafe) before the date on which the current certificate of fitness for the installation expires.
 
 SR 2013/208 [r 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1): amended, on 15 May 2017, by [regulation 4](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187408) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+- Regulation 48(2): amended, on 15 May 2017, by [regulation 4](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187408) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+
+</details>
 
 <a id="DLM6728618"></a>
 
@@ -1048,12 +1075,19 @@ SR 2013/208 [r 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) the permit operator or the drilling contractor has provided WorkSafe with a suitable verification scheme for the installation that contains the information specified in [Schedule 7](#DLM6728708); and
 - (b) WorkSafe is satisfied that the examination work will be carried out by an independent and competent person; and
 - (c) WorkSafe is satisfied that the verification scheme will be implemented,—
-  - (i) in relation to a new offshore production installation or non-production offshore installation, before the installation commences operations:
-  - (ii) in relation to an existing offshore production installation or non-production offshore installation, before the current certificate of fitness expires.
+  - (i) in relation to a new offshore production installation or offshore non-production installation, before the installation commences operations:
+  - (ii) in relation to an existing offshore production installation or offshore non-production installation, before the current certificate of fitness expires.
 
 (2) If WorkSafe recognises a verification scheme under this regulation, the permit operator or the drilling contractor (as the case may be) does not have to comply with the certification requirements imposed by [regulation 40](#DLM6728705).
 
 SR 2013/208 [r 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49(1)(c)(i): amended, on 15 May 2017, by [regulation 4](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187408) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+- Regulation 49(1)(c)(ii): amended, on 15 May 2017, by [regulation 4](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187408) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+
+</details>
 
 <a id="DLM6728714"></a>
 
@@ -1061,8 +1095,8 @@ SR 2013/208 [r 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) If a verification scheme has been recognised under [regulation 49](#DLM6728618), the permit operator or the drilling contractor (as the case may be) must implement the verification scheme,—
 
-- (a) in relation to a new offshore production installation or non-production offshore installation, before the installation commences operations:
-- (b) in relation to an existing offshore production installation or non-production offshore installation, before the current certificate of fitness expires.
+- (a) in relation to a new offshore production installation or offshore non-production installation, before the installation commences operations:
+- (b) in relation to an existing offshore production installation or offshore non-production installation, before the current certificate of fitness expires.
 
 (2) A permit operator or a drilling contractor who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -1070,6 +1104,13 @@ SR 2013/208 [r 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/208 [r 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(1)(a): amended, on 15 May 2017, by [regulation 4](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187408) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+- Regulation 50(1)(b): amended, on 15 May 2017, by [regulation 4](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187408) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+
+</details>
 
 <a id="DLM6728766"></a>
 
@@ -1148,10 +1189,16 @@ SR 2013/208 [r 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 This Part applies to—
 
 - (a) a permit operator who manages or controls a well operation:
-- (b) a permit operator, in relation a production installation, and a drilling contractor, in relation to a non-production installation, but only to the extent provided for in this Part:
+- (b) a permit operator, in relation to a production installation, and a drilling contractor, in relation to a non-production installation, but only to the extent provided for in this Part:
 - (c) a petroleum worker, but only to the extent provided for in this Part.
 
 SR 2013/208 [r 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55(b): amended, on 15 May 2017, by [regulation 5](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187409) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+
+</details>
 
 ### General duties
 
@@ -1461,22 +1508,22 @@ The following incidents arising out of, or in connection with, an installation a
 
 #### 71 Duty to notify notifiable incidents
 
-(1) A permit operator must notify WorkSafe of any notifiable incident declared under [regulation 70](#DLM6728731) as soon as practicable after the occurrence of the notifiable incident becomes known to the permit operator.
+(1) A permit operator or drilling contractor must notify WorkSafe of any notifiable incident declared under [regulation 70](#DLM6728731) as soon as practicable after the occurrence of the notifiable incident becomes known to the permit operator or drilling contractor.
 
 (2) The notification required under subclause (1)—
 
 - (a) is in addition to the notification requirements set out in [section 56](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544144) of the Act; and
-- (b) must include the information specified in [Schedule 9](#DLM6728734) to the extent that it is reasonably available to the permit operator at the time of the notification.
+- (b) must include the information specified in [Schedule 9](#DLM6728734) to the extent that it is reasonably available to the permit operator or drilling contractor at the time of the notification.
 
 (3) [Section 56(2) to (5)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544144) of the Act applies to notification given under subclause (1).
 
-(4) After complying with subclause (1), a permit operator or a drilling contractor must provide WorkSafe with an initial written report of the circumstances of the notifiable incident that includes the information specified in [Part 1](#DLM6728737) of Schedule 9, by the latest of—
+(4) After complying with subclause (1), the permit operator or the drilling contractor must provide WorkSafe with an initial written report of the circumstances of the notifiable incident that includes the information specified in [Part 1](#DLM6728737) of Schedule 9, by the latest of—
 
 - (a) 7 days after the occurrence of the notifiable incident; and
 - (b) 7 days after the permit operator or the drilling contractor becomes aware of the notifiable incident; and
 - (c) any other date specified, in writing, by WorkSafe.
 
-(5) After complying with subclause (4), a permit operator or a drilling contractor must provide WorkSafe with a detailed written report relating to the notifiable incident that includes the information specified in [Parts 1](#DLM6728737) and [2](#DLM6728740) of Schedule 9, by the latest of—
+(5) After complying with subclause (4), the permit operator or the drilling contractor must provide WorkSafe with a detailed written report relating to the notifiable incident that includes the information specified in [Parts 1](#DLM6728737) and [2](#DLM6728740) of Schedule 9, by the latest of—
 
 - (a) 30 days after the occurrence of the notifiable incident; and
 - (b) 30 days after the permit operator or the drilling contractor becomes aware of the notifiable incident; and
@@ -1488,6 +1535,15 @@ The following incidents arising out of, or in connection with, an installation a
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/208 [r 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71(1): amended, on 15 May 2017, by [regulation 6(1)](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187410) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+- Regulation 71(2)(b): amended, on 15 May 2017, by [regulation 6(1)](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187410) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+- Regulation 71(4): amended, on 15 May 2017, by [regulation 6(2)](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187410) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+- Regulation 71(5): amended, on 15 May 2017, by [regulation 6(2)](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187410) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+
+</details>
 
 ### Emergency response plans
 
@@ -1884,7 +1940,13 @@ SR 2013/208 [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 - (1) The name and address of the permit operator or the drilling contractor who manages or controls the installation.
 - (2) A description of how the permit operator or the drilling contractor has taken into account any matters raised by WorkSafe in relation to a notice provided under [regulation 19(1) or (3)](#DLM6728295).
-- (3) A summary of how the permit operator or the drilling contractor complied with [regulation 23](#DLM6728602) in the preparation or revision of a safety case.
+- (3) A summary of how the permit operator or the drilling contractor complied with [regulation 24](#DLM6728663) in the preparation or revision of a safety case.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3: amended, on 15 May 2017, by [regulation 7](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187411) of the Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017 (LI 2017/61).
+
+</details>
 
 **Safety management system**
 
@@ -2164,59 +2226,24 @@ SR 2013/208 [Schedule 9](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6728980"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 4 April 2016, revoke and replace the [Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) (the **2013 regulations**) with regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (the **Act**).
-
-The regulations deal with matters relating to the health and safety of people involved in the operation of installations for petroleum exploration and extraction.
-
-*[Part 1](#DLM6728771)* (*regulations 3 to 6*) contains preliminary provisions.
-
-*[Regulations 3](#DLM6728291) and [4](#DLM6728634)* define terms used in these regulations, including key terms such as drilling contractor, major accident, non-production installation, permit operator, and production installation.
-
-*[Regulation 5](#DLM6728289)* and *[Schedule 1](#DLM6728647)* provide for transitional, savings, and related provisions arising from the revocation of the 2013 regulations.
-
-*[Regulation 6](#DLM6728777)* allows compliance with these regulations by a permit operator (in relation to a production installation or well operation) or by a drilling contractor (in relation to a non-production installation) to be counted as compliance by their successor.
-
-*[Part 2](#DLM6728779)* (*regulations 7 to 13*) applies to permit operators in relation to production installations (**permit operators**) and drilling contractors in relation to non-production installations (**drilling contractors**) and imposes general duties on those permit operators and drilling contractors, and on petroleum workers who work on those installations. *[Regulation 8](#DLM6728781)* requires a permit operator or a drilling contractor (as the case may be) to ensure, so far as is reasonably practicable, the safety of the installation.
-
-*[Part 3](#DLM6728783)* (*regulations 14 to 17*) applies to lower-tier production installations and requires permit operators of those installations to establish a major accident prevention policy for the installation and to keep records in relation to the policy.
-
-*[Part 4](#DLM6728785)* (*regulations 18 to 38*)—
-
-- sets out notice requirements that apply to permit operators of production installations that are not lower-tier production installations; and
-- prohibits permit operators of relevant production installations and drilling contractors of non-production installations from operating installations without a safety case accepted by WorkSafe New Zealand (**WorkSafe**).
-
-*[Part 5](#DLM6728787)* (*regulations 39 to 54*) applies to production installations and non-production installations operating offshore. It requires permit operators and drilling contractors of those installations to have current certificates of fitness for the installations unless the permit operator or the drilling contractor operates a verification scheme. *Part 5* also sets out the process to be followed by WorkSafe in recognising inspection bodies and verification schemes for the purposes of these regulations.
-
-*[Part 6](#DLM6728789)* (*regulations 55 to 69*) applies to well operations. It imposes duties on permit operators who manage or control well operations and drilling contractors who employ or engage workers in relation to a well operation and in respect of the design and construction of the well and the safety of the well operation. It also imposes a duty to assess below ground conditions and to ensure suitable well control equipment.
-
-*[Part 7](#DLM6728791)* (*regulations 70 to 77*) relates to notifiable incidents and emergencies.
-
-*[Regulation 70](#DLM6728731)* declares certain incidents arising out of, or in connection with, petroleum operations to be notifiable incidents under the Act, as provided for in [section 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act. *[Regulation 71](#DLM6728624)* imposes a duty on permit operators to notify WorkSafe of any notifiable incident declared under *regulation 70* as soon as practicable after the occurrence of the incident becomes known to the permit operator, and then to provide WorkSafe with an initial written report and a detailed written report relating to the incident within specified time frames.
-
-*[Regulations 72 to 77](#DLM6728742)* apply to production installations and well operations and imposes duties on the permit operators and drilling contractors in relation to those installations or operations—
-
-- to have emergency response plans; and
-- to ensure that necessary arrangements are made for protecting accommodation, and for managing emergencies, evacuation, and escape.
-
-*[Part 8](#DLM6728796)* (*regulations 78 and 79*) contains miscellaneous provisions that prescribe the fees payable for the assessment by WorkSafe of a safety case or revised safety case (as set out in *[Schedule 10](#DLM6728660)*) and revokes the 2013 regulations.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement 21 September 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/info-services/employment-skills/workplace-health-and-safety-reform/document-and-image-library/ris-cabinet-paper-phase-one-regulations.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health and Safety at Work (Petroleum Exploration and Extraction) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017](../2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md#DLM7187400) (LI 2017/61)
