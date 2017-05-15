@@ -9,11 +9,19 @@ assent: "2015-11-18"
 
 # Returning Offenders (Management and Information) Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/112/en/2015-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/112/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 May 2017
 
 **Assent:** 18 November 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -61,6 +69,8 @@ The purpose of this Act is to obtain information from returning offenders and es
 
 **determination notice** means a notice served under [section 19](#DLM6660082)
 
+**drug or alcohol condition** means a special condition under [section 15(3)(ba)](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act (as that provision is applied with all necessary modifications by [sections 26(4)](#DLM6660091), [27](#DLM6660092), and [34](#DLM6660102) of this Act)
+
 **identifying particulars** has the same meaning as in [section 32(5)](../2008/72-policing-act-2008.md#DLM1351201) of the Policing Act 2008
 
 **overseas jurisdiction**—
@@ -87,6 +97,12 @@ The purpose of this Act is to obtain information from returning offenders and es
 **standard release condition** means a condition that is set out or referred to in [section 25](#DLM6660090).
 
 (2) In this Act, unless the context otherwise requires, a term that is used but not defined, but that is defined in the Parole Act, has the same meaning as in that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **drug or alcohol condition**: inserted, on 15 May 2017, by [section 4](../2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md#DLM7017409) of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
+
+</details>
 
 <a id="DLM6660056"></a>
 
@@ -368,7 +384,8 @@ A returning prisoner must comply with the following conditions (the **standard r
 (5) If a court imposes a special condition that is—
 
 - (a) an electronic monitoring condition, [section 15A](../2002/10-parole-act-2002.md#DLM138473) of the Parole Act applies with all necessary modifications:
-- (b) a residential restriction, [sections 33 to 36](../2002/10-parole-act-2002.md#DLM138811) of the Parole Act apply with all necessary modifications.
+- (b) a residential restriction, [sections 33 to 36](../2002/10-parole-act-2002.md#DLM138811) of the Parole Act apply with all necessary modifications:
+- (c) a drug or alcohol condition, [sections 16A to 16E](../2002/10-parole-act-2002.md#DLM7255777), [71A](../2002/10-parole-act-2002.md#DLM7255770), [72A](../2002/10-parole-act-2002.md#DLM7255772), and [74A to 74C](../2002/10-parole-act-2002.md#DLM7255732), and any rules made under section 74A, of the Parole Act apply with all necessary modifications.
 
 (6) A court must not impose a special condition requiring the returning prisoner to take prescription medicine unless the returning prisoner—
 
@@ -378,6 +395,12 @@ A returning prisoner must comply with the following conditions (the **standard r
 (7) A returning prisoner does not breach his or her conditions for the purposes of [section 31(1)](#DLM6660096) if he or she withdraws consent to taking prescription medication.
 
 2002 No 10 [s 15(1)–(3), (4), (5)](../2002/10-parole-act-2002.md#DLM138471)
+
+<details><summary>Amendment history</summary>
+
+- Section 26(5)(c): inserted, on 15 May 2017, by [section 5](../2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md#DLM7017412) of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
+
+</details>
 
 <a id="DLM6660092"></a>
 
@@ -556,10 +579,69 @@ A select committee to be determined by the Clerk of the House of Representatives
 
 There are no transitional, savings, or related provisions for this Act, as enacted.
 
-**Legislative history**
+<a id="DLM7253510"></a>
 
-2015-11-17 Introduction (Bill 98–1), first reading, second reading, committee of the whole House, third reading
+## Part 2 Provisions relating to Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016
 
-2015-11-18 Royal assent
+<details><summary>Amendment history</summary>
 
-This Act is administered by the Ministry of Justice.
+- Schedule 1 Part 2: inserted, on 15 May 2017, by [section 6](../2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md#DLM7017413) of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
+
+</details>
+
+<a id="DLM7253511"></a>
+
+#### 2 Interpretation
+
+In this Part,—
+
+**commencement date** means the date on which the [Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016](../2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md#DLM7017403) comes into force
+
+**pre-commencement drug or alcohol condition** means a condition—
+
+- (a) that is imposed before the commencement date under [section 26(1)](#DLM6660091), [27(1)](#DLM6660092), or [33(1)](#DLM6660101); and
+- (b) that prohibits a returning offender from doing 1 or more of the following:
+  - (i) using (as defined in [section 4(1)](../2002/10-parole-act-2002.md#DLM137641) of the Parole Act) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 15 May 2017, by [section 6](../2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md#DLM7017413) of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
+
+</details>
+
+<a id="DLM7253516"></a>
+
+#### 3 Testing and monitoring of returning offender subject to pre-commencement drug or alcohol condition
+
+(1) This clause applies if a returning offender is subject to a pre-commencement drug or alcohol condition.
+
+(2) On and from the commencement date, [sections 16B to 16E](../2002/10-parole-act-2002.md#DLM7254351), [71A](../2002/10-parole-act-2002.md#DLM7255770), [72A](../2002/10-parole-act-2002.md#DLM7255772), [74A](../2002/10-parole-act-2002.md#DLM7255732), and [74B](../2002/10-parole-act-2002.md#DLM7255775), and any rules made under section 74A, of the Parole Act apply in respect of the returning offender—
+
+- (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by a court on or after the commencement date; and
+- (b) as if the court had complied with [section 16A(3)](../2002/10-parole-act-2002.md#DLM7255777) of the Parole Act in respect of the condition.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 15 May 2017, by [section 6](../2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md#DLM7017413) of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
+
+</details>
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Returning Offenders (Management and Information) Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016](../2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md#DLM7017403) (2016 No 87)
