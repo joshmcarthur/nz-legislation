@@ -10,7 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Asbestos) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2016-02-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 May 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [sections 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the Health and Safety at Work Act 2015—
 
@@ -166,11 +174,17 @@ These regulations come into force on 4 April 2016.
 - (b) is more than 5 micrometres long; and
 - (c) has a length-to-width ratio of more than 3:1
 
-**trace level** means, in air, an average concentration over any 8-hour period of less than 0.01 respirable asbestos fibres per millilitre of air
+**trace level** means, in air, an average concentration of less than 0.01 respirable asbestos fibres per millilitre of air
 
 **training record** means a written record of the training undertaken by the worker that is relevant to asbestos removal, including details of the training provider and the dates on which the training took place.
 
 (2) Terms or expressions used and not defined in these regulations but defined in the Act have, in these regulations, the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **trace level**: amended, on 15 May 2017, by [regulation 4](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193608) of the Health and Safety at Work (Asbestos) Amendment Regulations 2017 (LI 2017/63).
+
+</details>
 
 <a id="DLM6729208"></a>
 
@@ -1015,12 +1029,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 471
 (1) Subject to subclauses (2), (3), and (4), an asbestos removalist must ensure that asbestos waste—
 
 - (a) is placed in a sealed container and marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the presence of asbestos before the waste is removed from an asbestos removal area; and
-- (b) is disposed of as soon as is reasonably practicable by depositing it in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
+- (b) is disposed of as soon as is reasonably practicable by depositing it in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239708) of the Resource Management Act 1991.
 
 (2) An asbestos removalist must ensure that any equipment (including personal protective equipment) used in asbestos removal work and contaminated with asbestos—
 
 - (a) is placed in a sealed container and marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the presence of asbestos before the waste is removed from an asbestos removal area; and
-- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos removal work in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
+- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos removal work in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239708) of the Resource Management Act 1991.
 
 (3) If it is not reasonably practicable to dispose of equipment that is clothing, the asbestos removalist must ensure that the clothing—
 
@@ -1089,7 +1103,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 473
 
 - (a) the address and location of the asbestos removal area and the date and time that the inspection occurred; and
 - (b) that the assessor or competent person found no visible asbestos residue from asbestos removal work in the area, or in the vicinity of the area, where the work was carried out; and
-- (c) if air monitoring was carried out by the assessor or competent person as part of the clearance inspection, that the respirable asbestos fibre level does not exceed 0.01 fibres/ml; and
+- (c) if air monitoring was carried out by the assessor or competent person as part of the clearance inspection, that the respirable asbestos fibre level does not exceed trace level; and
 - (d) that, as far as can be determined from the clearance inspection, the asbestos removal area does not pose a risk to health and safety from exposure to asbestos.
 
 (5) A person who contravenes subclause (2) or (3) commits an offence and is liable on conviction,—
@@ -1098,6 +1112,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 473
 - (b) for any other person, to a fine not exceeding $50,000.
 
 Model Work Health and Safety Regulations 2011 (Aust) r 474
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42(4)(c): amended, on 15 May 2017, by [regulation 5](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193610) of the Health and Safety at Work (Asbestos) Amendment Regulations 2017 (LI 2017/63).
+
+</details>
 
 <a id="DLM6729393"></a>
 
@@ -1154,7 +1174,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 475
 (1) This regulation applies if—
 
 - (a) a licensed removalist is carrying out Class A asbestos removal work at a workplace; and
-- (b) respirable asbestos fibre levels recorded at the asbestos removal area exceed the trace level but are below 0.02 fibres/ml.
+- (b) respirable asbestos fibre levels recorded at the asbestos removal area exceed trace level but are below 0.02 fibres/ml.
 
 (2) The licensed removalist must immediately—
 
@@ -1168,6 +1188,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 475
 - (b) for any other person, to a fine not exceeding $50,000.
 
 Model Work Health and Safety Regulations 2011 (Aust) r 476
+
+<details><summary>Amendment history</summary>
+
+- Regulation 44(1)(b): amended, on 15 May 2017, by [regulation 6](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193611) of the Health and Safety at Work (Asbestos) Amendment Regulations 2017 (LI 2017/63).
+
+</details>
 
 <a id="DLM6729236"></a>
 
@@ -1186,7 +1212,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 476
 - (d) implement controls to prevent exposure of anyone else to asbestos; and
 - (e) prevent the further release of respirable asbestos fibre.
 
-(3) If the licensed removalist stops Class A asbestos removal work because the recorded respirable asbestos fibre level is at or above 0.02 fibres/ml, the removalist must ensure that the asbestos removal work does not resume until air monitoring shows that the recorded respirable asbestos fibre level is at or below 0.01 fibres/ml.
+(3) If the licensed removalist stops Class A asbestos removal work because the recorded respirable asbestos fibre level is at or above 0.02 fibres/ml, the removalist must ensure that the asbestos removal work does not resume until air monitoring shows that the recorded respirable asbestos fibre level is at or below trace level.
 
 (4) A person who contravenes subclause (2) or (3) commits an offence and is liable on conviction,—
 
@@ -1194,6 +1220,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 476
 - (b) for any other person, to a fine not exceeding $50,000.
 
 Model Work Health and Safety Regulations 2011 (Aust) r 476
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45(3): amended, on 15 May 2017, by [regulation 7](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193612) of the Health and Safety at Work (Asbestos) Amendment Regulations 2017 (LI 2017/63).
+
+</details>
 
 <a id="DLM6729241"></a>
 
@@ -1212,7 +1244,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 476
 
 (3) Subclauses (1)(b) and (1)(d) do not apply if glove bags are used in the Class A asbestos removal work.
 
-(4) The licensed removalist must not dismantle an enclosure for an area in which friable asbestos removal work has been carried out until the removalist receives results of air monitoring, from one of the following, that shows that the recorded respirable asbestos fibre level within the enclosure is less than 0.01 fibres/ml:
+(4) The licensed removalist must not dismantle an enclosure for an area in which friable asbestos removal work has been carried out until the removalist receives results of air monitoring, from one of the following, that shows that the recorded respirable asbestos fibre level within the enclosure is less than trace level:
 
 - (a) if the friable asbestos is removed from a home, the licensed asbestos assessor who undertook the air monitoring:
 - (b) in any other case, the PCBU who commissioned the Class A asbestos removal work.
@@ -1227,6 +1259,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 476
 - (b) for any other person, to a fine not exceeding $50,000.
 
 Model Work Health and Safety Regulations 2011 (Aust) r 477
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(4): amended, on 15 May 2017, by [regulation 8](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193613) of the Health and Safety at Work (Asbestos) Amendment Regulations 2017 (LI 2017/63).
+
+</details>
 
 <a id="DLM6729396"></a>
 
@@ -1351,12 +1389,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 483
 (1) Subject to subclauses (2), (3), and (4), a PCBU for which asbestos-related work is carried out must ensure that asbestos waste—
 
 - (a) is placed in a sealed container that is marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the possible presence of asbestos before the waste is removed from an asbestos-related work area; and
-- (b) is disposed of safely and regularly by depositing it in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
+- (b) is disposed of safely and regularly by depositing it in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239708) of the Resource Management Act 1991.
 
 (2) The PCBU must ensure that equipment (including personal protective equipment) used in asbestos-related work and contaminated with asbestos—
 
 - (a) is placed in a sealed container that is marked clearly (and in a way that complies with the requirements of any applicable safe work instrument) to indicate the possible presence of asbestos before the waste is removed from an asbestos-related work area; and
-- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos-related work in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM233667) of the Resource Management Act 1991.
+- (b) so far as is reasonably practicable, is disposed of on the completion of the asbestos-related work in a place approved for the purpose by a territorial authority under [section 73](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239708) of the Resource Management Act 1991.
 
 (3) If it is not reasonably practicable to dispose of equipment that is clothing, the PCBU must ensure that the clothing—
 
@@ -1649,12 +1687,18 @@ Model Work Health and Safety Regulations 2011 (Aust) r 499
   - (iii) any suspension or cancellation of the licence, if granted, including any disqualification from applying for any licence:
 - (e) the record of the applicant in relation to any matters arising under the Act or these regulations or under a corresponding law.
 
-(2) For the purposes of [regulation 64(2)(e) and (f)](#DLM6729220), if the applicant is a body corporate, WorkSafe must have regard to all relevant matters, including the matters referred to in subclause (1), in relation to—
+(2) For the purposes of [64(2)(d) and (e)](#DLM6729220), if the applicant is a body corporate, WorkSafe must have regard to all relevant matters, including the matters referred to in subclause (1), in relation to—
 
 - (a) the body corporate; and
 - (b) each officer of the body corporate.
 
 Model Work Health and Safety Regulations 2011 (Aust) r 500
+
+<details><summary>Amendment history</summary>
+
+- Regulation 67(2): amended, on 15 May 2017, by [regulation 9](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193614) of the Health and Safety at Work (Asbestos) Amendment Regulations 2017 (LI 2017/63).
+
+</details>
 
 <a id="DLM6729325"></a>
 
@@ -2006,7 +2050,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 519
 
 (2) It is a ground for the suspension or cancellation of an asbestos removal licence if the licence holder does not have a qualified nominated asbestos removal supervisor.
 
-(3) For the purposes of subclause (1)(b), a licence holder complies with a condition on the licence that requires the licence holder or a nominated supervisor of the licence holder to undergo training, retraining, or reassessment during the term of the licence if the licence holder provides a certificate in relation to that retraining or reassessment.
+(3) For the purposes of subclause (1)(b), a licence holder complies with a condition on the licence that requires the licence holder or a nominated supervisor of the licence holder to undergo training, retraining, or reassessment during the term of the licence if the licence holder provides a certificate in relation to that training, retraining, or reassessment.
 
 (4) If WorkSafe suspends or cancels a licence, WorkSafe may disqualify the licence holder from applying for—
 
@@ -2014,6 +2058,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 519
 - (b) another licence under these regulations to carry out work which requires skills that are the same as or similar to those required for the work authorised by the licence that has been suspended or cancelled.
 
 Model Work Health and Safety Regulations 2011 (Aust) r 520
+
+<details><summary>Amendment history</summary>
+
+- Regulation 86(3): amended, on 15 May 2017, by [regulation 10](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193615) of the Health and Safety at Work (Asbestos) Amendment Regulations 2017 (LI 2017/63).
+
+</details>
 
 <a id="DLM6729857"></a>
 
@@ -2073,11 +2123,17 @@ Model Work Health and Safety Regulations 2011 (Aust) r 522
 - (d) if the licence holder is disqualified from applying for a further licence, state—
   - (i) when the disqualification begins and ends; and
   - (ii) the reasons for the disqualification; and
-  - (iii) whether the licence holder is required to undergo retraining or reassessment or take any other action before the disqualification ends; and
+  - (iii) whether the licence holder is required to undergo training, retraining, or reassessment or take any other action before the disqualification ends; and
   - (iv) any other class of licence under these regulations that the licence holder is disqualified from applying for; and
 - (e) state when the licence document must be returned to WorkSafe.
 
 Model Work Health and Safety Regulations 2011 (Aust) r 523
+
+<details><summary>Amendment history</summary>
+
+- Regulation 89(2)(d)(iii): amended, on 15 May 2017, by [regulation 11](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193616) of the Health and Safety at Work (Asbestos) Amendment Regulations 2017 (LI 2017/63).
+
+</details>
 
 <a id="DLM6729858"></a>
 
@@ -2136,7 +2192,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 526
 (1) The applicant may apply for a review of any of the following decisions:
 
 - (a) refusal to approve a relevant method for managing risk associated with asbestos (under [regulation 8](#DLM6729238)):
-- (b) refusal to grant licence (under [regulation 64](#DLM6729220)):
+- (b) refusal to grant a licence (under [regulation 64](#DLM6729220)):
 - (c) refusal to grant a licence (under [regulation 68](#DLM6729325)):
 - (d) imposition of a condition when granting or renewing a licence (under [regulation 69](#DLM6729317)):
 - (e) refusal to renew a licence (under [regulation 83](#DLM6729330)).
@@ -2152,6 +2208,12 @@ Model Work Health and Safety Regulations 2011 (Aust) r 526
 - (g) disqualification of licence holder from applying for another licence (under [regulation 86(4)](#DLM6729314)).
 
 Model Work Health and Safety Regulations 2011 (Aust) r 676
+
+<details><summary>Amendment history</summary>
+
+- Regulation 93(1)(b): amended, on 15 May 2017, by [regulation 12](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193617) of the Health and Safety at Work (Asbestos) Amendment Regulations 2017 (LI 2017/63).
+
+</details>
 
 <a id="DLM6729863"></a>
 
@@ -2373,59 +2435,24 @@ Until 4 April 2018, the holder of an asbestos removal licence applying under [re
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6729883"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 4 April 2016, are made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (the **Act**).
-
-[Part 2](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976893) of the Act imposes general duties on persons conducting a business or undertaking (**PCBUs**) to ensure, so far as is reasonably practicable, that the workplace is without risks to the health and safety of any person. The effect of these regulations, which are based on corresponding provisions in the Model Work Health and Safety Regulations (Aust), is to impose additional duties on PCBUs in relation to work involving asbestos (including work on sites containing asbestos-contaminated soil).
-
-*[Part 2](#DLM6729390)* (*regulations 7 to 26*) prohibits a PCBU from carrying out, or directing or allowing a worker to carry out, work involving asbestos, other than in circumstances expressly permitted. It imposes a general duty on PCBUs at a workplace to eliminate exposure to airborne asbestos at the workplace. It provides for a range of mechanisms to manage asbestos risks, including the imposition of the following duties on PCBUs with management or control of a workplace:
-
-- to identify asbestos and asbestos-containing material (ACM) at the workplace:
-- to prepare and keep an asbestos management plan:
-- to provide appropriate health monitoring to a worker carrying out asbestos removal work who is at risk of exposure to asbestos:
-- prior to demolition or refurbishment, to identify and remove asbestos and ensure emergency procedures are developed.
-
-*[Part 3](#DLM6729213)* (*regulations 27 to 42*) deals with asbestos removal. It requires asbestos removal work to be licensed, and requires notification of that work to WorkSafe and other persons by the PCBU with management or control of the workplace and by licensed removalists. It also requires licensed asbestos removalists to ensure asbestos removal workers have appropriate training, and to provide information about the health risks of exposure to asbestos and the need for health monitoring. *Part 3* requires licensed asbestos removalists to prepare an asbestos removal control plan for any licensed asbestos removal work. It includes measures to limit access to an asbestos removal area and provides for decontamination facilities and disposal of asbestos waste. This Part also provides for clearance inspections of an asbestos removal area to be undertaken after asbestos removal work is complete in order to verify that the area is safe for normal use.
-
-*[Part 4](#DLM6729393)* (*regulations 43 to 46*) deals with air monitoring and related requirements for Class A asbestos removal work. It requires certain action to be taken if the level of respirable asbestos fibres is too high. *[Regulation 46](#DLM6729241)* requires certain safety measures to be employed when removing friable asbestos.
-
-*[Part 5](#DLM6729396)* (*regulations 47 to 53*) is concerned with asbestos-related work. It imposes duties on PCBUs to—
-
-- ensure analysis of a sample is undertaken by an IANZ-accredited laboratory if the PCBU is uncertain whether asbestos or ACM is present at a workplace:
-- give to a person likely to be engaged to carry out asbestos-related work information about the health risks and health effects associated with exposure to asbestos and about the need for and details of health monitoring of a worker carrying out asbestos-related work:
-- ensure asbestos-related work is carried out in an area that is separated from other work areas and that is properly delineated by barriers:
-- ensure air monitoring of the asbestos-related work area is carried out if there is uncertainty as to whether the airborne contamination standard for asbestos is likely to be exceeded:
-- ensure decontamination facilities are available when asbestos-related work is carried out and that anything likely to be contaminated is decontaminated or sealed in a decontaminated container before being removed from the workplace:
-- ensure that asbestos waste and personal protective equipment used in asbestos-related work is properly disposed of (or in the case of clothing, properly laundered or stored).
-
-*[Part 6](#DLM6729217)* (*regulations 54 to 97*) governs the licensing of asbestos removalists and asbestos assessors. It prescribes the types of work for which a Class A asbestos removal licence, a Class B asbestos removal licence, or an asbestos assessor licence is required. *Part 6* also sets out the process for applying for and obtaining a licence, including the criteria that must be satisfied for the grant of each type of licence. This Part contains provisions regulating licence documents, alterations to licences, renewal of licences, and the suspension and cancellation of licences. Provision is made for the review of certain licensing decisions and for appeal to a District Court in relation to a review decision.
-
-*[Part 7](#DLM6729399)* (*regulations 98 to 100*) contains miscellaneous provisions that—
-
-- require WorkSafe to keep a register of asbestos removal licences and asbestos assessors and make the registers publicly available:
-- revoke the [Health and Safety in Employment (Asbestos) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md) (the **former regulations**).
-
-*[Schedule 1](#DLM6729230)* contains transitional and savings provisions relating to the transition from the former regulations to these regulations, and provides that certain provisions do not need to be complied with until a specified period after the commencement of these regulations.
-
-*[Schedule 2](#DLM6729281)* prescribes the fees payable for licences and amendments to, and renewal and replacement of, licences.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced Regulatory impact statements on 10 March 2015 (updated 21 September 2015) and 4 February 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of these Regulatory impact statements can be found at—
-
-- http://www.mbie.govt.nz/info-services/employment-skills/workplace-health-and-safety-reform/document-and-image-library/ris-cabinet-paper-phase-one-regulations.pdf
-- http://www.mbie.govt.nz/info-services/employment-skills/workplace-health-and-safety-reform/document-and-image-library/ris-further-decisions-to-improve-whss-system.pdf/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health and Safety at Work (Asbestos) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Health and Safety at Work (Asbestos) Amendment Regulations 2017](../2017/63-health-and-safety-at-work-asbestos-amendment-regulations-2017.md#DLM7193600) (LI 2017/63)
