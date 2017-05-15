@@ -10,9 +10,9 @@ gazetted: "1995-08-24"
 
 # Health and Safety in Employment Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 15 May 2017
 
 Catherine A Tizard, Governor-General
 
@@ -124,7 +124,7 @@ In these regulations, unless the context otherwise requires,—
 
 **notifiable work** means—
 
-- (a) any restricted work, as that term is defined in regulation 2(1) of the Health and Safety in Employment (Asbestos) Regulations 1998:
+- (a) any restricted work, as that term is defined in regulation 2 of the Health and Safety in Employment (Asbestos) Regulations 1998:
 - (b) any logging operation or tree-felling operation, being an operation that is undertaken for commercial purposes:
 - (c) any construction work of 1 or more of the following kinds:
   - (i) work in which a risk arises that any person may fall 5 metres or more, other than—
@@ -144,10 +144,6 @@ In these regulations, unless the context otherwise requires,—
 
 **plant** means plant that is to be used or is used in a workplace
 
-**protective clothing** means protective clothing that is to be used or is used in a place of work
-
-**protective equipment** means protective equipment that is to be used or is used in a place of work
-
 **quarrying operation** has the meaning given to it in the Act
 
 **scaffolding**—
@@ -159,11 +155,6 @@ In these regulations, unless the context otherwise requires,—
 - (c) includes any coupling, device, fastening, fitting, or plank used in connection with the construction, erection, or use of scaffolding
 
 **shoring** means any material that is or can be used to provide effective support for the exposed face of an excavation; and **shored** has a corresponding meaning
-
-**supplier**,—
-
-- (a) in relation to plant, includes any person who sells or hires any plant or offers any plant for sale or hire:
-- (b) in relation to protective clothing or protective equipment, includes any person who sells or hires any protective clothing or protective equipment or offers any protective clothing or protective equipment for sale or hire
 
 **suspended scaffolding** includes—
 
@@ -182,8 +173,6 @@ In these regulations, unless the context otherwise requires,—
   - (vi) silviculture:
   - (vii) willow layering and any other work in catchment or soil erosion operations
 
-**wholesome**, in relation to water, means complying with the drinking-water standards issued or adopted under [section 69O](../../../act/public/1956/65-health-act-1956.md#DLM1410272) of the Health Act 1956.
-
 <details><summary>Amendment history</summary>
 
 - Regulation 2 **Act**: replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
@@ -192,11 +181,14 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 2 **mining operation**: inserted, on 16 December 2013, by [regulation 235(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **notifiable work** paragraph (a): amended, on 14 January 1999, by [regulation 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md) of the Health and Safety in Employment (Asbestos) Regulations 1998 (SR 1998/443).
 - Regulation 2 **plant**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 2 **protective clothing**: revoked, on 15 May 2017, by [regulation 4](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193508) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
+- Regulation 2 **protective equipment**: revoked, on 15 May 2017, by [regulation 4](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193508) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
 - Regulation 2 **quarry**: revoked, on 16 December 2013, by [regulation 235(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **quarrying operation**: inserted, on 16 December 2013, by [regulation 235(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **registered engineer**: revoked, on 1 January 2004, by [section 76](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Regulation 2 **supplier**: revoked, on 15 May 2017, by [regulation 4](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193508) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
 - Regulation 2 **tunnel**: revoked, on 16 December 2013, by [regulation 235(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
-- Regulation 2 **wholesome**: substituted, on 1 July 2008, by [section 19](../../../act/public/2007/92-health-drinking-water-amendment-act-2007.md#DLM970058) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Regulation 2 **wholesome**: revoked, on 15 May 2017, by [regulation 4](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193508) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
 
 </details>
 
@@ -210,31 +202,23 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 ## Part 1 General duties of employers
 
+<details><summary>Amendment history</summary>
+
+- Part 1: revoked, on 15 May 2017, by [regulation 5](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193513) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
+
+</details>
+
 <a id="DLM202725"></a>
 
 #### 4 Duties in respect of facilities at every place of work
 
-(1) Every employer shall take all practicable steps to ensure—
+<details><summary>Amendment history</summary>
 
-- (a) that facilities of the kinds described in subclause (2) are provided at every place of work under the control of that employer; and
-- (b) that any such facilities are suitable for the purpose for which they are to be used; and
-- (c) that any such facilities are provided in sufficient numbers; and
-- (d) that any such facilities are maintained in good order and condition; and
-- (e) that all employees have access to any such facilities in a way that is convenient to them.
+- Regulation 4: revoked, on 15 May 2017, by [regulation 5](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193513) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
 
-(2) The facilities referred to in subclause (1) are—
+</details>
 
-- (a) toilets:
-- (b) hand-washing facilities:
-- (c) means of leaving the place of work in an emergency:
-- (d) first-aid facilities:
-- (e) facilities for lighting for the purposes of enabling employees to perform their work safely and to move safely about the place of work:
-- (f) ventilation providing either fresh or purified air:
-- (g) means for controlling humidity that arises from any work process or activity:
-- (h) means for controlling atmospheric conditions, including air velocity, radiant heat, and temperature:
-- (i) facilities to enable any atmospheric contaminants to be controlled as closely as possible to their source:
-- (j) facilities for treating or carrying off any atmospheric contaminants for the purpose of minimising the likelihood that any atmospheric contaminants will be a cause or source of harm to any employee:
-- (k) facilities for employees to have meals during work hours in reasonable shelter and comfort, being facilities that are separate from any plant or materials used in the place of work and that are protected from any atmospheric contaminants, dirt, noise, or any other hazard produced by any work process.
+*\[Revoked\]*
 
 <a id="DLM202726"></a>
 
@@ -264,36 +248,37 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 #### 7 Tests for suitability and sufficiency of facilities
 
-(1) The suitability of any facilities provided in accordance with [regulations 4 to 6](#DLM202725) shall be determined having regard to—
+<details><summary>Amendment history</summary>
 
-- (a) the purpose for which the facilities are provided; and
-- (b) the circumstances in which the facilities are provided.
+- Regulation 7: revoked, on 15 May 2017, by [regulation 5](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193513) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
 
-(2) The sufficiency of the numbers of any facilities provided in accordance with [regulations 4 to 6](#DLM202725) shall be determined having regard to—
+</details>
 
-- (a) the number of employees in the place of work; and
-- (b) the needs of employees in the place of work; and
-- (c) the nature of the place of work; and
-- (d) the nature of any particular hazard in the place of work; and
-- (e) the type or types of work being carried out in the place of work; and
-- (f) whether or not the work is always carried out at the same place of work.
+*\[Revoked\]*
 
 <a id="DLM202729"></a>
 
 #### 8 Duty in respect of drinking water
 
-Every employer shall take all practicable steps to ensure—
+<details><summary>Amendment history</summary>
 
-- (a) that drinking water is provided for employees at every place of work under the control of that employer; and
-- (b) that any such drinking water is wholesome; and
-- (c) that the amount of any such drinking water is sufficient, having regard to the number of employees in the place of work and the nature of the place of work; and
-- (d) that all employees have access to any such drinking water in a way that is convenient to them.
+- Regulation 8: revoked, on 15 May 2017, by [regulation 5](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193513) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202730"></a>
 
 #### 9 Duty in respect of cleanliness of place of work
 
-Every employer shall take all practicable steps to ensure that every place of work under the control of that employer is kept in a clean and hygienic state.
+<details><summary>Amendment history</summary>
+
+- Regulation 9: revoked, on 15 May 2017, by [regulation 5](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193513) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202731"></a>
 
@@ -376,15 +361,13 @@ whether or not the employee is wearing a personal hearing protection device.
 
 #### 13 Overcrowding
 
-(1) Subject to subclause (2), every employer shall take all practicable steps to ensure, in relation to every place of work under the control of that employer,—
+<details><summary>Amendment history</summary>
 
-- (a) that no part becomes so crowded with people or things or both as to be hazardous to any employee; and
-- (b) that sufficient space is provided in any room in which work is normally performed to permit reasonable movement without that movement being hazardous to any employee.
+- Regulation 13: revoked, on 15 May 2017, by [regulation 6](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193514) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
 
-(2) Nothing in this regulation applies to any place of work—
+</details>
 
-- (a) that is a temporary place of work; or
-- (b) that is, or is an integral part of, a structure erected for the purpose of enabling any agricultural work or construction work to be carried out.
+*\[Revoked\]*
 
 <a id="DLM202742"></a>
 
@@ -414,7 +397,13 @@ whether or not the employee is wearing a personal hearing protection device.
 
 #### 16 Raised objects
 
-Every employer shall take all practicable steps to ensure, in relation to every place of work under the control of that employer, that, where any employee is under any thing that has been raised or lifted by any means to enable any work to be done, supports or other devices are so placed or used under the thing that it cannot drop or be lowered while the employee is under it.
+<details><summary>Amendment history</summary>
+
+- Regulation 16: revoked, on 15 May 2017, by [regulation 6](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193514) of the Health and Safety in Employment Amendment Regulations 2017 (LI 2017/64).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM202747"></a>
 
@@ -1609,6 +1598,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Health and Safety in Employment Amendment Regulations 2017](../2017/64-health-and-safety-in-employment-amendment-regulations-2017.md#DLM7193500) (LI 2017/64)
+
 Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13): [Part 6](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727523)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
@@ -1616,8 +1607,6 @@ Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/publ
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483): [regulation 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
-
-Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 19](../../../act/public/2007/92-health-drinking-water-amendment-act-2007.md#DLM970058)
 
 [Health and Safety in Employment Amendment Regulations 2003](../2003/257-health-and-safety-in-employment-amendment-regulations-2003.md#DLM212565) (SR 2003/257)
 
