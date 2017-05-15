@@ -10,7 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2016-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 May 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [sections 23(1)(e)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976868), [24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) and [clause 5](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977457) of Schedule 3 of the Health and Safety at Work Act 2015—
 
@@ -856,22 +864,29 @@ SR 2013/483 [r 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM6728508"></a>
 
-#### 38 Requirements for applicants
+#### 38 Requirements for holding certificate of competence
 
-An applicant for a certificate of competence must—
+An applicant for, or a holder of, a certificate of competence must—
 
 - (a) have the qualifications and experience prescribed under [regulation 34](#DLM6728155) for a holder of that certificate of competence; and
 - (b) be a fit and proper person to hold that certificate of competence.
 
 SR 2013/483 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 38 heading: amended, on 15 May 2017, by [regulation 4(1)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187307) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+- Regulation 38: amended, on 15 May 2017, by [regulation 4(2)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187307) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+
+</details>
+
 <a id="DLM6728516"></a>
 
 #### 39 Investigations by Board
 
-(1) For the purpose of investigating whether an applicant for a certificate of competence is a person to whom [regulation 38](#DLM6728508) applies, the Board may—
+(1) For the purpose of investigating whether an applicant for, or a holder of, a certificate of competence is a person to whom [regulation 38](#DLM6728508) applies, the Board may—
 
-- (a) request the applicant to supply information on relevant matters; and
+- (a) request the applicant or the holder to supply information on relevant matters; and
 - (b) request any person who the Board believes is able to provide relevant information to provide information on relevant matters.
 
 (2) A request under subclause (1)—
@@ -883,15 +898,29 @@ SR 2013/483 [r 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 39(1): amended, on 15 May 2017, by [regulation 5(1)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187308) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+- Regulation 39(1)(a): amended, on 15 May 2017, by [regulation 5(2)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187308) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+
+</details>
+
 <a id="DLM6732996"></a>
 
 #### 40 Use of information
 
-(1) For the purpose of determining whether an applicant is a person to whom [regulation 38](#DLM6728508) applies, the Board may take into account any information received in response to the exercise of the powers in [regulation 39](#DLM6728516).
+(1) For the purpose of determining whether an applicant or a holder is a person to whom [regulation 38](#DLM6728508) applies, the Board may take into account any information received in response to the exercise of the powers in [regulation 39](#DLM6728516).
 
-(2) The Board may refuse an application if it is unable to obtain sufficient information to satisfy it that the applicant is a person to whom [regulation 38](#DLM6728508) applies.
+(2) The Board may refuse an application, or cancel a certificate of competence (under [regulation 45](#DLM6728532)), if it is unable to obtain sufficient information to satisfy itself that the applicant or the holder, as the case may be, is a person to whom [regulation 38](#DLM6728508) applies.
 
 SR 2013/483 [r 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1): amended, on 15 May 2017, by [regulation 6(1)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187309) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+- Regulation 40(2): replaced, on 15 May 2017, by [regulation 6(2)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187309) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+
+</details>
 
 <a id="DLM6728112"></a>
 
@@ -935,9 +964,9 @@ SR 2013/483 [r 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (i) evidence of the applicant's compliance with the requirements of [regulation 43](#DLM6728529); and
   - (ii) the fee (if any) prescribed in [Schedule 2](#DLM6728505).
 
-(2) If an application is made in accordance with this regulation, the Board must renew the certificate of competence to which the application relates if it is satisfied that the applicant has complied with the requirements of [regulation 45](#DLM6728532).
+(2) If an application is made in accordance with this regulation, the Board must renew the certificate of competence to which the application relates if it is satisfied that the applicant has complied with the requirements of [regulation 43](#DLM6728529).
 
-(3) Subclause (2) is subject to [regulation 43](#DLM6728529).
+(3) Subclause (2) is subject to [regulation 45](#DLM6728532).
 
 (4) A certificate of competence may be renewed before or after the day on which the certificate expires, but in each case the renewed certificate comes into force on the day after the date on which the previous certificate expires.
 
@@ -945,11 +974,20 @@ SR 2013/483 [r 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/483 [r 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 44(2): amended, on 15 May 2017, by [regulation 7(1)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187310) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+- Regulation 44(3): amended, on 15 May 2017, by [regulation 7(2)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187310) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+
+</details>
+
 <a id="DLM6728532"></a>
 
 #### 45 Cancellation or suspension of certificate of competence
 
 (1) The Board must cancel a certificate of competence if it is satisfied on reasonable grounds that the holder has died.
+
+(1A) The Board may cancel a certificate of competence under this regulation if the Board, in the circumstances described in [regulation 40(2)](#DLM6732996), decides to cancel the certificate.
 
 (2) The Board must cancel a certificate of competence if, after giving the holder at least 14 days' written notice and an opportunity to be heard (including in person), it is satisfied on reasonable grounds—
 
@@ -972,6 +1010,12 @@ SR 2013/483 [r 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $10,000.
 
 SR 2013/483 [r 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45(1A): inserted, on 15 May 2017, by [regulation 8](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187311) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+
+</details>
 
 <a id="DLM6728548"></a>
 
@@ -4912,9 +4956,15 @@ SR 2013/483 Schedule 1 [cl 13](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### 10 Appointment of site senior executive for mining operations
 
-Until 1 January 2017, [regulation 7](#DLM6732626) does not apply to a site senior executive appointed for any mining operation (whether or not an existing mining operation).
+Until 1 January 2017, [regulation 8](#DLM6732981) does not apply to a site senior executive appointed for any mining operation (whether or not an existing mining operation).
 
 SR 2013/483 Schedule 1 [cl 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: amended, on 15 May 2017, by [regulation 9(1)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187312) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+
+</details>
 
 <a id="DLM6733207"></a>
 
@@ -4960,13 +5010,19 @@ SR 2013/483 Schedule 1 [cl 16(5)](https://github.com/joshmcarthur/nz-legislation
 
 #### 13 Applications, etc, for certificates of competence under 1996 regulations as at 1 January 2015
 
-(1) This clause applies to an application for a certificate of competence or for a renewal of a certificate of competence under the 1996 regulations that, immediately before 1 January 2015, had been made but determined.
+(1) This clause applies to an application for a certificate of competence or for a renewal of a certificate of competence under the 1996 regulations that, immediately before 1 January 2015, had been made but not determined.
 
 (2) The application must be treated as if it were made to the Board, and the Board must deal with it in accordance with the 1996 regulations.
 
 (3) A certificate granted or renewed in accordance with this clause expires with the close of 31 December 2016 unless it has an earlier expiry date shown on its face.
 
 SR 2013/483 Schedule 1 [cl 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13(1): amended, on 15 May 2017, by [regulation 9(2)](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187312) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017 (LI 2017/62).
+
+</details>
 
 <a id="DLM6733212"></a>
 
@@ -5690,57 +5746,24 @@ SR 2013/483 [Schedule 10](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6733286"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 4 April 2016, revoke and replace the [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) (the **2013 regulations**) with regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (the **Act**).
-
-The regulations prescribe matters concerning health and safety in mining operations. They also prescribe requirements concerning competency in relation to safety-critical roles in mining operations, quarrying operations, and alluvial mining operations.
-
-*Part 1* (*[regulations 3 to 6](#DLM6732687)*)—
-
-- contains preliminary provisions that define terms used in the regulations and provide for transitional, savings, and related provisions arising from the replacement of the 2013 regulations (*[regulations 3 to 5](#DLM6732687)*):
-- declares certain tunnelling operations not to be tunnelling operations for the purposes of [Schedule 3](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977418) of the Act, as provided for in [clause 5](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977457) of Schedule 3 of the Act (*[regulation 6](#DLM6732693)*).
-
-*Part 2* (*[regulations 7 to 51](#DLM6732626)*) sets out the safety-critical roles required to be filled in mining operations, quarrying operations, and alluvial mining operations and prescribes duties to hold a certificate of competence for those roles. *Part 2* also specifies supervision requirements relating to untrained mine workers and competency requirements relating to inspectors who are appointed under [section 163](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977147) of the Act and who inspect mining operations.
-
-*Part 3* (*[regulations 52 to 64](#DLM6732697)*) relates to the health and safety management system in mining operations and requires mine operators and site senior executives to ensure that health and safety management systems for mining operations are developed, documented, implemented, and maintained.
-
-*Part 4* (*[regulations 65 to 91](#DLM6728135)*) imposes a duty on the site senior executive of a mining operation to carry out an appraisal of the mining operation to identify principal hazards that could create a risk of multiple fatalities and to ensure that a principal hazard management plan is in place to manage the hazards, and contains related provisions.
-
-*Part 5* (*[regulations 92 to 108](#DLM6728133)*) imposes a duty on the site senior executive for a mining operation to ensure that the mining operation has a principal control plan, the purpose of which is to document systems and processes in place at the mining operation to manage principal hazards.
-
-*Part 6* (*[regulations 109 to 115](#DLM6732801)*) prescribes duties concerning worker participation practices in the mining sector, including the requirement for worker participation practices to be documented and for industry health and safety representatives to hold a certificate of competence.
-
-*Part 7* (*[regulations 116 to 129](#DLM6732803)*) prescribes specific duties applicable to all mining operations.
-
-*Part 8* (*[regulations 130 to 176](#DLM6732805)*) prescribes specific duties applicable in underground mining operations and tunnelling operations.
-
-*Part 9* (*[regulations 177 to 210](#DLM6732807)*) prescribes specific duties applicable in underground coal mining operations.
-
-*Part 10* (*[regulations 211 to 230](#DLM6732028)*)—
-
-- declares the injuries, illnesses, and incidents listed in *[Schedule 5](#DLM6728130)* to be notifiable injuries and illnesses and notifiable incidents for the purposes of the Act, as provided for in [sections 23(1)(e)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976868) and [24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act (*[regulation 225](#DLM6732660)*):
-- imposes duties on mine operators to keep records of, disclose information about, and investigate notifiable events (including the notifiable injuries and illnesses and notifiable incidents listed in *[Schedule 6](#DLM6732059)*) (*[regulations 226 to 228](#DLM6732037)*):
-- imposes a duty on mine operators to give written notice to WorkSafe before undertaking high-risk activities (*[regulation 229](#DLM6729012)*):
-- imposes a duty on mine operators to give a quarterly report to WorkSafe (*[regulation 230](#DLM6732034)*).
-
-*Part 11* (*[regulations 231](#DLM6732818) and [232](#DLM6732820)*) consequentially amends the [Mines Rescue (Levy) Regulations 2014](../2014/21-mines-rescue-levy-regulations-2014.md#DLM5918200) (to update terminology) and revokes the 2013 regulations.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 21 September 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/info-services/employment-skills/workplace-health-and-safety-reform/document-and-image-library/ris-cabinet-paper-phase-one-regulations.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2017](../2017/62-health-and-safety-at-work-mining-operations-and-quarrying-operations-amendment.md#DLM7187300) (LI 2017/62)
