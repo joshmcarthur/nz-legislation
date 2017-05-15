@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 15 May 2017
 
 **Assent:** 5 May 2002
 
@@ -65,6 +65,11 @@ The purpose of this Act is to reform the law relating to the release from detent
 
 **Board** means the New Zealand Parole Board established under [section 108](#DLM139684); and includes a panel of the Board, a panel convenor, and the chairperson acting within their respective jurisdictions
 
+**bodily sample**, for a person, means—
+
+- (a) a sample of the person’s blood, breath, hair, or urine; or
+- (b) any other sample of a similar kind from the person
+
 **chairperson** means the chairperson of the Board appointed under [section 112](#DLM139695)
 
 **chief executive** means the chief executive of the Department of Corrections
@@ -73,7 +78,23 @@ The purpose of this Act is to reform the law relating to the release from detent
 
 **compassionate release** means release under [section 41](#DLM138832)
 
+**controlled drug** has the same meaning as in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
+
 **determinate sentence** means a sentence of imprisonment for a fixed term
+
+**drug or alcohol condition** means a special condition of parole, a special condition on release under [section 17](#DLM138478) at the release date of a long-term sentence, or a condition of an extended supervision order—
+
+- (a) that is imposed under [section 15(3)(ba)](#DLM138471), [18(2)(b)](#DLM138480), or [107K(1)](#DLM139638); and
+- (b) that prohibits an offender from doing 1 or more of the following:
+  - (i) using (as defined in this section) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol
+
+**drug or alcohol monitoring device** means a device, connected to a person's body, that is able to detect the presence in the person's body of 1 or more of the following:
+
+- (a) a controlled drug used by the person:
+- (b) a psychoactive substance used by the person:
+- (c) alcohol consumed by the person
 
 **epidemic management notice** means a notice under [section 8(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404486) of the Epidemic Preparedness Act 2006 stating that the application of this Act is modified in order to deal with the practical effects of the outbreak of the disease referred to in the notice
 
@@ -100,11 +121,23 @@ The purpose of this Act is to reform the law relating to the release from detent
 - (c) an indeterminate sentence imposed before, on, or after the commencement date; or
 - (d) in the case of a pre-cd sentence, a sentence of more than 12 months
 
+**medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
+
+**medical officer** means—
+
+- (a) a person acting in a hospital who, in the normal course of the person's duties, takes blood specimens; or
+- (b) a nurse; or
+- (c) a medical laboratory technologist
+
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+
 **non-parole period** means the term within, or proportion of, a long-term sentence during which the offender who is subject to the sentence is not eligible to be released on parole from the sentence
 
 **non-release day** means a Thursday, a Friday, a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and, in respect of release from a particular place, the anniversary day of the region in which that place is situated
 
 **notional single sentence** means the notional single sentence of imprisonment that is created when one determinate sentence is directed to be served cumulatively on another determinate sentence (*see* [section 75](#DLM139320))
+
+**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
 **parole eligibility date** means the date on and after which an offender who is subject to 1 or more long-term sentences of imprisonment is eligible to be released on parole (*see* [section 20](#DLM138484))
 
@@ -113,6 +146,8 @@ The purpose of this Act is to reform the law relating to the release from detent
 **pre-cd sentence** means a sentence of imprisonment that is imposed before the commencement date
 
 **prison** means a prison established or deemed to be established under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
+
+**psychoactive substance** has the same meaning as in [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
 
 **release conditions** means the standard release conditions and any special conditions imposed by the Board or the sentencing court and that apply to an offender released from detention
 
@@ -150,6 +185,10 @@ The purpose of this Act is to reform the law relating to the release from detent
 - (a) must be released from detention (*see* [section 17](#DLM138478)); and
 - (b) ceases to be liable to be recalled to continue serving any sentence in a prison (*see* [sections 59 to 66](#DLM138879))
 
+**testing** of a person for a controlled drug, a psychoactive substance, or alcohol includes, without limitation, the person’s permitting the collection for analysis of a bodily sample
+
+**using**, in relation to a controlled drug and a person, excludes the person using the controlled drug as a prescription medication in accordance with [section 8(2)(c) or (d)](../1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Misuse of Drugs Act 1975
+
 **variation**, in relation to the variation by the Board of release conditions, includes the suspension and addition of conditions, and the variation of their duration
 
 **victim** means (unless provided otherwise), in relation to an offender, a person who has asked for notice or advice and copies, and has given his or her address, under [section 32B](39-victims-rights-act-2002.md#DLM6361330) of the Victims' Rights Act 2002.
@@ -158,13 +197,22 @@ The purpose of this Act is to reform the law relating to the release from detent
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **bodily sample**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **controlled drug**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **detention conditions**: repealed, on 1 October 2007, by [section 4(4)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) **drug or alcohol condition**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **drug or alcohol monitoring device**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4](../2006/88-parole-amendment-act-2006.md#DLM404686) of the Parole Amendment Act 2006 (2006 No 88).
 - Section 4(1) **extended supervision order**: inserted, on 7 July 2004, by [section 3](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304067) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 4(1) **home detention**: repealed, on 1 October 2007, by [section 4(4)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **intensive monitoring condition**: inserted, on 12 December 2014, by [section 4](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323700) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 4(1) **medical laboratory technologist**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **medical officer**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **medical practitioner**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **nurse**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4(1) **psychoactive substance**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **release date**: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **relevant activity**: inserted, on 2 September 2015, by [section 4](../2015/4-parole-amendment-act-2015.md#DLM4769552) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 4(1) **residential restrictions**: inserted, on 1 October 2007, by [section 4(2)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
@@ -173,9 +221,23 @@ The purpose of this Act is to reform the law relating to the release from detent
 - Section 4(1) **standard detention conditions**: repealed, on 1 October 2007, by [section 4(4)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **standard extended supervision conditions**: inserted, on 1 October 2007, by [section 4(2)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **statutory release date** paragraph (b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4(1) **testing**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **using**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **variation**: amended, on 1 October 2007, by [section 4(6)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **victim**: amended, on 6 December 2014, by [section 4](../2014/37-parole-amendment-act-2014.md#DLM6054107) of the Parole Amendment Act 2014 (2014 No 37).
 - Section 4(1) **victim**: amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
+
+</details>
+
+<a id="DLM7255760"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM7255786) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 15 May 2017, by [section 5](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017132) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 
 </details>
 
@@ -558,6 +620,10 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - (a) conditions relating to the offender's place of residence (which may include a condition that the offender reside at a particular place), or his or her finances or earnings:
 - (ab) residential restrictions:
 - (b) conditions requiring the offender to participate in a programme (as defined in [section 16](#DLM138475)) to reduce the risk of further offending by the offender through the rehabilitation and reintegration of the offender:
+- (ba) conditions prohibiting the offender from doing 1 or more of the following:
+  - (i) using (as defined in [section 4(1)](#DLM137641)) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol:
 - (c) conditions that the offender not associate with any person, persons, or class of persons:
 - (d) conditions requiring the offender to take prescription medication:
 - (e) conditions prohibiting the offender from entering or remaining in specified places or areas, at specified times, or at all times:
@@ -585,6 +651,7 @@ The chairperson or a panel convenor may, on the application of the person who ap
 - Section 15(2)(d): inserted, on 12 December 2014, by [section 5(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010216) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(3): amended, on 22 December 2016, by [section 4(1)](../2016/46-parole-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923510) of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
 - Section 15(3)(ab): inserted, on 1 October 2007, by [section 11(2)](../2007/28-parole-amendment-act-2007.md#DLM411063) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15(3)(ba): inserted, on 15 May 2017, by [section 6](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017135) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 15(3)(e): added, on 7 July 2004, by [section 5](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304071) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 15(3)(f): replaced, on 22 December 2016, by [section 4(2)](../2016/46-parole-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923510) of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
 - Section 15(3)(g): inserted, on 12 December 2014, by [section 5(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010216) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
@@ -647,6 +714,144 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
   - (v) members or particular members of any of the above.
 
 1985 No 120 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+### Drug or alcohol conditions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 May 2017, by [section 7](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017136) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
+<a id="DLM7255777"></a>
+
+#### 16A Imposition, and effect, of drug or alcohol condition
+
+(1) This section applies if the Board imposes a drug or alcohol condition on an offender under [section 15(3)(ba)](#DLM138471), [18(2)(b)](#DLM138480), or [107K(1)](#DLM139638).
+
+(2) The Board cannot direct, indicate, or require that the offender undergo or submit to drug or alcohol testing or continuous monitoring, but the condition requires the offender to comply with all requirements arising from an authorised person giving the offender notice under [section 16B(2)](#DLM7254351).
+
+(3) The Board must advise the offender that the offender must do any 1 or more of the following things if required to do so by notice given by an authorised person under [section 16B(2)](#DLM7254351):
+
+- (a) undergo testing for a controlled drug, a psychoactive substance, or alcohol:
+- (b) submit to continuous monitoring of the offender's compliance with the drug or alcohol condition through a drug or alcohol monitoring device connected to the offender’s body:
+- (c) contact an automated system, and undergo testing for a controlled drug, a psychoactive substance, or alcohol if required by a response notice given by the automated system.
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 15 May 2017, by [section 7](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017136) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
+<a id="DLM7254351"></a>
+
+#### 16B Offender with drug or alcohol condition may be required to undergo testing or submit to continuous monitoring
+
+(1) This section applies to an offender who—
+
+- (a) is on parole with a drug or alcohol condition; or
+- (b) has been released under [section 17](#DLM138478), at the release date of a long-term sentence, with a drug or alcohol condition; or
+- (c) is subject to an extended supervision order with a drug or alcohol condition.
+
+(2) An authorised person may, by notice given to an offender to whom this section applies, require the offender to do any 1 or more of the following:
+
+- (a) undergo testing for a controlled drug, a psychoactive substance, or alcohol using a testing procedure prescribed in rules made under [section 74A(a)](#DLM7255732):
+- (b) submit, during a reasonable period specified in the notice, to continuous monitoring of the offender's compliance with the drug or alcohol condition through a drug or alcohol monitoring device of a type prescribed in rules made under [section 74A(d)](#DLM7255732):
+- (c) contact, in 1 or more specified reasonably practicable ways, during 1 or more specified periods on specified days, a specified automated system and, if required by a response notice given by the automated system, undergo testing for a controlled drug, a psychoactive substance, or alcohol, using a specified testing procedure prescribed in rules made under [section 74A(a)](#DLM7255732).
+
+(3) An authorised person exercising that person’s discretion under subsection (2)—
+
+- (a) must comply with any rules made under [section 74A](#DLM7255732); and
+- (b) may—
+  - (i) select an offender to do what is specified in subsection (2)(a), (b), or (c) in any manner (including randomly); and
+  - (ii) make a determination in respect of the offender with or without evidence that the offender has breached the condition; and
+- (c) must, if requiring the offender to do what is specified in subsection (2)(a) or (c), determine the prescribed testing procedure to be used for the testing required under subsection (2)(a), or required if the offender is selected to undergo testing by an automated system that the offender is required to contact under subsection (2)(c).
+
+(4) A notice given to an offender under subsection (2)(b) may include a requirement that the offender comply with instructions specified in the notice that are reasonably necessary for the effective administration of the continuous monitoring (for example, an instruction to charge the monitoring device regularly or protect it from events, such as submersion in water, that may damage it or interfere with its functioning).
+
+(5) An automated system specified in a notice under subsection (2)(c) must include an automated selection method that determines, in any manner consistent with rules made under [section 74A(b)](#DLM7255732) (including randomly), whether the offender is required to undergo testing.
+
+(6) Only a medical practitioner or medical officer may collect a blood sample from an offender under this section.
+
+(7) In this section and in [sections 16C to 16E](#DLM7254357) and [71A](#DLM7255732), **authorised person** means a person who is—
+
+- (a) a constable; or
+- (b) an employee of the Department of Corrections authorised by the chief executive of that department to require offenders to undergo testing, or submit to continuous monitoring, under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 16B: inserted, on 15 May 2017, by [section 7](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017136) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
+<a id="DLM7254357"></a>
+
+#### 16C How notice of requirement to undergo testing or to submit to continuous monitoring may be given
+
+(1) An authorised person may give an offender a notice under [section 16B(2)](#DLM7254351) in any of the following ways:
+
+- (a) by giving the notice personally and in writing to the offender:
+- (b) by giving the notice personally and orally to the offender, then, unless the notice requires the offender only to undergo breath screening, as soon as practicable recording it in writing and giving a copy to the offender:
+- (c) if the notice is given under [section 16B(2)(a)](#DLM7254351), by giving the notice to the offender by telephone or other means of electronic communication (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002), then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the offender.
+
+(2) An automated system must, in response to an offender contacting it as required by a notice given under [section 16B(2)(c)](#DLM7254351) and subsection (1), give the offender a spoken or written response notice specifying whether the offender is required to undergo testing.
+
+(3) A notice given by an authorised person under subsection (1)(c), or a response notice that is given by an automated system under subsection (2) and that requires an offender to undergo testing, must specify the name and location of a testing facility to which the offender is required to report to undergo testing, and the time or times when the offender is required to report, under [section 16D](#DLM7254363).
+
+<details><summary>Amendment history</summary>
+
+- Section 16C: inserted, on 15 May 2017, by [section 7](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017136) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
+<a id="DLM7254363"></a>
+
+#### 16D Where prescribed testing procedure may be carried out
+
+(1) An authorised person may require an offender to whom [section 16B](#DLM7254351) applies to undergo testing at the place where the offender is given notice under section 16B(2) personally by the authorised person.
+
+(2) Subsection (1) applies even if the place where the offender is given notice personally by the authorised person is—
+
+- (a) a public place (as defined in [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981); or
+- (b) a place that is wholly or partly outside a dwelling house, or any other building, at the offender’s residential address.
+
+(3) However, an offender cannot be required to undergo a prescribed testing procedure in a place specified in subsection (2)(a) or (b) if the testing procedure involves the collection of blood or urine.
+
+(4) An offender given notice personally (in writing or orally) by the authorised person may be required by the authorised person, if subsection (3) applies or if it is not reasonably practicable to require the offender to undergo testing at the place where the offender is given notice, to accompany the authorised person to any other place where it is likely that it will be reasonably practicable for the offender to undergo testing.
+
+(5) An offender given a notice under [section 16C(1)(c) or (2)](#DLM7254357) that requires the offender to undergo testing is required to report to the testing facility whose name and location are specified in the notice, at the time or times specified, to undergo testing.
+
+<details><summary>Amendment history</summary>
+
+- Section 16D: inserted, on 15 May 2017, by [section 7](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017136) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
+<a id="DLM7256115"></a>
+
+#### 16E Information obtained from drug and alcohol testing or monitoring
+
+(1) Information obtained from a prescribed testing procedure or a drug or alcohol monitoring device required under [section 16B(2)](#DLM7254351)—
+
+- (a) may be used for all or any of the following purposes:
+  - (i) verifying compliance by the offender with a drug or alcohol condition:
+  - (ii) detecting non-compliance by the offender with a drug or alcohol condition, and providing evidence of that non-compliance:
+  - (iii) verifying that the offender has not tampered or otherwise interfered with a drug or alcohol monitoring device:
+  - (iv) any purpose for which the offender has requested to use the information or consented to its use; and
+- (b) must not, except at the request or with the consent of the offender, be used—
+  - (i) as evidence that the offender committed an offence, other than an offence against [section 71](#DLM139307), [71A](#DLM7255770), [107T](#DLM139663), or [107TA](#DLM7255783); or
+  - (ii) for any other purpose not listed in paragraph (a).
+
+(2) The Board or a court may, in the absence of evidence that is available to the Board or court and that is to the contrary effect, presume that any information that an authorised person has certified in writing was obtained from a prescribed testing procedure or a drug or alcohol monitoring device—
+
+- (a) is accurate; and
+- (b) was obtained in the manner required by [sections 16B to 16D](#DLM7254351).
+
+<details><summary>Amendment history</summary>
+
+- Section 16E: inserted, on 15 May 2017, by [section 7](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017136) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
 
 ### Release at statutory release date
 
@@ -2375,6 +2580,31 @@ If no interim recall order is made following a recall application, the Board mus
 
 </details>
 
+<a id="DLM7255770"></a>
+
+#### 71A Offences related to drug or alcohol conditions
+
+(1) An offender on parole, or released under [section 17](#DLM138478) at the release date of a long-term sentence, with a drug or alcohol condition commits an offence if the offender—
+
+- (a) refuses or fails, without reasonable excuse,—
+  - (i) to undergo a testing procedure when required to do so under [sections 16B(2)(a)](#DLM7254351) and [16D](#DLM7254363); or
+  - (ii) to submit to continuous monitoring when required to do so under [section 16B(2)(b)](#DLM7254351); or
+  - (iii) to comply with instructions specified in a notice given under [section 16B(2)(b)](#DLM7254351) that are reasonably necessary for the effective administration of the continuous monitoring; or
+  - (iv) to accompany an authorised person, when required to do so under [section 16D(4)](#DLM7254363), to a place where it is likely that it will be reasonably practicable for the offender to undergo testing; or
+  - (v) to contact a specified automated system when required to do so under [section 16B(2)(c)](#DLM7254351); or
+  - (vi) to report, at any time or times when required to do so under [section 16D(5)](#DLM7254363), to a specified testing facility to undergo testing; or
+  - (vii) to undergo a testing procedure when required to do so under [sections 16B(2)(c)](#DLM7254351) and [16D](#DLM7254363); or
+- (b) does anything with the intention of diluting or contaminating a bodily sample required under [section 16B(2)(a) or (c)](#DLM7254351) for the purposes of a prescribed testing procedure; or
+- (c) tampers with a drug or alcohol monitoring device required under [section 16B(2)(b)](#DLM7254351) or does anything with the intention of interfering with the functioning of that device.
+
+(2) An offender who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 71A: inserted, on 15 May 2017, by [section 8](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017145) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
 <a id="DLM139308"></a>
 
 #### 72 Offence to refuse entry to residence specified under residential restrictions
@@ -2396,6 +2626,41 @@ If no interim recall order is made following a recall application, the Board mus
 - Section 72: substituted, on 1 October 2007, by [section 46](../2007/28-parole-amendment-act-2007.md#DLM411411) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 72(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 72(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM7255772"></a>
+
+#### 72A Offence to refuse authorised person entry for certain purposes related to continuous monitoring
+
+(1) This section applies to an offender who is—
+
+- (a) on parole, or released under [section 17](#DLM138478) at the release date of a long-term sentence, or subject to an extended supervision order, with a drug or alcohol condition; and
+- (b) required, under [section 16B(2)(b)](#DLM7254351), to submit to continuous monitoring of the offender’s compliance with the condition.
+
+(2) The offender commits an offence if the offender refuses or fails, without reasonable excuse, to allow an authorised person to enter the offender’s residential address for all or any of the following purposes:
+
+- (a) attaching a drug or alcohol monitoring device to, or removing the device from, the offender:
+- (b) servicing or inspecting the device:
+- (c) installing, removing, servicing, or inspecting any equipment necessary for the operation of the device.
+
+(3) An offender who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000.
+
+(4) In subsection (2), **authorised person** means any of the following:
+
+- (a) an authorised person (as defined in [section 16B(7)](#DLM7254351)) who has produced evidence of that person’s identity to the offender:
+- (b) a person accompanying a person described in paragraph (a):
+- (c) a person who—
+  - (i) has produced evidence of that person’s identity to the offender; and
+  - (ii) is authorised in writing by an authorised person (as defined in [section 16B(7)](#DLM7254351)) to enter the offender’s residential address for all or any of the following purposes:
+    - (A) attaching a drug or alcohol monitoring device to, or removing the device from, the offender:
+    - (B) servicing or inspecting the device:
+    - (C) installing, removing, servicing, or inspecting any equipment necessary for the operation of the device; and
+  - (iii) has produced that written authority to the offender.
+
+<details><summary>Amendment history</summary>
+
+- Section 72A: inserted, on 15 May 2017, by [section 9](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017147) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 
 </details>
 
@@ -2457,6 +2722,82 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 - Section 74(a): amended, on 7 July 2004, by [section 10(a)](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304077) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 74(f): amended, on 7 July 2004, by [section 10(b)](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304077) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+
+</details>
+
+### Rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 May 2017, by [section 10](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017151) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
+<a id="DLM7255732"></a>
+
+#### 74A Rules about drug and alcohol testing and monitoring
+
+The chief executive may, by notice in the *Gazette*, make rules for all or any of the following purposes:
+
+- (a) prescribing, for the purposes of [section 16B(2)(a) and (c)](#DLM7254351), 1 or more types of testing procedure that an offender to whom section 16B applies may be required to undergo:
+- (b) specifying how often each of the prescribed testing procedures may be carried out:
+- (c) prohibiting authorised persons from requiring an offender to undergo certain testing procedures if other less intrusive testing procedures are available and are sufficient in the circumstances:
+- (d) prescribing, for the purposes of [section 16B(2)(b)](#DLM7254351), 1 or more types of drug or alcohol monitoring device that may be connected to an offender to whom section 16B applies:
+- (e) specifying restrictions as to how often, and for how long,—
+  - (i) continuous monitoring may be carried out:
+  - (ii) an offender may be required to contact an automated system:
+- (f) prescribing, for any 1 or more of the following, minimum levels that must be present in a bodily sample collected from an offender in order for the sample to be used as evidence that the offender has breached a drug or alcohol condition:
+  - (i) controlled drugs:
+  - (ii) psychoactive substances:
+  - (iii) alcohol.
+
+<details><summary>Amendment history</summary>
+
+- Section 74A: inserted, on 15 May 2017, by [section 10](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017151) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
+<a id="DLM7255775"></a>
+
+#### 74B Further provisions concerning rules about drug and alcohol testing and monitoring
+
+(1) Rules made under [section 74A(a)](#DLM7255732) may, without limitation, prescribe testing procedures that do all or any of the following:
+
+- (a) include, as part of the procedure, either or both of the following:
+  - (i) breath screening:
+  - (ii) the collection and analysis of breath, blood, hair, urine, or any other bodily sample:
+- (b) require an offender to be supervised by a person of the same sex as the offender during the collection of a bodily sample required for testing:
+- (c) provide for an offender to elect, if the offender meets in advance all actual and reasonable costs, to have part of a bodily sample (or 1 bodily sample from a set of samples collected at the same time) independently tested in a manner prescribed in the rules.
+
+(2) The chief executive may make rules under [section 74A](#DLM7255732) only if satisfied that the rules—
+
+- (a) prescribe testing procedures that are no more intrusive than is reasonably necessary to ensure compliance with a drug or alcohol condition; and
+- (b) allow for offenders to be tested no more often than is reasonably necessary to ensure compliance with a drug or alcohol condition; and
+- (c) ensure that offenders liable to testing and monitoring are afforded as much privacy and dignity as is reasonably practicable.
+
+(3) Subsection (1)(b) overrides subsection (2)(c).
+
+<details><summary>Amendment history</summary>
+
+- Section 74B: inserted, on 15 May 2017, by [section 10](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017151) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
+<a id="DLM7256123"></a>
+
+#### 74C Availability of rules about drug and alcohol testing and monitoring, and status under Legislation Act 2012
+
+(1) The chief executive must ensure that any rules made under [section 74A](#DLM7255732) are, while in force, made available—
+
+- (a) on an Internet site that is maintained by or on behalf of the Department of Corrections and that is, so far as practicable, publicly available free of charge; and
+- (b) for public inspection free of charge; and
+- (c) for purchase at a reasonable price.
+
+(2) Rules made under [section 74A](#DLM7255732) are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 74C: inserted, on 15 May 2017, by [section 10](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017151) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 
 </details>
 
@@ -3980,6 +4321,31 @@ An offender who is subject to an extended supervision order and who breaches, wi
 
 </details>
 
+<a id="DLM7255783"></a>
+
+#### 107TA Offences related to drug or alcohol conditions
+
+(1) An offender who is subject to an extended supervision order with a drug or alcohol condition commits an offence if the offender—
+
+- (a) refuses or fails, without reasonable excuse,—
+  - (i) to undergo a testing procedure when required to do so under [sections 16B(2)(a)](#DLM7254351) and [16D](#DLM7254363); or
+  - (ii) to submit to continuous monitoring when required to do so under [section 16B(2)(b)](#DLM7254351); or
+  - (iii) to comply with instructions specified in a notice given under [section 16B(2)(b)](#DLM7254351) that are reasonably necessary for the effective administration of the continuous monitoring; or
+  - (iv) to accompany an authorised person, when required to do so under [section 16D(4)](#DLM7254363), to a place where it is likely that it will be reasonably practicable for the offender to undergo testing; or
+  - (v) to contact a specified automated system when required to do so under [section 16B(2)(c)](#DLM7254351); or
+  - (vi) to report, at any time or times when required to do so under [section 16D(5)](#DLM7254363), to a specified testing facility to undergo testing; or
+  - (vii) to undergo a testing procedure when required to do so under [sections 16B(2)(c)](#DLM7254351) and [16D](#DLM7254363); or
+- (b) does anything with the intention of diluting or contaminating a bodily sample required under [section 16B(2)(a) or (c)](#DLM7254351) for the purposes of a prescribed testing procedure; or
+- (c) tampers with a drug or alcohol monitoring device required under [section 16B(2)(b)](#DLM7254351) or does anything with the intention of interfering with the functioning of that device.
+
+(2) An offender who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 2 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 107TA: inserted, on 15 May 2017, by [section 11](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017157) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
 <a id="DLM139664"></a>
 
 #### 107U Rules about court practice and procedure
@@ -4541,11 +4907,68 @@ No member is personally liable for any act or omission done in pursuance, or int
 
 #### 125 Acts amended
 
-The Acts set out in the [Schedule](#DLM140119) are amended in the manner set out in that schedule.
+The Acts set out in [Schedule 2](#DLM140119) are amended in the manner set out in that schedule.
+
+<a id="DLM7255786"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 4A](#DLM7255760)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 15 May 2017, by [section 12](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017159) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+
+</details>
+
+<a id="DLM7255752"></a>
+
+## Part 1 Provisions relating to Parole (Drug and Alcohol Testing) Amendment Act 2016
+
+<a id="DLM7255753"></a>
+
+#### 1 Interpretation
+
+In this schedule,—
+
+**commencement date** means the date on which the [Parole (Drug and Alcohol Testing) Amendment Act 2016](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017103) comes into force
+
+**pre-commencement drug or alcohol condition** means a condition—
+
+- (a) that is imposed before the commencement date under [section 15](#DLM138471), [18(2)(b)](#DLM138480), or [107K(1)](#DLM139638); and
+- (b) that prohibits an offender from doing 1 or more of the following:
+  - (i) using (as defined in [section 4(1)](#DLM137641)) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol.
+
+<a id="DLM7255758"></a>
+
+#### 2 Testing and monitoring of offender on parole, or released under section 17, with pre-commencement drug or alcohol condition
+
+(1) This clause applies if an offender—
+
+- (a) is on parole with a pre-commencement drug or alcohol condition; or
+- (b) has been released under [section 17](#DLM138478), at the release date of a long-term sentence, with a pre-commencement drug or alcohol condition.
+
+(2) On and from the commencement date, [sections 16B to 16E](#DLM7254351), [71A](#DLM7255770), [72A](#DLM7255772), [74A](#DLM7255732), and [74B](#DLM7255775), and any rules made under section 74A, apply in respect of the offender—
+
+- (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by the Board on or after the commencement date; and
+- (b) as if the Board had complied with [section 16A(3)](#DLM7255777) in respect of the condition.
+
+<a id="DLM7255759"></a>
+
+#### 3 Testing and monitoring of offender subject to extended supervision order with pre-commencement drug or alcohol condition
+
+(1) This clause applies if an offender is subject to an extended supervision order with a pre-commencement drug or alcohol condition.
+
+(2) On and from the commencement date, [sections 16B to 16E](#DLM7254351), [72A](#DLM7255772), [74A](#DLM7255732), [74B](#DLM7255775), and [107TA](#DLM7255783), and any rules made under section 74A, apply in respect of the offender—
+
+- (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by the Board on or after the commencement date; and
+- (b) as if the Board had complied with [section 16A(3)](#DLM7255777) in respect of the condition.
 
 <a id="DLM140119"></a>
 
-## Schedule Amendments to other enactments
+## Schedule 2 Amendments to other enactments
 
 [s 125](#DLM140118)
 
@@ -4694,6 +5117,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Parole (Drug and Alcohol Testing) Amendment Act 2016](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017103) (2016 No 84)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
