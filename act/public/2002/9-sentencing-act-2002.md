@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 15 May 2017
 
 **Assent:** 5 May 2002
 
@@ -64,11 +64,18 @@ The purposes of this Act are—
 
 (1) In this Act, unless the context otherwise requires,—
 
+**bodily sample**, for a person, means—
+
+- (a) a sample of the person’s blood, breath, hair, or urine; or
+- (b) any other sample of a similar kind from the person
+
 **commencement date** means the date specified in [section 2](#DLM135346)
 
 **community-based sentence** has the meaning given to it in [section 44](#DLM136015)
 
 **community work centre** means a community work centre established under [section 30](../2004/50-corrections-act-2004.md#DLM295433) of the Corrections Act 2004
+
+**controlled drug** has the same meaning as in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
 
 **counsel**, in relation to any person, means a person enrolled as a barrister and solicitor of the High Court of New Zealand who is representing that person in any proceedings
 
@@ -87,6 +94,20 @@ The purposes of this Act are—
 **determinate sentence of imprisonment** means a sentence of imprisonment for a fixed term
 
 **District Court** includes the Youth Court
+
+**drug or alcohol condition** means a condition of a sentence of supervision, intensive supervision, or home detention, or a post-detention or post-imprisonment condition,—
+
+- (a) that is imposed under section [52(2)(bb)](#DLM136026), [54I(3)(ba)](#DLM136039), [80D(4)(ca)](#DLM136404), [80N(1) and (2)(b)](#DLM136414), or [93(1) or (2)(b)](#DLM136469); and
+- (b) that prohibits an offender from doing 1 or more of the following:
+  - (i) using (as defined in this section) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol
+
+**drug or alcohol monitoring device** means a device, connected to a person's body, that is able to detect the presence in the person's body of 1 or more of the following:
+
+- (a) a controlled drug used by the person:
+- (b) a psychoactive substance used by the person:
+- (c) alcohol consumed by the person
 
 **epidemic management notice** means a notice under [section 8(1)](../2006/85-epidemic-preparedness-act-2006.md#DLM404486) of the Epidemic Preparedness Act 2006 stating that the application of this Act is modified in order to deal with the practical effects of the outbreak of the disease referred to in the notice
 
@@ -128,13 +149,27 @@ The purposes of this Act are—
 - (b) includes, in relation to a qualifying instrument forfeiture offence that is an offence against [section 8(1) or (2A)](34-terrorism-suppression-act-2002.md#DLM152710) of the Terrorism Suppression Act 2002, funds (as defined in [section 4(1)](34-terrorism-suppression-act-2002.md#DLM152400) of that Act) allocated for the purpose of committing that offence; and
 - (c) in relation to any property referred to in paragraphs (a) and (b), the proceeds of any disposition of that property or any other property into which that property is converted, after the commission of the qualifying instrument forfeiture offence, except to the extent provided otherwise by any order of a court under this Act or the Criminal Proceeds (Recovery) Act 2009, excluding any severable interest or granting relief
 
+**medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by[section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
+
+**medical officer** means—
+
+- (a) a person acting in a hospital who, in the normal course of the person's duties, takes blood specimens; or
+- (b) a nurse; or
+- (c) a medical laboratory technologist
+
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+
 **minimum period of imprisonment** means the period of imprisonment that the court has, under [section 86](#DLM136450), [86D(4)](#DLM3023017), [86E(4)(a)](#DLM3023018), [89](#DLM136461), or [103](#DLM136499), ordered that an offender must serve before he or she can be released under [subpart 2](10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002
 
 **non-release day** means a Saturday, a Sunday, Christmas Day, Boxing Day, New Year's Day, the second day of January, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and, in respect of a particular place where an offender is serving a sentence of community detention or home detention, the anniversary day of the region in which that place is situated
 
+**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
+
 **offender** includes a person who is dealt with or is liable to be dealt with for non-payment of a sum of money, disobedience of a court order, or contempt of court
 
 **post-detention conditions** means any standard post-detention conditions and special post-detention conditions imposed under [section 80N](#DLM136414) on an offender sentenced to home detention
+
+**post-imprisonment condition** means a special condition that is imposed under [section 93(1) or (2)(b)](#DLM136469) on an offender sentenced to a short term of imprisonment
 
 **prison** means a prison established or deemed to be established under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848)
 
@@ -143,6 +178,8 @@ The purposes of this Act are—
 **probation area** means an area designated by the chief executive of the Department of Corrections for the administration of release conditions, community-based sentences, sentences of home detention, or orders
 
 **probation officer** means a person appointed to be, or designated as, a probation officer under [section 24](../2004/50-corrections-act-2004.md#DLM295423) of the Corrections Act 2004; and includes a person exercising only some of the functions or powers of a probation officer under that Act
+
+**psychoactive substance** has the same meaning as in [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
 
 **qualifying instrument forfeiture offence**—
 
@@ -167,7 +204,11 @@ The purposes of this Act are—
 
 **tainted property** has the same meaning as in [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012) of the Criminal Proceeds (Recovery) Act 2009
 
+**testing** of a person for a controlled drug, a psychoactive substance, or alcohol includes, without limitation, the person’s permitting the collection for analysis of a bodily sample
+
 **trial Judge**, in relation to the District Court, means a Judge who holds a warrant under [section 14](../2016/49-district-court-act-2016.md#DLM6942290) of the District Court Act 2016 to conduct jury trials
+
+**using**, in relation to a controlled drug and a person, excludes the person using the controlled drug as a prescription medication in accordance with [section 8(2)(c) or (d)](../1975/116-misuse-of-drugs-act-1975.md#DLM436242) of the Misuse of Drugs Act 1975
 
 **victim**—
 
@@ -197,13 +238,17 @@ The purposes of this Act are—
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **bodily sample**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **community work centre**: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 4(1) **controlled drug**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **Crown organisation**: inserted, on 18 October 2002, by [section 28(1)](37-crown-organisations-criminal-liability-act-2002.md#DLM157104) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Section 4(1) **curfew address**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **curfew period**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **detention conditions**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **detention end date**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **District Court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4(1) **drug or alcohol condition**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+- Section 4(1) **drug or alcohol monitoring device**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4](../2006/89-sentencing-amendment-act-no-2-2006.md#DLM404710) of the Sentencing Amendment Act (No 2) 2006 (2006 No 89).
 - Section 4(1) **forfeiture order**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **health assessor**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -215,14 +260,20 @@ The purposes of this Act are—
 - Section 4(1) **instrument of crime**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **instrument of crime** paragraph (b): amended, on 7 July 2010, by [section 4](../2010/84-sentencing-amendment-act-no-2-2010.md#DLM3044202) of the Sentencing Amendment Act (No 2) 2010 (2010 No 84).
 - Section 4(1) **instrument of crime** paragraph (c): inserted, on 7 July 2010, by [section 4](../2010/84-sentencing-amendment-act-no-2-2010.md#DLM3044202) of the Sentencing Amendment Act (No 2) 2010 (2010 No 84).
+- Section 4(1) **medical laboratory technologist**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+- Section 4(1) **medical officer**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+- Section 4(1) **medical practitioner**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **minimum period of imprisonment**: amended, on 1 June 2010, by [section 5](../2010/33-sentencing-and-parole-reform-act-2010.md#DLM2836303) of the Sentencing and Parole Reform Act 2010 (2010 No 33).
 - Section 4(1) **non-release day**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4(1) **nurse**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **post-detention conditions**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4(1) **post-imprisonment condition**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **prison officer**: inserted, on 18 September 2012, by [section 4](../2012/74-sentencing-aggravating-factors-amendment-act-2012.md#DLM3251040) of the Sentencing (Aggravating Factors) Amendment Act 2012 (2012 No 74).
 - Section 4(1) **probation area**: replaced, on 1 October 2007, by [section 4(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **probation officer**: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+- Section 4(1) **psychoactive substance**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **qualifying instrument forfeiture offence**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
 - Section 4(1) **sentence term**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(1) **sentencing guidelines**: inserted, on 1 October 2007, by [section 4(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -230,8 +281,10 @@ The purposes of this Act are—
 - Section 4(1) **staff member of a penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **staff member of a prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **tainted property**: inserted, on 1 December 2009, by [section 6](../2009/10-sentencing-amendment-act-2009.md#DLM1936309) of the Sentencing Amendment Act 2009 (2009 No 10).
+- Section 4(1) **testing**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **trial Judge**: replaced, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
 - Section 4(1) **trial Judge**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4(1) **using**: inserted, on 15 May 2017, by [section 4](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017210) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 4(1) **victim** paragraph (a): replaced, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 4(2)(ab): inserted, on 1 October 2007, by [section 4(4)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4(2)(b): amended, on 1 October 2007, by [section 4(5)](../2007/27-sentencing-amendment-act-2007.md#DLM410235) of the Sentencing Amendment Act 2007 (2007 No 27).
@@ -1595,11 +1648,17 @@ For the purposes of [section 50](#DLM136023), **programme** means any of the fol
 - (a) any conditions that the court thinks fit relating to the offender's place of residence (which may include a condition that the offender not move residence), finances, or earnings:
 - (b) conditions requiring the offender to take prescription medication:
 - (ba) conditions requiring the offender to undertake training in basic work and living skills:
+- (bb) conditions prohibiting the offender from doing 1 or more of the following:
+  - (i) using (as defined in [section 4(1)](#DLM135350)) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol:
 - (c) any other conditions that the court thinks fit to reduce the likelihood of further offending by the offender.
 
 (3) No court may impose a condition under this section that the offender pay any fine, reparation, or other sum ordered to be paid on conviction, or that the offender perform any service that he or she could have been required to perform if he or she had been sentenced to community work.
 
 (3A) No court may impose a condition under this section that the offender submit to electronic monitoring.
+
+(3B) However, subsection (3A) does not prevent the court from imposing a drug or alcohol condition, which would mean that the offender may be required, under [section 80ZO(2)(b)](#DLM7267475), to submit to continuous monitoring.
 
 (4) No offender may be made subject to a special condition that requires the offender to take prescription medication unless the offender—
 
@@ -1611,7 +1670,9 @@ For the purposes of [section 50](#DLM136023), **programme** means any of the fol
 <details><summary>Amendment history</summary>
 
 - Section 52(2)(ba): inserted, on 1 October 2007, by [section 21(1)](../2007/27-sentencing-amendment-act-2007.md#DLM410288) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 52(2)(bb): inserted, on 15 May 2017, by [section 6(1)](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017238) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 52(3A): inserted, on 1 October 2007, by [section 21(2)](../2007/27-sentencing-amendment-act-2007.md#DLM410288) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 52(3B): inserted, on 15 May 2017, by [section 6(2)](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017238) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 52(5): amended, on 1 October 2007, by [section 21(3)](../2007/27-sentencing-amendment-act-2007.md#DLM410288) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
@@ -1859,6 +1920,10 @@ For the purposes of [section 54G](#DLM136037), **programme** means any of the fo
 
 - (a) any conditions that the court thinks fit relating to the offender's place of residence (which may include a condition that the offender not move residence), finances, or earnings:
 - (b) conditions requiring the offender to take prescription medication:
+- (ba) conditions prohibiting the offender from doing 1 or more of the following:
+  - (i) using (as defined in [section 4(1)](#DLM135350)) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol:
 - (c) conditions requiring the offender to undertake training in basic work and living skills:
 - (d) a condition requiring the offender to comply with the requirements of judicial monitoring under [subpart 2B](#DLM136436) as directed by a probation officer or the sentencing Judge:
 - (e) any other conditions that the court thinks fit to reduce the likelihood of further offending by the offender:
@@ -1880,6 +1945,7 @@ For the purposes of [section 54G](#DLM136037), **programme** means any of the fo
 <details><summary>Amendment history</summary>
 
 - Section 54I: inserted, on 1 October 2007, by [section 24](../2007/27-sentencing-amendment-act-2007.md#DLM410291) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 54I(3)(ba): inserted, on 15 May 2017, by [section 7(1)](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017240) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 - Section 54I(3)(f): inserted, on 22 December 2016, by [section 6(1)](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923527) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
 - Section 54I(4)(b): amended, on 22 December 2016, by [section 6(2)](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923527) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
 - Section 54I(4)(c): repealed, on 22 December 2016, by [section 6(3)](../2016/47-sentencing-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923527) of the Sentencing (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 47).
@@ -2712,6 +2778,29 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 
 </details>
 
+<a id="DLM7267458"></a>
+
+#### 70AA Offences related to sentences of supervision with drug or alcohol conditions
+
+An offender who is subject to a sentence of supervision with a drug or alcohol condition commits an offence, and is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, if the offender—
+
+- (a) refuses or fails, without reasonable excuse,—
+  - (i) to undergo a testing procedure when required to do so under [sections 80ZO(2)(a)](#DLM7267475) and [80ZQ](#DLM7267478); or
+  - (ii) to submit to continuous monitoring when required to do so under [section 80ZO(2)(b)](#DLM7267475); or
+  - (iii) to comply with instructions specified in a notice given under [section 80ZO(2)(b)](#DLM7267475) that are reasonably necessary for the effective administration of the continuous monitoring; or
+  - (iv) to accompany an authorised person, when required to do so under [section 80ZQ(4)](#DLM7267478), to a place where it is likely that it will be reasonably practicable for the offender to undergo testing; or
+  - (v) to contact a specified automated system when required to do so under [section 80ZO(2)(c)](#DLM7267475); or
+  - (vi) to report, at any time or times when required to do so under [section 80ZQ(5)](#DLM7267478), to a specified testing facility to undergo testing; or
+  - (vii) to undergo a testing procedure when required to do so under [sections 80ZO(2)(c)](#DLM7267475) and [80ZQ](#DLM7267478); or
+- (b) does anything with the intention of diluting or contaminating a bodily sample required under [section 80ZO(2)(a) or (c)](#DLM7267475) for the purposes of a prescribed testing procedure; or
+- (c) tampers with a drug or alcohol monitoring device required under [section 80ZO(2)(b)](#DLM7267475) or does anything with the intention of interfering with the functioning of that device.
+
+<details><summary>Amendment history</summary>
+
+- Section 70AA: inserted, on 15 May 2017, by [section 8](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017242) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
 <a id="DLM136083"></a>
 
 #### 70A Offence to breach conditions of intensive supervision
@@ -2725,6 +2814,29 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 
 - Section 70A: inserted, on 1 October 2007, by [section 34](../2007/27-sentencing-amendment-act-2007.md#DLM410633) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 70A: amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
+
+<a id="DLM7267460"></a>
+
+#### 70B Offences related to sentences of intensive supervision with drug or alcohol conditions
+
+An offender who is subject to a sentence of intensive supervision with a drug or alcohol condition commits an offence, and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,500, if the offender—
+
+- (a) refuses or fails, without reasonable excuse,—
+  - (i) to undergo a testing procedure when required to do so under [sections 80ZO(2)(a)](#DLM7267475) and [80ZQ](#DLM7267478); or
+  - (ii) to submit to continuous monitoring when required to do so under [section 80ZO(2)(b)](#DLM7267475); or
+  - (iii) to comply with instructions specified in a notice given under [section 80ZO(2)(b)](#DLM7267475) that are reasonably necessary for the effective administration of the continuous monitoring; or
+  - (iv) to accompany an authorised person, when required to do so under [section 80ZQ(4)](#DLM7267478), to a place where it is likely that it will be reasonably practicable for the offender to undergo testing; or
+  - (v) to contact a specified automated system when required to do so under [section80ZO(2)(c)](#DLM7267475); or
+  - (vi) to report, at any time or times when required to do so under [section 80ZQ(5)](#DLM7267478), to a specified testing facility to undergo testing; or
+  - (vii) to undergo a testing procedure when required to do so under [sections 80ZO(2)(c)](#DLM7267475) and [80ZQ](#DLM7267478); or
+- (b) does anything with the intention of diluting or contaminating a bodily sample required under [section 80ZO(2)(a) or (c)](#DLM7267475) for the purposes of a prescribed testing procedure; or
+- (c) tampers with a drug or alcohol monitoring device required under [section 80ZO(2)(b)](#DLM7267475) or does anything with the intention of interfering with the functioning of that device.
+
+<details><summary>Amendment history</summary>
+
+- Section 70B: inserted, on 15 May 2017, by [section 9](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017245) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 
 </details>
 
@@ -3263,6 +3375,10 @@ When an offender performs any service or does any work or attends any course or 
 - (a) any conditions that the court thinks fit relating to the offender's finances or earnings:
 - (b) conditions requiring the offender to take prescription medication:
 - (c) conditions relating to a programme:
+- (ca) conditions prohibiting the offender from doing 1 or more of the following:
+  - (i) using (as defined in [section 4(1)](#DLM135350)) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol:
 - (d) a condition requiring the offender to comply with the requirements of judicial monitoring under [subpart 2B](#DLM136436) as directed by a probation officer or the sentencing Judge:
 - (e) any other conditions that the court thinks fit to reduce the likelihood of further offending by the offender.
 
@@ -3283,6 +3399,7 @@ When an offender performs any service or does any work or attends any course or 
 <details><summary>Amendment history</summary>
 
 - Section 80D: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80D(4)(ca): inserted, on 15 May 2017, by [section 10](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017248) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 
 </details>
 
@@ -3599,12 +3716,18 @@ The standard post-detention conditions of a sentence of home detention are the f
 
 - (a) any conditions that the court thinks fit relating to the offender's place of residence (which may include a condition that the offender not move residence), finances, or earnings:
 - (b) conditions requiring the offender to take prescription medication:
+- (ba) conditions prohibiting the offender from doing 1 or more of the following:
+  - (i) using (as defined in [section 4(1)](#DLM135350)) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol:
 - (c) conditions relating to a programme:
 - (d) any other conditions that the court thinks fit to reduce the likelihood of further offending by the offender.
 
 (3) For the purposes of subsection (2), **programme** has the same meaning as in [section 54H](#DLM136038).
 
 (4) No court may impose a special post-detention condition that the offender submit to electronic monitoring.
+
+(4A) However, subsection (4) does not prevent the court from imposing a drug or alcohol condition, which would mean that the offender may be required, under [section 80ZO(2)(b)](#DLM7267475), to submit to continuous monitoring.
 
 (5) No offender may be made subject to a special post-detention condition that requires the offender to take prescription medication unless the offender—
 
@@ -3614,6 +3737,8 @@ The standard post-detention conditions of a sentence of home detention are the f
 <details><summary>Amendment history</summary>
 
 - Section 80P: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 80P(2)(ba): inserted, on 15 May 2017, by [section 11(1)](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017249) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+- Section 80P(4A): inserted, on 15 May 2017, by [section 11(2)](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017249) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 
 </details>
 
@@ -3680,6 +3805,29 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 
 </details>
 
+<a id="DLM7267468"></a>
+
+#### 80SA Offences related to sentences of home detention with drug or alcohol conditions
+
+An offender who is subject to a sentence of home detention with a drug or alcohol condition commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000, if the offender—
+
+- (a) refuses or fails, without reasonable excuse,—
+  - (i) to undergo a testing procedure when required to do so under [sections 80ZO(2)(a)](#DLM7267475) and [80ZQ](#DLM7267478); or
+  - (ii) to submit to continuous monitoring when required to do so under [section 80ZO(2)(b)](#DLM7267475); or
+  - (iii) to comply with instructions specified in a notice given under [section 80ZO(2)(b)](#DLM7267475) that are reasonably necessary for the effective administration of the continuous monitoring; or
+  - (iv) to accompany an authorised person, when required to do so under [section 80ZQ(4)](#DLM7267478), to a place where it is likely that it will be reasonably practicable for the offender to undergo testing; or
+  - (v) to contact a specified automated system when required to do so under [section 80ZO(2)(c)](#DLM7267475); or
+  - (vi) to report, at any time or times when required to do so under [section 80ZQ(5)](#DLM7267478), to a specified testing facility to undergo testing; or
+  - (vii) to undergo a testing procedure when required to do so under [sections 80ZO(2)(c)](#DLM7267475) and [80ZQ](#DLM7267478); or
+- (b) does anything with the intention of diluting or contaminating a bodily sample required under [section 80ZO(2)(a) or (c)](#DLM7267475) for the purposes of a prescribed testing procedure; or
+- (c) tampers with a drug or alcohol monitoring device required under [section 80ZO(2)(b)](#DLM7267475) or does anything with the intention of interfering with the functioning of that device.
+
+<details><summary>Amendment history</summary>
+
+- Section 80SA: inserted, on 15 May 2017, by [section 12](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017251) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
 <a id="DLM136420"></a>
 
 #### 80T Offence to refuse entry to home detention residence
@@ -3714,6 +3862,29 @@ An offender commits an offence, and is liable on conviction to imprisonment for 
 
 - Section 80U: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 80U(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
+
+<a id="DLM7267470"></a>
+
+#### 80UA Offences related to post-detention conditions that are drug or alcohol conditions
+
+An offender who is subject to a post-detention condition that is a drug or alcohol condition commits an offence, and is liable on conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $1,500, if the offender—
+
+- (a) refuses or fails, without reasonable excuse,—
+  - (i) to undergo a testing procedure when required to do so under [sections 80ZO(2)(a)](#DLM7267475) and [80ZQ](#DLM7267478); or
+  - (ii) to submit to continuous monitoring when required to do so under [section 80ZO(2)(b)](#DLM7267475); or
+  - (iii) to comply with instructions specified in a notice given under [section 80ZO(2)(b)](#DLM7267475) that are reasonably necessary for the effective administration of the continuous monitoring; or
+  - (iv) to accompany an authorised person, when required to do so under [section 80ZQ(4)](#DLM7267478), to a place where it is likely that it will be reasonably practicable for the offender to undergo testing; or
+  - (v) to contact a specified automated system when required to do so under [section 80ZO(2)(c)](#DLM7267475); or
+  - (vi) to report, at any time or times when required to do so under [section 80ZQ(5)](#DLM7267478), to a specified testing facility to undergo testing; or
+  - (vii) to undergo a testing procedure when required to do so under [sections 80ZO(2)(c)](#DLM7267475) and [80ZQ](#DLM7267478); or
+- (b) does anything with the intention of diluting or contaminating a bodily sample required under [section 80ZO(2)(a) or (c)](#DLM7267475) for the purposes of a prescribed testing procedure; or
+- (c) tampers with a drug or alcohol monitoring device required under [section 80ZO(2)(b)](#DLM7267475) or does anything with the intention of interfering with the functioning of that device.
+
+<details><summary>Amendment history</summary>
+
+- Section 80UA: inserted, on 15 May 2017, by [section 13](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017253) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 
 </details>
 
@@ -4185,6 +4356,250 @@ After considering a progress report, the Judge may order that the offender atten
 <details><summary>Amendment history</summary>
 
 - Section 80ZM: inserted, on 1 October 2007, by [section 44](../2007/27-sentencing-amendment-act-2007.md#DLM410646) of the Sentencing Amendment Act 2007 (2007 No 27).
+
+</details>
+
+<a id="DLM7267473"></a>
+
+### Subpart 2C Drug or alcohol conditions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2C: inserted, on 15 May 2017, by [section 14](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017256) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
+<a id="DLM7267474"></a>
+
+#### 80ZN Imposition, and effect, of drug or alcohol condition
+
+(1) This section applies if a court imposes a drug or alcohol condition on an offender under section [52(2)(bb)](#DLM136026), [54I(3)(ba)](#DLM136039), [80D(4)(ca)](#DLM136404), [80N(1) and (2)(b)](#DLM7267474), or [93(1) or (2)(b)](#DLM136469).
+
+(2) The court cannot direct, indicate, or require that the offender undergo or submit to drug or alcohol testing or continuous monitoring, but the condition requires the offender to comply with all requirements arising from an authorised person giving the offender notice under [section 80ZO(2)](#DLM7267475).
+
+(3) The court must advise the offender that the offender must do any 1 or more of the following things if required to do so by notice given by an authorised person under [section 80ZO(2)](#DLM7267475):
+
+- (a) undergo testing for a controlled drug, a psychoactive substance, or alcohol:
+- (b) submit to continuous monitoring of the offender's compliance with the drug or alcohol condition through a drug or alcohol monitoring device connected to the offender’s body:
+- (c) contact an automated system, and undergo testing for a controlled drug, a psychoactive substance, or alcohol if required by a response notice given by the automated system.
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZN: inserted, on 15 May 2017, by [section 14](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017256) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
+<a id="DLM7267475"></a>
+
+#### 80ZO Offender with drug or alcohol condition may be required to undergo testing or submit to continuous monitoring
+
+(1) This section applies to an offender who is—
+
+- (a) subject to a sentence of supervision, intensive supervision, or home detention with a drug or alcohol condition; or
+- (b) subject to a post-detention condition or a post-imprisonment condition that is a drug or alcohol condition.
+
+(2) An authorised person may, by notice given to an offender to whom this section applies, require the offender to do any 1 or more of the following:
+
+- (a) undergo testing for a controlled drug, a psychoactive substance, or alcohol using a testing procedure prescribed in rules made under [section 80ZT(1)(a)](#DLM7267482):
+- (b) submit, during a reasonable period specified in the notice, to continuous monitoring of the offender's compliance with the drug or alcohol condition through a drug or alcohol monitoring device of a type prescribed in rules made under [section 80ZT(1)(d)](#DLM7267482):
+- (c) contact, in 1 or more specified reasonably practicable ways, during 1 or more specified periods on specified days, a specified automated system and, if required by a response notice given by the automated system, undergo testing for a controlled drug, a psychoactive substance, or alcohol, using a specified testing procedure prescribed in rules made under [section 80ZT(1)(a)](#DLM7267482).
+
+(3) An authorised person exercising that person’s discretion under subsection (2)—
+
+- (a) must comply with any rules made under [section 80ZT](#DLM7267482); and
+- (b) may—
+  - (i) select an offender to do what is specified in subsection (2)(a), (b), or (c) in any manner (including randomly); and
+  - (ii) make a determination in respect of the offender with or without evidence that the offender has breached the condition; and
+- (c) must, if requiring the offender to do what is specified in subsection (2)(a) or (c), determine the prescribed testing procedure to be used for the testing required under subsection (2)(a), or required if the offender is selected to undergo testing by an automated system that the offender is required to contact under subsection (2)(c).
+
+(4) A notice given to an offender under subsection (2)(b) may include a requirement that the offender comply with instructions specified in the notice that are reasonably necessary for the effective administration of the continuous monitoring (for example, an instruction to charge the monitoring device regularly or protect it from events, such as submersion in water, that may damage it or interfere with its functioning).
+
+(5) An automated system specified in a notice given under subsection (2)(c) must include an automated selection method that determines, in any manner consistent with rules made under [section 80ZT(1)(b)](#DLM7267482) (including randomly), whether the offender is required to undergo testing.
+
+(6) Only a medical practitioner or medical officer may collect a blood sample from an offender under this section.
+
+(7) In this section and in [sections 70AA](#DLM7267458), [70B](#DLM7267460), [80SA](#DLM7267468), [80UA](#DLM7267470), [80ZP to 80ZR](#DLM7267477), and [96A](#DLM7267496), **authorised person** means a person who is—
+
+- (a) a constable; or
+- (b) an employee of the Department of Corrections authorised by the chief executive of that department to require offenders to undergo testing or monitoring.
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZO: inserted, on 15 May 2017, by [section 14](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017256) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
+<a id="DLM7267477"></a>
+
+#### 80ZP How notice of requirement to undergo testing or to submit to continuous monitoring may be given
+
+(1) An authorised person may give an offender a notice under [section 80ZO(2)](#DLM7267475) in any of the following ways:
+
+- (a) by giving the notice personally and in writing to the offender:
+- (b) by giving the notice personally and orally to the offender, then, unless the notice requires the offender only to undergo breath screening, as soon as practicable recording it in writing and giving a copy to the offender:
+- (c) if the notice is given under [section 80ZO(2)(a)](#DLM7267475), by giving the notice to the offender by telephone or other means of electronic communication (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002), then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the offender.
+
+(2) An automated system must, in response to an offender contacting it as required by a notice given under [section 80ZO(2)(c)](#DLM7267475) and subsection (1), give the offender a spoken or written response notice specifying whether the offender is required to undergo testing.
+
+(3) A notice given by an authorised person under subsection (1)(c) or a response notice that is given under subsection (2) and that requires an offender to undergo testing must specify the name and location of a testing facility to which the offender is required to report to undergo testing, and the time or times when the offender is required to report, under [section 80ZQ](#DLM7267478).
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZP: inserted, on 15 May 2017, by [section 14](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017256) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
+<a id="DLM7267478"></a>
+
+#### 80ZQ Where prescribed testing procedure may be carried out
+
+(1) An authorised person may require an offender to whom [section 80ZO](#DLM7267475) applies to undergo testing at the place where the offender is given notice under section 80ZO(2) personally by the authorised person.
+
+(2) Subsection (1) applies even if the place where the offender is given notice personally by the authorised person is—
+
+- (a) a public place (as defined in [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981); or
+- (b) a place that is wholly or partly outside a dwelling house, or any other building, at the offender’s residential address.
+
+(3) However, an offender cannot be required to undergo a prescribed testing procedure in a place specified in subsection (2)(a) or (b) if the testing procedure involves the collection of blood or urine.
+
+(4) An offender given notice personally (in writing or orally) by the authorised person may be required by the authorised person, if subsection (3) applies or if it is not reasonably practicable to require the offender to undergo testing at the place where the offender is given notice, to accompany the authorised person to any other place where it is likely that it will be reasonably practicable for the offender to undergo testing.
+
+(5) An offender given a notice under [section 80ZP(1)(c) or (2)](#DLM7267477) that requires the offender to undergo testing is required to report to the testing facility whose name and location are specified in the notice, at the time or times specified, to undergo testing.
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZQ: inserted, on 15 May 2017, by [section 14](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017256) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
+<a id="DLM7267479"></a>
+
+#### 80ZR Information obtained from drug and alcohol testing or monitoring
+
+(1) Information obtained from a prescribed testing procedure or a drug or alcohol monitoring device required under [section 80ZO(2)](#DLM7267475)—
+
+- (a) may be used for all or any of the following purposes:
+  - (i) verifying compliance by the offender with a drug or alcohol condition:
+  - (ii) detecting non-compliance by an offender with a drug or alcohol condition, and providing evidence of that non-compliance:
+  - (iii) verifying that the offender has not tampered or otherwise interfered with a drug or alcohol monitoring device:
+  - (iv) any purpose for which the offender has requested to use the information or consented to its use; and
+- (b) must not, except at the request or with the consent of the offender, be used—
+  - (i) as evidence that the offender committed an offence, other than an offence against any of sections [70 to 70B](#DLM136082), [80S](#DLM136419), [80SA](#DLM7267468), [80U](#DLM136421), [80UA](#DLM7267470), [96](#DLM136481), and [96A](#DLM7267496); or
+  - (ii) for any other purpose not listed in paragraph (a).
+
+(2) A court may, in the absence of evidence that is available to the court and that is to the contrary effect, presume that any information that an authorised person has certified in writing was obtained from a prescribed testing procedure or a drug or alcohol monitoring device—
+
+- (a) is accurate; and
+- (b) was obtained in the manner required by [sections 80ZO to 80ZQ](#DLM7267475).
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZR: inserted, on 15 May 2017, by [section 14](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017256) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
+<a id="DLM7267480"></a>
+
+#### 80ZS Offence to refuse authorised person entry to offender’s residential address
+
+(1) This section applies to an offender who is—
+
+- (a) subject to a sentence of supervision, intensive supervision, or home detention with a drug or alcohol condition, or subject to a post-detention condition or post-imprisonment condition that is a drug or alcohol condition; and
+- (b) required, under [section 80ZO(2)(b)](#DLM7267475), to submit to continuous monitoring of the offender’s compliance with the condition.
+
+(2) The offender commits an offence if the offender refuses or fails, without reasonable excuse, to allow an authorised person to enter the offender’s residential address for all or any of the following purposes:
+
+- (a) attaching a drug or alcohol monitoring device to, or removing the device from, the offender:
+- (b) servicing or inspecting the device:
+- (c) installing, removing, servicing, or inspecting any equipment necessary for the operation of the device.
+
+(3) An offender who commits an offence against this section is liable on conviction to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000.
+
+(4) In subsection (2), **authorised person** means any of the following:
+
+- (a) an authorised person (as defined in [section 80ZO(7)](#DLM7267475)) who has produced evidence of that person’s identity to the offender:
+- (b) a person accompanying a person described in paragraph (a):
+- (c) a person who—
+  - (i) has produced evidence of that person’s identity to the offender; and
+  - (ii) is authorised in writing by an authorised person (as defined in [section 80ZO(7)](#DLM7267475)) to enter the offender’s residential address for all or any of the following purposes:
+    - (A) attaching a drug or alcohol monitoring device to, or removing the device from, the offender:
+    - (B) servicing or inspecting the device:
+    - (C) installing, removing, servicing, or inspecting any equipment necessary for the operation of the device; and
+  - (iii) has produced that written authority to the offender.
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZS: inserted, on 15 May 2017, by [section 14](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017256) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
+<a id="DLM7267482"></a>
+
+#### 80ZT Rules about drug and alcohol testing and monitoring
+
+(1) The chief executive may, by notice in the *Gazette*, make rules for all or any of the following purposes:
+
+- (a) prescribing, for the purposes of [section 80ZO(2)(a) and (c)](#DLM7267475), 1 or more types of testing procedure that an offender to whom section 80ZO applies may be required to undergo:
+- (b) specifying how often each of the prescribed testing procedures may be carried out:
+- (c) prohibiting authorised persons from requiring an offender to undergo certain testing procedures if other less intrusive testing procedures are available and are sufficient in the circumstances:
+- (d) prescribing, for the purposes of [section 80ZO(2)(b)](#DLM7267475), 1 or more types of drug or alcohol monitoring device that may be connected to an offender to whom section 80ZO applies:
+- (e) specifying restrictions as to how often, and for how long—
+  - (i) continuous monitoring may be carried out:
+  - (ii) an offender may be required to contact an automated system:
+- (f) prescribing, for any 1 or more of the following, minimum levels that must be present in a bodily sample collected from an offender in order for the sample to be used as evidence that the offender has breached a drug or alcohol condition:
+  - (i) controlled drugs:
+  - (ii) psychoactive substances:
+  - (iii) alcohol.
+
+(2) In this section and in [sections 80ZU](#DLM7267484) and [80ZV](#DLM7267484), **chief executive** means the chief executive of the Department of Corrections.
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZT: inserted, on 15 May 2017, by [section 14](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017256) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
+<a id="DLM7267484"></a>
+
+#### 80ZU Further provisions concerning rules about drug and alcohol testing and monitoring
+
+(1) Rules made under [section 80ZT(1)(a)](#DLM7267482) may, without limitation, prescribe testing procedures that do all or any of the following:
+
+- (a) include, as part of the procedure, either or both of the following:
+  - (i) breath screening:
+  - (ii) the collection and analysis of a bodily sample:
+- (b) require an offender to be supervised by a person of the same sex as the offender during the collection of a bodily sample required for testing:
+- (c) provide for an offender to elect, if the offender meets in advance all actual and reasonable costs, to have part of a bodily sample (or 1 bodily sample from a set of samples collected at the same time) independently tested in a manner prescribed in the rules.
+
+(2) The chief executive may make rules under [section 80ZT(1)](#DLM7267482) only if satisfied that the rules—
+
+- (a) prescribe testing procedures that are no more intrusive than is reasonably necessary to ensure compliance with a drug or alcohol condition; and
+- (b) allow for offenders to be tested no more often than is reasonably necessary to ensure compliance with a drug or alcohol condition; and
+- (c) ensure that offenders liable to testing and monitoring are afforded as much privacy and dignity as is reasonably practicable.
+
+(3) Subsection (1)(b) overrides subsection (2)(c).
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZU: inserted, on 15 May 2017, by [section 14](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017256) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
+<a id="DLM7267485"></a>
+
+#### 80ZV Availability of rules about drug and alcohol testing and monitoring, and status under Legislation Act 2012
+
+(1) The chief executive must ensure that any rules made under [section 80ZT](#DLM7267482) are, while in force, made available—
+
+- (a) on an Internet site that is maintained by or on behalf of the Department of Corrections and that is, so far as practicable, publicly available free of charge; and
+- (b) for public inspection free of charge; and
+- (c) for purchase at a reasonable price.
+
+(2) Rules made under [section 80ZT](#DLM7267482) are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 80ZV: inserted, on 15 May 2017, by [section 14](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017256) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 
 </details>
 
@@ -4889,6 +5304,29 @@ A provision contained in [sections 86B to 86E](#DLM3023015) that is inconsistent
 <details><summary>Amendment history</summary>
 
 - Section 96(1): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
+
+</details>
+
+<a id="DLM7267496"></a>
+
+#### 96A Offences related to post-imprisonment conditions that are drug or alcohol conditions
+
+An offender who is subject to a post-imprisonment condition that is a drug or alcohol condition commits an offence, and is liable on conviction to imprisonment for a term not exceeding 1 year or to a fine not exceeding $2,000, if the offender—
+
+- (a) refuses or fails, without reasonable excuse,—
+  - (i) to undergo a testing procedure when required to do so under [sections 80ZO(2)(a)](#DLM7267475) and [80ZQ](#DLM7267478); or
+  - (ii) to submit to continuous monitoring when required to do so under [section 80ZO(2)(b)](#DLM7267475); or
+  - (iii) to comply with instructions specified in a notice given under [section 80ZO(2)(b)](#DLM7267475) that are reasonably necessary for the effective administration of the continuous monitoring; or
+  - (iv) to accompany an authorised person, when required to do so under [section 80ZQ(4)](#DLM7267478), to a place where it is likely that it will be reasonably practicable for the offender to undergo testing; or
+  - (v) to contact a specified automated system when required to do so under [section 80ZO(2)(c)](#DLM7267475); or
+  - (vi) to report, at any time or times when required to do so under [section 80ZQ(5)](#DLM7267478), to a specified testing facility to undergo testing; or
+  - (vii) to undergo a testing procedure when required to do so under [sections 80ZO(2)(c)](#DLM7267475) and [80ZQ](#DLM7267478); or
+- (b) does anything with the intention of diluting or contaminating a bodily sample required under [section 80ZO(2)(a) or (c)](#DLM7267475) for the purposes of a prescribed testing procedure; or
+- (c) tampers with a drug or alcohol monitoring device required under [section 80ZO(2)(b)](#DLM7267475) or does anything with the intention of interfering with the functioning of that device.
+
+<details><summary>Amendment history</summary>
+
+- Section 96A: inserted, on 15 May 2017, by [section 16](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017272) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
 
 </details>
 
@@ -7788,6 +8226,87 @@ In this Part, **commencement date** means the date on which the [Sentencing (Ele
 - (a) if the court imposes an additional release condition under [section 94(3)(a)](#DLM136479):
 - (b) if the court discharges a release condition and substitutes another release condition under [section 94(3)(b)](#DLM136479).
 
+<a id="DLM7267498"></a>
+
+## Part 2 Provisions relating to Sentencing (Drug and Alcohol Testing) Amendment Act 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 15 May 2017, by [section 18(3)](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017276) of the Sentencing (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 85).
+
+</details>
+
+<a id="DLM7267499"></a>
+
+#### 4 Interpretation
+
+In this Part,—
+
+**commencement date** means the date on which the [Sentencing (Drug and Alcohol Testing) Amendment Act 2016](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017203) comes into force
+
+**pre-commencement drug or alcohol condition** means a condition of a sentence of supervision, intensive supervision, or home detention, or a post-detention or post-imprisonment condition,—
+
+- (a) that is imposed before the commencement date under [section 52(2)(c)](#DLM136026), [54I(3)(e)](#DLM136039), [80D(4)(e)](#DLM136404), [80N(1) and (2)(b)](#DLM136414), or [93(1) or (2)(b)](#DLM136469); and
+- (b) that prohibits an offender from doing 1 or more of the following:
+  - (i) using (as defined in [section 4(1)](#DLM135350)) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol.
+
+<a id="DLM7268204"></a>
+
+#### 5 Testing and monitoring of offender subject to sentence of supervision with pre-commencement drug or alcohol condition
+
+(1) This clause applies if an offender is subject to a sentence of supervision with a pre-commencement drug or alcohol condition.
+
+(2) On and from the commencement date, [sections 70AA](#DLM7267458) and [80ZO to 80ZU](#DLM7267475), and any rules made under [section 80ZT](#DLM7267482), apply in respect of the offender—
+
+- (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by a court on or after the commencement date; and
+- (b) as if the court had complied with [section 80ZN(3)](#DLM7267474) in respect of the condition.
+
+<a id="DLM7268205"></a>
+
+#### 6 Testing and monitoring of offender subject to sentence of intensive supervision with pre-commencement drug or alcohol condition
+
+(1) This clause applies if an offender is subject to a sentence of intensive supervision with a pre-commencement drug or alcohol condition.
+
+(2) On and from the commencement date, [sections 70B](#DLM7267460) and [80ZO to 80ZU](#DLM7267475), and any rules made under [section 80ZT](#DLM7267482), apply in respect of the offender—
+
+- (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by a court on or after the commencement date; and
+- (b) as if the court had complied with [section 80ZN(3)](#DLM7267474) in respect of the condition.
+
+<a id="DLM7268206"></a>
+
+#### 7 Testing and monitoring of offender subject to sentence of home detention with pre-commencement drug or alcohol condition
+
+(1) This clause applies if an offender is subject to a sentence of home detention with a pre-commencement drug or alcohol condition.
+
+(2) On and from the commencement date, [sections 80SA](#DLM7267468) and [80ZO to 80ZU](#DLM7267475), and any rules made under [section 80ZT](#DLM7267482), apply in respect of the offender—
+
+- (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by a court on or after the commencement date; and
+- (b) as if the court had complied with [section 80ZN(3)](#DLM7267474) in respect of the condition.
+
+<a id="DLM7268207"></a>
+
+#### 8 Testing and monitoring of offender subject to post-detention condition that is a pre-commencement drug or alcohol condition
+
+(1) This clause applies if an offender is subject to a post-detention condition that is a pre-commencement drug or alcohol condition.
+
+(2) On and from the commencement date, [sections 80UA](#DLM7267470) and [80ZO to 80ZU](#DLM7267475), and any rules made under [section 80ZT](#DLM7267482), apply in respect of the offender—
+
+- (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by a court on or after the commencement date; and
+- (b) as if the court had complied with [section 80ZN(3)](#DLM7267474) in respect of the condition.
+
+<a id="DLM7268208"></a>
+
+#### 9 Testing and monitoring of offender subject to post-imprisonment condition that is a pre-commencement drug or alcohol condition
+
+(1) This clause applies if an offender is subject to a post-imprisonment condition that is a pre-commencement drug or alcohol condition.
+
+(2) On and from the commencement date, [sections 80ZO to 80ZU](#DLM7267475) and [96A](#DLM7267496), and any rules made under [section 80ZT](#DLM7267482), apply in respect of the offender—
+
+- (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by a court on or after the commencement date; and
+- (b) as if the court had complied with [section 80ZN(3)](#DLM7267474) in respect of the condition.
+
 <a id="DLM137269"></a>
 
 ## Schedule 1 Amendments to other enactments
@@ -8268,6 +8787,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 26](../2016/104-statutes-amendment-act-2016.md#DLM6623886)
+
+[Sentencing (Drug and Alcohol Testing) Amendment Act 2016](../2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017203) (2016 No 85)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
