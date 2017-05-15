@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 15 May 2017
 
 **Assent:** 10 October 2000
 
@@ -41,9 +41,16 @@ This Act comes into force on 1 January 2001.
 
 In this Act, unless the context otherwise requires,—
 
+**bodily sample**, for a person, means—
+
+- (a) a sample of the person’s blood, breath, hair, or urine; or
+- (b) any other sample of a similar kind from the person
+
 **Class A controlled drug** has the same meaning as in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
 
 **Class B controlled drug** has the same meaning as in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
+
+**controlled drug** has the same meaning as in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
 
 **conviction** includes an order; and **convicted** has a corresponding meaning
 
@@ -56,6 +63,20 @@ In this Act, unless the context otherwise requires,—
 - (a) any offence against [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) or [12C(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436276) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug or a Class B controlled drug; or
 - (b) an attempt to commit an offence referred to in paragraph (a)
 
+**drug or alcohol condition** means a condition of bail—
+
+- (a) that is imposed under [section 30(4)](#DLM68944) (alone or with any of [sections 21B(2)](#DLM5595302) and (3), [40(4)](#DLM68972), [53(4)](#DLM68994), and [54(4)](#DLM68995)); and
+- (b) that prohibits a defendant from doing 1 or more of the following:
+  - (i) using (as defined in this section) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol
+
+**drug or alcohol monitoring device** means a device, connected to a person's body, that is able to detect the presence in the person's body of 1 or more of the following:
+
+- (a) a controlled drug used by the person:
+- (b) a psychoactive substance used by the person:
+- (c) alcohol consumed by the person
+
 **electronic monitoring address** or **EM address** means the address, specified by a judicial officer or Registrar or an EM assessor, where a defendant subject to an EM condition must remain
 
 **electronic monitoring assessor** or **EM assessor** means a person authorised under [section 30E](#DLM5598935) to act as an EM assessor
@@ -64,9 +85,23 @@ In this Act, unless the context otherwise requires,—
 
 **judicial officer** has the same meaning as in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011
 
+**medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
+
+**medical officer** means—
+
+- (a) a person acting in a hospital who, in the normal course of the person's duties, takes blood specimens; or
+- (b) a nurse; or
+- (c) a medical laboratory technologist
+
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+
+**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
+
 **Police bail** means bail granted by a Police employee under [section 21(1)](#DLM68931)
 
 **Police employee** has the same meaning as in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
+
+**psychoactive substance** has the same meaning as in [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
 
 **Registrar** means any Registrar of the High Court or of the District Court, as the case may require; and includes a Deputy Registrar.
 
@@ -77,27 +112,54 @@ In this Act, unless the context otherwise requires,—
 
 **temporary EM address** means an address approved by an EM assessor under [section 30N](#DLM5598940)
 
+**testing** of a person for a controlled drug, a psychoactive substance, or alcohol includes, without limitation, the person’s permitting the collection for analysis of a bodily sample
+
+**using**, in relation to a controlled drug and a person, excludes the person using the controlled drug as a prescription medication in accordance with [section 8(2)(c)](../1975/116-misuse-of-drugs-act-1975.md#DLM436242) or (d) of the Misuse of Drugs Act 1975
+
 **working day** has the same meaning as in [section 5](../2011/81-criminal-procedure-act-2011.md#DLM3359970) of the Criminal Procedure Act 2011.
 
 <details><summary>Amendment history</summary>
 
+- Section 3 **bodily sample**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 **Class A controlled drug**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **Class B controlled drug**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **committal for trial**: repealed, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 3 **controlled drug**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 **court**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **District Court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 3 **drug dealing offence**: replaced, on 4 September 2013, by [section 4(2)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 **drug or alcohol condition**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+- Section 3 **drug or alcohol monitoring device**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 **electronic monitoring address** or **EM address**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **electronic monitoring assessor** or **EM assessor**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **electronic monitoring condition** or **EM condition**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **judicial officer**: inserted, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 3 **medical laboratory technologist**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+- Section 3 **medical officer**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+- Section 3 **medical practitioner**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+- Section 3 **nurse**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 **offence**: repealed, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 3 **Police bail**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **Police employee**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 **psychoactive substance**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 3 **relevant occupant**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 3 **temporary EM address**: inserted, on 4 September 2013, by [section 4(3)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 3 **testing**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+- Section 3 **using**: inserted, on 15 May 2017, by [section 4](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017004) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 3 **working day**: inserted, on 4 September 2013, by [section 4(1)](../2013/66-bail-amendment-act-2013.md#DLM4454113) of the Bail Amendment Act 2013 (2013 No 66).
+
+</details>
+
+<a id="DLM7253645"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7254116) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 3A: inserted, on 15 May 2017, by [section 5](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017027) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 
 </details>
 
@@ -330,7 +392,7 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 
 (4A) Despite being satisfied that it would otherwise be in the interests of justice to grant bail, the court may remand the defendant in custody for the purpose described in subsection (4B) if it is satisfied that—
 
-- (a) the defendant has breached a condition of bail imposed under [section 30(3A)](#DLM68944); and
+- (a) the defendant has breached a condition of bail imposed under [section 30(3)](#DLM68944); and
 - (b) there is no other reasonable means to achieve the purpose described in subsection (4B).
 
 (4B) The purpose referred to in subsection (4A) is to ensure that the defendant takes the steps necessary for the proceedings to be progressed within a reasonable time frame.
@@ -340,7 +402,7 @@ No defendant of or over the age of 17 years who is found guilty of, or pleads gu
 <details><summary>Amendment history</summary>
 
 - Section 13(4A): inserted, on 5 March 2012, by [section 4](../2011/82-bail-amendment-act-2011.md#DLM4057406) of the Bail Amendment Act 2011 (2011 No 82).
-- Section 13(4A): amended, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 13(4A)(a): amended, on 15 May 2017, by [section 6](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017029) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 - Section 13(4B): inserted, on 5 March 2012, by [section 4](../2011/82-bail-amendment-act-2011.md#DLM4057406) of the Bail Amendment Act 2011 (2011 No 82).
 
 </details>
@@ -789,6 +851,8 @@ If the defendant is granted bail under [section 27](#DLM68940) but the defendant
 - (b) does not interfere with any witness or any evidence against the defendant; and
 - (c) does not commit any offence while on bail.
 
+(4A) However, a Registrar must not impose a drug or alcohol condition under subsection (4) unless the defendant consents to the condition being imposed.
+
 (5) Despite subsection (4), the judicial officer or Registrar must not require as a further condition of the defendant's release the deposit of any sum or the entering into of any obligation in the nature of a bond, guarantee, or surety, whether by the defendant or any other person.
 
 (6) Subsection (5) does not apply if bail is granted by the High Court.
@@ -798,6 +862,29 @@ If the defendant is granted bail under [section 27](#DLM68940) but the defendant
 - Section 30: replaced, on 1 July 2013, by [section 15](../2011/82-bail-amendment-act-2011.md#DLM4057416) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 30(2): replaced, on 4 September 2013, by [section 18](../2013/66-bail-amendment-act-2013.md#DLM4454167) of the Bail Amendment Act 2013 (2013 No 66).
 - Section 30(2A): inserted, on 4 September 2013, by [section 18](../2013/66-bail-amendment-act-2013.md#DLM4454167) of the Bail Amendment Act 2013 (2013 No 66).
+- Section 30(4A): inserted, on 15 May 2017, by [section 7](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017031) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7253651"></a>
+
+#### 30AA Imposition, and effect, of drug or alcohol condition
+
+(1) This section applies if a judicial officer or Registrar imposes a drug or alcohol condition on a defendant under [section 30(4)](#DLM68944) (alone or with any of [sections 40(4)](#DLM68972), [53(4)](#DLM68994), and [54(4)](#DLM68995)).
+
+(2) The judicial officer or Registrar cannot direct, indicate, or require that the defendant undergo or submit to drug or alcohol testing or continuous monitoring, but the condition requires the defendant to comply with all requirements arising from an authorised person giving the defendant notice under [section 30T(1)](#DLM7253657).
+
+(3) The judicial officer or Registrar must advise the defendant that the defendant must do any 1 or more of the following things if required to do so by notice given to the defendant by an authorised person under [section 30T(1)](#DLM7253657):
+
+- (a) undergo testing for a controlled drug, a psychoactive substance, or alcohol:
+- (b) submit to continuous monitoring of the defendant's compliance with the drug or alcohol condition through a drug or alcohol monitoring device connected to the defendant’s body:
+- (c) contact an automated system, and undergo testing for a controlled drug, a psychoactive substance, or alcohol if required by a response notice given by the automated system.
+
+(4) To avoid doubt, this section does not apply to a defendant who has been granted Police bail with a drug or alcohol condition.
+
+<details><summary>Amendment history</summary>
+
+- Section 30AA: inserted, on 15 May 2017, by [section 8](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017032) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 
 </details>
 
@@ -1162,6 +1249,158 @@ Nothing in this Act prevents a defendant, who has previously applied for bail wi
 <details><summary>Amendment history</summary>
 
 - Section 30S: inserted, on 4 September 2013, by [section 19](../2013/66-bail-amendment-act-2013.md#DLM4454168) of the Bail Amendment Act 2013 (2013 No 66).
+
+</details>
+
+### Testing and monitoring of defendants on bail with drug or alcohol conditions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 May 2017, by [section 9](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017034) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7253657"></a>
+
+#### 30T Defendant on bail (other than Police bail) with drug or alcohol condition may be required to undergo testing or submit to continuous monitoring
+
+(1) An authorised person may, by notice given to a defendant who is on bail (other than Police bail) with a drug or alcohol condition, require the defendant to do any 1 or more of the following:
+
+- (a) undergo testing for a controlled drug, a psychoactive substance, or alcohol using a testing procedure prescribed in rules made under [section 73AA(1)(a)](#DLM7253694):
+- (b) submit, during a reasonable period specified in the notice, to continuous monitoring of the defendant's compliance with the drug or alcohol condition through a drug or alcohol monitoring device of a type prescribed in rules made under [section 73AA(1)(d)](#DLM7253694):
+- (c) contact, in 1 or more specified reasonably practicable ways, during 1 or more specified periods on specified days, a specified automated system and, if required by a response notice given by the automated system, undergo testing for a controlled drug, a psychoactive substance, or alcohol, using a specified testing procedure prescribed in rules made under [section 73AA(1)(a)](#DLM7253694).
+
+(2) An authorised person exercising that person’s discretion under subsection (1)—
+
+- (a) must comply with any rules made under [section 73AA(1)](#DLM7253694); and
+- (b) may—
+  - (i) select a defendant to do what is specified in subsection (1)(a), (b), or (c) in any manner (including randomly); and
+  - (ii) make a determination in respect of the defendant with or without evidence that the defendant has breached the condition; and
+- (c) must, if requiring the defendant to do what is specified in subsection (1)(a) or (c), determine the prescribed testing procedure to be used for the testing required under subsection (1)(a), or required if the defendant is selected to undergo testing by an automated system that the defendant is required to contact under subsection (1)(c).
+
+(3) A notice given to a defendant under subsection (1)(b) may include a requirement that the defendant comply with instructions specified in the notice that are reasonably necessary for the effective administration of the continuous monitoring (for example, an instruction to charge the monitoring device regularly or protect it from events, such as submersion in water, that may damage it or interfere with its functioning).
+
+(4) An automated system specified in a notice given under subsection (1)(c) must include an automated selection method that determines, in any manner consistent with rules made under [section 73AA(1)(b)](#DLM7253694) (including randomly), whether a defendant is required to undergo testing.
+
+(5) Only a medical practitioner or medical officer may collect a blood sample from a defendant under this section.
+
+(6) In this section and in [sections 30U to 30X](#DLM7253659), **authorised person** means a person who is—
+
+- (a) a constable; or
+- (b) an employee of the Department of Corrections authorised by the chief executive of that department to require defendants to undergo testing, or submit to continuous monitoring, under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 30T: inserted, on 15 May 2017, by [section 9](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017034) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7253659"></a>
+
+#### 30U How notice of requirement to undergo testing or to submit to continuous monitoring may be given
+
+(1) An authorised person may give a defendant a notice under [section 30T(1)](#DLM7253657) in any of the following ways:
+
+- (a) by giving the notice personally and in writing to the defendant:
+- (b) by giving the notice personally and orally to the defendant, then, unless the notice requires the defendant only to undergo breath screening, as soon as practicable recording it in writing and giving a copy to the defendant:
+- (c) if the notice is given under [section 30T(1)(a)](#DLM7253657), by giving the notice by telephone or other means of electronic communication (as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002) to the defendant, then as soon as practicable recording it in writing (if it is not already in writing) and giving a copy to the defendant.
+
+(2) An automated system must, in response to a defendant contacting it as required by a notice given under [section 30T(1)(c)](#DLM7253657) and subsection (1), give the defendant a spoken or written response notice specifying whether the defendant is required to undergo testing.
+
+(3) A notice given by an authorised person under subsection (1)(c), or a response notice that is given by an automated system under subsection (2) and that requires a defendant to undergo testing, must specify the name and location of a testing facility to which the defendant is required to report to undergo testing, and the time or times when the defendant is required to report, under [section 30V](#DLM7253660).
+
+<details><summary>Amendment history</summary>
+
+- Section 30U: inserted, on 15 May 2017, by [section 9](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017034) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7253660"></a>
+
+#### 30V Where prescribed testing procedure may be carried out
+
+(1) An authorised person may require a defendant to undergo testing at the place where the defendant is given notice under [section 30T(1)](#DLM7253657) personally by the authorised person.
+
+(2) Subsection (1) applies even if the place where the defendant is given notice personally by the authorised person is—
+
+- (a) a public place (as defined in [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981); or
+- (b) a place that is wholly or partly outside a dwelling house, or any other building, at the defendant’s residential address.
+
+(3) However, a defendant cannot be required to undergo a prescribed testing procedure in a place specified in subsection (2)(a) or (b) if the testing procedure involves the collection of blood or urine.
+
+(4) A defendant given notice personally (in writing or orally) by the authorised person may be required by the authorised person, if subsection (3) applies or if it is not reasonably practicable to require the defendant to undergo testing at the place where the defendant is given notice, to accompany the authorised person to any other place where it is likely that it will be reasonably practicable for the defendant to undergo testing.
+
+(5) A defendant given a notice under [section 30U(1)(c) or (2)](#DLM7253659) that requires the defendant to undergo testing is required to report to the testing facility whose name and location are specified in the notice, at the time or times specified, to undergo testing.
+
+<details><summary>Amendment history</summary>
+
+- Section 30V: inserted, on 15 May 2017, by [section 9](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017034) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7253661"></a>
+
+#### 30W Breach of drug or alcohol condition
+
+(1) A defendant on bail with a drug or alcohol condition breaches the condition if the defendant—
+
+- (a) uses a controlled drug or a psychoactive substance, or consumes alcohol, in contravention of the condition; or
+- (b) refuses or fails, without reasonable excuse,—
+  - (i) to undergo a testing procedure when required to do so under [sections 30T(1)(a)](#DLM7253657) and [30V](#DLM7253660); or
+  - (ii) to submit to continuous monitoring when required to do so under [section 30T(1)(b)](#DLM7253657); or
+  - (iii) to comply with instructions specified in a notice given under [section 30T(1)(b)](#DLM7253657) that are reasonably necessary for the effective administration of the continuous monitoring; or
+  - (iv) to accompany an authorised person, when required to do so under [section 30V(4)](#DLM7253660), to a place where it is likely that it will be reasonably practicable for the defendant to undergo testing; or
+  - (v) to contact a specified automated system when required to do so under [section 30T(1)(c)](#DLM7253657); or
+  - (vi) to report, at any time or times when required to do so under [section 30V(5)](#DLM7253660), to a specified testing facility to undergo testing; or
+  - (vii) to undergo a testing procedure when required to do so under [sections 30T(1)(c)](#DLM7253657) and [30V](#DLM7253660); or
+  - (viii) to allow 1 or more persons specified in subsection (2) to enter the defendant’s residential address for all or any of the following purposes:
+    - (A) attaching a drug or alcohol monitoring device to, or removing the device from, the defendant:
+    - (B) servicing or inspecting the device:
+    - (C) installing, removing, servicing, or inspecting any equipment necessary for the operation of the device; or
+- (c) does anything with the intention of diluting or contaminating a bodily sample required under [section 30T(1)(a) or (c)](#DLM7253657) for the purposes of a prescribed testing procedure; or
+- (d) tampers with a drug or alcohol monitoring device required under [section 30T(1)(b)](#DLM7253657) or does anything with the intention of interfering with the functioning of that device.
+
+(2) The persons referred to in subsection (1)(b)(viii) are—
+
+- (a) an authorised person who has produced evidence of that person’s identity to the defendant; and
+- (b) a person accompanying a person described in paragraph (a); and
+- (c) a person who—
+  - (i) has produced evidence of that person’s identity to the defendant; and
+  - (ii) is authorised in writing by an authorised person to enter the defendant’s residential address for all or any of the following purposes:
+    - (A) attaching a drug or alcohol monitoring device to, or removing the device from, the defendant:
+    - (B) servicing or inspecting the device:
+    - (C) installing, removing, servicing, or inspecting any equipment necessary for the operation of the device; and
+  - (iii) has produced that written authority to the defendant.
+
+(3) Subsection (1)(b) to (d) does not apply to a defendant who has been granted Police bail with a drug or alcohol condition.
+
+<details><summary>Amendment history</summary>
+
+- Section 30W: inserted, on 15 May 2017, by [section 9](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017034) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7253662"></a>
+
+#### 30X Information obtained from drug and alcohol testing or monitoring
+
+(1) Information obtained from a prescribed testing procedure or a drug or alcohol monitoring device required under [section 30T(1)](#DLM7253657)—
+
+- (a) may be used for all or any of the following purposes:
+  - (i) verifying compliance by the defendant with a drug or alcohol condition:
+  - (ii) detecting non-compliance by the defendant with a drug or alcohol condition, and providing evidence of that non-compliance:
+  - (iii) verifying that the defendant has not tampered or otherwise interfered with a drug or alcohol monitoring device:
+  - (iv) any purpose for which the defendant has requested, or consented to, the information being used; and
+- (b) must not, except at the request or with the consent of the defendant, be used as evidence that the defendant committed an offence or for any other purpose not listed in paragraph (a).
+
+(2) A judicial officer or court may, in the absence of evidence that is available to the judicial officer or court and that is to the contrary effect, presume that any information that an authorised person has certified in writing was obtained from a prescribed testing procedure or a drug or alcohol monitoring device—
+
+- (a) is accurate; and
+- (b) was obtained in the manner required by [sections 30T to 30V](#DLM7253657).
+
+<details><summary>Amendment history</summary>
+
+- Section 30X: inserted, on 15 May 2017, by [section 9](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017034) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
 
 </details>
 
@@ -2185,11 +2424,87 @@ If under [section 302(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360490) 
 
 <a id="DLM69642"></a>
 
-#### 73 Rules
+#### 73 Rules relating to practice and procedure of courts
 
 (1) The Governor-General may, by Order in Council, make rules regulating the practice and procedure of any court in proceedings under this Act.
 
 (2) Until rules are made under this section, or if they are made so far as they do not extend, the existing practice and procedure in New Zealand in relation to bail is not affected as far as it is not altered by or inconsistent with the provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 73 heading: replaced, on 15 May 2017, by [section 10](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017043) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7253694"></a>
+
+#### 73AA Rules about drug and alcohol testing and monitoring
+
+(1) The Commissioner may, by notice in the *Gazette*, make rules for all or any of the following purposes:
+
+- (a) prescribing, for the purposes of [section 30T(1)(a) and (c)](#DLM7253657), 1 or more types of testing procedure that defendants on bail with a drug or alcohol condition may be required to undergo:
+- (b) specifying how often each of the prescribed testing procedures may be carried out:
+- (c) prohibiting authorised persons from requiring a defendant to undergo certain testing procedures if other less intrusive testing procedures are available and are sufficient in the circumstances:
+- (d) prescribing, for the purposes of [section 30T(1)(b)](#DLM7253657), 1 or more types of drug or alcohol monitoring device that may be connected to a defendant on bail with a drug or alcohol condition:
+- (e) specifying restrictions as to how often, and for how long,—
+  - (i) continuous monitoring may be carried out:
+  - (ii) a defendant may be required to contact an automated system:
+- (f) prescribing, for any 1 or more of the following, minimum levels that must be present in a bodily sample collected from a defendant in order for the sample to be used as evidence that the defendant has breached a drug or alcohol condition:
+  - (i) controlled drugs:
+  - (ii) psychoactive substances:
+  - (iii) alcohol.
+
+(2) In this section and in [sections 73AAB](#DLM7253696) and [73AAC](#DLM7253697), **Commissioner** means the Commissioner of Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 73AA: inserted, on 15 May 2017, by [section 11](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017044) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7253696"></a>
+
+#### 73AAB Further provisions concerning rules about drug and alcohol testing and monitoring
+
+(1) Rules made under [section 73AA(1)(a)](#DLM7253694) may, without limitation, prescribe testing procedures that do all or any of the following:
+
+- (a) include, as part of the procedure, either or both of the following:
+  - (i) breath screening:
+  - (ii) the collection and analysis of a bodily sample:
+- (b) require a defendant to be supervised by a person of the same sex as the defendant during the collection of a bodily sample required for testing:
+- (c) provide for a defendant to elect, if the defendant meets in advance all actual and reasonable costs, to have part of a bodily sample (or 1 bodily sample from a set of samples collected at the same time) independently tested in a manner prescribed in the rules.
+
+(2) The Commissioner may make rules under [section 73AA(1)](#DLM7253694) only if satisfied that the rules—
+
+- (a) prescribe testing procedures that are no more intrusive than is reasonably necessary to ensure compliance with a drug or alcohol condition; and
+- (b) allow for defendants to be tested no more often than is reasonably necessary to ensure compliance with a drug or alcohol condition; and
+- (c) ensure that defendants liable to testing and monitoring are afforded as much privacy and dignity as is reasonably practicable.
+
+(3) Subsection (1)(b) overrides subsection (2)(c).
+
+<details><summary>Amendment history</summary>
+
+- Section 73AAB: inserted, on 15 May 2017, by [section 11](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017044) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7253697"></a>
+
+#### 73AAC Availability of rules about drug and alcohol testing and monitoring, and status under Legislation Act 2012
+
+(1) The Commissioner must ensure that any rules made under [section 73AA](#DLM7253694) are, while in force, made available—
+
+- (a) on an Internet site that is maintained by or on behalf of the New Zealand Police and that is, so far as practicable, publicly available free of charge; and
+- (b) for public inspection free of charge; and
+- (c) for purchase at a reasonable price.
+
+(2) Rules made under [section 73AA](#DLM7253694) are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 73AAC: inserted, on 15 May 2017, by [section 11](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017044) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
 
 <a id="DLM5599660"></a>
 
@@ -2225,6 +2540,67 @@ If under [section 302(2)](../2011/81-criminal-procedure-act-2011.md#DLM3360490) 
 #### 75 Savings
 
 Despite the repeal of any enactment by this Act, where any notice of appeal has been filed in any office of a court under any such enactment before the date of the commencement of this Act, and the appeal is not finally determined before that date, the provisions of that enactment continue to apply to that appeal in all respects as if this Act had not been passed.
+
+<a id="DLM7254116"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 3A](#DLM7253645)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 15 May 2017, by [section 12](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017049) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7254117"></a>
+
+## Part 1 Provisions relating to Bail (Drug and Alcohol Testing) Amendment Act 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 15 May 2017, by [section 12](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017049) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7254118"></a>
+
+#### 1 Interpretation
+
+In this schedule,—
+
+**commencement date** means the date on which the [Bail (Drug and Alcohol Testing) Amendment Act 2016](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM6223130) comes into force
+
+**pre-commencement drug or alcohol condition** means a condition—
+
+- (a) that is imposed before the commencement date under [section 30(4)](#DLM68944) (alone or with any of [sections 40(4)](#DLM68972), [53(4)](#DLM68994), and [54(4)](#DLM68995)); and
+- (b) that prohibits a defendant from doing 1 or more of the following:
+  - (i) using (as defined in [section 3](#DLM68385)) a controlled drug:
+  - (ii) using a psychoactive substance:
+  - (iii) consuming alcohol.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 15 May 2017, by [section 12](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017049) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
+
+<a id="DLM7254123"></a>
+
+#### 2 Testing and monitoring of defendants on bail with pre-commencement drug or alcohol conditions
+
+(1) This clause applies if a defendant is on bail with a pre-commencement drug or alcohol condition.
+
+(2) On and from the commencement date, [sections 30T to 30X](#DLM7253657), [73AA](#DLM7253694), and [73AAB](#DLM7253696), and any rules made under section 73AA, apply in respect of the defendant—
+
+- (a) as if the pre-commencement drug or alcohol condition were a drug or alcohol condition imposed by a judicial officer or Registrar on or after the commencement date; and
+- (b) as if the judicial officer or Registrar had complied with [section 30AA(3)](#DLM7253651) in respect of the condition.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 15 May 2017, by [section 12](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017049) of the Bail (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 83).
+
+</details>
 
 <a id="DLM69645"></a>
 
@@ -2497,6 +2873,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 3](../2016/104-statutes-amendment-act-2016.md#DLM6623740)
+
+[Bail (Drug and Alcohol Testing) Amendment Act 2016](../2016/83-bail-drug-and-alcohol-testing-amendment-act-2016.md#DLM6223130) (2016 No 83)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
