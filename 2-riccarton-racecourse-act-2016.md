@@ -9,11 +9,17 @@ assent: "2016-06-21"
 
 # Riccarton Racecourse Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/2-riccarton-racecourse-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/2-riccarton-racecourse-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/2-riccarton-racecourse-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/2/en/2016-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/2-riccarton-racecourse-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/2-riccarton-racecourse-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/2-riccarton-racecourse-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/2/en/2017-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 May 2017
 
 **Assent:** 21 June 2016
 
 **Commencement:** see section 2
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -32,6 +38,12 @@ This Act is the Riccarton Racecourse Act 2016.
 (2) [Section 4](#DLM6629310) comes into force on the day after the date on which this Act receives the Royal assent for the purpose of applying to terms used in [sections 10](#DLM6629330) and [14](#DLM6629336) that are defined in section 4.
 
 (3) The rest of this Act comes into force, and [section 4](#DLM6629310) comes fully into force, on the same day that [subpart 2](../../public/2016/30-riccarton-racecourse-development-enabling-act-2016.md#DLM6632357) of Part 2 of the Riccarton Racecourse Development Enabling Act 2016 comes into force (in accordance with [section 2](../../public/2016/30-riccarton-racecourse-development-enabling-act-2016.md#DLM6632313) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): the rest of this Act brought into force, on 16 May 2017, pursuant to the [Riccarton Racecourse Development Enabling Order 2017](../../../secondary-legislation/pco-drafted/2017/89-riccarton-racecourse-development-enabling-order-2017.md#DLM7246900) (LI 2017/89).
+
+</details>
 
 <a id="DLM6629309"></a>
 
@@ -182,10 +194,13 @@ The Board may make rules for the following purposes:
 
 #### 14 Relationship with 1878 Act and Reserves Act 1977
 
-Until its repeal by [section 15(1)](#DLM6629337) of this Act, the 1878 Act and the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304) apply to the Board, the reserve land, and the development land subject to the following modifications:
+<details><summary>Amendment history</summary>
 
-- (a) the Board may apply income received by the Board from or in relation to the reserve land or the development land, or both, for the purposes of exercising its powers under [section 10(1)(a)](#DLM6629330); and
-- (b) the Board may deal with the reserve land or the development land, or both, in any manner necessary for the purposes of exercising its powers under [section 10(1)(a)](#DLM6629330).
+- Section 14: repealed, on 16 May 2017, by [section 15(2)](#DLM6629337).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6629337"></a>
 
@@ -195,13 +210,13 @@ Until its repeal by [section 15(1)](#DLM6629337) of this Act, the 1878 Act and t
 
 (2) [Section 14](#DLM6629336) of this Act is repealed.
 
-OIC 2017-05-16
+OIC LI 2017/89 2017-05-16
 
 [Christchurch Racecourse Reserve Act 1878](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1878/29-christchurch-racecourse-reserve-act-1878.md)
 
 refer s 2(3) for commencement
 
-OIC 2017-05-16
+OIC LI 2017/89 2017-05-16
 
 [Section 14](#DLM6629336)
 
@@ -245,18 +260,22 @@ On the commencement of [section 15(1)](#DLM6629337) (in accordance with [section
 
 40.3050 hectares, more or less, being Sections 2, 3, 4, and 5 SO 486359, part computer freehold registers CB47C/254 and CB9F/515
 
-**Legislative history**
+**Notes**
 
-2015-10-19 Introduction (Bill 78–1)
+### 1 General
 
-2015-11-03 First reading and referral to Local Government and Environment Committee
+This is a consolidation of the Riccarton Racecourse Act 2016 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-2016-03-07 Reported from Local Government and Environment Committee (Bill 78–2)
+### 2 Legal status
 
-2016-06-01 Second reading
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-2016-06-14 Committee of the whole House
+[Section 78](../../public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-2016-06-16 Third reading
+### 3 Editorial and format changes
 
-2016-06-21 Royal assent
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Riccarton Racecourse Act 2016 (2016 No 2 (L)): [section 15(2)](#DLM6629337)
