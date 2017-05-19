@@ -9,11 +9,19 @@ assent: "2010-05-19"
 
 # Education Amendment Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/25-education-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/25-education-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/25/en/2010-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/25-education-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/25-education-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/25/en/2017-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 May 2017
 
 **Assent:** 19 May 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -138,13 +146,9 @@ The compare note for [section 23](https://github.com/joshmcarthur/nz-legislation
 
 > **domestic student** has the same meaning as in section 2(1)
 
-.
-
 (4) [Section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing the definition of **foreign student** and substituting the following definition:
 
 > **foreign student** has the same meaning as in section 2(1)
-
-.
 
 (5) [Section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following definitions in their appropriate alphabetical order:
 
@@ -155,8 +159,6 @@ The compare note for [section 23](https://github.com/joshmcarthur/nz-legislation
 > - (a) a registered teacher or holder of a limited authority to teach:
 > - (b) an employee of the school on whom a satisfactory Police vet has been conducted within the last 3 years:
 > - (c) a parent of the student
-
-.
 
 <a id="DLM1956435"></a>
 
@@ -274,8 +276,6 @@ The compare note for [section 23](https://github.com/joshmcarthur/nz-legislation
 > - (a) in the case of a school that is not a correspondence school,—
 >   - (i) on a date fixed by the board that is within the range of dates for those elections in that election year that is specified by the Minister by notice in the *Gazette*; or
 >   - (ii) if the Minister has not, by notice in the *Gazette* published on or by 31 October in any year, specified a range of dates for those elections in that election year, on a date fixed by the board that is within the range of dates for those elections in the previous election year; and
-
-.
 
 (2) [Section 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subsection after subsection (4):
 
@@ -415,8 +415,6 @@ The compare note for [section 137](https://github.com/joshmcarthur/nz-legislatio
 >   - (i) assessment of an impairment:
 >   - (ii) assistance with an impairment:
 
-.
-
 <a id="DLM1956465"></a>
 
 #### 39 Interim suspension to enable investigation
@@ -483,8 +481,6 @@ The following section is inserted after [section 139AU](https://github.com/joshm
 >   - (i) assessment of an impairment:
 >   - (ii) assistance with an impairment:
 
-.
-
 <a id="DLM1956469"></a>
 
 #### 42 Complaints about competence
@@ -496,8 +492,6 @@ The following section is inserted after [section 139AU](https://github.com/joshm
 > - (b) refer the teacher to an impairment process which may involve either or both of the following:
 >   - (i) assessment of an impairment:
 >   - (ii) assistance with an impairment:
-
-.
 
 <a id="DLM1956470"></a>
 
@@ -582,8 +576,6 @@ The heading after [section 229D](https://github.com/joshmcarthur/nz-legislation/
 > - (b) a composite school (as that term is defined in section 2(1)); or
 > - (c) a school that is registered under section 35A, but does not include any school registered under that section only as a primary school (as that term is defined in section 2(1)); or
 > - (d) a special school (as that term is defined in section 2(2), except that a special school is not deemed to be a primary school for the purposes of this Part, despite the proviso to section 98(1) of the Education Act 1964)
-
-.
 
 <a id="DLM1956483"></a>
 
@@ -699,8 +691,6 @@ The heading after [section 229D](https://github.com/joshmcarthur/nz-legislation/
 > - (a) includes a person who is acting in his or her official capacity as an officer or employee of a department of State or public body; but
 > - (b) does not include a person acting in his or her capacity as an officer of a court
 
-.
-
 (4) [Section 307(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “person (whether or not a recipient)” and substituting “recipient or non-recipient”.
 
 (5) [Section 307](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing subsections (6) to (7) and substituting the following subsection:
@@ -759,8 +749,6 @@ The following section is inserted after [section 307](https://github.com/joshmca
 
 > **hospital-based education and care service** means the provision of education or care to 3 or more children under the age of 6 who are receiving hospital care within the meaning of section 4(1) of the Health and Disability Services (Safety) Act 2001
 
-.
-
 (2) [Section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing the definition of **playgroup** and substituting the following definition:
 
 > **playgroup** means a group that meets on a regular basis to facilitate children's play and in respect of which—
@@ -769,8 +757,6 @@ The following section is inserted after [section 307](https://github.com/joshmca
 > - (b) more than half the children attending on any occasion have a parent or caregiver present in the same play area at the same time; and
 > - (c) the total number of children attending on any occasion is not greater than 4 times the number of parents and caregivers present in the same play area at the same time
 
-.
-
 (3) [Section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **unsupervised access to children**, in relation to a licensed early childhood service, means access to any child that is not access by, or supervised by, or otherwise observed by, or able to be directed (if necessary) by, any 1 or more of the following:
@@ -778,8 +764,6 @@ The following section is inserted after [section 307](https://github.com/joshmca
 > - (a) a registered teacher or holder of a limited authority to teach:
 > - (b) an employee of the service on whom a satisfactory Police vet has been conducted within the last 3 years:
 > - (c) a parent of the child
-
-.
 
 <a id="DLM1956516"></a>
 
@@ -939,9 +923,13 @@ The validity of any action of the Authority must be determined as if at all mate
 
 #### 77 Validation in respect of change of proprietor of integrated school
 
-(1) For the purposes of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), actions done under that Act or under the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) before the commencement of this Act are not invalid solely because of a defect or error in the processes relating to a change of proprietor of an integrated school.
+<details><summary>Amendment history</summary>
 
-(2) In this section, **integrated school** and **proprietor** have the same meanings as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975.
+- Section 77: repealed, on 19 May 2017, by [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+
+</details>
+
+*\[Repealed\]*
 
 ### Consequential amendments to Privacy Act 1993
 
@@ -961,20 +949,20 @@ The validity of any action of the Authority must be determined as if at all mate
 
 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
-**Legislative history**
+**Reprints notes**
 
-2009-04-09 Introduction (Bill 25–1)
+### 1 General
 
-2009-04-28 First reading and referral to Education and Science Committee
+This is a reprint of the Education Amendment Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2009-08-27 Reported from Education and Science Committee (Bill 25–2)
+### 2 Legal status
 
-2010-03-18 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-24 March, 20, 29 April 2010 Committee of the whole House
+### 3 Editorial and format changes
 
-6, 18 May 2010 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2010-05-19 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Education.
+Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
