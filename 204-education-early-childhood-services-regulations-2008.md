@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2017-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 19 May 2017
 
 Anand Satyanand, Governor-General
 
@@ -1090,6 +1090,7 @@ This subpart applies to each licensed service provider.
 
 (1) The governance, management, and administration standard: general is the standard that requires every licensed service provider to whom this regulation applies to ensure that—
 
+- (aa) the service has regard to any statement of National Education and Learning Priorities; and
 - (a) the service is effectively governed and is managed in accordance with good management practices; and
 - (b) the service provider regularly collaborates with—
   - (i) parents and family or whānau of children enrolled in the service; and
@@ -1103,6 +1104,12 @@ This subpart applies to each licensed service provider.
 - (e) all reasonable steps are taken to provide staff employed or engaged in the service with adequate professional support, professional development opportunities, and resources.
 
 (2) Each licensed service provider to whom this regulation applies must comply with the governance, management, and administration standard: general.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1)(aa): inserted, on 19 May 2017, by [section 160(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+
+</details>
 
 <a id="DLM1412621"></a>
 
@@ -1515,6 +1522,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Update) Amendment Act 2017 (2017 No 20): [section 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 Education Amendment Act 2015 (2015 No 1): [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md)
 
