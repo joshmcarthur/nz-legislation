@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Private Schools Conditional Integration Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/129/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/129/en/2017-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2016
+**Version as at:** 19 May 2017
 
 **Assent:** 10 October 1975
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Private Schools Conditional Integration Act 1975: repealed, on 19 May 2017, by [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+
+</details>
 
 An Act to make provision for the conditional and voluntary integration of private schools into the State system of education in New Zealand on a basis which will preserve and safeguard the special character of the education provided by them
 
@@ -1536,6 +1542,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Update) Amendment Act 2017 (2017 No 20): [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
 Education Legislation Act 2016 (2016 No 72): Part 2 [subpart 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
