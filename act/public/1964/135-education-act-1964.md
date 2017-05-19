@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Education Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/135-education-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/135-education-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/135/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/135-education-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/135-education-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/135/en/2017-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2016
+**Version as at:** 19 May 2017
 
 **Assent:** 4 December 1964
 
@@ -62,8 +62,6 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 **continuing education** means education, including vocational education, provided for persons who are no longer required to attend school under the provisions of this Act, and who are not, unless otherwise expressly provided for by this Act, enrolled as pupils in any secondary school or department; but does not include education at a university or university college of agriculture or teachers college
 
 **contributing school** means a State primary school that is for the time being established under this Act without provision for classes for pupils of forms 1 and 2 or either of those forms
-
-**correspondence school** or **correspondence classes** means any school or institution, or any classes, established by the Minister to provide instruction by correspondence
 
 **Department** means the Ministry of Education
 
@@ -177,7 +175,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **composite school**: inserted, on 1 November 1976, by section 2(1) of the Education Amendment Act 1976 (1976 No 42).
 - Section 2(1) **continuation education**: repealed, on 8 November 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
 - Section 2(1) **continuing education**: inserted, on 8 November 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/136-education-amendment-act-no-2-1974.md) of the Education Amendment Act (No 2) 1974 (1974 No 136).
-- Section 2(1) **correspondence school** or **correspondence classes**: amended, on 16 December 1982, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/155-education-amendment-act-no-2-1982.md) of the Education Amendment Act (No 2) 1982 (1982 No 155).
+- Section 2(1) **correspondence school** or **correspondence classes**: repealed, on 19 May 2017, by [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 2(1) **Department**: substituted, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **Director-General**: substituted, on 1 October 1989, by [section 142(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Section 2(1) **Disciplinary Board**: inserted, on 20 July 1987, by section 26(1) of the Education Amendment Act (No 2) 1987 (1987 No 177).
@@ -2121,13 +2119,13 @@ Within 4 months after the date of the close of the instruction in any year, the 
 
 #### 96 Correspondence schools and classes for continuing education
 
-Having regard to the provision of continuing education, the Minister may establish any school or classes to provide instruction by correspondence for that purpose; and any school or class so established shall be controlled in such manner, and shall charge such fees for the instruction provided, as the Minister may determine.
-
 <details><summary>Amendment history</summary>
 
-- Section 96: substituted, on 8 November 1974, by section 19(1) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 96: repealed, on 19 May 2017, by [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM358133"></a>
 
@@ -2177,7 +2175,7 @@ Having regard to the provision of continuing education, the Minister may establi
 
 - (a) establish any special school:
 - (b) establish, or authorise the establishment of, any special class, clinic, or service, either as a separate unit or in connection with any State primary school, secondary school, technical institute, community college or integrated school, or in connection with any public institution approved for the purpose by him:
-- (c) make provision for special educational facilities to be provided by any correspondence school established under [section 105](#DLM358165):
+- (c) *\[Repealed\]*
 
 provided that any special school established under paragraph (a) may be placed under the control of the education board of the district and shall, where so placed, be deemed to be a State primary school, save that it may, on the recommendation of the education board and with the approval of the Minister, be placed under the control of any person or persons appointed by the education board for the purpose instead of a school's board.
 
@@ -2191,6 +2189,7 @@ provided that in the last-mentioned case he shall, if the controlling authority 
 
 - Section 98(1)(b): amended, on 16 August 1976, by [section 83(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) of the Private Schools Conditional Integration Act 1975 (1975 No 129).
 - Section 98(1)(b): amended, on 8 November 1974, by section 14(2) of the Education Amendment Act (No 2) 1974 (1974 No 136).
+- Section 98(1)(c): repealed, on 19 May 2017, by [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 98(1) proviso: amended, on 18 May 1989, pursuant to section 22(3)(b) of the School Trustees Act 1989 (1989 No 3).
 
 </details>
@@ -4431,6 +4430,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education (Update) Amendment Act 2017 (2017 No 20): [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
+
 Education Legislation Act 2016 (2016 No 72): [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -4470,8 +4471,6 @@ Education Amendment Act (No 2) 1987 (1987 No 177)
 Constitution Act 1986 (1986 No 114): [section 29(2)](../1986/114-constitution-act-1986.md#DLM94263)
 
 Education Amendment Act 1983 (1983 No 57)
-
-Education Amendment Act (No 2) 1982 (1982 No 155)
 
 Education Amendment Act 1981 (1981 No 124)
 
