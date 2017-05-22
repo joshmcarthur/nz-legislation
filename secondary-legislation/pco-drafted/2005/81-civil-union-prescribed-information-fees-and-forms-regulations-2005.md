@@ -10,9 +10,9 @@ gazetted: "2005-04-07"
 
 # Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/81/en/2013-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/81/en/2017-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2013
+**Version as at:** 22 May 2017
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 4th day of April 2005
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -109,11 +109,25 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 | **No** | **Matter** | **Fee**<br>**($)** |
 | --- | --- | --- |
-| 1 | Giving notice of intended civil union (including change of form of relationship from marriage) to be solemnised by celebrant or exempt body | 120 |
-| 2 | Giving notice of intended civil union (including change of form of relationship from marriage) and solemnisation of civil union by Registrar | 170 |
-| 3 | Applying for certificate of no impediment to civil union | 120 |
-| 4 | Additional fee for a Registry Office civil union solemnised outside normal office hours | 50 |
-| 5 | Lodging notice of objection to proposed civil union (including a notice lodged together with a caveat against the marriage of the same person) | 50 |
+| 1 | Giving notice of intended civil union (including change of form of relationship from marriage) to be solemnised by celebrant or exempt body | 150 |
+| 2 | Giving notice of intended civil union (including change of form of relationship from marriage) and solemnisation of civil union by Registrar | 240 |
+| 3 | Applying for certificate of no impediment to civil union | 170 |
+| 4 | Additional fee for a Registry Office civil union solemnised outside normal office hours | 55 |
+| 5 | Lodging notice of objection to proposed civil union (including a notice lodged together with a caveat against the marriage of the same person) | 55 |
+| 6 | Application for appointment as a civil union celebrant (unless a fee has already been paid for an application for name to be entered on list of marriage celebrants, whether independent celebrant or nominated by approved organisation) | 220 |
+| 7 | Application for reappointment as a civil union celebrant (unless a fee has already been paid for an application to continue to act as a marriage celebrant, whether independent celebrant or nominated by approved organisation) | 60 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 item 1: amended, on 22 May 2017, by [regulation 4(1)(a)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
+- Schedule 1 item 2: amended, on 22 May 2017, by [regulation 4(1)(b)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
+- Schedule 1 item 3: amended, on 22 May 2017, by [regulation 4(1)(c)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
+- Schedule 1 item 4: amended, on 22 May 2017, by [regulation 4(1)(d)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
+- Schedule 1 item 5: amended, on 22 May 2017, by [regulation 4(1)(e)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
+- Schedule 1 item 6: inserted, on 22 May 2017, by [regulation 4(2)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
+- Schedule 1 item 7: inserted, on 22 May 2017, by [regulation 4(2)](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209308) of the Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017 (LI 2017/70).
+
+</details>
 
 <a id="DLM322413"></a>
 
@@ -129,7 +143,7 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 [Section 11](../../../act/public/2004/102-civil-union-act-2004.md#DLM323421), Civil Union Act 2004
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform1v1.jpg)
+![Form for notice of intended civil union](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform1v1.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -145,7 +159,7 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 [Section 11](../../../act/public/2004/102-civil-union-act-2004.md#DLM323421), Civil Union Act 2004
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform2v1.jpg)
+![Form for notice of intended civil union: where both parties ordinarily resident outside New Zealand](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform2v1.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -161,7 +175,7 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 [Sections 11](../../../act/public/2004/102-civil-union-act-2004.md#DLM323421) and [18](../../../act/public/2004/102-civil-union-act-2004.md#DLM323429), Civil Union Act 2004
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform3v1.jpg)
+![Form for notice of intended civil union: change of relationship from marriage](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform3v1.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -173,7 +187,7 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 ### 4 Civil union licence
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form4.jpg)
+![Form for civil union licence](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form4.jpg)
 
 <a id="DLM322425"></a>
 
@@ -183,7 +197,7 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 [Section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422), Civil Union Act 2004
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform5v1.jpg)
+![Form for copy of particulars of civil union](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform5v1.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -199,7 +213,7 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 [Section 12](../../../act/public/2004/102-civil-union-act-2004.md#DLM323422), Civil Union Act 2004
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform6v1.jpg)
+![Form for copy of particulars of civil union: change of relationship from marriage](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilschform6v1.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -211,11 +225,11 @@ The forms set out in [Schedule 2](#DLM322413) are prescribed for the following p
 
 ### 7 Application to become exempt body for purposes of Civil Union Act 2004
 
-![Image](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form7.jpg)
+![Form for application to become exempt body for puposes of Civil Union Act 2004](81-civil-union-prescribed-information-fees-and-forms-regulations-2005/civilsch2form7.jpg)
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 April 2005.
 
@@ -223,17 +237,19 @@ Date of notification in *Gazette*: 7 April 2005.
 
 ### 1 General
 
-This is a reprint of the Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005 that incorporates all the amendments to that regulation as at the date of the last amendment to it.
+This is a reprint of the Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2017](../2017/70-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2017.md#DLM7209300) (LI 2017/70)
 
 [Civil Union (Prescribed Information, Fees, and Forms) Amendment Regulations 2013](../2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md#DLM5303900) (SR 2013/293)
 
