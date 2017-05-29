@@ -9,7 +9,7 @@ assent: "2017-05-29"
 
 # Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/21/en/2017-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/21/en/2017-05-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 29 May 2017
 
@@ -748,7 +748,7 @@ After [section 17B](../1988/158-dumping-and-countervailing-duties-act-1988.md#DL
 >
 > (1) If the chief executive starts a limited review under section 17M, the chief executive must investigate, in relation to an anti-dumping or a countervailing duty, 1 or more of the matters referred to in section 17L.
 >
-> (2) However, if the matters in section 17L(1)(c) and (d) are both to be investigated, the chief executive must not start a limited review and must instead start a full review under subpart 1.
+> (2) However, if the matters in section 17L(c) and (d) are both to be investigated, the chief executive must not start a limited review and must instead start a full review under subpart 1.
 >
 > (3) The chief executive must, within 150 days after starting a limited review, give the notified parties written advice of the essential facts and conclusions that are likely to form the basis for a determination to be made by the Minister under section 17O(1).
 >
