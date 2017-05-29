@@ -10,7 +10,9 @@ gazetted: "2016-03-10"
 
 # International Student Contract Dispute Resolution Scheme Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/42/en/2016-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/42/en/2017-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 May 2017
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 7th day of March 2016
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Education.
 
 These rules are made under [section 238M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989—
 
@@ -51,13 +59,13 @@ These rules come into force on 1 July 2016.
 
 **appoint** includes engage or employ, and **appointee** has a corresponding meaning
 
-**code** means the Education (Pastoral Care of International Students) Code of Practice 2016
+**code** means the [Education (Pastoral Care of International Students) Code of Practice 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md)
 
-**code administrator** means the person or agency appointed under section 238FA(1) of the Act to be responsible for administering the code
+**code administrator** means the person or agency appointed under [section 238FA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to be responsible for administering the code
 
 **dispute** means a dispute between an international student and a provider that is contractual or financial, or both
 
-**DRS operator** means the person or agency appointed under section 238J(4)(a) of the Act to be responsible for administering the scheme
+**DRS operator** means the person or agency appointed under [section 238J(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to be responsible for administering the scheme
 
 **enrol** means register or admit a person as a student to receive educational instruction provided by a signatory after the student has accepted an offer of educational instruction from the signatory, and **enrolment** has a corresponding meaning
 
@@ -71,7 +79,7 @@ These rules come into force on 1 July 2016.
 
 **provider** has the same meaning as in [section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
-**scheme** means the International Student Contract Dispute Resolution Scheme established by section 238J of the Act
+**scheme** means the International Student Contract Dispute Resolution Scheme established by [section 238J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
 **serious misconduct**, in relation to a provider, means misconduct that the DRS operator considers, on reasonable grounds, to be fraudulent or grossly negligent or a breach of any applicable law or regulations or the code
 
@@ -246,16 +254,25 @@ The DRS operator must appoint as a mediator or an adjudicator in a dispute under
 
 (3) If the dispute is not resolved within the 10-working-day period, and after considering any further submissions received from the parties, the adjudicator may make a final decision in the dispute, which decision may differ from the proposed decision notified to the parties.
 
-(4) The adjudicator must give notice in writing to the parties of—
+(4) The adjudicator must give notice in writing to the parties of the final decision and the reasons for the decision.
 
-- (a) the final decision and the reasons for the decision; and
-- (b) the acceptance period, which must not be less than 10 working days after the date that the notice is sent.
+<details><summary>Amendment history</summary>
+
+- Rule 16(4): replaced, on 29 May 2017, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/75-international-student-contract-dispute-resolution-scheme-amendment-rules-2017.md) of the International Student Contract Dispute Resolution Scheme Amendment Rules 2017 (LI 2017/75).
+
+</details>
 
 <a id="DLM6748769"></a>
 
 #### 17 When final decision binding
 
-A final decision by an adjudicator in a dispute becomes binding on the parties to the dispute if, within the 10-working-day acceptance period, the student claimant sends a written notice to the adjudicator stating that the student claimant accepts the decision in full and final settlement of the dispute.
+A final decision becomes binding on the parties to a dispute on the date that notice is given in accordance with [rule 16(4)](#DLM6748768).
+
+<details><summary>Amendment history</summary>
+
+- Rule 17: replaced, on 29 May 2017, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/75-international-student-contract-dispute-resolution-scheme-amendment-rules-2017.md) of the International Student Contract Dispute Resolution Scheme Amendment Rules 2017 (LI 2017/75).
+
+</details>
 
 <a id="DLM6748770"></a>
 
@@ -279,13 +296,19 @@ A dispute resolution process under the scheme is terminated if—
 - (c) the student claimant notifies the DRS operator in writing that he or she intends to apply to another authority (such as a court or tribunal) for resolution of the dispute; or
 - (d) the DRS operator determines that the dispute is not covered by the scheme; or
 - (e) the student claimant has failed to comply with an information request and the DRS operator notifies the student claimant in writing that it declines to continue consideration of the dispute; or
-- (f) the student claimant fails to accept a final decision within the 10-working-day acceptance period.
+- (f) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Rule 19(f): revoked, on 29 May 2017, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/75-international-student-contract-dispute-resolution-scheme-amendment-rules-2017.md) of the International Student Contract Dispute Resolution Scheme Amendment Rules 2017 (LI 2017/75).
+
+</details>
 
 <a id="DLM6748772"></a>
 
 #### 20 Application to District Court
 
-A student claimant, a provider, or the DRS operator may apply to the District Court for, and the District Court may make, an order in accordance with section 238L of the Act—
+A student claimant, a provider, or the DRS operator may apply to the District Court for, and the District Court may make, an order in accordance with [section 238L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act—
 
 - (a) requiring a provider to comply with the rules of the DRS; or
 - (b) requiring a claimant or provider to give effect to any binding resolution; or
@@ -410,36 +433,24 @@ In the course of investigating a dispute or resolving a dispute by adjudication,
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6748783"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 July 2016, apply to the resolution of disputes using the International Student Contract Dispute Resolution Scheme (the **DRS**) established under section 238J of the Education Act 1989. The rules provide for the functioning and administration of the DRS for resolving disputes between international students and providers of educational instruction.
-
-The rules address the process for resolving disputes, including—
-
-- initiating a dispute; and
-- which disputes are not covered by the DRS; and
-- the methods by which a dispute may be resolved; and
-- the provision of information to the DRS operator; and
-- reaching the final decision or settlement; and
-- remedies.
-
-The rules also address the administration of the DRS, including the functions and powers of the person or agency appointed as the DRS operator, and reporting and monitoring by the DRS operator.
-
-**Regulatory impact statement**
-
-The Ministry of Education produced a regulatory impact statement on 15 July 2013 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.education.govt.nz/ministry-of-education/regulatory-impact-statements/education-amendment-bill-no-2/legislative-amendments-related-to-the-pastoral-care-of-international-students/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 March 2016.
 
-These rules are administered by the Ministry of Education.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the International Student Contract Dispute Resolution Scheme Rules 2016 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[International Student Contract Dispute Resolution Scheme Amendment Rules 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/75-international-student-contract-dispute-resolution-scheme-amendment-rules-2017.md) (LI 2017/75)
