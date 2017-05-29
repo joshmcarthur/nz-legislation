@@ -9,11 +9,19 @@ assent: "2016-05-30"
 
 # Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/25/en/2016-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/25/en/2017-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 May 2017
 
 **Assent:** 30 May 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the New Zealand Customs Service.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -106,13 +114,23 @@ In [section 303(3C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 ### Application of Income Tax Act 2007
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 30 May 2016), on 29 May 2017, pursuant to [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/22-taxation-budget-measures-family-incomes-package-act-2017.md) of the Taxation (Budget Measures: Family Incomes Package) Act 2017 (2017 No 22).
+
+</details>
+
 <a id="DLM6851122"></a>
 
 #### 8 Application of section MF 7 (Orders in Council)
 
-(1) [Section MF 7(1)(a), (2), and (2B)](../2007/97-income-tax-act-2007.md#DLM1518597) of the Income Tax Act 2007 (as amended or inserted by [section 94(2), (4), and (5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010) apply for Working for Families entitlements for the 2018–19, 2019–20, 2020–21, and 2021–22 tax years.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) does not limit [section 94(6)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 or [section 3(1)](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012.
+- Section 8: repealed (with effect on 30 May 2016), on 29 May 2017, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/22-taxation-budget-measures-family-incomes-package-act-2017.md) of the Taxation (Budget Measures: Family Incomes Package) Act 2017 (2017 No 22).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to New Zealand Superannuation and Retirement Income Act 2001
 
@@ -156,10 +174,20 @@ In [section 170(4)](../2014/56-veterans-support-act-2014.md#DLM5538034) of the V
 
 [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772)
 
-**Legislative history**
+**Reprints notes**
 
-2016-05-26 Introduction (Bill 137–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2016-05-30 Royal assent
+This is a reprint of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the New Zealand Customs Service.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Taxation (Budget Measures: Family Incomes Package) Act 2017 (2017 No 22): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/22-taxation-budget-measures-family-incomes-package-act-2017.md)
