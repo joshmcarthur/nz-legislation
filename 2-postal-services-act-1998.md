@@ -9,9 +9,9 @@ assent: "1998-03-18"
 
 # Postal Services Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/2-postal-services-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/2-postal-services-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/2-postal-services-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/2/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/2-postal-services-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/2-postal-services-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/2-postal-services-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/2/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 18 March 1998
 
@@ -51,17 +51,27 @@ An Act to regulate the provision of postal services
 
 **corporation** means New Zealand Post Limited, a company incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) pursuant to the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376); and includes any subsidiary of that company
 
+**courier service** means a service for the conveyance or delivery of articles by courier if—
+
+- (a) the sender requests that the article be conveyed or delivered by courier; and
+- (b) both of the following are features of the service:
+  - (i) conveyance or delivery on an expedited basis; and
+  - (ii) the article is tracked throughout the conveyance or delivery process
+
 **designated postal operator** means a postal operator that is designated, pursuant to [section 48](#DLM423764), as a postal administration for New Zealand
 
 **foreign country** means any country other than New Zealand
 
-**letter**—
+**letter** means any form of written communication, or any other document or article (including any envelope, packet, package, or wrapper containing that communication, document, or article),—
 
-- (a) means any form of written communication, or any other document or article,—
-  - (i) that is addressed to a specific person or a specific address; and
-  - (ii) that is to be conveyed other than by electronic means; and
-  - (iii) for which a charge of not more than 80 cents (inclusive of goods and services tax) is made in respect of carrying, taking charge of, or sending it; and
-- (b) includes an envelope, packet, package, or wrapper containing such a communication, document, or article
+- (a) that is addressed to a specific person or a specific address; and
+- (b) that is to be conveyed or delivered other than by electronic means or courier service; and
+- (c) that does not exceed—
+  - (i) 260 mm in height; or
+  - (ii) 385 mm in length; or
+  - (iii) 20 mm in thickness; or
+  - (iv) 1 kg in weight; and
+- (d) for which a charge is made in respect of carrying, taking charge of, or sending it
 
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -111,6 +121,8 @@ An Act to regulate the provision of postal services
 
 (2) An article is taken to have been posted when, for the purpose of being conveyed or delivered by a postal operator, it has been put into a public letterbox, or delivered at a postal outlet, or accepted for the purpose of being conveyed by post by an employee or agent of a postal operator in the course of his or her duty or authority.
 
+(2A) However, an article to be conveyed or delivered by courier service is not an article that has been posted.
+
 (3) A postal article is taken to be delivered to the addressee when it is delivered by a postal operator at the addressee's house or office, or into the addressee's letterbox or rural delivery box, or into the proper private box at a postal outlet, or to the addressee's employee or agent or other person considered to be authorised to receive the article, or according to the usual manner of delivering postal articles to the addressee.
 
 (4) Unless the context otherwise requires, a reference in this Act to a person concerned in the management of another person means—
@@ -122,7 +134,10 @@ An Act to regulate the provision of postal services
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **courier service**: inserted, on 30 May 2017, by [section 138(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971870) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 2(1) **letter**: replaced, on 30 May 2017, by [section 138(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971870) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(2A): inserted, on 30 May 2017, by [section 138(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971870) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -1278,6 +1293,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 2](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971867)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
