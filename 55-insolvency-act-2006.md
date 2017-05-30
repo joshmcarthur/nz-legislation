@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 7 November 2006
 
@@ -3263,14 +3263,21 @@ Any requirement under this Act that the Assignee give notice to a creditor is sa
 - (a) as soon as practicable after the distribution of the final dividend has been determined; or
 - (b) when the whole of the bankrupt's property has been realised, if there are insufficient assets to pay all the proofs of debt.
 
-(2) The final statement of receipts and payments must—
+(2) The final statement of receipts and payments must show in detail the receipts and payments in respect of the bankrupt’s estate.
 
-- (a) show in detail the receipts and payments in respect of the bankrupt's estate; and
-- (b) be able to be inspected without fee by any creditor or other person who has an interest.
+(3) The Assignee must provide a copy of the final statement of receipts and payments to any creditor, or other person who has an interest, if the creditor or other person requests a copy.
 
-(3) The Assignee must publish the final statement of receipts and payments in the prescribed manner, and advertise in the prescribed manner that it has been published.
+(4) The copy must be provided within 20 working days after the Assignee receives the request.
 
 1967 No 54 [s 132(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 228(2): replaced, on 30 May 2017, by [section 109](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971818) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 228(3): replaced, on 30 May 2017, by [section 109](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971818) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 228(4): inserted, on 30 May 2017, by [section 109](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971818) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM387203"></a>
 
@@ -5111,9 +5118,20 @@ The Assignee may, by written notice, require the supervisor or a past supervisor
 
 <a id="DLM387592"></a>
 
-#### 348 Termination of appointment for failure to supervise adequately
+#### 348 Termination of supervisor’s appointment
 
-The Assignee may terminate the supervisor's appointment if the Assignee considers that the supervisor has failed to supervise the debtor's compliance adequately, and may appoint a replacement supervisor.
+The Assignee may—
+
+- (a) terminate the supervisor’s appointment if the Assignee considers—
+  - (i) that the supervisor has failed to supervise the debtor’s compliance adequately; or
+  - (ii) that, after being appointed, the supervisor has been convicted of an offence involving dishonesty; and
+- (b) appoint a replacement supervisor accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 348: replaced, on 30 May 2017, by [section 111](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971821) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM387593"></a>
 
@@ -5128,11 +5146,34 @@ The payment of instalments under a summary instalment order may be spread over a
 
 <a id="DLM387594"></a>
 
-#### 350 Variation or discharge of order
+#### 350 Variation or cancellation of order by Assignee on application from debtor, creditor, or supervisor
 
-The debtor or any creditor or the supervisor may at any time apply to the Assignee to vary or discharge a summary instalment order, and the Assignee may make an order as the Assignee thinks appropriate.
+The debtor or any creditor or the supervisor may at any time apply to the Assignee to vary or cancel a summary instalment order, and the Assignee may make an order as the Assignee thinks appropriate.
 
 1967 No 54 [s 146(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 350 heading: amended, on 30 May 2017, by [section 112(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971823) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 350: amended, on 30 May 2017, by [section 112(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971823) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7277723"></a>
+
+#### 350A Cancellation of order by Assignee without application
+
+The Assignee may (without an application from any person) cancel a summary instalment order if satisfied that the debtor—
+
+- (a) is in default under the order; or
+- (b) is able immediately to pay the debtor’s unsecured debts (excluding any student loan balance); or
+- (c) cannot be located.
+
+<details><summary>Amendment history</summary>
+
+- Section 350A: inserted, on 30 May 2017, by [section 113](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971826) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM387595"></a>
 
@@ -5155,7 +5196,7 @@ All instalments payable under a summary instalment order must be paid in the pre
 (2) After the summary instalment order has been made, a person must not begin or continue a proceeding unless—
 
 - (a) the Assignee gives permission for a creditor to begin or continue the proceeding (in which case the Assignee may impose any conditions that the Assignee thinks appropriate); or
-- (b) the debtor is in default under the order.
+- (b) the debtor is in default under the order or the order has been cancelled.
 
 (3) In the case of a proceeding in the District Court, unless subsection (2) applies, the court—
 
@@ -5166,6 +5207,7 @@ All instalments payable under a summary instalment order must be paid in the pre
 
 <details><summary>Amendment history</summary>
 
+- Section 352(2)(b): amended, on 30 May 2017, by [section 114](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971828) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 352(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -5194,7 +5236,13 @@ The supervisor must send a notice of the summary instalment order to every credi
 
 #### 355 Meaning of current summary instalment order
 
-A summary instalment order is not current if it has been discharged or all the instalments required to be paid under the order have been paid in accordance with the order.
+A summary instalment order is not current if it has been cancelled or all the instalments required to be paid under the order have been paid in accordance with the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 355: amended, on 30 May 2017, by [section 115](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971829) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM387701"></a>
 
@@ -5366,7 +5414,13 @@ The Assignee must not admit a debtor to the no asset procedure if the Assignee i
 
 #### 365 Assignee must notify creditors
 
-If a debtor has applied to the Assignee for entry to the no asset procedure, the Assignee must as soon as practicable send a summary of the debtor's assets and liabilities to each known creditor of the debtor.
+<details><summary>Amendment history</summary>
+
+- Section 365: repealed, on 30 May 2017, by [section 116](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971830) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM387715"></a>
 
@@ -5380,7 +5434,16 @@ A debtor who has applied for entry to the no asset procedure must not obtain cre
 
 (1) A debtor is admitted to the no asset procedure when the Assignee sends the debtor a written notice in the prescribed form.
 
-(2) The Assignee must as soon as practicable notify creditors and advertise in the prescribed manner that the debtor has been admitted to the no asset procedure.
+(2) The Assignee must, as soon as practicable,—
+
+- (a) notify each known creditor of the debtor that the debtor has been admitted to the no asset procedure and send each of them a summary of the debtor’s assets and liabilities; and
+- (b) advertise in the prescribed manner that the debtor has been admitted to the no asset procedure.
+
+<details><summary>Amendment history</summary>
+
+- Section 367(2): replaced, on 30 May 2017, by [section 117](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971831) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM387717"></a>
 
@@ -6031,9 +6094,9 @@ An Assignee is not liable in any action or proceeding for any thing the Assignee
 
 <a id="DLM387783"></a>
 
-#### 408 Assignee must apply for order of release
+#### 408 Assignee may apply for order of release
 
-(1) After advertising the filing of the final statement of accounts and statement of financial position for the estate of a bankrupt (*see* [section 228](#DLM387202)), the Assignee must apply to the court for an order releasing the Assignee from the administration of that estate.
+(1) After preparing the final statement of receipts and payments in relation to the estate of a bankrupt (*see* [section 228](#DLM387202)), the Assignee may apply to the court for an order releasing the Assignee from the administration of the estate.
 
 (2) The Assignee must advertise his or her intention to apply for an order of release, and the time when the application will be heard.
 
@@ -6045,6 +6108,13 @@ An Assignee is not liable in any action or proceeding for any thing the Assignee
 - (b) if the court refuses the order, may, on the application of any creditor or other person interested in the bankruptcy, make any order it thinks fit to remedy any breach of duty by the Assignee.
 
 1967 No 54 [s 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 408 heading: amended, on 30 May 2017, by [section 118(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971832) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 408(1): replaced, on 30 May 2017, by [section 118(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971832) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM387784"></a>
 
@@ -6582,7 +6652,7 @@ No action may be taken against the Assignee for malicious prosecution in relatio
 - (f) prescribing the steps an undischarged bankrupt must take to obtain the Assignee's consent to leaving New Zealand and the circumstances in which, and the conditions on which, the Assignee may consent:
 - (g) prescribing the steps an undischarged bankrupt must take to obtain the Assignee's consent for the purposes of [section 149](#DLM386479) (which concerns the prohibition of a bankrupt entering business) and the circumstances in which, and the conditions on which, the Assignee may consent:
 - (h) prescribing the accounts that must be kept by the Assignee, the audit of those accounts, and the fees payable for the audit:
-- (i) prescribing the manner of publication of the Assignee's final statement of receipts and payments:
+- (i) *\[Repealed\]*
 - (j) prescribing the manner of advertising under this Act:
 - (k) providing for the appointment, retirement, removal, discharge, and control of trustees under [subpart 2](#DLM387562) of Part 5, and for the accounts that must be kept by them, and for the audit of those accounts:
 - (l) providing for any matters contemplated by [subpart 3](#DLM387583) of Part 5, necessary for its administration, or necessary for giving it full effect:
@@ -6606,6 +6676,12 @@ No action may be taken against the Assignee for malicious prosecution in relatio
 (2) In subsection (1)(n), **prescribing the form** includes specifying the content, means of communication, or any other requirement of a statement of affairs, application, or notice without necessarily specifying the use of a particular form.
 
 1967 No 54 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 441(1)(i): repealed, on 30 May 2017, by [section 119](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971833) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM387848"></a>
 
@@ -7047,7 +7123,8 @@ The Assignee has the power to—
   - (ii) property that is unsold after being offered for sale by public auction or public tender:
   - (iii) property that the Assignee considers unnecessary or inadvisable to sell by public auction or public tender because of its nature, situation, value, or other special circumstance:
   - (iv) property authorised by a resolution of creditors to be sold by private contract, but in that case the Assignee must sell the property in accordance with the authority given by the creditors:
-  - (v) financial products (within the meaning of [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013) if sold on a stock exchange (within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993).
+  - (v) financial products (within the meaning of [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013) if sold on a stock exchange (within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993):
+- (x) bring a proceeding challenging the existence or terms of a trust (even if the bankrupt could not have brought the proceeding if the bankrupt was not bankrupt and even if the bankrupt is a settlor, trustee, or beneficiary of the trust).
 
 |  |
 | --- |
@@ -7056,6 +7133,7 @@ The Assignee has the power to—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 paragraph (w)(v): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 paragraph (x): inserted, on 30 May 2017, by [section 121](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971834) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -7652,7 +7730,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [sections 108](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138518), [110](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971819), [120](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138520)
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 10](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971815)
 
 [Insolvency Amendment Act 2016](../2016/64-insolvency-amendment-act-2016.md#DLM6944602) (2016 No 64)
 
