@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 1 December 1982
 
@@ -594,7 +594,7 @@ Every registered society or branch shall deliver to any person on request, on pa
 
 #### 28 Appointment of trustees
 
-(1) Every registered society and branch shall have 1 or more trustees, who shall from time to time be appointed by a resolution of a majority of the members entitled to vote who are present personally or by proxy (where proxies are allowed by the rules) at a meeting of the society or branch.
+(1) Every registered society and branch is to have 1 or more trustees, who must be appointed from time to time by a resolution of a majority of the members of the society or branch entitled to vote and voting on the matter.
 
 (2) As soon as practicable after any trustee of a registered society or branch dies, or resigns his office or is removed from office, a new trustee shall be appointed in his place in the manner prescribed by subsection (1).
 
@@ -609,6 +609,12 @@ Every registered society or branch shall deliver to any person on request, on pa
 (7) The same person shall not be secretary or treasurer of a registered society or branch and also a trustee of that society or branch; but, with the consent in writing of the Registrar, the same person may be both the secretary and the treasurer of that society or branch.
 
 1909 No 12 s 43
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): replaced, on 30 May 2017, by [section 102](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971808) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM59849"></a>
 
@@ -949,7 +955,7 @@ Friendly Societies Act 1974 s 61 (UK)
 
 #### 49 Duties of trustees in relation to investments
 
-(1) The trustees of a registered society or branch may, with the consent given either generally or specifically by the committee or by a majority of the members of the society or branch present and entitled to vote in general meeting, from time to time invest the funds of the society or branch or any part of them in accordance with this Act.
+(1) The trustees of a registered society or branch may, with the consent given either generally or specifically by the committee or by a resolution of a majority of the members of the society or branch entitled to vote and voting on the matter, from time to time invest the funds of the society or branch or any part of them in accordance with this Act.
 
 (2) Without limiting the matters to which a trustee may have regard pursuant to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, in the exercise of his powers of investment a trustee of a registered society or branch shall have regard—
 
@@ -969,6 +975,7 @@ but shall not be obliged to make any investment that he considers to be of an un
 
 <details><summary>Amendment history</summary>
 
+- Section 49(1): amended, on 30 May 2017, by [section 103](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971809) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 49(2): amended, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 
 </details>
@@ -982,9 +989,16 @@ but shall not be obliged to make any investment that he considers to be of an un
 - (a) by the trustees of the society; or
 - (b) by the trustees of any branch of that society.
 
-(2) The consent required for any such investment shall be the consent given either generally or specifically by the committee or by a majority of the members of the society or branch by whose trustees the funds are invested, being members present and entitled to vote in general meeting.
+(2) The consent required for any such investment shall be the consent given either generally or specifically by the committee or by a resolution of a majority of the members of the society or branch by whose trustees the funds are invested, being members entitled to vote and voting on the matter.
 
 1909 No 12 s 49(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 50(2): amended, on 30 May 2017, by [section 104(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971810) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 50(2): amended, on 30 May 2017, by [section 104(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971810) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM59887"></a>
 
@@ -1647,9 +1661,9 @@ shall be decided in the manner directed by the rules of the society or branch (i
 (1) For the purposes of this Act, a special resolution, in relation to a registered society or branch, is a resolution passed—
 
 - (a) at a general meeting of which notice, specifying the intention to propose that resolution, has been duly given in accordance with the rules of the society or branch; and
-- (b) by not less than 75% of those members of the society for the time being entitled under the society's rules to vote who vote either in person or by proxy at the meeting or, in the case of a meeting of delegates appointed by members, by not less than 75% of the votes of the delegates who vote at the meeting.
+- (b) by not less than 75% of those members of the society for the time being entitled under the society's rules to vote who vote on the matter or, in the case of a meeting of delegates appointed by members, by not less than 75% of the votes of the delegates who vote on the matter.
 
-(2) Notwithstanding anything to the contrary in the rules of a registered society, at any general meeting referred to in this section other than a meeting of delegates, proxy voting shall be permitted on any resolution which, if passed as mentioned in subsection (1) would be a special resolution, and the procedure adopted by a registered society for proxy voting on any such resolution shall comply with such requirements as may from time to time be imposed by the Registrar; but no proxy need be a member of the society in order to cast a valid vote under this section.
+(2) *\[Repealed\]*
 
 (3) A copy of every special resolution signed by the chairman of the meeting and countersigned by the secretary, shall be sent to the Registrar and, subject to subsection (4), shall forthwith be registered; but until that copy is so registered the special resolution shall not take effect.
 
@@ -1664,6 +1678,9 @@ the Registrar shall not register the copy before the expiry of a period of 6 wee
 
 <details><summary>Amendment history</summary>
 
+- Section 82(1)(b): amended, on 30 May 2017, by [section 105(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971811) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 82(1)(b): amended, on 30 May 2017, by [section 105(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971811) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 82(2): repealed, on 30 May 2017, by [section 105(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971811) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 82(4)(b): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
@@ -3192,6 +3209,42 @@ the Registrar shall issue to that association an acknowledgment of registration 
 
 1909 No 12 s 61
 
+<a id="DLM7275428"></a>
+
+#### 147A Meetings may be held using audio, audio and visual, or electronic communication
+
+The rules of a registered society or branch or of a credit union may (without limitation) provide for meetings to be held using audio, audio and visual, or electronic communication.
+
+<details><summary>Amendment history</summary>
+
+- Section 147A: inserted, on 30 May 2017, by [section 106](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971812) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7275430"></a>
+
+#### 147B Postal, electronic, and proxy voting
+
+(1) This section applies to any matter that is to be determined by a vote of members of a registered society or branch or of a credit union.
+
+(2) The rules of the registered society or branch or of the credit union—
+
+- (a) may (without limitation) permit voting in 1 or more of the following ways:
+  - (i) by post:
+  - (ii) by electronic means (for example, by email or by the use of an Internet site):
+  - (iii) by proxy; and
+- (b) must set out the procedures to be followed in relation to any voting permitted under paragraph (a).
+
+(3) Rules under this section that permit voting by post or electronic means may permit or require votes cast by post or electronic means to be cast in advance of any meeting at which the matter in question is to be determined.
+
+(4) Subsection (3) applies despite any enactment (for example, [sections 64(3)](#DLM60214), [65(1)(a)](#DLM60216), and [82(1)](#DLM60251) of this Act) that requires a resolution to be passed, or a matter to be otherwise determined, at a meeting.
+
+<details><summary>Amendment history</summary>
+
+- Section 147B: inserted, on 30 May 2017, by [section 106](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971812) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
 <a id="DLM60895"></a>
 
 #### 148 Exemptions from Customs duty
@@ -3802,6 +3855,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 9](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971805)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
