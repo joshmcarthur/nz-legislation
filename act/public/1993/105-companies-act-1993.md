@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 28 September 1993
 
@@ -320,7 +320,7 @@ and **related company** has a corresponding meaning.
   - (i) the place of business in New Zealand of the overseas company; or
   - (ii) if the overseas company has more than 1 place of business in New Zealand, the principal place of business in New Zealand of the overseas company.
 
-(3) However, subsections (1) and (2) do not apply to the public notice required to be given by the Registrar under [sections 319(1)(c)](#DLM322833), [320(1)](#DLM322841), [328(3)(a)](#DLM322855), and [360A(2)(b)](#DLM323204).
+(3) However, subsections (1) and (2) do not apply to the public notice required to be given by the Registrar under [sections 319(1)(c)](#DLM322833), [320(1)](#DLM322841), [328(3)(a)](#DLM322855), [341(4)(b)](#DLM322877), and [360A(2)(b)](#DLM323204).
 
 (4) The public notice required to be given by the Registrar under the provisions referred to in subsection (3) must be given by publishing the notice in at least 1 issue of the *Gazette*.
 
@@ -329,6 +329,7 @@ and **related company** has a corresponding meaning.
 <details><summary>Amendment history</summary>
 
 - Section 3(3): inserted, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
+- Section 3(3): amended, on 30 May 2017, by [section 13](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971651) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 3(4): inserted, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
 - Section 3(5): inserted, on 7 July 2010, by [section 4](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040605) of the Companies Amendment Act (No 2) 2010 (2010 No 53).
 
@@ -470,11 +471,12 @@ A company must have—
 - (c) 1 or more shareholders, having limited or unlimited liability for the obligations of the company; and
 - (d) 1 or more directors, of whom at least 1 must—
   - (i) live in New Zealand; or
-  - (ii) live in an enforcement country and be a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country.
+  - (ii) live in an enforcement country and be a director of a body corporate that is incorporated in that enforcement country under a law that is equivalent to this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 10(d): replaced, on 1 May 2015, by [section 9](../2014/46-companies-amendment-act-2014.md#DLM4094935) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 10(d)(ii): replaced, on 30 May 2017, by [section 15](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971654) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -507,16 +509,23 @@ Any person may, either alone or together with another person, apply for registra
 - (b) in relation to every director of the proposed company,—
   - (i) his or her full name and date and place of birth; and
   - (ii) his or her residential address; and
-  - (iii) if the residential address is in an enforcement country, whether the director is a director of a company that is registered (except as the equivalent of an overseas company) in that enforcement country and, if so, the prescribed information; and
+  - (iii) *\[Repealed\]*
 - (c) the full name and residential address of every shareholder of the proposed company, and the number of shares to be issued to every shareholder; and
 - (ca) the proposed company's ultimate holding company information; and
 - (d) the registered office of the proposed company; and
 - (e) the address for service of the proposed company.
 
+(3) If no directors of the proposed company live in New Zealand, the application must, in relation to at least 1 director who lives in an enforcement country,—
+
+- (a) confirm that the director is a director of a body corporate that is incorporated in that enforcement country under a law that is equivalent to this Act; and
+- (b) include the prescribed information in respect of that body corporate.
+
 <details><summary>Amendment history</summary>
 
 - Section 12(2)(b): replaced, on 1 May 2015, by [section 10(1)](../2014/46-companies-amendment-act-2014.md#DLM4928808) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 12(2)(b)(iii): repealed, on 30 May 2017, by [section 16(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971655) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 12(2)(ca): inserted, on 1 May 2015, by [section 10(2)](../2014/46-companies-amendment-act-2014.md#DLM4928808) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 12(3): inserted, on 30 May 2017, by [section 16(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971655) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -1879,16 +1888,23 @@ For the purposes of [section 78](#DLM320432), a disclosure document is a documen
 (1) Financial assistance may be given under [section 76(1)(c)](#DLM320421), only if—
 
 - (a) the amount of the financial assistance, together with any other financial assistance given by the company pursuant to this paragraph, repayment of which remains outstanding, would not exceed 5% of the aggregate of amounts received by the company in respect of the issue of shares and reserves as disclosed in the relevant statements or records, and the company receives fair value in connection with the assistance; and
-- (b) within 10 working days of providing the financial assistance, the company sends to each shareholder a notice containing the following particulars:
-  - (i) the class and number of shares in respect of which the financial assistance has been provided:
-  - (ii) the consideration paid or payable for the shares in respect of which the financial assistance has been provided:
-  - (iii) the identity of the person receiving the financial assistance and, if that person is not the beneficial owner of the shares in respect of which the financial assistance has been provided, the identity of that beneficial owner:
-  - (iv) the nature and, if quantifiable, the amount of the financial assistance.
+- (b) within 10 working days of providing the financial assistance, the company sends a notice containing the particulars set out in subsection (1B) to—
+  - (i) the licensed market operator of each licensed market on which the shares of the company are quoted; or
+  - (ii) each shareholder of the company, if the shares of the company are not quoted on any licensed market.
 
 (1A) In subsection (1), **relevant statements or records** means—
 
 - (a) financial statements of the company prepared for the most recently completed accounting period in accordance with generally accepted accounting practice; or
 - (b) if those financial statements have not been prepared, the accounting records of the company.
+
+(1B) The particulars referred to in subsection (1)(b) are as follows:
+
+- (a) the class and number of shares in respect of which the financial assistance has been provided:
+- (b) the consideration paid or payable for the shares in respect of which the financial assistance has been provided:
+- (c) the identity of the person receiving the financial assistance and, if that person is not the beneficial owner of the shares in respect of which the financial assistance has been provided, the identity of that beneficial owner:
+- (d) the nature and, if quantifiable, the amount of the financial assistance.
+
+(1C) The licensed market operator must ensure that the notice under subsection (1)(b)(i) is notified in accordance with its arrangements for notifying disclosures made to it (*see* [section 314](../2013/69-financial-markets-conduct-act-2013.md#DLM4091463) of the Financial Markets Conduct Act 2013).
 
 (2) If a company fails to comply with subsection (1)(b),—
 
@@ -1898,7 +1914,10 @@ For the purposes of [section 78](#DLM320432), a disclosure document is a documen
 <details><summary>Amendment history</summary>
 
 - Section 80(1)(a): amended, on 1 April 2014, by [section 26(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739982) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 80(1)(b): replaced, on 30 May 2017, by [section 17(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971656) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 80(1A): inserted, on 1 April 2014, by [section 26(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739982) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 80(1B): inserted, on 30 May 2017, by [section 17(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971656) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 80(1C): inserted, on 30 May 2017, by [section 17(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971656) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -2883,12 +2902,22 @@ The taking of action by a company affecting the rights attached to shares is not
 
 (4) The company must hold the meeting on the date on which it is called to be held.
 
+(5) However, it is not necessary for the board of a company to call, or for a company to hold, an annual meeting of shareholders under this section if—
+
+- (a) there is nothing required to be done at that meeting; and
+- (b) the board has resolved that it is in the interests of the company to rely on this subsection (having regard to whether there is any particular issue that the shareholders should be given an opportunity to discuss, comment on, or ask questions about); and
+- (c) the constitution of the company does not require the meeting to be called or held.
+
+(6) Subsections (1) to (4) are subject to subsection (5).
+
 <details><summary>Amendment history</summary>
 
 - Section 120: replaced, on 2 September 1996, by section 3(1) of the Companies Act 1993 Amendment Act 1996 (1996 No 115).
 - Section 120(1): replaced, on 1 April 2014, by [section 27](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739984) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 120(2): replaced, on 1 April 2014, by [section 27](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739984) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 120(3): repealed, on 1 April 2014, by [section 27](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739984) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 120(5): inserted, on 30 May 2017, by [section 18](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971657) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 120(6): inserted, on 30 May 2017, by [section 18](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971657) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -2928,7 +2957,9 @@ is made in accordance with this Act or the constitution of the company.
 
 (3A) Any resolution in writing under this section may consist of 1 or more documents in similar form (including letters, telegrams, cables, facsimiles, telex messages, electronic mail, or other similar means of communication) each signed or assented to by or on behalf of 1 or more of the shareholders specified in subsection (3).
 
-(4) It shall not be necessary for a company to hold an annual meeting of shareholders under [section 120](#DLM320614) if everything required to be done at that meeting (by resolution or otherwise) is done by resolution in accordance with subsections (2) and (3).
+(4) It is not necessary for the board of a company to call, or for a company to hold, an annual meeting of shareholders under [section 120](#DLM320614) if everything required to be done at that meeting (by resolution or otherwise) is done by resolution in accordance with subsections (2) and (3).
+
+(4A) [Section 120(5)](#DLM320614) does not limit subsection (4).
 
 (5) Within 5 working days of a resolution being passed under this section, the company must send to every shareholder who did not sign the resolution or on whose behalf the resolution was not signed,—
 
@@ -2948,6 +2979,8 @@ is made in accordance with this Act or the constitution of the company.
 - Section 122(3)(a): replaced, on 1 April 2014, by [section 28](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739985) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 122(3A): inserted, on 30 June 1997, by [section 8(2)](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409546) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 - Section 122(3A): amended, on 3 May 2001, by [section 8](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90183) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
+- Section 122(4): replaced, on 30 May 2017, by [section 19](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971658) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 122(4A): inserted, on 30 May 2017, by [section 19](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971658) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 122(5): replaced, on 17 September 2008, by [section 9](../2008/69-companies-minority-buy-out-rights-amendment-act-2008.md#DLM1582200) of the Companies (Minority Buy-out Rights) Amendment Act 2008 (2008 No 69).
 
 </details>
@@ -4564,9 +4597,18 @@ For the purposes of this subpart and section 208, ABC Limited has 15 shareholder
 
 (2) However, [section 201](#DLM320894) does not apply to a company or an overseas company in relation to a balance date if the company or overseas company has, on that date, 1 or more subsidiaries (*see* [section 202](#DLM320895)).
 
+(3) Further, [section 201](#DLM320894) does not apply to a company or an overseas company (**A**) in relation to a balance date if,—
+
+- (a) on the balance date, A has no subsidiaries but is a subsidiary of a body corporate (**B**) that is—
+  - (i) incorporated in New Zealand; or
+  - (ii) registered or deemed to be registered under [Part 18](#DLM322860); and
+- (b) group financial statements in relation to a group comprising B, A, and all other subsidiaries of B that comply with generally accepted accounting practice are completed in relation to the balance date under this Act or any other enactment; and
+- (c) A has not opted into compliance with [section 201](#DLM320894) as referred to in subsection (1)(e).
+
 <details><summary>Amendment history</summary>
 
 - Section 200: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 200(3): inserted, on 30 May 2017, by [section 20](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971659) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -4598,14 +4640,18 @@ Every company or overseas company to which this section applies (**A**) must ens
 
 (2) Group financial statements are not required under subsection (1) in relation to a balance date if,—
 
-- (a) on the balance date, A is a subsidiary of a body corporate that is incorporated in New Zealand (**B**); and
-- (b) group financial statements in relation to a group comprising B, A, and all other subsidiaries of B that comply with generally accepted accounting practice are completed in relation to that balance date under this Act or any other enactment.
+- (a) on the balance date, A is a subsidiary of a body corporate (**B**) that is—
+  - (i) incorporated in New Zealand; or
+  - (ii) registered or deemed to be registered under [Part 18](#DLM322860); and
+- (b) group financial statements in relation to a group comprising B, A, and all other subsidiaries of B that comply with generally accepted accounting practice are completed in relation to that balance date under this Act or any other enactment; and
+- (c) A has not opted into compliance with this section as referred to in [section 200(1)(e)](#DLM320893).
 
 1993 No 106 [ss 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md), [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 202: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 202(2): replaced, on 30 May 2017, by [section 21](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971662) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -4613,7 +4659,7 @@ Every company or overseas company to which this section applies (**A**) must ens
 
 #### 203 Recognition of financial reporting requirements of overseas countries
 
-(1) Subsection (2) applies if the Registrar notifies a large overseas company (**A**) that the Registrar is satisfied that—
+(1) Subsection (2) applies if the Registrar notifies an overseas company (**A**) that the Registrar is satisfied that—
 
 - (a) the financial statements of A comply with the requirements of the law in force in the country where A is incorporated or constituted; and
 - (b) those requirements are—
@@ -4622,7 +4668,7 @@ Every company or overseas company to which this section applies (**A**) must ens
 
 (2) The financial statements must be treated as complying with generally accepted accounting practice.
 
-(3) Subsection (4) applies if the Registrar notifies a large overseas company (**A**) that the Registrar is satisfied that—
+(3) Subsection (4) applies if the Registrar notifies an overseas company (**A**) that the Registrar is satisfied that—
 
 - (a) the group financial statements of the group that comprises A and its subsidiaries comply with the law in force in the country where A is incorporated or constituted; and
 - (b) those requirements are—
@@ -4636,6 +4682,8 @@ Every company or overseas company to which this section applies (**A**) must ens
 <details><summary>Amendment history</summary>
 
 - Section 203: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 203(1): amended, on 30 May 2017, by [section 22](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971664) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 203(3): amended, on 30 May 2017, by [section 22](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971664) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -4643,7 +4691,7 @@ Every company or overseas company to which this section applies (**A**) must ens
 
 #### 204 Financial statements for overseas company must include financial statements for large New Zealand business
 
-(1) If an overseas company is required to prepare financial statements under section 201 and its New Zealand business is large, the financial statements that are prepared must include, in addition to the financial statements of the overseas company, financial statements for its New Zealand business prepared as if that business were conducted by a company formed and registered in New Zealand.
+(1) If an overseas company is required to prepare financial statements under [section 201](#DLM320894) and its New Zealand business is large, the financial statements that are prepared must include, in addition to the financial statements of the overseas company, financial statements for its New Zealand business prepared as if that business were conducted by a company formed and registered in New Zealand.
 
 (2) If an overseas company is required to prepare group financial statements under [section 202](#DLM320895) and the group's New Zealand business is large, the group financial statements that are prepared must include, in addition to the financial statements of the group, financial statements for the group's New Zealand business prepared as if the members of the group were companies formed and registered in New Zealand.
 
@@ -4696,21 +4744,29 @@ Every company or overseas company to which this section applies (**A**) must ens
 
 - (a) every large company unless subsection (2) applies; and
 - (b) every company that is a public entity; and
-- (c) every large overseas company; and
+- (c) every large overseas company unless subsection (3) applies; and
 - (d) every company with 10 or more shareholders unless the company has opted out of compliance with that section in accordance with [section 207I](#DLM6041583); and
 - (e) every company with fewer than 10 shareholders if the company has opted into compliance with the section in accordance with [section 207K](#DLM6041585).
 
-(2) Subsection (1)(a) does not apply to a large company (**A**) if—
+(2) Subsection (1)(a) does not apply to a large company (**A**) if A has opted out of compliance with [section 207](#DLM321102) in accordance with [section 207J](#DLM6041584).
 
-- (a) A has opted out of compliance with [section 207](#DLM321102) in accordance with [section 207J](#DLM6041584); or
-- (b) the following requirements are satisfied:
-  - (i) A is a wholly-owned subsidiary of another company (**B**) or of a large overseas company (**B**); and
-  - (ii) group financial statements in relation to a group comprising B, A, and all other subsidiaries of B that comply with generally accepted accounting practice are completed and signed within the time specified in [section 202](#DLM320895); and
-  - (iii) a copy of the group financial statements referred to in subparagraph (ii) and a copy of the auditor's report on those statements are delivered for registration under this Act or for lodgement under another Act.
+(3) Subsection (1)(c) does not apply to a large overseas company (**B**) in relation to a balance date if—
+
+- (a) financial statements or group financial statements are prepared in respect of B under [section 201](#DLM320894) or [202](#DLM320895) in relation to the balance date; and
+- (b) [section 204](#DLM320899) does not apply to B in relation to the balance date; and
+- (c) under the law in force in the country where B is incorporated or constituted,—
+  - (i) qualifying financial statements are required to be prepared in respect of B in relation to the balance date; but
+  - (ii) the qualifying financial statements so prepared are not required to be audited.
+
+(4) In subsection (3)(c), **qualifying financial statements** means financial statements that are equivalent, or substantially equivalent, to the financial statements or group financial statements referred to in subsection (3)(a).
 
 <details><summary>Amendment history</summary>
 
 - Section 206: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 206(1)(c): replaced, on 30 May 2017, by [section 23(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971665) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 206(2): replaced, on 30 May 2017, by [section 23(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971665) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 206(3): inserted, on 30 May 2017, by [section 23(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971665) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 206(4): inserted, on 30 May 2017, by [section 23(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971665) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -4801,7 +4857,9 @@ If the auditor's report indicates that the requirements of this Act have not bee
 
 (2) However, [section 207E](#DLM6041575) does not apply to a company or an overseas company (**A**) if the following requirements are satisfied:
 
-- (a) A is a subsidiary of a company that is incorporated in New Zealand (**B**); and
+- (a) A is a subsidiary of a body corporate (**B**) that is—
+  - (i) incorporated in New Zealand; or
+  - (ii) registered or deemed to be registered under [Part 18](#DLM322860); and
 - (b) group financial statements in relation to a group comprising B, A, and all other subsidiaries of B that comply with generally accepted accounting practice are completed and signed within the time specified in [section 202](#DLM320895); and
 - (c) a copy of the group financial statements referred to in paragraph (b) and a copy of the auditor's report on those statements are delivered for registration under this Act or for lodgement under another Act.
 
@@ -4815,6 +4873,7 @@ If the auditor's report indicates that the requirements of this Act have not bee
 <details><summary>Amendment history</summary>
 
 - Section 207D: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 207D(2)(a): replaced, on 30 May 2017, by [section 24](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971667) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -4822,7 +4881,7 @@ If the auditor's report indicates that the requirements of this Act have not bee
 
 #### 207E Financial statements must be registered
 
-(1) A company or an overseas company to which this section applies must ensure that, within 5 months after the balance date of the company or overseas company, copies of its financial statements or group financial statements completed in relation to that balance date under [section 201](#DLM320894), [202](#DLM320895), or [204](#DLM320899) together with a copy of the auditor's report on those statements (if any) are delivered to the Registrar for registration.
+(1) A company or an overseas company to which this section applies must ensure that, within 5 months after the balance date of the company or overseas company, copies of its financial statements or group financial statements completed in relation to that balance date under [section 201](#DLM320894), [202](#DLM320895), or [204](#DLM320899) (if any) together with a copy of the auditor's report on those statements (if any) are delivered to the Registrar for registration.
 
 (2) The company or overseas company must, when the financial statements or group financial statements are registered, pay to the Registrar the prescribed registration fee (if any).
 
@@ -4833,6 +4892,7 @@ If the auditor's report indicates that the requirements of this Act have not bee
 <details><summary>Amendment history</summary>
 
 - Section 207E: inserted, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 207E(1): amended, on 30 May 2017, by [section 25](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971669) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -5379,9 +5439,15 @@ The Registrar must pay all infringement fees received into a Crown Bank Account.
 
 (3) If the board of a company fails to comply with subsection (2), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
+(4) However, the board of a large company (within the meaning of [section 198](#DLM320886)) is not required to prepare an annual report on the affairs of the company during an accounting period if—
+
+- (a) the company is not required to prepare any financial statements or group financial statements for the accounting period under [Part 11](#DLM320872), [Part 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Financial Markets Conduct Act 2013, or any other enactment; and
+- (b) shareholders who together hold at least 95% of the voting shares (within the meaning of [section 198](#DLM320886)) agree that the annual report need not be prepared for the accounting period.
+
 <details><summary>Amendment history</summary>
 
 - Section 208: replaced, on 1 April 2014, by [section 31](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740277) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 208(4): inserted, on 30 May 2017, by [section 26](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971670) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -5389,10 +5455,15 @@ The Registrar must pay all infringement fees received into a Crown Bank Account.
 
 #### 209 Obligation to make annual report available to shareholders
 
-(1) The board of a company must send to every shareholder of the company, not less than 20 working days before the date fixed for holding the annual meeting of shareholders,—
+(1) The board of a company must send to every shareholder of the company—
 
 - (a) a copy of the annual report; or
 - (b) a notice containing the statements specified in subsection (3).
+
+(1AA) The copy of the annual report or the notice referred to in subsection (1)(b) must be sent—
+
+- (a) not less than 20 working days before the date fixed for holding the annual meeting of shareholders; or
+- (b) if, under [section 120(5)](#DLM320614) or [122(4)](#DLM320619), it is not necessary to hold an annual meeting, within 20 working days after the date on which the annual report is prepared.
 
 (1A) Subsection (1) does not apply if the annual report is not required to be prepared under [section 208](#DLM321105).
 
@@ -5403,7 +5474,8 @@ The Registrar must pay all infringement fees received into a Crown Bank Account.
 - (a) a statement to the effect that the shareholder has a right to receive from the company, free of charge, a copy of the annual report if the shareholder, within 15 working days of receiving the notice, makes a request to the company to receive a copy of the annual report; and
 - (b) a statement to the effect that the shareholder may obtain a copy of the annual report by electronic means; and
 - (c) a statement as to how the shareholder may obtain a copy of the annual report by electronic means (for example, from a specified website address); and
-- (d) a statement as to whether the board of the company has prepared, in relation to the same accounting period as the annual report, a concise annual report and, if so, a statement—
+- (d) if the board of the company has prepared, in relation to the same accounting period as the annual report, a concise annual report, a statement—
+  - (iaaa) that the board of the company has prepared, in relation to the same accounting period as the annual report, a concise annual report; and
   - (i) to the effect that the shareholder has a right to receive from the company, free of charge, a copy of the concise annual report if the shareholder, within 15 working days of receiving the notice, makes a request to the company to receive a copy of the concise annual report; and
   - (ii) to the effect that the shareholder may obtain a copy of the concise annual report by electronic means; and
   - (iii) as to how the shareholder may obtain a copy of the concise annual report by electronic means (for example, from a specified website address).
@@ -5426,7 +5498,12 @@ The Registrar must pay all infringement fees received into a Crown Bank Account.
 <details><summary>Amendment history</summary>
 
 - Section 209: replaced, on 18 June 2007, by [section 7](../2006/62-companies-amendment-act-no-2-2006.md#DLM392161) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
+- Section 209(1): amended, on 30 May 2017, by [section 27(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971671) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 209(1AA): inserted, on 30 May 2017, by [section 27(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971671) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 209(1A): inserted, on 1 April 2014, by [section 32(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740279) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 209(3)(d): amended, on 30 May 2017, by [section 27(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971671) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 209(3)(d): amended, on 30 May 2017, by [section 27(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971671) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 209(3)(d)(iaaa): inserted, on 30 May 2017, by [section 27(5)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971671) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 209(5): replaced, on 1 April 2014, by [section 32(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740279) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 209(6): repealed, on 1 April 2014, by [section 32(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740279) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
@@ -5488,7 +5565,7 @@ The Registrar must pay all infringement fees received into a Crown Bank Account.
 
 #### 209C Alternative obligations for FMC reporting entities
 
-(1) This section applies, in respect of a company (**company A**) that is an FMC reporting entity, on and after the date on which FMC regulations impose obligations on any company in relation to the way in which it must make its annual report available (including by electronic means).
+(1) This section applies, in respect of a company (**company A**) that is an FMC reporting entity, on and after the date on which FMC regulations impose obligations on any company in relation to when, to whom, or the manner in which it must make its annual report available (including by electronic means).
 
 (2) If company A is an issuer of regulated products within the meaning of the FMC Act that is required to comply with those FMC regulations, [sections 209 to 209B](#DLM321107) do not apply to an annual report to which the FMC regulations apply.
 
@@ -5508,15 +5585,19 @@ The Registrar must pay all infringement fees received into a Crown Bank Account.
 
 **FMC Act** means the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
 
-**FMC regulations** means regulations made under [section 543(1)(e)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091804) of the FMC Act that impose obligations on any FMC reporting entities in relation to the way in which an entity must make its annual report available under either or both of [sections 96](../2013/69-financial-markets-conduct-act-2013.md#DLM4091065) and [97](../2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the FMC Act (including by electronic means)
+**FMC regulations** means regulations made under [section 543(1)(e) and (ea)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091804) of the FMC Act that impose obligations on any FMC reporting entities in relation to when, to whom, or the manner in which an entity must make its annual report available under either or both of [sections 96](../2013/69-financial-markets-conduct-act-2013.md#DLM4091065) and [97](../2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the FMC Act (including by electronic means)
 
 **FMC reporting entity** has the same meaning as in [section 451](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241) of the FMC Act.
 
-(6) Regulations may be made under [section 543(1)(e)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091804) of the FMC Act for the purpose of this section.
+(6) Regulations may be made under [section 543(1)(e) and (ea)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091804) of the FMC Act for the purpose of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 209C: inserted, on 17 December 2016, by [section 24](../2016/104-statutes-amendment-act-2016.md#DLM7068300) of the Statutes Amendment Act 2016 (2016 No 104).
+- Section 209C(1): amended, on 30 May 2017, by [section 28(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138506) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 209C(5) **FMC regulations**: amended, on 30 May 2017, by [section 28(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138506) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 209C(5) **FMC regulations**: amended, on 30 May 2017, by [section 28(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138506) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 209C(6): amended, on 30 May 2017, by [section 28(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138506) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -6053,7 +6134,15 @@ to whom notice of the proposal was given under [section 229](#DLM321172).
 - (a) in accordance with any procedure for variation incorporated in the compromise as approved; or
 - (b) by the approval of a variation of the compromise in accordance with this Part which, for that purpose, shall apply with such modifications as may be necessary as if any proposed variation were a proposed compromise.
 
+(1A) A variation made as referred to in subsection (1)(a) must be notified to the Registrar and can have no effect before that happens.
+
 (2) The provisions of this Part shall apply to any compromise that is varied in accordance with this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 231(1A): inserted, on 30 May 2017, by [section 29](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138509) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
 
 <a id="DLM321175"></a>
 
@@ -12757,11 +12846,34 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 - (a) the date specified in the notice given in accordance with subsection (1)(b); or
 - (b) receipt of a notice given by a liquidator in accordance with the provisions of [Schedule 9](#DLM323594).
 
+(3) The Registrar may (in any event) remove an overseas company from the overseas register if satisfied that it has ceased to carry on business in New Zealand.
+
+(4) Before an overseas company can be removed from the overseas register under subsection (3), the Registrar must—
+
+- (a) give notice to the overseas company—
+  - (i) that the Registrar intends to remove the overseas company from the overseas register under subsection (3); and
+  - (ii) that the overseas company may, within 20 working days after the date of the notice, deliver to the Registrar an objection to its removal on the ground that it is still carrying on business in New Zealand; and
+- (b) give public notice—
+  - (i) that the Registrar intends to remove the overseas company from the overseas register under subsection (3); and
+  - (ii) that any person may, within 20 working days after the date of the public notice, deliver to the Registrar an objection to the overseas company’s removal on the ground that the overseas company is still carrying on business in New Zealand.
+
+(5) Subsection (4) does not apply if the Registrar is satisfied that the overseas company has been dissolved, or has otherwise ceased to exist as a company, under or by virtue of the laws of any other country.
+
+(6) If any person objects to the removal of the overseas company as referred to in subsection (4)(a)(ii) or (b)(ii), the Registrar must not proceed with the removal unless the Registrar is satisfied that—
+
+- (a) the objection has been withdrawn; or
+- (b) the facts on which the objection is based are not, or are no longer, correct; or
+- (c) the objection is frivolous or vexatious.
+
 1955 No 63 s 405
 
 <details><summary>Amendment history</summary>
 
 - Section 341(2): replaced, on 1 July 1994, by section 43 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 341(3): inserted, on 30 May 2017, by [section 32](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971679) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 341(4): inserted, on 30 May 2017, by [section 32](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971679) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 341(5): inserted, on 30 May 2017, by [section 32](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971679) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 341(6): inserted, on 30 May 2017, by [section 32](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971679) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -12776,12 +12888,17 @@ A failure by an overseas company to comply with [section 333](#DLM322865) or [se
 - (a) is registered under this Part; or
 - (b) has given public notice of an intention to cease to carry on business in New Zealand in accordance with [section 341(1)(a)](#DLM322877); or
 - (c) has given notice to the Registrar of the date on which it will cease to carry on business in New Zealand in accordance with [section 341(1)(b)](#DLM322877); or
+- (ca) has objected as referred to in [section 341(4)(a)(ii)](#DLM322877); or
 - (d) has been dissolved, or otherwise ceased to exist as a company, under or by virtue of the laws of any other country.
+
+(3) An application may be made under subsection (1) whether or not the Registrar has acted under [section 341(3) to (6)](#DLM322877).
 
 <details><summary>Amendment history</summary>
 
 - Section 342 heading: amended, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
 - Section 342(1): amended, on 24 July 2008, by [section 13](../2006/57-insolvency-cross-border-act-2006.md#DLM389647) of the Insolvency (Cross-border) Act 2006 (2006 No 57).
+- Section 342(2)(ca): inserted, on 30 May 2017, by [section 33(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971680) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 342(3): inserted, on 30 May 2017, by [section 33(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971680) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -14793,7 +14910,7 @@ A requirement imposed by any provision of this Act that directors of a company m
   - (ii) forms to be signed by specified persons:
 - (b) prescribing requirements, not inconsistent with this Act, with which documents delivered for registration must comply:
 - (ba) prescribing a country, State, or territory outside New Zealand as an enforcement country for the purposes of [section 10(d)](#DLM320108) if the country, State, or territory has an agreement with New Zealand that allows for the recognition and enforcement there of New Zealand judgments imposing regulatory regime criminal fines:
-- (bb) prescribing information required for the purposes of [section 12(2)(b)(iii)](#DLM320111) and paragraph (ga) of [Schedule 4](#DLM323519):
+- (bb) prescribing information required for the purposes of [section 12(3)(b)](#DLM320111) and paragraph (ga) of [Schedule 4](#DLM323519):
 - (bc) prescribing information required for the purposes of [section 94A(e)](#DLM6461825):
 - (c) regulating, in a manner not inconsistent with this Act, the conduct of liquidations:
 - (ca) prescribing countries, States, or territories outside New Zealand for the purposes of [section 151(2)(eb)](#DLM320690):
@@ -14809,6 +14926,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 - Section 395(1)(ba): inserted, on 1 May 2015, by [section 23](../2014/46-companies-amendment-act-2014.md#DLM4094985) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 395(1)(bb): inserted, on 1 May 2015, by [section 23](../2014/46-companies-amendment-act-2014.md#DLM4094985) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 395(1)(bb): amended, on 30 May 2017, by [section 34](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971681) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 395(1)(bc): inserted, on 1 May 2015, by [section 23](../2014/46-companies-amendment-act-2014.md#DLM4094985) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 395(1)(ca): inserted, on 22 November 2006, by [section 15(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392175) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 395(1)(caa): inserted, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
@@ -15080,11 +15198,14 @@ A meeting of shareholders may be held by a quorum of the shareholders—
 
 (5) The constitution of a company may provide that a proxy is not effective unless it is produced by a specified time before the start of a meeting if the time specified is not earlier than 48 hours before the start of the meeting.
 
+(6) For the purposes of subclause (5), the constitution may provide for different matters for different kinds of proxies (for example, a different specified time for the production of a proxy by electronic means).
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 6(3): amended, on 31 August 2012, by [section 11(4)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
 - Schedule 1 clause 6(3): amended, on 3 June 1998, by [section 20(2)](../1998/31-companies-amendment-act-1998.md#DLM426289) of the Companies Amendment Act 1998 (1998 No 31).
 - Schedule 1 clause 6(3A): inserted, on 31 August 2012, by [section 11(5)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+- Schedule 1 clause 6(6): inserted, on 30 May 2017, by [section 36(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971683) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -15101,6 +15222,11 @@ A meeting of shareholders may be held by a quorum of the shareholders—
 (3) If no person has been authorised to receive and count postal votes at a meeting, or if no person is named as being so authorised in the notice of the meeting, every director is deemed to be so authorised.
 
 (4) A shareholder may cast a postal vote on all or any of the matters to be voted on at the meeting by sending a notice of the manner in which his or her shares are to be voted to a person authorised to receive and count postal votes at that meeting. The notice must reach that person not less than 48 hours before the start of the meeting.
+
+(4A) Despite subclause (4),—
+
+- (a) the constitution of a company may specify a time by which postal votes that are cast using electronic means must reach the person who is authorised to receive and count postal votes at the meeting; and
+- (b) that time may be less than 48 hours before the start of the meeting.
 
 (5) It is the duty of a person authorised to receive and count postal votes at a meeting—
 
@@ -15123,6 +15249,7 @@ A meeting of shareholders may be held by a quorum of the shareholders—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 7(1A): inserted, on 31 August 2012, by [section 11(6)](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443915) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
+- Schedule 1 clause 7(4A): inserted, on 30 May 2017, by [section 36(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971683) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -15338,7 +15465,7 @@ Except as provided in this schedule, the board may regulate its own procedure.
   - (viii) the total number of shares purchased or otherwise acquired by the company:
   - (ix) the total number of shares redeemed by the company:
 - (g) the full names, dates and places of birth, and residential addresses of the directors of the company:
-- (ga) if a director is resident in an enforcement country, the prescribed information in respect of the company or companies in that country of which the director is a director:
+- (ga) in relation to at least 1 director of the company who lives in an enforcement country, the prescribed information in respect of 1 body corporate that is incorporated in that enforcement country under a law that is equivalent to this Act and of which the director is a director (but this paragraph applies only if no directors of the company live in New Zealand):
 - (gb) the company's ultimate holding company information:
 - (h) in respect of shares of the company that are quoted on a stock exchange, the names and addresses of, and the number of shares held by,—
   - (i) the persons holding the 10 largest numbers of shares; or
@@ -15369,7 +15496,7 @@ Except as provided in this schedule, the board may regulate its own procedure.
 - (jc) a statement as to whether the company at any time since the last annual return or, in the case of the first annual return, since the date of registration has been the offeror of financial products and has knowingly relied on an exclusion under [clause 3(2)(b) or (3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092370), [4(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092374), [8](../2013/69-financial-markets-conduct-act-2013.md#DLM4092389), [10](../2013/69-financial-markets-conduct-act-2013.md#DLM4092398), [11](../2013/69-financial-markets-conduct-act-2013.md#DLM4092405), [12](../2013/69-financial-markets-conduct-act-2013.md#DLM4092407), [15](../2013/69-financial-markets-conduct-act-2013.md#DLM4092415), [16](../2013/69-financial-markets-conduct-act-2013.md#DLM4092417), or [19](../2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of the Financial Markets Conduct Act 2013, and, if so, which of those exclusions the offeror relied on:
 - (k) in the case of a company that has passed a resolution under [section 207I](#DLM6041583) or [207J](#DLM6041584), the text and date of the resolution:
 - (ka) in the case of a company in respect of which a notice has been given under [section 207K](#DLM6041585), the text and date of the notice:
-- (l) the date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under [section 122](#DLM320619), the date on which the resolution was passed.
+- (l) the date of the last annual meeting of the company held under this Act or, if the company is not required to hold an annual meeting, the date on which a resolution was passed under [section 120(5)(b)](#DLM320614) or [122](#DLM320619).
 - (m) *\[Repealed\]*
 
 <a id="DLM2529700"></a>
@@ -15383,7 +15510,7 @@ The information required under paragraph (i) need relate only to persons who hav
 <details><summary>Amendment history</summary>
 
 - Schedule 4 paragraph (g): amended, on 1 May 2015, by [section 24(1)](../2014/46-companies-amendment-act-2014.md#DLM4928822) of the Companies Amendment Act 2014 (2014 No 46).
-- Schedule 4 paragraph (ga): inserted, on 1 May 2015, by [section 24(2)](../2014/46-companies-amendment-act-2014.md#DLM4928822) of the Companies Amendment Act 2014 (2014 No 46).
+- Schedule 4 paragraph (ga): replaced, on 30 May 2017, by [section 37(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971684) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule 4 paragraph (gb): inserted, on 1 May 2015, by [section 24(2)](../2014/46-companies-amendment-act-2014.md#DLM4928822) of the Companies Amendment Act 2014 (2014 No 46).
 - Schedule 4 paragraph (h): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 4 paragraph (i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -15404,6 +15531,7 @@ The information required under paragraph (i) need relate only to persons who hav
 - Schedule 4 paragraph (jc): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 4 paragraph (k): replaced, on 1 April 2014, by [section 43(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740291) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Schedule 4 paragraph (ka): inserted, on 1 April 2014, by [section 43(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740291) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 4 paragraph (l): replaced, on 30 May 2017, by [section 37(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971684) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule 4 paragraph (m): repealed, on 5 December 2013, by [section 12(4)](../2013/111-companies-amendment-act-2013.md#DLM5620820) of the Companies Amendment Act 2013 (2013 No 111).
 - Schedule 4 notes: amended, on 31 August 2012, by [section 10(3)](../2012/68-takeovers-amendment-act-2012.md#DLM4444824) of the Takeovers Amendment Act 2012 (2012 No 68).
 
@@ -15730,7 +15858,7 @@ A liquidator of a company has power to—
 (2) The sum stated in subclause (1) must be adjusted as follows:
 
 - (a) subject to paragraph (d), an adjustment must be made, by the Governor-General by Order in Council, after the 3-year period starting on 1 July 2006 and ending on 30 June 2009 and after every 3-year period following that (an **adjustment period**):
-- (b) subject to paragraph (d), the Order in Council must be made within 3 months of the end of an adjustment period:
+- (b) subject to paragraph (d), the Order in Council must be made within 4 months of the end of an adjustment period:
 - (c) each adjustment must reflect any overall percentage increase, over the relevant adjustment period, in average weekly earnings (total, private sector), calculated by reference to the last Quarterly Employment Survey published by Statistics New Zealand (or, if that survey ceases to be published, a survey certified by the Government Statistician as an equivalent to that survey) within the relevant adjustment period:
 - (d) if, in an adjustment period, there is no change, or an overall decrease, in the percentage movement in average weekly earnings (total, private sector), as so calculated, no adjustment may be made for that adjustment period:
 - (e) if, in accordance with paragraph (d), no adjustment is made, the next adjustment made for any succeeding adjustment period must reflect any overall percentage increase in average weekly earnings (total, private sector) between the date of the last adjustment and the end of the relevant adjustment period for which the adjustment is to be made:
@@ -15748,6 +15876,7 @@ A liquidator of a company has power to—
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 3(1): $22,160 is the maximum priority amount, on 30 September 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/201-companies-maximum-priority-amount-order-2015.md) of the Companies (Maximum Priority Amount) Order 2015 (LI 2015/201).
+- Schedule 7 clause 3(2)(b): amended, on 30 May 2017, by [section 38](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971685) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -16218,7 +16347,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [sections 14](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971652), [30](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971675), [31](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971677), [35](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971682)
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 3](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971648)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 7](../2016/104-statutes-amendment-act-2016.md#DLM7017911)
 
