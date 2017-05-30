@@ -10,7 +10,9 @@ gazetted: "2011-05-12"
 
 # Unit Titles Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/122/en/2011-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/122/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 May 2017
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 9th day of May 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 217](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160856) of the Unit Titles Act 2010, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -195,11 +203,19 @@ These regulations come into force on 20 June 2011.
 - (d) state that candidates must be owners of principal units in the unit title development; and
 - (e) state the date by which nominations under paragraph (c) must be received, and to whom they must be sent.
 
+(5) This regulation does not apply if the extraordinary general meeting is required by [section 89A](../../../act/public/2010/22-unit-titles-act-2010.md#DLM7277855) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(5): inserted, on 30 May 2017, by [regulation 4](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243508) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
+
 <a id="DLM3695727"></a>
 
-#### 8 Notice of extraordinary general meeting
+#### 8 Notice of extraordinary general meeting (other than one to which regulation 8A applies)
 
-(1) At least 1 week before the date of an extraordinary general meeting, the chairperson or body corporate committee (as the case may be) must issue a notice of an extraordinary general meeting to every unit owner in the unit title development by each owner's preferred method of contact.
+(1) At least 1 week before the date of an extraordinary general meeting, the chairperson or body corporate committee (as the case may be) must issue a notice of an extraordinary general meeting (other than an extraordinary general meeting required by [section 89A](../../../act/public/2010/22-unit-titles-act-2010.md#DLM7277855) of the Act) to every unit owner in the unit title development by each owner's preferred method of contact.
 
 (2) Notice of an extraordinary general meeting must—
 
@@ -218,13 +234,64 @@ These regulations come into force on 20 June 2011.
 - (b) a postal voting form; and
 - (c) any other document that the chairperson or the body corporate committee (as the case may be) considers relevant.
 
-(4) The notice need not contain the information required by subclause (2)(a) and (e) if a notice of intention has been issued under regulation 7.
+(4) The notice need not contain the information required by subclause (2)(a) and (e) if a notice of intention has been issued under [regulation 7](#DLM3695726).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8 heading: amended, on 30 May 2017, by [regulation 5(1)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243509) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+- Regulation 8(1): amended, on 30 May 2017, by [regulation 5(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243509) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
+
+<a id="DLM7278267"></a>
+
+#### 8A Notice of extraordinary general meeting required by section 89A of Act
+
+(1) This regulation applies where an extraordinary general meeting is required by [section 89A](../../../act/public/2010/22-unit-titles-act-2010.md#DLM7277855) of the Act (which relates to motions proposed by notice to the chairperson signed by the unit owners of not less than 25% of the principal units).
+
+(2) The chairperson must issue a notice of the extraordinary general meeting to every unit owner in the unit title development by each owner’s preferred method of contact.
+
+(3) The notice of the extraordinary general meeting must be issued—
+
+- (a) not more than 5 working days after the date on which the chairperson receives the notice referred to in [section 89A](../../../act/public/2010/22-unit-titles-act-2010.md#DLM7277855) of the Act; but
+- (b) at least 1 week before the date of the extraordinary general meeting.
+
+(4) The date of the extraordinary general meeting must be not later than 3 weeks after the date on which the chairperson receives the notice referred to in [section 89A](../../../act/public/2010/22-unit-titles-act-2010.md#DLM7277855) of the Act.
+
+(5) Notice of the extraordinary general meeting must—
+
+- (a) state the date, time, and venue of the meeting; and
+- (b) set out the agenda for the meeting; and
+- (c) contain the text of motions proposed in the notice referred to in [section 89A](../../../act/public/2010/22-unit-titles-act-2010.md#DLM7277855) of the Act to be decided by resolution; and
+- (d) contain the text of any other motion required by these regulations or by the Act to be decided by resolution; and
+- (e) state that a unit owner may not vote unless all body corporate levies and other amounts that are from time to time payable to the body corporate in respect of the unit have been paid; and
+- (f) set out the voting procedures for unit owners who wish to vote by proxy or by post; and
+- (g) set out the procedure to be followed if a quorum is not present; and
+- (h) contain any other information that the chairperson considers relevant.
+
+(6) The notice of extraordinary general meeting must be accompanied by the following documents:
+
+- (a) a proxy appointment form; and
+- (b) a postal voting form; and
+- (c) any other document that the chairperson considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 30 May 2017, by [regulation 6](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243510) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695728"></a>
 
 #### 9 Extraordinary general meetings: emergencies
 
-In the case of an emergency, the chairperson or body corporate committee (as the case may be) may give notice of an extraordinary general meeting other than in accordance with [regulations 7](#DLM3695726) and [8](#DLM3695727), provided that the chairperson or body corporate committee makes reasonable efforts to notify every unit owner of the meeting.
+In the case of an emergency, the chairperson or body corporate committee (as the case may be) may give notice of an extraordinary general meeting other than in accordance with any of [regulations 7](#DLM3695726), [8](#DLM3695727), and [8A](#DLM7278267), provided that the chairperson or body corporate committee makes reasonable efforts to notify every unit owner of the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: amended, on 30 May 2017, by [regulation 7](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243512) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 ### Chairperson
 
@@ -445,7 +512,13 @@ In the case of an emergency, the chairperson or body corporate committee (as the
 
 #### 21 Body corporate operational rules
 
-The body corporate operational rules set out in [Schedule 1](#DLM3695770) are prescribed for the purposes of [section 105(1)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160684) of the Act.
+The body corporate operational rules set out in [Schedule 1](#DLM3695770) are prescribed for the purposes of [section 105(2)(a)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160684) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: amended, on 30 May 2017, by [regulation 8](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243513) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 ### Body corporate committees
 
@@ -795,7 +868,11 @@ Schedule of land: \[*computer register number(s) of land, or computer register n
 
 - (4) *Omit this paragraph if it does not apply.*
 
-  The utility interests fixed in relation to the units on the attached unit plan are not the same as the ownership interests.
+  The utility interests assigned to the units on the attached unit plan are not the same as the ownership interests.
+
+- (5) *Omit this paragraph if it does not apply.*
+
+  The first body corporate operational rules are set out in the attached notice of body corporate operational rules.
 
 Date: \[*day, month, year*\]
 
@@ -811,7 +888,15 @@ Address of witness:
 
 Paragraph 2 only applies if you are making an application under [section 21](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160585), [30](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319248), or [68](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160639) of the Unit Titles Act 2010.
 
-If paragraph 4 applies, you must complete a notice of utility interests to show the utility interests (form 3) that have been fixed for the units.
+If paragraph 4 applies, you must complete a notice of utility interests to show the utility interests (form 3) that have been assigned to the units.
+
+Paragraph 5 only applies if you are lodging rules that will apply instead of the prescribed rules (*see* [Schedule 1](#DLM3695770)). If paragraph 5 applies, you must complete [form 14](#DLM3695786).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695774"></a>
 
@@ -853,7 +938,7 @@ Address of witness:
 
 ### 3 Notice of utility interests
 
-[Section 39(2)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160601), Unit Titles Act 2010
+[Section 39(2A)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160601), Unit Titles Act 2010
 
 Applicant(s): \[*full name(s) and address(es)*\]
 
@@ -863,7 +948,7 @@ Supplementary record sheet: \[*number*\]
 
 ###### Notice
 
-The applicant gives notice/The applicants give notice\* that the interests described in the schedule of utility interests have been fixed in relation to the units on the above unit plan.
+The applicant gives notice/The applicants give notice\* that the interests described in the schedule of utility interests have been assigned to the units on the above unit plan.
 
 |  |
 | --- |
@@ -892,6 +977,12 @@ Address of witness:
 
 The unit number in the schedule of utility interests must be the unit number as shown on the unit plan.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 3: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
+
 <a id="DLM3695776"></a>
 
 ### 4 Notice of reassessment of ownership interests and utility interests
@@ -908,14 +999,22 @@ Supplementary record sheet: \[*number*\]
 
 The body corporate gives notice that—
 
-*Select any of paragraphs 1 to 3 that apply.*
+- (1) The body corporate decided by special resolution at a general meeting held on \[*date*\] to reassess and assign the interests described in the schedule of ownership and utility interests.
+- (2) *Omit this paragraph if it does not apply.*
 
-- (1) The body corporate decided by special resolution at a general meeting held on \[*date*\] to reassess the interests described in the schedule of ownership and utility interests.
-- (2) The reassessment of the ownership interests was made by a registered valuer in accordance with [section 41(5)(a)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160603) of the Unit Titles Act 2010.
-- (3) The reassessment has occurred no less than 36 months after the date of the deposit of the unit plan or the last reassessment of the interests described in the schedule of ownership and utility interests.
+  The reassessment of the ownership interests was made by a registered valuer assessing the value of each of the units relative to each other in accordance with [section 41(5)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160603) of the Unit Titles Act 2010.
+
+- (3) *For this paragraph select the statement that applies.*
+
+  The reassessment occurred no less than 36 months after both the date of the deposit of the unit plan and the effective date of the last reassessment (if any) of the interests described in the schedule of ownership and utility interests.
+
+  **or**
+
+  The reassessment is for the purpose of the deposit of a unit plan to subdivide a unit in the unit title development to create a subsidiary unit title development.
+
 - (4) *For this paragraph select the statement that applies*.
 
-  The reassessment takes effect on \[*date*\], which is the day of the reassessment.
+  The reassessment takes effect on \[*date*\], which is the date of the valuer’s assessment.
 
   ***or***
 
@@ -935,7 +1034,7 @@ The body corporate gives notice that—
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| **Unit number** | **Computer register number** | **Ownership interests** | **Proposed ownership interests** | **Utility interests** | **Deemed utility interests** |
+| **Unit number** | **Computer register** <br>**number** | **Ownership interests** | **Proposed ownership interests** | **Utility** <br>**interests** | **Deemed utility interests** |
 |  |  |  |  |  |  |
 
 Date: \[*day, month, year*\]
@@ -954,13 +1053,19 @@ Attach the valuer's assessment of ownership interests to this notice.
 
 The unit number in the schedule of ownership and utility interests must be the unit number as shown on the unit plan.
 
-A reassessment takes effect on the earlier of the date determined as part of the special resolution referred to in paragraph 1 or the date of reassessment.
+A reassessment takes effect, and the reassessed interest or interests are assigned to each unit, on the earlier of the date (if any) determined as part of the special resolution referred to in paragraph 1 and the date of the valuer’s assessment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 4: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695777"></a>
 
 ### 5 Certificate by registered valuer: assessment of ownership interests
 
-[Section 32(2)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319251) and (3)(b), Unit Titles Act 2010
+[Section 32(2)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319251), Unit Titles Act 2010
 
 Unit plan: \[*reference number*\]
 
@@ -986,6 +1091,12 @@ Signature of registered valuer:
 ###### Note
 
 The unit number in the schedule of ownership interests must be the unit number as shown on the unit plan.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 5: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695778"></a>
 
@@ -1043,7 +1154,7 @@ I, \[*full name*\], registered valuer of \[*address*\], certify that I have asse
 
 **or**
 
-I, \[*full name*\], registered valuer of \[*address*\], certify that I have reassessed the ownership interests of all the units on the unit plan in accordance with a redevelopment under [section 68](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160639) of the Unit Titles Act 2010 and these are shown in the schedule of ownership interests in accordance with [section 69(3)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160640) of that Act.
+I, \[*full name*\], registered valuer of \[*address*\], certify that I have reassessed the ownership interests of all the units on the unit plan in accordance with a redevelopment under [section 68](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160639) of the Unit Titles Act 2010 and the reassessed interests are shown in the schedule of ownership interests in accordance with [section 69(3)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160640) of that Act.
 
 ###### Schedule of ownership interests
 
@@ -1062,11 +1173,17 @@ Signature of registered valuer:
 
 The unit number in the schedule of ownership interests must be the unit number as shown on the unit plan.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 7: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
+
 <a id="DLM3695780"></a>
 
 ### 8 Certificate by registered valuer: cancellation of unit plan
 
-[Section 177(7)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160803), Unit Titles Act 2010
+[Sections 177(7)(a)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160803) and [189(5)(aa)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160814), Unit Titles Act 2010
 
 Unit plan: \[*reference number*\]
 
@@ -1074,7 +1191,7 @@ Supplementary record sheet: \[*number*\]
 
 ###### Certificate
 
-I, \[*full name*\], registered valuer of \[*address*\], certify that I have reassessed the ownership interests and proposed ownership interests (if any) for each of the units on the above unit plan and these are shown in the schedule of ownership interests.
+I, \[*full name*\], registered valuer of \[*address*\], certify that I have assessed the ownership interests and proposed ownership interests (if any) for each of the units on the above unit plan and the reassessed interests are shown in the schedule of ownership interests.
 
 ###### Schedule of ownership interests
 
@@ -1092,6 +1209,12 @@ Signature of registered valuer:
 ###### Note
 
 The unit number in the schedule of ownership interests must be the unit number as shown on the unit plan.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 8: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695781"></a>
 
@@ -1338,12 +1461,18 @@ Body Corporate Number: \[*number*\]
 
 - (1) The attached resolution is to be decided by the body corporate without a general meeting.
 - (2) You are entitled to vote in favour of, or against, the resolution. If you are in favour, you should sign the resolution and return it to \[*full name*, *address*\] so that it is received by \[*date*\]. If you are against the resolution, you should not sign it or return it.
-- (3) An ordinary resolution must be signed by not less than 50% of eligible voters, and a special resolution must be signed by 75% of eligible voters, in order to be passed.
+- (3) An ordinary resolution must be signed by a majority of eligible voters, and a special resolution must be signed by 75% of eligible voters, in order to be passed.
 - (4) No poll can be requested in relation to the resolution.
 
 Date: \[*day, month, year*\]
 
 Signature of body corporate:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 13: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695786"></a>
 
@@ -1567,17 +1696,16 @@ Schedule of land: \[*computer register number(s) of land, or computer register n
 ###### Application
 
 - (1) The body corporate has agreed by special resolution that the unit plan should be cancelled.
+- (1A) *Omit this paragraph if it does not apply.*
+
+  The body corporate has agreed by special resolution not to reassess the ownership interests and proposed ownership interests (if any).
+
 - (2) A copy of the draft of this application has been served on—
   - (a) every unit owner; and
   - (b) every person who has a registered interest in, or caveat or notice of claim entered on the register over, any unit or the common property.
 - (3) *Omit this paragraph if it does not apply.*
-- Notice of the resolution and a copy of the draft of this application have been served on the lessor of the base land.
-- (4) *Select the paragraph that applies.*
-- The time for making an application for relief under [section 210](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160847) of the Unit Titles Act 2010 has passed and no application has been made.
-
-  *or*
-
-- An application for relief under [section 210](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160847) of the Unit Titles Act 2010 has been made and was withdrawn by the applicant, or the appropriate decision-maker has determined not to grant any relief.
+- Notice of the resolution referred to in paragraph 1 and a copy of the draft of this application have been served on the lessor of the base land.
+- (4) *\[Revoked\]*
 - (5) The body corporate applies to the Registrar under [section 177](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160803) of the Unit Titles Act 2010 to cancel the unit plan.
 
 Date: \[*day, month, year*\]
@@ -1589,6 +1717,12 @@ Before me:
 Full name of witness:
 
 Address of witness:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 20: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695793"></a>
 
@@ -1632,7 +1766,7 @@ Address of witness:
 
 ### 22 Notice that application to cancel unit plan is not proceeding
 
-[Section 187(4)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160812), Unit Titles Act 2010
+[Sections 165(2)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160787) and [187(4)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160812), Unit Titles Act 2010
 
 Applicant(s): \[*full name(s) and address(es)*\]
 
@@ -1672,11 +1806,17 @@ Full name of witness:
 
 Address of witness:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 22: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
+
 <a id="DLM3695795"></a>
 
 ### 23 Application for cancellation of unit plan following declaration of High Court
 
-[Section 189](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160814), Unit Titles Act 2010
+[Sections 165(3)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160787) and [189](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160814), Unit Titles Act 2010
 
 Applicant(s): \[*full name(s) and address(es)*\]
 
@@ -1699,8 +1839,10 @@ Schedule of land: \[*computer register number(s) of land, or computer register n
   | --- |
   | \*Select one. |
 
-- (3) All conditions and directions imposed or given by the High Court have been complied with.
-- (4) This application is made within 6 months after the date in paragraph 1.
+- (3) All conditions and directions imposed or given by the High Court have been complied with. A certificate to this effect accompanies this application.
+- (4) *Select this paragraph if the lessor is the applicant (see [section 165(3)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160787) of the Unit Titles Act 2010).*
+
+  This application is made within 6 months after the date in paragraph 1.
 
 Date: \[*day, month, year*\]
 
@@ -1711,6 +1853,50 @@ Before me:
 Full name of witness:
 
 Address of witness:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 23: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
+
+<a id="DLM7278276"></a>
+
+### 23A Certificate by applicant: cancellation of unit plan following declaration of High Court
+
+[Section 189(3)(c)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160814), Unit Titles Act 2010
+
+Applicant(s) for cancellation of unit plan following declaration of the High Court: \[*full name(s) and address(es)*\]
+
+High Court application number: \[*number*\]
+
+Unit plan: \[*reference number*\]
+
+Body Corporate Number: \[*number*\]
+
+Supplementary record sheet: \[*number*\]
+
+Schedule of land: \[*computer register number(s) of land, or computer register number of principal unit, or computer register numbers of all principal and accessory units or future development units*\]
+
+###### Certificate
+
+The applicant certifies that all conditions and directions imposed or given by the High Court (if any) have been complied with.
+
+Date: \[*day, month, year*\]
+
+Signature of applicant:
+
+Before me:
+
+Full name of witness:
+
+Address of witness:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 23A: inserted, on 30 May 2017, by [regulation 9(1)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695796"></a>
 
@@ -1827,10 +2013,8 @@ Body Corporate Number: \[*number*\]
 
 - (1) The body corporate passed the resolution set out below at a general meeting on \[*date*\]. The minutes of the meeting are attached.
 - (2) The resolution is a designated resolution within the meaning of [section 212](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160848)(\[*paragraph number*\]) of the Unit Titles Act 2010.
-- (3) If you object to the resolution, you may give written notice to the body corporate at \[*address*\] of your objection within 28 days of receiving this notice.
-- (4) A notice of objection must not—
-  - (a) relate to an easement or covenant of a kind that will, under [section 180(2)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319285) or (c) or [181(2)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319286) of the Unit Titles Act 2010, continue after cancellation of the unit plan; and
-  - (b) be given until any application for relief under [section 210](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160847) of the Unit Titles Act 2010 is withdrawn under [section 213(5)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160850) of that Act.
+- (3) If you object to the resolution, you may give written notice to the body corporate at \[*address*\] of your objection within 28 days of receiving this notice. Notice of objection forms are available from the Ministry of Business, Innovation, and Employment.
+- (4) A notice of objection must not relate to an easement or a covenant of a kind that will, under [section 180(2)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319285) or (c) or [181(2)(b)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319286) of the Unit Titles Act 2010, continue after cancellation of the unit plan.
 
 ###### Resolution
 
@@ -1848,7 +2032,13 @@ Address of witness:
 
 ###### Note
 
-Notice of objection forms are available from the Department of Building and Housing.
+If a matter involves more than 1 designated resolution, the body corporate must complete a notice of designated resolution for each designated resolution.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 26: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695799"></a>
 
@@ -1867,7 +2057,7 @@ Objector: \[*full name, address, and status (eg, unit owner, a person who has a 
 ###### Notice
 
 - (1) The body corporate served a notice on me on \[*date*\] informing me that it had passed a designated resolution within the meaning of [section 212](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160848)(\[*paragraph number*\]) of the Unit Titles Act 2010 at a general meeting on \[*date*\].
-- (2) I give notice that I object to the resolution on the basis that \[*specify reasons and whether objection is to entire resolution or to 1 or more parts of it*\], and I intend to apply to the appropriate decision-maker for relief.
+- (2) I give notice that I object to the resolution, set out below, on the basis that \[*specify reasons and whether objection is to entire resolution or to 1 or more parts of it*\], and I intend to apply to the appropriate decision-maker for relief.
 
 ###### Select the paragraph(s) that apply.
 
@@ -1878,7 +2068,13 @@ Objector: \[*full name, address, and status (eg, unit owner, a person who has a 
 
   **or**
 
-- I confirm that I have withdrawn my application under [section 210](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160847) or [subpart 1](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1319510) of Part 4 of the Unit Titles Act 2010.
+- I confirm that I have withdrawn my application under [subpart 1](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1319510) of Part 4 of the Unit Titles Act 2010.
+
+<a id="DLM7243529"></a>
+
+###### Resolution
+
+\[*Set out the text of the resolution.*\]
 
 Date: \[*day, month, year*\]
 
@@ -1889,6 +2085,18 @@ Before me:
 Full name of witness:
 
 Address of witness:
+
+<a id="DLM7243530"></a>
+
+###### Note
+
+If you object to more than 1 designated resolution, complete a notice of objection for each.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 27: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695800"></a>
 
@@ -1987,9 +2195,10 @@ Supplementary record sheet: \[*number*\]
 The body corporate certifies that the redevelopment proposed by the owners of units \[*specify unit numbers*\] on the above unit plan under [section 65](../../../act/public/2010/22-unit-titles-act-2010.md#DLM2319263) of the Unit Titles Act 2010 is of a kind described in subsection (1) of that section in that—
 
 - (a) the redevelopment consists solely of an adjustment to the boundaries between the units referred to above; and
-- (b) the adjustment does not materially affect—
-  - (i) the common property; or
-  - (ii) the use, enjoyment, or ownership interest of any unit the boundary of which is not being adjusted.
+- (b) the adjustment does not—
+  - (i) affect the common property; or
+  - (ii) materially affect the use, enjoyment, or ownership interest of any unit the boundary of which is not being adjusted; or
+  - (iii) change the number of units.
 
 Date: \[*day, month, year*\]
 
@@ -2000,6 +2209,12 @@ Before me:
 Full name of witness:
 
 Address of witness:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 31: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
 
 <a id="DLM3695804"></a>
 
@@ -2096,35 +2311,34 @@ Address of witness:
 
 This certificate must only be lodged with the Registrar together with a required document. It should not be lodged separately.
 
+If a matter involves more than 1 designated resolution, the body corporate must complete a certificate in relation to each designated resolution.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 33: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
+
+</details>
+
 Rebecca Kitteridge, <br>Clerk of the Executive Council.
 
-<a id="DLM3695807"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which are made under the [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160400) (the **Act**), come into force on 20 June 2011.
-
-The Act replaces the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md). The purpose of the Act is to provide a legal framework for the ownership and management of land and associated buildings and facilities on a socially and economically sustainable basis by communities of individual owners.
-
-These regulations make provision for the following:
-
-- the content of the register of unit owners, who may search it, and for what purposes:
-- calling annual and extraordinary general meetings:
-- the election, removal, and duties of the chairperson of a body corporate:
-- voting procedures, including the appointment of proxies, postal voting, and passing a resolution without a general meeting:
-- how a body corporate may enter into a legal obligation:
-- the election and removal of a subsidiary body corporate representative:
-- the default body corporate operational rules:
-- the delegation of duties to a body corporate committee, and the revocation of a delegation:
-- the election and removal of members of a body corporate committee:
-- the administration of body corporate committee business:
-- the financial management of a body corporate:
-- disclosure statements.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 May 2011.
 
-These regulations are administered by the Department of Building and Housing.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Unit Titles Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Unit Titles Amendment Regulations 2017](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243500) (LI 2017/97)
