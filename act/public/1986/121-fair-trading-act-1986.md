@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 17 December 1986
 
@@ -626,22 +626,26 @@ Trade Practices Act 1974 s 53A (Aust)
   - (i) that publisher or, where that publisher is a body corporate, by any interconnected body corporate; or
   - (ii) any person who is a party to any contract, arrangement, or understanding with that publisher relating to the content, nature or tenor of the information or matter.
 
-(2) Nothing in [sections 9 to 14](#DLM96903) applies to the broadcasting of any information or matter by a broadcasting body, not being—
+(2) Nothing in [sections 9 to 14](#DLM96903) applies to the broadcasting of any information or matter by a broadcaster, not being—
 
 - (a) the broadcasting of an advertisement; or
 - (b) the broadcasting of any information or matter relating to the supply or possible supply or the promotion of the supply or use of goods or services or the sale or grant or the possible sale or grant or the promotion of the sale or grant of an interest in land by—
-  - (i) that broadcasting body, or where that broadcasting body is a body corporate, by any interconnected body corporate; or
-  - (ii) any person who is a party to any contract, arrangement, or understanding with that broadcasting body relating to the content, nature or tenor of the information or matter.
+  - (i) that broadcaster, or where that broadcaster is a body corporate, by any interconnected body corporate; or
+  - (ii) any person who is a party to any contract, arrangement, or understanding with that broadcaster relating to the content, nature or tenor of the information or matter.
 
 (3) For the purposes of this section—
 
-- (a) the expressions **broadcasting** and **broadcasting body** shall have the same meanings as they have in section 2 of the Broadcasting Act 1976:
+- (a) **broadcasting** and **broadcaster** have the same meanings as in [section 2(1)](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989:
 - (b) **newspaper** has the meaning given to that term by [section 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) of the Films, Videos, and Publications Classification Act 1993:
 - (ba) **publisher**, in relation to a newspaper, means its proprietor:
 - (c) any 2 or more bodies corporate are to be treated as interconnected if one of them is a body corporate of which the other is a subsidiary (within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993), or if both of them are subsidiaries (within the meaning of that section) of one and the same body corporate; and **interconnected body corporate** shall be construed accordingly.
 
 <details><summary>Amendment history</summary>
 
+- Section 15(2): amended, on 30 May 2017, by [section 40(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971689) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 15(2)(b)(i): amended, on 30 May 2017, by [section 40(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971689) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 15(2)(b)(ii): amended, on 30 May 2017, by [section 40(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971689) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 15(3)(a): replaced, on 30 May 2017, by [section 40(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971689) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 15(3)(b): substituted, on 27 April 1995, by [section 4(3)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 15(3)(ba): inserted, on 27 April 1995, by [section 4(3)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 15(3)(c): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) 1994 (1994 No 16).
@@ -3924,11 +3928,16 @@ Nothing in [sections 48B to 48L](#DLM97327) or any co-operation arrangement prev
 - (a) has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013; and
 - (b) includes, in relation to any provision of [sections 9 to 13](#DLM96903), any class or classes of financial product declared by regulations made under [section 548(1)(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091810) of that Act to be a financial product for the purposes of the provision of [Part 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of that Act that corresponds to that provision of this Act
 
-**financial service** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+**financial service**—
+
+- (a) has the same meaning as in [section 5](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008; and
+- (b) includes a market service within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; but
+- (c) does not include, in relation to any provision of [sections 9 to 13](#DLM96903), any class or classes of services declared by regulations made under [section 548(1)(d)(ii)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091810) of the Financial Markets Conduct Act 2013 not to be financial services for the purposes of the provision of [Part 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of that Act that corresponds to that provision of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 48P: inserted, on 1 April 2014, by [section 8](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561123) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 48P(6) **financial service**: replaced, on 30 May 2017, by [section 41](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971692) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -4189,6 +4198,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 4](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971686)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
