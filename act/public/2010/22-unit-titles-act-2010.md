@@ -9,9 +9,9 @@ assent: "2010-04-19"
 
 # Unit Titles Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 19 April 2010
 
@@ -137,9 +137,15 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 **General provisions**
 
-- (l) [subparts 2 to 5](#DLM1160841) of Part 5 contain general provisions, including provisions providing for relief for members of the body corporate who represent the minority when voting at a body corporate meeting, and transitional provisions.
+- (l) [subparts 2 to 5](#DLM1160841) of Part 5 contain general provisions, including provisions providing for relief for members of the body corporate who represent the minority when voting at a body corporate meeting, and transitional provisions (*see also* [Schedule 1AA](#DLM7277899) for further transitional provisions).
 
 (2) This section is by way of explanation only. If a provision of this or any other Act is inconsistent with this section, the other provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(l): amended, on 30 May 2017, by [section 9](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972122) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160448"></a>
 
@@ -179,7 +185,7 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 **body corporate committee** means a committee established by a body corporate under [section 112](#DLM1160692)
 
-**body corporate operational rules**, in relation to a particular body corporate, means the rules prescribed under [section 217(i)](#DLM1160856) as altered under [section 105(1)](#DLM1160684) on the deposit of the unit plan or amended from time to time by the body corporate under [section 105(2)](#DLM1160684)
+**body corporate operational rules**, in relation to a particular body corporate, means the rules that apply to that body corporate under [section 105(2)](#DLM1160684) as altered from time to time by the body corporate under section 105(3)
 
 **building elements** includes the external and internal components of any part of a building or land on a unit plan that are necessary to the structural integrity of the building, the exterior aesthetics of the building, or the health and safety of persons who occupy or use the building and including, without limitation, the roof, balconies, decks, cladding systems, foundations systems (including all horizontal slab structures between adjoining units or underneath the lowest level of the building), retaining walls, and any other walls or other features for the support of the building
 
@@ -240,7 +246,7 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 - (a) means the person or persons for the time being registered as proprietor of the stratum estate in the unit under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
 - (b) in [sections 105](#DLM1160684), [124](#DLM1160707), [126](#DLM1160709), [127](#DLM1160710), and [163](#DLM1160785), includes a person in actual occupation of a unit under a binding and unconditional agreement for sale and purchase
 
-**ownership interest** and **proposed ownership interest** means the interest assigned to a unit in accordance with [section 38](#DLM1160600)
+**ownership interest**, in relation to a particular unit, means the ownership interest assigned to that unit (*see*, for example, [section 38](#DLM1160600))
 
 **parent body corporate** means the body corporate of a parent unit title development
 
@@ -252,7 +258,7 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 **proposed accessory unit** means a unit that is marked as an accessory unit in a future development unit on a stage unit plan
 
-**proposed ownership interest** means the interest assigned to a proposed principal unit or proposed accessory unit in accordance with [section 38](#DLM1160600)
+**proposed ownership interest**, in relation to a particular proposed principal unit or proposed accessory unit, means the proposed ownership interest assigned to that unit (*see*, for example, [section 38](#DLM1160600))
 
 **proposed principal unit** is a unit that is marked as a principal unit in a future development unit on a stage unit plan
 
@@ -302,7 +308,7 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 **unit title development** means the individual units and the common property comprising a stratum estate
 
-**utility interest** means the interest assigned to a unit under [sections 39](#DLM1160601) and [40](#DLM1160602).
+**utility interest**, in relation to a particular unit, means the utility interest assigned to that unit (*see*, for example, [section 39](#DLM1160601)).
 
 (2) In this Act,—
 
@@ -312,6 +318,11 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **access lot**: replaced, on 5 December 2013, by [section 4](../2013/140-unit-titles-amendment-act-2013.md#DLM5265533) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 5(1) **body corporate operational rules**: replaced, on 30 May 2017, by [section 10(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972123) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) **ownership interest**: inserted, on 30 May 2017, by [section 10(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972123) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) **ownership interest** and **proposed ownership interest**: repealed, on 30 May 2017, by [section 10(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972123) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) **proposed ownership interest**: replaced, on 30 May 2017, by [section 10(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972123) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) **utility interest**: replaced, on 30 May 2017, by [section 10(4)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972123) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 
 </details>
 
@@ -325,7 +336,7 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 - (a) the—
   - (i) number of principal units owned by the original owner or an associate or associates of the original owner; or
-  - (ii) share of the total ownership interest of all units as fixed under [section 38(1)](#DLM1160600) that is held by the original owner or an associate or associates of the original owner:
+  - (ii) share of the total ownership interest of all units as assigned under [section 38(1)](#DLM1160600) that is held by the original owner or an associate or associates of the original owner:
 - (b) the—
   - (i) number of principal units where the original owner, or an associate or associates of the original owner, hold proxies to vote; or
   - (ii) share of the total ownership interests of all units where the original owner, or an associate or associates of the original owner, hold proxies to vote:
@@ -338,20 +349,32 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 - (a) a reference to **proxies to vote** includes proxies to vote in all votes at any meeting or in respect of particular votes only; and
 - (b) a reference to a **contractual obligation to vote in a particular way** includes an obligation to vote in a particular way in all votes at any meeting or in respect of particular issues only.
 
+<details><summary>Amendment history</summary>
+
+- Section 6(2)(a)(ii): amended, on 30 May 2017, by [section 11](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972137) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
+
 <a id="DLM2319229"></a>
 
 #### 7 Meaning of principal unit
 
-(1) In this Act, **principal unit** means—
+(1) In this Act, **principal unit** means a unit—
 
-- (a) a unit that is designed for use (whether in conjunction with any accessory unit or not) as a place of residence or business or for any other use of any nature, and that is shown on a unit plan as a principal unit; and
-- (b) either—
+- (a) that is designed for use (whether in conjunction with any accessory unit or not) as a place of residence or business or for any other use of any nature, and that is shown on a unit plan as a principal unit; and
+- (b) that—
   - (i) contains a building or part of a building or is contained in a building (although the unit may or may not be bounded by the physical dimensions of the building); or
-  - (ii) is a car park.
+  - (ii) is 1 or more car parks.
 
 (2) Unless otherwise specified, a reference to a **principal unit** in this Act does not include a future development unit.
 
 (3) A reference to a **principal unit** that is to be, or has been, subdivided to create a subsidiary unit title development includes a reference to any accessory unit subdivided with the principal unit (as described in [section 20(2)](#DLM1160584)).
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1): replaced, on 30 May 2017, by [section 12](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972138) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM2319233"></a>
 
@@ -405,6 +428,32 @@ Then—
 - (b) the yellow unit title development is located between the green unit title development and the blue unit title development:
 - (c) the yellow unit title development is located below the blue unit title development:
 - (d) the green unit title development is located below the yellow unit title development and the blue unit title development.
+
+<a id="DLM7277422"></a>
+
+#### 9A Status of examples
+
+(1) An example used in this Act is only illustrative of the provisions to which it relates. It does not limit those provisions.
+
+(2) If an example and a provision to which it relates are inconsistent, the provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 30 May 2017, by [section 13](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972140) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
+
+<a id="DLM7277423"></a>
+
+#### 9B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7277899) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 9B: inserted, on 30 May 2017, by [section 13](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972140) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160569"></a>
 
@@ -461,15 +510,27 @@ Nothing in this Act restricts the [Land Act 1948](../1948/64-land-act-1948.md#DL
 
 (1) Nothing in this Act restricts the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
-(2) Nothing in this Act requiring the consent of a body corporate or the making of any other resolution by the body corporate as a prerequisite to the doing of any thing applies in relation to the transfer of an estate or interest in land in a unit title development if the estate or interest in land is acquired by proclamation under the Public Works Act 1981.
+(2) Nothing in this Act requiring the consent of a body corporate or the making of any other resolution by the body corporate as a prerequisite to the doing of any thing applies in relation to the transfer of an estate or interest in land in a unit title development if the estate or interest in land is acquired by Proclamation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426).
 
-(3) Subsection (4) applies if, in respect of the transfer of any estate or interest in land in a unit title development, this Act requires a new unit plan, or an amendment to a unit plan, to be deposited.
+(3) Subsection (4) applies if—
 
-(4) If the body corporate requests in writing, the authority undertaking the public work must, at its own expense, prepare the new unit plan or amendment to a unit plan, as the case may be.
+- (a) an estate or interest in land in a unit title development is acquired under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (whether by Proclamation or otherwise); and
+- (b) in respect of the transfer of that estate or interest, this Act requires a new unit plan, or an amendment to a unit plan, to be deposited.
 
-(5) The Registrar may do anything necessary to give effect to a proclamation under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) that relates to a unit title development.
+(4) The authority undertaking the public work must, at its own expense, prepare the new unit plan or amendment to a unit plan, as the case may be.
+
+(5) The Registrar may do anything necessary to give effect to an acquisition under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), whether by Proclamation or otherwise, that relates to a unit title development.
 
 (6) In this section, a reference to the **land in a unit title development** includes any estate or interest in the base land.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 30 May 2017, by [section 14(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972142) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 15(3): replaced, on 30 May 2017, by [section 14(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972142) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 15(4): amended, on 30 May 2017, by [section 14(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972142) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 15(5): amended, on 30 May 2017, by [section 14(4)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972142) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160571"></a>
 
@@ -762,15 +823,22 @@ For the purposes of [section 35(b) and (c)](#DLM2319254), it is sufficient if ev
 - (a) unless a certificate in the prescribed form has been given in writing by an authorised officer of the territorial authority in whose district the land is situated to the effect that—
   - (i) every building (if any) shown on the plan has been erected, and all other development work has been carried out, to the extent necessary to enable all the boundaries of every unit and the common property shown on the plan to be physically measured; and
   - (ii) every principal unit shown on the plan conforms to the definition of principal unit in [section 7](#DLM2319229):
-- (b) unless a certificate in the prescribed form has been given in writing by a registered valuer showing the ownership interest or proposed ownership interest fixed under [section 38](#DLM1160600) for each of the units on the plan:
+- (b) unless a certificate in the prescribed form has been given in writing by a registered valuer showing the ownership interest or proposed ownership interest assessed under [section 38(2)](#DLM1160600) for each of the units on the plan:
 - (c) until it has been approved in accordance with [section 9](../2002/12-cadastral-survey-act-2002.md#DLM142453) of the Cadastral Survey Act 2002.
 
 (3) In addition to the restrictions in subsection (2), a unit plan for the subdivision of a principal unit must not be deposited—
 
-- (a) unless the registered owner of any mortgage, encumbrance, or charge affecting the principal unit and every caveator whose caveat against the principal unit was lodged with the Registrar before deposit of the plan, have consented in writing to its being deposited:
-- (b) unless a certificate in the prescribed form has been given in writing by a registered valuer assessing the ownership interest of the principal unit being subdivided to create the subsidiary unit title development.
+- (a) unless the registered owner of any mortgage, encumbrance, or charge affecting the principal unit and every caveator whose caveat against the principal unit was lodged with the Registrar before deposit of the plan, have consented in writing to its being deposited.
+- (b) *\[Repealed\]*
 
 1972 No 15 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2)(b): amended, on 30 May 2017, by [section 15(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972143) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 32(3)(b): repealed, on 30 May 2017, by [section 15(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972143) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM2319252"></a>
 
@@ -835,15 +903,15 @@ No territorial authority, authorised officer of a territorial authority, member 
 
 #### 38 Ownership interest
 
-(1) Before a unit plan is deposited under [section 17(1)](#DLM1160574), [21(1)](#DLM1160585), or [24(2)(a)](#DLM1160593),—
+(1) Before a unit plan is deposited under [section 17(1)](#DLM1160574), [21(1)](#DLM1160585), or [24(2)(a)](#DLM1160593), the registered proprietor or owner (as the case may be) must assign—
 
-- (a) every principal unit and every accessory unit must be assigned an ownership interest; and
-- (b) every proposed principal unit and every proposed accessory unit must be assigned a proposed ownership interest.
+- (a) an ownership interest to every principal unit and every accessory unit; and
+- (b) a proposed ownership interest to every proposed principal unit and every proposed accessory unit.
 
-(2) The ownership interest or proposed ownership interest is fixed as follows:
+(2) The ownership interest or proposed ownership interest assigned to a unit is that assessed by a registered valuer on the basis of the value of the unit relative to each other unit and shown on the documentation required to be lodged—
 
-- (a) in the case of a unit plan deposited under [section 17(1)](#DLM1160574) or [21(1)](#DLM1160585), the ownership interest is that fixed by a registered valuer on the basis of the relative value of the unit in relation to each of the other units and shown on any documentation required to be lodged with the unit plan:
-- (b) in the case of a stage unit plan or complete unit plan deposited under [section 24(2)](#DLM1160593), the ownership interest is that fixed by a registered valuer on the basis of the relative value of the unit in relation to each of the other units and shown on any documentation required to be lodged with the proposed unit development plan.
+- (a) with the unit plan (in the case of a unit plan deposited under [section 17(1)](#DLM1160574) or [21(1)](#DLM1160585)); or
+- (b) with the proposed unit development plan (in the case of a stage unit plan or complete unit plan deposited under [section 24(2)](#DLM1160593)).
 
 (3) The ownership interest is used to determine a range of matters, including, but not limited to,—
 
@@ -860,18 +928,28 @@ No territorial authority, authorised officer of a territorial authority, member 
 
 (5) The proposed ownership interest is used to determine the same range of matters described in subsection (3) in so far as they apply to an owner of a future development unit.
 
-(6) Subject to [sections 41](#DLM1160603) and [69(3)](#DLM1160640), no change may be made in the ownership interest of any unit after the unit plan is deposited.
+(6) After a unit plan is deposited, the ownership interest or proposed ownership interest of a unit may be reassessed, and the new interest assigned to the unit, as set out in this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): replaced, on 30 May 2017, by [section 16(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972144) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 38(2): replaced, on 30 May 2017, by [section 16(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972144) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 38(6): replaced, on 30 May 2017, by [section 16(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972144) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160601"></a>
 
 #### 39 Utility interest (other than for future development units)
 
-(1) Before a unit plan is deposited under [section 17(1)](#DLM1160574), [21(1)](#DLM1160585), or [24(2)(a)](#DLM1160593), every principal unit and every accessory unit must be assigned a utility interest.
+(1) Before a unit plan is deposited under [section 17(1)](#DLM1160574), [21(1)](#DLM1160585), or [24(2)(a)](#DLM1160593), the registered proprietor or owner (as the case may be) must assign a utility interest to every principal unit and every accessory unit.
 
-(2) The utility interest for a principal unit or accessory unit is the same as the ownership interest fixed under [section 38(2)](#DLM1160600), unless the utility interest—
+(2) The utility interest assigned to a unit is the same as the ownership interest assessed for the unit under [section 38(2)](#DLM1160600).
 
-- (a) is fair and equitable, having regard to the relevant benefits and the costs to units, and is shown on documentation required to be lodged with the unit plan deposited under [section 17(1)](#DLM1160574), [21(1)](#DLM1160585), or [24(2)(a)](#DLM1160593); or
-- (b) has been reassessed under [section 41](#DLM1160603).
+(2A) Alternatively, the registered proprietor or owner may assign to a unit a different utility interest if that different utility interest is—
+
+- (a) fair and equitable, in the view of the registered proprietor or owner, having regard to the relevant benefits and the costs to units; and
+- (b) shown on the documentation lodged with the unit plan.
 
 (3) The utility interest is used to determine a range of matters including, but not limited to,—
 
@@ -880,7 +958,9 @@ No territorial authority, authorised officer of a territorial authority, member 
 
 <details><summary>Amendment history</summary>
 
-- Section 39(2): replaced, on 5 December 2013, by [section 6](../2013/140-unit-titles-amendment-act-2013.md#DLM5265538) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 39(1): replaced, on 30 May 2017, by [section 17](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972145) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 39(2): replaced, on 30 May 2017, by [section 17](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972145) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 39(2A): inserted, on 30 May 2017, by [section 17](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972145) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 
 </details>
 
@@ -888,36 +968,58 @@ No territorial authority, authorised officer of a territorial authority, member 
 
 #### 40 Utility interest for future development unit
 
-(1) As soon as a future development unit is in use as a place of residence or business or otherwise it must be assigned a deemed utility interest.
+(1) As soon as a future development unit is in use as a place of residence or business or otherwise, the registered proprietor, owner, or body corporate (as the case may be) must assign a deemed utility interest to that unit.
 
-(2) The deemed utility interest is—
+(2) The deemed utility interest assigned to the future development unit is the total of all the proposed ownership interests assigned to the proposed principal units and proposed accessory units in the future development unit under [section 38](#DLM1160600).
 
-- (a) the total of all the proposed ownership interests of the proposed principal units and proposed accessory units in the future development unit assigned under [section 38](#DLM1160600); or
-- (b) an amount fixed by the body corporate by special resolution at a general meeting under [section 41](#DLM1160603).
+(2A) Alternatively, the body corporate (if any) may assess and assign the first deemed utility interest for a future development unit by special resolution at a general meeting under [section 41](#DLM1160603) (with all necessary modifications).
 
 (3) The deemed utility interest is used to determine the extent of the future development unit’s owner’s obligations in respect of contributions relating to the funds levied by the body corporate under [section 121](#DLM1160704).
+
+<details><summary>Amendment history</summary>
+
+- Section 40(1): replaced, on 30 May 2017, by [section 18](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972146) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 40(2): replaced, on 30 May 2017, by [section 18](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972146) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 40(2A): inserted, on 30 May 2017, by [section 18](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972146) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
+
+### Reassessment
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 May 2017, by [section 19](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972147) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160603"></a>
 
 #### 41 Reassessment of ownership interest and utility interest
 
-(1) The ownership interest or utility interest may be reassessed for each unit if the body corporate decides by special resolution at a general meeting to reassess the ownership interest or the utility interest, or both.
+(1) A body corporate may, by special resolution at a general meeting, decide to reassess the ownership interest or utility interest, or both, for each unit and assign to each unit the new interest or interests.
 
-(2) If a unit plan is deposited for the subdivision of a unit to create a subsidiary unit title development, the ownership interest and utility interest for the principal unit that has been subdivided must be reassessed by the body corporate.
+(2) *\[Repealed\]*
 
-(3) A decision by the body corporate to reassess the ownership interest or the utility interest under subsection (1) may only be made if 36 months or more have elapsed since the deposit of the plan or the last reassessment of the ownership interest or the utility interest, as the case may be under subsection (1).
+(3) However, a decision by the body corporate under subsection (1) may be made only if—
 
-(4) A reassessment under subsection (1) takes effect on the earlier of—
+- (a) at least 36 months have passed—
+  - (i) since the date of deposit of the unit plan; and
+  - (ii) since the effective date of the last reassessment (if any) of the relevant interest or interests; or
+- (b) the reassessment is for the purpose of the deposit of a unit plan to subdivide a unit in the unit title development to create a subsidiary unit title development.
+
+(3A) Subsections (1) and (3) do not prevent an assessment or a reassessment, and the subsequent assignment of the new interest or interests, under another section of this Act (*see*, for example, [section 177](#DLM1160803)).
+
+(4) A reassessment under subsection (1) takes effect, and the new interest or interests are assigned to each unit, on—
 
 - (a) the date determined as part of the special resolution under subsection (1); or
-- (b) the date of reassessment.
+- (b) the date of the valuer’s assessment; or
+- (c) if there are 2 dates (1 under paragraph (a) and 1 under paragraph (b)), the earlier date.
 
-(5) Any reassessment of—
+(5) Any reassessment of the ownership interest of a unit must be made by a registered valuer assessing the value of each of the units relative to each other.
 
-- (a) the ownership interest of a unit must be made by a registered valuer on the basis of the relative value of each of the units to each other:
-- (b) the utility interest may be made by the body corporate on a fair and equitable basis, having regard to the relevant benefits and the costs to units.
+(5A) A reassessment of the utility interest may be made by the body corporate on a fair and equitable basis, having regard to the relevant benefits and the costs to units.
 
-(6) If, as a result of a reassessment, a utility interest is to be assigned other than on the basis of the relative value of the unit in relation to each other unit, the body corporate must, by special resolution, approve the method of apportionment of the utility interest.
+(6) If, as a result of a reassessment, a utility interest is to be assigned other than on the basis of the value of the unit relative to each other unit, the body corporate must, by special resolution, approve the method of apportionment of the utility interest.
 
 (7) [Sections 212 to 216](#DLM1160848) (which provide for an objection process) apply to a resolution made in accordance with subsection (6).
 
@@ -928,13 +1030,32 @@ No territorial authority, authorised officer of a territorial authority, member 
 - (a) a reference to **ownership interest** includes any proposed ownership interest (of a future development unit); and
 - (b) a reference to **utility interest** includes any deemed utility interest of a future development unit.
 
+<details><summary>Amendment history</summary>
+
+- Section 41(1): replaced, on 30 May 2017, by [section 20(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972149) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 41(2): repealed, on 30 May 2017, by [section 20(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972149) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 41(3): replaced, on 30 May 2017, by [section 20(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972149) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 41(3A): inserted, on 30 May 2017, by [section 20(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972149) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 41(4): replaced, on 30 May 2017, by [section 20(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972149) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 41(5): replaced, on 30 May 2017, by [section 20(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972149) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 41(5A): inserted, on 30 May 2017, by [section 20(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972149) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 41(6): replaced, on 30 May 2017, by [section 20(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972149) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
+
 <a id="DLM1160604"></a>
 
 #### 42 Registrar to be notified of reassessment
 
 (1) The body corporate must notify the Registrar in the prescribed form (if any) of any reassessment of the ownership interest or the utility interest under [section 41](#DLM1160603).
 
-(2) The Registrar must record any reassessment of the ownership interest or the utility interest.
+(2) The Registrar must record the new ownership interest or utility interest, or both, assigned to each unit.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2): replaced, on 30 May 2017, by [section 21](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972150) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160605"></a>
 
@@ -1009,8 +1130,15 @@ On the deposit of a unit plan under [subpart 1](#DLM1160572) or[2](#DLM1160581),
 
 On the deposit of a unit plan for the subdivision of a principal unit under [subpart 2](#DLM1160581)or [section 24(2)(a)](#DLM1160593), the Registrar must—
 
-- (a) note the subsidiary unit title development on the supplementary record sheet for each unit title development in the layered unit title development of which it is a part; and
-- (b) note on the relevant supplementary record sheet the ownership interest of the principal unit that was subdivided to create the subsidiary unit title development, reassessed as required by [section 32(3)(b)](#DLM2319251).
+- (a) note the subsidiary unit title development on the supplementary record sheet for each unit title development in the layered unit title development of which it is a part.
+- (b) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 48(a): amended, on 30 May 2017, by [section 22(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972151) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 48(b): repealed, on 30 May 2017, by [section 22(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972151) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160612"></a>
 
@@ -1129,7 +1257,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 (6) Unless the body corporate resolves otherwise, any proceeds obtained by the body corporate as a result of any sale, lease, or licence of or over the common property must be distributed to the unit owners.
 
-(7) Proceeds distributed to the unit owners under subsection (6) must be distributed in shares proportional to what was, at the time of the sale, lease, or licence, their ownership interest (including any proposed ownership interest).
+(7) Proceeds distributed to the unit owners under subsection (6) must be distributed in shares proportional to their ownership interest (including any proposed ownership interest) as at the date that the payment giving rise to the proceeds fell due under the terms of the sale, lease, or licence.
 
 (8) Without limiting subsection (6), the body corporate may, with the consent of the owner of a principal unit, offset the payment to that owner against current or future levies payable in respect of that owner’s principal unit.
 
@@ -1140,6 +1268,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 - Section 56(1): amended, on 5 December 2013, by [section 8(1)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265541) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 56(2): amended, on 5 December 2013, by [section 8(1)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265541) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 56(3): amended, on 5 December 2013, by [section 8(2)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265541) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 56(7): replaced, on 30 May 2017, by [section 23](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972152) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 
 </details>
 
@@ -1250,10 +1379,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 #### 62 Powers of body corporate in respect of easements and covenants over or for benefit of common property
 
-(1) The body corporate may, after a special resolution to do so, over the whole or any part of the common property,—
-
-- (a) grant an easement in gross or for the benefit of any unit or any other land; or
-- (b) enter into a covenant for the benefit of any unit or any other land.
+(1) The body corporate may, after a special resolution to do so, grant an easement or enter into a covenant over the whole or any part of the common property.
 
 (2) The body corporate may, after a special resolution to do so, over any unit or any land that is not common property,—
 
@@ -1263,7 +1389,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 (3) The body corporate may, after a special resolution to do so, enter into a variation or surrender of—
 
 - (a) an easement or covenant over any unit or any land that is not common property for the benefit of the common property; or
-- (b) an easement or covenant over the common property for the benefit of any unit or any other land.
+- (b) an easement or covenant over the common property.
 
 (4) Before dealing with common property under subsection (1), (2), or (3), a subsidiary body corporate must obtain the consent to the dealing by special resolution from—
 
@@ -1279,6 +1405,13 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 (8) Proceeds distributed to the unit owners under subsection (7) must be distributed in shares proportional to what was, at the time of the dealing, their ownership interest (including any proposed ownership interest).
 
+<details><summary>Amendment history</summary>
+
+- Section 62(1): replaced, on 30 May 2017, by [section 25(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972154) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 62(3)(b): amended, on 30 May 2017, by [section 25(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972154) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
+
 <a id="DLM1160629"></a>
 
 #### 63 Ability of owner of unit in respect of easements and covenants
@@ -1288,7 +1421,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 - (a) acquire an easement over other land; or
 - (b) acquire the benefit of a covenant over other land.
 
-(2) The owner of a unit may, for the benefit of other land,—
+(2) The owner of a unit may—
 
 - (a) grant an easement over the unit; or
 - (b) enter into a covenant over the unit.
@@ -1296,7 +1429,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 (3) The owner of a unit may enter into a variation or surrender of—
 
 - (a) an easement or covenant over other land for the benefit of the unit; or
-- (b) an easement or covenant over the unit for the benefit of other land.
+- (b) an easement or covenant over the unit.
 
 (4) Before any dealing with the unit under subsection (1), (2), or (3), the body corporate must, by special resolution, have consented to the granting, acquiring, variation, or surrender of the easement or covenant.
 
@@ -1309,6 +1442,13 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 (6) An application to register an instrument to give effect to any of the matters in subsections (1), (2), or (3) must be accompanied by a certificate by the body corporate that the consent required under subsection (4) has been given.
 
 (7) The certificate referred to in subsection (6) may be relied on by the Registrar as sufficient evidence of compliance with the matters set out in the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2): amended, on 30 May 2017, by [section 26(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972155) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 63(3)(b): amended, on 30 May 2017, by [section 26(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972155) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160634"></a>
 
@@ -1331,10 +1471,11 @@ If a unit plan referred to in [sections 65 to 71](#DLM2319263) includes a stage 
 
 #### 65 Redevelopment requiring amendment to unit plan
 
-(1) This section applies if a redevelopment consists solely of the adjustment of the boundary between 1 or more units shown on a unit plan but the adjustment does not materially affect—
+(1) This section applies if a redevelopment consists solely of the adjustment of the boundary between 1 or more units shown on a unit plan but the adjustment does not—
 
-- (a) the common property; or
-- (b) the use, enjoyment, or ownership interest of any unit the boundary of which is not being adjusted.
+- (a) affect the common property; or
+- (b) materially affect the use, enjoyment, or ownership interest of any unit the boundary of which is not being adjusted; or
+- (c) change the number of units.
 
 (2) The owners of the units that will have their boundaries adjusted must, jointly, make an application to the Registrar for the deposit of an amendment to the unit plan.
 
@@ -1343,6 +1484,12 @@ If a unit plan referred to in [sections 65 to 71](#DLM2319263) includes a stage 
 (4) Before making the application to deposit the amendment to the unit plan the unit owners in subsection (2) must obtain a certificate from the body corporate that the redevelopment is of a kind described in subsection (1).
 
 (5) The unit owners in subsection (2) must, for the purposes of obtaining the certificate referred to in subsection (4), provide sufficient written information to the body corporate to fully inform it of the nature of the redevelopment.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(1): replaced, on 30 May 2017, by [section 27](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972156) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM2319264"></a>
 
@@ -1363,7 +1510,7 @@ The amendment to the unit plan required by [section 65](#DLM2319263) must—
 
 - (a) the certificate described in [section 65(4)](#DLM2319263); and
 - (b) a certificate from a registered valuer—
-  - (i) determining the ownership interest of any enlarged or reduced unit; and
+  - (i) showing the ownership interest assessed for any enlarged or reduced unit; and
   - (ii) stating that the amendment to the unit plan does not affect the ownership interest of any unit the boundary of which is not being adjusted.
 
 (2) The certificate referred to in subsection (1)(a) may be relied on by the Registrar as sufficient evidence of the matters set out in it.
@@ -1373,6 +1520,12 @@ The amendment to the unit plan required by [section 65](#DLM2319263) must—
 - (a) cancel the existing computer registers for the units affected by the amended boundaries; and
 - (b) create separate computer registers in accordance with the amendment to the unit plan for the units affected by the amended boundaries; and
 - (c) enter a reference to the amended unit plan on the supplementary record sheet.
+
+<details><summary>Amendment history</summary>
+
+- Section 67(1)(b)(i): amended, on 30 May 2017, by [section 28](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972157) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 ### Redevelopment requiring new unit plan
 
@@ -1411,15 +1564,26 @@ The amendment to the unit plan required by [section 65](#DLM2319263) must—
 (3) The application to deposit the plan must be accompanied by a certificate from a registered valuer,—
 
 - (a) in the case of a subdivision into 2 or more new units, enlarged units, or reduced units, showing the ownership interest of the former unit or units included in the redevelopment apportioned among the new units; and
-- (b) in the case where a redevelopment involves the inclusion in a unit of part of the common property, the transfer into the common property of a unit or part of a unit, or the erection of 1 or more units on the common property, reassessing the ownership interests of all units in the unit title development.
+- (b) in the case where a redevelopment involves the inclusion in a unit of part of the common property, the transfer into the common property of a unit or part of a unit, or the erection of 1 or more units on the common property, showing the ownership interests reassessed for all units in the unit title development.
 
-(4) The valuer who reassesses the ownership interest under subsection (3)(b) must assign to every unit a new ownership interest on the basis of the relative value of the unit in relation to each other unit at the date on which the reassessment is made.
+(4) A reassessment of ownership interests for the purpose of subsection (3)(b) must be made by the registered valuer assessing the value of each of the units relative to each other.
 
-(5) Despite subsection (4), the registered valuer may, in his or her discretion, reassess the ownership interests at the same values as the current ownership interests in any case where the valuer considers that the redevelopment is of a relatively minor nature.
+(5) Despite subsection (4), the registered valuer may, in his or her discretion, assess the ownership interests at the same values as the current ownership interests in any case where the valuer considers that the redevelopment is of a relatively minor nature.
+
+(5A) The body corporate must assign the reassessed ownership interests to the relevant units.
 
 (6) In addition to the matters required to be included in the certificate referred to in [section 216](#DLM1160854), the body corporate must also certify that the consents required under [section 68(3)(a) and (b)](#DLM1160639) have been given.
 
 1972 No 15 [s 44(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 69(3)(b): amended, on 30 May 2017, by [section 29(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972158) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 69(4): replaced, on 30 May 2017, by [section 29(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972158) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 69(5): amended, on 30 May 2017, by [section 29(4)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972158) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 69(5A): inserted, on 30 May 2017, by [section 29(5)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972158) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM2319266"></a>
 
@@ -1459,21 +1623,29 @@ Except as otherwise provided in this Act and subject to any necessary modificati
 
 #### 73 Incidental rights
 
-(1) The common property and each unit on a unit plan has appurtenant to it the following rights over the base land to the extent necessary for the reasonable use and enjoyment of the common property or unit:
+(1) The common property and each unit on a unit plan has appurtenant to it the following rights over the land to the extent necessary for the reasonable use and enjoyment of the common property or unit:
 
 - (a) rights of support, shelter, and protection; and
 - (b) rights for the passage or provision of water, sewerage, drainage, gas, electricity, oil, garbage, air, all telecommunications and electronic services, and all other services of any nature.
 
-(2) The common property and each unit on a unit plan has appurtenant to it the following rights over the base land:
+(2) The common property and each unit on a unit plan has appurtenant to it the following rights over the land:
 
 - (a) a right to the full, free, and uninterrupted access and use of light to or for any windows, doors, or other apertures existing at the date of deposit of the plan and enjoyed at that date; and
 - (b) a right to maintain overhanging eaves existing at the date of deposit of the plan.
 
 (3) The rights created by this section carry with them all ancillary rights and responsibilities necessary to make them effective as if they were easements.
 
-(4) Nothing in this section affects any land other than the base land.
+(4) Nothing in this section affects any land other than the land to which the unit plan relates.
 
 1972 No 15 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 73(1): amended, on 30 May 2017, by [section 30(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972159) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 73(2): amended, on 30 May 2017, by [section 30(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972159) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 73(4): amended, on 30 May 2017, by [section 30(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972159) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 ### Scheme following destruction or damage
 
@@ -1656,13 +1828,13 @@ An owner of a principal unit—
 
 (1) The body corporate has the powers and duties set out in—
 
-- (a) [sections 38 to 42](#DLM1160600) (which relate to the fixing and reassessment of the ownership interest and the utility interest):
+- (a) [sections 40 to 42](#DLM1160602) (which relate to the assignment and reassessment of ownership interests and utility interests):
 - (b) [section 81](#DLM1160657) (which permits the body corporate to act as an agent for the unit owners who lease or licence their principal unit and are absent for the purpose of enforcing the body corporate operational rules):
 - (c) [section 85](#DLM1160662) (which requires the body corporate to keep and maintain a register of all the owners of principal units and accessory units on the plan):
 - (d) [section 86](#DLM2319268) (which relates to the body corporate's power to sign documents on behalf of the owner):
 - (e) [section 87](#DLM1160663) (which requires the payment of ground rental to a lessor):
 - (f) [section 90](#DLM1160667) (which relates to the calling of general meetings):
-- (g) [section 105(3)](#DLM1160684) (which requires the body corporate to comply with the body corporate operational rules):
+- (g) [section 105(4)](#DLM1160684) (which requires the body corporate to comply with the body corporate operational rules):
 - (h) [section 108](#DLM1160687) (which is the general power of delegation):
 - (i) [sections 115](#DLM1160697) and [117 to 120](#DLM1160699) (which relate to the establishment and maintenance of the funds):
 - (j) [section 116](#DLM1160698) (which requires the body corporate to establish and maintain a long-term maintenance plan):
@@ -1676,6 +1848,13 @@ An owner of a principal unit—
 - (r) any other provisions of this Act, any other Act, or the regulations that confer powers or duties on the body corporate and subject to any limitations to those powers and duties in this Act, any other Act, or the regulations.
 
 (2) Except as expressly provided in this Act, the body corporate does not have any duties in respect of a future development unit that comprises part of the unit title development.
+
+<details><summary>Amendment history</summary>
+
+- Section 84(1)(a): replaced, on 30 May 2017, by [section 31(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972160) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 84(1)(g): amended, on 30 May 2017, by [section 31(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972160) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160662"></a>
 
@@ -1762,18 +1941,37 @@ An owner of a principal unit—
 
 </details>
 
+<a id="DLM7277855"></a>
+
+#### 89A Requirement for extraordinary general meeting: request by unit owners of not less than 25% of principal units
+
+An extraordinary general meeting must be held in accordance with the regulations if the chairperson receives a notice that—
+
+- (a) asks for an extraordinary general meeting to consider and decide motions proposed in the notice; and
+- (b) is signed by or for the unit owners of not less than 25% of the principal units.
+
+<details><summary>Amendment history</summary>
+
+- Section 89A: inserted, on 30 May 2017, by [section 32](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972161) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
+
 <a id="DLM1160667"></a>
 
 #### 90 Who may call general meetings
 
 (1) An annual general meeting must be called by the chairperson in accordance with the regulations.
 
-(2) An extraordinary general meeting of a body corporate—
+(2) An extraordinary general meeting of a body corporate required by [section 89A](#DLM7277855) must be called by the chairperson in accordance with the regulations.
 
-- (a) must be called by the chairperson in accordance with the regulations if a notice asking for an extraordinary general meeting to consider and decide motions proposed in the notice is—
-  - (i) signed by or for the unit owners of not less than 25% of the principal units; and
-  - (ii) given to the chairperson; or
-- (b) may be called at any other time by the chairperson or the body corporate committee in accordance with the regulations.
+(3) An extraordinary general meeting of a body corporate may be called at any other time by the chairperson or the body corporate committee in accordance with the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 90(2): replaced, on 30 May 2017, by [section 33](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972163) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 90(3): inserted, on 30 May 2017, by [section 33](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972163) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160668"></a>
 
@@ -1996,18 +2194,29 @@ An owner of a principal unit—
 
 #### 105 Body corporate operational rules
 
-(1) The body corporate operational rules are the rules prescribed by regulations under [section 217(i)](#DLM1160856) (subject to any alterations that may be deposited with the unit plan) and apply to every body corporate.
+(1) Every body corporate must have, at all times, body corporate operational rules.
 
-(2) The body corporate may amend, revoke, or make additions to the body corporate operational rules at any time after the date the unit plan is deposited.
+(2) The first body corporate operational rules that apply to a particular body corporate are—
 
-(3) All the rules referred to in this section are binding on—
+- (a) the rules prescribed by regulations made under [section 217(i)](#DLM1160856); or
+- (b) if the original owner lodges altered rules for deposit with the unit plan under this Act, those altered rules.
+
+(3) The body corporate may amend, revoke, or make additions to the body corporate operational rules at any time after the date that the unit plan is deposited (*see* [section 106](#DLM2319272)).
+
+(4) The body corporate operational rules are binding on—
 
 - (a) the body corporate; and
 - (b) the owners of principal units; and
 - (c) any person who occupies a principal unit; and
 - (d) any mortgagee who is in possession of a principal unit.
 
-(4) For the purpose of subsection (3), **principal unit** includes a future development unit.
+(5) For the purpose of subsection (4), **principal unit** includes a future development unit.
+
+<details><summary>Amendment history</summary>
+
+- Section 105: replaced, on 30 May 2017, by [section 34](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972164) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM2319272"></a>
 
@@ -2036,13 +2245,19 @@ An owner of a principal unit—
 - (a) a subsidiary body corporate’s operational rules and its parent body corporate’s operational rules, the parent body corporate’s operational rules prevail:
 - (b) a subsidiary body corporate’s operational rules and its head body corporate’s operational rules, the head body corporate’s operational rules prevail.
 
-(2) If a subsidiary body corporate has deposited alterations to the rules in accordance with [section 105](#DLM1160684) that do not conflict with the operational rules of any of the bodies corporate listed in subsection (3), then those bodies corporate may not make or amend any of their rules that conflict with the subsidiary body corporate’s operational rules unless the subsidiary body corporate agrees by ordinary resolution to the making or amendment of the rule.
+(2) If a subsidiary body corporate has deposited alterations to the rules in accordance with [section 105(3)](#DLM1160684) that do not conflict with the operational rules of any of the bodies corporate listed in subsection (3), then those bodies corporate may not make or amend any of their rules that conflict with the subsidiary body corporate’s operational rules unless the subsidiary body corporate agrees by ordinary resolution to the making or amendment of the rule.
 
 (3) The bodies corporate are—
 
 - (a) the subsidiary body corporate’s parent body corporate:
 - (b) any body corporate located between the subsidiary body corporate’s parent body corporate and the head body corporate:
 - (c) the head body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Section 107(2): amended, on 30 May 2017, by [section 35](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972167) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 ### Delegation
 
@@ -2056,8 +2271,14 @@ An owner of a principal unit—
 
 - (a) subsection (1) (which is the general power of delegation):
 - (b) [section 41](#DLM1160603) (which provides for the reassessment of ownership interests and utility interests):
-- (c) [section 105(3)](#DLM1160684) (which requires the body corporate to comply with the body corporate operational rules):
+- (c) [section 105(4)](#DLM1160684) (which requires the body corporate to comply with the body corporate operational rules):
 - (d) [section 136(4)](#DLM1160729) (which relates to the application of insurance monies in or towards reinstatement of the development).
+
+<details><summary>Amendment history</summary>
+
+- Section 108(2)(c): amended, on 30 May 2017, by [section 36](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972168) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160688"></a>
 
@@ -2917,7 +3138,7 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 (3) If, on an application made by the lessor under subsection (2)(b), the High Court makes a declaration authorising the cancellation of the unit plan, then, if all conditions and directions imposed or given by the High Court have been complied with,—
 
 - (a) the lessor may, within 6 months after the date of the declaration, apply to the Registrar for the cancellation of the plan; and
-- (b) [section 189](#DLM1160814) applies with any necessary modifications.
+- (b) [section 189](#DLM1160814) (other than subsection (2)) applies with any necessary modifications.
 
 (4) No application may be made under subsection (2)(a) or (b) in respect of a failure described in subsection (1)(b) unless—
 
@@ -2933,6 +3154,12 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 (7) If the High Court grants relief it may grant it on such terms (if any) as to costs, expenses, damages, compensation, penalty, or otherwise, including the granting of an injunction to restrain any like breach in the future, as the High Court in the circumstances of each case thinks fit.
 
 1972 No 15 [s 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 165(3)(b): amended, on 30 May 2017, by [section 38](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972170) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160788"></a>
 
@@ -2972,18 +3199,27 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 
 <a id="DLM1160789"></a>
 
-#### 167 Renewal or expiry of lease and purchase of reversionary interest
+#### 167 Variation of lease, renewal or expiry of lease, or purchase of reversionary interest
 
-(1) This section applies if the lease gives the lessee—
+(1) The body corporate may, by special resolution,—
 
-- (a) a right of renewal or extension of the lease; or
-- (b) an option to purchase the reversionary estate in the base land.
+- (a) agree to vary the lease (and agree the terms of the variation):
+- (b) in the case of a lease that gives the lessee a right of renewal or extension of the lease, exercise the renewal or extension (and agree the terms applying):
+- (c) in the case of a lease that gives the lessee an option to purchase the reversionary estate in the base land, exercise the option (and agree the terms of the purchase).
 
-(2) In the case of a right of renewal or extension of the lease, a special resolution of the body corporate is sufficient to approve the terms of the renewal or extension of the lease.
+(2) [Sections 212 to 216](#DLM1160848) (which provide for an objection process) apply to a resolution under subsection (1)(a) or (c).
 
-(3) In the case of an option to purchase the reversionary estate in the base land, the body corporate must agree, by special resolution, to the terms of the purchase.
+(3) None of the following has the effect of terminating the unit title development, merging any estate, or discontinuing any easement, covenant, or other registered interest:
 
-1972 No 15 [s 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+- (a) a variation of lease by agreement:
+- (b) the exercise of a right of renewal or extension of lease:
+- (c) the exercise of an option to purchase the reversionary estate in the base land.
+
+<details><summary>Amendment history</summary>
+
+- Section 167: replaced, on 30 May 2017, by [section 39](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972171) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160790"></a>
 
@@ -3006,25 +3242,49 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 - (a) the lessor has purchased or acquired (whether by operation of law or otherwise) the stratum estates in leasehold in all the units shown on the unit plan; or
 - (b) all the owners of all the units shown on the plan have purchased or acquired (whether by operation of law or otherwise) the reversionary estate in the whole of the base land.
 
-(2) In the case where the lessor has purchased or acquired the stratum estates in leasehold in all the units shown on the plan, those estates do not merge with the lessor’s reversionary estate in the base land unless and until the lessor deposits with the Registrar a declaration that it is his or her intention that such a merger should occur.
+(2) If the lessor has purchased or acquired the stratum estates in leasehold in all the units shown on the plan, those estates do not merge with the lessor’s reversionary estate in the base land unless and until—
 
-(3) In the case where all the owners of all the units shown on the plan have purchased or acquired the reversionary estate in the whole of the base land, that estate does not merge with the stratum estates in leasehold in these units unless and until—
+- (a) the base land is free from all registered interests other than easements or covenants and there are no caveats or notices of claim entered on the register over the whole or any part of the base land; and
+- (b) the lessor deposits with the Registrar a declaration that it is his or her intention that such a merger should occur.
+
+(3) If all the owners of all the units shown on the plan have purchased or acquired the reversionary estate in the whole of the base land, that estate does not merge with the stratum estates in leasehold in these units unless and until—
 
 - (a) that reversionary estate is purchased or acquired by those owners in shares proportional to the ownership interest of their respective units; and
-- (b) the registered owners deposit with the Registrar a declaration that it is their intention that a merger should occur.
+- (b) the base land is free from all registered interests other than easements or covenants and there are no caveats or notices of claim entered on the register over the whole or any part of the base land; and
+- (c) the registered owners deposit with the Registrar a declaration that it is their intention that a merger should occur.
 
-(4) The effect of a merger is,—
+(4) The effect of a merger is as follows:
 
-- (a) in any case where the lessor has purchased or acquired the stratum estates in leasehold in all of the units shown on the plan, to vest the stratum estate in freehold in each of the units in the lessor; or
-- (b) in any case where all the registered owners of the stratum estates in leasehold in all of the units shown on the plan have purchased or acquired the reversionary estate in the base land, to vest the stratum estate in freehold in each of the units in the person who immediately before the merger was the owner of that unit.
+- (a) if the lessor has purchased or acquired the stratum estates in leasehold in all of the units shown on the plan, the stratum estate in freehold in each of the units vests in the lessor:
+- (b) if all the registered owners of the stratum estates in leasehold in all of the units shown on the plan have purchased or acquired the reversionary estate in the base land, the stratum estate in freehold in each of the units vests in the person who immediately before the merger was the owner of that unit:
+- (c) the lease is extinguished:
+- (d) any easement or covenant of a kind to which [section 62](#DLM1160628) applies continues, and any sublease of the common property continues as a lease, over the whole or part of the common property of the freehold unit title development:
+- (e) any registered interest, and any caveat or notice of claim existing on a computer register for the stratum estate in leasehold in a unit, continues over the whole or part of the stratum estate in freehold in the unit.
 
-(5) On the deposit of any declaration under subsection (2) or (3)(b), the Registrar, if the Registrar is satisfied that the stratum estates in leasehold in all of the units shown on the plan have merged under the provisions of this section with the reversionary estate in the base land, must—
+(5) On the deposit of any declaration under subsection (2)(b) or (3)(c), the Registrar, if satisfied that the stratum estates in leasehold in all of the units shown on the plan have merged under the provisions of this section with the reversionary estate in the base land, must—
 
 - (a) note on the supplementary record sheet a memorial of the merger; and
-- (b) cancel the computer register in respect of the stratum estate in leasehold in each of the units and create a computer register in respect of the stratum estate in freehold in each of the units to the person entitled to it in accordance with subsection (4); and
-- (c) note the effect of this section on the lease and any computer register created for it.
+- (b) enter on the existing computer register for the base land a memorial of the merger; and
+- (c) cancel the existing computer register in respect of the stratum estate in leasehold in each of the units and create a computer register in respect of the stratum estate in freehold in each of the units to the person entitled to it in accordance with subsection (4)(a) or (b); and
+- (d) in the case of any registered interest, caveat, or notice of claim existing on a computer register for the stratum estate in leasehold in a unit immediately before cancellation, enter that registered interest, caveat, or notice of claim on the new computer register for the stratum estate in freehold for that unit; and
+- (e) cancel the existing computer register for the base land.
+
+(6) The merger has no effect on any easement or covenant to which the base land is subject or on any easement or covenant that is appurtenant to the base land.
+
+(7) [Sections 60](#DLM1160625) and [61](#DLM1160626) apply to any easements and covenants referred to in subsection (6) (with all necessary modifications).
 
 1972 No 15 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 169(2): replaced, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 169(3): replaced, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 169(4): replaced, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 169(5): replaced, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 169(6): inserted, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 169(7): inserted, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160792"></a>
 
@@ -3199,7 +3459,18 @@ OIC (SR 2011/121) 2011-06-20
 
 (2) The application must be made in the prescribed form.
 
-(3) Before making an application under subsection (1), the body corporate must agree by special resolution to the cancellation.
+(3) Before making an application under subsection (1), the body corporate—
+
+- (a) must agree by special resolution to the cancellation; and
+- (b) must—
+  - (i) arrange for an assessment of the ownership interests and proposed ownership interests (if any) of all the units in the unit title development by a registered valuer, and assign the reassessed interests to the relevant units; or
+  - (ii) decide, by a special resolution that sets out the reason for the decision, not to reassess the ownership interests and proposed ownership interests (if any).
+
+  **Example**
+
+  **Example**
+
+  The special resolution records that a body corporate has decided not to reassess the ownership interests and proposed ownership interests on the basis that they were recently reassessed for and assigned to all units.
 
 (4) [Sections 212 to 216](#DLM1160848) (which provide for an objection process) apply to a resolution under this section.
 
@@ -3208,15 +3479,27 @@ OIC (SR 2011/121) 2011-06-20
 - (a) serve a copy of the draft application on—
   - (i) every unit owner; and
   - (ii) every person who has a registered interest in, or caveat or notice of claim entered on the register over, any unit or the common property; and
-- (b) if the unit title development is a stratum estate in leasehold, serve a copy of the resolution and the draft application on the lessor of the base land.
+- (b) if the unit title development is a stratum estate in leasehold, serve a copy of the resolution under subsection (3)(a) and the draft application on the lessor of the base land.
 
-(6) In addition to the matters required to be included in the certificate required under [section 216](#DLM1160854), the body corporate must also certify that—
+(6) In relation to the resolution under subsection (3)(a), in addition to the matters required to be included in the certificate required under [section 216](#DLM1160854), the body corporate must also certify that—
 
 - (a) the documents required by subsection (5) to be served have been served on the persons specified in that subsection; and
 - (b) if an objection was made under [section 213](#DLM1160850) and the High Court confirmed the resolution, the standard period for lodging any appeal in respect of the matter has expired or the outcome of any appeal or appeals is that the decision of the High Court to confirm the resolution is upheld; and
 - (c) all rates assessed in respect of the units and the common property have been paid.
 
-(7) The application for cancellation of the unit plan must be accompanied by a certificate from a registered valuer reassessing the ownership interests and proposed ownership interests (if any) of all the units in the unit title development.
+(7) The application for cancellation of the unit plan must be accompanied by—
+
+- (a) a certificate from a registered valuer showing the ownership interests and proposed ownership interests (if any) reassessed for all the units in the unit title development; or
+- (b) the certificate required under [section 216](#DLM1160854) in relation to the resolution under subsection (3)(b)(ii).
+
+<details><summary>Amendment history</summary>
+
+- Section 177(3): replaced, on 30 May 2017, by [section 41(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972174) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 177(5)(b): amended, on 30 May 2017, by [section 41(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972174) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 177(6): amended, on 30 May 2017, by [section 41(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972174) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 177(7): replaced, on 30 May 2017, by [section 41(4)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972174) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM2319283"></a>
 
@@ -3276,21 +3559,33 @@ The cancellation of a unit plan is effected when the Registrar has entered the c
 - (a) as to 1 undivided share in each person who was the owner of a future development unit immediately before the cancellation of the plan; and
 - (b) as to 1 undivided share in all the persons who were the owners of the units (other than future development units) immediately before the cancellation of the plan.
 
-(4) A share referred to in subsection (3)(a) is to be in the proportion that the total of all the proposed ownership interests of the proposed principal units and proposed accessory units in the future development unit, assessed as required by [section 177(7)](#DLM1160803), bears to the total ownership interests of the balance of the development.
+(4) A share referred to in subsection (3)(a) is to be in the proportion that the total of all the proposed ownership interests of the proposed principal units and proposed accessory units in the future development unit (as reassessed if [section 177(7)(a)](#DLM1160803) applies) bears to the total ownership interests of the balance of the development.
 
 (5) As between themselves, the persons who are entitled to 1 undivided share in the relevant estates under subsection (3)(b) are entitled in shares proportional to what was, immediately before the cancellation of the plan, their ownership interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 182(4): amended, on 30 May 2017, by [section 43](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972176) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM2845407"></a>
 
 #### 183 Extinguishment of registered interests, etc
 
-(1) This section applies if an application is made under [section 177](#DLM1160803) and the Registrar has received a certificate from the body corporate that complies with the requirements of sections 177(6) and [216](#DLM1160854).
+(1) This section applies if an application is made under [section 177](#DLM1160803) and the Registrar has received a certificate or certificates from the body corporate that comply with the requirements of sections 177(6) and (7) and [216](#DLM1160854).
 
 (2) Every registered interest in, or caveat or notice of claim entered on the register over, any unit or the common property is extinguished.
 
 (3) Nothing in subsection (2) extinguishes an easement or covenant of a kind that will, under [section 180(2)(b) or (c)](#DLM2319285) or [181(2)(b)](#DLM2319286), continue after cancellation of the unit plan.
 
 (4) The Registrar must make the necessary entries on the register to give effect to the extinguishment under subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 183(1): replaced, on 30 May 2017, by [section 44](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972177) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160808"></a>
 
@@ -3402,19 +3697,33 @@ The cancellation of a unit plan is effected when the Registrar has entered the c
 - (a) the High Court has made a declaration under [section 188](#DLM1160813) authorising the cancellation of a unit plan; and
 - (b) all conditions and directions imposed or given by the High Court have been complied with.
 
-(2) Any applicant for the declaration or the applicant’s successor in title may, within 6 months after the date of the declaration, apply to the Registrar for cancellation of the plan.
+(2) Any applicant for the declaration or the applicant’s successor in title may apply to the Registrar for cancellation of the plan.
 
-(3) The application must be in the prescribed form, and must be accompanied by or have lodged in support of it a copy of every declaration or order made by the High Court under [section 188](#DLM1160813) in relation to the body corporate or unit plan.
+(3) The application—
+
+- (a) must be in the prescribed form; and
+- (b) must be accompanied by or have lodged in support of it a copy of every declaration or order made by the High Court under [section 188](#DLM1160813) in relation to the body corporate or unit plan; and
+- (c) must be accompanied by a certificate given by the applicant or the applicant’s successor in title certifying that all conditions and directions imposed or given by the High Court have been complied with.
 
 (4) If an application is made in accordance with subsection (3), the Registrar must cancel the plan.
 
 (5) The following provisions apply when an application is made to the Registrar under this section:
 
 - (a) a certificate must be given to the Registrar certifying as to the matters set out in paragraphs (a) to (c) of [section 177(6)](#DLM1160803), except to the extent that the High Court otherwise directs, either on that application or on any subsequent application:
-- (b) [sections 177(7)](#DLM1160803), [180](#DLM2319285), [181](#DLM2319286), [182](#DLM2319288), and [184](#DLM1160808), unless the High Court directs otherwise:
+- (aa) the application must be accompanied by a certificate from a registered valuer showing the ownership interests and proposed ownership interests (if any) reassessed for all the units in the unit title development, unless the High Court directs otherwise:
+- (b) [sections 180](#DLM2319285), [181](#DLM2319286), [182](#DLM2319288), and [184](#DLM1160808), unless the High Court directs otherwise:
 - (c) [sections 185](#DLM1160809) and [186](#DLM1160810).
 
 1972 No 15 [s 47(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 189(2): amended, on 30 May 2017, by [section 45(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972178) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 189(3): replaced, on 30 May 2017, by [section 45(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972178) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 189(5)(aa): inserted, on 30 May 2017, by [section 45(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972178) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 189(5)(b): amended, on 30 May 2017, by [section 45(4)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972178) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160818"></a>
 
@@ -3767,8 +4076,18 @@ For the purposes of this subpart, **designated resolution** means a resolution r
 - (g) covenants over common property and the variation or surrender of such covenants under [section 62](#DLM1160628):
 - (h) redevelopments requiring deposit of a new unit plan under [section 68](#DLM1160639):
 - (i) application of insurance money for purposes other than reinstatement of the unit title development under [section 136(4)](#DLM1160729):
-- (j) purchases of reversionary interests in leasehold land under [section 167(3)](#DLM1160789):
-- (k) cancellation of unit plans under [section 177](#DLM1160803).
+- (ia) variations of leases under [section 167(1)(a)](#DLM1160789):
+- (j) purchases of reversionary interests in leasehold land under [section 167(1)(c)](#DLM1160789):
+- (k) cancellation of unit plans under [section 177](#DLM1160803):
+- (l) not reassessing the ownership interests and proposed ownership interests (if any) before applying, under [section 177](#DLM1160803), for cancellation of a unit plan (*see* section 177(3)(b)(ii)).
+
+<details><summary>Amendment history</summary>
+
+- Section 212(ia): inserted, on 30 May 2017, by [section 46(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972179) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 212(j): amended, on 30 May 2017, by [section 46(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972179) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 212(l): inserted, on 30 May 2017, by [section 46(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972179) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160850"></a>
 
@@ -4042,6 +4361,48 @@ OIC (SR 2011/121) 2011-06-20
 
 Compiler for Weathertight Home Resolution Services Act 2006 — see section 220 for application dates. I have worked out that 15 months after this Act comes into force is 1 October 2012.
 
+<a id="DLM7277899"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 9B](#DLM7277423)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 30 May 2017, by [section 47](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972180) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
+
+<a id="DLM7278800"></a>
+
+## Part 1 Provisions relating to Regulatory Systems (Building and Housing) Amendment Act 2017
+
+<a id="DLM7278801"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**commencement date** means the date of commencement of [Part 2](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972119) of the Regulatory Systems (Building and Housing) Amendment Act 2017
+
+**regulations** means the [Unit Titles Regulations 2011](../../../secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md#DLM3695700).
+
+<a id="DLM7278806"></a>
+
+#### 2 Saving provision for existing notices requesting extraordinary general meeting
+
+(1) This clause applies to any notice that is given to the chairperson, in accordance with the requirements of [section 90(2)(a)](#DLM1160667) (including as modified and applied by [Schedule 2](#DLM2319310)), before the commencement date and in relation to which a meeting has not been held before the commencement date.
+
+(2) [Section 90(2)(a)](#DLM1160667) and any related regulations, in each case as in force immediately before the commencement date, continue to apply in relation to that notice despite the enactment of [Part 2](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972119) of the Regulatory Systems (Building and Housing) Amendment Act 2017.
+
+<a id="DLM7278807"></a>
+
+#### 3 Saving provision for existing High Court declarations authorising cancellation of unit plan
+
+(1) This clause applies to any declaration of the High Court that is made under [section 188](#DLM1160813) (including as applied by [section 165](#DLM1160787) and [Schedule 2](#DLM2319310)) before the commencement date and that authorises the cancellation of a unit plan.
+
+(2) [Section 189](#DLM1160814) and any related regulations, in each case as in force immediately before the commencement date, continue to apply in relation to that declaration despite the enactment of [Part 2](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972119) of the Regulatory Systems (Building and Housing) Amendment Act 2017.
+
 <a id="DLM1160867"></a>
 
 ## Schedule 1 Illustrative examples of unit title developments
@@ -4092,8 +4453,6 @@ Subsection (1): insert in their appropriate alphabetical order:
 
 #### Section 65
 
-Subsection (1)(b): omit “The owners of the units” and substitute “At least 75% of the timeshare owners of the timeshare units”.
-
 Subsection (2): omit “The owners of the units” and substitute “At least 75% of the timeshare owners of the timeshare units”.
 
 Subsection (4): omit “the unit owners” and substitute “at least 75% of the timeshare owners of the timeshare units”.
@@ -4122,24 +4481,20 @@ Insert after section 84:
 >   - (i) any part of the timeshare resort, its facilities, or services; and
 >   - (ii) any part of the timeshare units or their contents.
 
-<a id="DLM2319326"></a>
+<a id="DLM7278835"></a>
 
-#### Section 90
+#### Section 89A
 
-Omit this section and substitute the following section:
+Omit and substitute:
 
-> #### 90 Who may call general meetings
+> #### 89A When extraordinary general meeting is required
 >
-> (1) An annual general meeting of a body corporate must be called by the chairperson in accordance with the regulations.
+> An extraordinary general meeting must be held in accordance with the regulations if the chairperson receives a notice that—
 >
-> (2) An extraordinary general meeting of a body corporate—
->
-> - (a) must be called by the chairperson in accordance with the regulations if a notice asking for an extraordinary general meeting to consider and decide motions proposed in the notice is,—
->   - (i) in the case of—
->     - (A) a timeshare resort comprising both timeshare units and principal units that are not timeshare units, signed by or for not less than 20% of the timeshare owners and signed by or for the unit owners of not less than 20% of the non-timeshare units; or
->     - (B) a timeshare resort comprising timeshare units only, signed by or for the timeshare unit owners of not less than 20% of the timeshare units; and
->   - (ii) given to the chairperson; or
-> - (b) may be called at any other time by the chairperson or the body corporate committee in accordance with the regulations.
+> - (a) asks for an extraordinary general meeting to consider and decide motions proposed in the notice; and
+> - (b) in the case of—
+>   - (i) a timeshare resort comprising both timeshare units and principal units that are not timeshare units, is signed by or for not less than 20% of the timeshare owners and by or for the unit owners of not less than 20% of the non-timeshare units; or
+>   - (ii) a timeshare resort comprising timeshare units only, is signed by or for the timeshare unit owners of not less than 20% of the timeshare units.
 
 <a id="DLM2319328"></a>
 
@@ -4247,6 +4602,14 @@ Omit and substitute:
 > #### 119 Capital improvement fund
 >
 > A body corporate of a timeshare resort must establish a capital improvement fund to provide for costs referred to in section 84A(c).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 30 May 2017, by [section 48(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972181) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Schedule 2: amended, on 30 May 2017, by [section 48(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972181) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Schedule 2: amended, on 30 May 2017, by [section 48(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972181) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM1160874"></a>
 
@@ -4454,6 +4817,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11): [Part 2](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972119)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
