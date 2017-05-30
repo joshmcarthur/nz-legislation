@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2017-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2017
+**Version as at:** 30 May 2017
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -925,9 +925,7 @@ The explanatory note of an Order in Council made under [section 30(2)](#DLM11426
 - (a) in the case of a person who has resided in New Zealand for 20 or more years since turning 20 years, the base rate:
 - (b) in the case of a person who has resided in New Zealand for 10 or more years but fewer than 20 years since turning 20 years, an amount calculated using the following formula:
 
-  |  |
-  | --- |
-  | a × b<br>20 |
+  a × b ÷ 20
 
   *where—*
 
@@ -1135,11 +1133,15 @@ The Fund is the property of the Crown.
 
 The required annual capital contribution for each financial year is—
 
-|  |  |  |
-| --- | --- | --- |
-|  | a | × that year’s GDP − b |
-|  | 100 |  |
-| where—<br>- (a) is the percentage of that year’s GDP that, if the same percentage of the GDP that is projected for each of the next 40 years were contributed (by way of either or both of annual required capital contributions and annual expense payments under [section 45](#DLM114804)) each year for the next 40 years, would be just sufficient, taking into account the Fund balance at the start of that year and projected Fund investment income over the next 40 years, to enable the Fund to meet the expected net cost of the New Zealand superannuation entitlements payable out of the Fund over the next 40 years<br>- (GDP) is the projected annual gross domestic product of New Zealand<br>- (b) is the expected net cost of the New Zealand superannuation entitlements payable out of the Fund in the year<br>- (net cost) is the cost of New Zealand superannuation entitlements net of any amount of tax deducted or withheld, or required to be deducted or withheld under the PAYE rules in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)<br>- (next 40 years) means the financial year for which the required annual capital contribution is being calculated plus each of the following 39 financial years. |  |  |
+a ÷ 100 × that year’s GDP − b
+
+where—
+
+- (a) is the percentage of that year’s GDP that, if the same percentage of the GDP that is projected for each of the next 40 years were contributed (by way of either or both of annual required capital contributions and annual expense payments under [section 45](#DLM114804)) each year for the next 40 years, would be just sufficient, taking into account the Fund balance at the start of that year and projected Fund investment income over the next 40 years, to enable the Fund to meet the expected net cost of the New Zealand superannuation entitlements payable out of the Fund over the next 40 years
+- (GDP) is the projected annual gross domestic product of New Zealand
+- (b) is the expected net cost of the New Zealand superannuation entitlements payable out of the Fund in the year
+- (net cost) is the cost of New Zealand superannuation entitlements net of any amount of tax deducted or withheld, or required to be deducted or withheld under the PAYE rules in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
+- (next 40 years) means the financial year for which the required annual capital contribution is being calculated plus each of the following 39 financial years.
 
 <details><summary>Amendment history</summary>
 
@@ -1856,15 +1858,21 @@ The functions of the Commissioner are as follows:
 - (b) to monitor the effects of retirement income policies that are being implemented in New Zealand:
 - (c) to review the retirement income policies being implemented by the Government and to report to the Minister by 31 December 2007 and at 3-yearly intervals thereafter, in accordance with [section 84](#DLM114891):
 - (d) to advise on retirement income issues, when requested to do so by the Minister:
+- (da) to promote education, and publish information, about financial matters to assist individuals to make financial decisions confidently and informedly:
+- (db) to advise on financial capability issues, when requested to do so by the Minister:
 - (e) to monitor the effectiveness of persons (whether referred to as ombudsmen or by any other term) who have been appointed (other than under statutory authority) to consider complaints and disputes about savings and investments; and to consider any issues addressed to the Commissioner by any such person and, if appropriate, to make recommendations to any person:
 - (f) to collect and publish information for the purpose of enabling the fulfilment of any of the functions referred to in this section:
-- (g) to perform such other functions as are conferred on the Commissioner by this Act or any other enactment.
+- (g) to perform such other functions as are conferred on the Commissioner by this Act or any other enactment:
+- (h) to perform any additional function that the Minister directs under [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
 
 1993 No 148 s 6
 
 <details><summary>Amendment history</summary>
 
 - Section 83: added, on 21 April 2005, by [section 7](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346478) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 83(da): inserted, on 30 May 2017, by [section 124(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971839) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 83(db): inserted, on 30 May 2017, by [section 124(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971839) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 83(h): inserted, on 30 May 2017, by [section 124(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971839) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -3108,6 +3116,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 11](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971836)
 
 Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): [clauses 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md)
 
