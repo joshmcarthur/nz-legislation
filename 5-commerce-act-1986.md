@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 28 April 1986
 
@@ -436,13 +436,13 @@ Neither the Crown nor a body corporate that is an instrument of the Crown in res
 
 #### 6C Application of Evidence Amendment Act 1980
 
-Nothing in the Evidence Amendment Act 1980 applies in relation to the application of section 46A of the Trade Practices Act 1974 of the Parliament of the Commonwealth of Australia or Parts VI and XII of that Act in so far as they relate to a contravention of that section.
-
 <details><summary>Amendment history</summary>
 
-- Section 6C: inserted, on 1 July 1990, by [section 6](../1990/41-commerce-amendment-act-1990.md#DLM210458) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 6C: repealed, on 30 May 2017, by [section 9](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971640) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM87968"></a>
 
@@ -5642,7 +5642,9 @@ In accordance with this Part, the District Court shall hear and determine procee
 
 #### 77 Additional lay members of High Court for purposes of appellate jurisdiction in respect of Commission determinations
 
-(1) For the purposes of the exercise by the court of its jurisdiction and powers under this Part, there shall be lay members of the court who shall be persons appointed from time to time by the Governor-General.
+(1) This section applies for the purposes of the exercise by the court of its jurisdiction and powers under [sections 91 to 97](#DLM89498).
+
+(1A) There are to be lay members of the court appointed from time to time by the Governor-General.
 
 (2) No person shall be appointed as a lay member of the court unless, in the opinion of the Governor-General, that person is qualified for appointment by virtue of that person's knowledge or experience in industry, commerce, economics, law, or accountancy.
 
@@ -5681,7 +5683,8 @@ In accordance with this Part, the District Court shall hear and determine procee
 
 <details><summary>Amendment history</summary>
 
-- Section 77(1): amended, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 77(1): replaced, on 30 May 2017, by [section 11](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971647) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 77(1A): inserted, on 30 May 2017, by [section 11](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971647) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 77(2): amended, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 - Section 77(3): amended, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
 - Section 77(5): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
@@ -7991,6 +7994,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 2](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971637)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
