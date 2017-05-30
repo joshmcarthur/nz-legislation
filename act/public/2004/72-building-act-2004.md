@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 24 August 2004
 
@@ -800,7 +800,7 @@ Under this Act, the chief executive—
   - (i) the territorial authority is also a building consent authority; and
   - (ii) an owner applies to the territorial authority for a building consent; and
 - (b) issues project information memoranda; and
-- (c) grants exemptions under [Schedule 1](#DLM5770963); and
+- (c) grants exemptions under [clause 2](#DLM5770967) of Schedule 1; and
 - (d) grants waivers and modifications of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576); and
 - (e) issues certificates of acceptance; and
 - (f) issues and amends compliance schedules; and
@@ -817,6 +817,7 @@ Under this Act, the chief executive—
 
 <details><summary>Amendment history</summary>
 
+- Section 12(2)(c): amended, on 30 May 2017, by [section 4](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972115) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 12(2)(ja): inserted, on 1 January 2017, by [section 8](../2016/71-building-pools-amendment-act-2016.md#DLM6817310) of the Building (Pools) Amendment Act 2016 (2016 No 71).
 
 </details>
@@ -3129,12 +3130,8 @@ If a building consent authority refuses to issue a code compliance certificate, 
   - (i) the work was done by the owner or any predecessor in title of the owner; and
   - (ii) a building consent was required for the work but not obtained; or
 - (b) if [section 42](#DLM306378) (which relates to building work that had to be carried out urgently) applies; or
-- (c) if subsections (3) and (4) of [section 91](#DLM306847) (which apply if a building consent authority that is not a territorial authority or a regional authority is unable or refuses to issue a code compliance certificate in relation to building work for which it granted a building consent) apply; or
-- (d) if—
-  - (i) the work affects premises to which [section 362A](#DLM308697) applies; and
-  - (ii) a building consent for the work was obtained before 31 March 2005; and
-  - (iii) the territorial authority is unable or refuses to issue a code compliance certificate for the work; and
-  - (iv) the application for the certificate of acceptance was made before 31 March 2010.
+- (c) if subsections (3) and (4) of [section 91](#DLM306847) (which apply if a building consent authority that is not a territorial authority or a regional authority is unable or refuses to issue a code compliance certificate in relation to building work for which it granted a building consent) apply.
+- (d) *\[Repealed\]*
 
 (2) A territorial authority may issue a certificate of acceptance only if it is satisfied, to the best of its knowledge and belief and on reasonable grounds, that, insofar as it could ascertain, the building work complies with the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576).
 
@@ -3146,6 +3143,8 @@ If a building consent authority refuses to issue a code compliance certificate, 
 <details><summary>Amendment history</summary>
 
 - Section 96(1): replaced, on 14 April 2005, by [section 10](../2005/31-building-amendment-act-2005.md#DLM340857) of the Building Amendment Act 2005 (2005 No 31).
+- Section 96(1)(c): amended, on 30 May 2017, by [section 5(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972116) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 96(1)(d): repealed, on 30 May 2017, by [section 5(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972116) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 
 </details>
 
@@ -5402,7 +5401,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 
 - (a) any waiver or modification of the [building code](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md#DLM162576) under [section 67](#DLM306812):
 - (b) a certificate of acceptance under [section 96](#DLM306854):
-- (c) an exemption from building consent requirements under paragraph (k) of [Schedule 1](#DLM5770963):
+- (c) an exemption from building consent requirements under [clause 2](#DLM5770967) of Schedule 1:
 - (d) an amendment to a compliance schedule under [section 106](#DLM306867), [107](#DLM306868), or [109](#DLM306871):
 - (e) a notice to fix:
 - (f) [sections 112](#DLM306875), [113](#DLM306877), [115](#DLM306880), and [116](#DLM306882) (which relate to alterations to, or changes in the use of, a building) and [124](#DLM307300) and [129](#DLM307305) (which relate to dangerous, earthquake-prone, and insanitary buildings):
@@ -5416,6 +5415,7 @@ In [sections 177 to 190](#DLM307374), **party**, in relation to a determination,
 <details><summary>Amendment history</summary>
 
 - Section 177: replaced, on 7 July 2010, by [section 4](../2010/50-building-amendment-act-2010.md#DLM3040005) of the Building Amendment Act 2010 (2010 No 50).
+- Section 177(3)(c): amended, on 30 May 2017, by [section 6](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972117) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 
 </details>
 
@@ -12664,6 +12664,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11): [Part 1](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972112)
 
 Building (Pools) Amendment Act 2016 (2016 No 71): [Part 1](../2016/71-building-pools-amendment-act-2016.md#DLM6581304)
 
