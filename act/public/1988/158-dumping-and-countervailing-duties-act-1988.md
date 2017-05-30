@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Dumping and Countervailing Duties Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/158/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/158/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 30 May 2017
 
 **Assent:** 29 November 1988
 
@@ -649,19 +649,16 @@ whichever is the later, unless, at that date, the goods are subject to review un
 
 #### 14AA Temporary suspension of anti-dumping duties on residential building material
 
-(1) In this section, **specified period** means the period beginning on 1 June 2014 and ending on the close of 31 May 2017.
+(1) In this section, **specified period** means the period beginning on 1 June 2014 and ending on the close of 30 June 2019.
 
 (2) During the specified period,—
 
 - (a) no new anti-dumping duty may be imposed under [section 14(1)](#DLM138348) or [16(1) or (2)](#DLM138364) on any residential building material:
-- (b) existing anti-dumping duties on the following items are suspended:
-  - (i) standard plasterboard from Thailand:
-  - (ii) reinforcing steel bar and coil from Thailand:
-  - (iii) wire nails from the People’s Republic of China.
+- (b) existing anti-dumping duties on standard plasterboard from Thailand are suspended.
 
-(3) If the Minister notifies a rate or amount of anti-dumping duty on any residential building material during the specified period, the new duty is imposed and takes effect on and from 1 June 2017.
+(3) If the Minister notifies a rate or amount of anti-dumping duty on any residential building material during the specified period, the new duty is imposed and takes effect on and from 1 July 2019.
 
-(4) If the Minister varies the rate or amount of any existing anti-dumping duty on any residential building material during the specified period, the new rate takes effect on and from 1 June 2017.
+(4) If the Minister varies the rate or amount of any existing anti-dumping duty on any residential building material during the specified period, the new rate takes effect on and from 1 July 2019.
 
 (5) To avoid doubt,—
 
@@ -671,6 +668,10 @@ whichever is the later, unless, at that date, the goods are subject to review un
 <details><summary>Amendment history</summary>
 
 - Section 14AA: inserted, on 20 May 2014, by [section 5](../2014/31-dumping-and-countervailing-duties-amendment-act-2014.md#DLM6111819) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
+- Section 14AA(1): amended on 30 May 2017, by [section 16(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863086) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 14AA(2)(b): replaced on 30 May 2017, by [section 16(3)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863086) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 14AA(3): amended on 30 May 2017, by [section 16(4)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863086) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
+- Section 14AA(4): amended on 30 May 2017, by [section 16(4)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863086) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 
 </details>
 
@@ -939,6 +940,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863002) (2017 No 21)
 
 [Dumping and Countervailing Duties Amendment Act 2014](../2014/31-dumping-and-countervailing-duties-amendment-act-2014.md#DLM6111800) (2014 No 31)
 
