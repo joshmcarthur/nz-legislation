@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 17 September 1965
 
@@ -156,6 +156,18 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(2): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2(4): repealed, on 20 November 1989, by section 2(1) of the Building Societies Amendment Act 1989 (1989 No 111).
+
+</details>
+
+<a id="DLM7275501"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM7275508) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 30 May 2017, by [section 4](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138501) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
 
@@ -2452,7 +2464,15 @@ Building Societies Act 1962 s 87 (UK)
 
 provided that a society need not make a return under this subsection in the financial year in which it is incorporated.
 
-(2) The annual return shall contain such information and be in such form as may be prescribed, and must be signed by 2 of the directors and by the manager or secretary of the society.
+(2) The annual return shall contain such information and be in such form as may be prescribed.
+
+(2A) The annual return must be signed by—
+
+- (a) the manager or secretary of the society; and
+- (b) a second person who is authorised to sign by the directors of the society and who is any of the following:
+  - (i) a director of the society:
+  - (ii) a qualified statutory accountant (as defined in [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013):
+  - (iii) a lawyer (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006).
 
 (3) *\[Repealed\]*
 
@@ -2463,7 +2483,8 @@ provided that a society need not make a return under this subsection in the fina
 <details><summary>Amendment history</summary>
 
 - Section 103(1): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
-- Section 103(2): amended, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 103(2): amended, on 30 May 2017, by [section 5(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971635) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 103(2A): inserted, on 30 May 2017, by [section 5(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971635) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 103(3): repealed, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 </details>
@@ -2472,41 +2493,13 @@ provided that a society need not make a return under this subsection in the fina
 
 #### 104 Annual return to disclose loans or other investments to certain officers or companies
 
-(1) The annual return shall also contain particulars showing the amount of any loans or other investments made by the society during the relevant financial year—
-
-- (a) to any director or the manager or secretary of the society; or
-- (b) to any person who, after the making of the loan or other investment, became a director or the manager or secretary of the society; or
-- (c) to a company or other body corporate in which, when the loan or other investment was made, or at any later time in the relevant financial year, a director or manager or secretary of the society held (either directly or through a nominee),—
-  - (i) in the case of a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), shares on which the amount paid under the constitution of the company or under the terms of issue exceeded 2.5% of the amount paid on the issued shares of the company under the constitution or under the terms of issue; or
-  - (ii) in the case of any other body corporate, shares or other equity instruments on which the amount paid under the terms of issue exceeded 2.5% of the amount paid on the issue of all shares and equity instruments of the body corporate; or
-- (d) to a company or other body corporate of which, when the loan or other investment was made, or at any later time in the relevant financial year, a director or the manager or secretary of the society was a director, general manager, secretary, or other similar officer.
-
-(2) *\[Repealed\]*
-
-(3) It shall be the duty of every director and of the manager and the secretary of a society to give notice in writing to the society of such matters relating to his or her employment by or other interest in any company or other body corporate as may be necessary for the purposes of subsection (1); and, subject to subsection (4), a person who fails to comply with this subsection commits an offence against this Act.
-
-(4) In any proceedings against a person in respect of an offence against subsection (3), it shall be a defence to prove that at the time of the alleged offence he or she did not know that the society had made a loan or other investment to the body corporate in question, and that at that time reasonable arrangements were in operation to bring to his or her notice any loan or other investment made by the society to any body corporate.
-
-(5) If the requirements of subsection (1) are not complied with, it shall be the duty of the society's auditors to include in their report, so far as they are reasonably able to do so, a statement giving the required particulars.
-
-(6) In this section, the expression **the relevant financial year** means the financial year to which the annual return relates.
-
-Building Societies Act 1962 s 89 (UK)
-
 <details><summary>Amendment history</summary>
 
-- Section 104 heading: amended, on 1 September 1987, by [section 38](../1987/175-building-societies-amendment-act-1987.md#DLM124102) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 104(1): amended, on 1 September 1987, by [section 38](../1987/175-building-societies-amendment-act-1987.md#DLM124102) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 104(1)(b): amended, on 1 September 1987, by [section 38](../1987/175-building-societies-amendment-act-1987.md#DLM124102) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 104(1)(c): replaced, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 104(1)(c)(i): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 104(1)(c)(ii): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 104(1)(d): amended, on 1 September 1987, by [section 38](../1987/175-building-societies-amendment-act-1987.md#DLM124102) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 104(2): repealed, on 1 September 1987, by [section 23(1)](../1987/175-building-societies-amendment-act-1987.md#DLM123687) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 104(4): amended, on 1 September 1987, by [section 38](../1987/175-building-societies-amendment-act-1987.md#DLM124102) of the Building Societies Amendment Act 1987 (1987 No 175).
-- Section 104(5): amended, on 1 September 1987, by [section 23(2)](../1987/175-building-societies-amendment-act-1987.md#DLM123687) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 104: repealed, on 30 May 2017, by [section 6](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971636) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM372088"></a>
 
@@ -3949,6 +3942,31 @@ Building Societies Act 1962 s 132(2) (UK)
 
 </details>
 
+<a id="DLM7275508"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#DLM7275501)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 30 May 2017, by [section 7](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138503) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+
+</details>
+
+<a id="DLM7275509"></a>
+
+## Part 1 Provisions relating to Regulatory Systems (Commercial Matters) Amendment Act 2017
+
+<a id="DLM7275510"></a>
+
+#### 1 Annual returns
+
+This Act, as amended by [sections 5](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971635) and [6](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971636) of the Regulatory Systems (Commercial Matters) Amendment Act 2017, applies to a society in relation to annual returns relating to its affairs for the following financial years:
+
+- (a) a financial year that commenced before, but ends on or after, the commencement of this clause:
+- (b) financial years that commence on or after the commencement of this clause.
+
 <a id="DLM372512"></a>
 
 ## Schedule 1 Standard rules for meetings
@@ -4242,6 +4260,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 1](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971632)
 
 [Building Societies Amendment Act 2016](../2016/55-building-societies-amendment-act-2016.md#DLM6943902) (2016 No 55)
 
