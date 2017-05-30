@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 27 September 2008
 
@@ -3829,6 +3829,8 @@ The disciplinary committee's notice of complaint to the financial adviser concer
 
 (4) No fine may be imposed under subsection (3)(g) in relation to an act or omission that constitutes an offence for which A has been convicted by a court.
 
+(4A) A fine imposed under subsection (3)(g) is recoverable in any court as a debt due to the FMA.
+
 (5) In any case to which subsection (2) applies, the disciplinary committee may order that A must pay costs and expenses of, and incidental to, the investigation by the FMA and the disciplinary committee’s proceeding.
 
 (6) The disciplinary committee may publicly notify the action in any way that it thinks fit.
@@ -3840,6 +3842,7 @@ The disciplinary committee's notice of complaint to the financial adviser concer
 - Section 101(3)(a): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 101(3)(b): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 101(3)(c): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 101(4A): inserted, on 30 May 2017, by [section 43](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971699) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 101(5): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -5886,6 +5889,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [section 43](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971699)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
