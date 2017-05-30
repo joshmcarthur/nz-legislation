@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 May 2017
 
 **Assent:** 29 September 2008
 
@@ -690,9 +690,12 @@ The FMA may give a direction under [section 15B](#DLM6197831) in relation to an 
 
 - (a) is no longer qualified to be registered in accordance with [section 13](#DLM1109510); or
 - (aa) has failed to notify the Registrar of the name, business address, and membership number, as required by [section 16(1)(ab)](#DLM1109514); or
+- (ab) is required by [section 48](#DLM1585427) to be a member of an approved dispute resolution scheme but is not a member of any such scheme as required; or
 - (b) is not in the business of providing a financial service (at any time after the expiry of 3 months after registration); or
 - (c) has been registered because of a false or misleading representation or omission; or
 - (d) has proffered an application fee or annual confirmation fee or levy that has subsequently been dishonoured, declined, or reversed.
+
+(1AA) Subsection (1)(ab) does not apply in respect of any time before the end of the period of 10 working days referred to in [section 16(1)(ab)](#DLM1109514).
 
 (1A) The Registrar may, if the Registrar considers it necessary or desirable after taking into account [section 18A](#DLM6197864), refer consideration of whether a financial service provider should be deregistered to the FMA for the FMA's direction.
 
@@ -705,8 +708,10 @@ The FMA may give a direction under [section 15B](#DLM6197831) in relation to an 
 <details><summary>Amendment history</summary>
 
 - Section 18(1)(aa): inserted, on 1 July 2014, by [section 18(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109837) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
+- Section 18(1)(ab): inserted, on 30 May 2017, by [section 100(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971804) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 18(1)(b): replaced, on 1 July 2010, by [section 17(1)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053654) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 18(1)(d): amended, on 1 July 2010, by [section 17(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053654) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 18(1AA): inserted, on 30 May 2017, by [section 100(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971804) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 18(1A): inserted, on 1 July 2014, by [section 18(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109837) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 18(1B): inserted, on 1 July 2014, by [section 18(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109837) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 
@@ -2347,6 +2352,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [section 100](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971804)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
