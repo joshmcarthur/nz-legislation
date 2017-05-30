@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 30 May 2017
 
 **Assent:** 18 April 2011
 
@@ -198,7 +198,7 @@ The FMA's main objective is to promote and facilitate the development of fair, e
   - (v) stating whether or not, or in what circumstances, the FMA intends to take or not take action over a particular state of affairs or particular conduct (for example, to give a person some level of certainty that the FMA will take no further action in relation to a matter):
 - (b) to perform and exercise the functions, powers, and duties conferred or imposed on it by or under the financial markets legislation and any other enactments:
 - (c) to monitor compliance with, investigate conduct that constitutes or may constitute a contravention or an involvement in a contravention of, and enforce—
-  - (i) the Acts referred to in [Part 1](#DLM3232236) of Schedule 1 (and the enactments made under those Acts); and
+  - (i) the Acts referred to in [Part 1](#DLM6330252) of Schedule 1 (and the enactments made under those Acts); and
   - (ii) the Acts referred to in [Part 2](#DLM3232237) of Schedule 1 (and the enactments made under those Acts) to the extent that those Acts or other enactments apply, or otherwise relate, to financial markets participants:
 - (d) to monitor, and conduct inquiries and investigations into any matter relating to, financial markets or the activities of financial markets participants or of other persons engaged in conduct relating to those markets:
 - (e) to keep under review the law and practices relating to financial markets, financial markets participants, and other persons engaged in conduct relating to those markets:
@@ -1743,12 +1743,15 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989
 
+[Secret Commissions Act 1910](../1910/40-secret-commissions-act-1910.md#DLM177642)
+
 [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179)
 
 [Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 30 May 2017, by [section 45](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971703) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Schedule 1 Part 2: amended, on 1 December 2014, by [section 72(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561326) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 Part 2: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
@@ -1792,8 +1795,6 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 > - (da) the Financial Markets Authority Act 2011:
 
-.
-
 <a id="DLM3232292"></a>
 
 #### [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) (1965 No 22)
@@ -1801,8 +1802,6 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 [Section 2(1)](../1965/22-building-societies-act-1965.md#DLM367774): insert in its appropriate alphabetical order:
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 [Section 9C(2)(c)](../1965/22-building-societies-act-1965.md#DLM371369): omit “Registrar” and substitute “FMA”.
 
@@ -1860,8 +1859,6 @@ Heading to [section 122D](../1965/22-building-societies-act-1965.md#DLM372383): 
 >
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 [Section 239L(1)](../1993/105-companies-act-1993.md#DLM321505): insert “the FMA (if the company is a financial markets participant),” after “liquidation),”.
 
 [Section 239R(1)(a)](../1993/105-companies-act-1993.md#DLM321512): insert “the FMA (if the company is a financial markets participant),” after “liquidation),”.
@@ -1874,13 +1871,9 @@ Heading to [section 122D](../1965/22-building-societies-act-1965.md#DLM372383): 
 
 > - (ba) the FMA (if the company is a financial markets participant); or
 
-.
-
 [Section 239ADO(4)](../1993/105-companies-act-1993.md#DLM321627): insert after paragraph (d):
 
 > - (da) the FMA (if the company is a financial markets participant); or
-
-.
 
 [Section 239ADP(1)](../1993/105-companies-act-1993.md#DLM321628): repeal and substitute:
 
@@ -1890,21 +1883,15 @@ Heading to [section 122D](../1965/22-building-societies-act-1965.md#DLM372383): 
 
 > - (ba) if the company is a financial markets participant, the FMA; or
 
-.
-
 [Section 241(2)(c)](../1993/105-companies-act-1993.md#DLM321678): insert after subparagraph (v):
 
 > - (va) if the company is a financial markets participant, the FMA; or
-
-.
 
 [Section 241(2)(c)(vii)](../1993/105-companies-act-1993.md#DLM321678): omit “in the case of ” and substitute “if the company is”.
 
 [Section 250(2)](../1993/105-companies-act-1993.md#DLM321699): insert after paragraph (e):
 
 > - (ea) if the company is a financial markets participant, the FMA; or
-
-.
 
 New section 258B: insert after [section 258A](../1993/105-companies-act-1993.md#DLM321916):
 
@@ -1973,8 +1960,6 @@ Long Title: insert “**and the Financial Markets Authority**” after “**Regi
 [Section 2(1)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144269): insert in its appropriate alphabetical order:
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 [Section 5(2)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144295): omit “Securities Commission” and substitute “FMA”.
 
@@ -2095,8 +2080,6 @@ Definition of **Commission** in [section 5](https://github.com/joshmcarthur/nz-l
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 [Section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md): repeal.
 
 [Section 59(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md): repeal and substitute:
@@ -2127,13 +2110,9 @@ New section 113A: insert after [section 113](https://github.com/joshmcarthur/nz-
 
 > - (ba) the person has been convicted of an offence against section 51 or 61 of the Financial Markets Authority Act 2011; or
 
-.
-
 [Section 137F(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md): repeal and substitute:
 
 > - (a) an investigation is being carried out under the Financial Markets Authority Act 2011 in relation to an act or omission by a person, being an act or omission that constitutes or may constitute a contravention of this Act; or
-
-.
 
 [Section 137O(1)(c) and (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md): repeal and substitute:
 
@@ -2158,8 +2137,6 @@ Heading above [section 152](https://github.com/joshmcarthur/nz-legislation/blob/
 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md): insert in its appropriate alphabetical order:
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 [Section 4(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md): omit “exemption granted by the Securities Commission pursuant to section 5 of the Securities Act 1978” and substitute “exemption granted by the FMA or the Securities Commission under the Securities Act 1978”.
 
@@ -2278,8 +2255,6 @@ Heading to [section 7](../1982/118-friendly-societies-and-credit-unions-act-1982
 > - (a) a person who is a Fellow of the New Zealand Society of Actuaries Incorporated; or
 > - (b) a person whom the Authority considers to have an equivalent professional qualification
 
-.
-
 [Section 15E(6)](../1956/47-superannuation-act-1956.md#DLM446300): omit “Government Actuary” and substitute “Authority, after receiving advice from an actuary,”.
 
 [Section 33(1A)](../1956/47-superannuation-act-1956.md#DLM446508): omit “Government Actuary” and substitute “Authority, after receiving advice from an actuary,”.
@@ -2324,8 +2299,6 @@ Heading to [section 7](../1982/118-friendly-societies-and-credit-unions-act-1982
 > - (a) a person who is a Fellow of the New Zealand Society of Actuaries Incorporated; or
 > - (b) a person whom the Commission or the Complaints Division, as the case may be, considers to have an equivalent professional qualification
 
-.
-
 [Section 48(2)(b)](../1993/82-human-rights-act-1993.md#DLM304626): omit “the Government Actuary” and substitute “an actuary”.
 
 [Section 70(6)(b)](../1993/82-human-rights-act-1993.md#DLM304664): omit “the Government Actuary” and substitute “an actuary”.
@@ -2347,8 +2320,6 @@ Heading to [section 7](../1982/118-friendly-societies-and-credit-unions-act-1982
 [Section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575): insert in its appropriate alphabetical order:
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 Definition of **complying superannuation fund** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575): omit “by the Government Actuary”.
 
@@ -2373,8 +2344,6 @@ Definition of **Government Actuary** in [section 4(1)](../2006/40-kiwisaver-act-
 [Section 4(1)](../2006/40-kiwisaver-act-2006.md#DLM378380): insert in its appropriate alphabetical order:
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 [Section 30(1)](../2006/40-kiwisaver-act-2006.md#DLM378868): omit “Government Actuary” and substitute “FMA”.
 
@@ -2530,8 +2499,6 @@ Definition of **Government Actuary** in [section 2](../1990/126-national-provide
 > - (a) a person who is a Fellow of the New Zealand Society of Actuaries Incorporated; or
 > - (b) a person whom the Board considers to have an equivalent professional qualification
 
-.
-
 [Section 44(4)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226045): omit “and (in the case of the Minister) taking advice from the Government Actuary,”.
 
 <a id="DLM3232360"></a>
@@ -2550,8 +2517,6 @@ Definition of **Government Actuary** in [section 2](../1990/126-national-provide
 
 > Financial Markets Authority
 
-.
-
 Item relating to Securities Commission in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921): omit.
 
 <a id="DLM3232362"></a>
@@ -2561,8 +2526,6 @@ Item relating to Securities Commission in [Schedule 1](../1982/156-official-info
 [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1: insert in its appropriate alphabetical order:
 
 > Financial Markets Authority
-
-.
 
 Item relating to Securities Commission in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1: omit.
 
@@ -2586,8 +2549,6 @@ Item relating to Securities Commission in [Part 2](../1975/9-ombudsmen-act-1975.
 
 > The members and associate members of the Financial Markets Authority
 
-.
-
 Item relating to Securities Commission in [Schedule 4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452): omit.
 
 <a id="DLM3232364"></a>
@@ -2597,8 +2558,6 @@ Item relating to Securities Commission in [Schedule 4](../1977/110-higher-salari
 [Section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1608215): insert in its appropriate alphabetical order:
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 [Section 81A(1)(a)(i)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200396): omit “Securities Commission” and substitute “FMA”.
 
@@ -2627,8 +2586,6 @@ Definition of **Commission** in [section 2(1)](https://github.com/joshmcarthur/n
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 [Section 36ZO(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md): repeal and substitute:
 
 > (4) The direction is subject to appeal only in accordance with section 47A.
@@ -2636,8 +2593,6 @@ Definition of **Commission** in [section 2(1)](https://github.com/joshmcarthur/n
 [Section 36ZT(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md): repeal and substitute:
 
 > - (b) must, after the direction is given, give each of those persons or the person's representative an opportunity to make written submissions and to be heard on the matter; and
-
-.
 
 [Section 42F(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) to (f): repeal and substitute:
 
@@ -2675,8 +2630,6 @@ Definition of **Government Actuary** in [section 2(1)](https://github.com/joshmc
 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md): insert in its appropriate alphabetical order:
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 [Section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md): omit “Government Actuary shall” and substitute “FMA must”.
 
@@ -2734,8 +2687,6 @@ Definition of **Securities Commission** in [section 2(1)](../1993/107-takeovers-
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 [Sections 15A](../1993/107-takeovers-act-1993.md#DLM325840) and [15B](../1993/107-takeovers-act-1993.md#DLM325842): repeal and substitute:
 
 > #### 15A Sharing of information and documents with FMA
@@ -2768,8 +2719,6 @@ Definition of **Securities Commission** in [section 2(1)](../1993/107-takeovers-
 
 > - (a) this Act, the Financial Markets Authority Act 2011, or any of the Acts listed in Schedule 1 of that Act:
 
-.
-
 [Section 31C(1)(b)](../1993/107-takeovers-act-1993.md#DLM326101): omit “other Act” and substitute “enactments other than those referred to in paragraph (a)”.
 
 [Section 31C(4)](../1993/107-takeovers-act-1993.md#DLM326101): omit “section 69N of the Securities Act 1978” and substitute “section 44 of the Financial Markets Authority Act 2011”.
@@ -2777,8 +2726,6 @@ Definition of **Securities Commission** in [section 2(1)](../1993/107-takeovers-
 [Section 31E(b)](../1993/107-takeovers-act-1993.md#DLM326108): repeal and substitute:
 
 > - (b) for the purposes of this Act, the Financial Markets Authority Act 2011, or any of the Acts listed in Schedule 1 of that Act; or
-
-.
 
 <a id="DLM3232387"></a>
 
@@ -2788,16 +2735,12 @@ Definition of **Securities Commission** in [section 2(1)](../1993/107-takeovers-
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
-.
-
 [Section 81(4)(r)](../1994/166-tax-administration-act-1994.md#DLM352409): repeal and substitute:
 
 > - (r) communicating to the FMA the following information, provided that the Commissioner considers it not undesirable to disclose the information and the information is reasonably necessary to enable the FMA to perform its duties or functions or exercise its powers:
 >   - (i) individual or aggregate information relating to a member of a KiwiSaver scheme or a complying superannuation fund (as those terms are defined in section 4(1) of the KiwiSaver Act 2006):
 >   - (ii) individual or aggregate information relating to a KiwiSaver scheme or a complying superannuation fund:
 >   - (iii) information arising from the performance of the Commissioner's duties or functions, or the exercise of the Commissioner's powers, in relation to the KiwiSaver Act 2006 or a provision of an Inland Revenue Act that is relevant to the KiwiSaver Act 2006:
-
-.
 
 [Sections 85GB](../1994/166-tax-administration-act-1994.md#DLM352867) and [85GC](../1994/166-tax-administration-act-1994.md#DLM352869): repeal.
 
@@ -2808,8 +2751,6 @@ Definition of **Securities Commission** in [section 2(1)](../1993/107-takeovers-
 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md): insert in its appropriate alphabetical order:
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 [Section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md): omit “Minister” and substitute “FMA”.
 
@@ -2853,8 +2794,6 @@ Definition of **dealer** in [regulation 2(1)](https://github.com/joshmcarthur/nz
 > - (b) does not include—
 >   - (i) a person who deals in futures contracts solely on the person's own behalf; or
 >   - (ii) a recognised clearing house
-
-.
 
 [Regulation 21(6)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md): omit “Chairman of the Securities Commission” and substitute “chairperson of the board of the FMA”.
 
@@ -2971,13 +2910,9 @@ Definition of **Registrar** in [regulation 4(1)](https://github.com/joshmcarthur
 
 > **Registrar** has the same meaning as in section 2(1) of the Act
 
-.
-
 [Regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md): insert in its appropriate alphabetical order:
 
 > **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
-
-.
 
 [Regulation 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md): omit “section 5(5) of the Act” and substitute “section 70B of the Act”.
 
@@ -2988,8 +2923,6 @@ Definition of **Registrar** in [regulation 4(1)](https://github.com/joshmcarthur
 [Regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md): insert after paragraph (a):
 
 > - (ab) in respect of a document, information, or other matter required to be made publicly available under section 54C of the Act that is an advertisement only by reason of section 2A(2)(c) of the Act:
-
-.
 
 <a id="DLM3232408"></a>
 
@@ -3721,11 +3654,11 @@ Heading to [section 200](../2006/40-kiwisaver-act-2006.md#DLM379437) and section
 
 [Section 228(c)](../2006/40-kiwisaver-act-2006.md#DLM379479)
 
-Clause 5 of [Part 1](../2006/40-kiwisaver-act-2006.md#DLM379716) of Schedule 2
+Clause 5 of [Part 1](../2006/40-kiwisaver-act-2006.md#DLM379715) of Schedule 2
 
-Clause 3 of [Part 2](../2006/40-kiwisaver-act-2006.md#DLM379718) of Schedule 2
+Clause 3 of [Part 2](../2006/40-kiwisaver-act-2006.md#DLM379715) of Schedule 2
 
-Clause 3 of [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379720) of Schedule 2
+Clause 3 of [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379715) of Schedule 2
 
 <a id="DLM3232447"></a>
 
@@ -3854,6 +3787,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 6](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971700)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
