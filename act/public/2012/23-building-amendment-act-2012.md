@@ -9,9 +9,9 @@ assent: "2012-03-12"
 
 # Building Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/23-building-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/23-building-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/23-building-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/23/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/23-building-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/23-building-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/23-building-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/23/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 30 May 2017
 
 **Assent:** 12 March 2012
 
@@ -116,8 +116,6 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 
 > **building consent** means a commercial building consent, a low-risk building consent, a simple residential building consent, or a standard building consent
 
-.
-
 (2) [Section 7](../2004/72-building-act-2004.md#DLM306054) is amended by repealing the definition of **code compliance certificate**.
 
 (3) [Section 7](../2004/72-building-act-2004.md#DLM306054) is amended by inserting the following definitions in their appropriate alphabetical order:
@@ -152,8 +150,6 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 >
 > **standard building consent** means a consent granted under section 52N
 
-.
-
 (4) [Section 7](../2004/72-building-act-2004.md#DLM306054) is amended by inserting the following definitions in their appropriate alphabetical order:
 
 > **independently qualified person** means a person—
@@ -171,16 +167,12 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 >
 > **prescribed** means prescribed by regulations made under this Act
 
-.
-
 (5) [Section 7](../2004/72-building-act-2004.md#DLM306054) is amended by repealing the definition of **restricted building work** and substituting the following definition:
 
 > **restricted building work** means any building work that is—
 >
 > - (a) building work of a kind declared by the Governor-General by Order in Council to be restricted building work; or
 > - (b) design work of a kind declared by the Governor-General by Order in Council to be restricted building work
-
-.
 
 (6) [Section 7](../2004/72-building-act-2004.md#DLM306054) is amended by repealing the definition of **territorial authority** and substituting the following definition:
 
@@ -191,15 +183,11 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 >   - (ii) in relation to any part of a coastal marine area (within the meaning of the Resource Management Act 1991) that is not within the district of a territorial authority, or a building on or proposed to be built on any such part, means the territorial authority whose district is adjacent to that part; and
 > - (b) includes the Minister of Conservation or the Minister of Local Government, as the case may be, in any case in which the Minister of Conservation or the Minister of Local Government is the territorial authority under section 22 of the Local Government Act 2002
 
-.
-
 (7) Paragraph (d) of the definition of **building work** in [section 7](../2004/72-building-act-2004.md#DLM306054) is amended by adding “; and”.
 
 (8) The definition of **building work** in [section 7](../2004/72-building-act-2004.md#DLM306054) is amended by adding the following paragraph:
 
 > - (e) includes design work that is specified in the regulations made under section 401A defining low-risk building work, simple residential building work, and commercial building work
-
-.
 
 (9) Paragraph (b)(ii) of the definition of **owner** in [section 7](../2004/72-building-act-2004.md#DLM306054) is amended by omitting “and 97” and substituting “97, and 176(c)”.
 
@@ -209,8 +197,6 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 
 > - (i) is contained in, or attached to, a building; and
 
-.
-
 <a id="DLM3387764"></a>
 
 #### 7 Building: what it means and includes
@@ -218,8 +204,6 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 [Section 8(3)](../2004/72-building-act-2004.md#DLM306318) is amended by repealing paragraph (c) and substituting the following paragraph:
 
 > - (c) a consent completion certificate; and
-
-.
 
 <a id="DLM3387765"></a>
 
@@ -229,8 +213,6 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 
 > - (ac) security fences, oil interception and containment systems, wind turbines, gantries, and similar machinery and other structures (excluding dams) not intended to be occupied that are part of, or related to, a NUO system; or
 
-.
-
 <a id="DLM3387766"></a>
 
 #### 9 Role of chief executive
@@ -238,8 +220,6 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 [Section 11](../2004/72-building-act-2004.md#DLM306325) is amended by inserting the following paragraph after paragraph (c):
 
 > - (ca) has the functions set out in section 168A in relation to the implementation, administration, and review of this Act; and
-
-.
 
 <a id="DLM3387767"></a>
 
@@ -306,8 +286,6 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 
 > - (da) for different types of building consent:
 
-.
-
 (2) [Section 15(1)(i)](../2004/72-building-act-2004.md#DLM306334) is amended by omitting “code compliance certificate” and substituting “consent completion certificate”.
 
 <a id="DLM3387776"></a>
@@ -330,8 +308,6 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 
 > - (a) any fees and charges imposed by the territorial authority under section 219; and
 
-.
-
 <a id="DLM3387777"></a>
 
 #### 15 Territorial authority may issue development contribution notice
@@ -347,8 +323,6 @@ Sections commenced in 2(2) above. In regard to sections 6(3) coming into force, 
 The heading above [section 40](../2004/72-building-act-2004.md#DLM306376) is repealed and the following heading substituted:
 
 > ### Building consents: General provisions
-
-.
 
 <a id="DLM3387780"></a>
 
@@ -794,8 +768,6 @@ The heading above [section 40](../2004/72-building-act-2004.md#DLM306376) is rep
 
 > - (d) be accompanied by any fees and charges imposed by the building consent authority under section 240; and
 
-.
-
 <a id="DLM4330805"></a>
 
 #### 19 Grant of building consent
@@ -1032,8 +1004,6 @@ The heading above [section 91](../2004/72-building-act-2004.md#DLM306847) is omi
 
 > ### Consent completion certificates
 
-.
-
 <a id="DLM3387858"></a>
 
 #### 32 Building consent authority that grants building consent to issue code compliance certificate
@@ -1199,13 +1169,25 @@ The heading above [section 91](../2004/72-building-act-2004.md#DLM306847) is omi
 
 #### 38 Territorial authority may issue certificate of acceptance in certain circumstances
 
-(1) [Section 96(1)(c)](../2004/72-building-act-2004.md#DLM306854) and (d)(iii) are amended by omitting “code compliance certificate” and substituting in each case “consent completion certificate”.
+(1) [Section 96(1)(c)](../2004/72-building-act-2004.md#DLM306854) is amended by omitting “code compliance certificate” and substituting “consent completion certificate”.
 
-(2) [Section 96(1)(d)(iv)](../2004/72-building-act-2004.md#DLM306854) is amended by omitting “2010.” and substituting “2010; or”.
+(1A) In [section 96(1)(c)](../2004/72-building-act-2004.md#DLM306854), after “consent) apply”, insert “; or”.
+
+(2) *\[Repealed\]*
 
 (3) [Section 96(1)](../2004/72-building-act-2004.md#DLM306854) is amended by adding the following paragraph:
 
-> - (e) if a building consent authority has under section 52F re-designated the building consent relating to the work.
+> - (d) if a building consent authority has under section 52F re-designated the building consent relating to the work.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1): amended, on 30 May 2017, by [section 7(2)(a)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972118) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 38(1): amended, on 30 May 2017, by [section 7(2)(b)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972118) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 38(1A): inserted, on 30 May 2017, by [section 7(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972118) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 38(2): repealed, on 30 May 2017, by [section 7(4)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972118) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 38(3): amended, on 30 May 2017, by [section 7(5)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972118) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+
+</details>
 
 <a id="DLM4330806"></a>
 
@@ -1214,8 +1196,6 @@ The heading above [section 91](../2004/72-building-act-2004.md#DLM306847) is omi
 [Section 97](../2004/72-building-act-2004.md#DLM306856) is amended by repealing paragraph (d) and substituting the following paragraph:
 
 > - (d) be accompanied by any fees and charges imposed by the territorial authority under section 219; and
-
-.
 
 <a id="DLM3387870"></a>
 
@@ -1380,13 +1360,9 @@ The following section is inserted before [section 169](../2004/72-building-act-2
 
 > - (c) the owner or, if there is more than 1 owner, any of the owners:
 
-.
-
 (2) [Section 176](../2004/72-building-act-2004.md#DLM307373) is amended by inserting the following paragraph after paragraph (d):
 
 > - (da) any person to whom a notice to fix relating to the relevant building work has been issued under section 164:
-
-.
 
 <a id="DLM3387886"></a>
 
@@ -1408,8 +1384,6 @@ The following section is inserted before [section 169](../2004/72-building-act-2
 
 > - (aa) a direction as to costs given under section 190(2); or
 
-.
-
 <a id="DLM3387888"></a>
 
 #### 57 Territorial authority must keep information about buildings
@@ -1420,8 +1394,6 @@ The following section is inserted before [section 169](../2004/72-building-act-2
 
 > - (ivb) statutory declarations provided by owner-builders:
 > - (ivc) if applicable, the specified intended life of the building:
-
-.
 
 (3) [Section 216](../2004/72-building-act-2004.md#DLM307859) is amended by inserting the following subsection after subsection (2):
 
@@ -1460,8 +1432,6 @@ The definition of **inspection** in [section 222(4)](../2004/72-building-act-200
 > - (iii) a notice to fix has been complied with; or
 > - (iv) in the case of work carried out under a commercial building consent, the approved quality assurance system is being complied with:
 
-.
-
 <a id="DLM3387891"></a>
 
 #### 61 Duty to assist inspections
@@ -1481,8 +1451,6 @@ The definition of **inspection** in [section 222(4)](../2004/72-building-act-200
 > - (iva) if applicable, the intended life of the building:
 > - (ivb) statutory declarations provided by an owner-builder:
 > - (ivc) records of work and certificates of work provided by licensed building practitioners under section 45(2) or 88(1)(a):
-
-.
 
 (3) [Section 238](../2004/72-building-act-2004.md#DLM307892) is amended by inserting the following subsection after subsection (2):
 
@@ -1682,8 +1650,6 @@ The following heading and sections are inserted after [section 314](../2004/72-b
 
 > - (d) a code compliance certificate or a consent completion certificate issued under this Act:
 
-.
-
 <a id="DLM3387910"></a>
 
 #### 79 Limitation defences
@@ -1745,8 +1711,6 @@ The following section is inserted above [section 402](../2004/72-building-act-20
 
 > - (da) providing for waivers and refunds of the whole or any part of a fee or charge referred to in paragraph (d):
 
-.
-
 (3) [Section 402(1)(e)](../2004/72-building-act-2004.md#DLM309069) is amended by omitting “for, or in connection with, the costs of the operation and administration of the Board”.
 
 (4) [Section 402(1)](../2004/72-building-act-2004.md#DLM309069) is amended by repealing paragraph (n).
@@ -1754,8 +1718,6 @@ The following section is inserted above [section 402](../2004/72-building-act-20
 (5) [Section 402(1)](../2004/72-building-act-2004.md#DLM309069) is amended by repealing paragraph (o) and substituting the following paragraph:
 
 > - (o) prescribing systems or parts of systems that amount to specified systems for the purposes of this Act:
-
-.
 
 <a id="DLM3387915"></a>
 
@@ -2154,6 +2116,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11): [section 7](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972118)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
