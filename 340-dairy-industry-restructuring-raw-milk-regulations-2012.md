@@ -10,9 +10,9 @@ gazetted: "2012-11-15"
 
 # Dairy Industry Restructuring (Raw Milk) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/340/en/2016-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/340/en/2017-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2016
+**Version as at:** 31 May 2017
 
 Jerry Mateparae, Governor-General
 
@@ -62,7 +62,7 @@ These regulations come into force on 1 June 2013.
 
 **Island** means the North Island or South Island of New Zealand
 
-**kilograms of milksolids** means the number of kilograms of milksolids supplied to new co-op in a season by shareholding farmers
+**kilograms of milksolids** means (except in [Part 1A](#DLM7278602)) the number of kilograms of milksolids supplied to new co-op in a season by shareholding farmers
 
 **organic milk** means raw milk certified as organic milk by—
 
@@ -104,6 +104,12 @@ These regulations come into force on 1 June 2013.
 (2) Terms used and not defined in these regulations but defined in the [Act](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) have, in these regulations, the same meanings as in the Act.
 
 SR 2001/326 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **kilograms of milk solids**: amended, on 31 May 2017, by [regulation 4](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210332) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+
+</details>
 
 <a id="DLM7041912"></a>
 
@@ -447,6 +453,73 @@ New co-op may perform its obligations under this Part through an associated pers
 
 SR 2001/326 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md)
 
+<a id="DLM7278602"></a>
+
+## Part 1A Returns of milk solids collected
+
+<details><summary>Amendment history</summary>
+
+- Part 1A: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+
+</details>
+
+<a id="DLM7278603"></a>
+
+#### 23A New co-op and independent processors must provide return
+
+(1) New co-op and each independent processor must, in accordance with this Part, provide a return of milk solids collected, directly or indirectly, from dairy farmers in each season.
+
+(2) The return must be provided to the chief executive within 30 days after the end of the season.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23A: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+
+</details>
+
+<a id="DLM7278604"></a>
+
+#### 23B Required information
+
+(1) The return of a processor for a season must specify—
+
+- (a) the total amount (in kilograms) of milk solids that the processor collected from dairy farmers during the season; and
+- (b) the part of that total amount (if any) that the processor collected from dairy farmers under the 20% rule.
+
+(2) The information must be provided separately for—
+
+- (a) milk solids collected in the North Island of New Zealand; and
+- (b) milk solids collected in the South Island of New Zealand.
+
+(3) In this regulation,—
+
+**20% rule** means the entitlement to supply to independent processors up to 20% of weekly production under [section 108](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109502) of the Act
+
+**processor**—
+
+- (a) means new co-op or an independent processor that is required to provide a return; but
+- (b) does not include an independent processor for a season if [regulation 23C](#DLM7278609) applies in respect of that season.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23B: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+
+</details>
+
+<a id="DLM7278609"></a>
+
+#### 23C Independent processor that collects less than 2 000 kilograms of milk solids
+
+(1) If the total amount of milk solids that an independent processor collects from dairy farmers and any other source is less than 2 000 kilograms during a season, the return for that season must indicate that fact.
+
+(2) [Regulation 23B](#DLM7278604) does not apply to that return.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23C: inserted, on 31 May 2017, by [regulation 5](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210334) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+
+</details>
+
 <a id="DLM4872318"></a>
 
 ## Part 2 Miscellaneous provisions
@@ -548,6 +621,24 @@ Despite [regulation 26](#DLM4872321), an estimate provided by an independent pro
 
 The maximum quantity of raw milk specified in [regulation 5(1)](#DLM4872286) of these regulations, as reduced by the [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016](../2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md#DLM6978500), applies to the season starting on 1 June 2016 and ending on 31 May 2017 and to the seasons that follow it.
 
+<a id="DLM7278622"></a>
+
+## Part 2 Provisions relating to Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 31 May 2017, by [regulation 6](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210320) of the Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017  (LI 2017/73).
+
+</details>
+
+<a id="DLM7278623"></a>
+
+#### 2 Returns of milk solids collected applies from current season onwards
+
+(1) [Part 1A](#DLM7278602) applies to the season starting on 1 June 2016 and ending on 31 May 2017 (the **2016/17 season**) and to the seasons that follow it.
+
+(2) In the case of the 2016/17 season, new co-op or an independent processor does not need to include information in the return if that information is not in its possession or under its control.
+
 <a id="DLM4872323"></a>
 
 ## Schedule 2 Form
@@ -621,5 +712,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017](../2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md#DLM7210324) (LI 2017/73)
 
 [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016](../2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md#DLM6978500) (LI 2016/248)
