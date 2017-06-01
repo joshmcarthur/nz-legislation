@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 June 2017
 
 **Assent:** 10 July 1987
 
@@ -2546,13 +2546,14 @@ In this Part, a self-employed person is not to be treated as having returned to 
 (3) An employee is treated as having returned to work, and all parental leave payments received by the employee in respect of a period after the date on which the employee is treated as having returned to work are recoverable under [section 71X](#DLM121753) as an overpayment, if the employee—
 
 - (a) performs paid work for his or her employer within 28 days after the date of birth of the child; or
-- (b) performs more than a total of 40 hours of paid work for his or her employer during a period of parental leave.
+- (b) performs more than a total of 40 hours of paid work for his or her employer during a period of paid parental leave.
 
 (4) Subsections (2)(b) and (3)(a) do not apply to an employee if the parental leave payment the employee receives is in respect of a child born before the end of the 36th week of gestation.
 
 <details><summary>Amendment history</summary>
 
 - Section 71CE: inserted, on 1 April 2016, by [section 57](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553858) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71CE(3)(b): amended, on 1 June 2017, by [section 8](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM7148303) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 
 </details>
 
@@ -2630,6 +2631,13 @@ In this Part, a self-employed person is not to be treated as having returned to 
 - (b) the requirement in [section 71J(1)](#DLM121593) that a parental leave payment be made for a continuous period does not apply; and
 - (c) any week in relation to which a preterm baby payment is made must not be counted when determining the date on which the parental leave payment ends under [section 71L(1)(a)](#DLM121703).
 
+(5A) A person may return to work as an employee or a self-employed person after becoming entitled to a preterm baby payment, in which case—
+
+- (a) either,—
+  - (i) if the person receives a preterm baby payment, the preterm baby payment period ends on the date on which the person returns to work; or
+  - (ii) if the person does not receive a preterm baby payment, the person’s parental leave payment period is suspended on the date on which the person returns to work; and
+- (b) the person’s parental leave payment period resumes on the date on which the person resumes parental leave (which must be no later than the original expected date of delivery, had the child not been born prematurely).
+
 (6) Subsection (4)(c) does not apply to the biological mother of a preterm baby.
 
 (7) [Sections 71E](#DLM121559), [71G to 71IA](#DLM121572), [71M to 71S](#DLM121714), [71U to 71ZB](#DLM121744), and [72B](#DLM121768) apply to a preterm baby payment as if that payment were a parental leave payment.
@@ -2637,6 +2645,7 @@ In this Part, a self-employed person is not to be treated as having returned to 
 <details><summary>Amendment history</summary>
 
 - Section 71DA: replaced, on 1 April 2016, by [section 58](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553861) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71DA(5A): inserted, on 1 June 2017, by [section 9](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM7148304) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 
 </details>
 
@@ -2874,11 +2883,21 @@ A person is not entitled to a parental leave payment in respect of a child if—
   - (ii) the date of confinement; and
 - (b) in any other case, on the date on which the person becomes the primary carer in respect of the child.
 
-(2) Despite subsection (1), if a preterm baby payment is payable in respect of a child, and if no parental leave payment has been made in respect of that child, the period in relation to which a parental leave payment is payable does not begin until the day after the date on which the preterm baby payment period ends.
+(2) Despite subsection (1),—
+
+- (a) an employee who takes a period of paid leave at the start of his or her parental leave period may elect to start his or her parental leave payment period on the day after the date on which that period of paid leave ends:
+- (b) if a person becomes entitled to a preterm baby payment under [section 71DA(1)](#DLM121555) and that person’s parental leave payment period has not begun, subsection (3) applies instead of subsection (1).
+
+(3) If this subsection applies, the period in relation to which a parental leave payment is payable to the person in respect of the child does not begin until the earlier of—
+
+- (a) the date the person commences parental leave; and
+- (b) the original expected date of delivery, had the child not been born prematurely.
 
 <details><summary>Amendment history</summary>
 
 - Section 71K: replaced, on 1 April 2016, by [section 66](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553873) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71K(2): replaced, on 1 June 2017, by [section 10](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972018) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
+- Section 71K(3): inserted, on 1 June 2017, by [section 10](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972018) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 
 </details>
 
@@ -2892,7 +2911,7 @@ A person is not entitled to a parental leave payment in respect of a child if—
 - (b) the date on which the person returns to work as an employee or a self-employed person; or
 - (c) the date on which the person ceases to be the primary carer in respect of the child.
 
-(2) Subsections (1)(b) and (c) do not apply, and parental leave payments continue to be payable until the date specified in subsection (1)(a), if the person receiving the parental leave payments is the biological mother of the child to whom the payments relate and—
+(2) Subsection (1)(c) does not apply, and parental leave payments continue to be payable until the earlier of the dates specified in subsection (1)(a) and (b), if the person receiving the parental leave payments is the biological mother of the child to whom the payments relate and—
 
 - (a) she has a miscarriage or ceases to be the primary carer in respect of the child; or
 - (b) the child dies.
@@ -2902,6 +2921,7 @@ A person is not entitled to a parental leave payment in respect of a child if—
 <details><summary>Amendment history</summary>
 
 - Section 71L: replaced, on 1 April 2016, by [section 67](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553875) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71L(2): amended, on 1 June 2017, by [section 11](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972019) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 
 </details>
 
@@ -2979,25 +2999,34 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 #### 71N Annual adjustment of parental leave payment rates
 
-(1) The rates of parental leave payment that apply to eligible employees under [section 71M(1)(a)](#DLM121714) and eligible self-employed persons under [section 71M(1A)(a)](#DLM121714) must be adjusted as at 1 July each year by any percentage movement upward in average ordinary time weekly earnings using the method specified in subsection (2).
+(1) The rates of parental leave payment that apply to eligible employees under [section 71M(1)(a)](#DLM121714) and eligible self-employed persons under section 71M(1A)(a) and persons who are eligible for a parental leave payment as an employee and as a self-employed person under section 71M(1B) are adjusted, by this section, by increasing the rate by the same percentage as any percentage movement upward in average ordinary time weekly earnings as calculated under subsection (2).
 
-(2) The adjustment required by subsection (1) must be made as follows:
+(2) The adjustment required by subsection (1) is calculated as follows:
 
-- (a) the percentage movement on which the adjustment is based must be the annual percentage movement in the February average ordinary time weekly earnings (employees) immediately before the 1 July date on which the adjustment is to take effect, as published in the Quarterly Employment Survey; and
+- (a) the percentage movement is the annual percentage movement in the February average ordinary time weekly earnings (employees) immediately before the 1 July date on which the adjustment is to take effect, as published in the Quarterly Employment Survey; and
 - (b) if, in that 12-month period, there is a downward percentage movement in average ordinary time weekly earnings (employees), as published in that survey,—
   - (i) no adjustment takes effect under subsection (1) on the following 1 July; and
-  - (ii) an adjustment on any succeeding 1 July must be based on the percentage movement in the February average ordinary time weekly earnings (employees) between the February series before the date of the last adjustment and the February series before the 1 July date on which the next adjustment is to take effect; and
+  - (ii) an adjustment on any succeeding 1 July is the percentage movement in the February average ordinary time weekly earnings (employees) between the February series before the date of the last adjustment and the February series before the 1 July date on which the next adjustment is to take effect; and
 - (c) any correction to the Quarterly Employment Survey that is published after 15 May in the current year must be disregarded until the adjustment that takes effect on 1 July in the following year.
 
 (3) In subsection (2), **Quarterly Employment Survey** means the Quarterly Employment Survey published by Statistics New Zealand or, if that survey ceases to be published, any measure certified by the Government Statistician as being equivalent to that survey.
 
-(4) The minimum rate of parental leave payment that applies to self-employed persons under [section 71M(1A)(b)(ii)](#DLM121714) must be set as at 1 July each year as a weekly amount that is equivalent to 10 hours' work at the highest rate of the minimum wage that applies under the Minimum Wage Act 1983 at that date.
+(4) The minimum rate of parental leave payment that applies to self-employed persons under [section 71M(1A)(b)(ii)](#DLM121714) is adjusted, by this section, as at 1 July each year, as a weekly amount that is equivalent to 10 hours' work at the highest rate of the minimum wage that applies under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) at that date.
 
-(5) The Minister must publish the adjusted rates for employees and the rates set for self-employed persons on an Internet site maintained by or on behalf of the department.
+(5) The Minister must, as soon as practicable after 1 July each year,—
+
+- (a) publish the adjusted rates for employees and self-employed persons on an Internet site maintained by or on behalf of the department; and
+- (b) advise the Chief Parliamentary Counsel of those rates.
 
 <details><summary>Amendment history</summary>
 
 - Section 71N: replaced, on 1 April 2016, by [section 70](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553879) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71N(1): amended, on 1 June 2017, by [section 12(1)](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972020) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
+- Section 71N(2): amended, on 1 June 2017, by [section 12(2)](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972020) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
+- Section 71N(2)(a): amended, on 1 June 2017, by [section 12(3)](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972020) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
+- Section 71N(2)(b)(ii): amended, on 1 June 2017, by [section 12(4)](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972020) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
+- Section 71N(4): amended, on 1 June 2017, by [section 12(5)](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972020) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
+- Section 71N(5): replaced, on 1 June 2017, by [section 12(6)](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972020) of the Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13).
 
 </details>
 
@@ -3870,6 +3899,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Regulatory Systems (Workplace Relations) Amendment Act 2017 (2017 No 13): [Part 2](../2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md#DLM6972015)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
