@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2017-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 March 2017
+**Version as at:** 1 June 2017
 
 **Assent:** 3 September 2012
 
@@ -97,28 +97,34 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **Part 3**
 
-(6) [Subpart 1](#DLM3956170) provides for the making of regulations—
+(6) [Part 3](#DLM3956169) provides for the making of regulations for the purposes of this Act.
 
-- (a) prescribing standards for activities, the effects of activities, and the environment; and
-- (b) classifying areas of the exclusive economic zone and continental shelf; and
-- (c) classifying activities as permitted, discretionary, or prohibited; and
-- (d) prescribing administrative requirements.
+**Part 3A**
 
-(7) [Subpart 1](#DLM3956170) also provides for—
+(7) [Subpart 1](#DLM7285154) provides for activities to be permitted, discretionary, or prohibited activities.
 
-- (a) a process for developing regulations; and
-- (b) matters that the Minister must take into account in developing regulations; and
-- (c) information principles that apply to the Minister in developing regulations.
+(8) [Subpart 2](#DLM7285157) provides for the Minister to make EEZ policy statements that state objectives and policies to support decision-making on applications for marine consents.
 
-(8) [Subpart 2](#DLM3956187) sets out the standard process for applying for a marine consent for a non-notified activity, the standard process for applying for a marine consent for a publicly notifiable activity, and matters that the EPA must consider in deciding whether to grant or refuse to grant a consent, and provides for the review of the conditions and duration of consents.
+(8A) [Subparts 2A to 2D](#DLM7285152) set out the processes for—
 
-(8A) [Subpart 3](#DLM3956244) adapts the standard process for obtaining a marine consent for marine discharge consents and marine dumping consents.
+- (a) applying for marine consents; and
+- (b) disclosure and notification of applications for marine consents and the making of submissions; and
+- (c) consideration of applications for marine consents, including the appointment of boards of inquiry for applications relating to publicly notifiable section 20 activities; and
+- (d) deciding applications for marine consents, including the matters that must be considered by the marine consent authority deciding the application.
+
+(8B) [Subpart 2E](#DLM3956187) sets out matters relating to marine consents, including their nature, when they commence, their duration, and their review, correction, and cancellation.
 
 (9) [Subpart 3](#DLM3956244) sets out the process for applying for consent for an activity that straddles the boundary between the territorial sea and the exclusive economic zone, including a cross-boundary activity that includes a matter of national significance.
 
+(9A) [Subpart 4](#DLM7286036) sets out the processes for acceptance of decommissioning plans and for amendment of accepted plans.
+
 **Part 4**
 
-(10) [Subpart 1](#DLM3956277) provides for objections to the EPA and appeals to the High Court on a question of law.
+(10) [Subpart 1](#DLM3956277) provides for objections to decisions of marine consent authorities.
+
+(10A) [Subparts 1A](#DLM7287232) and [1B](#DLM7286063) provide for appeals to the High Court on questions of law against decisions of the EPA and of boards of inquiry.
+
+(10B) [Subpart 1C](#DLM7286074) provides for representation at proceedings before the High Court.
 
 (11) [Subpart 2](#DLM3956294) provides for enforcement of the Act by providing for—
 
@@ -148,8 +154,16 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - Section 3(5A): inserted, on 31 October 2015, by [section 4(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 3(5B): inserted, on 31 October 2015, by [section 4(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 3(5C): inserted, on 31 October 2015, by [section 4(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 3(8): amended, on 28 February 2014, by [section 4(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 3(8A): inserted, on 31 October 2015, by [section 4(3)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(6): replaced, on 1 June 2017, by [section 209(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132731) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(7) heading: inserted, on 1 June 2017, by [section 209(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132731) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(7): replaced, on 1 June 2017, by [section 209(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132731) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(8): replaced, on 1 June 2017, by [section 209(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132731) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(8A): replaced, on 1 June 2017, by [section 209(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132731) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(8B): inserted, on 1 June 2017, by [section 209(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132731) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(9A): inserted, on 1 June 2017, by [section 209(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132731) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(10): replaced, on 1 June 2017, by [section 209(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132731) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(10A): inserted, on 1 June 2017, by [section 209(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132731) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 3(10B): inserted, on 1 June 2017, by [section 209(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132731) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 3(11)(c): amended, on 31 October 2015, by [section 4(4)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 3(14): amended, on 31 October 2015, by [section 4(5)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
@@ -163,6 +177,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **abatement notice** means a notice served under [section 125](#DLM4464021)
 
+**accepted decommissioning plan** means a decommissioning plan accepted under [section 100B](#DLM7286038)
+
 **activity**,—
 
 - (a) in relation to the exclusive economic zone and continental shelf, means an activity described in [section 20](#DLM4312100) or [subpart 2](#DLM6642351) of Part 2; and
@@ -170,7 +186,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **adaptive management approach** has the meaning given in [section 64(2)](#DLM4464018)
 
-**applicant** means a person who makes an application for a marine consent under [section 38](#DLM3956189) or [87B](#DLM6643741)
+**applicant** means a person who makes an application for a marine consent under [section 38](#DLM3956189)
 
 **chief executive** means the chief executive of the department
 
@@ -195,12 +211,18 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **dumping**—
 
-- (a) means,—
-  - (i) in relation to waste or other matter, its deliberate disposal or storage; and
-  - (ii) in relation to a ship, an aircraft, or a structure, its deliberate disposal or abandonment; but
+- (a) means—
+  - (i) any deliberate disposal into the sea of waste or other matter from ships, aircraft, and structures at sea; and
+  - (ii) any deliberate disposal into the sea of ships, aircraft, and structures at sea; and
+  - (iii) any storage of waste or other matter in the seabed and the subsoil of the seabed from ships, aircraft, and structures at sea; and
+  - (iv) any abandonment or toppling at site of structures at sea for the sole purpose of deliberate disposal; but
 - (b) does not include—
-  - (i) the disposal into the sea of waste or other matter from a ship, an aircraft, or a structure, or the equipment of a ship, an aircraft, or a structure, if the disposal is incidental to, or derived from, the normal operation of the ship, aircraft, structure, or equipment; or
-  - (ii) the disposal or storage of waste or other matter directly arising from, or related to, a mining activity
+  - (i) the disposal into the sea of waste or other matter incidental to, or derived from, the normal operations of ships, aircraft, and structures at sea and their equipment, other than waste or other matter transported by or to ships, aircraft, and structures at sea, operating for the purpose of disposal of such matter or derived from the treatment of such waste or other matter on such ships, aircraft, and structures; or
+  - (ii) placement of matter for a purpose other than the mere disposal of the matter, but only if the placement is not contrary to the aims of the 1996 Protocol to the London Convention; or
+  - (iii) abandonment in the sea of matter (for example, cables, pipelines, and marine research devices) placed for a purpose other than the mere disposal of it; and
+- (c) does not include the disposal or storage of waste or other matter directly arising from, or related to, the exploration, exploitation, and associated offshore processing of seabed mineral resources
+
+**EEZ policy statement** means a statement issued under [section 37D](#DLM7284732)
 
 **emergency dumping consent** means a marine consent granted under [section 20H](#DLM6642361)
 
@@ -241,16 +263,28 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **information principles** means the information principles set out in [sections 34](#DLM4464016) and [61](#DLM4464017)
 
+**London Convention** means the Convention on the Prevention of Marine Pollution by Dumping of Wastes and Other Matter (1972)
+
 **Māori Advisory Committee** means the committee established under [section 18](../2011/14-environmental-protection-authority-act-2011.md#DLM3366865) of the Environmental Protection Authority Act 2011
 
 **marine consent** or **consent** means—
 
-- (a) a marine consent granted under [section 62](#DLM3956214); or
-- (b) an emergency dumping consent, a marine discharge consent, or a marine dumping consent
+- (a) a marine consent (including a marine discharge consent or a marine dumping consent) granted under [section 62](#DLM3956214); or
+- (b) an emergency dumping consent
 
-**marine discharge consent** means a marine consent granted under [section 87F](#DLM6643746) to discharge harmful substances
+**marine consent authority**, in relation to an application for a marine consent, means,—
 
-**marine dumping consent** means a marine consent granted under [section 87F](#DLM6643746) to dump waste or other matter
+- (a) in the case of a non-notified activity, the EPA:
+- (b) in the case of a publicly notifiable activity that is a section 20 activity,—
+  - (i) a board of inquiry appointed under [section 52](#DLM4670829):
+  - (ii) the EPA—
+    - (A) before a board of inquiry is appointed:
+    - (B) in respect of any matter that is outside the scope of the functions, powers, and duties of the board of inquiry:
+- (c) in the case of a publicly notifiable activity other than a section 20 activity, the EPA
+
+**marine discharge consent** means a marine consent granted under [section 62](#DLM3956214) to discharge harmful substances
+
+**marine dumping consent** means a marine consent granted under [section 62](#DLM3956214) to dump waste or other matter
 
 **mineral** has the meaning given in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
@@ -283,7 +317,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 **non-notified activity** means a discretionary activity that—
 
 - (a) is described in regulations as non-notified; or
-- (b) is an activity for which regulations provide that an application for a marine consent is not to be publicly notified
+- (b) is an activity for which regulations provide that an application for a marine consent is not to be publicly notified; or
+- (c) is the subject of an application to which [section 38(3)](#DLM3956189) applies
 
 **notice of review** means a notice served under [section 78](#DLM3956233)
 
@@ -292,24 +327,21 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (a) includes an artificial structure used or intended to be used in or on, or anchored or attached to, the seabed for the purpose of the exploration for, or the exploitation or associated processing of, any mineral; but
 - (b) does not include a ship or a pipeline
 
-**permitted activity** means an activity that is permitted under [section 35(1)](#DLM3956184)
+**permitted activity** means an activity that is a permitted activity under [section 35(1)](#DLM3956184)
 
 **person**, subject to [section 5](#DLM3956137), includes the Crown, a corporation sole, and also a body of persons, whether incorporated or unincorporated
 
 **prescribed** means prescribed by regulations, and, in relation to forms, means prescribed by regulations or approved by the chief executive of the EPA
 
-**prohibited activity** means an activity that is prohibited under [section 37(1)](#DLM3956186)
+**prohibited activity** means an activity that is a prohibited activity under [section 37(1)](#DLM3956186)
 
 **protected customary rights group** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-**public notice** means a notice—
-
-- (a) published in a daily newspaper in—
-  - (i) each of the cities of Auckland, Wellington, Christchurch, and Dunedin; and
-  - (ii) the region adjacent to the area that is the subject of an application for a marine consent; and
-- (b) which must also be published on the EPA's Internet site
+**public notice** has the meaning given in [section 7A](#DLM7284466)
 
 **publicly notifiable activity** means a discretionary activity other than emergency dumping or a non-notified activity
+
+**publicly notifiable application** means an application for a marine consent for a publicly notifiable activity
 
 **radioactive waste or other radioactive matter** means any waste or other matter that contains any radioactive material within the meaning of the [Radiation Safety Act 2016](../2016/6-radiation-safety-act-2016.md#DLM6339500)
 
@@ -321,6 +353,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 **regulations** means regulations made under this Act
 
 **review** means a review of the conditions or duration of a consent under [section 76](#DLM3956231)
+
+**section 20 activity** means an activity referred to in [section 20(2) or (4)](#DLM4312100)
 
 **sedentary species** means living organisms that, at their harvestable stage,—
 
@@ -345,7 +379,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **submission** means a written or an electronic submission
 
-**submitter** means a person who makes a submission under [section 46](#DLM3956198)
+**submitter** means a person who makes a submission under [section 47](#DLM3956199)
 
 **threatened species** includes any species that—
 
@@ -353,6 +387,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (b) is declared to be a threatened species or an at-risk species by the Minister of Conservation under [section 19](#DLM4464007)
 
 **toxic or hazardous waste** means any waste or other matter specified as toxic or hazardous waste by regulations made under this Act
+
+**treat**, in relation to waste or other matter, means to treat so as to avoid, remedy, or mitigate the adverse effects of dumping
 
 **wāhi tapu** has the same meaning as in [section 6](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
 
@@ -375,31 +411,47 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **accepted decommissioning plan**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **activity**: replaced, on 31 October 2015, by [section 5(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 4(1) **applicant**: amended, on 31 October 2015, by [section 5(3)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **applicant**: amended, on 1 June 2017, by [section 210(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **customary marine title group**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **discharge**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 4(1) **dumping**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **dumping**: replaced, on 1 June 2017, by [section 210(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) **EEZ policy statement**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **emergency dumping consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **harmful substance**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **incinerate at sea**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 4(1) **marine consent** or **consent**: replaced, on 31 October 2015, by [section 5(4)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **London Convention**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) **marine consent**: repealed, on 1 June 2017, by [section 210(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) **marine consent** or **consent**: inserted, on 1 June 2017, by [section 210(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) **marine consent authority**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **marine discharge consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **marine discharge consent**: amended, on 1 June 2017, by [section 210(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **marine dumping consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **marine dumping consent**: amended, on 1 June 2017, by [section 210(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **mineral**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **mining activity**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **mining discharge**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **New Zealand ship**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **New Zealand structure**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **non-notified activity**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **non-notified activity** paragraph (b): amended, on 1 June 2017, by [section 210(5)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) **non-notified activity** paragraph (c): inserted, on 1 June 2017, by [section 210(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **offshore installation**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **permitted activity**: amended, on 1 June 2017, by [section 210(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 4(1) **prohibited activity**: amended, on 1 June 2017, by [section 210(8)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **protected customary rights group**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **public notice**: replaced, on 1 June 2017, by [section 210(9)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **publicly notifiable activity**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **publicly notifiable application**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **radioactive waste or other radioactive matter**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **radioactive waste or other radioactive matter**: amended, on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
+- Section 4(1) **section 20 activity**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **ship**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **structure** paragraph (b): replaced, on 31 October 2015, by [section 5(5)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **submitter**: amended, on 1 June 2017, by [section 210(10)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **toxic or hazardous waste**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **treat**: inserted, on 1 June 2017, by [section 210(11)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669560) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 4(1) **wāhi tapu**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 4(1) **waste or other matter**: replaced, on 31 October 2015, by [section 5(6)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **working day**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -463,6 +515,39 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 </details>
 
+<a id="DLM7284466"></a>
+
+#### 7A Meaning of public notice
+
+(1) If this Act requires the Environmental Protection Authority to give **public notice** of something, the EPA must—
+
+- (a) publish on its Internet site a notice that—
+  - (i) includes all the information that is required to be publicly notified; and
+  - (ii) is in the prescribed form (if any); and
+- (b) publish a short summary of the notice, along with details of the Internet site where the notice can be accessed, in 1 or more newspapers circulating in—
+  - (i) the cities of Auckland, Wellington, Christchurch, and Dunedin; and
+  - (ii) the region adjacent to the area that is the subject of the matter to which the notice relates.
+
+(2) The notice and the short summary of the notice must be worded in a way that is clear and concise.
+
+<details><summary>Amendment history</summary>
+
+- Section 7A: inserted, on 1 June 2017, by [section 211](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132749) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7284468"></a>
+
+#### 7B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM7286730) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 7B: inserted, on 1 June 2017, by [section 211](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132749) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM3956143"></a>
 
 #### 8 Act binds the Crown
@@ -517,7 +602,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 - (a) [subparts 2](#DLM6642351) (as if those ships were New Zealand ships), [3](#DLM6642396), and [4](#DLM6642398) of Part 2:
 - (b) regulations made under [sections 29A](#DLM5965677) and [29C](#DLM5965679):
-- (c) [subpart 2A](#DLM6643739) of Part 3:
+- (c) [subparts 2A to 2E](#DLM7285152) of Part 3A, to the extent that they relate to marine dumping consents and marine discharge consents:
 - (d) [sections 134 to 134M](#DLM3956313).
 
 (2) In this section, a ship that is being used for commercial purposes, or both commercial and governmental purposes, is not being used for wholly governmental purposes.
@@ -525,6 +610,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 <details><summary>Amendment history</summary>
 
 - Section 9(1A): inserted, on 31 October 2015, by [section 6](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644811) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 9(1A)(c): replaced, on 1 June 2017, by [section 212](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132753) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -550,11 +636,12 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 (3) In order to achieve the purpose, decision-makers must—
 
 - (a) take into account decision-making criteria specified in relation to particular decisions; and
-- (b) apply the information principles to the development of regulations and the consideration of applications for marine consent.
+- (b) apply the information principles to the development of regulations under [section 27](#DLM3956172), [29A](#DLM5965677), [29B](#DLM5965678), or [29E](#DLM7284708) and the consideration of applications for marine consent.
 
 <details><summary>Amendment history</summary>
 
 - Section 10(1): replaced, on 31 October 2015, by [section 7](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644812) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 10(3)(b): amended, on 1 June 2017, by [section 213](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132754) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -582,10 +669,18 @@ This Act continues or enables the implementation of New Zealand's obligations un
 
 In order to recognise and respect the Crown's responsibility to give effect to the principles of the Treaty of Waitangi for the purposes of this Act,—
 
-- (a) [section 18](#DLM3956168) (which relates to the function of the Māori Advisory Committee) provides for the Māori Advisory Committee to advise the Environmental Protection Authority so that decisions made under this Act may be informed by a Māori perspective; and
+- (a) [section 18](#DLM3956168) (which relates to the function of the Māori Advisory Committee) provides for the Māori Advisory Committee to advise marine consent authorities so that decisions made under this Act may be informed by a Māori perspective; and
 - (b) [section 32](#DLM3956179) requires the Minister to establish and use a process that gives iwi adequate time and opportunity to comment on the subject matter of proposed regulations; and
-- (c) [sections 33](#DLM3956180) and [59](#DLM3956212), respectively, require the Minister and the EPA to take into account the effects of activities on existing interests; and
-- (d) [section 45](#DLM3956196) requires the Environmental Protection Authority to notify iwi authorities, customary marine title groups, and protected customary rights groups directly of consent applications that may affect them.
+- (c) [sections 33](#DLM3956180) and [59](#DLM3956212), respectively, require the Minister and a marine consent authority to take into account the effects of activities on existing interests; and
+- (d) [section 46](#DLM3956198) requires the Environmental Protection Authority to notify iwi authorities, customary marine title groups, and protected customary rights groups directly of consent applications that may affect them.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(a): amended, on 1 June 2017, by [section 214(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132755) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 12(c): amended, on 1 June 2017, by [section 214(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132755) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 12(d): amended, on 1 June 2017, by [section 214(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132755) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956159"></a>
 
@@ -603,17 +698,19 @@ In order to recognise and respect the Crown's responsibility to give effect to t
 - (b) to monitor compliance with this Act:
 - (c) to enforce the requirements of this Act, and of regulations made and consents granted under it:
 - (d) to approve forms for the purposes of—
-  - (i) [subparts 2](#DLM3956187), [2A](#DLM6643739), and [3](#DLM3956244) of Part 3, which deal with marine consents:
+  - (i) [Part 3A](#DLM7285164), which deals with marine consents:
   - (ii) [sections 101 to 103](#DLM3956279), which deal with objections:
   - (iii) [sections 125 to 128](#DLM4464021), which deal with abatement notices:
 - (e) to promote public awareness of the requirements of this Act:
+- (ea) to provide advice and administrative and secretarial services to boards of inquiry:
 - (f) to perform any other function specified in this Act.
 
 (2) However, the EPA may not approve a form for a purpose if a form has been prescribed by regulations for the same purpose.
 
 <details><summary>Amendment history</summary>
 
-- Section 13(1)(d)(i): amended, on 31 October 2015, by [section 9](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644814) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 13(1)(d)(i): replaced, on 1 June 2017, by [section 215(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132756) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 13(1)(ea): inserted, on 1 June 2017, by [section 215(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132756) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -633,14 +730,17 @@ The Environmental Protection Authority has all the powers that are reasonably ne
 
 #### 16 Restriction on Environmental Protection Authority's power to delegate
 
-Despite [section 17](../2011/14-environmental-protection-authority-act-2011.md#DLM3366863) of the Environmental Protection Authority Act 2011, the Environmental Protection Authority must not delegate its power to decide an application for a marine consent under [section 62](#DLM3956214) or to make a decision under [section 81](#DLM3956236) or [82](#DLM3956237) on a review of a consent granted under section 62, except to—
+(1) Despite [section 17](../2011/14-environmental-protection-authority-act-2011.md#DLM3366863) of the Environmental Protection Authority Act 2011, the Environmental Protection Authority must not delegate its power to decide an application for a marine consent under [section 62](#DLM3956214) or to make a decision under [section 81](#DLM3956236) or [82](#DLM3956237) on a review of a consent granted under section 62, except to—
 
 - (a) a committee appointed under [clause 14](../2004/115-crown-entities-act-2004.md#DLM331147) of Schedule 5 of the Crown Entities Act 2004; or
 - (b) a board of inquiry as provided for in [section 99(2)](#DLM3956274).
 
+(2) In subsection (1), a reference to a marine consent does not include a marine discharge consent or a marine dumping consent.
+
 <details><summary>Amendment history</summary>
 
-- Section 16: amended, on 31 October 2015, by [section 10](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 16(1): amended, on 31 October 2015, by [section 10](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 16(2): inserted, on 1 June 2017, by [section 216](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132757) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -676,7 +776,16 @@ Despite [section 17](../2011/14-environmental-protection-authority-act-2011.md#D
 
 #### 18 Function of Māori Advisory Committee
 
-The Māori Advisory Committee may provide advice to the Environmental Protection Authority in accordance with [sections 19](../2011/14-environmental-protection-authority-act-2011.md#DLM3366866) and [20](../2011/14-environmental-protection-authority-act-2011.md#DLM3366867) of the Environmental Protection Authority Act 2011.
+The Māori Advisory Committee may provide advice as follows:
+
+- (a) to the Environmental Protection Authority in accordance with [sections 19](../2011/14-environmental-protection-authority-act-2011.md#DLM3366866) and [20](../2011/14-environmental-protection-authority-act-2011.md#DLM3366867) of the Environmental Protection Authority Act 2011:
+- (b) to a marine consent authority, if its advice is sought under [section 56(1)(b)](#DLM3956208).
+
+<details><summary>Amendment history</summary>
+
+- Section 18: replaced, on 1 June 2017, by [section 217](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132758) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 ### Power of Minister of Conservation
 
@@ -720,6 +829,7 @@ The Māori Advisory Committee may provide advice to the Environmental Protection
 
 - (a) the construction, placement, alteration, extension, removal, or demolition of a structure on or under the seabed:
 - (b) the construction, placement, alteration, extension, removal, or demolition of a submarine pipeline on or under the seabed:
+- (ba) the abandonment of a submarine pipeline that is on or under the seabed:
 - (c) the placement, alteration, extension, or removal of a submarine cable on or from the seabed:
 - (d) the removal of non-living natural material from the seabed or subsoil:
 - (e) the disturbance of the seabed or subsoil in a manner that is likely to have an adverse effect on the seabed or subsoil:
@@ -743,6 +853,7 @@ The Māori Advisory Committee may provide advice to the Environmental Protection
 <details><summary>Amendment history</summary>
 
 - Section 20: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 20(2)(ba): inserted, on 1 June 2017, by [section 218](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132760) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1031,21 +1142,22 @@ No person may dump toxic or hazardous waste—
 
 (2) The activity may continue without a marine consent for a prescribed period or, if no period is prescribed for the activity, for 6 months from the date on which the new regulations come into force.
 
-(3) If the activity is one that is described in section 20 and the person undertaking the activity applies for a marine consent within the period described in subsection (2), the activity may continue after the period has expired until—
+(3) If the activity is a section 20 activity or a discharge of a harmful substance, and the person undertaking the activity applies for a marine consent within the period described in subsection (2), the activity may continue after the period has expired until—
 
 - (a) the application is decided under [section 62](#DLM3956214) and any appeals are determined; or
-- (b) the application is returned as incomplete by the EPA under [section 41](#DLM3956192) and any objections and appeals are determined.
+- (b) the application is returned as incomplete by the EPA under [section 43](#DLM3956194) and any objections and appeals are determined.
 
-(4) If the activity is a discharge of a harmful substance and the person undertaking the activity applies for a marine consent within the period described in subsection (2), the activity may continue after the period has expired until—
+(4) If the application for a marine consent described in subsection (3) is returned by the EPA under [section 43](#DLM3956194), subsection (3) applies to any new application that replaces the returned application.
 
-- (a) the application is decided under [section 87F](#DLM6643746) and any appeals are determined; or
-- (b) the application is returned as incomplete by the EPA under [section 41](#DLM3956192) and any objections and appeals are determined.
-
-(5) If the application for a marine consent described in subsection (3) or (4) is returned by the EPA under [section 41](#DLM3956192), subsection (3) or (4) (as the case requires) applies to any new application that replaces the returned application.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 21: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 21(3): amended, on 1 June 2017, by [section 219(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132761) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 21(3)(b): amended, on 1 June 2017, by [section 219(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132761) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 21(4): replaced, on 1 June 2017, by [section 219(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132761) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 21(5): repealed, on 1 June 2017, by [section 219(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132761) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1066,21 +1178,18 @@ No person may dump toxic or hazardous waste—
 - (a) prepare an impact assessment for the activity; and
 - (b) provide the impact assessment to the EPA.
 
-(4) [Section 41](#DLM3956192) applies to the impact assessment as if it were an application for a marine consent.
+(4) [Sections 40 to 43](#DLM3956191) apply to the impact assessment as if it were an application for a marine consent.
 
 (5) If the person intending to undertake the activity complies with subsection (3), the activity may continue for a prescribed period or, if no period is prescribed for the activity, for 6 months from the date on which the new regulations come into force.
 
 (6) If the person undertaking the activity applies for a marine consent within the period described in subsection (5), the activity may continue after the period has expired until the application—
 
 - (a) is decided under [section 62](#DLM3956214) and any appeals are determined; or
-- (b) is returned as incomplete by the EPA under [section 41](#DLM3956192) and any objections and appeals are determined.
+- (b) is returned as incomplete by the EPA under [section 43](#DLM3956194) and any objections and appeals are determined.
 
-(7) If the activity is a discharge of a harmful substance and the person undertaking the activity applies for a marine consent within the period described in subsection (5), the activity may continue after the period has expired until—
+(7) If the application for a marine consent described in subsection (6) is returned by the EPA under [section 43](#DLM3956194), subsection (6) applies to any new application that replaces the returned application.
 
-- (a) the application is decided under [section 87F](#DLM6643746) and any appeals are determined; or
-- (b) the application is returned as incomplete by the EPA under [section 41](#DLM3956192) and any objections and appeals are determined.
-
-(8) If the application for a marine consent described in subsection (6) or (7) was returned by the EPA under [section 41](#DLM3956192), subsection (6) or (7) (as the case requires) applies to any new application that replaces the returned application.
+(8) *\[Repealed\]*
 
 (9) In this section, **planned petroleum activity** means a mining activity undertaken in relation to petroleum if, before the new regulations come into force,—
 
@@ -1090,6 +1199,10 @@ No person may dump toxic or hazardous waste—
 <details><summary>Amendment history</summary>
 
 - Section 22: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 22(4): amended, on 1 June 2017, by [section 220(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132762) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 22(6)(b): amended, on 1 June 2017, by [section 220(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132762) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 22(7): replaced, on 1 June 2017, by [section 220(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132762) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 22(8): repealed, on 1 June 2017, by [section 220(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132762) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1166,11 +1279,12 @@ No person may dump toxic or hazardous waste—
 
 (3) The duties referred to in subsection (2) are not enforceable against any person, and no person is liable to any other person for a breach of a duty.
 
-(4) However, despite subsection (3), an enforcement order may be made or an abatement notice may be served under [Part 3](#DLM3956169) to require a person to comply with subsection (2)(a) if adverse effects result or are likely to result from a breach of this Act, regulations, or a marine consent.
+(4) However, despite subsection (3), an enforcement order may be made or an abatement notice may be served under [Part 4](#DLM3956276) to require a person to comply with subsection (2)(a) if adverse effects result or are likely to result from a breach of this Act, regulations, or a marine consent.
 
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 25(4): amended, on 1 June 2017, by [section 221](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132763) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1191,11 +1305,23 @@ To avoid doubt,—
 
 <a id="DLM3956169"></a>
 
-## Part 3 Requirements and consents
+## Part 3 Regulations
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: replaced, on 1 June 2017, by [section 222](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669576) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956170"></a>
 
 ### Subpart 1 Regulations
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: repealed, on 1 June 2017, by [section 222](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669576) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 ### Regulation of certain activities and areas
 
@@ -1403,6 +1529,32 @@ To avoid doubt,—
 
 </details>
 
+### Decommissioning plans
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2017, by [section 223](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132764) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7284708"></a>
+
+#### 29E Decommissioning plans
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing 1 or more of the following:
+
+- (a) information that must be included in a decommissioning plan under [section 100A(2)](#DLM7286037):
+- (b) the process for dealing with a decommissioning plan under [section 100B(1)(a)](#DLM7286038):
+- (c) the criteria against which a decommissioning plan must be assessed under [section 100B(1)(b)](#DLM7286038).
+
+(2) However, the Minister must not recommend the making of regulations under this section unless [section 32](#DLM3956179) has been complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 29E: inserted, on 1 June 2017, by [section 223](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132764) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 ### Regulations generally
 
 <a id="DLM3956176"></a>
@@ -1449,20 +1601,22 @@ To avoid doubt,—
 
 #### 32 Process for developing or amending regulations
 
-(1) Before making a recommendation to the Governor-General under [section 27](#DLM3956172), [29A](#DLM5965677), or [30(1)(a) or (c)](#DLM3956176), the Minister must comply with subsection (2).
+(1) Before making a recommendation to the Governor-General under [section 27](#DLM3956172), [29A](#DLM5965677), [29E](#DLM7284708), or [30(1)(a) or (c)](#DLM3956176), the Minister must comply with subsection (2).
 
 (2) The Minister must—
 
 - (a) notify the public, iwi authorities, regional councils, and persons whose existing interests are likely to be affected of—
   - (i) the proposed subject matter of the regulations; and
-  - (ii) in the case of regulations to which [section 27](#DLM3956172) or [29A](#DLM5965677) applies, the Minister's reasons for considering that the regulations are consistent with the purpose of the Act; and
+  - (ii) in the case of regulations to which [section 27](#DLM3956172), [29A](#DLM5965677), or [29E](#DLM7284708) applies, the Minister's reasons for considering that the regulations are consistent with the purpose of the Act; and
 - (b) establish a process that the Minister considers gives the public, iwi authorities, and persons whose existing interests are likely to be affected adequate time and opportunity to comment on the subject matter of the proposed regulations.
 
 (3) However, the Minister need not comply with subsection (2) if the Minister is recommending the making of an amendment to regulations that has no more than a minor effect or that corrects errors or makes minor technical changes.
 
 <details><summary>Amendment history</summary>
 
+- Section 32(1): amended, on 1 June 2017, by [section 224(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132767) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 32(1): amended, on 31 October 2015, by [section 17(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644855) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 32(2)(a)(ii): amended, on 1 June 2017, by [section 224(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132767) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 32(2)(a)(ii): amended, on 31 October 2015, by [section 17(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644855) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
@@ -1537,31 +1691,72 @@ To avoid doubt,—
 - (b) the effects of the discharge or dumping on human health if the discharge or dumping takes place; and
 - (c) in relation to the dumping of waste or other matter,—
   - (i) any alternative methods of disposal that could be used; and
-  - (ii) whether there are practical opportunities to reuse, recycle, or treat the waste.
+  - (ii) whether there are practical opportunities to reuse, recycle, or treat the waste or other matter.
 
 <details><summary>Amendment history</summary>
 
 - Section 34A: inserted, on 31 October 2015, by [section 20](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644857) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 34A(3)(c)(ii): amended, on 1 June 2017, by [section 225](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669578) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+### Types of activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 June 2017, by [section 226](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669579) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7285164"></a>
+
+## Part 3A Activities and consents
+
+<details><summary>Amendment history</summary>
+
+- Part 3A heading: inserted, on 1 June 2017, by [section 226](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669579) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7285154"></a>
+
+### Subpart 1 Activities
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
 ### Types of activity
 
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM3956184"></a>
 
 #### 35 Permitted activities
 
-(1) An activity is a permitted activity if it is described in regulations as a permitted activity.
+(1) An activity is a **permitted activity** if it is described in regulations as a permitted activity.
 
-(2) A person may undertake a permitted activity without a marine consent provided that the activity complies with any terms and conditions specified for the activity in regulations.
+(2) A person may undertake a permitted activity without a marine consent if the activity complies with any terms and conditions specified (for the activity) in regulations.
 
-(3) A person intending to undertake a permitted activity must notify the Environmental Protection Authority before undertaking the activity if required to do so by regulations made under this Act.
+(3) A person intending to undertake a permitted activity must notify the Environmental Protection Authority before undertaking the activity if required to do so by regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 35: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956185"></a>
 
 #### 36 Discretionary activities
 
-(1) An activity is a discretionary activity if this Act or regulations—
+(1) An activity is a **discretionary activity** if regulations—
 
 - (a) describe the activity as discretionary; or
 - (b) allow the activity with a marine consent; or
@@ -1573,8 +1768,7 @@ To avoid doubt,—
 
 <details><summary>Amendment history</summary>
 
-- Section 36(1): amended, on 31 October 2015, by [section 21(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644859) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 36(3): amended, on 31 October 2015, by [section 21(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644859) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 36: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1582,59 +1776,206 @@ To avoid doubt,—
 
 #### 37 Prohibited activities
 
-(1) An activity is a prohibited activity if it is described in this Act or regulations as a prohibited activity.
+(1) An activity is a **prohibited activity** if it is described in regulations as a prohibited activity.
 
-(2) No person may apply for a marine consent for a prohibited activity and a consent for a prohibited activity must not be granted.
+(2) No person may apply for a marine consent for a prohibited activity.
 
-(3) No person may undertake a prohibited activity.
+(3) No marine consent may be granted for a prohibited activity.
 
-(4) Subsection (3) is subject to [section 23](#DLM4312103).
+(4) Subject to [section 23](#DLM4312103), no person may undertake a prohibited activity.
 
 <details><summary>Amendment history</summary>
 
-- Section 37(1): amended, on 31 October 2015, by [section 22(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644860) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 37(4): amended, on 31 October 2015, by [section 22(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644860) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 37: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
-<a id="DLM3956187"></a>
+<a id="DLM7285157"></a>
 
-### Subpart 2 Marine consents
-
-<a id="DLM6643735"></a>
-
-#### 37A Application of this subpart
-
-This subpart applies only in relation to an activity described in section 20.
+### Subpart 2 EEZ policy statements
 
 <details><summary>Amendment history</summary>
 
-- Section 37A: inserted, on 31 October 2015, by [section 23](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644861) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Subpart 2 heading: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+### EEZ policy statements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM6643735"></a>
+
+#### 37A Purpose and scope of EEZ policy statements
+
+(1) The purpose of EEZ policy statements is to state objectives and policies to support decision-making on applications for marine consents in accordance with the purpose of this Act.
+
+(2) An EEZ policy statement may apply to all or part of the exclusive economic zone and the continental shelf.
+
+(3) In determining whether it is desirable to prepare an EEZ policy statement, the Minister may have regard to—
+
+- (a) the actual or potential effects of the use, development, or protection of natural resources:
+- (b) New Zealand’s obligations under any international conventions that relate to the marine environment:
+- (c) the matters in [subpart 2](#DLM3956145) of Part 1:
+- (d) any other relevant matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 37A: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7284730"></a>
+
+#### 37B Notification of, and consultation on, proposed EEZ policy statement
+
+Before issuing an EEZ policy statement, the Minister must—
+
+- (a) notify the public, iwi authorities, regional councils, and persons whose existing interests may be affected of—
+  - (i) the proposed statement; and
+  - (ii) the Minister’s reasons for considering that the proposed statement will support decision-making on applications for marine consents; and
+- (b) establish a process that the Minister considers gives the public, iwi authorities, regional councils, and persons whose existing interests are likely to be affected adequate time and opportunity to comment on the subject matter of the proposed statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 37B: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7284731"></a>
+
+#### 37C Matters to be considered by Minister when determining whether to issue EEZ policy statement
+
+In determining whether to issue the EEZ policy statement, the Minister must consider—
+
+- (a) the actual or potential effects of the use, development, or protection of natural resources; and
+- (b) New Zealand’s obligations under any international conventions that relate to the marine environment; and
+- (c) the matters in [subpart 2](#DLM3956145) of Part 1; and
+- (d) any submissions received on the proposed EEZ policy statement; and
+- (e) any other matter that the Minister considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 37C: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7284732"></a>
+
+#### 37D Revision, withdrawal, and approval of proposed EEZ policy statements
+
+(1) The Minister, after considering the matters in [section 37C](#DLM7284731), may make any changes, or no changes, to the proposed EEZ policy statement, as he or she thinks fit.
+
+(2) The Minister may withdraw all or part of a proposed EEZ policy statement at any time before the statement is approved under subsection (4).
+
+(3) The Minister must notify the persons mentioned in [section 37B(a)](#DLM7284730) of any withdrawal under subsection (2), including the reasons for the withdrawal.
+
+(4) The Governor-General may, by Order in Council, on the recommendation of the Minister, approve an EEZ policy statement.
+
+(5) The Minister must, as soon as practicable after an EEZ policy statement has been approved,—
+
+- (a) issue the statement by notice in the *Gazette*; and
+- (b) publicly notify the statement; and
+- (c) send a copy of the statement to the EPA; and
+- (d) provide every person who made a submission on the proposal with a copy of the approved statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 37D: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7284733"></a>
+
+#### 37E Changes to, or review or revocation of, EEZ policy statements
+
+(1) The Minister may review, change, or revoke an EEZ policy statement in accordance with [sections 37B to 37D](#DLM7284730) as if the review, change, or revocation were a proposed EEZ policy statement.
+
+(2) Despite subsection (1), the Minister may amend an EEZ policy statement without regard to [sections 37B to 37D](#DLM7284730) if the amendment is of minor effect or corrects a minor error.
+
+(3) When an EEZ policy statement is reviewed, the Minister must give notice of the review in the *Gazette*.
+
+(4) If an EEZ policy statement has been changed, the Minister must—
+
+- (a) issue the revised statement by notice in the *Gazette*; and
+- (b) send a copy of the revised statement to the EPA; and
+- (c) provide every person who made a submission on the proposal with a copy of the approved statement.
+
+(5) When an EEZ policy statement is revoked, the Minister must notify the revocation by notice in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 37E: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7284734"></a>
+
+#### 37F Incorporation of material by reference in EEZ policy statements
+
+An EEZ policy statement may incorporate material by reference under [sections 150 to 157](#DLM3956342).
+
+<details><summary>Amendment history</summary>
+
+- Section 37F: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7284735"></a>
+
+#### 37G EEZ policy statement is disallowable instrument
+
+An EEZ policy statement is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 37G: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7285152"></a>
+
+### Subpart 2A Applying for marine consents
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A heading: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
 ### Application for marine consent
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM3956189"></a>
 
 #### 38 Application for marine consent
 
-(1) Any person may apply to the Environmental Protection Authority for a marine consent to undertake a discretionary activity.
+(1) Any person may apply to the Environmental Protection Authority for a marine consent, a marine discharge consent, or a marine dumping consent to undertake a discretionary activity.
 
 (2) An application must—
 
 - (a) be made in the prescribed form; and
 - (b) fully describe the proposal; and
-- (c) include an impact assessment prepared in accordance with [section 39](#DLM3956190).
+- (c) include an impact assessment prepared in accordance with [section 39](#DLM3956190) and any requirements prescribed in regulations; and
+- (d) if the application relates to an activity referred to in [section 20(2)(a), (b), or (c)](#DLM4312100), include a description in general terms of how and when it is proposed that the structure, submarine pipeline, or submarine cable will be dealt with at the end of its life.
 
-(3) This section does not apply to the following activities:
+(3) If the application relates to an activity that is to be undertaken in connection with the decommissioning of an offshore installation used in connection with petroleum production, or a structure, submarine pipeline, or submarine cable associated with such an installation,—
 
-- (a) the discharge of harmful substances:
-- (b) the dumping of waste or other matter.
+- (a) the application must include an accepted decommissioning plan that covers the activity; and
+- (b) the proposed carrying out of the activity must be in accordance with that plan.
 
 <details><summary>Amendment history</summary>
 
-- Section 38(3): inserted, on 31 October 2015, by [section 24](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644720) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 38: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1644,128 +1985,150 @@ This subpart applies only in relation to an activity described in section 20.
 
 (1) An impact assessment must—
 
-- (a) describe the activity for which consent is sought; and
+- (a) describe the activity (or activities) for which consent is sought; and
 - (b) describe the current state of the area where it is proposed that the activity will be undertaken and the environment surrounding the area; and
-- (c) identify the effects of the activity on the environment and existing interests (including cumulative effects and effects that may occur in New Zealand or in the sea above or beyond the continental shelf beyond the outer limits of the exclusive economic zone; and
-- (d) identify persons whose existing interests are likely to be adversely affected by the activity; and
-- (e) describe any consultation undertaken with persons described in paragraph (d) and specify those who have given written approval to the activity; and
-- (f) include copies of any written approvals to the activity; and
-- (g) specify any possible alternative locations for, or methods for undertaking, the activity that may avoid, remedy, or mitigate any adverse effects; and
-- (h) specify the measures that the applicant intends to take to avoid, remedy, or mitigate the adverse effects identified.
+- (c) identify persons whose existing interests are likely to be adversely affected by the activity; and
+- (d) identify the effects of the activity on the environment and existing interests (including cumulative effects and effects that may occur in New Zealand or in the sea above or beyond the continental shelf beyond the outer limits of the exclusive economic zone); and
+- (e) identify the effects of the activity on the biological diversity and integrity of marine species, ecosystems, and processes; and
+- (f) identify the effects of the activity on rare and vulnerable ecosystems and habitats of threatened species; and
+- (g) describe any consultation undertaken with persons described in paragraph (c) and specify those persons who have given written approval to the activity; and
+- (h) include copies of any written approvals to the activity; and
+- (i) specify any possible alternative locations for, or methods for undertaking, the activity that may avoid, remedy, or mitigate any adverse effects; and
+- (j) specify the measures that could be taken to avoid, remedy, or mitigate the adverse effects identified (including measures that the applicant intends to take).
 
-(2) An impact assessment must contain the information required by subsection (1) in—
+(2) An impact assessment must also,—
+
+- (a) if it relates to an application for a marine discharge consent, describe the effects of the activity on human health:
+- (b) if it relates to an application for a marine dumping consent,—
+  - (i) describe the effects of the activity on human health; and
+  - (ii) specify any practical opportunities to reuse, recycle, or treat the waste or other matter:
+- (c) if it relates to any other application, describe the effects on human health that may arise from the effects of the activity on the environment.
+
+(3) An impact assessment must contain the information required under subsections (1) and (2) in—
 
 - (a) such detail as corresponds to the scale and significance of the effects that the activity may have on the environment and existing interests; and
 - (b) sufficient detail to enable the Environmental Protection Authority and persons whose existing interests are or may be affected to understand the nature of the activity and its effects on the environment and existing interests.
 
-(3) The impact assessment complies with subsection (1)(c) and (d) if the Environmental Protection Authority is satisfied that the applicant has made a reasonable effort to identify the matters described in those paragraphs.
+(4) The impact assessment complies with subsections (1)(c) to (f) and (2) if the Environmental Protection Authority is satisfied that the applicant has made a reasonable effort to identify the matters described in those provisions.
 
-(4) The measures that must be specified under subsection (1)(h) include any measures required by another marine management regime and any measures required by or under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) that may have the effect of avoiding, remedying, or mitigating the adverse effects of the activity on the environment or existing interests.
+(5) The measures that must be specified under subsection (1)(j) include any measures required by another marine management regime and any measures required by or under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) that may have the effect of avoiding, remedying, or mitigating the adverse effects of the activity on the environment or existing interests.
 
 <details><summary>Amendment history</summary>
 
-- Section 39(4): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 39: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
 <a id="DLM3956191"></a>
 
-#### 40 Obligation to deal with application promptly
+#### 40 Environmental Protection Authority must determine if application complete
 
-After receiving an application for a marine consent, the Environmental Protection Authority must deal with the application as promptly as is reasonable in the circumstances.
+The Environmental Protection Authority must, within 20 working days after receiving an application, determine whether the application complies with [section 38](#DLM3956189).
+
+<details><summary>Amendment history</summary>
+
+- Section 40: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956192"></a>
 
-#### 41 Environmental Protection Authority may return incomplete application
+#### 41 Environmental Protection Authority may commission independent review of impact assessment
 
-(1) If the Environmental Protection Authority decides that an application does not include an impact assessment that complies with [section 39](#DLM3956190) or any information required by this Act, it may return the application to the applicant as incomplete.
+(1) The Environmental Protection Authority may commission an independent review of an impact assessment for the purpose of determining whether the impact assessment complies with [section 39](#DLM3956190).
 
-(2) The EPA may seek advice under [section 44](#DLM3956195) to assist it in determining whether an impact assessment complies with [section 39](#DLM3956190).
+(2) If the EPA intends to commission a review, it must—
 
-(3) The EPA must return an incomplete application and give the applicant a written explanation for its finding that the application is incomplete within 10 working days after the application is received by the EPA.
+- (a) advise the applicant in writing; and
+- (b) include, with that advice, the EPA’s reasons for wanting to commission a review.
 
-(4) If, after the EPA returns an application as incomplete, the application is sent to the EPA again, the application is to be treated as a new application.
+(3) The applicant may object under [section 101](#DLM3956279) to a decision by the EPA to commission a review.
 
-(5) The applicant may object under [section 101](#DLM3956279) to a decision under subsection (1).
+(4) The EPA must, as soon as is reasonably practicable after receiving the results of a review, send a copy of the results to the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Section 41: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956193"></a>
 
-#### 42 Request for further information
+#### 42 Environmental Protection Authority may ask applicant to complete incomplete application
 
-(1) The Environmental Protection Authority may request an applicant to provide further information relating to an application.
+(1) If the Environmental Protection Authority considers that an application does not comply with [section 38](#DLM3956189) (including because the impact assessment does not comply with [section 39](#DLM3956190) or any requirements prescribed in regulations), the EPA may, in writing, request further information from an applicant to complete an application.
 
-(2) A request may be made at any reasonable time before a hearing under [section 50](#DLM3956203) or, if no hearing is to be held, before the EPA makes a decision on the application.
+(2) An applicant must, within 5 working days after receiving a request under subsection (1),—
 
-(3) A request must be in writing and set out the EPA's reasons for requesting further information.
+- (a) provide the information; or
+- (b) write to the EPA telling it that the applicant refuses to provide the information.
 
-(4) The EPA must provide a copy of the information provided by the applicant to every submitter as soon as practicable after the later of—
+(3) The EPA must continue to process an application even if the applicant—
 
-- (a) the day on which the EPA receives the information:
-- (b) the date on which the submitter makes a submission.
+- (a) does not respond to the request; or
+- (b) refuses to provide the information.
+
+<details><summary>Amendment history</summary>
+
+- Section 42: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM5966102"></a>
 
 #### 42A Joint processing and decision making on related applications
 
-(1) This section applies if the Environmental Protection Authority receives more than 1 application for a marine consent in relation to the same proposal (**related applications**) and at least 1 of the applications must be publicly notified under [section 45(2)](#DLM3956196).
-
-(2) The EPA may extend a time period that applies to the processing of an application for a non-notified activity in order to ensure that—
-
-- (a) the application and a related application are heard (if both are to be heard) at the same time and place:
-- (b) the EPA makes its decisions on the related applications on the same date.
-
 <details><summary>Amendment history</summary>
 
-- Section 42A: inserted, on 28 February 2014, by [section 25](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644721) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 42A: repealed, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM3956194"></a>
 
-#### 43 Response to request
+#### 43 Environmental Protection Authority must return incomplete application
 
-(1) An applicant who receives a request under [section 42(1)](#DLM3956193) must, within 5 working days after the date of the request,—
+(1) The EPA must, within 20 working days after an incomplete application is received by the EPA,—
 
-- (a) provide the information; or
-- (b) write to the Environmental Protection Authority telling it that the applicant agrees to provide the information; or
-- (c) write to the EPA telling it that the applicant refuses to provide the information.
+- (a) return the incomplete application; and
+- (b) give the applicant a written explanation for its finding that the application is incomplete.
 
-(2) After the EPA receives the applicant's letter under subsection (1)(b), the EPA must—
+(2) If, after the EPA returns an application as incomplete, the application is sent to the EPA again, the application must be treated as a new application.
 
-- (a) set a reasonable time within which the applicant must provide the information; and
-- (b) write to the applicant telling it the date by which the applicant must provide the information.
-
-(3) The EPA must consider the application under [section 59](#DLM3956212) even if the applicant—
-
-- (a) does not respond to the request; or
-- (b) agrees to provide the information under subsection (1)(b) but does not do so; or
-- (c) refuses to provide the information under subsection (1)(c).
-
-<a id="DLM3956195"></a>
-
-#### 44 Environmental Protection Authority may obtain advice or information
-
-(1) The Environmental Protection Authority may—
-
-- (a) commission an independent review of the impact assessment:
-- (b) commission any person to provide a report on a matter described in paragraph (d):
-- (c) seek advice from the Māori Advisory Committee on any matter related to the application:
-- (d) seek advice or information from any person on any aspect of—
-  - (i) an application for a marine consent; or
-  - (ii) the activity to which an application relates.
-
-(2) The EPA must tell an applicant in writing that it intends to commission a review or report or seek advice and include reasons for wanting to commission a review or report or seek advice.
-
-(3) Subsection (1) applies at any reasonable time before a hearing or, if no hearing is to be held, before a decision on the application is made.
-
-(4) The applicant for a consent may object under [section 101](#DLM3956279) to a decision to commission a review or a report, or to seek advice.
-
-(5) The EPA must, as soon as is reasonably practicable after receiving the advice or report (including a report on the results of a review), notify the applicant and every submitter that the advice or report is available at the EPA's office.
+(3) The applicant may object under [section 101](#DLM3956279) to a decision under subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 44 heading: amended, on 28 February 2014, by [section 26(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644724) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 44(1)(d): amended, on 28 February 2014, by [section 26(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644724) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 43: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM3956195"></a>
+
+#### 44 Joint processing and decision making on related applications
+
+(1) This section applies if—
+
+- (a) the Environmental Protection Authority receives more than 1 application for a marine consent in relation to the same proposal (**related applications**); and
+- (b) at least 1 of the related applications must be publicly notified under [section 46(1)(b)(i)](#DLM3956198); and
+- (c) the EPA considers that—
+  - (i) the related applications should be heard (if more than 1 are to be heard) at the same time and place; or
+  - (ii) decisions on the related applications should be made on the same date.
+
+(2) The EPA may extend a time period that applies to the processing of the related applications in order to ensure that—
+
+- (a) they are heard (if more than 1 are to be heard) at the same time and place:
+- (b) decisions on the related applications are made on the same date.
+
+(3) However, the EPA may not extend the time period beyond the latest date that applies to any of the related applications.
+
+(4) If any of the related applications is a publicly notifiable application for a section 20 activity, the EPA must delegate its functions under [sections 50 to 75](#DLM3956203) in relation to any other applications to the board of inquiry to allow all of the applications to be determined together unless the applicant requests otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 44: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -1773,13 +2136,67 @@ After receiving an application for a marine consent, the Environmental Protectio
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 28 February 2014, by [section 27](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644725) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Heading: repealed, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
 <a id="DLM5966109"></a>
 
 #### 44A Copy of consent applications for non-notified activities
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: repealed, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM5966110"></a>
+
+#### 44B Hearings in respect of consent applications for non-notified applications
+
+<details><summary>Amendment history</summary>
+
+- Section 44B: repealed, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+*\[Repealed\]*
+
+### Public notification and hearings of applications for marine consents for publicly notifiable activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM5966112"></a>
+
+#### 44C Application of sections 45 to 58
+
+<details><summary>Amendment history</summary>
+
+- Section 44C: repealed, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM7287543"></a>
+
+### Subpart 2B Disclosure and notification
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2B heading: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM3956196"></a>
+
+#### 45 Copy of application for non-notified activity
 
 If the Environmental Protection Authority is satisfied that an application for a marine consent for a non-notified activity is complete, the EPA—
 
@@ -1795,74 +2212,51 @@ If the Environmental Protection Authority is satisfied that an application for a
 
 <details><summary>Amendment history</summary>
 
-- Section 44A: inserted, on 28 February 2014, by [section 27](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644725) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 45: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
-<a id="DLM5966110"></a>
-
-#### 44B Hearings in respect of consent applications for non-notified applications
-
-(1) The Environmental Protection Authority may conduct a hearing on an application for a marine consent for a non-notified activity if the EPA considers it necessary or desirable.
-
-(2) Despite subsection (1), the EPA must conduct a hearing if the applicant requests a hearing.
-
-(3) The Schedule applies to hearings of applications for marine consents for non-notified activities.
+### Submissions
 
 <details><summary>Amendment history</summary>
 
-- Section 44B: inserted, on 28 February 2014, by [section 27](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644725) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Heading: repealed, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
-### Public notification and hearings of applications for marine consents for publicly notifiable activities
+<a id="DLM3956198"></a>
 
-<details><summary>Amendment history</summary>
+#### 46 Copy of application for publicly notified activity
 
-- Heading: inserted, on 28 February 2014, by [section 27](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644725) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+(1) If the Environmental Protection Authority is satisfied that an application for a marine consent for a publicly notifiable activity is complete, it must,—
 
-</details>
+- (a) if the application is for a section 20 activity, immediately notify the Minister in writing that an application has been made (to allow a board of inquiry to be appointed under [section 52](#DLM4670829)); and
+- (b) within 20 working days,—
+  - (i) give public notice of the application; and
+  - (ii) serve a copy of the notice on—
+    - (A) every other Minister with responsibilities that may be affected by the activity for which consent is sought:
+    - (B) Maritime New Zealand:
+    - (C) iwi authorities that the EPA considers may be affected by the application:
+    - (D) customary marine title groups that the EPA considers may be affected by the application:
+    - (E) protected customary rights groups that the EPA considers may be affected by the application:
+    - (F) other persons that the EPA considers have existing interests that may be affected by the application:
+    - (G) regional councils whose regions may be affected by the application.
 
-<a id="DLM5966112"></a>
-
-#### 44C Application of sections 45 to 58
-
-[Sections 45 to 58](#DLM3956196) apply to applications for marine consents for publicly notifiable activities.
-
-<details><summary>Amendment history</summary>
-
-- Section 44C: inserted, on 28 February 2014, by [section 27](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644725) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-
-</details>
-
-<a id="DLM3956196"></a>
-
-#### 45 Public notice of consent applications
-
-(1) If the Environmental Protection Authority is satisfied that an application for a marine consent is complete, it must give public notice of the application and also must serve a copy of the notice on—
-
-- (a) Ministers with responsibilities that may be affected by the activity for which consent is sought:
-- (b) Maritime New Zealand:
-- (c) any of the following that the EPA considers may be affected by the application:
-  - (i) iwi authorities:
-  - (ii) customary marine title groups:
-  - (iii) protected customary rights groups:
-- (d) other persons that the EPA considers have existing interests that may be affected by the application:
-- (e) regional councils whose regions may be affected by the application.
-
-(2) The application must be notified within 10 working days after the date on which the EPA is satisfied that the application is complete.
-
-(3) The notice must—
+(2) The notice under subsection (1)(b)(i) must—
 
 - (a) be in the prescribed form; and
 - (b) give a summary of the application for consent; and
 - (c) specify where the application is available for inspection.
 
-### Submissions
+<details><summary>Amendment history</summary>
 
-<a id="DLM3956198"></a>
+- Section 46: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-#### 46 Making of submissions
+</details>
+
+<a id="DLM3956199"></a>
+
+#### 47 Making of submissions
 
 (1) Any person may make a submission to the Environmental Protection Authority about an application for a marine consent.
 
@@ -1870,181 +2264,314 @@ If the Environmental Protection Authority is satisfied that an application for a
 
 (3) A submitter must provide a copy of the submission to the applicant as soon as is reasonably practicable after serving it on the EPA.
 
-<a id="DLM3956199"></a>
+<details><summary>Amendment history</summary>
 
-#### 47 Time limit for submissions
+- Section 47: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-Submissions must be made not later than 20 working days after public notification of the application under [section 45](#DLM3956196).
+</details>
 
 <a id="DLM3956200"></a>
 
-#### 48 Advice of submissions to applicant
+#### 48 Time limit for submissions
 
-As soon as is reasonably practicable after the closing date for submissions, the Environmental Protection Authority must give the applicant a list of all the submissions that it has received.
+Submissions must be made not later than 30 working days after public notification of the application under [section 46](#DLM3956198).
+
+<details><summary>Amendment history</summary>
+
+- Section 48: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956201"></a>
 
-#### 49 Meetings and mediation to resolve matters before decision
+#### 49 Advising applicants of submissions
 
-(1) The Environmental Protection Authority may request the applicant for a marine consent and 1 or more submitters to meet to discuss any matters in dispute in relation to the application for consent, or to enter mediation to resolve a dispute.
+As soon as is reasonably practicable after the closing date for submissions, the Environmental Protection Authority must give the applicant a list of all the submissions that it has received in relation to the relevant application.
 
-(2) The person who conducts the meeting or mediation must report to the EPA and the persons who were at the meeting or mediation on the outcome of the meeting or mediation.
+<details><summary>Amendment history</summary>
+
+- Section 49: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286017"></a>
+
+### Subpart 2C Considering applications
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2C heading: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+### Non-notified activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM3956203"></a>
+
+#### 50 Hearings in respect of applications for non-notified activities
+
+(1) The Environmental Protection Authority must conduct a hearing on an application for a marine consent for a non-notified activity if the applicant requests a hearing.
+
+(2) The EPA may conduct a hearing, even if the applicant does not request one, if the EPA considers it necessary or desirable.
+
+(3) [Schedule 2](#DLM5968419) applies to hearings of applications for marine consents for non-notified activities.
+
+<details><summary>Amendment history</summary>
+
+- Section 50: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+### Publicly notifiable activities other than section 20 activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM3956204"></a>
+
+#### 51 Hearings in respect of applications for publicly notifiable activities other than section 20 activities
+
+(1) If an application is for a publicly notifiable activity other than a section 20 activity, the Environmental Protection Authority must conduct a hearing on an application if the applicant or a submitter requests a hearing.
+
+(2) The EPA may conduct a hearing, even if neither the applicant nor any submitter requests one, if the EPA considers it necessary or desirable.
+
+(3) [Schedule 3](#DLM7286760) applies to hearings under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 51: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+### Publicly notifiable section 20 activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM4670829"></a>
+
+#### 52 Minister must appoint boards of inquiry for applications for publicly notifiable section 20 activities
+
+(1) As soon as practicable on being notified in accordance with [section 46(1)(a)](#DLM3956198), the Minister must appoint a board of inquiry to—
+
+- (a) decide an application for a section 20 activity; and
+- (b) complete the performance or exercise of the functions, duties, and powers prescribed in this Part, in relation to the application (including any appeals in relation to the matter that are filed in any court).
+
+(2) The Minister may, as the Minister sees fit, set terms of reference about administrative matters relating to the inquiry.
+
+(3) The Minister must appoint 3 to 5 suitable persons to be members of the board of inquiry.
+
+(4) The Minister may, if he or she considers it appropriate,—
+
+- (a) invite the EPA to nominate persons to be members of the board:
+- (b) appoint a member of the EPA board to be a member of the board of inquiry.
+
+(5) In appointing a person to the board, the Minister must consider the need for the board to have available to it from its members, knowledge, skill, and experience relating to—
+
+- (a) this Act; and
+- (b) the activity or type of activities that the board will be considering; and
+- (c) tikanga Māori; and
+- (d) legal expertise; and
+- (e) relevant technical expertise.
+
+(6) The Minister must appoint a chairperson.
+
+(7) The chairperson may (but need not) be a current, former, or retired Environment Court Judge or a retired High Court Judge.
+
+(8) [Schedule 4](#DLM7286769) applies to boards of inquiry and applications considered by a board of inquiry.
+
+(9) A member of a board of inquiry is not liable for anything the member does, or omits to do, in good faith in performing or exercising the functions, duties, and powers of the board.
+
+<details><summary>Amendment history</summary>
+
+- Section 52: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+### Provisions that apply to all applications
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM3956205"></a>
+
+#### 53 Obligation to deal with application promptly
+
+(1) A marine consent authority must deal with any application for a marine consent as promptly as is reasonable in the circumstances.
+
+(2) If [section 38(3)](#DLM3956189) applies to the application (and it is not returned under [section 43](#DLM3956194)), the Environmental Protection Authority must decide the application no more than 9 months after it determines under [section 40](#DLM3956191) that the application is complete.
+
+<details><summary>Amendment history</summary>
+
+- Section 53: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM3956206"></a>
+
+#### 54 Request for further information
+
+(1) A marine consent authority may request that an applicant provide further information relating to an application.
+
+(2) A request may be made at any reasonable time—
+
+- (a) before a hearing under [section 50](#DLM3956203) or [51](#DLM3956204) or [Schedule 4](#DLM7286769); or
+- (b) if no hearing is held, before the marine consent authority makes a decision on the application.
+
+(3) A request must be in writing and set out the marine consent authority’s reasons for requesting further information.
+
+(4) The marine consent authority must, in the case of a publicly notified application, provide a copy of the information provided by the applicant to every submitter as soon as practicable after the later of—
+
+- (a) the date on which it receives the information; and
+- (b) the date on which the submitter makes a submission.
+
+<details><summary>Amendment history</summary>
+
+- Section 54: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM3956207"></a>
+
+#### 55 Response to request
+
+(1) An applicant who receives a request under [section 54(1)](#DLM3956206) must, within 5 working days after the date of the request,—
+
+- (a) provide the information; or
+- (b) write to the marine consent authority telling it that the applicant agrees to provide the information; or
+- (c) write to the marine consent authority telling it that the applicant refuses to provide the information.
+
+(2) After the marine consent authority receives the applicant's letter under subsection (1)(b), the marine consent authority must—
+
+- (a) set a reasonable time within which the applicant must provide the information; and
+- (b) write to the applicant advising the applicant of the date by which the applicant must provide the information.
+
+(3) The marine consent authority must consider the application under [section 59](#DLM3956212) even if the applicant—
+
+- (a) does not respond to the request; or
+- (b) agrees to provide the information under subsection (1)(b) but does not do so; or
+- (c) refuses to provide the information under subsection (1)(c).
+
+<details><summary>Amendment history</summary>
+
+- Section 55: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM3956208"></a>
+
+#### 56 Marine consent authority may obtain advice or information
+
+(1) A marine consent authority may—
+
+- (a) commission an independent review of an impact assessment (if no review was commissioned under [section 41](#DLM3956192)):
+- (b) seek advice from the Māori Advisory Committee on any matter related to the application:
+- (c) seek advice or information from any person on any aspect of—
+  - (i) an application for a marine consent; or
+  - (ii) the activity to which an application relates:
+- (d) commission any person to provide a report on any aspect of—
+  - (i) an application for a marine consent; or
+  - (ii) the activity to which an application relates.
+
+(2) The marine consent authority must advise an applicant in writing—
+
+- (a) if it intends to commission a review or report or seek advice or information; and
+- (b) of the reasons for wanting to do so.
+
+(3) Subsection (1) applies at any reasonable time—
+
+- (a) before a hearing is held; or
+- (b) if no hearing is to be held, before a decision on the application is made.
+
+(4) An applicant may object under [section 101](#DLM3956279) to a decision to commission a review or a report, or to seek advice or information.
+
+(5) The marine consent authority must, as soon as is reasonably practicable after receiving any advice or report under this section, notify the applicant and every submitter that the advice or report is available at the EPA’s office.
+
+<details><summary>Amendment history</summary>
+
+- Section 56: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM3956209"></a>
+
+#### 57 Meetings and mediation to resolve matters before decision
+
+(1) The marine consent authority may request that an applicant for a marine consent and 1 or more submitters—
+
+- (a) meet to discuss any matters in dispute in relation to the application for consent; or
+- (b) enter mediation to resolve any matters in dispute in relation to the application for consent.
+
+(2) The person who conducts the meeting or mediation must report on the outcome of the meeting or mediation to—
+
+- (a) the marine consent authority; and
+- (b) the persons who were at the meeting or mediation.
 
 (3) The report must set out—
 
 - (a) the matters that were agreed at the meeting or mediation; and
 - (b) the matters that were not resolved.
 
-(4) The report must not include anything communicated or made available at the meeting or during the mediation on a without prejudice basis.
-
-### Hearings
-
-<a id="DLM3956203"></a>
-
-#### 50 Obligation to hold hearing
-
-The Environmental Protection Authority—
-
-- (a) may conduct a hearing on an application for a consent if the EPA considers it necessary or desirable; but
-- (b) must conduct a hearing if the applicant or a submitter requests a hearing.
-
-<a id="DLM3956204"></a>
-
-#### 51 Hearing date and notice
-
-(1) If a hearing of an application for a marine consent is to be held, the Environmental Protection Authority must fix a commencement date and time and the place of the hearing.
-
-(2) The date for the commencement of any hearing must not be later than 40 working days after the closing date for submissions on the application.
-
-(3) The EPA must give at least 20 working days' notice of the commencement date and time and the place of a hearing to—
-
-- (a) the applicant; and
-- (b) every submitter on the application who stated that he or she wished to be heard and who has not subsequently advised that he or she does not wish to be heard.
-
-(4) The EPA may give directions as to evidence and the general conduct of the hearing.
-
-<a id="DLM4670829"></a>
-
-#### 52 Time limit for hearing
-
-A hearing must be completed not later than 40 working days after the first day of the hearing.
-
-<a id="DLM3956205"></a>
-
-#### 53 Hearings to be public and without unnecessary formality
-
-(1) A hearing must be held in public unless the Environmental Protection Authority directs, under [section 158(3)(a)](#DLM3956348), that the whole or part of a hearing is to be held with the public excluded.
-
-(2) The EPA must establish a procedure for a hearing that is appropriate and fair in the circumstances.
-
-(3) In determining an appropriate and fair procedure for a hearing, the EPA must—
-
-- (a) avoid unnecessary formality; and
-- (b) recognise tikanga Māori where appropriate, and receive evidence written or spoken in Māori, and [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) applies accordingly.
-
-(4) No person may question a party or witness unless the EPA gives permission.
+(4) The report must not include anything communicated or made available on a without prejudice basis at the meeting or during the mediation.
 
 <details><summary>Amendment history</summary>
 
-- Section 53(3)(b): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+- Section 57: replaced, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
-
-<a id="DLM3956206"></a>
-
-#### 54 Persons who may be heard at hearings
-
-(1) At a hearing, the applicant and every submitter who stated that he or she wished to be heard at the hearing may speak (either personally or through a representative) and call evidence.
-
-(2) However, the Environmental Protection Authority may, if it considers that there is likely to be excessive repetition, limit the circumstances in which parties having the same interest in a matter may speak or call evidence in support.
-
-(3) The Environmental Protection Authority may proceed with a hearing even if the applicant or a submitter who stated that he or she wished to be heard fails to appear at the hearing if the EPA considers it fair and reasonable to do so.
-
-<a id="DLM3956207"></a>
-
-#### 55 Provisions relating to hearings
-
-(1) The following provisions of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) apply to every hearing:
-
-- (a) [section 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) (which gives powers to maintain order):
-- (b) [section 4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153) (which relates to evidence):
-- (c) [section 4D](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157) (which gives power to summon witnesses):
-- (d) [section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) (which relates to the service of a summons):
-- (e) [section 6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161) (which relates to the protection of witnesses):
-- (f) [section 7](../1908/25-commissions-of-inquiry-act-1908.md#DLM139163) (which relates to allowances for witnesses).
-
-(2) Every summons to a witness to appear at a hearing must be in the prescribed form and be signed on behalf of the Environmental Protection Authority or by the chairperson of the committee that is to conduct the hearing.
-
-(3) All allowances for a witness must be paid by the party on whose behalf the witness is called.
-
-(4) At a hearing, the following persons must give to the EPA any information and advice that is relevant and reasonably necessary to decide the application if the EPA asks for it:
-
-- (a) a person who reviewed the impact assessment or provided advice under [section 44](#DLM3956195):
-- (b) a person who is heard or represented at the hearing.
-
-<a id="DLM3956208"></a>
-
-#### 56 Control of hearings
-
-The Environmental Protection Authority may exercise a power under [section 57](#DLM3956209) or [58](#DLM3956210) after considering whether the scale and significance of the hearing makes the exercise of the power appropriate.
-
-<a id="DLM3956209"></a>
-
-#### 57 Directions to provide evidence within time limits
-
-(1) The Environmental Protection Authority may direct the applicant to provide briefs of evidence to the EPA before the hearing.
-
-(2) The applicant must provide its briefs of evidence at least 15 working days before the hearing.
-
-(3) The EPA may direct a submitter who is intending to call expert evidence to provide briefs of the evidence to the EPA before the hearing.
-
-(4) The submitter must provide the briefs of evidence at least 10 working days before the hearing.
-
-(5) The EPA must, as soon as practicable after the EPA receives the briefs of evidence, give—
-
-- (a) a copy of the applicant's brief of evidence to every submitter; and
-- (b) a copy of a submitter's briefs of evidence to the applicant.
 
 <a id="DLM3956210"></a>
 
 #### 58 Directions before or at hearings
 
-(1) Before or at the hearing, the Environmental Protection Authority may do 1 or more of the following:
+<details><summary>Amendment history</summary>
 
-- (a) specify the order of business at the hearing, including the order in which evidence and submissions are presented:
-- (b) direct that evidence and submissions be—
-  - (i) recorded; or
-  - (ii) taken as read; or
-  - (iii) limited to matters in dispute:
-- (c) direct the applicant, when presenting evidence or a submission, to present it within a time limit:
-- (d) direct a submitter, when presenting evidence or a submission, to present it within a time limit.
+- Section 58: repealed, on 1 June 2017, by [section 227](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669581) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-(2) At the hearing, the EPA may seek advice on an application or the activity to which the application relates under [section 44(1)](#DLM3956195), if the applicant agrees.
+</details>
 
-(3) The EPA must provide copies of the advice to the applicant and submitters.
+*\[Repealed\]*
 
-(4) At the hearing, the EPA may direct a person presenting a submission not to present—
+<a id="DLM7287565"></a>
 
-- (a) the whole submission, if all of it is irrelevant or not in dispute; or
-- (b) any part of the submission that is irrelevant or not in dispute.
+### Subpart 2D Decisions
 
-(5) Before or at the hearing, the EPA may direct that a submission or a part of a submission be struck out if the EPA considers—
+<details><summary>Amendment history</summary>
 
-- (a) that the submission, or the part, is frivolous or vexatious; or
-- (b) that the submission, or the part, discloses no reasonable or relevant case; or
-- (c) that it would be an abuse of the hearing process to allow the whole submission, or the part, to be taken further.
+- Subpart 2D heading: inserted, on 1 June 2017, by [section 228](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669624) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-(6) If the EPA gives a direction under subsection (5), it must record the reasons for the direction and give a copy of the reasons to the submitter whose submission is affected by the direction.
+</details>
 
 ### Decisions
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 June 2017, by [section 228](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669624) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM3956212"></a>
 
-#### 59 Environmental Protection Authority’s consideration of application
+#### 59 Marine consent authority’s consideration of application
 
-(1) This section and [sections 60](#DLM3956213) and [61](#DLM4464017) apply when the Environmental Protection Authority is considering an application for a marine consent and submissions on the application.
+(1) This section and [sections 60](#DLM3956213) and [61](#DLM4464017) apply when a marine consent authority is considering an application for a marine consent and submissions on the application.
 
-(2) The EPA must take into account—
+(2) If the application relates to a section 20 activity (other than an activity referred to in [section 20(2)(ba)](#DLM4312100)), a marine consent authority must take into account—
 
 - (a) any effects on the environment or existing interests of allowing the activity, including—
   - (i) cumulative effects; and
@@ -2060,78 +2587,149 @@ The Environmental Protection Authority may exercise a power under [section 57](#
 - (h) the nature and effect of other marine management regimes; and
 - (i) best practice in relation to an industry or activity; and
 - (j) the extent to which imposing conditions under [section 63](#DLM3956215) might avoid, remedy, or mitigate the adverse effects of the activity; and
-- (k) relevant regulations; and
-- (l) any other applicable law; and
-- (m) any other matter the EPA considers relevant and reasonably necessary to determine the application.
+- (k) relevant regulations (other than EEZ policy statements); and
+- (l) any other applicable law (other than EEZ policy statements); and
+- (m) any other matter the marine consent authority considers relevant and reasonably necessary to determine the application.
 
-(3) The EPA must have regard to—
+(2A) If the application is for a marine discharge consent, the EPA must take into account—
 
+- (a) the matters described in subsection (2), except paragraph (c); and
+- (b) the effects on human health of the discharge of harmful substances if consent is granted.
+
+(2B) If the application is for a marine dumping consent or relates to an activity referred to in [section 20(2)(ba)](#DLM4312100), the EPA must take into account—
+
+- (a) the matters described in subsection (2), except paragraphs (c), (f), (g), and (i); and
+- (b) the effects on human health of the dumping of waste or other matter, or the abandonment of the pipeline, if consent is granted; and
+- (c) any alternative methods of disposal of the waste, other matter, or pipeline that could be used; and
+- (d) whether there are practical opportunities to reuse, recycle, or treat the waste, other matter, or pipeline.
+
+(3) The marine consent authority must have regard to—
+
+- (aa) EEZ policy statements; and
 - (a) any submissions made and evidence given in relation to the application; and
-- (b) any advice, reports, or information it has sought and received in relation to the application; and
+- (b) any advice, reports, or information sought under this Part and received in relation to the application; and
 - (c) any advice received from the Māori Advisory Committee.
 
-(4) When considering an application affected by [section 74](#DLM3956227), the EPA must also have regard to the value of the investment in the activity of the existing consent holder.
+(4) When considering an application affected by [section 74](#DLM3956227), the marine consent authority must also have regard to the value of the investment in the activity of the existing consent holder.
 
-(5) Despite subsection (3), the EPA must not have regard to—
+(5) Despite subsection (3), the marine consent authority must not have regard to—
 
 - (a) trade competition or the effects of trade competition; or
 - (b) the effects on climate change of discharging greenhouse gases into the air; or
 - (c) any effects on a person's existing interest if the person has given written approval to the proposed activity.
 
-(6) Subsection (5)(c) does not apply if the person has given written approval but the person withdraws the approval by giving written notice to the EPA—
+(6) Subsection (5)(c) does not apply if the person has given written approval but the person withdraws the approval by giving written notice to the marine consent authority—
 
 - (a) before the date of the hearing, if there is one; or
-- (b) if there is no hearing, before the EPA decides the application.
+- (b) if there is no hearing, before the marine consent authority decides the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 59 heading: amended, on 1 June 2017, by [section 229(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(1): amended, on 1 June 2017, by [section 229(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(2): amended, on 1 June 2017, by [section 229(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(2)(k): amended, on 1 June 2017, by [section 229(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(2)(l): amended, on 1 June 2017, by [section 229(5)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(2)(m): amended, on 1 June 2017, by [section 229(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(2A): inserted, on 1 June 2017, by [section 229(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(2B): inserted, on 1 June 2017, by [section 229(7)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(3): amended, on 1 June 2017, by [section 229(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(3)(aa): inserted, on 1 June 2017, by [section 229(8)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(3)(b): replaced, on 1 June 2017, by [section 229(9)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(4): amended, on 1 June 2017, by [section 229(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(5): amended, on 1 June 2017, by [section 229(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(6): amended, on 1 June 2017, by [section 229(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 59(6)(b): amended, on 1 June 2017, by [section 229(6)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669626) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956213"></a>
 
 #### 60 Matters to be considered in deciding extent of adverse effects on existing interests
 
-In considering the effects of an activity on existing interests under [section 59(2)(a)](#DLM3956212), the Environmental Protection Authority must have regard to—
+In considering the effects of an activity on existing interests under [section 59(2)(a)](#DLM3956212), a marine consent authority must have regard to—
 
 - (a) the area that the activity would have in common with the existing interest; and
 - (b) the degree to which both the activity and the existing interest must be carried out to the exclusion of other activities; and
 - (c) whether the existing interest can be exercised only in the area to which the application relates; and
 - (d) any other relevant matter.
 
+<details><summary>Amendment history</summary>
+
+- Section 60: amended, on 1 June 2017, by [section 230](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669627) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM4464017"></a>
 
 #### 61 Information principles
 
-(1) When considering an application for a marine consent, the Environmental Protection Authority must—
+(1) When considering an application for a marine consent, a marine consent authority must—
 
 - (a) make full use of its powers to request information from the applicant, obtain advice, and commission a review or a report; and
 - (b) base decisions on the best available information; and
 - (c) take into account any uncertainty or inadequacy in the information available.
 
-(2) If, in relation to making a decision under this Act, the information available is uncertain or inadequate, the EPA must favour caution and environmental protection.
+(2) If, in relation to making a decision under this Act, the information available is uncertain or inadequate, the marine consent authority must favour caution and environmental protection.
 
-(3) If favouring caution and environmental protection means that an activity is likely to be refused, the EPA must first consider whether taking an adaptive management approach would allow the activity to be undertaken.
+(3) If favouring caution and environmental protection means that an activity is likely to be refused, the marine consent authority must first consider whether taking an adaptive management approach would allow the activity to be undertaken.
 
-(4) Subsection (3) does not limit [section 63](#DLM3956215) or [64](#DLM4464018).
+(4) Subsection (3) does not—
+
+- (a) apply to an application for—
+  - (i) a marine dumping consent; or
+  - (ii) a marine discharge consent; or
+  - (iii) a marine consent in relation to an activity referred to in [section 20(2)(ba)](#DLM4312100); or
+- (b) limit [section 63](#DLM3956215) or [64](#DLM4464018).
 
 (5) In this section, **best available information** means the best information that, in the particular circumstances, is available without unreasonable cost, effort, or time.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(1): amended, on 1 June 2017, by [section 231(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669628) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 61(2): amended, on 1 June 2017, by [section 231(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669628) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 61(3): amended, on 1 June 2017, by [section 231(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669628) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 61(4): replaced, on 1 June 2017, by [section 231(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669628) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956214"></a>
 
 #### 62 Decisions on applications for marine consents
 
-(1) After complying with [sections 59 to 61](#DLM3956212), the EPA may—
+(1) After complying with [sections 59 to 61](#DLM3956212), a marine consent authority may—
 
 - (a) grant an application for a marine consent, in whole or in part, and issue a consent; or
 - (b) refuse the application.
 
-(2) To avoid doubt, the EPA may refuse an application for a consent if it considers that it does not have adequate information to determine the application.
+(1A) However, the marine consent authority must refuse an application for a marine dumping consent or an application relating to an activity referred to in [section 20(2)(ba)](#DLM4312100) if—
 
-(3) If the EPA grants the application, it may issue the consent subject to conditions under [section 63](#DLM3956215).
+- (a) the marine consent authority considers that the waste, other matter, or pipeline may be reused, recycled, or treated without—
+  - (i) more than minor adverse effects on human health or the environment; or
+  - (ii) imposing costs on the applicant that are unreasonable in the circumstances; or
+- (b) the waste, other matter, or pipeline is identified in such a way that it is not possible to assess the potential effects of dumping or abandoning it on human health or the environment; or
+- (c) the marine consent authority considers that dumping the waste or other matter or abandoning the pipeline is not the best approach to its disposal in the circumstances.
+
+(2) To avoid doubt, the marine consent authority may refuse an application for a consent if it considers that it does not have adequate information to determine the application.
+
+(3) If the marine consent authority grants the application, it may issue the consent subject to conditions under [section 63](#DLM3956215).
+
+<details><summary>Amendment history</summary>
+
+- Section 62(1): amended, on 1 June 2017, by [section 232(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669629) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 62(1A): inserted, on 1 June 2017, by [section 232(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669629) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 62(2): amended, on 1 June 2017, by [section 232(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669629) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 62(3): amended, on 1 June 2017, by [section 232(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669629) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956215"></a>
 
 #### 63 Conditions of marine consents
 
-(1) The Environmental Protection Authority may grant a marine consent on any condition that it considers appropriate to deal with adverse effects of the activity authorised by the consent on the environment or existing interests.
+(1) A marine consent authority may grant a marine consent on any condition that it considers appropriate to deal with adverse effects of the activity authorised by the consent on the environment or existing interests.
 
-(2) The conditions that the EPA may impose include, but are not limited to, conditions—
+(2) The conditions that the marine consent authority may impose include, but are not limited to, conditions—
 
 - (a) requiring the consent holder to—
   - (i) provide a bond for the performance of any 1 or more conditions of the consent:
@@ -2139,14 +2737,19 @@ In considering the effects of an activity on existing interests under [section 5
   - (iii) monitor, and report on, the exercise of the consent and the effects of the activity it authorises:
   - (iv) appoint an observer to monitor the activity authorised by the consent and its effects on the environment:
   - (v) make records related to the activity authorised by the consent available for audit:
-- (b) that together amount or contribute to an adaptive management approach.
+- (b) that, if [section 64](#DLM4464018) applies, together amount or contribute to an adaptive management approach.
 
-(3) However, the EPA must not impose a condition on a consent if the condition would be inconsistent with this Act or any regulations.
+(3) However, the marine consent authority must not impose a condition on a consent if the condition would be inconsistent with this Act or any regulations.
 
-(4) To avoid doubt, the EPA may not impose a condition to deal with an effect if the condition would conflict with a measure required in relation to the activity by another marine management regime or the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
+(4) To avoid doubt, the marine consent authority may not impose a condition to deal with an effect if the condition would conflict with a measure required in relation to the activity by another marine management regime or the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 <details><summary>Amendment history</summary>
 
+- Section 63(1): amended, on 1 June 2017, by [section 233(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669630) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 63(2): amended, on 1 June 2017, by [section 233(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669630) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 63(2)(b): amended, on 1 June 2017, by [section 233(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669630) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 63(3): amended, on 1 June 2017, by [section 233(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669630) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 63(4): amended, on 1 June 2017, by [section 233(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669630) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 63(4): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
@@ -2155,22 +2758,36 @@ In considering the effects of an activity on existing interests under [section 5
 
 #### 64 Adaptive management approach
 
-(1) The Environmental Protection Authority may incorporate an adaptive management approach into a marine consent granted for an activity.
+(1AA) This section does not apply to—
+
+- (a) a marine dumping consent; or
+- (b) a marine discharge consent; or
+- (c) a marine consent in relation to an activity referred to in [section 20(2)(ba)](#DLM4312100).
+
+(1) A marine consent authority may incorporate an adaptive management approach into a marine consent granted for an activity.
 
 (2) An **adaptive management approach** includes—
 
 - (a) allowing an activity to commence on a small scale or for a short period so that its effects on the environment and existing interests can be monitored:
 - (b) any other approach that allows an activity to be undertaken so that its effects can be assessed and the activity discontinued, or continued with or without amendment, on the basis of those effects.
 
-(3) In order to incorporate an adaptive management approach into a marine consent, the EPA may impose conditions under [section 63](#DLM3956215) that authorise the activity to be undertaken in stages, with a requirement for regular monitoring and reporting before the next stage of the activity may be undertaken or the activity continued for the next period.
+(3) In order to incorporate an adaptive management approach into a marine consent, a marine consent authority may impose conditions under [section 63](#DLM3956215) that authorise the activity to be undertaken in stages, with a requirement for regular monitoring and reporting before the next stage of the activity may be undertaken or the activity continued for the next period.
 
 (4) A stage may relate to the duration of the consent, the area over which the consent is granted, the scale or intensity of the activity, or the nature of the activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1AA): inserted, on 1 June 2017, by [section 234(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 64(1): amended, on 1 June 2017, by [section 234(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 64(3): amended, on 1 June 2017, by [section 234(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669631) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956216"></a>
 
 #### 65 Bonds
 
-(1) A bond required under [section 63(2)(a)(i)](#DLM3956215) may be given for the performance of any 1 or more conditions of a marine consent that the Environmental Protection Authority considers appropriate and may continue after the expiry of the consent to secure the ongoing performance of conditions relating to long-term effects, including—
+(1) A bond required under [section 63(2)(a)(i)](#DLM3956215) may be given for the performance of any 1 or more conditions of a marine consent that a marine consent authority considers appropriate and may continue after the expiry of the consent to secure the ongoing performance of conditions relating to long-term effects, including—
 
 - (a) a condition relating to the alteration, demolition, or removal of structures:
 - (b) a condition relating to remedial, restoration, or maintenance work:
@@ -2181,11 +2798,21 @@ In considering the effects of an activity on existing interests under [section 5
 - (a) require that the bond be given before the consent is exercised or at any other time:
 - (b) provide that the liability of the holder of the consent be not limited to the amount of the bond:
 - (c) require the bond to be given to secure performance of conditions of the consent, including conditions relating to any adverse effects on the environment or existing interests that become apparent during or after the expiry of the consent:
-- (d) require the holder of the consent to provide such security as the EPA thinks fit for the performance of any condition of the bond:
-- (e) require the holder of the consent to provide a guarantor (acceptable to the EPA) to bind itself to pay for the carrying out of a condition in the event of a default by the holder or the occurrence of an adverse environmental effect requiring remedy:
-- (f) provide that the bond may be varied, cancelled, or renewed at any time by agreement between the holder and the EPA.
+- (d) require the holder of the consent to provide such security as the marine consent authority thinks fit for the performance of any condition of the bond:
+- (e) require the holder of the consent to provide a guarantor (acceptable to the marine consent authority) to bind itself to pay for the carrying out of a condition in the event of a default by the holder or the occurrence of an adverse environmental effect requiring remedy:
+- (f) provide that the bond may be varied, cancelled, or renewed at any time by agreement between the holder and the marine consent authority.
 
-(3) If the EPA considers that an adverse effect may continue or arise at any time after the expiration of a marine consent, the EPA may require that a bond continue for a specified period that the EPA thinks fit.
+(3) If the marine consent authority considers that an adverse effect may continue or arise at any time after the expiration of a marine consent, the marine consent authority may require that a bond continue for a specified period that the marine consent authority thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(1): amended, on 1 June 2017, by [section 235(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669632) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 65(2)(d): amended, on 1 June 2017, by [section 235(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669632) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 65(2)(e): amended, on 1 June 2017, by [section 235(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669632) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 65(2)(f): amended, on 1 June 2017, by [section 235(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669632) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 65(3): amended, on 1 June 2017, by [section 235(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669632) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956217"></a>
 
@@ -2223,34 +2850,44 @@ In considering the effects of an activity on existing interests under [section 5
 (1) The Environmental Protection Authority must make its decision on an application for a marine consent for a publicly notifiable activity as soon as is reasonably practicable and,—
 
 - (a) if a hearing is held, no later than 20 working days after the conclusion of the hearing; or
-- (b) if a hearing is not held, no later than 20 working days after the closing date for making submissions under [section 47](#DLM3956199).
+- (b) if a hearing is not held, no later than 20 working days after the closing date for making submissions under [section 48](#DLM3956200).
 
 (2) The EPA must make its decision on an application for a marine consent for a non-notified activity as soon as is reasonably practicable and no later than 50 working days after the date on which the EPA is satisfied that the application is complete.
 
 <details><summary>Amendment history</summary>
 
 - Section 68(1): amended, on 28 February 2014, by [section 28(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644731) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 68(1)(b): amended, on 1 June 2017, by [section 236](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132769) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 68(2): inserted, on 28 February 2014, by [section 28(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644731) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
 <a id="DLM3956220"></a>
 
-#### 69 Decision of Environmental Protection Authority to be in writing
+#### 69 Decision of marine consent authority to be in writing
 
-Every decision of the EPA on an application for a marine consent must be in writing and include reasons for the decision.
+Every decision of a marine consent authority on an application for a marine consent must—
+
+- (a) be in writing; and
+- (b) include the reasons for the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 69: replaced, on 1 June 2017, by [section 237](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669633) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956221"></a>
 
-#### 70 Notification of Environmental Protection Authority's decision
+#### 70 Notification of marine consent authority’s decision
 
-(1) The Environmental Protection Authority must—
+(1) The marine consent authority must—
 
 - (a) give a copy of its decision on an application for a marine consent to—
   - (i) the applicant; and
   - (ii) all submitters; and
   - (iii) the Māori Advisory Committee; and
-  - (iv) any other person or organisation that the EPA considers appropriate; and
+  - (iv) any other person or organisation that the marine consent authority considers appropriate; and
 - (b) give public notice of the decision.
 
 (2) The notice must—
@@ -2259,7 +2896,26 @@ Every decision of the EPA on an application for a marine consent must be in writ
 - (b) give a summary of the decision; and
 - (c) specify where the full decision is available for inspection.
 
-(3) The EPA must comply with this section as soon as practicable after it has made its decision.
+(3) The marine consent authority must comply with this section as soon as practicable after it has made its decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 70 heading: amended, on 1 June 2017, by [section 238(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 70(1): amended, on 1 June 2017, by [section 238(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 70(1)(a)(iv): amended, on 1 June 2017, by [section 238(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 70(3): amended, on 1 June 2017, by [section 238(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669635) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM3956187"></a>
+
+### Subpart 2E Consents
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2E heading: inserted, on 1 June 2017, by [section 239](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669636) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956222"></a>
 
@@ -2300,16 +2956,29 @@ Every decision of the EPA on an application for a marine consent must be in writ
 
 #### 73 Duration of marine consent
 
-(1) The duration of a marine consent is—
+(1) The duration of a marine consent (other than a marine discharge consent or a marine dumping consent) is—
 
 - (a) 35 years after the date of the granting of the consent; or
 - (b) a period less than 35 years that is specified in the consent.
 
-(2) When determining the duration of the consent, the Environmental Protection Authority must—
+(1A) The duration of a marine discharge consent or a marine dumping consent is—
+
+- (a) the term specified in the consent, which must not be more than 35 years; or
+- (b) if no term is specified, 5 years after the date of the granting of the consent.
+
+(2) When determining the duration of the consent, a marine consent authority must—
 
 - (a) comply with [sections 59](#DLM3956212) and [61](#DLM4464017); and
 - (b) take into account the duration sought by the applicant; and
 - (c) take into account the duration of any other legislative authorisations granted or required for the activity that is the subject of the application for consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(1): amended, on 1 June 2017, by [section 240(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669638) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 73(1A): inserted, on 1 June 2017, by [section 240(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669638) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 73(2): amended, on 1 June 2017, by [section 240(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669638) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956227"></a>
 
@@ -2328,12 +2997,19 @@ Every decision of the EPA on an application for a marine consent must be in writ
 - (c) the application is made in the period that—
   - (i) begins 6 months before the expiry of the existing consent; and
   - (ii) ends 3 months before the expiry of the existing consent; and
-- (d) the EPA, in its discretion, allows the holder to continue to undertake the activity under the existing consent.
+- (d) a marine consent authority, in its discretion, allows the holder to continue to undertake the activity under the existing consent.
 
 (3) The holder may continue to undertake the activity under the existing consent until—
 
 - (a) a new consent is granted and all appeals are determined; or
-- (b) a new consent is declined and all appeals are determined.
+- (b) a new consent is refused and all appeals are determined.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(2)(d): amended, on 1 June 2017, by [section 241(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669641) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 74(3)(b): amended, on 1 June 2017, by [section 241(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669641) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 ### Transfer of marine consents
 
@@ -2347,6 +3023,28 @@ Every decision of the EPA on an application for a marine consent must be in writ
 - (b) may not transfer the whole or any part of the consent to another location.
 
 (2) The transfer of a marine consent has no effect until written notice of the transfer is given to the Environmental Protection Authority.
+
+### EPA responsibility for marine consents granted by board of inquiry
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2017, by [section 242](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7285530"></a>
+
+#### 75A Residual powers of EPA
+
+(1) This section applies to a marine consent that has been granted by a board of inquiry under [section 62(1)(a)](#DLM3956214).
+
+(2) The EPA has all the functions, duties, and powers in relation to the marine consent as if it had granted the consent itself.
+
+<details><summary>Amendment history</summary>
+
+- Section 75A: inserted, on 1 June 2017, by [section 242](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669642) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 ### Review of duration and conditions of marine consent
 
@@ -2401,7 +3099,7 @@ Every decision of the EPA on an application for a marine consent must be in writ
 
 (1) If the Environmental Protection Authority serves a notice of review of a publicly notifiable activity on a consent holder, the EPA must also give public notice of its intention to review the conditions or duration of a marine consent.
 
-(2) The EPA must serve a copy of the public notice on the persons specified in [section 45(1)](#DLM3956196) and that provision applies as if reference to an application for a marine consent were reference to a notice of review.
+(2) The EPA must serve a copy of the public notice on the persons specified in [section 46(1)(b)(ii)](#DLM3956198) and that provision applies as if reference to an application for a marine consent were reference to a notice of review.
 
 (3) The public notice must—
 
@@ -2418,6 +3116,7 @@ Every decision of the EPA on an application for a marine consent must be in writ
 
 - Section 78 heading: amended, on 28 February 2014, by [section 30(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644733) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 78(1): amended, on 28 February 2014, by [section 30(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644733) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 78(2): amended, on 1 June 2017, by [section 243](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132770) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -2425,11 +3124,12 @@ Every decision of the EPA on an application for a marine consent must be in writ
 
 #### 78A Copy of notice of review of non-notified activity
 
-If the Environmental Protection Authority serves a notice of review of a non-notified activity on a consent holder, the EPA must serve a copy of the notice on the persons specified in [section 44A(a)](#DLM5966109) as if the reference in that paragraph to an application for a marine consent were a reference to a notice of review.
+If the Environmental Protection Authority serves a notice of review of a non-notified activity on a consent holder, the EPA must serve a copy of the notice on the persons specified in [section 45(a)](#DLM3956196) as if the reference in that paragraph to an application for a marine consent were a reference to a notice of review.
 
 <details><summary>Amendment history</summary>
 
 - Section 78A: inserted, on 28 February 2014, by [section 31](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644734) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 78A: amended, on 1 June 2017, by [section 244](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132771) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -2437,19 +3137,22 @@ If the Environmental Protection Authority serves a notice of review of a non-not
 
 #### 79 Further information, advice, submissions, and hearing
 
-(1) [Sections 42 to 44](#DLM3956193) and [45 to 58](#DLM3956196) apply, with all necessary modifications, to a review of a marine consent for a publicly notifiable activity as if—
+(1) [Sections 44 to 56](#DLM3956195) (other than [sections 45](#DLM3956196), [50](#DLM3956203), [52](#DLM4670829), and [53](#DLM3956205)) apply, with all necessary modifications, to a review of a marine consent for a publicly notifiable activity as if—
 
 - (a) the notice of review were an application for a marine consent; and
 - (b) the consent holder were the applicant for the marine consent.
 
-(1A) [Sections 42 to 44B](#DLM3956193) (and the [Schedule](#DLM5968419)) apply, with all necessary modifications, to a review of a marine consent for a non-notified activity as if the notice of review were an application for a marine consent.
+(1A) [Sections 45](#DLM3956196), [50](#DLM3956203), and [54 to 56](#DLM3956206) apply, with all necessary modifications, to a review of a marine consent for a non-notified activity as if the notice of review were an application for a marine consent.
 
-(2) However, [section 44(1)(a)](#DLM3956195) does not apply to a review.
+(2) However, [section 56(1)(a)](#DLM3956208) does not apply to a review.
 
 <details><summary>Amendment history</summary>
 
+- Section 79(1): amended, on 1 June 2017, by [section 245(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132772) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 79(1): amended, on 28 February 2014, by [section 32(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644736) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 79(1A): inserted, on 28 February 2014, by [section 32(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644736) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 79(1A): amended, on 1 June 2017, by [section 245(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132772) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 79(2): amended, on 1 June 2017, by [section 245(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132772) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -2520,11 +3223,26 @@ When reviewing the conditions of a marine consent, the Environmental Protection 
 
 (5) The consent holder may object, under [section 101](#DLM3956279), to a decision by the EPA to change consent conditions.
 
+### Minor corrections of marine consents
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2017, by [section 246](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669645) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM3956239"></a>
 
 #### 84 Minor corrections of marine consents
 
-The EPA may issue an amended consent to correct minor mistakes or defects in a consent within 15 working days after the granting of the consent.
+A marine consent authority may issue an amended consent to correct minor omissions, errors, or other defects in a consent within 15 working days after the granting of the consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 84: amended, on 1 June 2017, by [section 247(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669647) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 84: amended, on 1 June 2017, by [section 247(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669647) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 ### Cancellation of marine consents
 
@@ -2572,7 +3290,7 @@ The EPA may issue an amended consent to correct minor mistakes or defects in a c
 
 (3) However, if the EPA considers that the requested change or cancellation is likely—
 
-- (a) to affect the existing interests of only some of the persons described in subsection (4), it may notify those persons and may, but need not, give public notice of the request under [section 45](#DLM3956196); or
+- (a) to affect the existing interests of only some of the persons described in subsection (4), it may notify those persons and may, but need not, give public notice of the request under [section 46](#DLM3956198); or
 - (b) to be limited to minor matters, it may deal with the request under [section 83](#DLM3956238).
 
 (4) For the purposes of determining who is adversely affected by the change or cancellation, the EPA must consider, in particular, every person who—
@@ -2584,13 +3302,19 @@ The EPA may issue an amended consent to correct minor mistakes or defects in a c
 
 (6) The consent holder may object, under [section 101](#DLM3956279), if the EPA refuses to change or cancel the condition as requested by the consent holder.
 
+<details><summary>Amendment history</summary>
+
+- Section 87(3)(a): amended, on 1 June 2017, by [section 248](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132773) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM6643739"></a>
 
 ### Subpart 2A Marine discharge consents and marine dumping consents
 
 <details><summary>Amendment history</summary>
 
-- Subpart 2A: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Subpart 2A: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -2598,195 +3322,121 @@ The EPA may issue an amended consent to correct minor mistakes or defects in a c
 
 #### 87A Application
 
-(1) This subpart applies in relation to an activity described in [subpart 2](#DLM6642351) of Part 2.
-
-(2) [Subpart 2](#DLM3956187) of this Part applies in relation to an activity described in subsection (1) only as set out in this subpart.
-
 <details><summary>Amendment history</summary>
 
-- Section 87A: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 87A: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6643741"></a>
 
 #### 87B Application for marine discharge consent or marine dumping consent
 
-(1) Any person may apply to the Environmental Protection Authority for a marine discharge consent or a marine dumping consent to undertake a discretionary activity.
-
-(2) An application must—
-
-- (a) be made in the prescribed form; and
-- (b) fully describe the proposal; and
-- (c) include an impact assessment prepared in accordance with [section 39](#DLM3956190) and any regulations.
-
 <details><summary>Amendment history</summary>
 
-- Section 87B: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 87B: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6643742"></a>
 
 #### 87C Process before Environmental Protection Authority makes decision
 
-(1) [Sections 40 to 58](#DLM3956191) apply to an application made under [section 87B](#DLM6643741).
-
-(2) However, [section 43(3)](#DLM3956194) applies as if the reference to [section 59](#DLM3956212) were a reference to [section 87D](#DLM6643743).
-
 <details><summary>Amendment history</summary>
 
-- Section 87C: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 87C: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6643743"></a>
 
 #### 87D Environmental Protection Authority's consideration of application
 
-(1) This section and [sections 87E](#DLM6643744) and [87F](#DLM6643746) apply when the Environmental Protection Authority is considering an application for a marine discharge consent or a marine dumping consent and submissions on the application.
-
-(2) The EPA must take into account,—
-
-- (a) in relation to the discharge of harmful substances,—
-  - (i) the matters described in [section 59(2)](#DLM3956212), except paragraph (c); and
-  - (ii) the effects on human health of the discharge of harmful substances if consent is granted; and
-- (b) in relation to the dumping of waste or other matter,—
-  - (i) the matters described in [section 59(2)](#DLM3956212), except paragraphs (c), (f), (g), and (i); and
-  - (ii) the effects on human health of the dumping of waste or other matter if consent is granted; and
-  - (iii) any alternative methods of disposal that could be used; and
-  - (iv) whether there are practical opportunities to reuse, recycle, or treat the waste.
-
-(3) [Section 59(3)](#DLM3956212) applies to the application for a marine discharge consent or a marine dumping consent.
-
 <details><summary>Amendment history</summary>
 
-- Section 87D: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 87D: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6643744"></a>
 
 #### 87E Information principles relating to discharges and dumping
 
-(1) When considering an application for a marine dumping consent or a marine discharge consent, the Environmental Protection Authority must—
-
-- (a) make full use of its powers to request information from the applicant, obtain advice, and commission a review or a report; and
-- (b) base decisions on the best available information; and
-- (c) take into account any uncertainty or inadequacy in the information available.
-
-(2) If, in relation to making a decision on the application, the information available is uncertain or inadequate, the EPA must favour caution and environmental protection.
-
-(3) In this section, **best available information** means the best information that, in the particular circumstances, is available without unreasonable cost, effort, or time.
-
 <details><summary>Amendment history</summary>
 
-- Section 87E: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 87E: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6643746"></a>
 
 #### 87F Decision on application for marine discharge consent or marine dumping consent
 
-(1) After complying with [sections 87D](#DLM6643743) and [87E](#DLM6643744), the Environmental Protection Authority may—
-
-- (a) grant an application for a marine discharge consent or a marine dumping consent, in whole or in part, and issue a consent; or
-- (b) refuse the application.
-
-(2) However, the EPA must refuse an application for a marine dumping consent if—
-
-- (a) the EPA considers that the waste or other matter may be reused, recycled, or treated without—
-  - (i) adverse effects on human health or the environment that are more than minor; or
-  - (ii) imposing costs on the applicant that are unreasonable in the circumstances; or
-- (b) the waste or other matter is identified in such a way that it is not possible to assess the potential effects of dumping the waste or other matter on human health or the environment; or
-- (c) the EPA considers that dumping the waste or other matter is not the best approach to the disposal of the waste or other matter in the circumstances.
-
-(3) To avoid doubt, the EPA may refuse an application for a marine discharge consent or a marine dumping consent if the EPA considers that it does not have adequate information to determine the application.
-
-(4) If the EPA grants the application, it may issue the consent subject to conditions under [section 63](#DLM3956215), but not under section 63(2)(b).
-
 <details><summary>Amendment history</summary>
 
-- Section 87F: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 87F: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6643747"></a>
 
 #### 87G Conditions and decision-making process
 
-The following provisions apply to a marine dumping consent or a marine discharge consent granted under [section 87F](#DLM6643746):
-
-- (a) [sections 65 to 67](#DLM3956216), which relate to conditions:
-- (b) [sections 68 to 72](#DLM3956219), which relate to time limits for making decisions, the form and notification of the decision, commencement of the consent, and the nature of the consent.
-
 <details><summary>Amendment history</summary>
 
-- Section 87G: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 87G: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6643748"></a>
 
 #### 87H Duration of marine discharge consents and marine dumping consents
 
-(1) The duration of a marine discharge consent or a marine dumping consent is the term specified in the consent.
-
-(2) However, the duration must not be more than 35 years.
-
-(3) If no duration is specified in a consent, its duration is 5 years.
-
-(4) When determining the duration of a consent, the Environmental Protection Authority must comply with [sections 73(2)(b) and (c)](#DLM3956226), [87D](#DLM6643743), and [87E](#DLM6643744).
-
 <details><summary>Amendment history</summary>
 
-- Section 87H: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 87H: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6643749"></a>
 
 #### 87I Exercise of consents, transfer, review, and minor changes
 
-(1) The following provisions apply to a marine dumping consent or a marine discharge consent granted under [section 87F](#DLM6643746):
-
-- (a) [sections 74](#DLM3956227) and [75](#DLM3956229), which relate to the exercise of a consent while applying for a new consent and the transfer of consents:
-- (b) [sections 76 to 82](#DLM3956231), which relate to the review of the conditions and duration of consents:
-- (c) [sections 83 to 86](#DLM3956238), which relate to minor changes and corrections to consent conditions, and the lapsing and cancellation of consents not exercised.
-
-(2) However,—
-
-- (a) [section 80(a)](#DLM3956235) applies as if—
-  - (i) the reference to [sections 59](#DLM3956212) and [60](#DLM3956213) were a reference to [section 87D](#DLM6643743); and
-  - (ii) the reference to [section 61](#DLM4464017) were a reference to [section 87E](#DLM6643744); and
-- (b) [section 81(2)](#DLM3956236) applies as if “[Sections 63 to 71](#DLM3956215)” were replaced with “[Sections 63](#DLM3956215) (but not subsection (2)(b)) and [65 to 71](#DLM3956216)”.
-
 <details><summary>Amendment history</summary>
 
-- Section 87I: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 87I: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6643750"></a>
 
 #### 87J Change or cancellation of marine dumping consent or marine discharge consent on application by consent holder
 
-(1) The holder of a marine dumping consent or a marine discharge consent granted under [section 87F](#DLM6643746) may request the Environmental Protection Authority to change or cancel a condition of the consent.
-
-(2) [Sections 87B to 87G](#DLM6643741) apply, with all necessary modifications, as if—
-
-- (a) the request were an application for a marine dumping consent or a marine discharge consent; and
-- (b) the references to a marine dumping consent or a marine discharge consent were references only to the change or cancellation of a condition; and
-- (c) the references to the activity were references only to the effects of the change or cancellation.
-
-(3) [Section 87(3) to (6)](#DLM3956243) apply to the request.
-
 <details><summary>Amendment history</summary>
 
-- Section 87J: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 87J: repealed, on 1 June 2017, by [section 249](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669648) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3956244"></a>
 
@@ -2802,18 +3452,33 @@ In this subpart, unless the context otherwise requires,—
 
 **coastal marine area** has the meaning given to it by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**consent authority** has the meaning given to it by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
-
 **cross-boundary activity** means an activity that is carried out partly in the exclusive economic zone or in or on the continental shelf and partly in New Zealand
 
 **joint application for consent** or **joint application** means an application that comprises both an application for a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and an application for a marine consent under this Act
 
-**relevant consent authority** means—
+**processing**, in relation to an application, means processing—
 
-- (a) the consent authority responsible for a district or region in which part of a cross-boundary activity is or is intended to be undertaken; or
+- (a) before a hearing is held; or
+- (b) if no hearing is held, before a decision is made on the application
+
+**relevant resource consent authority** means—
+
+- (a) the resource consent authority responsible for a district or region in which part of a cross-boundary activity is or is intended to be undertaken; or
 - (b) the Minister of Conservation, in relation to the coastal marine areas of the Kermadec Islands, the Snares Islands, the Bounty Islands, the Antipodes Islands, the Auckland Islands, Campbell Island, and the islands adjacent to Campbell Island
 
 **resource consent** has the meaning given to it by [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+
+**resource consent authority** means a consent authority as that term is defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
+
+<details><summary>Amendment history</summary>
+
+- Section 88 **consent authority**: repealed, on 1 June 2017, by [section 250(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 88 **processing**: inserted, on 1 June 2017, by [section 250(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 88 **relevant consent authority**: repealed, on 1 June 2017, by [section 250(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 88 **relevant resource consent authority**: inserted, on 1 June 2017, by [section 250(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 88 **resource consent authority**: inserted, on 1 June 2017, by [section 250(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669649) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956261"></a>
 
@@ -2843,22 +3508,38 @@ A person who intends to undertake a cross-boundary activity may—
 
 #### 91 Joint application for consent for cross-boundary activity
 
-(1) This section applies if a person makes a joint application for consent.
+(1) If a person makes a joint application for consent, the joint application must be sent to—
 
-(2) The joint application must be sent to both the relevant consent authority and the Environmental Protection Authority.
+- (a) the relevant resource consent authority; and
+- (b) the Environmental Protection Authority.
+
+(2) *\[Repealed\]*
 
 (3) The joint application must include an assessment of effects that complies with [section 88(2)(b)](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991 and [section 39](#DLM3956190) of this Act.
 
 (4) The joint application may specify that the application for resource consent is lodged with the EPA under [section 145](../1991/69-resource-management-act-1991.md#DLM235409) of the Resource Management Act 1991.
 
+<details><summary>Amendment history</summary>
+
+- Section 91(1): replaced, on 1 June 2017, by [section 251](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669658) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 91(2): repealed, on 1 June 2017, by [section 251](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669658) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM3956265"></a>
 
 #### 92 Separate applications for consents for cross-boundary activity
 
-[Subpart 2](#DLM3956187) applies to an application for a marine consent if a person—
+[Subparts 2A to 2D](#DLM7285152) apply to an application for a marine consent if a person—
 
 - (a) applies separately for consents for a cross-boundary activity, as described in [section 90(b)](#DLM3956263); or
 - (b) applies for a marine consent in relation to a cross-boundary activity and does not apply for a resource consent for the activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 92: amended, on 1 June 2017, by [section 252](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669659) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956266"></a>
 
@@ -2866,12 +3547,14 @@ A person who intends to undertake a cross-boundary activity may—
 
 (1) At any time before or during the processing of an application for a marine consent for a cross-boundary activity, the Environmental Protection Authority may decide (whether on a request by the applicant or on its own initiative) that the application ought to be processed and heard (if a hearing is held) with an application for resource consent for the activity.
 
+(1A) However, the EPA cannot make a decision under subsection (1) if the application for a marine consent has been referred to a board of inquiry.
+
 (2) Subsection (1) applies despite a decision by an applicant to apply separately for resource and marine consents under [section 90(b)](#DLM3956263) and despite [section 92](#DLM3956265).
 
 (3) In the case described in subsection (1), the EPA may decide—
 
-- (a) not to continue with the processing or hearing of the application for a marine consent until the application for resource consent is lodged with it and the relevant consent authority; or
-- (b) to return the application for a marine consent to the applicant as incomplete under [section 41](#DLM3956192).
+- (a) not to continue with the processing or hearing of the application for a marine consent until the application for resource consent is lodged with it and the relevant resource consent authority; or
+- (b) to return the application for a marine consent to the applicant under [section 43](#DLM3956194) as if it were incomplete.
 
 (4) The EPA must inform the applicant of its decision under subsection (1) as soon as practicable after making the decision.
 
@@ -2879,28 +3562,23 @@ A person who intends to undertake a cross-boundary activity may—
 
 <details><summary>Amendment history</summary>
 
+- Section 93(1A): inserted, on 1 June 2017, by [section 253(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669660) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 93(3)(a): amended, on 1 June 2017, by [section 253(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669660) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 93(3)(a): amended, on 28 February 2014, by [section 34(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644737) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 93(3)(b): amended, on 1 June 2017, by [section 253(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669660) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 93(3)(b): amended, on 28 February 2014, by [section 34(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644737) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
 <a id="DLM3956267"></a>
 
-#### 94 Decision to separate joint application for consent
+#### 94 Joint processing must cease when application for resource consent referred to Environment Court
 
-(1) At any time during the processing of a joint application for consent, the Environmental Protection Authority may decide that the application for a resource consent and the application for a marine consent that comprise the joint application must cease to be processed as a joint application and continue to be processed separately.
+(1) *\[Repealed\]*
 
-(2) Subsection (1) applies only if—
+(2) *\[Repealed\]*
 
-- (a) the EPA and the relevant consent authority agree that the applications are sufficiently unrelated that a joint process is not necessary; or
-- (b) one application must be publicly notified, but not the other; or
-- (c) a hearing is required for one application but not the other; or
-- (d) the joint processing of the applications for resource consent and marine consent that comprise the joint application for consent is not administratively efficient.
-
-(3) In any case described in subsection (1),—
-
-- (a) the relevant consent authority must resume processing the application for resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
-- (b) the EPA must resume processing the application for a marine consent under [subpart 2](#DLM3956187).
+(3) *\[Repealed\]*
 
 (4) The EPA must cease processing a joint application for consent if—
 
@@ -2911,11 +3589,41 @@ A person who intends to undertake a cross-boundary activity may—
 
 (6) In the case described in subsection (4)(b), [sections 87F(2) to (5)](../1991/69-resource-management-act-1991.md#DLM2414717) and [87G to 87I](../1991/69-resource-management-act-1991.md#DLM2414718) of the Resource Management Act 1991 apply to the application for resource consent.
 
-(7) In both cases described in subsection (4), the EPA must resume processing the application for a marine consent under [subpart 2](#DLM3956187).
+(7) In both cases described in subsection (4), the EPA must resume processing the application for a marine consent under [subpart 2A](#DLM7285152).
 
 <details><summary>Amendment history</summary>
 
-- Section 94(2)(b): replaced, on 28 February 2014, by [section 35](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644738) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 94 heading: replaced, on 1 June 2017, by [section 254(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669661) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 94(1): repealed, on 1 June 2017, by [section 254(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669661) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 94(2): repealed, on 1 June 2017, by [section 254(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669661) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 94(3): repealed, on 1 June 2017, by [section 254(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669661) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 94(7): amended, on 1 June 2017, by [section 254(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669661) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7285592"></a>
+
+#### 94A Environmental Protection Authority may decide to separate joint application
+
+(1) The Environmental Protection Authority may decide that the application for a resource consent and the application for a marine consent that comprise the joint application must cease to be processed as a joint application and continue to be processed separately.
+
+(2) However, the EPA cannot make a decision under subsection (1) if the joint application for consent has been referred to a board of inquiry.
+
+(3) Subsection (1) applies only if—
+
+- (a) the EPA and the relevant resource consent authority agree that the applications are sufficiently unrelated that a joint process is not necessary; or
+- (b) one application must be publicly notified, but not the other; or
+- (c) a hearing is required for one application, but not the other; or
+- (d) the joint processing of the applications for resource consent and marine consent that comprise the joint application for consent is not administratively efficient.
+
+(4) In any case described in subsection (1),—
+
+- (a) the relevant resource consent authority must resume processing the application for resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+- (b) the EPA must resume processing the application for a marine consent under [subpart 2A](#DLM7285152).
+
+<details><summary>Amendment history</summary>
+
+- Section 94A: inserted, on 1 June 2017, by [section 255](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669662) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -2933,30 +3641,22 @@ A person who intends to undertake a cross-boundary activity may—
 
 (1) The Environmental Protection Authority is responsible for ensuring the efficient and co-ordinated processing of a joint application for consent for a cross-boundary activity.
 
-(2) The EPA must, in relation to the joint application, liaise with the relevant consent authority to—
+(2) The EPA must, in relation to the joint application, liaise with the relevant resource consent authority to—
 
-- (a) prepare a request for further information under [section 42](#DLM3956193) so that, where practicable, the request covers all the information needed in relation to the whole cross-boundary activity; and
-- (b) ensure that if both applications must be publicly notified, they are notified jointly by the EPA and the relevant consent authority; and
+- (a) prepare a request for further information under [section 54](#DLM3956206) so that, where practicable, the request covers all the information needed in relation to the whole cross-boundary activity; and
+- (b) ensure that, if both applications must be publicly notified, they are notified jointly by the EPA and the relevant resource consent authority; and
 - (c) set a closing date for the making of submissions (if applicable); and
-- (d) receive submissions and provide copies of them to the consent authority; and
-- (e) set the hearing time, date, and venue, and (if applicable) notify submitters of those matters; and
-- (f) set the procedure for the hearing; and
-- (g) provide general administrative services.
+- (d) receive submissions and provide copies of them to the relevant resource consent authority; and
+- (e) provide general administrative services.
 
 (3) The EPA may extend a time period that applies to the processing of the application for a marine consent in order to ensure that (where applicable)—
 
 - (a) the application for a marine consent is notified jointly with the application for resource consent:
-- (b) submissions on the applications close on the same date:
-- (c) the applications are heard (if there is a hearing) at the same time and place.
-
-(4) [Section 160(1)](#DLM3956352) and (2) do not apply to the exercise by the EPA of the power to extend a time period under subsection (3).
+- (b) submissions on the applications close on the same date.
 
 <details><summary>Amendment history</summary>
 
-- Section 96(2)(b): amended, on 28 February 2014, by [section 36(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644739) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 96(2)(c): amended, on 28 February 2014, by [section 36(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644739) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 96(2)(e): amended, on 28 February 2014, by [section 36(3)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644739) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
-- Section 96(3): amended, on 28 February 2014, by [section 36(4)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644739) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 96: replaced, on 1 June 2017, by [section 256](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669664) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -2972,13 +3672,20 @@ A person who intends to undertake a cross-boundary activity may—
 
 #### 98 Separate decisions on marine consent and resource consent applications
 
-(1) The Environmental Protection Authority must decide the application for a marine consent that is part of a joint application for consent.
+(1) Subject to [sections 99](#DLM3956274) and [99A](#DLM7286011),—
 
-(2) [Sections 59 to 71](#DLM3956212) apply to the application for a marine consent.
+- (a) the relevant marine consent authority must decide an application for a marine consent, a marine discharge consent, or marine dumping consent that is part of a joint application for consent; and
+- (b) the relevant resource consent authority must decide the application for a resource consent that is part of a joint application.
 
-(3) The relevant consent authority must decide the application for a resource consent that is part of a joint application.
+(2) [Sections 59 to 71](#DLM3956212) apply to an application for a marine consent, a marine discharge consent, or a marine dumping consent.
 
-(4) [Sections 104 to 116](../1991/69-resource-management-act-1991.md#DLM234355) of the Resource Management Act 1991 apply to the application for resource consent.
+(3) [Sections 104 to 116](../1991/69-resource-management-act-1991.md#DLM234355) of the Resource Management Act 1991 apply to the application for a resource consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 98: replaced, on 1 June 2017, by [section 257](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669666) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 ### Nationally significant cross-boundary activities
 
@@ -2990,17 +3697,17 @@ A person who intends to undertake a cross-boundary activity may—
 
 (2) The Environmental Protection Authority may delegate to the board of inquiry the EPA's functions in relation to an application for a marine consent that relates to the part of the activity that is to be carried out in the exclusive economic zone or in or on the continental shelf.
 
-(3) If the EPA delegates its functions under subsection (2), [sections 44B](#DLM5966110), [50 to 58](#DLM3956203), and [68](#DLM3956219) of this Act do not apply to the application for a marine consent and, instead,—
+(3) If the EPA delegates its functions under subsection (2), [sections 50](#DLM3956203) and [51](#DLM3956204) of this Act do not apply to the application for a marine consent and, instead,—
 
 - (a) the EPA must process the application for a marine consent together with the associated application for a resource consent; and
 - (b) the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) specified in subsection (5) apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent.
 
 (4) If subsection (3) applies,—
 
-- (a) the EPA must, if the application must be publicly notified under [section 45(2)](#DLM3956196) of this Act,—
+- (a) the EPA must, if the application must be publicly notified under [section 46](#DLM3956198) of this Act,—
   - (i) notify the application, if it has not already been notified; and
-  - (ii) receive submissions made under [section 46](#DLM3956198); and
-- (b) the board of inquiry must apply [sections 59 to 67](#DLM3956212) in making its decision on the application as if the board were the EPA.
+  - (ii) receive submissions made under [section 47](#DLM3956199); and
+- (b) the board of inquiry must apply [sections 59 to 67](#DLM3956212) in making its decision on the application as if the board were a marine consent authority.
 
 (5) The provisions referred to in subsection (3)(b) are—
 
@@ -3016,11 +3723,71 @@ A person who intends to undertake a cross-boundary activity may—
 <details><summary>Amendment history</summary>
 
 - Section 99(3): replaced, on 28 February 2014, by [section 37(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 99(3): amended, on 1 June 2017, by [section 258(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669668) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 99(4): replaced, on 28 February 2014, by [section 37(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 99(4)(a): amended, on 1 June 2017, by [section 258(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669668) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 99(4)(a)(ii): amended, on 1 June 2017, by [section 258(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669668) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 99(4)(b): amended, on 1 June 2017, by [section 258(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669668) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 99(5)(c): replaced, on 28 February 2014, by [section 37(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(5)(d): replaced, on 28 February 2014, by [section 37(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(5)(da): inserted, on 28 February 2014, by [section 37(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(6): inserted, on 28 February 2014, by [section 37(3)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM7286011"></a>
+
+#### 99A Joint applications for section 20 activity and for nationally significant activity to be referred to board of inquiry
+
+(1) This section applies to a joint application for consent if—
+
+- (a) the application for a marine consent is for a section 20 activity; and
+- (b) the application for a resource consent that is or is part of a proposal of national significance is to be referred to a board of inquiry under [section 142(2)(a)](../1991/69-resource-management-act-1991.md#DLM235402) or [147(1)(a)](../1991/69-resource-management-act-1991.md#DLM235413) of the Resource Management Act 1991.
+
+(2) The responsible Ministers must, as soon as practicable after being notified in accordance with [section 46(1)(a)](#DLM3956198), appoint a board of inquiry to—
+
+- (a) decide the joint application; and
+- (b) perform or exercise the functions, duties, and powers of a marine consent authority, prescribed in [subparts 2C to 2E](#DLM7286017), in relation to the application (including any appeals in relation to the matter that are filed in any court).
+
+(3) The responsible Ministers must appoint 3 to 5 suitable persons to be members of the board of inquiry.
+
+(4) The Minister may, if he or she considers it appropriate, invite the EPA to nominate persons to be members of the board.
+
+(5) In appointing a person to the board, the responsible Ministers must consider the need for the board to have available to it, from its members,—
+
+- (a) knowledge, skill, and experience relating to—
+  - (i) this Act and the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
+  - (ii) the matter or type of matter that the board will be considering; and
+  - (iii) tikanga Māori; and
+- (b) legal expertise; and
+- (c) technical expertise in relation to the matter or type of matter that the board will be considering.
+
+(6) The EPA must—
+
+- (a) process the application for a marine consent together with the associated application for a resource consent; and
+- (b) publicly notify the application under [section 46(1)(a)](#DLM3956198) if the application has not already been notified; and
+- (c) receive submissions made under [section 47](#DLM3956199).
+
+(7) [Sections 50 to 52](#DLM3956203) do not apply to the application for a marine consent.
+
+(8) Despite subsection (7), [clauses 1 to 4](#DLM7286771) and [14](#DLM7286786) of Schedule 4 do apply to the processing of the application for a marine consent.
+
+(9) The following provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) apply to the processing of the application for a marine consent as if the application were part of the associated application for a resource consent:
+
+- (a) [section 149L](../1991/69-resource-management-act-1991.md#DLM2417780) (which deals with the conduct of the inquiry):
+- (b) [section 149R](../1991/69-resource-management-act-1991.md#DLM2417786) (which requires the board to produce a final report), but not subsections (3)(e) and (f) and (4)(b) and (c):
+- (c) [section 149RA(1) and (2)](../1991/69-resource-management-act-1991.md#DLM5596236) (which allows the board to make minor corrections to board decisions and resource consents):
+- (d) [section 149S](../1991/69-resource-management-act-1991.md#DLM2417787) (which allows the Minister for the Environment to extend the time by which the board must report), but not subsection (4)(b):
+- (e) [section 149V](../1991/69-resource-management-act-1991.md#DLM2417792) (which provides for appeals against decisions to be on questions of law only) as if the reference in that section to [section 149R(4)(a) to (f)](../1991/69-resource-management-act-1991.md#DLM2417786) were a reference to section 149R(4)(a), (d), (e), and (f).
+
+(10) In this section, **responsible Ministers** means—
+
+- (a) the Minister; and
+- (b) the Minister for the time being responsible for the administration of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+
+<details><summary>Amendment history</summary>
+
+- Section 99A: inserted, on 1 June 2017, by [section 259](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669669) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -3048,13 +3815,119 @@ A person who intends to undertake a cross-boundary activity may—
 - (c) the applicant; and
 - (d) every submitter.
 
+<a id="DLM7286036"></a>
+
+### Subpart 4 Decommissioning plans
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 1 June 2017, by [section 260](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669672) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286037"></a>
+
+#### 100A Submitting decommissioning plan for acceptance
+
+(1) The owner or operator of an offshore installation used in connection with petroleum production, or a structure, submarine pipeline, or submarine cable associated with such an installation, may submit a decommissioning plan to the Environmental Protection Authority for acceptance.
+
+(2) The decommissioning plan must—
+
+- (a) identify the offshore installations, structures, submarine pipelines, and submarine cables that are to be decommissioned; and
+- (b) fully describe how they are to be decommissioned; and
+- (c) if it is a revised decommissioning plan referred to in [section 100C](#DLM7286039), identify the changes from the accepted decommissioning plan that it is intended to replace; and
+- (d) include any other information required by the regulations.
+
+(3) The regulations may elaborate on what information is required to be included in the plan under subsection (2)(a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Section 100A: inserted, on 1 June 2017, by [section 260](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669672) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286038"></a>
+
+#### 100B Assessment and acceptance of decommissioning plan
+
+(1) When a decommissioning plan is submitted, the Environmental Protection Authority must—
+
+- (a) deal with the plan in accordance with the process prescribed by the regulations; and
+- (b) assess the plan against the criteria prescribed by the regulations.
+
+(2) Having assessed the plan, the EPA must,—
+
+- (a) if it is satisfied that the plan meets those criteria, accept the plan as the accepted decommissioning plan for the installations, structures, pipelines, and cables to which it relates; or
+- (b) otherwise, refuse to accept the plan.
+
+(3) To avoid doubt, the EPA may refuse to accept a plan if it considers that it does not have adequate information to determine whether it meets the criteria.
+
+(4) The EPA must give to the owner or operator—
+
+- (a) written notice of its decision under subsection (2); and
+- (b) if it refuses to accept the plan, written reasons for that decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 100B: inserted, on 1 June 2017, by [section 260](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669672) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286039"></a>
+
+#### 100C Amendment of accepted decommissioning plan
+
+(1) If the owner or operator of an offshore installation, structure, submarine pipeline, or submarine cable wishes to amend the accepted decommissioning plan (the **current plan**), it may submit a revised decommissioning plan to the Environmental Protection Authority under [section 100A](#DLM7286037).
+
+(2) If the EPA accepts the revised plan under [section 100B(2)(a)](#DLM7286038),—
+
+- (a) the current plan ceases to be the accepted decommissioning plan; and
+- (b) the revised plan becomes the accepted decommissioning plan in its place.
+
+<details><summary>Amendment history</summary>
+
+- Section 100C: inserted, on 1 June 2017, by [section 260](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669672) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286041"></a>
+
+#### 100D Requirement for public consultation
+
+(1) Regulations made for the purposes of [section 100B](#DLM7286038) must provide for public consultation in relation to a decommissioning plan that has been submitted for acceptance.
+
+(2) However, in relation to a revised decommissioning plan referred to in [section 100C](#DLM7286039), the regulations may provide for either or both of the following:
+
+- (a) that public consultation is required only in relation to the changes from the current plan (as defined in [section 100C](#DLM7286039)) to the revised plan:
+- (b) that public consultation is not required if the EPA is satisfied that the effect on the environment and existing interests of implementing the revised decommissioning plan would not be materially different from, or would be less than, the effect of implementing the current plan.
+
+(3) Regulations are to be regarded as **providing for public consultation** in relation to a plan if the regulations—
+
+- (a) require the EPA to publicly notify the plan; and
+- (b) allow any person who wishes to make a submission about the plan a reasonable opportunity to do so; and
+- (c) require the owner or operator of the offshore installation, structure, submarine pipeline, or submarine cable to consider each submission and either—
+  - (i) amend the plan in response to the submission; or
+  - (ii) explain to the EPA why it does not propose to amend the plan in response to the submission.
+
+<details><summary>Amendment history</summary>
+
+- Section 100D: inserted, on 1 June 2017, by [section 260](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669672) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM3956276"></a>
 
 ## Part 4 Objections, appeals, and enforcement
 
 <a id="DLM3956277"></a>
 
-### Subpart 1 Objections and appeals
+### Subpart 1 Objections to decisions of marine consent authority
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: replaced, on 1 June 2017, by [section 261](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669675) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 ### Objections
 
@@ -3062,12 +3935,13 @@ A person who intends to undertake a cross-boundary activity may—
 
 #### 101 Right of objection to Environmental Protection Authority against certain decisions
 
-(1) An applicant for a marine consent may object to a decision of the Environmental Protection Authority to—
+(1) An applicant for a marine consent may object to a decision of a marine consent authority—
 
-- (a) return an incomplete application under [section 41](#DLM3956192):
-- (b) commission a review or report, or seek advice under [section 44](#DLM3956195).
+- (a) under [section 40](#DLM3956191) that an application is incomplete; or
+- (b) under [section 41](#DLM3956192) to commission a review; or
+- (c) under [section 56](#DLM3956208) to commission a review or seek advice.
 
-(2) A submitter whose submission or part of whose submission is struck out under [section 58(5)](#DLM3956210) may object to the decision of the EPA to strike out the submission or part of the submission.
+(2) A submitter whose submission or part of whose submission is struck out may object to the decision of a marine consent authority to strike out the submission or part of the submission.
 
 (3) A consent holder may object to a decision of the EPA to—
 
@@ -3078,34 +3952,57 @@ A person who intends to undertake a cross-boundary activity may—
 - (e) cancel a consent under [section 86](#DLM3956242):
 - (f) refuse to change or cancel a condition as requested by the consent holder under [section 87](#DLM3956243).
 
+<details><summary>Amendment history</summary>
+
+- Section 101(1): replaced, on 1 June 2017, by [section 262(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669677) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 101(2): amended, on 1 June 2017, by [section 262(2)(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669677) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 101(2): amended, on 1 June 2017, by [section 262(2)(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669677) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 <a id="DLM3956280"></a>
 
 #### 102 Procedure for making or hearing objection
 
-(1) An objection made under [section 101](#DLM3956279) must be made in writing to the Environmental Protection Authority not later than 15 working days after the decision is notified to the person affected by the decision.
+(1) An objection made under [section 101](#DLM3956279) must be made in writing to a marine consent authority not later than 15 working days after the decision is notified to the person affected by the decision.
 
 (2) The notice of objection must set out the reasons for the objection.
 
-(3) The EPA must—
+(3) The marine consent authority must—
 
 - (a) give the person who made the objection an opportunity to be heard; and
 - (b) consider and decide the objection within 20 working days after receipt of the notice of objection.
+
+<details><summary>Amendment history</summary>
+
+- Section 102(1): amended, on 1 June 2017, by [section 263(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669678) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 102(3): amended, on 1 June 2017, by [section 263(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669678) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956281"></a>
 
 #### 103 Decision on objection
 
-(1) The Environmental Protection Authority may—
+(1) A marine consent authority may—
 
 - (a) dismiss the objection; or
 - (b) uphold the objection in whole or in part.
 
-(2) Not later than 5 working days after the EPA makes a decision on an objection, it must send a copy of the decision to—
+(2) Not later than 5 working days after the marine consent authority makes a decision on an objection, it must send a copy of the decision to—
 
 - (a) the person who made the objection; and
-- (b) any other person the EPA considers appropriate.
+- (b) any other person the marine consent authority considers appropriate.
 
 (3) A decision must include the reasons for the decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 103(1): amended, on 1 June 2017, by [section 264(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669679) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 103(2): amended, on 1 June 2017, by [section 264(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669679) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 103(2)(b): amended, on 1 June 2017, by [section 264(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669679) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956282"></a>
 
@@ -3114,6 +4011,16 @@ A person who intends to undertake a cross-boundary activity may—
 (1) Any person who has made an objection under [section 101](#DLM3956279) may appeal to the High Court against the decision on the objection only on a question of law.
 
 (2) This section does not apply to a person who has exercised a right of appeal under [section 105](#DLM3956284) relating to the same matter.
+
+<a id="DLM7287232"></a>
+
+### Subpart 1A Appeals against Environmental Protection Authority decisions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A heading: inserted, on 1 June 2017, by [section 265](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669680) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 ### Appeal to High Court on question of law
 
@@ -3124,7 +4031,7 @@ A person who intends to undertake a cross-boundary activity may—
 (1) The applicant for a consent or any submitter on an application for a consent may appeal to the High Court against the whole or a part of a decision of the Environmental Protection Authority to—
 
 - (a) grant an application for a consent; or
-- (b) decline an application; or
+- (b) refuse an application; or
 - (c) impose any conditions on a consent.
 
 (2) The holder of a consent or any submitter on the review of a consent may appeal to the High Court against the whole or a part of a decision of the Environmental Protection Authority to—
@@ -3141,6 +4048,7 @@ A person who intends to undertake a cross-boundary activity may—
 
 <details><summary>Amendment history</summary>
 
+- Section 105(1)(b): amended, on 1 June 2017, by [section 266](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669682) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 105(2)(c): amended, on 28 February 2014, by [section 38](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644741) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
@@ -3196,28 +4104,13 @@ The parties to an appeal before the High Court are—
 
 #### 109 Representation at proceedings
 
-(1) The following persons may be a party to any proceedings before the High Court under this Act:
+<details><summary>Amendment history</summary>
 
-- (a) the Attorney-General, representing a relevant aspect of the public interest:
-- (b) the relevant consent authority in relation to proceedings affecting a cross-boundary activity to which [subpart 3](#DLM3956244) of Part 3 applies.
+- Section 109: repealed, on 1 June 2017, by [section 267](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132780) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
-(2) A person described in subsection (1) may become a party to the proceedings by giving notice to the High Court and to all other parties within 15 working days after—
+</details>
 
-- (a) the period for lodging a notice of appeal ends, if the proceedings are an appeal:
-- (b) the proceedings are commenced, in any other case.
-
-(3) The notice given under subsection (2) must state—
-
-- (a) the proceedings in which the person has an interest; and
-- (b) whether the person supports or opposes the proceedings and the reasons for that support or opposition; and
-- (c) if applicable, the grounds for seeking representation under subsection (1)(a); and
-- (d) an address for service.
-
-(4) A person who becomes a party to the proceedings under this section may appear and call evidence in accordance with subsection (5).
-
-(5) Evidence must not be called under subsection (4) unless it is on matters within the scope of the appeal or other proceeding.
-
-(6) A person who becomes a party to the proceedings under this section may not oppose the withdrawal or abandonment of the proceedings unless the proceedings were brought by a person who made a submission in the previous proceedings on the same matter.
+*\[Repealed\]*
 
 <a id="DLM3956289"></a>
 
@@ -3260,6 +4153,225 @@ The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-
 <details><summary>Amendment history</summary>
 
 - Section 113: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
+
+<a id="DLM7286063"></a>
+
+### Subpart 1B Appeals against decisions of boards of inquiry
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1B: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+### Appeal to High Court on question of law
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286065"></a>
+
+#### 113A Appeals on question of law
+
+(1) The applicant for a consent or any submitter on an application for a consent may appeal to the High Court against the whole or a part of a decision of a board of inquiry to—
+
+- (a) grant an application for a consent; or
+- (b) refuse an application; or
+- (c) impose any conditions on a consent.
+
+(2) An appeal lodged under this section may be only on a question of law.
+
+(3) This section is in addition to the rights provided for in [section 101](#DLM3956279).
+
+<details><summary>Amendment history</summary>
+
+- Section 113A: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286066"></a>
+
+#### 113B Notice of appeal
+
+(1) An appellant must file a notice of appeal with the Registrar of the High Court in Wellington within 15 working days after the date on which the appellant is notified of the decision of a board of inquiry.
+
+(2) The appellant must also serve a copy of the notice of the appeal on the board of inquiry and the EPA within the time limit specified in subsection (1).
+
+(3) The notice of appeal must specify—
+
+- (a) the decision or part of the decision appealed against; and
+- (b) the error of law alleged by the appellant; and
+- (c) the grounds of appeal with sufficient particularity for the court and other parties to understand them; and
+- (d) the relief sought.
+
+(4) The appellant must serve a copy of the notice of appeal on—
+
+- (a) the applicant or consent holder, if the appellant is not the applicant or consent holder; and
+- (b) any submitter on the application for consent, or a change of the consent conditions, or a review of consent conditions.
+
+(5) The appellant must comply with subsection (4) no later than 5 working days after the appeal is filed.
+
+(6) The board of inquiry must send a copy of the whole of the decision appealed against to the Registrar of the High Court as soon as is reasonably practicable after receiving the notice of appeal.
+
+<details><summary>Amendment history</summary>
+
+- Section 113B: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286067"></a>
+
+#### 113C Right to appear and be heard on appeal
+
+(1) The applicant for, or holder of, the consent to which the appeal relates and any submitters who wish to appear on an appeal to the High Court must give notice of intention to appear to—
+
+- (a) the appellant; and
+- (b) the Registrar of the High Court; and
+- (c) the Environmental Protection Authority; and
+- (d) the board of inquiry.
+
+(2) The notice to appear must be served within 10 working days after the person is served with the notice of appeal.
+
+<details><summary>Amendment history</summary>
+
+- Section 113C: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286068"></a>
+
+#### 113D Parties to appeal
+
+The parties to an appeal before the High Court are—
+
+- (a) the appellant; and
+- (b) the board of inquiry whose decision is being appealed; and
+- (c) the Environmental Protection Authority; and
+- (d) a person who gives notice of intention to appear under [section 113C](#DLM7286067); and
+- (e) a person who becomes a party to an appeal under [section 113I](#DLM7286075).
+
+<details><summary>Amendment history</summary>
+
+- Section 113D: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286069"></a>
+
+#### 113E Dismissal of appeal
+
+The High Court may dismiss an appeal if—
+
+- (a) the appellant does not appear at the hearing of the appeal; or
+- (b) the appellant does not proceed with the appeal with due diligence and another party applies to the court to dismiss the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Section 113E: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286070"></a>
+
+#### 113F Date of hearing
+
+(1) An appeal is ready for hearing when the appellant notifies the Registrar of the High Court that the notice of appeal has been served on all parties to the proceedings.
+
+(2) The Registrar must arrange a hearing date as soon as practicable after being notified that the notice of appeal has been served on all parties to the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 113F: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286071"></a>
+
+#### 113G Application of High Court Rules 2016
+
+The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) apply if a procedural matter is not provided for by [sections 113A to 113F](#DLM7286065).
+
+<details><summary>Amendment history</summary>
+
+- Section 113G: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+### Appeal to Supreme Court
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286073"></a>
+
+#### 113H Appeal to Supreme Court
+
+(1) Any party to an appeal under [section 113D](#DLM7286068) may apply to the Supreme Court for leave to appeal a decision of the High Court under this subpart, but only on a question of law.
+
+(2) The Supreme Court may—
+
+- (a) grant leave; or
+- (b) deny leave; or
+- (c) remit the appeal to the Court of Appeal.
+
+(3) No appeal may be made from any appeal determined by the Court of Appeal under subsection (2)(c).
+
+(4) An application for leave for the purposes of subsection (1) must be filed no later than 10 working days after the determination of the High Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 113H: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286074"></a>
+
+### Subpart 1C Proceedings generally
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1C: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286075"></a>
+
+#### 113I Representation at proceedings
+
+(1) The following persons may be a party to any proceedings before the High Court under this Act:
+
+- (a) the Attorney-General, representing a relevant aspect of the public interest:
+- (b) the relevant resource consent authority in relation to proceedings affecting a cross-boundary activity to which [subpart 3](#DLM3956244) of Part 3A applies.
+
+(2) A person described in subsection (1) may become a party to the proceedings by giving notice to the High Court and to all other parties within 15 working days after—
+
+- (a) the period for lodging a notice of appeal ends, if the proceedings are an appeal:
+- (b) the proceedings are commenced, in any other case.
+
+(3) The notice given under subsection (2) must state—
+
+- (a) the proceedings in which the person has an interest; and
+- (b) whether the person supports or opposes the proceedings and the reasons for that support or opposition; and
+- (c) if applicable, the grounds for seeking representation under subsection (1)(a); and
+- (d) an address for service.
+
+(4) A person who becomes a party to the proceedings under this section may appear and call evidence in accordance with subsection (5).
+
+(5) Evidence must not be called under subsection (4) unless it is on matters within the scope of the appeal or other proceeding.
+
+(6) A person who becomes a party to the proceedings under this section may not oppose the withdrawal or abandonment of the proceedings unless the proceedings were brought by a person who made a submission in the previous proceedings on the same matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 113I: inserted, on 1 June 2017, by [section 268](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669683) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -3771,11 +4883,12 @@ A person commits an offence against this Act who breaches, or permits a breach o
 (2) A person commits an offence against this Act who—
 
 - (a) wilfully obstructs, hinders, resists, or deceives any person in the execution of a power conferred on that person by or under this Act; or
-- (b) contravenes or permits a contravention of a summons or order to give evidence issued or made under [section 55](#DLM3956207).
+- (b) contravenes or permits a contravention of a summons or order to give evidence issued or made under a provision of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) as applied by [clause 4](#DLM5968423) of Schedule 2, [clause 5](#DLM7286765) of Schedule 3, or [clause 9](#DLM7286780) of Schedule 4.
 
 <details><summary>Amendment history</summary>
 
 - Section 134G: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 134G(2)(b): amended, on 1 June 2017, by [section 269](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132783) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -3956,15 +5069,17 @@ Only an enforcement officer may file a charging document in respect of an offenc
 
 #### 137 Limitation period
 
-(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 6 months after the date on which the breach giving rise to the offence first became known, or should have become known, to the enforcement officer.
+(1) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, the limitation period in respect of an offence against this Act ends on the date that is 12 months after the date on which the breach giving rise to the offence first became known, or should have become known, to the enforcement officer.
 
-(2) The period of 6 months does not run while the person charged (being a natural person) is beyond the outer limits of the territorial sea.
+(2) The period of 12 months does not run while the person charged (being a natural person) is beyond the outer limits of the territorial sea.
 
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 137(1): amended, on 1 June 2017, by [section 270](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669696) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 137(1): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Section 137(2): amended, on 1 June 2017, by [section 270](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669696) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 137(3): repealed, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -4021,12 +5136,13 @@ Only an enforcement officer may file a charging document in respect of an offenc
 - (b) a structure located on the continental shelf in connection with the exploration of the continental shelf or the exploitation of its natural resources; and
 - (c) a vessel in the waters above the continental shelf that is beyond the exclusive economic zone.
 
-(2) The inspection power authorises the person exercising it to—
+(2) The power to enter and inspect allows the person to—
 
 - (a) inspect any item found in a place, vehicle, vessel, or structure entered in accordance with subsection (1):
 - (b) take a sample of any substance:
-- (c) conduct examinations, tests, inquiries, and demonstrations:
-- (d) require the production of, and copy, any document or part of a document.
+- (c) seize anything that may be lawfully seized:
+- (d) conduct examinations, tests, inquiries, and demonstrations:
+- (e) require the production of, and copy, any document or part of a document.
 
 (3) The purpose for which the power to enter and inspect may be exercised is to determine whether the following are being complied with:
 
@@ -4045,6 +5161,12 @@ Only an enforcement officer may file a charging document in respect of an offenc
 **enter**, in relation to a vessel, means board
 
 **foreign vessel** means a vessel that is not a New Zealand ship within the meaning of that term in the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026).
+
+<details><summary>Amendment history</summary>
+
+- Section 141(2): replaced, on 1 June 2017, by [section 271](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669697) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956328"></a>
 
@@ -4065,7 +5187,14 @@ The following persons are not liable for any loss or damage caused or any expens
 - (a) the Crown:
 - (b) the chief executive of the Environmental Protection Authority:
 - (c) the Environmental Protection Authority:
-- (d) an enforcement officer.
+- (d) an enforcement officer:
+- (e) a board of inquiry appointed under [section 52](#DLM4670829), [99](#DLM3956274), or [99A](#DLM7286011).
+
+<details><summary>Amendment history</summary>
+
+- Section 142(e): inserted, on 1 June 2017, by [section 272](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669698) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 ### Cost recovery
 
@@ -4075,7 +5204,7 @@ The following persons are not liable for any loss or damage caused or any expens
 
 (1) The Environmental Protection Authority must take all reasonable steps to recover so much of the direct and indirect costs incurred in performing its functions and providing services under this Act as are not provided for by money appropriated by Parliament for the purpose.
 
-(2) The functions and services include those performed in relation to—
+(2) The functions and services include (but are not limited to) those performed in relation to—
 
 - (a) assisting a person in the preparation of an application for a marine consent, whether or not the application is made:
 - (b) receiving, processing, and deciding applications for marine consents:
@@ -4102,6 +5231,7 @@ The following persons are not liable for any loss or damage caused or any expens
 
 <details><summary>Amendment history</summary>
 
+- Section 143(2): amended, on 1 June 2017, by [section 273](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669699) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 143(2)(c): amended, on 31 October 2015, by [section 42](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644902) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
@@ -4171,15 +5301,17 @@ Costs may be recovered for the purpose of [section 143(1)](#DLM3956333) by 1 or 
 
 #### 148 Service of documents
 
-(1) If a notice or other document is to be served on a person under this Act or regulations, it may be served by—
+(1) If a notice or other document is to be served on a person for the purposes of this Act,—
 
-- (a) delivering it personally to the person (other than a Minister of the Crown); or
-- (b) delivering it at the usual or last known place of residence or business of the person; or
-- (c) sending it by pre-paid post addressed to the person at the usual or last known place of residence or business of the person; or
-- (d) posting it to the post office box address that the person has specified as an address for service; or
-- (e) leaving it at a document exchange for direction to the document exchange box number that the person has specified as an address for service; or
-- (f) sending it to the fax number that the person has specified as an address for service; or
-- (g) sending it to the email address that the person has specified as an address for service.
+- (a) it must, if the person has specified an electronic address as an address for service for the matter to which the document relates, be served by sending it to the electronic address; and
+- (b) it may, if paragraph (a) does not apply, be served by any of the following methods:
+  - (i) delivering it personally to the person, except if the person is a Minister of the Crown:
+  - (ii) delivering it at the usual or last known place of residence or business of the person:
+  - (iii) sending it by pre-paid post addressed to the person at the usual or last known place of residence or business of the person:
+  - (iv) sending it to the usual or last known electronic address of the person:
+  - (v) posting it to the post office box address that the person has specified as an address for service:
+  - (vi) leaving it at a document exchange for direction to the document exchange box number that the person has specified as an address for service:
+  - (vii) sending it to the fax number that the person has specified as an address for service.
 
 (2) However, subsection (1) does not apply in relation to proceedings before a court.
 
@@ -4198,6 +5330,12 @@ Costs may be recovered for the purpose of [section 143(1)](#DLM3956333) by 1 or 
 - (c) by a method agreed between the organisation and the person serving the notice or document.
 
 (8) If a notice or document is sent by post under subsection (1)(c) or (d), it is presumed to be received by the person at the time at which the notice or document would have been delivered in the ordinary course of the post.
+
+<details><summary>Amendment history</summary>
+
+- Section 148(1): replaced, on 1 June 2017, by [section 274](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669702) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956340"></a>
 
@@ -4400,6 +5538,22 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 </details>
 
+<a id="DLM7286706"></a>
+
+#### 158BA EPA and WorkSafe to share information
+
+(1) The Environmental Protection Authority may provide WorkSafe with any information that the EPA holds and that the EPA considers may assist WorkSafe in the performance of WorkSafe’s functions under the [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001).
+
+(2) WorkSafe may provide the EPA with any information that WorkSafe holds and that it considers may assist the EPA in the performance of the EPA’s functions under this Act.
+
+(3) If any information provided by the EPA under subsection (1) is the subject of a direction made under [section 158](#DLM3956348), that section continues to apply to the information and WorkSafe must comply with that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 158BA: inserted, on 1 June 2017, by [section 275](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669703) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
 ### Waivers and extension of time limits
 
 <a id="DLM3956351"></a>
@@ -4455,7 +5609,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 - (a) prepare an impact assessment for the activity; and
 - (b) provide the impact assessment to the EPA no later than 2 months after this Act comes into force.
 
-(4) [Section 41](#DLM3956192) applies to the impact assessment as if it were an application for a marine consent.
+(4) [Section 43](#DLM3956194) applies to the impact assessment as if it were an application for a marine consent.
 
 (5) If the holder of the permit described in subsection (1)(b) complies with subsection (3), the activity may continue without a marine consent after the date on which this Act comes into force only—
 
@@ -4464,15 +5618,18 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
   - (ii) 1 May 2013; but
 - (b) if the person undertaking the activity applied for a marine consent within the period described in paragraph (a), until the application—
   - (i) is decided under [section 62](#DLM3956214) and any appeals are determined; or
-  - (ii) is returned as incomplete by the EPA under [section 41](#DLM3956192) and any objections or appeals are determined.
+  - (ii) is returned as incomplete by the EPA under [section 43](#DLM3956194) and any objections or appeals are determined.
 
-(6) If the application for a marine consent described in subsection (5)(b) was returned by the EPA under [section 41](#DLM3956192), subsection (5) applies to any new application that replaces the returned application.
+(6) If the application for a marine consent described in subsection (5)(b) was returned by the EPA under [section 43](#DLM3956194), subsection (5) applies to any new application that replaces the returned application.
 
 (7) Subsection (5) overrides [section 20](#DLM4312100).
 
 <details><summary>Amendment history</summary>
 
 - Section 161(1)(b): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 161(4): amended, on 1 June 2017, by [section 276(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132784) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 161(5)(b)(ii): amended, on 1 June 2017, by [section 276(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132784) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 161(6): amended, on 1 June 2017, by [section 276(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132784) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -4485,7 +5642,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 - (a) involves an existing structure or an existing submarine pipeline; and
 - (b) is associated with mining for petroleum authorised by a petroleum mining permit granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 before the date on which this Act comes into force or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act.
 
-(2) However, despite subsection (1), this section does not apply to any of the activities described in subsection (3) unless the Environmental Protection Authority provides a ruling to the effect that the adverse effects on the environment or existing interests of an activity are likely to be minor or less than minor.
+(2) However, despite subsection (1), this section does not apply to any of the activities described in subsection (3) where the activity has adverse effects on the environment or existing interests unless the Environmental Protection Authority provides a ruling to the effect that the adverse effects are likely to be minor or less than minor.
 
 (3) The activities referred to in subsection (2) are—
 
@@ -4504,6 +5661,8 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 <details><summary>Amendment history</summary>
 
 - Section 162(1)(b): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 162(2): amended, on 1 June 2017, by [section 277(a)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669705) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 162(2): amended, on 1 June 2017, by [section 277(b)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669705) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 162(5): replaced, on 26 June 2015, by [section 4](../2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md#DLM6387512) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).
 - Section 162(6): inserted, on 26 June 2015, by [section 4](../2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md#DLM6387512) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).
 - Section 162(7): inserted, on 26 June 2015, by [section 4](../2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md#DLM6387512) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015 (2015 No 62).
@@ -4528,11 +5687,18 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
   - (ii) 1 May 2013; but
 - (b) if the person undertaking the activity applies for a marine consent within the period described in paragraph (a), until the application—
   - (i) is decided under [section 62](#DLM3956214) and any appeals are determined; or
-  - (ii) is returned as incomplete under [section 41](#DLM3956192) and any objections or appeals are determined.
+  - (ii) is returned as incomplete under [section 43](#DLM3956194) and any objections or appeals are determined.
 
-(4) If the application for a marine consent described in subsection (3)(b) was returned by the EPA under [section 41](#DLM3956192), subsection (3) applies to any new application that replaces the returned application.
+(4) If the application for a marine consent described in subsection (3)(b) was returned by the EPA under [section 43](#DLM3956194), subsection (3) applies to any new application that replaces the returned application.
 
 (5) Subsection (3) overrides [section 20](#DLM4312100).
+
+<details><summary>Amendment history</summary>
+
+- Section 163(3)(b)(ii): amended, on 1 June 2017, by [section 278](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132785) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 163(4): amended, on 1 June 2017, by [section 278](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132785) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
 
 <a id="DLM3956356"></a>
 
@@ -4559,11 +5725,12 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 #### 164A Dumping permits issued under Maritime Transport Act 1994
 
-A permit issued before the commencement of this section by the Director of Maritime New Zealand under [section 262](../1994/104-maritime-transport-act-1994.md#DLM337385) of the Maritime Transport Act 1994 must be treated as if it were a marine dumping consent granted under [section 87F](#DLM6643746) of this Act on the same terms and conditions as apply to the permit.
+A permit issued before the commencement of this section by the Director of Maritime New Zealand under [section 262](../1994/104-maritime-transport-act-1994.md#DLM337385) of the Maritime Transport Act 1994 must be treated as if it were a marine dumping consent granted under this Act on the same terms and conditions as apply to the permit.
 
 <details><summary>Amendment history</summary>
 
 - Section 164A: inserted, on 31 October 2015, by [section 44](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644905) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 164A: amended, on 1 June 2017, by [section 279](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132786) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -4573,7 +5740,7 @@ A permit issued before the commencement of this section by the Director of Marit
 
 (1) This section applies to a discharge management plan for an offshore installation approved before the commencement of this section by the Director of Maritime New Zealand in accordance with rule 200.7 of Part 200 of the Marine Protection Rules.
 
-(2) The provisions of the discharge management plan that specify the following matters must be treated as if they were a marine discharge consent granted under [section 87F](#DLM6643746) for a term that is the same as the remaining duration of the discharge management plan:
+(2) The provisions of the discharge management plan that specify the following matters must be treated as if they were a marine discharge consent granted under this Act for a term that is the same as the remaining duration of the discharge management plan:
 
 - (a) harmful substances that may be discharged in accordance with the discharge management plan:
 - (b) a method for continuously measuring the oil content of production water, displacement water, or offshore processing drainage discharged from the offshore installation:
@@ -4606,6 +5773,7 @@ A permit issued before the commencement of this section by the Director of Marit
 <details><summary>Amendment history</summary>
 
 - Section 164B: inserted, on 31 October 2015, by [section 44](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644905) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 164B(2): amended, on 1 June 2017, by [section 280](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132787) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -4662,7 +5830,7 @@ A permit issued before the commencement of this section by the Director of Marit
 - (a) prepare an impact assessment for the activity; and
 - (b) provide the impact assessment to the EPA.
 
-(4) [Section 41](#DLM3956192) applies to the impact assessment as if it were an application for a marine consent.
+(4) [Section 43](#DLM3956194) applies to the impact assessment as if it were an application for a marine consent.
 
 (5) If the person intending to undertake the activity complies with subsection (3), the activity may continue without a marine consent after the date on which this Act comes into force—
 
@@ -4671,9 +5839,9 @@ A permit issued before the commencement of this section by the Director of Marit
   - (ii) 1 May 2014; but
 - (b) if the person undertaking the activity applies for a marine consent within the period described in paragraph (a), until the application—
   - (i) is decided under [section 62](#DLM3956214) and any appeals are determined; or
-  - (ii) is returned as incomplete by the EPA under [section 41](#DLM3956192) and any objections or appeals are determined.
+  - (ii) is returned as incomplete by the EPA under [section 43](#DLM3956194) and any objections or appeals are determined.
 
-(6) If the application for a marine consent described in subsection (5)(b) was returned by the EPA under [section 41](#DLM3956192), subsection (5) applies to any new application that replaces the returned application.
+(6) If the application for a marine consent described in subsection (5)(b) was returned by the EPA under [section 43](#DLM3956194), subsection (5) applies to any new application that replaces the returned application.
 
 (7) Subsections (2) and (5) override [section 20](#DLM4312100).
 
@@ -4684,6 +5852,9 @@ A permit issued before the commencement of this section by the Director of Marit
 
 <details><summary>Amendment history</summary>
 
+- Section 166(4): amended, on 1 June 2017, by [section 281(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132788) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 166(5)(b)(ii): amended, on 1 June 2017, by [section 281(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132788) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 166(6): amended, on 1 June 2017, by [section 281(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132788) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 166(8)(a): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
@@ -4962,15 +6133,66 @@ OIC SR 2013/282 2013-06-28
 
 Brought into force on 28 June 2013 by SR 2013/282
 
-<a id="DLM5968419"></a>
+<a id="DLM7286730"></a>
 
-## Schedule Hearings of applications for marine consents for non-notified activities
+## Schedule 1 Transitional, savings, and related provisions
 
-[s 44B](#DLM5966110)
+[s 7B](#DLM7284468)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: inserted, on 28 February 2014, by [section 46](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644750) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Schedule 1: inserted, on 1 June 2017, by [section 282](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132789) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286731"></a>
+
+## Part 1 Provisions relating to Part 5 of Resource Legislation Amendment Act 2017
+
+<a id="DLM7286732"></a>
+
+#### 1 Matters pending on commencement day
+
+(1) All pending consent applications and pending proceedings must be dealt with and determined as if this Act had not been amended by [Part 5](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669557) of the Resource Legislation Amendment Act 2017.
+
+(2) All pending reviews must be continued and completed as if this Act had not been amended by [Part 5](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669557) of the Resource Legislation Amendment Act 2017.
+
+(3) In this clause,—
+
+**commencement day** means the day on which [Part 5](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669557) of the Resource Legislation Amendment Act 2017 comes into force
+
+**pending consent application** means an application for a marine consent that—
+
+- (a) was made under [section 38](#DLM3956189) or [87B](#DLM6643741) before the commencement day; and
+- (b) as at the commencement day,—
+  - (i) had not been returned as incomplete under [section 41(3)](#DLM3956192) (or that section as applied by [section 87C](#DLM6643742)); and
+  - (ii) had not been finally determined
+
+**pending proceeding** means an objection, appeal, or proceeding under [Part 4](#DLM3956276) of this Act that was commenced before the commencement day and as at that day had not been finally determined
+
+**pending review** means a review under [section 76](#DLM3956231) that was commenced before the commencement day and as at that day had not been completed.
+
+<a id="DLM7286741"></a>
+
+#### 2 Certain provisions inserted by Resource Legislation Amendment Act 2017 do not apply until decommissioning regulations date
+
+(1) [Section 38(3)](#DLM3956189) does not apply in relation to an application made before the decommissioning regulations date.
+
+(2) [Subpart 4](#DLM7286036) of Part 3A does not apply until the decommissioning regulations date.
+
+(3) In this clause, **decommissioning regulations date** means the date on which the first regulations made under [section 29E](#DLM7284708) come into force.
+
+<a id="DLM5968419"></a>
+
+## Schedule 2 Hearings of applications for marine consents for non-notified activities
+
+[s 50(3)](#DLM3956203)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 28 February 2014, by [section 46](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644750) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Schedule 2 heading: amended, on 1 June 2017, by [section 283(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669710) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Schedule 2 heading: amended, on 1 June 2017, by [section 283(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669710) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -5002,7 +6224,7 @@ Brought into force on 28 June 2013 by SR 2013/282
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 2(3)(b): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+- Schedule 2 clause 2(3)(b): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 
 </details>
 
@@ -5069,6 +6291,379 @@ The Environmental Protection Authority may exercise a power under clause 6 or 7 
 
 (3) The EPA must provide copies of the advice or information to the applicant.
 
+<a id="DLM7286760"></a>
+
+## Schedule 3 EPA hearings for publicly notifiable activities other than section 20 activities
+
+[s 51](#DLM3956204)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: inserted, on 1 June 2017, by [section 284](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669711) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+<a id="DLM7286761"></a>
+
+#### 1 Hearing date and notice
+
+(1) If a hearing of an application for a marine consent is to be held, the Environmental Protection Authority must fix the commencement date and the time and place of the hearing.
+
+(2) The date for the commencement of any hearing must not be later than 40 working days after the closing date for submissions on the application.
+
+(3) The EPA must give at least 20 working days’ notice of the commencement date, time, and place of a hearing to—
+
+- (a) the applicant; and
+- (b) every submitter on the application who stated that he or she wished to be heard and who has not subsequently advised that he or she does not wish to be heard.
+
+(4) The EPA may give directions as to evidence and the general conduct of the hearing.
+
+<a id="DLM7286762"></a>
+
+#### 2 Time limit for hearing
+
+A hearing must be completed not later than 40 working days after the first day of the hearing.
+
+<a id="DLM7286763"></a>
+
+#### 3 Hearings to be public and without unnecessary formality
+
+(1) A hearing must be held in public unless the Environmental Protection Authority directs, under [section 158(3)(a)](#DLM3956348), that the whole or part of a hearing is to be held with the public excluded.
+
+(2) The EPA must establish a procedure for a hearing that is appropriate and fair in the circumstances.
+
+(3) In determining an appropriate and fair procedure for a hearing, the EPA must—
+
+- (a) avoid unnecessary formality; and
+- (b) recognise tikanga Māori where appropriate, and receive evidence written or spoken in Māori, and the [Māori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) applies accordingly.
+
+(4) No person may question a party or witness unless the EPA gives permission to do so.
+
+<a id="DLM7286764"></a>
+
+#### 4 Persons who may be heard at hearings
+
+(1) At a hearing, the applicant and every submitter who stated that he or she wished to be heard at the hearing may speak (either personally or through a representative) and call evidence.
+
+(2) However, the Environmental Protection Authority may, if it considers that excessive repetition is likely, limit the circumstances in which parties having the same interest in a matter may speak or call evidence in support.
+
+(3) The Environmental Protection Authority may proceed with a hearing even if the applicant or a submitter who stated that he or she wished to be heard fails to appear at the hearing if the EPA considers it fair and reasonable to do so.
+
+<a id="DLM7286765"></a>
+
+#### 5 Provisions relating to hearings
+
+(1) The following provisions of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) apply to every hearing:
+
+- (a) [section 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) (which gives powers to maintain order):
+- (b) [section 4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153) (which relates to evidence):
+- (c) [section 4D](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157) (which gives power to summon witnesses):
+- (d) [section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) (which relates to the service of a summons):
+- (e) [section 6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161) (which relates to the protection of witnesses):
+- (f) [section 7](../1908/25-commissions-of-inquiry-act-1908.md#DLM139163) (which relates to allowances for witnesses).
+
+(2) Every summons to a witness to appear at a hearing must be in the prescribed form and be signed on behalf of the Environmental Protection Authority or by the chairperson of the committee that is to conduct the hearing.
+
+(3) All allowances for a witness must be paid by the party on whose behalf the witness is called.
+
+(4) At a hearing, the following persons must give to the EPA any information and advice that is relevant and reasonably necessary to decide the application if the EPA asks for it:
+
+- (a) a person who reviewed the impact assessment or provided advice under [section 41](#DLM3956192) or [56](#DLM3956208):
+- (b) a person who is heard or represented at the hearing.
+
+<a id="DLM7286766"></a>
+
+#### 6 Control of hearings
+
+The Environmental Protection Authority may exercise a power under [clause 7](#DLM7286767) or [8](#DLM7286768) after considering whether the scale and significance of the hearing make the exercise of the power appropriate.
+
+<a id="DLM7286767"></a>
+
+#### 7 Directions to provide evidence within time limits
+
+(1) The Environmental Protection Authority may direct the applicant to provide briefs of evidence to the EPA before the hearing.
+
+(2) The applicant must provide its briefs of evidence at least 15 working days before the hearing.
+
+(3) The EPA may direct a submitter who intends to call expert evidence to provide briefs of the evidence to the EPA before the hearing.
+
+(4) The submitter must provide the briefs of evidence at least 10 working days before the hearing.
+
+(5) The EPA must, as soon as practicable after the EPA receives the briefs of evidence, give—
+
+- (a) a copy of the applicant's brief of evidence to every submitter; and
+- (b) a copy of a submitter's briefs of evidence to the applicant.
+
+<a id="DLM7286768"></a>
+
+#### 8 Directions before or at hearings
+
+(1) Before or at the hearing, the Environmental Protection Authority may do 1 or more of the following:
+
+- (a) direct that a conference of a group of experts be held:
+- (b) direct that a conference be held with—
+  - (i) any of the submitters who wish to be heard at a hearing; or
+  - (ii) the applicant; or
+  - (iii) in the case of a cross-boundary application, any relevant resource consent authority; or
+  - (iv) any combination of such persons:
+- (c) specify the order of business at the hearing, including the order in which evidence and submissions are presented:
+- (d) direct that evidence and submissions be—
+  - (i) recorded; or
+  - (ii) taken as read; or
+  - (iii) limited to matters in dispute:
+- (e) direct the applicant, when presenting evidence or a submission, to present it within a time limit:
+- (f) direct a submitter, when presenting evidence or a submission, to present it within a time limit.
+
+(2) At the hearing, the EPA may, under [section 56(1)](#DLM3956208), seek advice on an application or the activity to which the application relates, if the applicant agrees.
+
+(3) The EPA must provide copies of the advice to the applicant and submitters.
+
+(4) At the hearing, the EPA may direct a person presenting a submission not to present—
+
+- (a) the whole submission, if none of it is relevant or in dispute; or
+- (b) any part of the submission that is not relevant or not in dispute.
+
+(5) Before or at the hearing, the EPA may direct that a submission or a part of a submission be struck out if the EPA considers that—
+
+- (a) the submission, or the part, is frivolous or vexatious; or
+- (b) the submission, or the part, discloses no reasonable or relevant case; or
+- (c) it would be an abuse of the hearing process to allow the whole submission, or the part, to be taken further.
+
+(6) If the EPA gives a direction under subclause (5), it must record the reasons for the direction and give a copy of the reasons to the submitter whose submission is affected by the direction.
+
+<a id="DLM7286769"></a>
+
+## Schedule 4 Boards of inquiry for publicly notifiable section 20 activities
+
+[s 52(8)](#DLM4670829)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4: inserted, on 1 June 2017, by [section 284](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669711) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+
+</details>
+
+### General
+
+<a id="DLM7286771"></a>
+
+#### 1 EPA must provide board with necessary information
+
+(1) The EPA must provide the board of inquiry with each of the following things as soon as is reasonably practicable after the board is appointed and the things are received:
+
+- (a) the application:
+- (b) all the information received by the EPA that relates to the application:
+- (c) the submissions received by the EPA on the application.
+
+(2) The EPA must also—
+
+- (a) prepare or commission a report on the key issues relating to the application and the activity, including—
+  - (i) any relevant provisions in regulations; and
+  - (ii) a statement on whether the application covers all aspects of the activity for which a marine consent is required:
+- (b) provide a copy of the report to—
+  - (i) the board of inquiry; and
+  - (ii) the applicant; and
+  - (iii) every submitter.
+
+<a id="DLM7286772"></a>
+
+#### 2 EPA must provide support to board
+
+(1) The EPA must provide all reasonable administrative and secretarial services that are necessary to enable a board of inquiry to discharge its functions and responsibilities under this Act.
+
+(2) The EPA may—
+
+- (a) make decisions regarding administrative and support matters that are incidental or ancillary to the conduct of an inquiry under this schedule; or
+- (b) allow the board of inquiry to make those decisions.
+
+(3) The EPA must have regard to the purposes of minimising costs and avoiding unnecessary delay when performing its functions under subclause (2)(a) or (b).
+
+<a id="DLM7286773"></a>
+
+#### 3 EPA may provide board with advice
+
+The EPA may provide a board of inquiry with—
+
+- (a) technical advice:
+- (b) an estimate of the amount of funding required to process an application.
+
+<a id="DLM7286774"></a>
+
+#### 4 How board must carry out duties
+
+A board of inquiry must—
+
+- (a) carry out its duties in a timely and cost-effective manner:
+- (b) conduct its inquiry in accordance with any terms of reference set by the Minister under [section 52(2)](#DLM4670829):
+- (c) have regard to the most recent estimate provided to the board of inquiry by the EPA under [clause 3(b)](#DLM7286773).
+
+### Hearings
+
+<a id="DLM7286776"></a>
+
+#### 5 Hearings
+
+(1) The board of inquiry must conduct a hearing on an application if the applicant or a submitter requests a hearing.
+
+(2) The board of inquiry may conduct a hearing, even if no applicant or submitter requests one, if the board considers it necessary or desirable.
+
+(3) The board of inquiry—
+
+- (a) must keep a full record of any hearings or proceedings:
+- (b) may direct that a conference of a group of experts be held:
+- (c) may direct that a conference be held with—
+  - (i) any of the submitters who wish to be heard at a hearing; or
+  - (ii) the applicant; or
+  - (iii) in the case of a cross-boundary application, any relevant resource consent authority; or
+  - (iv) any combination of the persons described in paragraphs (i) to (iii).
+
+<a id="DLM7286777"></a>
+
+#### 6 Hearing date and notice
+
+(1) If a hearing is to be held, the EPA must—
+
+- (a) fix the commencement date, time, and place of the hearing; and
+- (b) give 20 working days’ notice of the commencement date, time, and place of the hearing to—
+  - (i) the applicant; and
+  - (ii) every submitter on the application who stated that he or she wished to be heard and who has not subsequently advised that he or she does not wish to be heard.
+
+(2) The board of inquiry may give directions as to evidence and the general conduct of the hearing.
+
+<a id="DLM7286778"></a>
+
+#### 7 Hearings to be public and without unnecessary formality
+
+(1) A hearing must be held in public unless the Environmental Protection Authority, under [section 158(3)(a)](#DLM3956348), directs that the whole or part of a hearing is to be held with the public excluded.
+
+(2) The board of inquiry must establish a procedure for a hearing that is appropriate and fair in the circumstances.
+
+(3) In determining an appropriate and fair procedure for a hearing, the board of inquiry must—
+
+- (a) avoid unnecessary formality; and
+- (b) where appropriate, recognise tikanga Māori; and
+- (c) receive evidence written or spoken in te reo Māori (and the [Māori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) applies accordingly to the evidence so received).
+
+(4) No person may question a party or witness unless the board of inquiry gives permission to do so.
+
+<a id="DLM7286779"></a>
+
+#### 8 Persons who may be heard at hearings
+
+(1) At a hearing, the applicant and every submitter who stated that he or she wished to be heard at the hearing may speak (either personally or through a representative) and call evidence.
+
+(2) However, the board of inquiry may, if it considers that excessive repetition is likely, limit the circumstances in which parties having the same interest in a matter may speak or call evidence in support.
+
+(3) The board of inquiry may proceed with a hearing even if the applicant or a submitter who stated that he or she wished to be heard fails to appear at the hearing if the board of inquiry considers it fair and reasonable to do so.
+
+<a id="DLM7286780"></a>
+
+#### 9 Provisions relating to hearings
+
+(1) The following provisions of the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) apply to every hearing:
+
+- (a) [section 4](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145) (which gives powers to maintain order):
+- (b) [section 4B](../1908/25-commissions-of-inquiry-act-1908.md#DLM139153) (which relates to evidence):
+- (c) [section 4D](../1908/25-commissions-of-inquiry-act-1908.md#DLM139157) (which gives power to summon witnesses):
+- (d) [section 5](../1908/25-commissions-of-inquiry-act-1908.md#DLM139159) (which relates to the service of a summons):
+- (e) [section 6](../1908/25-commissions-of-inquiry-act-1908.md#DLM139161) (which relates to the protection of witnesses):
+- (f) [section 7](../1908/25-commissions-of-inquiry-act-1908.md#DLM139163) (which relates to allowances for witnesses).
+
+(2) Every summons to a witness to appear at a hearing must be in the prescribed form and be signed on behalf of the board of inquiry or by the chairperson of the committee that is to conduct the hearing.
+
+(3) All allowances for a witness must be paid by the party on whose behalf the witness is called.
+
+(4) At a hearing, the following persons must give to the board of inquiry any information and advice that is relevant and reasonably necessary to decide the application if the board of inquiry asks for it:
+
+- (a) a person who reviewed the impact assessment or provided advice under [section 41](#DLM3956192) or [56](#DLM3956208):
+- (b) a person who is heard or represented at the hearing.
+
+<a id="DLM7286781"></a>
+
+#### 10 Control of hearings
+
+A board of inquiry may exercise a power under [clause 11](#DLM7286782) or [12](#DLM7286783) after considering whether the scale and significance of the hearing make the exercise of the power appropriate.
+
+<a id="DLM7286782"></a>
+
+#### 11 Directions to provide evidence within time limits
+
+(1) A board of inquiry may direct the applicant to provide briefs of evidence to the board before the hearing.
+
+(2) The applicant must provide its briefs of evidence at least 15 working days before the hearing.
+
+(3) The board of inquiry may direct a submitter who intends to call expert evidence to provide briefs of the evidence to the board before the hearing.
+
+(4) The submitter must provide the briefs of evidence at least 10 working days before the hearing.
+
+(5) The board of inquiry must, as soon as practicable after the board receives the briefs of evidence, give—
+
+- (a) a copy of the applicant’s brief of evidence to every submitter; and
+- (b) a copy of a submitter's briefs of evidence to the applicant.
+
+<a id="DLM7286783"></a>
+
+#### 12 Directions before or at hearings
+
+(1) Before or at the hearing, the board of inquiry may do 1 or more of the following:
+
+- (a) specify the order of business at the hearing, including the order in which evidence and submissions are presented:
+- (b) direct that evidence and submissions be—
+  - (i) recorded; or
+  - (ii) taken as read; or
+  - (iii) limited to matters in dispute:
+- (c) direct the applicant, when presenting evidence or a submission, to present it within a time limit:
+- (d) direct a submitter, when presenting evidence or a submission, to present it within a time limit.
+
+(2) At the hearing, the board of inquiry may seek advice on an application or the activity to which the application relates under [section 56(1)](#DLM3956208), if the applicant agrees.
+
+(3) The board of inquiry must provide copies of the advice to the applicant and submitters.
+
+(4) At the hearing, the board of inquiry may direct a person presenting a submission not to present—
+
+- (a) the whole submission, if none of it is relevant or in dispute; or
+- (b) any part of the submission that is not relevant or not in dispute.
+
+(5) Before or at the hearing, the board of inquiry may direct that a submission or a part of a submission be struck out if the board considers that—
+
+- (a) the submission, or the part, is frivolous or vexatious; or
+- (b) the submission, or the part, discloses no reasonable or relevant case; or
+- (c) it would be an abuse of the hearing process to allow the whole submission, or the part, to be taken further.
+
+(6) If the board of inquiry gives a direction under subclause (5), it must record the reasons for the direction and give a copy of the reasons to the submitter whose submission is affected by the direction.
+
+<a id="DLM7286784"></a>
+
+#### 13 Board to produce report
+
+(1) As soon as practicable after the board of inquiry has completed its inquiry on a matter, but not later than 9 months after the relevant application was publicly notified, the board of inquiry must—
+
+- (a) make its decision; and
+- (b) produce a written report; and
+- (c) send its report to the EPA.
+
+(2) The report must—
+
+- (a) state the board's decision; and
+- (b) give reasons for the decision; and
+- (c) include a statement of the principal issues that were in contention; and
+- (d) include the main findings on the principal issues that were in contention.
+
+(3) For the purposes of subclause (1), the 9-month period excludes the period starting on 20 December in any year and ending on 10 January in the following year.
+
+### Remuneration
+
+<a id="DLM7286786"></a>
+
+#### 14 Remuneration, allowances, and expenses
+
+(1) The [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952) (the **1951 Act**) applies to a board of inquiry appointed under [section 52](#DLM4670829) as if the board were a statutory board within the meaning of the 1951 Act.
+
+(2) The Minister may direct that a member of a board of inquiry be paid the following out of money appropriated by Parliament for the purpose:
+
+- (a) remuneration by way of fees, salary, or allowances under the 1951 Act; and
+- (b) travelling allowances and travelling expenses under the 1951 Act for time spent travelling in the service of the board.
+
 **Reprints notes**
 
 ### 1 General
@@ -5084,6 +6679,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Resource Legislation Amendment Act 2017 (2017 No 15): [Part 5](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669557)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
