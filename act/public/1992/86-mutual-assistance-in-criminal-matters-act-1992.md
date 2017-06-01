@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2016-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 February 2016
+**Version as at:** 1 June 2017
 
 **Assent:** 25 September 1992
 
@@ -1835,22 +1835,13 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 |  | [10](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304849) |  | training prospective mercenary |  |
 |  | [11](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304850) |  | training mercenary |  |
 |  | [12](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304852) |  | mercenary taking part in hostilities or concerted act of violence |  |
-| - (29) The Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, adopted by the General Assembly of the United Nations at New York on 25 May 2000 |  | An offence against the following section of the [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660): |  |  |
-|  | *section* |  | *subject matter* |  |
-|  | [27A](../1955/93-adoption-act-1955.md#DLM3955702) |  | Offence to induce consent |  |
-|  |  | An offence—<br>- (a) against any of the following sections of the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894):<br>|  |  |
-  | --- | --- |
-  | *section* | *subject matter* |
-  | [124(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) | knowingly making or supplying objectionable publications, etc |
-  | [127(4)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155) | knowing exhibition to persons under 18 |
-  | [129(3)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314159) | knowing distribution of objectionable publication in public place |
-  | [131A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) | knowingly having possession of objectionable publication; and | |  |  |
-|  |  | - (b) that involves child pornography (as defined in [section 145A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314196) of that Act) |  |  |
-|  |  | An offence—<br>- (a) against the following section of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):<br>|  |  |
-  | --- | --- |
-  | *section* | *subject matter* |
-  | [209(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | knowing importation or exportation of objectionable publications; and | |  |  |
-|  |  | - (b) that involves child pornography (as defined [section 145A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314196) of the Films, Videos, and Publications Classification Act 1993) |  |  |
+| - (29) Optional Protocol to the United Nations Convention on the Rights of the Child on the sale of children, child prostitution, and child pornography |  | An offence against any of the following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) |  |  |
+|  | section |  | subject matter |  |
+|  | [98AA](../1961/43-crimes-act-1961.md#DLM328588) |  | Dealing in people under 18 for sexual exploitation, removal of body parts, or engagement in forced labour |  |
+|  | [144A](../1961/43-crimes-act-1961.md#DLM329264) |  | Sexual conduct with children and young people outside New Zealand |  |
+|  |  | An offence against the following section of the [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) |  |  |
+|  | section |  | subject matter |  |
+|  | [23(1)](../2003/28-prostitution-reform-act-2003.md#DLM197876) |  | Breach of prohibitions on use in prostitution of people under 18 |  |
 | - (30) The Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the General Assembly of the United Nations at New York on 13 April 2005 |  | An offence against the following section of the Terrorism Suppression Act 2002 |  |  |
 |  | *section* |  | *subject matter* |  |
 |  | [13E](../2002/34-terrorism-suppression-act-2002.md#DLM1108405) |  | offences involving radioactive material and radioactive devices |  |
@@ -1891,19 +1882,6 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 | *section* | *subject matter* |
 | [8(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152710) | financing of terrorism; and |
 
-|  |  |
-| --- | --- |
-| *section* | *subject matter* |
-| [124(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) | knowingly making or supplying objectionable publications, etc |
-| [127(4)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155) | knowing exhibition to persons under 18 |
-| [129(3)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314159) | knowing distribution of objectionable publication in public place |
-| [131A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) | knowingly having possession of objectionable publication; and |
-
-|  |  |
-| --- | --- |
-| *section* | *subject matter* |
-| [209(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) | knowing importation or exportation of objectionable publications; and |
-
 <details><summary>Amendment history</summary>
 
 - Schedule 1 item 4: amended, on 22 June 2005, by [section 23](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356263) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
@@ -1914,8 +1892,7 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 - Schedule 1 item 24: added, on 5 December 2002, by [section 80](../2002/34-terrorism-suppression-act-2002.md#DLM2456110) of the Terrorism Suppression Act 2002 (2002 No 34).
 - Schedule 1 item 27: added, on 18 January 2004, by [section 18](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219902) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Schedule 1 item 28: added, on 22 October 2004, by [section 23](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304873) of the Mercenary Activities (Prohibition) Act 2004 (2004 No 69).
-- Schedule 1 item 29: added, on 22 February 2005, by [section 45](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333756) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Schedule 1 item 29: amended, on 17 August 2011, by [section 9](../2011/60-adoption-amendment-act-2011.md#DLM3314957) of the Adoption Amendment Act 2011 (2011 No 60).
+- Schedule 1 item 29: replaced, on 1 June 2017, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
 - Schedule 1 item 30: added, on 20 November 2007, by [section 48(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034488) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Schedule 1 item 31: inserted, on 1 July 2013, by [section 47](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559932) of the Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118).
 - Schedule 1 item 32: inserted, on 7 November 2015, by [section 5](../2015/107-mutual-assistance-in-criminal-matters-amendment-act-2015.md#DLM6603910) of the Mutual Assistance in Criminal Matters Amendment Act 2015 (2015 No 107).
@@ -1989,8 +1966,6 @@ Search and Surveillance Act 2012 (2012 No 24): [section 335](../2012/24-search-a
 
 [Mutual Assistance in Criminal Matters Amendment Act 2012](../2012/14-mutual-assistance-in-criminal-matters-amendment-act-2012.md#DLM4014700) (2012 No 14)
 
-Adoption Amendment Act 2011 (2011 No 60): [section 9](../2011/60-adoption-amendment-act-2011.md#DLM3314957)
-
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 [Mutual Assistance in Criminal Matters Amendment Act 2009](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935903) (2009 No 9)
@@ -2005,7 +1980,7 @@ Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DL
 
 Misuse of Drugs Amendment Act 2005 (2005 No 81): [section 23](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356263)
 
-Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): [section 45](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333756)
+Crimes Amendment Act 2005 (2005 No 41): [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419)
 
 Mercenary Activities (Prohibition) Act 2004 (2004 No 69): [section 23](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304873)
 
