@@ -9,9 +9,9 @@ assent: "1999-05-20"
 
 # Extradition Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 June 2017
 
 **Assent:** 20 May 1999
 
@@ -2372,7 +2372,7 @@ An extradition treaty made between New Zealand and another country after the com
 - (d) [section 8](../1989/106-crimes-of-torture-act-1989.md#DLM192853) of the Crimes of Torture Act 1989:
 - (e) [section 14](56-maritime-crimes-act-1999.md#DLM28250) of the Maritime Crimes Act 1999:
 - (f) [section 10](../2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md#DLM91275) of the Crimes (Bribery of Foreign Public Officials) Amendment Act 2001:
-- (g) [section 101B](#DLM27306) of this Act:
+- (g) [sections 101B](#DLM27306) and [101C](#DLM7280103) of this Act:
 - (ga) [section 69](../2002/34-terrorism-suppression-act-2002.md#DLM153351) of the Terrorism Suppression Act 2002:
 - (h) [section 21](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304868) of the Mercenary Activities (Prohibition) Act 2004:
 - (i) [section 145C](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314406) of the Films, Videos, and Publications Classification Act 1993:
@@ -2385,6 +2385,7 @@ An extradition treaty made between New Zealand and another country after the com
 - Section 101A(2)(g): added, by [section 5](../2002/21-extradition-amendment-act-2002.md#DLM145469) of the Extradition Amendment Act 2002 (2002 No 21).
 - Section 101A(2)(g): brought into force, so far as it implements the TOC convention, on 29 September 2003, by [clause 2](../../../secondary-legislation/pco-drafted/2003/238-extradition-amendment-act-commencement-order-2003.md#DLM211103) of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
 - Section 101A(2)(g): brought into force, so far as it implements the migrants protocol and trafficking protocol, on 1 January 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2003/238-extradition-amendment-act-commencement-order-2003.md#DLM211104) of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
+- Section 101A(2)(g): amended, on 1 June 2017, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
 - Section 101A(2)(ga): added, on 5 December 2002, by [section 76](../2002/34-terrorism-suppression-act-2002.md#DLM153368) of the Terrorism Suppression Act 2002 (2002 No 34).
 - Section 101A(2)(h): added, on 22 October 2004, by [section 22](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304871) of the Mercenary Activities (Prohibition) Act 2004 (2004 No 69).
 - Section 101A(2)(i): added, on 22 February 2005, by [section 34(2)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313470) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
@@ -2430,6 +2431,37 @@ An extradition treaty made between New Zealand and another country after the com
 - Section 101B: brought into force, so far as it implements the TOC convention, on 29 September 2003, by [clause 2](../../../secondary-legislation/pco-drafted/2003/238-extradition-amendment-act-commencement-order-2003.md#DLM211103) of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
 - Section 101B: brought into force, so far as it implements the migrants protocol and trafficking protocol, on 1 January 2004, by [clause 3](../../../secondary-legislation/pco-drafted/2003/238-extradition-amendment-act-commencement-order-2003.md#DLM211104) of the Extradition Amendment Act Commencement Order 2003 (SR 2003/238).
 - Section 101B(1)(a): amended, on 5 December 2013, by [section 4](../2013/116-extradition-amendment-act-2013.md#DLM5621907) of the Extradition Amendment Act 2013 (2013 No 116).
+
+</details>
+
+<a id="DLM7280103"></a>
+
+#### 101C Certain offences involving trading in children or child prostitution deemed to be included in extradition treaties
+
+(1) For the purposes of this Act and any Order in Council in force under [section 15](#DLM26205) or [section 104](#DLM27321),—
+
+- (a) every offence against [section 98AA](../1961/43-crimes-act-1961.md#DLM328588) of the Crimes Act 1961 is deemed to be an offence described in any extradition treaty concluded before the commencement of [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5); and
+- (b) every offence against [section 144A](../1961/43-crimes-act-1961.md#DLM329264) of the Crimes Act 1961 is deemed to be an offence described in any extradition treaty concluded before the commencement of [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5); and
+- (c) every offence against [section 23(1)](../2003/28-prostitution-reform-act-2003.md#DLM197876) of the Prostitution Reform Act 2003 is deemed to be an offence described in any extradition treaty concluded before the commencement of [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5); and
+- (d) every offence against [section 27A](../1955/93-adoption-act-1955.md#DLM3955702) of the Adoption Act 1955 is deemed to be an offence described in any extradition treaty concluded before the commencement of [section 6](../2011/60-adoption-amendment-act-2011.md#DLM3314949) of the Adoption Amendment Act 2011 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5).
+
+(2) A person whose surrender is sought from New Zealand in respect of an act that amounts to an offence deemed by subsection (1) to be an offence described in an extradition treaty is liable to be surrendered in accordance with this Act and the applicable extradition treaty, whether the act occurred before or after the commencement referred to in subsection (1)(a), (b), (c), or (d), as the case requires.
+
+(3) Subsection (2) does not apply in respect of an act that, had it occurred within the jurisdiction of New Zealand, would not, at the time that it occurred, have constituted an offence under New Zealand law.
+
+(4) A certificate given and signed by the Minister of Foreign Affairs and Trade that a foreign country is a party to the protocol referred to in subsection (5) is, in the absence of proof to the contrary, sufficient evidence of that fact.
+
+(5) The protocol to which this section applies is the Optional Protocol to the United Nations Convention on the Rights of the Child on the sale of children, child prostitution, and child pornography adopted by the General Assembly of the United Nations at New York on 25 May 2000.
+
+(6) For the purposes of this section, a foreign country includes a territory if—
+
+- (a) the foreign country's government is responsible for the territory's international relations; and
+- (b) an extradition treaty is in force between New Zealand and the foreign country; and
+- (c) the protocol referred to in subsection (5) extends to the territory.
+
+<details><summary>Amendment history</summary>
+
+- Section 101C: inserted, on 1 June 2017, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
 
 </details>
 
@@ -3034,6 +3066,8 @@ Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008
 Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004)
 
 Misuse of Drugs Amendment Act 2005 (2005 No 81): [section 23](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356263)
+
+Crimes Amendment Act 2005 (2005 No 41): [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) (as amended by [Adoption Amendment Act 2011](../2011/60-adoption-amendment-act-2011.md#DLM3314942) (2011 No 60))
 
 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): [section 34(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333724)
 
