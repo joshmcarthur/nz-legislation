@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 June 2017
 
 **Assent:** 17 October 2002
 
@@ -2963,32 +2963,37 @@ Any Civil Defence Emergency Management Group established under [section 12(1)(b)
 
 #### 4 Appointment of persons to give notice of local transition period
 
-(1) Despite [section 25(1)(b)](#DLM150719) (as inserted by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016), a Civil Defence Emergency Management Group may (but is not required to) appoint a person to give notice of a local transition period for its area during the period—
+<details><summary>Amendment history</summary>
 
-- (a) beginning with the date on which this clause commences; and
-- (b) ending with the close of 31 May 2017.
+- Schedule 1AA clause 4: repealed, on 1 June 2017, by Schedule 1AA [clause 7(1)](#DLM7054284).
 
-(2) During the period specified in subclause (1), “must” must be read as “may” in [clause 18B(c)](../../../secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md#DLM7052226) of the national civil defence emergency management plan as set out in the Schedule of the National Civil Defence Emergency Management Plan Order 2015 (as inserted by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) and [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7054282"></a>
 
 #### 5 Appointment of Group Recovery Managers
 
-(1) Despite [section 29(1)](#DLM150725) (as inserted by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016), a Civil Defence Emergency Management Group may (but is not required to) appoint a Group Recovery Manager for its area during the period—
+<details><summary>Amendment history</summary>
 
-- (a) beginning with the date on which this clause commences; and
-- (b) ending with the close of 31 May 2017.
+- Schedule 1AA clause 5: repealed, on 1 June 2017, by Schedule 1AA [clause 7(1)](#DLM7054284).
 
-(2) During the period specified in subclause (1), “must” must be read as “may” in [clause 18B(a)](../../../secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md#DLM7052226) of the national civil defence emergency management plan as set out in the Schedule of the National Civil Defence Emergency Management Plan Order 2015 (as inserted by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) and [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7054283"></a>
 
 #### 6 Form of certain notices
 
-Despite [sections 94E(5)(c)](#DLM7053574) and [94F(1)(c) and (2)(c)](#DLM7053575) (as inserted by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016), a notice referred to in either of those sections may be in a form that the person giving the notice considers appropriate if the notice is given during the period—
+<details><summary>Amendment history</summary>
 
-- (a) beginning with the date on which this clause commences; and
-- (b) ending with the close of 31 May 2017.
+- Schedule 1AA clause 6: repealed, on 1 June 2017, by Schedule 1AA [clause 7(1)](#DLM7054284).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7054284"></a>
 
@@ -3293,5 +3298,7 @@ Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-20
 Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
 
 Local Government Act 2002 (2002 No 84): [section 262](84-local-government-act-2002.md#DLM174088)
+
+Civil Defence Emergency Management Act 2002 (2002 No 33): Schedule 1AA [clause 7(1)](#DLM7054284)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
